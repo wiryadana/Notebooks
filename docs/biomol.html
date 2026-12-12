@@ -2,7 +2,7 @@
 <html xmlns="http://www.w3.org/1999/xhtml" lang="en" xml:lang="en"><head>
 
 <meta charset="utf-8">
-<meta name="generator" content="quarto-1.10.18">
+<meta name="generator" content="quarto-1.10.19">
 
 <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
 
@@ -44,10 +44,14 @@ ul.task-list li input[type="checkbox"] {
 <script src="site_libs/quarto-html/tippy.umd.min.js"></script>
 <script src="site_libs/quarto-html/anchor.min.js"></script>
 <link href="site_libs/quarto-html/tippy.css" rel="stylesheet">
-<link href="site_libs/quarto-html/quarto-syntax-highlighting-64a204ab8560d761af7679ceaba22944.css" rel="stylesheet" id="quarto-text-highlighting-styles">
+<link href="site_libs/quarto-html/quarto-syntax-highlighting-bf27225e3a48a9273f3daa8f8e829971.css" rel="stylesheet" class="quarto-color-scheme" id="quarto-text-highlighting-styles">
+<link href="site_libs/quarto-html/quarto-syntax-highlighting-dark-b626d73c4c936ccc3cb08be7d45d1df6.css" rel="stylesheet" class="quarto-color-scheme quarto-color-alternate" id="quarto-text-highlighting-styles">
+<link href="site_libs/quarto-html/quarto-syntax-highlighting-bf27225e3a48a9273f3daa8f8e829971.css" rel="stylesheet" class="quarto-color-scheme-extra" id="quarto-text-highlighting-styles">
 <script src="site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="site_libs/bootstrap/bootstrap-cf849716b2cca7718afefd1e91184228.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
+<link href="site_libs/bootstrap/bootstrap-4a0aeeedd585969ed31af654d0cd9fae.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme" id="quarto-bootstrap" data-mode="light">
+<link href="site_libs/bootstrap/bootstrap-dark-d5fdfaae7e6058da28066c57981604dd.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme quarto-color-alternate" id="quarto-bootstrap" data-mode="dark">
+<link href="site_libs/bootstrap/bootstrap-4a0aeeedd585969ed31af654d0cd9fae.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme-extra" id="quarto-bootstrap" data-mode="light">
 <script id="quarto-search-options" type="application/json">{
   "location": "sidebar",
   "copy-button": false,
@@ -89,7 +93,169 @@ ul.task-list li input[type="checkbox"] {
 
 </head>
 
-<body class="nav-sidebar docked quarto-light">
+<body class="nav-sidebar docked quarto-light"><script id="quarto-html-before-body" type="application/javascript">
+    const toggleBodyColorMode = (bsSheetEl) => {
+      const mode = bsSheetEl.getAttribute("data-mode");
+      const bodyEl = window.document.querySelector("body");
+      if (mode === "dark") {
+        bodyEl.classList.add("quarto-dark");
+        bodyEl.classList.remove("quarto-light");
+      } else {
+        bodyEl.classList.add("quarto-light");
+        bodyEl.classList.remove("quarto-dark");
+      }
+    }
+    const toggleBodyColorPrimary = () => {
+      const bsSheetEl = window.document.querySelector("link#quarto-bootstrap:not([rel=disabled-stylesheet])");
+      if (bsSheetEl) {
+        toggleBodyColorMode(bsSheetEl);
+      }
+    }
+    const setColorSchemeToggle = (alternate) => {
+      const toggles = window.document.querySelectorAll('.quarto-color-scheme-toggle');
+      for (let i=0; i < toggles.length; i++) {
+        const toggle = toggles[i];
+        if (toggle) {
+          if (alternate) {
+            toggle.classList.add("alternate");
+          } else {
+            toggle.classList.remove("alternate");
+          }
+        }
+      }
+    };
+    const toggleColorMode = (alternate) => {
+      // Switch the stylesheets
+      const primaryStylesheets = window.document.querySelectorAll('link.quarto-color-scheme:not(.quarto-color-alternate)');
+      const alternateStylesheets = window.document.querySelectorAll('link.quarto-color-scheme.quarto-color-alternate');
+      manageTransitions('#quarto-margin-sidebar .nav-link', false);
+      if (alternate) {
+        // note: dark is layered on light, we don't disable primary!
+        enableStylesheet(alternateStylesheets);
+        for (const sheetNode of alternateStylesheets) {
+          if (sheetNode.id === "quarto-bootstrap") {
+            toggleBodyColorMode(sheetNode);
+          }
+        }
+      } else {
+        disableStylesheet(alternateStylesheets);
+        enableStylesheet(primaryStylesheets)
+        toggleBodyColorPrimary();
+      }
+      manageTransitions('#quarto-margin-sidebar .nav-link', true);
+      // Switch the toggles
+      setColorSchemeToggle(alternate)
+      // Hack to workaround the fact that safari doesn't
+      // properly recolor the scrollbar when toggling (#1455)
+      if (navigator.userAgent.indexOf('Safari') > 0 && navigator.userAgent.indexOf('Chrome') == -1) {
+        manageTransitions("body", false);
+        window.scrollTo(0, 1);
+        setTimeout(() => {
+          window.scrollTo(0, 0);
+          manageTransitions("body", true);
+        }, 40);
+      }
+    }
+    const disableStylesheet = (stylesheets) => {
+      for (let i=0; i < stylesheets.length; i++) {
+        const stylesheet = stylesheets[i];
+        stylesheet.rel = 'disabled-stylesheet';
+      }
+    }
+    const enableStylesheet = (stylesheets) => {
+      for (let i=0; i < stylesheets.length; i++) {
+        const stylesheet = stylesheets[i];
+        if(stylesheet.rel !== 'stylesheet') { // for Chrome, which will still FOUC without this check
+          stylesheet.rel = 'stylesheet';
+        }
+      }
+    }
+    const manageTransitions = (selector, allowTransitions) => {
+      const els = window.document.querySelectorAll(selector);
+      for (let i=0; i < els.length; i++) {
+        const el = els[i];
+        if (allowTransitions) {
+          el.classList.remove('notransition');
+        } else {
+          el.classList.add('notransition');
+        }
+      }
+    }
+    const isFileUrl = () => {
+      return window.location.protocol === 'file:';
+    }
+    const hasAlternateSentinel = () => {
+      let styleSentinel = getColorSchemeSentinel();
+      if (styleSentinel !== null) {
+        return styleSentinel === "alternate";
+      } else {
+        return false;
+      }
+    }
+    const setStyleSentinel = (alternate) => {
+      const value = alternate ? "alternate" : "default";
+      if (!isFileUrl()) {
+        window.localStorage.setItem("quarto-color-scheme", value);
+      } else {
+        localAlternateSentinel = value;
+      }
+    }
+    const getColorSchemeSentinel = () => {
+      if (!isFileUrl()) {
+        const storageValue = window.localStorage.getItem("quarto-color-scheme");
+        return storageValue != null ? storageValue : localAlternateSentinel;
+      } else {
+        return localAlternateSentinel;
+      }
+    }
+    const toggleGiscusIfUsed = (isAlternate, darkModeDefault) => {
+      const baseTheme = document.querySelector('#giscus-base-theme')?.value ?? 'light';
+      const alternateTheme = document.querySelector('#giscus-alt-theme')?.value ?? 'dark';
+      let newTheme = '';
+      if(authorPrefersDark) {
+        newTheme = isAlternate ? baseTheme : alternateTheme;
+      } else {
+        newTheme = isAlternate ? alternateTheme : baseTheme;
+      }
+      const changeGiscusTheme = () => {
+        // From: https://github.com/giscus/giscus/issues/336
+        const sendMessage = (message) => {
+          const iframe = document.querySelector('iframe.giscus-frame');
+          if (!iframe) return;
+          iframe.contentWindow.postMessage({ giscus: message }, 'https://giscus.app');
+        }
+        sendMessage({
+          setConfig: {
+            theme: newTheme
+          }
+        });
+      }
+      const isGiscussLoaded = window.document.querySelector('iframe.giscus-frame') !== null;
+      if (isGiscussLoaded) {
+        changeGiscusTheme();
+      }
+    };
+    const authorPrefersDark = false;
+    const darkModeDefault = authorPrefersDark;
+      document.querySelector('link#quarto-text-highlighting-styles.quarto-color-scheme-extra').rel = 'disabled-stylesheet';
+      document.querySelector('link#quarto-bootstrap.quarto-color-scheme-extra').rel = 'disabled-stylesheet';
+    let localAlternateSentinel = darkModeDefault ? 'alternate' : 'default';
+    // Dark / light mode switch
+    window.quartoToggleColorScheme = () => {
+      // Read the current dark / light value
+      let toAlternate = !hasAlternateSentinel();
+      toggleColorMode(toAlternate);
+      setStyleSentinel(toAlternate);
+      toggleGiscusIfUsed(toAlternate, darkModeDefault);
+      window.dispatchEvent(new Event('resize'));
+    };
+    // Switch to dark mode if need be
+    if (hasAlternateSentinel()) {
+      toggleColorMode(true);
+    } else {
+      toggleColorMode(false);
+    }
+  </script>
 
 <div id="quarto-search-results"></div>
   <header id="quarto-header" class="headroom fixed-top">
@@ -140,6 +306,7 @@ ul.task-list li input[type="checkbox"] {
           </li>
       </ul>
     </div>
+  <a href="" class="quarto-color-scheme-toggle quarto-navigation-tool  px-1" onclick="window.quartoToggleColorScheme(); return false;" title="Toggle dark mode"><i class="bi"></i></a>
 </div>
     </div>
       </div>
@@ -476,7 +643,7 @@ ul.task-list li input[type="checkbox"] {
 <!-- margin-sidebar -->
     <div id="quarto-margin-sidebar" class="sidebar margin-sidebar">
         <nav id="TOC" role="doc-toc" class="toc-active">
-    <h2 id="toc-title">Table of contents</h2>
+    <h2 id="toc-title">Daftar Isi Bab</h2>
    
   <ul>
   <li><a href="#cell-structure-organel" id="toc-cell-structure-organel" class="nav-link active" data-scroll-target="#cell-structure-organel"><span class="header-section-number">37.1</span> Cell Structure &amp; Organel</a>
@@ -529,6 +696,7 @@ ul.task-list li input[type="checkbox"] {
     </div>
 <!-- main -->
 <main class="content" id="quarto-document-content">
+
 
 <header id="title-block-header" class="quarto-title-block default"><nav class="quarto-page-breadcrumbs quarto-title-breadcrumbs d-none d-lg-block" aria-label="breadcrumb"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="./mkdu.html">Mata Kuliah Dasar Umum</a></li><li class="breadcrumb-item"><a href="./biomol.html"><span class="chapter-number">37</span>&nbsp; <span class="chapter-title">Biologi Molekular</span></a></li></ol></nav>
 <div class="quarto-title">
@@ -592,8 +760,8 @@ ul.task-list li input[type="checkbox"] {
 <div id="fig-genomes" class="cell-output-display quarto-float quarto-figure quarto-figure-center anchored">
 <figure class="quarto-float quarto-float-fig figure">
 <div aria-describedby="fig-genomes-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
-<div class="grViz html-widget html-fill-item" id="htmlwidget-1c60430dc8cb6cc8eb65" style="width:100%;height:812px;"></div>
-<script type="application/json" data-for="htmlwidget-1c60430dc8cb6cc8eb65">{"x":{"diagram":"digraph {\n  \ngraph[layout = dot, rankdir = TB, fontsize = 10]\n\nnode[shape = rectangle]\n\na [label = \"Human Genomes\"]\nb [label = \"Nuclear Genomes\"]\nc [label = \"Mitochondria Genomes\"]\nd [label = \"Genes and gene related DNA\"]\ne [label = \"Extragenic DNA\"]\nf [label = \"2 rRNA\"]\ng [label = \"22 tRNA\"]\nh [label = \"13 Polypeptide encoding genes\"]\ni [label = \"Coding and Regulatory DNA\"]\nj [label = \"Non-coding DNA\"]\nk [label = \"Unique Low copy number DNA\"]\nl [label = \"Repetitive DNA\"]\nm [label = \"Pseudogene\"]\nn [label = \"Gene fragments\"]\no [label = \"Introns, untranslated sequences\"]\np [label = \"Interspersed repeats\"]\nq [label = \"tandem repeats\"]\n\na -> {b c}\nb -> {d e}\nd -> {i j}\nj -> {m n o}\nc -> {f g h}\ne -> {k l}\nl -> {p q}\n\n\n\n}","config":{"engine":"dot","options":null}},"evals":[],"jsHooks":[]}</script>
+<div class="grViz html-widget html-fill-item" id="htmlwidget-030b1e5d482e0c7e684f" style="width:100%;height:812px;"></div>
+<script type="application/json" data-for="htmlwidget-030b1e5d482e0c7e684f">{"x":{"diagram":"digraph {\n  \ngraph[layout = dot, rankdir = TB, fontsize = 10]\n\nnode[shape = rectangle]\n\na [label = \"Human Genomes\"]\nb [label = \"Nuclear Genomes\"]\nc [label = \"Mitochondria Genomes\"]\nd [label = \"Genes and gene related DNA\"]\ne [label = \"Extragenic DNA\"]\nf [label = \"2 rRNA\"]\ng [label = \"22 tRNA\"]\nh [label = \"13 Polypeptide encoding genes\"]\ni [label = \"Coding and Regulatory DNA\"]\nj [label = \"Non-coding DNA\"]\nk [label = \"Unique Low copy number DNA\"]\nl [label = \"Repetitive DNA\"]\nm [label = \"Pseudogene\"]\nn [label = \"Gene fragments\"]\no [label = \"Introns, untranslated sequences\"]\np [label = \"Interspersed repeats\"]\nq [label = \"tandem repeats\"]\n\na -> {b c}\nb -> {d e}\nd -> {i j}\nj -> {m n o}\nc -> {f g h}\ne -> {k l}\nl -> {p q}\n\n\n\n}","config":{"engine":"dot","options":null}},"evals":[],"jsHooks":[]}</script>
 </div>
 <figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-fig" id="fig-genomes-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
 Figure&nbsp;37.1: Human Genomes
@@ -676,8 +844,8 @@ Figure&nbsp;37.1: Human Genomes
 <p>Faktor lain berpengaruh terhadap siklus sel - mutasi faktor checkpoint - epigenetic - aktivitas histon - smallDNA atau smallRNA, panjang 10-25 nucleotida, berfungsi mengenali transkrip untuk memotong mRNA yang sesuai.</p>
 <div class="cell">
 <div class="cell-output-display">
-<div class="grViz html-widget html-fill-item" id="htmlwidget-777497f0f6ee6d65c2b5" style="width:100%;height:464px;"></div>
-<script type="application/json" data-for="htmlwidget-777497f0f6ee6d65c2b5">{"x":{"diagram":"\n                  digraph cellcycles{\n                  graph[rankdir=TB, font=10]\n                  \n                  node[shape=rectangle]\n                  \n                  a\n                  b\n                  c\n                  d\n                  e\n                  \n                  f\n                  g\n                  h\n                  \n                  i\n                  j\n                  k\n                  l\n                  \n                  {a b c d e} -> f\n                  \n                  \n                  }\n                  \n                  ","config":{"engine":"dot","options":null}},"evals":[],"jsHooks":[]}</script>
+<div class="grViz html-widget html-fill-item" id="htmlwidget-1e0c762cbb176f08ca49" style="width:100%;height:464px;"></div>
+<script type="application/json" data-for="htmlwidget-1e0c762cbb176f08ca49">{"x":{"diagram":"\n                  digraph cellcycles{\n                  graph[rankdir=TB, font=10]\n                  \n                  node[shape=rectangle]\n                  \n                  a\n                  b\n                  c\n                  d\n                  e\n                  \n                  f\n                  g\n                  h\n                  \n                  i\n                  j\n                  k\n                  l\n                  \n                  {a b c d e} -> f\n                  \n                  \n                  }\n                  \n                  ","config":{"engine":"dot","options":null}},"evals":[],"jsHooks":[]}</script>
 </div>
 </div>
 <section id="g1" class="level3" data-number="37.5.1">
@@ -736,14 +904,14 @@ Figure&nbsp;37.1: Human Genomes
 </section>
 <section id="dna-repair" class="level3" data-number="37.6.6">
 <h3 data-number="37.6.6" class="anchored" data-anchor-id="dna-repair"><span class="header-section-number">37.6.6</span> DNA Repair</h3>
-<section id="spontaneous-mutation" class="level4">
-<h4 class="anchored" data-anchor-id="spontaneous-mutation">SPontaneous Mutation</h4>
+<section id="spontaneous-mutation" class="level4" data-number="37.6.6.1">
+<h4 data-number="37.6.6.1" class="anchored" data-anchor-id="spontaneous-mutation"><span class="header-section-number">37.6.6.1</span> SPontaneous Mutation</h4>
 <ul>
 <li>Mismatch Repair DNA kita secara natural ada metilasi, jika belum termetilasi setelah replikasi maka akan di excisi oleh endonuclease.</li>
 </ul>
 </section>
-<section id="metagen" class="level4">
-<h4 class="anchored" data-anchor-id="metagen">Metagen</h4>
+<section id="metagen" class="level4" data-number="37.6.6.2">
+<h4 data-number="37.6.6.2" class="anchored" data-anchor-id="metagen"><span class="header-section-number">37.6.6.2</span> Metagen</h4>
 <ul>
 <li>Photoreactivation Timin Dimer, dipotong pada dimernya lalu dilakukan excision repair.</li>
 </ul>
@@ -755,8 +923,8 @@ Figure&nbsp;37.1: Human Genomes
 <p>Molekul yang memiliki elektron yang tidak berpasangan di orbit terluarnya. Radikal bebas tidak stabil, sehingga mencuri elektron dari molekul lain, dan mencipkan radikal bebas lain.</p>
 <p>Oksidant: elektron acceptor, Fe3+ + e =&gt; Fe2+</p>
 <p>Sifat: 1. Highly reactive, 2. Unstable 3. Very short half-life 4. Generate new radicals by chain reaction 5. Cause damage to biomolecules, cells</p>
-<section id="reactive-oxygen-species-ros" class="level4">
-<h4 class="anchored" data-anchor-id="reactive-oxygen-species-ros">Reactive Oxygen Species (ROS)</h4>
+<section id="reactive-oxygen-species-ros" class="level4" data-number="37.6.7.1">
+<h4 data-number="37.6.7.1" class="anchored" data-anchor-id="reactive-oxygen-species-ros"><span class="header-section-number">37.6.7.1</span> Reactive Oxygen Species (ROS)</h4>
 <ul>
 <li>H2O2</li>
 </ul>
@@ -764,8 +932,8 @@ Figure&nbsp;37.1: Human Genomes
 <p>Sulit diperiksa secara langsung. Pemeriksaan secara tidak langsung dengan pemeriksaan produk dari hasil paparan radikal bebas.</p>
 <p>Sumber radikal bebas: - Mitokondria pada proses pembentukan ATP,</p>
 </section>
-<section id="sumber-radikal-bebas" class="level4">
-<h4 class="anchored" data-anchor-id="sumber-radikal-bebas">Sumber Radikal Bebas</h4>
+<section id="sumber-radikal-bebas" class="level4" data-number="37.6.7.2">
+<h4 data-number="37.6.7.2" class="anchored" data-anchor-id="sumber-radikal-bebas"><span class="header-section-number">37.6.7.2</span> Sumber Radikal Bebas</h4>
 <ul>
 <li>Endogen</li>
 <li>EKsogen</li>
@@ -786,20 +954,20 @@ Figure&nbsp;37.1: Human Genomes
 <p>Proses transkripsi: ada inisiasi, elongasi dan terminasi. Proses translasi: iniasi, elongasi, terminasi</p>
 <section id="transkripsi" class="level3" data-number="37.9.1">
 <h3 data-number="37.9.1" class="anchored" data-anchor-id="transkripsi"><span class="header-section-number">37.9.1</span> Transkripsi</h3>
-<section id="inisiasi" class="level4">
-<h4 class="anchored" data-anchor-id="inisiasi">Inisiasi</h4>
+<section id="inisiasi" class="level4" data-number="37.9.1.1">
+<h4 data-number="37.9.1.1" class="anchored" data-anchor-id="inisiasi"><span class="header-section-number">37.9.1.1</span> Inisiasi</h4>
 <p>RNA Pol 1, RNA pol 2, RNA pol 3.</p>
 <p>Promoter mengenali sekuens DNA spesifik yang disebut responsive element dalam proses inisiasi transkripsi. Ada komples TATAA Box. Kompleks promotor menarik aparatus faktor faktor yang membentu proses transkripsi. Selain promotor adalah enhancer. Enhancer terletak lebih jauh dari gene terkait, baik upstream atau downstream yang membentuk sebuah DNA loop berikatan dengan kompleks inisiasi.</p>
 </section>
-<section id="elongasi" class="level4">
-<h4 class="anchored" data-anchor-id="elongasi">Elongasi</h4>
+<section id="elongasi" class="level4" data-number="37.9.1.2">
+<h4 data-number="37.9.1.2" class="anchored" data-anchor-id="elongasi"><span class="header-section-number">37.9.1.2</span> Elongasi</h4>
 </section>
-<section id="terminasi" class="level4">
-<h4 class="anchored" data-anchor-id="terminasi">Terminasi</h4>
+<section id="terminasi" class="level4" data-number="37.9.1.3">
+<h4 data-number="37.9.1.3" class="anchored" data-anchor-id="terminasi"><span class="header-section-number">37.9.1.3</span> Terminasi</h4>
 <p>Terminasi terjadi karena pemotongan strand RNA pada sekuens tertentu. RNA kemudian ditambah poly A tail untuk meningkatkan stabilitas. Makin panjang Poly A tail, makin stabil.</p>
 </section>
-<section id="post-transcriptional-step-in-gene-expression." class="level4">
-<h4 class="anchored" data-anchor-id="post-transcriptional-step-in-gene-expression.">Post transcriptional Step in Gene Expression.</h4>
+<section id="post-transcriptional-step-in-gene-expression." class="level4" data-number="37.9.1.4">
+<h4 data-number="37.9.1.4" class="anchored" data-anchor-id="post-transcriptional-step-in-gene-expression."><span class="header-section-number">37.9.1.4</span> Post transcriptional Step in Gene Expression.</h4>
 <ol type="1">
 <li>mature RNA megalami splicing</li>
 <li>Penambahan 5’ end cap, menjadi 7 mentilguanosin cap</li>
@@ -838,8 +1006,8 @@ Figure&nbsp;37.1: Human Genomes
 <h3 data-number="37.12.1" class="anchored" data-anchor-id="polimorfisme-vs-mutasi"><span class="header-section-number">37.12.1</span> Polimorfisme vs Mutasi</h3>
 <p>Perubahan basa DNA, mutasi perubahan sekuens dari normal. Polimorfisme adalah perubahan basa yang merupakan variasi normal. Cut-off point antara mutasi dan polimorfisme adalah 1%, artinya variasi alele setidaknya memiliki frekuensi minimal 1% di populasi.</p>
 <p>Polimorfisme bisa berupa silent point mutation.</p>
-<section id="snp" class="level4">
-<h4 class="anchored" data-anchor-id="snp">SNP</h4>
+<section id="snp" class="level4" data-number="37.12.1.1">
+<h4 data-number="37.12.1.1" class="anchored" data-anchor-id="snp"><span class="header-section-number">37.12.1.1</span> SNP</h4>
 <p>Variation when a single nucleotide in genome is altered. SNP do not always affect the way protein functions.</p>
 <ul>
 <li>Linked SNP/Indicative SNP : do not reside within genes, do not affect protein function, but correspond to certain characteristics</li>
@@ -872,6 +1040,19 @@ Figure&nbsp;37.1: Human Genomes
 </main> <!-- /main -->
 <script id="quarto-html-after-body" type="application/javascript">
   window.document.addEventListener("DOMContentLoaded", function (event) {
+    // Ensure there is a toggle, if there isn't float one in the top right
+    if (window.document.querySelector('.quarto-color-scheme-toggle') === null) {
+      const a = window.document.createElement('a');
+      a.classList.add('top-right');
+      a.classList.add('quarto-color-scheme-toggle');
+      a.href = "";
+      a.onclick = function() { try { window.quartoToggleColorScheme(); } catch {} return false; };
+      const i = window.document.createElement("i");
+      i.classList.add('bi');
+      a.appendChild(i);
+      window.document.body.appendChild(a);
+    }
+    setColorSchemeToggle(hasAlternateSentinel())
     const icon = "";
     const anchorJS = new window.AnchorJS();
     anchorJS.options = {

@@ -2,7 +2,7 @@
 <html xmlns="http://www.w3.org/1999/xhtml" lang="en" xml:lang="en"><head>
 
 <meta charset="utf-8">
-<meta name="generator" content="quarto-1.10.18">
+<meta name="generator" content="quarto-1.10.19">
 
 <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
 
@@ -44,10 +44,14 @@ ul.task-list li input[type="checkbox"] {
 <script src="site_libs/quarto-html/tippy.umd.min.js"></script>
 <script src="site_libs/quarto-html/anchor.min.js"></script>
 <link href="site_libs/quarto-html/tippy.css" rel="stylesheet">
-<link href="site_libs/quarto-html/quarto-syntax-highlighting-64a204ab8560d761af7679ceaba22944.css" rel="stylesheet" id="quarto-text-highlighting-styles">
+<link href="site_libs/quarto-html/quarto-syntax-highlighting-bf27225e3a48a9273f3daa8f8e829971.css" rel="stylesheet" class="quarto-color-scheme" id="quarto-text-highlighting-styles">
+<link href="site_libs/quarto-html/quarto-syntax-highlighting-dark-b626d73c4c936ccc3cb08be7d45d1df6.css" rel="stylesheet" class="quarto-color-scheme quarto-color-alternate" id="quarto-text-highlighting-styles">
+<link href="site_libs/quarto-html/quarto-syntax-highlighting-bf27225e3a48a9273f3daa8f8e829971.css" rel="stylesheet" class="quarto-color-scheme-extra" id="quarto-text-highlighting-styles">
 <script src="site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="site_libs/bootstrap/bootstrap-cf849716b2cca7718afefd1e91184228.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
+<link href="site_libs/bootstrap/bootstrap-4a0aeeedd585969ed31af654d0cd9fae.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme" id="quarto-bootstrap" data-mode="light">
+<link href="site_libs/bootstrap/bootstrap-dark-d5fdfaae7e6058da28066c57981604dd.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme quarto-color-alternate" id="quarto-bootstrap" data-mode="dark">
+<link href="site_libs/bootstrap/bootstrap-4a0aeeedd585969ed31af654d0cd9fae.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme-extra" id="quarto-bootstrap" data-mode="light">
 <script id="quarto-search-options" type="application/json">{
   "location": "sidebar",
   "copy-button": false,
@@ -79,7 +83,169 @@ ul.task-list li input[type="checkbox"] {
 
 </head>
 
-<body class="nav-sidebar docked quarto-light">
+<body class="nav-sidebar docked quarto-light"><script id="quarto-html-before-body" type="application/javascript">
+    const toggleBodyColorMode = (bsSheetEl) => {
+      const mode = bsSheetEl.getAttribute("data-mode");
+      const bodyEl = window.document.querySelector("body");
+      if (mode === "dark") {
+        bodyEl.classList.add("quarto-dark");
+        bodyEl.classList.remove("quarto-light");
+      } else {
+        bodyEl.classList.add("quarto-light");
+        bodyEl.classList.remove("quarto-dark");
+      }
+    }
+    const toggleBodyColorPrimary = () => {
+      const bsSheetEl = window.document.querySelector("link#quarto-bootstrap:not([rel=disabled-stylesheet])");
+      if (bsSheetEl) {
+        toggleBodyColorMode(bsSheetEl);
+      }
+    }
+    const setColorSchemeToggle = (alternate) => {
+      const toggles = window.document.querySelectorAll('.quarto-color-scheme-toggle');
+      for (let i=0; i < toggles.length; i++) {
+        const toggle = toggles[i];
+        if (toggle) {
+          if (alternate) {
+            toggle.classList.add("alternate");
+          } else {
+            toggle.classList.remove("alternate");
+          }
+        }
+      }
+    };
+    const toggleColorMode = (alternate) => {
+      // Switch the stylesheets
+      const primaryStylesheets = window.document.querySelectorAll('link.quarto-color-scheme:not(.quarto-color-alternate)');
+      const alternateStylesheets = window.document.querySelectorAll('link.quarto-color-scheme.quarto-color-alternate');
+      manageTransitions('#quarto-margin-sidebar .nav-link', false);
+      if (alternate) {
+        // note: dark is layered on light, we don't disable primary!
+        enableStylesheet(alternateStylesheets);
+        for (const sheetNode of alternateStylesheets) {
+          if (sheetNode.id === "quarto-bootstrap") {
+            toggleBodyColorMode(sheetNode);
+          }
+        }
+      } else {
+        disableStylesheet(alternateStylesheets);
+        enableStylesheet(primaryStylesheets)
+        toggleBodyColorPrimary();
+      }
+      manageTransitions('#quarto-margin-sidebar .nav-link', true);
+      // Switch the toggles
+      setColorSchemeToggle(alternate)
+      // Hack to workaround the fact that safari doesn't
+      // properly recolor the scrollbar when toggling (#1455)
+      if (navigator.userAgent.indexOf('Safari') > 0 && navigator.userAgent.indexOf('Chrome') == -1) {
+        manageTransitions("body", false);
+        window.scrollTo(0, 1);
+        setTimeout(() => {
+          window.scrollTo(0, 0);
+          manageTransitions("body", true);
+        }, 40);
+      }
+    }
+    const disableStylesheet = (stylesheets) => {
+      for (let i=0; i < stylesheets.length; i++) {
+        const stylesheet = stylesheets[i];
+        stylesheet.rel = 'disabled-stylesheet';
+      }
+    }
+    const enableStylesheet = (stylesheets) => {
+      for (let i=0; i < stylesheets.length; i++) {
+        const stylesheet = stylesheets[i];
+        if(stylesheet.rel !== 'stylesheet') { // for Chrome, which will still FOUC without this check
+          stylesheet.rel = 'stylesheet';
+        }
+      }
+    }
+    const manageTransitions = (selector, allowTransitions) => {
+      const els = window.document.querySelectorAll(selector);
+      for (let i=0; i < els.length; i++) {
+        const el = els[i];
+        if (allowTransitions) {
+          el.classList.remove('notransition');
+        } else {
+          el.classList.add('notransition');
+        }
+      }
+    }
+    const isFileUrl = () => {
+      return window.location.protocol === 'file:';
+    }
+    const hasAlternateSentinel = () => {
+      let styleSentinel = getColorSchemeSentinel();
+      if (styleSentinel !== null) {
+        return styleSentinel === "alternate";
+      } else {
+        return false;
+      }
+    }
+    const setStyleSentinel = (alternate) => {
+      const value = alternate ? "alternate" : "default";
+      if (!isFileUrl()) {
+        window.localStorage.setItem("quarto-color-scheme", value);
+      } else {
+        localAlternateSentinel = value;
+      }
+    }
+    const getColorSchemeSentinel = () => {
+      if (!isFileUrl()) {
+        const storageValue = window.localStorage.getItem("quarto-color-scheme");
+        return storageValue != null ? storageValue : localAlternateSentinel;
+      } else {
+        return localAlternateSentinel;
+      }
+    }
+    const toggleGiscusIfUsed = (isAlternate, darkModeDefault) => {
+      const baseTheme = document.querySelector('#giscus-base-theme')?.value ?? 'light';
+      const alternateTheme = document.querySelector('#giscus-alt-theme')?.value ?? 'dark';
+      let newTheme = '';
+      if(authorPrefersDark) {
+        newTheme = isAlternate ? baseTheme : alternateTheme;
+      } else {
+        newTheme = isAlternate ? alternateTheme : baseTheme;
+      }
+      const changeGiscusTheme = () => {
+        // From: https://github.com/giscus/giscus/issues/336
+        const sendMessage = (message) => {
+          const iframe = document.querySelector('iframe.giscus-frame');
+          if (!iframe) return;
+          iframe.contentWindow.postMessage({ giscus: message }, 'https://giscus.app');
+        }
+        sendMessage({
+          setConfig: {
+            theme: newTheme
+          }
+        });
+      }
+      const isGiscussLoaded = window.document.querySelector('iframe.giscus-frame') !== null;
+      if (isGiscussLoaded) {
+        changeGiscusTheme();
+      }
+    };
+    const authorPrefersDark = false;
+    const darkModeDefault = authorPrefersDark;
+      document.querySelector('link#quarto-text-highlighting-styles.quarto-color-scheme-extra').rel = 'disabled-stylesheet';
+      document.querySelector('link#quarto-bootstrap.quarto-color-scheme-extra').rel = 'disabled-stylesheet';
+    let localAlternateSentinel = darkModeDefault ? 'alternate' : 'default';
+    // Dark / light mode switch
+    window.quartoToggleColorScheme = () => {
+      // Read the current dark / light value
+      let toAlternate = !hasAlternateSentinel();
+      toggleColorMode(toAlternate);
+      setStyleSentinel(toAlternate);
+      toggleGiscusIfUsed(toAlternate, darkModeDefault);
+      window.dispatchEvent(new Event('resize'));
+    };
+    // Switch to dark mode if need be
+    if (hasAlternateSentinel()) {
+      toggleColorMode(true);
+    } else {
+      toggleColorMode(false);
+    }
+  </script>
 
 <div id="quarto-search-results"></div>
   <header id="quarto-header" class="headroom fixed-top">
@@ -130,6 +296,7 @@ ul.task-list li input[type="checkbox"] {
           </li>
       </ul>
     </div>
+  <a href="" class="quarto-color-scheme-toggle quarto-navigation-tool  px-1" onclick="window.quartoToggleColorScheme(); return false;" title="Toggle dark mode"><i class="bi"></i></a>
 </div>
     </div>
       </div>
@@ -466,7 +633,7 @@ ul.task-list li input[type="checkbox"] {
 <!-- margin-sidebar -->
     <div id="quarto-margin-sidebar" class="sidebar margin-sidebar">
         <nav id="TOC" role="doc-toc" class="toc-active">
-    <h2 id="toc-title">Table of contents</h2>
+    <h2 id="toc-title">Daftar Isi Bab</h2>
    
   <ul>
   <li><a href="#oncological-emergency" id="toc-oncological-emergency" class="nav-link active" data-scroll-target="#oncological-emergency"><span class="header-section-number">3.1</span> Oncological Emergency</a></li>
@@ -484,6 +651,7 @@ ul.task-list li input[type="checkbox"] {
     </div>
 <!-- main -->
 <main class="content" id="quarto-document-content">
+
 
 <header id="title-block-header" class="quarto-title-block default"><nav class="quarto-page-breadcrumbs quarto-title-breadcrumbs d-none d-lg-block" aria-label="breadcrumb"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="./internal_medicine.html">Internal Medicine</a></li><li class="breadcrumb-item"><a href="./hematology_oncology.html"><span class="chapter-number">3</span>&nbsp; <span class="chapter-title">Hematology &amp; Medical Oncology</span></a></li></ol></nav>
 <div class="quarto-title">
@@ -520,21 +688,21 @@ ul.task-list li input[type="checkbox"] {
 <h2 data-number="3.4" class="anchored" data-anchor-id="procedures-in-hematology-and-medical-oncology"><span class="header-section-number">3.4</span> Procedures in Hematology and Medical Oncology</h2>
 <section id="examination-of-blood-cells-marrow-cells" class="level3" data-number="3.4.1">
 <h3 data-number="3.4.1" class="anchored" data-anchor-id="examination-of-blood-cells-marrow-cells"><span class="header-section-number">3.4.1</span> Examination of Blood Cells &amp; Marrow Cells</h3>
-<section id="examination-of-blood-cells" class="level4">
-<h4 class="anchored" data-anchor-id="examination-of-blood-cells">Examination of Blood Cells</h4>
-<section id="automated-quantitative-parameter" class="level5">
-<h5 class="anchored" data-anchor-id="automated-quantitative-parameter">Automated Quantitative Parameter</h5>
+<section id="examination-of-blood-cells" class="level4" data-number="3.4.1.1">
+<h4 data-number="3.4.1.1" class="anchored" data-anchor-id="examination-of-blood-cells"><span class="header-section-number">3.4.1.1</span> Examination of Blood Cells</h4>
+<section id="automated-quantitative-parameter" class="level5" data-number="3.4.1.1.1">
+<h5 data-number="3.4.1.1.1" class="anchored" data-anchor-id="automated-quantitative-parameter"><span class="header-section-number">3.4.1.1.1</span> Automated Quantitative Parameter</h5>
 <p>Red cell parameter that measured directly: MCV, Red cell number, hemoglobin concentration, and red cell distribution width. Parameter derived from calculation: HCT, MCH, MCHC</p>
-<section id="measurement-of-rbc-count-and-hematocrite" class="level6">
-<h6 class="anchored" data-anchor-id="measurement-of-rbc-count-and-hematocrite">Measurement of RBC count and hematocrite</h6>
+<section id="measurement-of-rbc-count-and-hematocrite" class="level6" data-number="3.4.1.1.1.1">
+<h6 data-number="3.4.1.1.1.1" class="anchored" data-anchor-id="measurement-of-rbc-count-and-hematocrite"><span class="header-section-number">3.4.1.1.1.1</span> Measurement of RBC count and hematocrite</h6>
 <p>HCT are measured from RBC x MCV/10, falsely elevated MCV and decreased RBC can be observed when red cell autoantibodies are presents and binding capability at room temperature, thus creatig red cell clumping.</p>
 </section>
-<section id="measurement-of-hemoglobin" class="level6">
-<h6 class="anchored" data-anchor-id="measurement-of-hemoglobin">Measurement of Hemoglobin</h6>
+<section id="measurement-of-hemoglobin" class="level6" data-number="3.4.1.1.1.2">
+<h6 data-number="3.4.1.1.1.2" class="anchored" data-anchor-id="measurement-of-hemoglobin"><span class="header-section-number">3.4.1.1.1.2</span> Measurement of Hemoglobin</h6>
 <p>RBC contain mixture of HB, including: oxyhemoglobin, carboxyhemoglobin, methemoglobin, and other minor hemoglobin. HB quantification done lysing the cell and converted the all HB variants to cyanmethemoglobin for quantification by absorptio at 540 mm. Major interference with this method is the present of chylomicronemia.</p>
 </section>
-<section id="standard-red-cell-indices" class="level6">
-<h6 class="anchored" data-anchor-id="standard-red-cell-indices">Standard Red Cell Indices</h6>
+<section id="standard-red-cell-indices" class="level6" data-number="3.4.1.1.1.3">
+<h6 data-number="3.4.1.1.1.3" class="anchored" data-anchor-id="standard-red-cell-indices"><span class="header-section-number">3.4.1.1.1.3</span> Standard Red Cell Indices</h6>
 <p><strong>Mean Cell Volume</strong></p>
 <p>Mean cell volume (MCV) are measured directly by electrical impendance or light scattering.</p>
 <p><strong>Mean Cell Hemoglobin</strong></p>
@@ -547,16 +715,16 @@ ul.task-list li input[type="checkbox"] {
 <p><strong>Other Indices</strong></p>
 <p>Nucleated red cells: are presents in newborns, physiologicaly stress individual and variety disorders such as hypoxic states, severe hemolytics anemia, primary myelofibrosis, infiltrative disease of the marrow.</p>
 </section>
-<section id="leukocyte-counts-and-differetial" class="level6">
-<h6 class="anchored" data-anchor-id="leukocyte-counts-and-differetial">Leukocyte Counts and Differetial</h6>
+<section id="leukocyte-counts-and-differetial" class="level6" data-number="3.4.1.1.1.4">
+<h6 data-number="3.4.1.1.1.4" class="anchored" data-anchor-id="leukocyte-counts-and-differetial"><span class="header-section-number">3.4.1.1.1.4</span> Leukocyte Counts and Differetial</h6>
 </section>
 </section>
-<section id="qualitative-parameter" class="level5">
-<h5 class="anchored" data-anchor-id="qualitative-parameter">Qualitative Parameter</h5>
+<section id="qualitative-parameter" class="level5" data-number="3.4.1.1.2">
+<h5 data-number="3.4.1.1.2" class="anchored" data-anchor-id="qualitative-parameter"><span class="header-section-number">3.4.1.1.2</span> Qualitative Parameter</h5>
 </section>
 </section>
-<section id="examination-of-marrow-cells" class="level4">
-<h4 class="anchored" data-anchor-id="examination-of-marrow-cells">Examination of Marrow Cells</h4>
+<section id="examination-of-marrow-cells" class="level4" data-number="3.4.1.2">
+<h4 data-number="3.4.1.2" class="anchored" data-anchor-id="examination-of-marrow-cells"><span class="header-section-number">3.4.1.2</span> Examination of Marrow Cells</h4>
 <p>Bone marrow aspiration was devised by Arinkin in 1923, then the egular use posterior illiac crest for aspiration and biopsy occured in 1970.</p>
 
 
@@ -567,6 +735,19 @@ ul.task-list li input[type="checkbox"] {
 </main> <!-- /main -->
 <script id="quarto-html-after-body" type="application/javascript">
   window.document.addEventListener("DOMContentLoaded", function (event) {
+    // Ensure there is a toggle, if there isn't float one in the top right
+    if (window.document.querySelector('.quarto-color-scheme-toggle') === null) {
+      const a = window.document.createElement('a');
+      a.classList.add('top-right');
+      a.classList.add('quarto-color-scheme-toggle');
+      a.href = "";
+      a.onclick = function() { try { window.quartoToggleColorScheme(); } catch {} return false; };
+      const i = window.document.createElement("i");
+      i.classList.add('bi');
+      a.appendChild(i);
+      window.document.body.appendChild(a);
+    }
+    setColorSchemeToggle(hasAlternateSentinel())
     const icon = "";
     const anchorJS = new window.AnchorJS();
     anchorJS.options = {

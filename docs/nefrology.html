@@ -2,7 +2,7 @@
 <html xmlns="http://www.w3.org/1999/xhtml" lang="en" xml:lang="en"><head>
 
 <meta charset="utf-8">
-<meta name="generator" content="quarto-1.10.18">
+<meta name="generator" content="quarto-1.10.19">
 
 <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
 
@@ -44,10 +44,14 @@ ul.task-list li input[type="checkbox"] {
 <script src="site_libs/quarto-html/tippy.umd.min.js"></script>
 <script src="site_libs/quarto-html/anchor.min.js"></script>
 <link href="site_libs/quarto-html/tippy.css" rel="stylesheet">
-<link href="site_libs/quarto-html/quarto-syntax-highlighting-64a204ab8560d761af7679ceaba22944.css" rel="stylesheet" id="quarto-text-highlighting-styles">
+<link href="site_libs/quarto-html/quarto-syntax-highlighting-bf27225e3a48a9273f3daa8f8e829971.css" rel="stylesheet" class="quarto-color-scheme" id="quarto-text-highlighting-styles">
+<link href="site_libs/quarto-html/quarto-syntax-highlighting-dark-b626d73c4c936ccc3cb08be7d45d1df6.css" rel="stylesheet" class="quarto-color-scheme quarto-color-alternate" id="quarto-text-highlighting-styles">
+<link href="site_libs/quarto-html/quarto-syntax-highlighting-bf27225e3a48a9273f3daa8f8e829971.css" rel="stylesheet" class="quarto-color-scheme-extra" id="quarto-text-highlighting-styles">
 <script src="site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="site_libs/bootstrap/bootstrap-cf849716b2cca7718afefd1e91184228.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
+<link href="site_libs/bootstrap/bootstrap-4a0aeeedd585969ed31af654d0cd9fae.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme" id="quarto-bootstrap" data-mode="light">
+<link href="site_libs/bootstrap/bootstrap-dark-d5fdfaae7e6058da28066c57981604dd.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme quarto-color-alternate" id="quarto-bootstrap" data-mode="dark">
+<link href="site_libs/bootstrap/bootstrap-4a0aeeedd585969ed31af654d0cd9fae.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme-extra" id="quarto-bootstrap" data-mode="light">
 <script id="quarto-search-options" type="application/json">{
   "location": "sidebar",
   "copy-button": false,
@@ -79,7 +83,169 @@ ul.task-list li input[type="checkbox"] {
 
 </head>
 
-<body class="nav-sidebar docked quarto-light">
+<body class="nav-sidebar docked quarto-light"><script id="quarto-html-before-body" type="application/javascript">
+    const toggleBodyColorMode = (bsSheetEl) => {
+      const mode = bsSheetEl.getAttribute("data-mode");
+      const bodyEl = window.document.querySelector("body");
+      if (mode === "dark") {
+        bodyEl.classList.add("quarto-dark");
+        bodyEl.classList.remove("quarto-light");
+      } else {
+        bodyEl.classList.add("quarto-light");
+        bodyEl.classList.remove("quarto-dark");
+      }
+    }
+    const toggleBodyColorPrimary = () => {
+      const bsSheetEl = window.document.querySelector("link#quarto-bootstrap:not([rel=disabled-stylesheet])");
+      if (bsSheetEl) {
+        toggleBodyColorMode(bsSheetEl);
+      }
+    }
+    const setColorSchemeToggle = (alternate) => {
+      const toggles = window.document.querySelectorAll('.quarto-color-scheme-toggle');
+      for (let i=0; i < toggles.length; i++) {
+        const toggle = toggles[i];
+        if (toggle) {
+          if (alternate) {
+            toggle.classList.add("alternate");
+          } else {
+            toggle.classList.remove("alternate");
+          }
+        }
+      }
+    };
+    const toggleColorMode = (alternate) => {
+      // Switch the stylesheets
+      const primaryStylesheets = window.document.querySelectorAll('link.quarto-color-scheme:not(.quarto-color-alternate)');
+      const alternateStylesheets = window.document.querySelectorAll('link.quarto-color-scheme.quarto-color-alternate');
+      manageTransitions('#quarto-margin-sidebar .nav-link', false);
+      if (alternate) {
+        // note: dark is layered on light, we don't disable primary!
+        enableStylesheet(alternateStylesheets);
+        for (const sheetNode of alternateStylesheets) {
+          if (sheetNode.id === "quarto-bootstrap") {
+            toggleBodyColorMode(sheetNode);
+          }
+        }
+      } else {
+        disableStylesheet(alternateStylesheets);
+        enableStylesheet(primaryStylesheets)
+        toggleBodyColorPrimary();
+      }
+      manageTransitions('#quarto-margin-sidebar .nav-link', true);
+      // Switch the toggles
+      setColorSchemeToggle(alternate)
+      // Hack to workaround the fact that safari doesn't
+      // properly recolor the scrollbar when toggling (#1455)
+      if (navigator.userAgent.indexOf('Safari') > 0 && navigator.userAgent.indexOf('Chrome') == -1) {
+        manageTransitions("body", false);
+        window.scrollTo(0, 1);
+        setTimeout(() => {
+          window.scrollTo(0, 0);
+          manageTransitions("body", true);
+        }, 40);
+      }
+    }
+    const disableStylesheet = (stylesheets) => {
+      for (let i=0; i < stylesheets.length; i++) {
+        const stylesheet = stylesheets[i];
+        stylesheet.rel = 'disabled-stylesheet';
+      }
+    }
+    const enableStylesheet = (stylesheets) => {
+      for (let i=0; i < stylesheets.length; i++) {
+        const stylesheet = stylesheets[i];
+        if(stylesheet.rel !== 'stylesheet') { // for Chrome, which will still FOUC without this check
+          stylesheet.rel = 'stylesheet';
+        }
+      }
+    }
+    const manageTransitions = (selector, allowTransitions) => {
+      const els = window.document.querySelectorAll(selector);
+      for (let i=0; i < els.length; i++) {
+        const el = els[i];
+        if (allowTransitions) {
+          el.classList.remove('notransition');
+        } else {
+          el.classList.add('notransition');
+        }
+      }
+    }
+    const isFileUrl = () => {
+      return window.location.protocol === 'file:';
+    }
+    const hasAlternateSentinel = () => {
+      let styleSentinel = getColorSchemeSentinel();
+      if (styleSentinel !== null) {
+        return styleSentinel === "alternate";
+      } else {
+        return false;
+      }
+    }
+    const setStyleSentinel = (alternate) => {
+      const value = alternate ? "alternate" : "default";
+      if (!isFileUrl()) {
+        window.localStorage.setItem("quarto-color-scheme", value);
+      } else {
+        localAlternateSentinel = value;
+      }
+    }
+    const getColorSchemeSentinel = () => {
+      if (!isFileUrl()) {
+        const storageValue = window.localStorage.getItem("quarto-color-scheme");
+        return storageValue != null ? storageValue : localAlternateSentinel;
+      } else {
+        return localAlternateSentinel;
+      }
+    }
+    const toggleGiscusIfUsed = (isAlternate, darkModeDefault) => {
+      const baseTheme = document.querySelector('#giscus-base-theme')?.value ?? 'light';
+      const alternateTheme = document.querySelector('#giscus-alt-theme')?.value ?? 'dark';
+      let newTheme = '';
+      if(authorPrefersDark) {
+        newTheme = isAlternate ? baseTheme : alternateTheme;
+      } else {
+        newTheme = isAlternate ? alternateTheme : baseTheme;
+      }
+      const changeGiscusTheme = () => {
+        // From: https://github.com/giscus/giscus/issues/336
+        const sendMessage = (message) => {
+          const iframe = document.querySelector('iframe.giscus-frame');
+          if (!iframe) return;
+          iframe.contentWindow.postMessage({ giscus: message }, 'https://giscus.app');
+        }
+        sendMessage({
+          setConfig: {
+            theme: newTheme
+          }
+        });
+      }
+      const isGiscussLoaded = window.document.querySelector('iframe.giscus-frame') !== null;
+      if (isGiscussLoaded) {
+        changeGiscusTheme();
+      }
+    };
+    const authorPrefersDark = false;
+    const darkModeDefault = authorPrefersDark;
+      document.querySelector('link#quarto-text-highlighting-styles.quarto-color-scheme-extra').rel = 'disabled-stylesheet';
+      document.querySelector('link#quarto-bootstrap.quarto-color-scheme-extra').rel = 'disabled-stylesheet';
+    let localAlternateSentinel = darkModeDefault ? 'alternate' : 'default';
+    // Dark / light mode switch
+    window.quartoToggleColorScheme = () => {
+      // Read the current dark / light value
+      let toAlternate = !hasAlternateSentinel();
+      toggleColorMode(toAlternate);
+      setStyleSentinel(toAlternate);
+      toggleGiscusIfUsed(toAlternate, darkModeDefault);
+      window.dispatchEvent(new Event('resize'));
+    };
+    // Switch to dark mode if need be
+    if (hasAlternateSentinel()) {
+      toggleColorMode(true);
+    } else {
+      toggleColorMode(false);
+    }
+  </script>
 
 <div id="quarto-search-results"></div>
   <header id="quarto-header" class="headroom fixed-top">
@@ -130,6 +296,7 @@ ul.task-list li input[type="checkbox"] {
           </li>
       </ul>
     </div>
+  <a href="" class="quarto-color-scheme-toggle quarto-navigation-tool  px-1" onclick="window.quartoToggleColorScheme(); return false;" title="Toggle dark mode"><i class="bi"></i></a>
 </div>
     </div>
       </div>
@@ -466,7 +633,7 @@ ul.task-list li input[type="checkbox"] {
 <!-- margin-sidebar -->
     <div id="quarto-margin-sidebar" class="sidebar margin-sidebar">
         <nav id="TOC" role="doc-toc" class="toc-active">
-    <h2 id="toc-title">Table of contents</h2>
+    <h2 id="toc-title">Daftar Isi Bab</h2>
    
   <ul>
   <li><a href="#nefrology" id="toc-nefrology" class="nav-link active" data-scroll-target="#nefrology"><span class="header-section-number">9.1</span> Nefrology</a>
@@ -495,6 +662,7 @@ ul.task-list li input[type="checkbox"] {
 <!-- main -->
 <main class="content" id="quarto-document-content">
 
+
 <header id="title-block-header" class="quarto-title-block default"><nav class="quarto-page-breadcrumbs quarto-title-breadcrumbs d-none d-lg-block" aria-label="breadcrumb"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="./internal_medicine.html">Internal Medicine</a></li><li class="breadcrumb-item"><a href="./nefrology.html"><span class="chapter-number">9</span>&nbsp; <span class="chapter-title">Nefrology &amp; urology</span></a></li></ol></nav>
 <div class="quarto-title">
 <h1 class="title"><span class="chapter-number">9</span>&nbsp; <span class="chapter-title">Nefrology &amp; urology</span></h1>
@@ -521,59 +689,59 @@ ul.task-list li input[type="checkbox"] {
 </section>
 <section id="fluid-and-electrolyte-disorders" class="level3" data-number="9.1.2">
 <h3 data-number="9.1.2" class="anchored" data-anchor-id="fluid-and-electrolyte-disorders"><span class="header-section-number">9.1.2</span> FLuid and Electrolyte Disorders</h3>
-<section id="disorders-of-extracelular-volume" class="level4">
-<h4 class="anchored" data-anchor-id="disorders-of-extracelular-volume">Disorders of Extracelular Volume</h4>
+<section id="disorders-of-extracelular-volume" class="level4" data-number="9.1.2.1">
+<h4 data-number="9.1.2.1" class="anchored" data-anchor-id="disorders-of-extracelular-volume"><span class="header-section-number">9.1.2.1</span> Disorders of Extracelular Volume</h4>
 </section>
-<section id="disorders-of-water-metabolism" class="level4">
-<h4 class="anchored" data-anchor-id="disorders-of-water-metabolism">Disorders of Water Metabolism</h4>
+<section id="disorders-of-water-metabolism" class="level4" data-number="9.1.2.2">
+<h4 data-number="9.1.2.2" class="anchored" data-anchor-id="disorders-of-water-metabolism"><span class="header-section-number">9.1.2.2</span> Disorders of Water Metabolism</h4>
 </section>
-<section id="disorders-of-potassium-metabolism" class="level4">
-<h4 class="anchored" data-anchor-id="disorders-of-potassium-metabolism">Disorders of Potassium Metabolism</h4>
+<section id="disorders-of-potassium-metabolism" class="level4" data-number="9.1.2.3">
+<h4 data-number="9.1.2.3" class="anchored" data-anchor-id="disorders-of-potassium-metabolism"><span class="header-section-number">9.1.2.3</span> Disorders of Potassium Metabolism</h4>
 <p>The most frequent electrolyte abnormalities in clinical medicine.Patients with disor-ders of potassium metabolism may be asymptomatic, or they may have symptoms ranging from mild weakness to sudden death.</p>
-<section id="normal-physiology" class="level5">
-<h5 class="anchored" data-anchor-id="normal-physiology">Normal Physiology</h5>
-<section id="potassium-intake" class="level6">
-<h6 class="anchored" data-anchor-id="potassium-intake">Potassium Intake</h6>
+<section id="normal-physiology" class="level5" data-number="9.1.2.3.1">
+<h5 data-number="9.1.2.3.1" class="anchored" data-anchor-id="normal-physiology"><span class="header-section-number">9.1.2.3.1</span> Normal Physiology</h5>
+<section id="potassium-intake" class="level6" data-number="9.1.2.3.1.1">
+<h6 data-number="9.1.2.3.1.1" class="anchored" data-anchor-id="potassium-intake"><span class="header-section-number">9.1.2.3.1.1</span> Potassium Intake</h6>
 <p>Potassium is necessary for essentially all cellular functions, is present in most foods, and is excreted primarily by the kidney. Typical diet 70 mmol of potassium, while the recommended intake is 120 mmol per day. Gastrointestinal tract efficiently absorbs potassium.</p>
 </section>
-<section id="potassium-distribution" class="level6">
-<h6 class="anchored" data-anchor-id="potassium-distribution">Potassium Distribution</h6>
+<section id="potassium-distribution" class="level6" data-number="9.1.2.3.1.2">
+<h6 data-number="9.1.2.3.1.2" class="anchored" data-anchor-id="potassium-distribution"><span class="header-section-number">9.1.2.3.1.2</span> Potassium Distribution</h6>
 <p>After absorption from the GI tract, potassium distributes rapidly into the extracellular fluid (ECF) and intracellular fluid (ICF) compartments. Cellular potassium uptake is rapid and limits the magnitude of changes in serum potassium concentration. During potassium deficiency, shift of potassium from intracellular to extracellular compartments limits the change in extracellular potassium concentration.</p>
 <p>Most potassium is in the ICF. Most body potassium is intracellular, with only 1% to 2% in the ECF. Potassium is the major intracellular cation, with cytosolic K+ concentrations about 100 to 120 mmol/L. Total intracellular K+ content is 3000 to 3500 mmol in healthy adults and is found primarily in muscle (70%), with a lesser amount in bone, red blood cells, liver, and skin.</p>
 </section>
-<section id="renal-handling-of-potassium-in-normal-kidney" class="level6">
-<h6 class="anchored" data-anchor-id="renal-handling-of-potassium-in-normal-kidney">Renal Handling of Potassium in Normal Kidney</h6>
+<section id="renal-handling-of-potassium-in-normal-kidney" class="level6" data-number="9.1.2.3.1.3">
+<h6 data-number="9.1.2.3.1.3" class="anchored" data-anchor-id="renal-handling-of-potassium-in-normal-kidney"><span class="header-section-number">9.1.2.3.1.3</span> Renal Handling of Potassium in Normal Kidney</h6>
 </section>
-<section id="renal-potassium-handling-in-chronic-kidney-disease" class="level6">
-<h6 class="anchored" data-anchor-id="renal-potassium-handling-in-chronic-kidney-disease">Renal Potassium Handling in Chronic Kidney Disease</h6>
-</section>
-</section>
-<section id="hypokalemia" class="level5">
-<h5 class="anchored" data-anchor-id="hypokalemia">Hypokalemia</h5>
-</section>
-<section id="hyperkalemia" class="level5">
-<h5 class="anchored" data-anchor-id="hyperkalemia">Hyperkalemia</h5>
+<section id="renal-potassium-handling-in-chronic-kidney-disease" class="level6" data-number="9.1.2.3.1.4">
+<h6 data-number="9.1.2.3.1.4" class="anchored" data-anchor-id="renal-potassium-handling-in-chronic-kidney-disease"><span class="header-section-number">9.1.2.3.1.4</span> Renal Potassium Handling in Chronic Kidney Disease</h6>
 </section>
 </section>
-<section id="disorders-of-calcium-phosphate-and-magnesium-metabolism" class="level4">
-<h4 class="anchored" data-anchor-id="disorders-of-calcium-phosphate-and-magnesium-metabolism">Disorders of Calcium, Phosphate and Magnesium Metabolism</h4>
+<section id="hypokalemia" class="level5" data-number="9.1.2.3.2">
+<h5 data-number="9.1.2.3.2" class="anchored" data-anchor-id="hypokalemia"><span class="header-section-number">9.1.2.3.2</span> Hypokalemia</h5>
 </section>
-<section id="acid-base-balance" class="level4">
-<h4 class="anchored" data-anchor-id="acid-base-balance">Acid-Base Balance</h4>
-<section id="metabolic-acidosis" class="level5">
-<h5 class="anchored" data-anchor-id="metabolic-acidosis">Metabolic Acidosis</h5>
+<section id="hyperkalemia" class="level5" data-number="9.1.2.3.3">
+<h5 data-number="9.1.2.3.3" class="anchored" data-anchor-id="hyperkalemia"><span class="header-section-number">9.1.2.3.3</span> Hyperkalemia</h5>
 </section>
-<section id="metabolic-alkalosis" class="level5">
-<h5 class="anchored" data-anchor-id="metabolic-alkalosis">Metabolic Alkalosis</h5>
 </section>
-<section id="respiratory-acidosis" class="level5">
-<h5 class="anchored" data-anchor-id="respiratory-acidosis">Respiratory Acidosis</h5>
+<section id="disorders-of-calcium-phosphate-and-magnesium-metabolism" class="level4" data-number="9.1.2.4">
+<h4 data-number="9.1.2.4" class="anchored" data-anchor-id="disorders-of-calcium-phosphate-and-magnesium-metabolism"><span class="header-section-number">9.1.2.4</span> Disorders of Calcium, Phosphate and Magnesium Metabolism</h4>
 </section>
-<section id="respiratory-alkalosis" class="level5">
-<h5 class="anchored" data-anchor-id="respiratory-alkalosis">Respiratory Alkalosis</h5>
+<section id="acid-base-balance" class="level4" data-number="9.1.2.5">
+<h4 data-number="9.1.2.5" class="anchored" data-anchor-id="acid-base-balance"><span class="header-section-number">9.1.2.5</span> Acid-Base Balance</h4>
+<section id="metabolic-acidosis" class="level5" data-number="9.1.2.5.1">
+<h5 data-number="9.1.2.5.1" class="anchored" data-anchor-id="metabolic-acidosis"><span class="header-section-number">9.1.2.5.1</span> Metabolic Acidosis</h5>
 </section>
-<section id="mixed-acid-base-balance" class="level5">
-<h5 class="anchored" data-anchor-id="mixed-acid-base-balance">Mixed Acid Base Balance</h5>
+<section id="metabolic-alkalosis" class="level5" data-number="9.1.2.5.2">
+<h5 data-number="9.1.2.5.2" class="anchored" data-anchor-id="metabolic-alkalosis"><span class="header-section-number">9.1.2.5.2</span> Metabolic Alkalosis</h5>
+</section>
+<section id="respiratory-acidosis" class="level5" data-number="9.1.2.5.3">
+<h5 data-number="9.1.2.5.3" class="anchored" data-anchor-id="respiratory-acidosis"><span class="header-section-number">9.1.2.5.3</span> Respiratory Acidosis</h5>
+</section>
+<section id="respiratory-alkalosis" class="level5" data-number="9.1.2.5.4">
+<h5 data-number="9.1.2.5.4" class="anchored" data-anchor-id="respiratory-alkalosis"><span class="header-section-number">9.1.2.5.4</span> Respiratory Alkalosis</h5>
+</section>
+<section id="mixed-acid-base-balance" class="level5" data-number="9.1.2.5.5">
+<h5 data-number="9.1.2.5.5" class="anchored" data-anchor-id="mixed-acid-base-balance"><span class="header-section-number">9.1.2.5.5</span> Mixed Acid Base Balance</h5>
 </section>
 </section>
 </section>
@@ -618,8 +786,8 @@ ul.task-list li input[type="checkbox"] {
 </section>
 <section id="edema-and-diuretics-use" class="level3" data-number="9.1.16">
 <h3 data-number="9.1.16" class="anchored" data-anchor-id="edema-and-diuretics-use"><span class="header-section-number">9.1.16</span> Edema and Diuretics use</h3>
-<section id="diuretics-type" class="level5">
-<h5 class="anchored" data-anchor-id="diuretics-type">Diuretics Type</h5>
+<section id="diuretics-type" class="level5" data-number="9.1.16.0.1">
+<h5 data-number="9.1.16.0.1" class="anchored" data-anchor-id="diuretics-type"><span class="header-section-number">9.1.16.0.1</span> Diuretics Type</h5>
 <p>Diuretics are based on the sites of action. These are as follows:</p>
 <div id="fig-diuretics" class="quarto-float quarto-figure quarto-figure-center anchored" data-fig-align="center">
 <figure class="quarto-float quarto-float-fig figure">
@@ -632,12 +800,12 @@ Figure&nbsp;9.1: The proximal tubule (PT, purple segment) is represented by a ty
 </figure>
 </div>
 </section>
-<section id="proximal-tubular-diuretics" class="level5">
-<h5 class="anchored" data-anchor-id="proximal-tubular-diuretics">Proximal Tubular Diuretics</h5>
+<section id="proximal-tubular-diuretics" class="level5" data-number="9.1.16.0.2">
+<h5 data-number="9.1.16.0.2" class="anchored" data-anchor-id="proximal-tubular-diuretics"><span class="header-section-number">9.1.16.0.2</span> Proximal Tubular Diuretics</h5>
 <p>Carbonic Anhydrase inhibitor (CAI) work by inhibiting generation of intracellular Hidrogen ion, which is a requirement for absorption of natrium. This is the main action for its diuretics property. Most of the work in proximal tubule where bulk of natrium absorption, although Na absorption in more distal tubule will reduce CAI effects. Acetazolamide is the only diuretics used in practice. Asetasolamide has short action, due to ready absorbed and easily eliminated by tubular action. Prolonged used will cause metabolic acidosis, thus <strong>acetazolamied 250 to 500 mg</strong> daily used to correct metabolic alkalosis as side effects of thiazide or loop diuretics. Its use shouldbe cautiously in advanced kidney disease as it will systemically accumulates with repeat dosing.</p>
 </section>
-<section id="distal-convoluted-tubule-diuretics" class="level5">
-<h5 class="anchored" data-anchor-id="distal-convoluted-tubule-diuretics">Distal Convoluted Tubule Diuretics</h5>
+<section id="distal-convoluted-tubule-diuretics" class="level5" data-number="9.1.16.0.3">
+<h5 data-number="9.1.16.0.3" class="anchored" data-anchor-id="distal-convoluted-tubule-diuretics"><span class="header-section-number">9.1.16.0.3</span> Distal Convoluted Tubule Diuretics</h5>
 <p>The major site of action of thiazide diuretics is the early DCT where they inhibit the coupled reabsorption of Na+ and chloride (Cl−). Thiazides also :</p>
 <ol type="1">
 <li>inhibit NaCl/fluid reabsorption in the medullary-collecting duct.</li>
@@ -650,8 +818,8 @@ Figure&nbsp;9.1: The proximal tubule (PT, purple segment) is represented by a ty
 <p>The onset of diuresis with hidrochlorotiazid (HCTZ) occurs within 2 hours, peaks between 3 and 6 hours, and dose-dependently continues for upward to 12 hours. The half-life (t 12) of HCTZ is prolonged both in decompensated HF and kidney failure. Doses of thiazide diuretics in the <strong>100 to 200 mg/day</strong> range are required to initiate a diuresis in patients with chronic <strong>kidney disease (CKD)</strong>, although the overall natriuretic response is arbitrated by the GFR/filtered Na+ load.</p>
 <p>A newer thiazid diuretis are chlorthalidone. chlorthalidone and HCTZ are structurally similar, they differ pharmacokinetically in that chlorthalidone has a longer t 12 of 40 to 60 hours versus 3.2 to 13.1 hours for HCTZ, as well as a larger volume of distribution by virtue of its extensive partitioning into red blood cells. This latter feature creates a depot that promotes continuous streaming of chlorthalidone (red cell → plasma → tubular secretion). This plasma half-life dif-ference for chlorthalidone correlates with a more extended diuretic effect and is a likely explanation for the observation that chlorthalidone is a better mg-for-mg antihypertensive than HCTZ.</p>
 </section>
-<section id="loop-diuretics" class="level5">
-<h5 class="anchored" data-anchor-id="loop-diuretics">Loop Diuretics</h5>
+<section id="loop-diuretics" class="level5" data-number="9.1.16.0.4">
+<h5 data-number="9.1.16.0.4" class="anchored" data-anchor-id="loop-diuretics"><span class="header-section-number">9.1.16.0.4</span> Loop Diuretics</h5>
 <p>Loop diuretics act predominantly at the luminal membrane in the thick ascending limb (TAL) of the loop of Henle where they compete with Cl− for binding to the Na+/K+/2Cl− cotransporter, thereby inhibiting Na+ and Cl− reabsorption. Loop diuretics also:</p>
 <ol type="1">
 <li><p>a decrease in both free water (H2O) excretion and absorption during H2O loading and dehydration, respectively,</p></li>
@@ -662,22 +830,22 @@ Figure&nbsp;9.1: The proximal tubule (PT, purple segment) is represented by a ty
 <p>Angiotensin-II, generated following the administration of intravenous loop diuretics, coupled with an increased synthesis of PGE2, are the likely reasons for the shift in renal blood flow (RBF) from the inner to the outer renal cortex with these drugs; however, both total RBF and GFR are maintained when loop diuretics are administered to normal subjects. Loop diuretics are highly protein bound, therefore to gain access to their tubular site of action they must be secreted as is the case for thiazide diuretics. Tubular secretion of loop diuretics may be interfered by elevated levels of endogenous organic acids, as arise in CKD, and by drugs that share the same transporter site, such as salicylates and nonsteroidal antiinflammatory drugs (NSAIDs). Uremic toxins and fatty acids can decrease loop diuretic protein binding and further alter diuretic pharmacokinetics.</p>
 <p>Furosemide is the most widely used diuretic in this class; however, its use is complicated by variable absorption with a bioavailability ranging from 12% to 112%. The coefficient of variation for absorption varies from 25% to 43% for different furosemide products, and exchanging one furosemide. formulation for another will not standardize patient absorption and/or response to oral furosemide. Loop diuretics are commonly used in the patient with CKD, with the renal clearance of these drugs reduced in parallel with the degree of reduction in kidney function. In general, furosemide pharmacokinetics are more significantly changed in CKD than the other loop diuretics, with both its renal metabolism and intact clearance reduced in CKD.</p>
 </section>
-<section id="distal-potassium-sparing-diuretics" class="level5">
-<h5 class="anchored" data-anchor-id="distal-potassium-sparing-diuretics">Distal Potassium-Sparing Diuretics</h5>
+<section id="distal-potassium-sparing-diuretics" class="level5" data-number="9.1.16.0.5">
+<h5 data-number="9.1.16.0.5" class="anchored" data-anchor-id="distal-potassium-sparing-diuretics"><span class="header-section-number">9.1.16.0.5</span> Distal Potassium-Sparing Diuretics</h5>
 <p>There are two classes of K+-sparing diuretics: competitive antagonists of aldosterone, such as spironolactone or eplerenone, and compounds that work independent of aldosterone, such as amiloride and triamterene. Drugs in this class reduce active Na+ absorption in the late DCT/collecting duct (CD). Basolateral Na+/K+-ATPase activity reduced, intracellular K+ concentration decreases, and the electrochemical gradient for K+ is lowered, thereby reducing K+ secretion. K+-sparing diuretics also reduce Ca++ and Mg++ excretion, which is a useful feature in the HF patient. Because K+-sparing diuretics are only modestly natriuretic, their clinical utility resides more in their K+-sparing capacity, particularly when more proximally acting diuretics increase distal Na+ delivery or in the instance of either primary or secondary aldosteronism.</p>
 <p>Spironolactone is a well-absorbed, highly protein-bound, lipid-soluble K+-sparing diuretic with a 20-hour half-life. The onset of action for spironolactone is characteristically slow, with a peak response at times 48-hours or more after the initial dose. Spironolactone, unlike amiloride and triamterene, remains active (as a diuretic and antihypertensive agent) in advanced kidney failure in that its locus of action is basolateral; thus it does not require glomerular filtration or tubular secretion to gain access to its effect site. Eplerenone is a mineralocorticoid receptor antagonist that is highly selective for the aldosterone receptor; accordingly, its much lower affinity for androgen and progesterone receptors results in considerably less gynecomastia than is the case with spironolactone.</p>
 </section>
-<section id="osmotic-diuretics" class="level5">
-<h5 class="anchored" data-anchor-id="osmotic-diuretics">Osmotic Diuretics</h5>
+<section id="osmotic-diuretics" class="level5" data-number="9.1.16.0.6">
+<h5 data-number="9.1.16.0.6" class="anchored" data-anchor-id="osmotic-diuretics"><span class="header-section-number">9.1.16.0.6</span> Osmotic Diuretics</h5>
 <p>Mannitol is a polysaccharide diuretic given intravenously that is freely eliminated by glomerular filtration. Mannitol is poorly reabsorbed along the length of the nephron and thereby exerts a dose-dependent osmotic effect. This osmotic effect traps water and solutes in the tubular fluid, thus increasing Na+, K+, Cl−, and HCO3− excretion. The plasma half life mannitol depends on the level of kidney function but usually is between 30 and 60 minutes; thus its diuretic properties are quite transient. Mannitol has been used to reduce the incidence of acute kidney injury (AKI) in patients undergoing cardiopulmonary bypass, having rhabdomyolysis, or following exposure to contrast media. mannitol also expands extracellular fluid (ECF) volume and can precipitate pulmonary edema in patients with HF, it should be used cautiously, if at all, in these patients. excessive mannitol administration, particularly in the setting of a reduced GFR, can cause dilutional hyponatremia, hyperkalemia, and/or AKI. The latter is dose dependent, relates to afferent arteriolar vasoconstriction, and commonly corrects with the elimination of excess mannitol as may be accomplished with hemodialysis.</p>
 </section>
-<section id="edema-treatment" class="level4">
-<h4 class="anchored" data-anchor-id="edema-treatment">Edema Treatment</h4>
+<section id="edema-treatment" class="level4" data-number="9.1.16.1">
+<h4 data-number="9.1.16.1" class="anchored" data-anchor-id="edema-treatment"><span class="header-section-number">9.1.16.1</span> Edema Treatment</h4>
 <p>The pathophysiology of Na+ and H2O retention in the patient with edema is typically characterized by a complex interchange of hemodynamic and neurohumoral factors. For example, systemically perceived arterial underfilling sets into motion related Na+ and H2O retention in the patient with HF. In other instances, such as in the patient with a reduced GFR and/or nephrotic syndrome, Na+ and H2O retention derives from a more primary set of renal processes. There are two important considerations that should be brought to bear before and/or concurrent with initiation of diuretic therapy: the need to restrict dietary Na+ intake (2 to 4 g Na+ day) and dose reduction/elimination of drugs that foster Na+ retention, such as NSAIDs, nonspecific vasodilators like hydralazine and minoxidil, and high-dose β-blockers or central α-agonists.</p>
 <p>A compound, such as chlorthalidone, can be quite effective in the setting of mild to moderate edema given once or twice daily in the 25- to 50-mg/day range. When the underlying disease state worsens and/or dietary Na+ restriction cannot be adequately maintained, then conversion to a loop diuretic–based regimen becomes the more practiced approach. Combination diuretic therapy can be considered thereafter, either because the severity of the edema requires “sequential nephron blockade” or because the underlying disease state is particularly sensitive to medications other than loop diuretics, as is the case for spironolactone (50 → 400-mg/day range) use in the patient with advanced cases of cirrhosis and ascites.</p>
 <p>Determining the minimally effective dose for a diuretic effect is a necessary clinical exercise, particularly in the patient with a reduced GFR. Gradually increasing a diuretic dose until a response is seen will establish the threshold/ effect dose, and thereafter the frequency of dosing can be established based on clinical circumstances. The beginning dose from which dose titration proceeds is influenced by both the level of kidney function and the severity of the edematous state. If kidney function is reduced, the diuretic dose-response curve shifts to the right and the maximal effectiveness, based on absolute Na+ excretion rate, can be significantly reduced, therein making dietary Na+ restriction of considerable importance. In CKD patients with edema furosemid 40 mg twice daily would be considered adequate starting doses that could then be gradually incremented until the desired effect is achieved. Often, the dose that elicits an increase in urine output can be continued indefinitely unless the underlying disease state worsens and/or dietary Na+ intake becomes inordinately high. Conversely, a diuretic dose that establishes “euvolemia” can occasionally be lowered and restriction of dietary Na+ intake given added opportunity to minimize edema redevelopment. Diuretic dose reduction should always be a sought after consideration, as it minimizes loss of K+, Mg++, and, in the case of loop diuretics, Ca++.</p>
-<section id="adaptation-to-diuretic-therapy" class="level5">
-<h5 class="anchored" data-anchor-id="adaptation-to-diuretic-therapy">Adaptation to Diuretic Therapy</h5>
+<section id="adaptation-to-diuretic-therapy" class="level5" data-number="9.1.16.1.1">
+<h5 data-number="9.1.16.1.1" class="anchored" data-anchor-id="adaptation-to-diuretic-therapy"><span class="header-section-number">9.1.16.1.1</span> Adaptation to Diuretic Therapy</h5>
 <p>Diuretic-induced inhibition of Na+ reabsorption in one nephron segment elicits important adaptations in other nephron segments, which not only limits their antihypertensive and fluid-depleting actions but also contributes to the development of side effects. The initial dose of a diuretic normally produces a brisk diuresis, which is quickly followed by a new equilibrium state in which daily fluid and electrolyte excretion either matches or is less than intake with body weight stabilizing. In nonedematous patients given either a thiazide or a loop diuretic, this adaptation, or <strong>braking phenomenon</strong>, occurs within 1 to 2 days and limits net weight loss to 1 to 2 kg.</p>
 <div id="fig-natriuresis" class="quarto-float quarto-figure quarto-figure-center anchored" data-fig-align="center">
 <figure class="quarto-float quarto-float-fig figure">
@@ -715,6 +883,19 @@ Figure&nbsp;9.3: (A) Comparison of effects of chronic kidney disease (CKD) and c
 </main> <!-- /main -->
 <script id="quarto-html-after-body" type="application/javascript">
   window.document.addEventListener("DOMContentLoaded", function (event) {
+    // Ensure there is a toggle, if there isn't float one in the top right
+    if (window.document.querySelector('.quarto-color-scheme-toggle') === null) {
+      const a = window.document.createElement('a');
+      a.classList.add('top-right');
+      a.classList.add('quarto-color-scheme-toggle');
+      a.href = "";
+      a.onclick = function() { try { window.quartoToggleColorScheme(); } catch {} return false; };
+      const i = window.document.createElement("i");
+      i.classList.add('bi');
+      a.appendChild(i);
+      window.document.body.appendChild(a);
+    }
+    setColorSchemeToggle(hasAlternateSentinel())
     const icon = "";
     const anchorJS = new window.AnchorJS();
     anchorJS.options = {

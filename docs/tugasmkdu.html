@@ -2,7 +2,7 @@
 <html xmlns="http://www.w3.org/1999/xhtml" lang="en" xml:lang="en"><head>
 
 <meta charset="utf-8">
-<meta name="generator" content="quarto-1.10.18">
+<meta name="generator" content="quarto-1.10.19">
 
 <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
 
@@ -44,10 +44,14 @@ ul.task-list li input[type="checkbox"] {
 <script src="site_libs/quarto-html/tippy.umd.min.js"></script>
 <script src="site_libs/quarto-html/anchor.min.js"></script>
 <link href="site_libs/quarto-html/tippy.css" rel="stylesheet">
-<link href="site_libs/quarto-html/quarto-syntax-highlighting-64a204ab8560d761af7679ceaba22944.css" rel="stylesheet" id="quarto-text-highlighting-styles">
+<link href="site_libs/quarto-html/quarto-syntax-highlighting-bf27225e3a48a9273f3daa8f8e829971.css" rel="stylesheet" class="quarto-color-scheme" id="quarto-text-highlighting-styles">
+<link href="site_libs/quarto-html/quarto-syntax-highlighting-dark-b626d73c4c936ccc3cb08be7d45d1df6.css" rel="stylesheet" class="quarto-color-scheme quarto-color-alternate" id="quarto-text-highlighting-styles">
+<link href="site_libs/quarto-html/quarto-syntax-highlighting-bf27225e3a48a9273f3daa8f8e829971.css" rel="stylesheet" class="quarto-color-scheme-extra" id="quarto-text-highlighting-styles">
 <script src="site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="site_libs/bootstrap/bootstrap-cf849716b2cca7718afefd1e91184228.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
+<link href="site_libs/bootstrap/bootstrap-4a0aeeedd585969ed31af654d0cd9fae.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme" id="quarto-bootstrap" data-mode="light">
+<link href="site_libs/bootstrap/bootstrap-dark-d5fdfaae7e6058da28066c57981604dd.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme quarto-color-alternate" id="quarto-bootstrap" data-mode="dark">
+<link href="site_libs/bootstrap/bootstrap-4a0aeeedd585969ed31af654d0cd9fae.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme-extra" id="quarto-bootstrap" data-mode="light">
 <script id="quarto-search-options" type="application/json">{
   "location": "sidebar",
   "copy-button": false,
@@ -108,7 +112,169 @@ window.Quarto = {
 
 </head>
 
-<body class="nav-sidebar docked quarto-light">
+<body class="nav-sidebar docked quarto-light"><script id="quarto-html-before-body" type="application/javascript">
+    const toggleBodyColorMode = (bsSheetEl) => {
+      const mode = bsSheetEl.getAttribute("data-mode");
+      const bodyEl = window.document.querySelector("body");
+      if (mode === "dark") {
+        bodyEl.classList.add("quarto-dark");
+        bodyEl.classList.remove("quarto-light");
+      } else {
+        bodyEl.classList.add("quarto-light");
+        bodyEl.classList.remove("quarto-dark");
+      }
+    }
+    const toggleBodyColorPrimary = () => {
+      const bsSheetEl = window.document.querySelector("link#quarto-bootstrap:not([rel=disabled-stylesheet])");
+      if (bsSheetEl) {
+        toggleBodyColorMode(bsSheetEl);
+      }
+    }
+    const setColorSchemeToggle = (alternate) => {
+      const toggles = window.document.querySelectorAll('.quarto-color-scheme-toggle');
+      for (let i=0; i < toggles.length; i++) {
+        const toggle = toggles[i];
+        if (toggle) {
+          if (alternate) {
+            toggle.classList.add("alternate");
+          } else {
+            toggle.classList.remove("alternate");
+          }
+        }
+      }
+    };
+    const toggleColorMode = (alternate) => {
+      // Switch the stylesheets
+      const primaryStylesheets = window.document.querySelectorAll('link.quarto-color-scheme:not(.quarto-color-alternate)');
+      const alternateStylesheets = window.document.querySelectorAll('link.quarto-color-scheme.quarto-color-alternate');
+      manageTransitions('#quarto-margin-sidebar .nav-link', false);
+      if (alternate) {
+        // note: dark is layered on light, we don't disable primary!
+        enableStylesheet(alternateStylesheets);
+        for (const sheetNode of alternateStylesheets) {
+          if (sheetNode.id === "quarto-bootstrap") {
+            toggleBodyColorMode(sheetNode);
+          }
+        }
+      } else {
+        disableStylesheet(alternateStylesheets);
+        enableStylesheet(primaryStylesheets)
+        toggleBodyColorPrimary();
+      }
+      manageTransitions('#quarto-margin-sidebar .nav-link', true);
+      // Switch the toggles
+      setColorSchemeToggle(alternate)
+      // Hack to workaround the fact that safari doesn't
+      // properly recolor the scrollbar when toggling (#1455)
+      if (navigator.userAgent.indexOf('Safari') > 0 && navigator.userAgent.indexOf('Chrome') == -1) {
+        manageTransitions("body", false);
+        window.scrollTo(0, 1);
+        setTimeout(() => {
+          window.scrollTo(0, 0);
+          manageTransitions("body", true);
+        }, 40);
+      }
+    }
+    const disableStylesheet = (stylesheets) => {
+      for (let i=0; i < stylesheets.length; i++) {
+        const stylesheet = stylesheets[i];
+        stylesheet.rel = 'disabled-stylesheet';
+      }
+    }
+    const enableStylesheet = (stylesheets) => {
+      for (let i=0; i < stylesheets.length; i++) {
+        const stylesheet = stylesheets[i];
+        if(stylesheet.rel !== 'stylesheet') { // for Chrome, which will still FOUC without this check
+          stylesheet.rel = 'stylesheet';
+        }
+      }
+    }
+    const manageTransitions = (selector, allowTransitions) => {
+      const els = window.document.querySelectorAll(selector);
+      for (let i=0; i < els.length; i++) {
+        const el = els[i];
+        if (allowTransitions) {
+          el.classList.remove('notransition');
+        } else {
+          el.classList.add('notransition');
+        }
+      }
+    }
+    const isFileUrl = () => {
+      return window.location.protocol === 'file:';
+    }
+    const hasAlternateSentinel = () => {
+      let styleSentinel = getColorSchemeSentinel();
+      if (styleSentinel !== null) {
+        return styleSentinel === "alternate";
+      } else {
+        return false;
+      }
+    }
+    const setStyleSentinel = (alternate) => {
+      const value = alternate ? "alternate" : "default";
+      if (!isFileUrl()) {
+        window.localStorage.setItem("quarto-color-scheme", value);
+      } else {
+        localAlternateSentinel = value;
+      }
+    }
+    const getColorSchemeSentinel = () => {
+      if (!isFileUrl()) {
+        const storageValue = window.localStorage.getItem("quarto-color-scheme");
+        return storageValue != null ? storageValue : localAlternateSentinel;
+      } else {
+        return localAlternateSentinel;
+      }
+    }
+    const toggleGiscusIfUsed = (isAlternate, darkModeDefault) => {
+      const baseTheme = document.querySelector('#giscus-base-theme')?.value ?? 'light';
+      const alternateTheme = document.querySelector('#giscus-alt-theme')?.value ?? 'dark';
+      let newTheme = '';
+      if(authorPrefersDark) {
+        newTheme = isAlternate ? baseTheme : alternateTheme;
+      } else {
+        newTheme = isAlternate ? alternateTheme : baseTheme;
+      }
+      const changeGiscusTheme = () => {
+        // From: https://github.com/giscus/giscus/issues/336
+        const sendMessage = (message) => {
+          const iframe = document.querySelector('iframe.giscus-frame');
+          if (!iframe) return;
+          iframe.contentWindow.postMessage({ giscus: message }, 'https://giscus.app');
+        }
+        sendMessage({
+          setConfig: {
+            theme: newTheme
+          }
+        });
+      }
+      const isGiscussLoaded = window.document.querySelector('iframe.giscus-frame') !== null;
+      if (isGiscussLoaded) {
+        changeGiscusTheme();
+      }
+    };
+    const authorPrefersDark = false;
+    const darkModeDefault = authorPrefersDark;
+      document.querySelector('link#quarto-text-highlighting-styles.quarto-color-scheme-extra').rel = 'disabled-stylesheet';
+      document.querySelector('link#quarto-bootstrap.quarto-color-scheme-extra').rel = 'disabled-stylesheet';
+    let localAlternateSentinel = darkModeDefault ? 'alternate' : 'default';
+    // Dark / light mode switch
+    window.quartoToggleColorScheme = () => {
+      // Read the current dark / light value
+      let toAlternate = !hasAlternateSentinel();
+      toggleColorMode(toAlternate);
+      setStyleSentinel(toAlternate);
+      toggleGiscusIfUsed(toAlternate, darkModeDefault);
+      window.dispatchEvent(new Event('resize'));
+    };
+    // Switch to dark mode if need be
+    if (hasAlternateSentinel()) {
+      toggleColorMode(true);
+    } else {
+      toggleColorMode(false);
+    }
+  </script>
 
 <div id="quarto-search-results"></div>
   <header id="quarto-header" class="headroom fixed-top">
@@ -159,6 +325,7 @@ window.Quarto = {
           </li>
       </ul>
     </div>
+  <a href="" class="quarto-color-scheme-toggle quarto-navigation-tool  px-1" onclick="window.quartoToggleColorScheme(); return false;" title="Toggle dark mode"><i class="bi"></i></a>
 </div>
     </div>
       </div>
@@ -495,7 +662,7 @@ window.Quarto = {
 <!-- margin-sidebar -->
     <div id="quarto-margin-sidebar" class="sidebar margin-sidebar">
         <nav id="TOC" role="doc-toc" class="toc-active">
-    <h2 id="toc-title">Table of contents</h2>
+    <h2 id="toc-title">Daftar Isi Bab</h2>
    
   <ul>
   <li><a href="#biologi-molekuler" id="toc-biologi-molekuler" class="nav-link active" data-scroll-target="#biologi-molekuler"><span class="header-section-number">42.1</span> Biologi Molekuler</a></li>
@@ -508,6 +675,7 @@ window.Quarto = {
     </div>
 <!-- main -->
 <main class="content" id="quarto-document-content">
+
 
 <header id="title-block-header" class="quarto-title-block default"><nav class="quarto-page-breadcrumbs quarto-title-breadcrumbs d-none d-lg-block" aria-label="breadcrumb"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="./mkdu.html">Mata Kuliah Dasar Umum</a></li><li class="breadcrumb-item"><a href="./tugasmkdu.html"><span class="chapter-number">42</span>&nbsp; <span class="chapter-title">Tugas MKDU</span></a></li></ol></nav>
 <div class="quarto-title">
@@ -536,25 +704,25 @@ window.Quarto = {
 </section>
 <section id="metode-penelitian" class="level2" data-number="42.3">
 <h2 data-number="42.3" class="anchored" data-anchor-id="metode-penelitian"><span class="header-section-number">42.3</span> Metode Penelitian</h2>
-<section id="tugas-metpen-1---association-causation" class="level4">
-<h4 class="anchored" data-anchor-id="tugas-metpen-1---association-causation">Tugas Metpen-1 - Association &amp; Causation</h4>
-<section id="tugaspertanyaaninstruksi" class="level5">
-<h5 class="anchored" data-anchor-id="tugaspertanyaaninstruksi">Tugas/Pertanyaan/Instruksi</h5>
+<section id="tugas-metpen-1---association-causation" class="level4" data-number="42.3.0.1">
+<h4 data-number="42.3.0.1" class="anchored" data-anchor-id="tugas-metpen-1---association-causation"><span class="header-section-number">42.3.0.1</span> Tugas Metpen-1 - Association &amp; Causation</h4>
+<section id="tugaspertanyaaninstruksi" class="level5" data-number="42.3.0.1.1">
+<h5 data-number="42.3.0.1.1" class="anchored" data-anchor-id="tugaspertanyaaninstruksi"><span class="header-section-number">42.3.0.1.1</span> Tugas/Pertanyaan/Instruksi</h5>
 <p>Mencari jurnal yang bisa menjadi acuan penelitian saat PPDS, jelaskan apakah jurnal tersebut association atau causation.</p>
 </section>
-<section id="jawabanhasil" class="level5">
-<h5 class="anchored" data-anchor-id="jawabanhasil">Jawaban/Hasil</h5>
+<section id="jawabanhasil" class="level5" data-number="42.3.0.1.2">
+<h5 data-number="42.3.0.1.2" class="anchored" data-anchor-id="jawabanhasil"><span class="header-section-number">42.3.0.1.2</span> Jawaban/Hasil</h5>
 <p>Nama : Kadek Adit Wiryadana Prodi : Ilmu Penyakit Dalam Nim : 2371041012</p>
-<section id="judul-jurnal" class="level6">
-<h6 class="anchored" data-anchor-id="judul-jurnal">Judul Jurnal:</h6>
+<section id="judul-jurnal" class="level6" data-number="42.3.0.1.2.1">
+<h6 data-number="42.3.0.1.2.1" class="anchored" data-anchor-id="judul-jurnal"><span class="header-section-number">42.3.0.1.2.1</span> Judul Jurnal:</h6>
 <p>Importance of Venous Congestion for Worsening of Renal Function in Advanced Decompensated Heart Failure</p>
 </section>
-<section id="tautanlink" class="level6">
-<h6 class="anchored" data-anchor-id="tautanlink">Tautan/Link:</h6>
+<section id="tautanlink" class="level6" data-number="42.3.0.1.2.2">
+<h6 data-number="42.3.0.1.2.2" class="anchored" data-anchor-id="tautanlink"><span class="header-section-number">42.3.0.1.2.2</span> Tautan/Link:</h6>
 <p>akses: https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2856960/</p>
 </section>
-<section id="screenshot" class="level6">
-<h6 class="anchored" data-anchor-id="screenshot">Screenshot:</h6>
+<section id="screenshot" class="level6" data-number="42.3.0.1.2.3">
+<h6 data-number="42.3.0.1.2.3" class="anchored" data-anchor-id="screenshot"><span class="header-section-number">42.3.0.1.2.3</span> Screenshot:</h6>
 <div class="quarto-figure quarto-figure-center">
 <figure class="figure">
 <p><img src="ss_jurnal_metpen1.png" class="img-fluid figure-img"></p>
@@ -562,13 +730,13 @@ window.Quarto = {
 </figure>
 </div>
 </section>
-<section id="alasan-associationcausation" class="level6">
-<h6 class="anchored" data-anchor-id="alasan-associationcausation">Alasan Association/causation:</h6>
+<section id="alasan-associationcausation" class="level6" data-number="42.3.0.1.2.4">
+<h6 data-number="42.3.0.1.2.4" class="anchored" data-anchor-id="alasan-associationcausation"><span class="header-section-number">42.3.0.1.2.4</span> Alasan Association/causation:</h6>
 <p>Penelitian Mullens et al diatas meneliti hubungan antara kongesti vena (CVP/central venous pressure) terhadap perburukan fungsi ginjal pada pasien dewasa dengan ADHF. Pertanyaan penelitian ini adalah apakah kongesti vena (diukur dengan kateter arteri pulmoner) merupakan faktor yang berasosiasi dengan perburukan fungsi ginjal pada pasien ADHF. Tujuan lainnya adalah menjawab apakah asosiasi tersebut lebih bermakna dibandingkan asosiasi penurunan cardiac output (diukur dengan cardiac index) terhadap penurunan fungsi ginjal, dimana secara umum teori yang diterima adalah faktor utama perburukan fungsi ginjal pada ADHF adalah penurunan cardiac output.</p>
 <p>Penelitian ini cenderung mendukung <strong>Causation</strong> antara kongesti vena dengan penurunan fungsi ginjal. Hal ini karena variabel independen berkontribusi terhadap penurunan fungsi ginjal (ditemukan asosiasi melalui perhitungan statistik). CVP ditemukan lebih tinggi baik saat admisi dan setelah mendapatkan terapi ADHF secara intensif pada pasien yang mengalami perburukan fungsi ginjal. Secara prospektif, ketika pasien mendapatkan terapi ADHF dan CVP berhasil diturunkan &lt;8 mmHg, pasien yang kemudian mengalami perburukan fungsi ginjal lebih jarang ditemukan (mendukung prior association). <strong>Causation yang ditemukan merupakan contributory cause</strong>. Terdapat beberapa variabel yang bisa menjadi confounding karena tidak dilakukan pemeriksaan diantaranya regional renal perfusion, kelainan struktural ginjal, serta analisis data secara multivariabel tidak dilakukan</p>
 </section>
-<section id="ide-penelitian-selanjutnya" class="level6">
-<h6 class="anchored" data-anchor-id="ide-penelitian-selanjutnya">Ide Penelitian Selanjutnya:</h6>
+<section id="ide-penelitian-selanjutnya" class="level6" data-number="42.3.0.1.2.5">
+<h6 data-number="42.3.0.1.2.5" class="anchored" data-anchor-id="ide-penelitian-selanjutnya"><span class="header-section-number">42.3.0.1.2.5</span> Ide Penelitian Selanjutnya:</h6>
 <p><strong>Hubungan diameter dan collapsibility index inferior vena cava terhadap perburukan fungsi ginjal pada pasien acute decompensated heart failure.</strong></p>
 </section>
 </section>
@@ -576,41 +744,41 @@ window.Quarto = {
 </section>
 <section id="filsafat-ilmu-kedokteran" class="level2" data-number="42.4">
 <h2 data-number="42.4" class="anchored" data-anchor-id="filsafat-ilmu-kedokteran"><span class="header-section-number">42.4</span> Filsafat Ilmu Kedokteran</h2>
-<section id="tugas-filsum-1---pengenalan-filsafat-ilmu" class="level4">
-<h4 class="anchored" data-anchor-id="tugas-filsum-1---pengenalan-filsafat-ilmu">Tugas Filsum-1 - Pengenalan filsafat ilmu</h4>
-<section id="tugaspertanyaaninstruksi-1" class="level5">
-<h5 class="anchored" data-anchor-id="tugaspertanyaaninstruksi-1">Tugas/Pertanyaan/Instruksi</h5>
+<section id="tugas-filsum-1---pengenalan-filsafat-ilmu" class="level4" data-number="42.4.0.1">
+<h4 data-number="42.4.0.1" class="anchored" data-anchor-id="tugas-filsum-1---pengenalan-filsafat-ilmu"><span class="header-section-number">42.4.0.1</span> Tugas Filsum-1 - Pengenalan filsafat ilmu</h4>
+<section id="tugaspertanyaaninstruksi-1" class="level5" data-number="42.4.0.1.1">
+<h5 data-number="42.4.0.1.1" class="anchored" data-anchor-id="tugaspertanyaaninstruksi-1"><span class="header-section-number">42.4.0.1.1</span> Tugas/Pertanyaan/Instruksi</h5>
 <p>Epistemology</p>
 </section>
-<section id="jawabanhasil-1" class="level5">
-<h5 class="anchored" data-anchor-id="jawabanhasil-1">Jawaban/Hasil</h5>
+<section id="jawabanhasil-1" class="level5" data-number="42.4.0.1.2">
+<h5 data-number="42.4.0.1.2" class="anchored" data-anchor-id="jawabanhasil-1"><span class="header-section-number">42.4.0.1.2</span> Jawaban/Hasil</h5>
 </section>
 </section>
 </section>
 <section id="evidence-based-medicine" class="level2" data-number="42.5">
 <h2 data-number="42.5" class="anchored" data-anchor-id="evidence-based-medicine"><span class="header-section-number">42.5</span> Evidence-based Medicine</h2>
-<section id="tugas-ebm-1---introduction-to-ebm-critical-appraisal" class="level4">
-<h4 class="anchored" data-anchor-id="tugas-ebm-1---introduction-to-ebm-critical-appraisal">Tugas EBM-1 - Introduction to EBM &amp; Critical Appraisal</h4>
-<section id="tugaspertanyaaninstruksi-2" class="level5">
-<h5 class="anchored" data-anchor-id="tugaspertanyaaninstruksi-2">Tugas/Pertanyaan/Instruksi</h5>
+<section id="tugas-ebm-1---introduction-to-ebm-critical-appraisal" class="level4" data-number="42.5.0.1">
+<h4 data-number="42.5.0.1" class="anchored" data-anchor-id="tugas-ebm-1---introduction-to-ebm-critical-appraisal"><span class="header-section-number">42.5.0.1</span> Tugas EBM-1 - Introduction to EBM &amp; Critical Appraisal</h4>
+<section id="tugaspertanyaaninstruksi-2" class="level5" data-number="42.5.0.1.1">
+<h5 data-number="42.5.0.1.1" class="anchored" data-anchor-id="tugaspertanyaaninstruksi-2"><span class="header-section-number">42.5.0.1.1</span> Tugas/Pertanyaan/Instruksi</h5>
 <p>Instruksi : Membuat pertanyaan klinis berdasarkan prinsip PICO !</p>
 <p>Skenario : Kita menghadapi anak dg defisiensi growth hormone (GH), apakah pemberian terapi GH eksogen dapat memacu pertumbuhan anak tersebut?</p>
 </section>
-<section id="jawabanhasil-2" class="level5">
-<h5 class="anchored" data-anchor-id="jawabanhasil-2">Jawaban/Hasil</h5>
-<section id="pico" class="level6">
-<h6 class="anchored" data-anchor-id="pico">PICO</h6>
+<section id="jawabanhasil-2" class="level5" data-number="42.5.0.1.2">
+<h5 data-number="42.5.0.1.2" class="anchored" data-anchor-id="jawabanhasil-2"><span class="header-section-number">42.5.0.1.2</span> Jawaban/Hasil</h5>
+<section id="pico" class="level6" data-number="42.5.0.1.2.1">
+<h6 data-number="42.5.0.1.2.1" class="anchored" data-anchor-id="pico"><span class="header-section-number">42.5.0.1.2.1</span> PICO</h6>
 <p>P (patient/population) : Anak usia 2 - 14 tahun dengan isolated growth hormone deficiency (GH)</p>
 <p>I (intervention) : Terapi GH eksogen dengan dosis awal 25 mcg/kgBB/hari</p>
 <p>C (comparison/control): plasebo</p>
 <p>O (outcome) : laju peningkatan tinggi badan per tahun (<span class="math inline">\(\Delta\)</span> height velocity) &gt;3 cm dalam 12 bulan terapi.</p>
 </section>
-<section id="pertanyaan-klinis" class="level6">
-<h6 class="anchored" data-anchor-id="pertanyaan-klinis">Pertanyaan Klinis</h6>
+<section id="pertanyaan-klinis" class="level6" data-number="42.5.0.1.2.2">
+<h6 data-number="42.5.0.1.2.2" class="anchored" data-anchor-id="pertanyaan-klinis"><span class="header-section-number">42.5.0.1.2.2</span> Pertanyaan Klinis</h6>
 <p>Pada pasien anak usia 2 -14 tahun dengan isolated growth hormone deficiency, apakah pemberian growth hormone eksogen sebagai terapi dapat meningkatkan <span class="math inline">\(\Delta\)</span> height velocity &gt;3 cm/tahun pada 12 bulan terapi dibandingkan anak yang diberikan terapi plasebo.</p>
 </section>
-<section id="contekan" class="level6">
-<h6 class="anchored" data-anchor-id="contekan">Contekan</h6>
+<section id="contekan" class="level6" data-number="42.5.0.1.2.3">
+<h6 data-number="42.5.0.1.2.3" class="anchored" data-anchor-id="contekan"><span class="header-section-number">42.5.0.1.2.3</span> Contekan</h6>
 <p>https://academic.oup.com/jcem/article/93/2/352/2597982 https://onlinelibrary.wiley.com/doi/10.1111/j.1365-2265.2012.04420.x https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6979443/</p>
 
 
@@ -622,6 +790,19 @@ window.Quarto = {
 </main> <!-- /main -->
 <script id="quarto-html-after-body" type="application/javascript">
   window.document.addEventListener("DOMContentLoaded", function (event) {
+    // Ensure there is a toggle, if there isn't float one in the top right
+    if (window.document.querySelector('.quarto-color-scheme-toggle') === null) {
+      const a = window.document.createElement('a');
+      a.classList.add('top-right');
+      a.classList.add('quarto-color-scheme-toggle');
+      a.href = "";
+      a.onclick = function() { try { window.quartoToggleColorScheme(); } catch {} return false; };
+      const i = window.document.createElement("i");
+      i.classList.add('bi');
+      a.appendChild(i);
+      window.document.body.appendChild(a);
+    }
+    setColorSchemeToggle(hasAlternateSentinel())
     const icon = "";
     const anchorJS = new window.AnchorJS();
     anchorJS.options = {

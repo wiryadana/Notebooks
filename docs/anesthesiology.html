@@ -2,7 +2,7 @@
 <html xmlns="http://www.w3.org/1999/xhtml" lang="en" xml:lang="en"><head>
 
 <meta charset="utf-8">
-<meta name="generator" content="quarto-1.10.18">
+<meta name="generator" content="quarto-1.10.19">
 
 <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
 
@@ -44,10 +44,14 @@ ul.task-list li input[type="checkbox"] {
 <script src="site_libs/quarto-html/tippy.umd.min.js"></script>
 <script src="site_libs/quarto-html/anchor.min.js"></script>
 <link href="site_libs/quarto-html/tippy.css" rel="stylesheet">
-<link href="site_libs/quarto-html/quarto-syntax-highlighting-64a204ab8560d761af7679ceaba22944.css" rel="stylesheet" id="quarto-text-highlighting-styles">
+<link href="site_libs/quarto-html/quarto-syntax-highlighting-bf27225e3a48a9273f3daa8f8e829971.css" rel="stylesheet" class="quarto-color-scheme" id="quarto-text-highlighting-styles">
+<link href="site_libs/quarto-html/quarto-syntax-highlighting-dark-b626d73c4c936ccc3cb08be7d45d1df6.css" rel="stylesheet" class="quarto-color-scheme quarto-color-alternate" id="quarto-text-highlighting-styles">
+<link href="site_libs/quarto-html/quarto-syntax-highlighting-bf27225e3a48a9273f3daa8f8e829971.css" rel="stylesheet" class="quarto-color-scheme-extra" id="quarto-text-highlighting-styles">
 <script src="site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="site_libs/bootstrap/bootstrap-cf849716b2cca7718afefd1e91184228.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
+<link href="site_libs/bootstrap/bootstrap-4a0aeeedd585969ed31af654d0cd9fae.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme" id="quarto-bootstrap" data-mode="light">
+<link href="site_libs/bootstrap/bootstrap-dark-d5fdfaae7e6058da28066c57981604dd.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme quarto-color-alternate" id="quarto-bootstrap" data-mode="dark">
+<link href="site_libs/bootstrap/bootstrap-4a0aeeedd585969ed31af654d0cd9fae.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme-extra" id="quarto-bootstrap" data-mode="light">
 <script id="quarto-search-options" type="application/json">{
   "location": "sidebar",
   "copy-button": false,
@@ -79,7 +83,169 @@ ul.task-list li input[type="checkbox"] {
 
 </head>
 
-<body class="nav-sidebar docked quarto-light">
+<body class="nav-sidebar docked quarto-light"><script id="quarto-html-before-body" type="application/javascript">
+    const toggleBodyColorMode = (bsSheetEl) => {
+      const mode = bsSheetEl.getAttribute("data-mode");
+      const bodyEl = window.document.querySelector("body");
+      if (mode === "dark") {
+        bodyEl.classList.add("quarto-dark");
+        bodyEl.classList.remove("quarto-light");
+      } else {
+        bodyEl.classList.add("quarto-light");
+        bodyEl.classList.remove("quarto-dark");
+      }
+    }
+    const toggleBodyColorPrimary = () => {
+      const bsSheetEl = window.document.querySelector("link#quarto-bootstrap:not([rel=disabled-stylesheet])");
+      if (bsSheetEl) {
+        toggleBodyColorMode(bsSheetEl);
+      }
+    }
+    const setColorSchemeToggle = (alternate) => {
+      const toggles = window.document.querySelectorAll('.quarto-color-scheme-toggle');
+      for (let i=0; i < toggles.length; i++) {
+        const toggle = toggles[i];
+        if (toggle) {
+          if (alternate) {
+            toggle.classList.add("alternate");
+          } else {
+            toggle.classList.remove("alternate");
+          }
+        }
+      }
+    };
+    const toggleColorMode = (alternate) => {
+      // Switch the stylesheets
+      const primaryStylesheets = window.document.querySelectorAll('link.quarto-color-scheme:not(.quarto-color-alternate)');
+      const alternateStylesheets = window.document.querySelectorAll('link.quarto-color-scheme.quarto-color-alternate');
+      manageTransitions('#quarto-margin-sidebar .nav-link', false);
+      if (alternate) {
+        // note: dark is layered on light, we don't disable primary!
+        enableStylesheet(alternateStylesheets);
+        for (const sheetNode of alternateStylesheets) {
+          if (sheetNode.id === "quarto-bootstrap") {
+            toggleBodyColorMode(sheetNode);
+          }
+        }
+      } else {
+        disableStylesheet(alternateStylesheets);
+        enableStylesheet(primaryStylesheets)
+        toggleBodyColorPrimary();
+      }
+      manageTransitions('#quarto-margin-sidebar .nav-link', true);
+      // Switch the toggles
+      setColorSchemeToggle(alternate)
+      // Hack to workaround the fact that safari doesn't
+      // properly recolor the scrollbar when toggling (#1455)
+      if (navigator.userAgent.indexOf('Safari') > 0 && navigator.userAgent.indexOf('Chrome') == -1) {
+        manageTransitions("body", false);
+        window.scrollTo(0, 1);
+        setTimeout(() => {
+          window.scrollTo(0, 0);
+          manageTransitions("body", true);
+        }, 40);
+      }
+    }
+    const disableStylesheet = (stylesheets) => {
+      for (let i=0; i < stylesheets.length; i++) {
+        const stylesheet = stylesheets[i];
+        stylesheet.rel = 'disabled-stylesheet';
+      }
+    }
+    const enableStylesheet = (stylesheets) => {
+      for (let i=0; i < stylesheets.length; i++) {
+        const stylesheet = stylesheets[i];
+        if(stylesheet.rel !== 'stylesheet') { // for Chrome, which will still FOUC without this check
+          stylesheet.rel = 'stylesheet';
+        }
+      }
+    }
+    const manageTransitions = (selector, allowTransitions) => {
+      const els = window.document.querySelectorAll(selector);
+      for (let i=0; i < els.length; i++) {
+        const el = els[i];
+        if (allowTransitions) {
+          el.classList.remove('notransition');
+        } else {
+          el.classList.add('notransition');
+        }
+      }
+    }
+    const isFileUrl = () => {
+      return window.location.protocol === 'file:';
+    }
+    const hasAlternateSentinel = () => {
+      let styleSentinel = getColorSchemeSentinel();
+      if (styleSentinel !== null) {
+        return styleSentinel === "alternate";
+      } else {
+        return false;
+      }
+    }
+    const setStyleSentinel = (alternate) => {
+      const value = alternate ? "alternate" : "default";
+      if (!isFileUrl()) {
+        window.localStorage.setItem("quarto-color-scheme", value);
+      } else {
+        localAlternateSentinel = value;
+      }
+    }
+    const getColorSchemeSentinel = () => {
+      if (!isFileUrl()) {
+        const storageValue = window.localStorage.getItem("quarto-color-scheme");
+        return storageValue != null ? storageValue : localAlternateSentinel;
+      } else {
+        return localAlternateSentinel;
+      }
+    }
+    const toggleGiscusIfUsed = (isAlternate, darkModeDefault) => {
+      const baseTheme = document.querySelector('#giscus-base-theme')?.value ?? 'light';
+      const alternateTheme = document.querySelector('#giscus-alt-theme')?.value ?? 'dark';
+      let newTheme = '';
+      if(authorPrefersDark) {
+        newTheme = isAlternate ? baseTheme : alternateTheme;
+      } else {
+        newTheme = isAlternate ? alternateTheme : baseTheme;
+      }
+      const changeGiscusTheme = () => {
+        // From: https://github.com/giscus/giscus/issues/336
+        const sendMessage = (message) => {
+          const iframe = document.querySelector('iframe.giscus-frame');
+          if (!iframe) return;
+          iframe.contentWindow.postMessage({ giscus: message }, 'https://giscus.app');
+        }
+        sendMessage({
+          setConfig: {
+            theme: newTheme
+          }
+        });
+      }
+      const isGiscussLoaded = window.document.querySelector('iframe.giscus-frame') !== null;
+      if (isGiscussLoaded) {
+        changeGiscusTheme();
+      }
+    };
+    const authorPrefersDark = false;
+    const darkModeDefault = authorPrefersDark;
+      document.querySelector('link#quarto-text-highlighting-styles.quarto-color-scheme-extra').rel = 'disabled-stylesheet';
+      document.querySelector('link#quarto-bootstrap.quarto-color-scheme-extra').rel = 'disabled-stylesheet';
+    let localAlternateSentinel = darkModeDefault ? 'alternate' : 'default';
+    // Dark / light mode switch
+    window.quartoToggleColorScheme = () => {
+      // Read the current dark / light value
+      let toAlternate = !hasAlternateSentinel();
+      toggleColorMode(toAlternate);
+      setStyleSentinel(toAlternate);
+      toggleGiscusIfUsed(toAlternate, darkModeDefault);
+      window.dispatchEvent(new Event('resize'));
+    };
+    // Switch to dark mode if need be
+    if (hasAlternateSentinel()) {
+      toggleColorMode(true);
+    } else {
+      toggleColorMode(false);
+    }
+  </script>
 
 <div id="quarto-search-results"></div>
   <header id="quarto-header" class="headroom fixed-top">
@@ -130,6 +296,7 @@ ul.task-list li input[type="checkbox"] {
           </li>
       </ul>
     </div>
+  <a href="" class="quarto-color-scheme-toggle quarto-navigation-tool  px-1" onclick="window.quartoToggleColorScheme(); return false;" title="Toggle dark mode"><i class="bi"></i></a>
 </div>
     </div>
       </div>
@@ -466,7 +633,7 @@ ul.task-list li input[type="checkbox"] {
 <!-- margin-sidebar -->
     <div id="quarto-margin-sidebar" class="sidebar margin-sidebar">
         <nav id="TOC" role="doc-toc" class="toc-active">
-    <h2 id="toc-title">Table of contents</h2>
+    <h2 id="toc-title">Daftar Isi Bab</h2>
    
   <ul>
   <li><a href="#perioperative-consultation" id="toc-perioperative-consultation" class="nav-link active" data-scroll-target="#perioperative-consultation"><span class="header-section-number">17.1</span> Perioperative Consultation</a>
@@ -483,6 +650,7 @@ ul.task-list li input[type="checkbox"] {
     </div>
 <!-- main -->
 <main class="content" id="quarto-document-content">
+
 
 <header id="title-block-header" class="quarto-title-block default"><nav class="quarto-page-breadcrumbs quarto-title-breadcrumbs d-none d-lg-block" aria-label="breadcrumb"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="./others.html">The Rest of Medicine</a></li><li class="breadcrumb-item"><a href="./anesthesiology.html"><span class="chapter-number">17</span>&nbsp; <span class="chapter-title">Perioperative Consultation &amp; Anesthesia</span></a></li></ol></nav>
 <div class="quarto-title">
@@ -507,35 +675,35 @@ ul.task-list li input[type="checkbox"] {
 <h2 data-number="17.1" class="anchored" data-anchor-id="perioperative-consultation"><span class="header-section-number">17.1</span> Perioperative Consultation</h2>
 <section id="common-risk-score" class="level3" data-number="17.1.1">
 <h3 data-number="17.1.1" class="anchored" data-anchor-id="common-risk-score"><span class="header-section-number">17.1.1</span> Common Risk Score</h3>
-<section id="assess-respiratory-risk-in-surgical-patients-in-catalonia-ariscat-score" class="level4">
-<h4 class="anchored" data-anchor-id="assess-respiratory-risk-in-surgical-patients-in-catalonia-ariscat-score">Assess Respiratory Risk in Surgical Patients in Catalonia (ARISCAT) Score</h4>
+<section id="assess-respiratory-risk-in-surgical-patients-in-catalonia-ariscat-score" class="level4" data-number="17.1.1.1">
+<h4 data-number="17.1.1.1" class="anchored" data-anchor-id="assess-respiratory-risk-in-surgical-patients-in-catalonia-ariscat-score"><span class="header-section-number">17.1.1.1</span> Assess Respiratory Risk in Surgical Patients in Catalonia (ARISCAT) Score</h4>
 <p>It used to predicts risk of pulmonary complications after surgery, including respiratory failure. Postoperative pulmonary complications (PPCs) include complications affecting the respiratory system after anesthesia and surgery. These complications are common, difficult to predict, and have significant effects on patient. The ARISCAT risk index is mostly used in operations other than thoracic surgery.</p>
-<section id="applicable-to" class="level5">
-<h5 class="anchored" data-anchor-id="applicable-to">Applicable to:</h5>
+<section id="applicable-to" class="level5" data-number="17.1.1.1.1">
+<h5 data-number="17.1.1.1.1" class="anchored" data-anchor-id="applicable-to"><span class="header-section-number">17.1.1.1.1</span> Applicable to:</h5>
 <p>Patients undergoing surgery under general, neuraxial, or regional anesthesia.</p>
 </section>
-<section id="scoring" class="level5">
-<h5 class="anchored" data-anchor-id="scoring">Scoring</h5>
+<section id="scoring" class="level5" data-number="17.1.1.1.2">
+<h5 data-number="17.1.1.1.2" class="anchored" data-anchor-id="scoring"><span class="header-section-number">17.1.1.1.2</span> Scoring</h5>
 </section>
-<section id="advice" class="level5">
-<h5 class="anchored" data-anchor-id="advice">Advice</h5>
+<section id="advice" class="level5" data-number="17.1.1.1.3">
+<h5 data-number="17.1.1.1.3" class="anchored" data-anchor-id="advice"><span class="header-section-number">17.1.1.1.3</span> Advice</h5>
 <p>Interpretation:</p>
 <p>ARISCAT Score</p>
 </section>
 </section>
-<section id="revised-lee-cardiac-risk-index-for-pre-operative-risk-rcri" class="level4">
-<h4 class="anchored" data-anchor-id="revised-lee-cardiac-risk-index-for-pre-operative-risk-rcri">Revised Lee Cardiac Risk Index for Pre-Operative Risk (RCRI)</h4>
+<section id="revised-lee-cardiac-risk-index-for-pre-operative-risk-rcri" class="level4" data-number="17.1.1.2">
+<h4 data-number="17.1.1.2" class="anchored" data-anchor-id="revised-lee-cardiac-risk-index-for-pre-operative-risk-rcri"><span class="header-section-number">17.1.1.2</span> Revised Lee Cardiac Risk Index for Pre-Operative Risk (RCRI)</h4>
 <p>It used to estimates risk of cardiac complications after non cardiac surgery. The RCRI score identifies a risk class based on the presence or absence of six factors (predictors) associated with preoperative cardiac complications.</p>
-<section id="applicable-to-1" class="level5">
-<h5 class="anchored" data-anchor-id="applicable-to-1">Applicable to:</h5>
+<section id="applicable-to-1" class="level5" data-number="17.1.1.2.1">
+<h5 data-number="17.1.1.2.1" class="anchored" data-anchor-id="applicable-to-1"><span class="header-section-number">17.1.1.2.1</span> Applicable to:</h5>
 <ul>
 <li>Patients ≥45 years old (or 18-44 years old with significant cardiovascular disease)</li>
 <li>Undergoing elective non-cardiac surgery or urgent/semi-urgent (non-emergent) non-cardiac surgery.</li>
 <li>Use with caution in emergency surgery patients, as the score is not as well validated in this population.</li>
 </ul>
 </section>
-<section id="scoring-1" class="level5">
-<h5 class="anchored" data-anchor-id="scoring-1">Scoring</h5>
+<section id="scoring-1" class="level5" data-number="17.1.1.2.2">
+<h5 data-number="17.1.1.2.2" class="anchored" data-anchor-id="scoring-1"><span class="header-section-number">17.1.1.2.2</span> Scoring</h5>
 <p>Baseline risk: 3,9% of 30-day risk of death, MI, or cardiac arrest Scoring Points Includes:</p>
 <ul>
 <li><strong>Elevated-risk surgery</strong> [YES / NO] Intraperitoneal; intrathoracic; suprainguinal vascular</li>
@@ -553,8 +721,8 @@ ul.task-list li input[type="checkbox"] {
 <li>Class IV [greater than or equal to 3 predictors] correlates with a more than 15% 30-day risk of death, MI, or CA.</li>
 </ul>
 </section>
-<section id="advice-1" class="level5">
-<h5 class="anchored" data-anchor-id="advice-1">Advice</h5>
+<section id="advice-1" class="level5" data-number="17.1.1.2.3">
+<h5 data-number="17.1.1.2.3" class="anchored" data-anchor-id="advice-1"><span class="header-section-number">17.1.1.2.3</span> Advice</h5>
 <ul>
 <li><p>If the RCRI is ≥1, the patient’s age is ≥65, or they are between 45-64 with significant cardiac disease*, the next step is to measure the patient’s NT-ProBNP or BNP if this is available at your institution.</p></li>
 <li><p>If the NT-ProBNP is ≥300 ng/L or BNP is ≥92 ng/L, then there should be an EKG ordered in the PACU and troponins should be measured daily for 48-72 hours.</p></li>
@@ -571,11 +739,11 @@ ul.task-list li input[type="checkbox"] {
 </ul>
 </section>
 </section>
-<section id="caprini-vte-score" class="level4">
-<h4 class="anchored" data-anchor-id="caprini-vte-score">CAPRINI VTE Score</h4>
+<section id="caprini-vte-score" class="level4" data-number="17.1.1.3">
+<h4 data-number="17.1.1.3" class="anchored" data-anchor-id="caprini-vte-score"><span class="header-section-number">17.1.1.3</span> CAPRINI VTE Score</h4>
 </section>
-<section id="improve-bleeding-score" class="level4">
-<h4 class="anchored" data-anchor-id="improve-bleeding-score">IMPROVE Bleeding Score</h4>
+<section id="improve-bleeding-score" class="level4" data-number="17.1.1.4">
+<h4 data-number="17.1.1.4" class="anchored" data-anchor-id="improve-bleeding-score"><span class="header-section-number">17.1.1.4</span> IMPROVE Bleeding Score</h4>
 </section>
 </section>
 </section>
@@ -597,6 +765,19 @@ ul.task-list li input[type="checkbox"] {
 </main> <!-- /main -->
 <script id="quarto-html-after-body" type="application/javascript">
   window.document.addEventListener("DOMContentLoaded", function (event) {
+    // Ensure there is a toggle, if there isn't float one in the top right
+    if (window.document.querySelector('.quarto-color-scheme-toggle') === null) {
+      const a = window.document.createElement('a');
+      a.classList.add('top-right');
+      a.classList.add('quarto-color-scheme-toggle');
+      a.href = "";
+      a.onclick = function() { try { window.quartoToggleColorScheme(); } catch {} return false; };
+      const i = window.document.createElement("i");
+      i.classList.add('bi');
+      a.appendChild(i);
+      window.document.body.appendChild(a);
+    }
+    setColorSchemeToggle(hasAlternateSentinel())
     const icon = "";
     const anchorJS = new window.AnchorJS();
     anchorJS.options = {

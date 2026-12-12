@@ -2,7 +2,7 @@
 <html xmlns="http://www.w3.org/1999/xhtml" lang="en" xml:lang="en"><head>
 
 <meta charset="utf-8">
-<meta name="generator" content="quarto-1.10.18">
+<meta name="generator" content="quarto-1.10.19">
 
 <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
 
@@ -44,10 +44,14 @@ ul.task-list li input[type="checkbox"] {
 <script src="site_libs/quarto-html/tippy.umd.min.js"></script>
 <script src="site_libs/quarto-html/anchor.min.js"></script>
 <link href="site_libs/quarto-html/tippy.css" rel="stylesheet">
-<link href="site_libs/quarto-html/quarto-syntax-highlighting-64a204ab8560d761af7679ceaba22944.css" rel="stylesheet" id="quarto-text-highlighting-styles">
+<link href="site_libs/quarto-html/quarto-syntax-highlighting-bf27225e3a48a9273f3daa8f8e829971.css" rel="stylesheet" class="quarto-color-scheme" id="quarto-text-highlighting-styles">
+<link href="site_libs/quarto-html/quarto-syntax-highlighting-dark-b626d73c4c936ccc3cb08be7d45d1df6.css" rel="stylesheet" class="quarto-color-scheme quarto-color-alternate" id="quarto-text-highlighting-styles">
+<link href="site_libs/quarto-html/quarto-syntax-highlighting-bf27225e3a48a9273f3daa8f8e829971.css" rel="stylesheet" class="quarto-color-scheme-extra" id="quarto-text-highlighting-styles">
 <script src="site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="site_libs/bootstrap/bootstrap-cf849716b2cca7718afefd1e91184228.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
+<link href="site_libs/bootstrap/bootstrap-4a0aeeedd585969ed31af654d0cd9fae.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme" id="quarto-bootstrap" data-mode="light">
+<link href="site_libs/bootstrap/bootstrap-dark-d5fdfaae7e6058da28066c57981604dd.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme quarto-color-alternate" id="quarto-bootstrap" data-mode="dark">
+<link href="site_libs/bootstrap/bootstrap-4a0aeeedd585969ed31af654d0cd9fae.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme-extra" id="quarto-bootstrap" data-mode="light">
 <script id="quarto-search-options" type="application/json">{
   "location": "sidebar",
   "copy-button": false,
@@ -118,7 +122,169 @@ window.Quarto = {
 
 </head>
 
-<body class="nav-sidebar docked quarto-light">
+<body class="nav-sidebar docked quarto-light"><script id="quarto-html-before-body" type="application/javascript">
+    const toggleBodyColorMode = (bsSheetEl) => {
+      const mode = bsSheetEl.getAttribute("data-mode");
+      const bodyEl = window.document.querySelector("body");
+      if (mode === "dark") {
+        bodyEl.classList.add("quarto-dark");
+        bodyEl.classList.remove("quarto-light");
+      } else {
+        bodyEl.classList.add("quarto-light");
+        bodyEl.classList.remove("quarto-dark");
+      }
+    }
+    const toggleBodyColorPrimary = () => {
+      const bsSheetEl = window.document.querySelector("link#quarto-bootstrap:not([rel=disabled-stylesheet])");
+      if (bsSheetEl) {
+        toggleBodyColorMode(bsSheetEl);
+      }
+    }
+    const setColorSchemeToggle = (alternate) => {
+      const toggles = window.document.querySelectorAll('.quarto-color-scheme-toggle');
+      for (let i=0; i < toggles.length; i++) {
+        const toggle = toggles[i];
+        if (toggle) {
+          if (alternate) {
+            toggle.classList.add("alternate");
+          } else {
+            toggle.classList.remove("alternate");
+          }
+        }
+      }
+    };
+    const toggleColorMode = (alternate) => {
+      // Switch the stylesheets
+      const primaryStylesheets = window.document.querySelectorAll('link.quarto-color-scheme:not(.quarto-color-alternate)');
+      const alternateStylesheets = window.document.querySelectorAll('link.quarto-color-scheme.quarto-color-alternate');
+      manageTransitions('#quarto-margin-sidebar .nav-link', false);
+      if (alternate) {
+        // note: dark is layered on light, we don't disable primary!
+        enableStylesheet(alternateStylesheets);
+        for (const sheetNode of alternateStylesheets) {
+          if (sheetNode.id === "quarto-bootstrap") {
+            toggleBodyColorMode(sheetNode);
+          }
+        }
+      } else {
+        disableStylesheet(alternateStylesheets);
+        enableStylesheet(primaryStylesheets)
+        toggleBodyColorPrimary();
+      }
+      manageTransitions('#quarto-margin-sidebar .nav-link', true);
+      // Switch the toggles
+      setColorSchemeToggle(alternate)
+      // Hack to workaround the fact that safari doesn't
+      // properly recolor the scrollbar when toggling (#1455)
+      if (navigator.userAgent.indexOf('Safari') > 0 && navigator.userAgent.indexOf('Chrome') == -1) {
+        manageTransitions("body", false);
+        window.scrollTo(0, 1);
+        setTimeout(() => {
+          window.scrollTo(0, 0);
+          manageTransitions("body", true);
+        }, 40);
+      }
+    }
+    const disableStylesheet = (stylesheets) => {
+      for (let i=0; i < stylesheets.length; i++) {
+        const stylesheet = stylesheets[i];
+        stylesheet.rel = 'disabled-stylesheet';
+      }
+    }
+    const enableStylesheet = (stylesheets) => {
+      for (let i=0; i < stylesheets.length; i++) {
+        const stylesheet = stylesheets[i];
+        if(stylesheet.rel !== 'stylesheet') { // for Chrome, which will still FOUC without this check
+          stylesheet.rel = 'stylesheet';
+        }
+      }
+    }
+    const manageTransitions = (selector, allowTransitions) => {
+      const els = window.document.querySelectorAll(selector);
+      for (let i=0; i < els.length; i++) {
+        const el = els[i];
+        if (allowTransitions) {
+          el.classList.remove('notransition');
+        } else {
+          el.classList.add('notransition');
+        }
+      }
+    }
+    const isFileUrl = () => {
+      return window.location.protocol === 'file:';
+    }
+    const hasAlternateSentinel = () => {
+      let styleSentinel = getColorSchemeSentinel();
+      if (styleSentinel !== null) {
+        return styleSentinel === "alternate";
+      } else {
+        return false;
+      }
+    }
+    const setStyleSentinel = (alternate) => {
+      const value = alternate ? "alternate" : "default";
+      if (!isFileUrl()) {
+        window.localStorage.setItem("quarto-color-scheme", value);
+      } else {
+        localAlternateSentinel = value;
+      }
+    }
+    const getColorSchemeSentinel = () => {
+      if (!isFileUrl()) {
+        const storageValue = window.localStorage.getItem("quarto-color-scheme");
+        return storageValue != null ? storageValue : localAlternateSentinel;
+      } else {
+        return localAlternateSentinel;
+      }
+    }
+    const toggleGiscusIfUsed = (isAlternate, darkModeDefault) => {
+      const baseTheme = document.querySelector('#giscus-base-theme')?.value ?? 'light';
+      const alternateTheme = document.querySelector('#giscus-alt-theme')?.value ?? 'dark';
+      let newTheme = '';
+      if(authorPrefersDark) {
+        newTheme = isAlternate ? baseTheme : alternateTheme;
+      } else {
+        newTheme = isAlternate ? alternateTheme : baseTheme;
+      }
+      const changeGiscusTheme = () => {
+        // From: https://github.com/giscus/giscus/issues/336
+        const sendMessage = (message) => {
+          const iframe = document.querySelector('iframe.giscus-frame');
+          if (!iframe) return;
+          iframe.contentWindow.postMessage({ giscus: message }, 'https://giscus.app');
+        }
+        sendMessage({
+          setConfig: {
+            theme: newTheme
+          }
+        });
+      }
+      const isGiscussLoaded = window.document.querySelector('iframe.giscus-frame') !== null;
+      if (isGiscussLoaded) {
+        changeGiscusTheme();
+      }
+    };
+    const authorPrefersDark = false;
+    const darkModeDefault = authorPrefersDark;
+      document.querySelector('link#quarto-text-highlighting-styles.quarto-color-scheme-extra').rel = 'disabled-stylesheet';
+      document.querySelector('link#quarto-bootstrap.quarto-color-scheme-extra').rel = 'disabled-stylesheet';
+    let localAlternateSentinel = darkModeDefault ? 'alternate' : 'default';
+    // Dark / light mode switch
+    window.quartoToggleColorScheme = () => {
+      // Read the current dark / light value
+      let toAlternate = !hasAlternateSentinel();
+      toggleColorMode(toAlternate);
+      setStyleSentinel(toAlternate);
+      toggleGiscusIfUsed(toAlternate, darkModeDefault);
+      window.dispatchEvent(new Event('resize'));
+    };
+    // Switch to dark mode if need be
+    if (hasAlternateSentinel()) {
+      toggleColorMode(true);
+    } else {
+      toggleColorMode(false);
+    }
+  </script>
 
 <div id="quarto-search-results"></div>
   <header id="quarto-header" class="headroom fixed-top">
@@ -169,6 +335,7 @@ window.Quarto = {
           </li>
       </ul>
     </div>
+  <a href="" class="quarto-color-scheme-toggle quarto-navigation-tool  px-1" onclick="window.quartoToggleColorScheme(); return false;" title="Toggle dark mode"><i class="bi"></i></a>
 </div>
     </div>
       </div>
@@ -505,7 +672,7 @@ window.Quarto = {
 <!-- margin-sidebar -->
     <div id="quarto-margin-sidebar" class="sidebar margin-sidebar">
         <nav id="TOC" role="doc-toc" class="toc-active">
-    <h2 id="toc-title">Table of contents</h2>
+    <h2 id="toc-title">Daftar Isi Bab</h2>
    
   <ul>
   <li><a href="#dasar-dasar-penulisan-ilmiah-kedokteran-dan-plagiarisme" id="toc-dasar-dasar-penulisan-ilmiah-kedokteran-dan-plagiarisme" class="nav-link active" data-scroll-target="#dasar-dasar-penulisan-ilmiah-kedokteran-dan-plagiarisme"><span class="header-section-number">40.1</span> Dasar-dasar Penulisan Ilmiah Kedokteran dan Plagiarisme</a>
@@ -547,6 +714,7 @@ window.Quarto = {
     </div>
 <!-- main -->
 <main class="content" id="quarto-document-content">
+
 
 <header id="title-block-header" class="quarto-title-block default"><nav class="quarto-page-breadcrumbs quarto-title-breadcrumbs d-none d-lg-block" aria-label="breadcrumb"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="./mkdu.html">Mata Kuliah Dasar Umum</a></li><li class="breadcrumb-item"><a href="./statistik.html"><span class="chapter-number">40</span>&nbsp; <span class="chapter-title">Statistik Kedokteran Dasar</span></a></li></ol></nav>
 <div class="quarto-title">
@@ -719,8 +887,8 @@ window.Quarto = {
 <section id="jurnal" class="level3" data-number="40.2.3">
 <h3 data-number="40.2.3" class="anchored" data-anchor-id="jurnal"><span class="header-section-number">40.2.3</span> Jurnal</h3>
 <p>Jurnal biasanya di rangking berdasarkan dimana jurnal tersebut di indeksasi (misal scopus, medline, ISI, Sinta, dll)</p>
-<section id="kriteria-jurnal-international" class="level4">
-<h4 class="anchored" data-anchor-id="kriteria-jurnal-international">Kriteria Jurnal International</h4>
+<section id="kriteria-jurnal-international" class="level4" data-number="40.2.3.1">
+<h4 data-number="40.2.3.1" class="anchored" data-anchor-id="kriteria-jurnal-international"><span class="header-section-number">40.2.3.1</span> Kriteria Jurnal International</h4>
 <ol type="a">
 <li>Tulisan memenuhi kaidah ilmiah dan etika keilmuan</li>
 <li>Memiliki ISSN</li>
@@ -830,35 +998,35 @@ window.Quarto = {
 <p>Sentral limit theorem: jika lebih dari 30 bisa berdistribusi normal.</p>
 <div class="cell">
 <div class="cell-output-display">
-<div class="grViz html-widget html-fill-item" id="htmlwidget-338fbbb5c3a204910d5c" style="width:100%;height:464px;"></div>
-<script type="application/json" data-for="htmlwidget-338fbbb5c3a204910d5c">{"x":{"diagram":"\n                  digraph {\n                  graph[layout=dot, rankdir=TB, fontsize=10]\n                  \n                  # Node\n                  \n                  \n                  \n                  # Edges\n                  \n                  }\n                  ","config":{"engine":"dot","options":null}},"evals":[],"jsHooks":[]}</script>
+<div class="grViz html-widget html-fill-item" id="htmlwidget-78a105dfca1a23d3f3e7" style="width:100%;height:464px;"></div>
+<script type="application/json" data-for="htmlwidget-78a105dfca1a23d3f3e7">{"x":{"diagram":"\n                  digraph {\n                  graph[layout=dot, rankdir=TB, fontsize=10]\n                  \n                  # Node\n                  \n                  \n                  \n                  # Edges\n                  \n                  }\n                  ","config":{"engine":"dot","options":null}},"evals":[],"jsHooks":[]}</script>
 </div>
 </div>
 </section>
 <section id="regresi-linier-sederhana" class="level2" data-number="40.6">
 <h2 data-number="40.6" class="anchored" data-anchor-id="regresi-linier-sederhana"><span class="header-section-number">40.6</span> Regresi Linier Sederhana</h2>
 <p>.. lanjutan korelasi linier dan regresi linier sederhana dan multipel</p>
-<section id="memilih-analisis-bivariat" class="level4">
-<h4 class="anchored" data-anchor-id="memilih-analisis-bivariat">Memilih analisis bivariat</h4>
+<section id="memilih-analisis-bivariat" class="level4" data-number="40.6.0.1">
+<h4 data-number="40.6.0.1" class="anchored" data-anchor-id="memilih-analisis-bivariat"><span class="header-section-number">40.6.0.1</span> Memilih analisis bivariat</h4>
 <div class="cell">
 <div class="cell-output-display">
-<div id="wuvlwmfcac" style="padding-left:0px;padding-right:0px;padding-top:10px;padding-bottom:10px;overflow-x:auto;overflow-y:auto;width:auto;height:auto;">
-<style>#wuvlwmfcac table {
+<div id="zoxxizleuo" style="padding-left:0px;padding-right:0px;padding-top:10px;padding-bottom:10px;overflow-x:auto;overflow-y:auto;width:auto;height:auto;">
+<style>#zoxxizleuo table {
   font-family: system-ui, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif, 'Apple Color Emoji', 'Segoe UI Emoji', 'Segoe UI Symbol', 'Noto Color Emoji';
   -webkit-font-smoothing: antialiased;
   -moz-osx-font-smoothing: grayscale;
 }
 
-#wuvlwmfcac thead, #wuvlwmfcac tbody, #wuvlwmfcac tfoot, #wuvlwmfcac tr, #wuvlwmfcac td, #wuvlwmfcac th {
+#zoxxizleuo thead, #zoxxizleuo tbody, #zoxxizleuo tfoot, #zoxxizleuo tr, #zoxxizleuo td, #zoxxizleuo th {
   border-style: none;
 }
 
-#wuvlwmfcac p {
+#zoxxizleuo p {
   margin: 0;
   padding: 0;
 }
 
-#wuvlwmfcac .gt_table {
+#zoxxizleuo .gt_table {
   display: table;
   border-collapse: collapse;
   line-height: normal;
@@ -884,12 +1052,12 @@ window.Quarto = {
   border-left-color: #D3D3D3;
 }
 
-#wuvlwmfcac .gt_caption {
+#zoxxizleuo .gt_caption {
   padding-top: 4px;
   padding-bottom: 4px;
 }
 
-#wuvlwmfcac .gt_title {
+#zoxxizleuo .gt_title {
   color: #333333;
   font-size: 125%;
   font-weight: initial;
@@ -901,7 +1069,7 @@ window.Quarto = {
   border-bottom-width: 0;
 }
 
-#wuvlwmfcac .gt_subtitle {
+#zoxxizleuo .gt_subtitle {
   color: #333333;
   font-size: 85%;
   font-weight: initial;
@@ -913,7 +1081,7 @@ window.Quarto = {
   border-top-width: 0;
 }
 
-#wuvlwmfcac .gt_heading {
+#zoxxizleuo .gt_heading {
   background-color: #FFFFFF;
   text-align: center;
   border-bottom-color: #FFFFFF;
@@ -925,13 +1093,13 @@ window.Quarto = {
   border-right-color: #D3D3D3;
 }
 
-#wuvlwmfcac .gt_bottom_border {
+#zoxxizleuo .gt_bottom_border {
   border-bottom-style: solid;
   border-bottom-width: 2px;
   border-bottom-color: #D3D3D3;
 }
 
-#wuvlwmfcac .gt_col_headings {
+#zoxxizleuo .gt_col_headings {
   border-top-style: solid;
   border-top-width: 2px;
   border-top-color: #D3D3D3;
@@ -946,7 +1114,7 @@ window.Quarto = {
   border-right-color: #D3D3D3;
 }
 
-#wuvlwmfcac .gt_col_heading {
+#zoxxizleuo .gt_col_heading {
   color: #333333;
   background-color: #FFFFFF;
   font-size: 100%;
@@ -966,7 +1134,7 @@ window.Quarto = {
   overflow-x: hidden;
 }
 
-#wuvlwmfcac .gt_column_spanner_outer {
+#zoxxizleuo .gt_column_spanner_outer {
   color: #333333;
   background-color: #FFFFFF;
   font-size: 100%;
@@ -978,15 +1146,15 @@ window.Quarto = {
   padding-right: 4px;
 }
 
-#wuvlwmfcac .gt_column_spanner_outer:first-child {
+#zoxxizleuo .gt_column_spanner_outer:first-child {
   padding-left: 0;
 }
 
-#wuvlwmfcac .gt_column_spanner_outer:last-child {
+#zoxxizleuo .gt_column_spanner_outer:last-child {
   padding-right: 0;
 }
 
-#wuvlwmfcac .gt_column_spanner {
+#zoxxizleuo .gt_column_spanner {
   border-bottom-style: solid;
   border-bottom-width: 2px;
   border-bottom-color: #D3D3D3;
@@ -998,11 +1166,11 @@ window.Quarto = {
   width: 100%;
 }
 
-#wuvlwmfcac .gt_spanner_row {
+#zoxxizleuo .gt_spanner_row {
   border-bottom-style: hidden;
 }
 
-#wuvlwmfcac .gt_group_heading {
+#zoxxizleuo .gt_group_heading {
   padding-top: 8px;
   padding-bottom: 8px;
   padding-left: 5px;
@@ -1028,7 +1196,7 @@ window.Quarto = {
   text-align: left;
 }
 
-#wuvlwmfcac .gt_empty_group_heading {
+#zoxxizleuo .gt_empty_group_heading {
   padding: 0.5px;
   color: #333333;
   background-color: #FFFFFF;
@@ -1043,15 +1211,15 @@ window.Quarto = {
   vertical-align: middle;
 }
 
-#wuvlwmfcac .gt_from_md > :first-child {
+#zoxxizleuo .gt_from_md > :first-child {
   margin-top: 0;
 }
 
-#wuvlwmfcac .gt_from_md > :last-child {
+#zoxxizleuo .gt_from_md > :last-child {
   margin-bottom: 0;
 }
 
-#wuvlwmfcac .gt_row {
+#zoxxizleuo .gt_row {
   padding-top: 8px;
   padding-bottom: 8px;
   padding-left: 5px;
@@ -1070,7 +1238,7 @@ window.Quarto = {
   overflow-x: hidden;
 }
 
-#wuvlwmfcac .gt_stub {
+#zoxxizleuo .gt_stub {
   color: #333333;
   background-color: #FFFFFF;
   font-size: 100%;
@@ -1083,7 +1251,7 @@ window.Quarto = {
   padding-right: 5px;
 }
 
-#wuvlwmfcac .gt_stub_row_group {
+#zoxxizleuo .gt_stub_row_group {
   color: #333333;
   background-color: #FFFFFF;
   font-size: 100%;
@@ -1097,15 +1265,15 @@ window.Quarto = {
   vertical-align: top;
 }
 
-#wuvlwmfcac .gt_row_group_first td {
+#zoxxizleuo .gt_row_group_first td {
   border-top-width: 2px;
 }
 
-#wuvlwmfcac .gt_row_group_first th {
+#zoxxizleuo .gt_row_group_first th {
   border-top-width: 2px;
 }
 
-#wuvlwmfcac .gt_summary_row {
+#zoxxizleuo .gt_summary_row {
   color: #333333;
   background-color: #FFFFFF;
   text-transform: inherit;
@@ -1115,16 +1283,16 @@ window.Quarto = {
   padding-right: 5px;
 }
 
-#wuvlwmfcac .gt_first_summary_row {
+#zoxxizleuo .gt_first_summary_row {
   border-top-style: solid;
   border-top-color: #D3D3D3;
 }
 
-#wuvlwmfcac .gt_first_summary_row.thick {
+#zoxxizleuo .gt_first_summary_row.thick {
   border-top-width: 2px;
 }
 
-#wuvlwmfcac .gt_last_summary_row {
+#zoxxizleuo .gt_last_summary_row {
   padding-top: 8px;
   padding-bottom: 8px;
   padding-left: 5px;
@@ -1134,7 +1302,7 @@ window.Quarto = {
   border-bottom-color: #D3D3D3;
 }
 
-#wuvlwmfcac .gt_grand_summary_row {
+#zoxxizleuo .gt_grand_summary_row {
   color: #333333;
   background-color: #FFFFFF;
   text-transform: inherit;
@@ -1144,7 +1312,7 @@ window.Quarto = {
   padding-right: 5px;
 }
 
-#wuvlwmfcac .gt_first_grand_summary_row {
+#zoxxizleuo .gt_first_grand_summary_row {
   padding-top: 8px;
   padding-bottom: 8px;
   padding-left: 5px;
@@ -1154,7 +1322,7 @@ window.Quarto = {
   border-top-color: #D3D3D3;
 }
 
-#wuvlwmfcac .gt_last_grand_summary_row_top {
+#zoxxizleuo .gt_last_grand_summary_row_top {
   padding-top: 8px;
   padding-bottom: 8px;
   padding-left: 5px;
@@ -1164,11 +1332,11 @@ window.Quarto = {
   border-bottom-color: #D3D3D3;
 }
 
-#wuvlwmfcac .gt_striped {
+#zoxxizleuo .gt_striped {
   background-color: rgba(128, 128, 128, 0.05);
 }
 
-#wuvlwmfcac .gt_table_body {
+#zoxxizleuo .gt_table_body {
   border-top-style: solid;
   border-top-width: 2px;
   border-top-color: #D3D3D3;
@@ -1177,7 +1345,7 @@ window.Quarto = {
   border-bottom-color: #D3D3D3;
 }
 
-#wuvlwmfcac .gt_footnotes {
+#zoxxizleuo .gt_footnotes {
   color: #333333;
   background-color: #FFFFFF;
   border-bottom-style: none;
@@ -1191,7 +1359,7 @@ window.Quarto = {
   border-right-color: #D3D3D3;
 }
 
-#wuvlwmfcac .gt_footnote {
+#zoxxizleuo .gt_footnote {
   margin: 0px;
   font-size: 90%;
   padding-top: 4px;
@@ -1200,7 +1368,7 @@ window.Quarto = {
   padding-right: 5px;
 }
 
-#wuvlwmfcac .gt_sourcenotes {
+#zoxxizleuo .gt_sourcenotes {
   color: #333333;
   background-color: #FFFFFF;
   border-bottom-style: none;
@@ -1214,7 +1382,7 @@ window.Quarto = {
   border-right-color: #D3D3D3;
 }
 
-#wuvlwmfcac .gt_sourcenote {
+#zoxxizleuo .gt_sourcenote {
   font-size: 90%;
   padding-top: 4px;
   padding-bottom: 4px;
@@ -1222,72 +1390,72 @@ window.Quarto = {
   padding-right: 5px;
 }
 
-#wuvlwmfcac .gt_left {
+#zoxxizleuo .gt_left {
   text-align: left;
 }
 
-#wuvlwmfcac .gt_center {
+#zoxxizleuo .gt_center {
   text-align: center;
 }
 
-#wuvlwmfcac .gt_right {
+#zoxxizleuo .gt_right {
   text-align: right;
   font-variant-numeric: tabular-nums;
 }
 
-#wuvlwmfcac .gt_font_normal {
+#zoxxizleuo .gt_font_normal {
   font-weight: normal;
 }
 
-#wuvlwmfcac .gt_font_bold {
+#zoxxizleuo .gt_font_bold {
   font-weight: bold;
 }
 
-#wuvlwmfcac .gt_font_italic {
+#zoxxizleuo .gt_font_italic {
   font-style: italic;
 }
 
-#wuvlwmfcac .gt_super {
+#zoxxizleuo .gt_super {
   font-size: 65%;
 }
 
-#wuvlwmfcac .gt_footnote_marks {
+#zoxxizleuo .gt_footnote_marks {
   font-size: 75%;
   vertical-align: 0.4em;
   position: initial;
 }
 
-#wuvlwmfcac .gt_asterisk {
+#zoxxizleuo .gt_asterisk {
   font-size: 100%;
   vertical-align: 0;
 }
 
-#wuvlwmfcac .gt_indent_1 {
+#zoxxizleuo .gt_indent_1 {
   text-indent: 5px;
 }
 
-#wuvlwmfcac .gt_indent_2 {
+#zoxxizleuo .gt_indent_2 {
   text-indent: 10px;
 }
 
-#wuvlwmfcac .gt_indent_3 {
+#zoxxizleuo .gt_indent_3 {
   text-indent: 15px;
 }
 
-#wuvlwmfcac .gt_indent_4 {
+#zoxxizleuo .gt_indent_4 {
   text-indent: 20px;
 }
 
-#wuvlwmfcac .gt_indent_5 {
+#zoxxizleuo .gt_indent_5 {
   text-indent: 25px;
 }
 
-#wuvlwmfcac .katex-display {
+#zoxxizleuo .katex-display {
   display: inline-flex !important;
   margin-bottom: 0.75em !important;
 }
 
-#wuvlwmfcac div.Reactable > div.rt-table > div.rt-thead > div.rt-tr.rt-tr-group-header > div.rt-th-group:after {
+#zoxxizleuo div.Reactable > div.rt-table > div.rt-thead > div.rt-tr.rt-tr-group-header > div.rt-th-group:after {
   height: 0px !important;
 }
 </style>
@@ -1320,14 +1488,14 @@ window.Quarto = {
 </div>
 </div>
 </div>
-<section id="regresi-linier" class="level5">
-<h5 class="anchored" data-anchor-id="regresi-linier">Regresi Linier</h5>
+<section id="regresi-linier" class="level5" data-number="40.6.0.1.1">
+<h5 data-number="40.6.0.1.1" class="anchored" data-anchor-id="regresi-linier"><span class="header-section-number">40.6.0.1.1</span> Regresi Linier</h5>
 <p>asumsi regresi linier: - distribusi nornal - tidak ada kolinearity - variansi asusmsi sama</p>
 <p>Regresi nilai: intercept (a), slope/tangent (bx) dan error (e) Intercept: nilai Y saat X = O slope: perubahan rerata variabel dependen untuk setiap unit perubahan variabel independen</p>
 <p>Y<sub>i</sub> = a + bX + ei (a atau b0 dan b1 adalah effect size) dan p value</p>
 </section>
-<section id="korelasi-linier" class="level5">
-<h5 class="anchored" data-anchor-id="korelasi-linier">Korelasi Linier</h5>
+<section id="korelasi-linier" class="level5" data-number="40.6.0.1.2">
+<h5 data-number="40.6.0.1.2" class="anchored" data-anchor-id="korelasi-linier"><span class="header-section-number">40.6.0.1.2</span> Korelasi Linier</h5>
 <p>Mengukur seberapa konsisten peribahan variabel indepen diikuti oleh peribahan variabel dependen (hubungan kovariansi) koefisien korelasi (r), menunjukan kekuatan hubungan antara variabel dependen dan variable independen.</p>
 <p>ada 2 nilai: (rentang nilai -1 sd +1) - koefisien korelasi (rho), Ada kecenderungan hubungan x dengan y, tetapi tidak menunjukan seberapa kuat. - koefisien determinasi (r atau R<sup>2</sup>), seberapa persen pengaruh independen mempengaruhi dependen (effect size) - tambahan p value</p>
 <p>contoh R<sup>2</sup> adalah R<sup>2</sup> 45% pada konsumsi garam dan tekanan diastolik adalah variasi tekanan darah dapat dijelaskan sebesar 45% oleh konsuksi garam, sisanya 55% dijelaskan oleh factor lain. Nilai ini yang dimaknai oleh klinisi serta signifikansi korelasi (p) (kemungkinan hasil korelasi akibat by chance).</p>
@@ -1335,8 +1503,8 @@ window.Quarto = {
 <p>Perbedaan korelasi dan regresi adalah korelasi belum bisa menentukan ind dan dependen, sedangkan regresi harus sudah ditentukan mana independen dan dependent.</p>
 <p>Visualisasi dengan scatter plot.</p>
 </section>
-<section id="regresi-dan-korelasi-linier-berganda" class="level5">
-<h5 class="anchored" data-anchor-id="regresi-dan-korelasi-linier-berganda">Regresi dan korelasi Linier Berganda</h5>
+<section id="regresi-dan-korelasi-linier-berganda" class="level5" data-number="40.6.0.1.3">
+<h5 data-number="40.6.0.1.3" class="anchored" data-anchor-id="regresi-dan-korelasi-linier-berganda"><span class="header-section-number">40.6.0.1.3</span> Regresi dan korelasi Linier Berganda</h5>
 <p>Multipel variabel independen melihat pengarihnya terhadap variabel dependen.</p>
 <p>Jika menggunakan korelasi maka nilainya rho partial (korelasi partial), jika regresi multipel (regresi berganda) maka slopenya multipel (a + b0 + b1 + bx… + e)</p>
 <p>Nisal: peneliti ingin mengetahui antara LFG (ml/menit) dengan estimasi data IMT (kg/m<sup>2</sup>), umur (tahun), dan TDD (mmhg), semua variabel independen berskala kontinyu.</p>
@@ -1344,8 +1512,8 @@ window.Quarto = {
 <p>R<sup>2</sup> = 0,35, maka 3 variabel independen berperan 35% menjelaskan variabel dependen.</p>
 <p>Uji hipotesis: hipotesis nol omnibus = kesalahan tipe 1 (<span class="math inline">\(\alpha\)</span>) merupakan hipotesis nol, artinya keseluruhan var indepen tidak dapat mengestimasi var dependen. Menguji B=0.</p>
 <p>Koefisien regresi (<span class="math inline">\(\beta\)</span>) pada persamaan regresi =&gt; hubungan antara variabel masing masing independen dan variabel dependen.</p>
-<section id="asas-kolinearitas" class="level6">
-<h6 class="anchored" data-anchor-id="asas-kolinearitas">Asas Kolinearitas</h6>
+<section id="asas-kolinearitas" class="level6" data-number="40.6.0.1.3.1">
+<h6 data-number="40.6.0.1.3.1" class="anchored" data-anchor-id="asas-kolinearitas"><span class="header-section-number">40.6.0.1.3.1</span> Asas Kolinearitas</h6>
 <p>Perhatikan nilai tolerance dan VIF (variance inflation factor). Nilai VIP besar lebih dari 10 atau tolerance &lt; 0,10 maka dianggap terjadi multikolinearitas antara variabel dependen dalam model.</p>
 </section>
 </section>
@@ -1399,6 +1567,19 @@ window.Quarto = {
 </main> <!-- /main -->
 <script id="quarto-html-after-body" type="application/javascript">
   window.document.addEventListener("DOMContentLoaded", function (event) {
+    // Ensure there is a toggle, if there isn't float one in the top right
+    if (window.document.querySelector('.quarto-color-scheme-toggle') === null) {
+      const a = window.document.createElement('a');
+      a.classList.add('top-right');
+      a.classList.add('quarto-color-scheme-toggle');
+      a.href = "";
+      a.onclick = function() { try { window.quartoToggleColorScheme(); } catch {} return false; };
+      const i = window.document.createElement("i");
+      i.classList.add('bi');
+      a.appendChild(i);
+      window.document.body.appendChild(a);
+    }
+    setColorSchemeToggle(hasAlternateSentinel())
     const icon = "";
     const anchorJS = new window.AnchorJS();
     anchorJS.options = {
