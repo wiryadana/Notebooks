@@ -2,7 +2,7 @@
 
 ::: {.callout-note title="Four Bedside Questions Before Ordering or Reading Thoracic Imaging"}
 1. **What is the exact clinical question and pretest probability?** Imaging modifies posttest probability; it rarely substitutes for structured clinical risk stratification (e.g., Wells/YEARS for pulmonary embolism, ESC/AHA pretest probability for coronary artery disease).
-2. **Which modality and contrast phase answer that question with minimal harm?** Choose between upright PA/lateral CXR, non-contrast HRCT, contrast-enhanced CT, CTPA, ECG-gated CTA aorta, or ECG-gated Cardiac CT (CACS/CCTA) rather than defaulting to a "routine CT."
+2. **Which modality and contrast phase answer that question with minimal harm?** Choose deliberately between upright PA/lateral CXR, non-contrast HRCT, contrast-enhanced CT, CTPA, ECG-gated CTA aorta, or ECG-gated Cardiac CT (CACS/CCTA) rather than defaulting to a "routine CT."
 3. **Are the technical quality and support devices acceptable?** Always verify projection/inspiration/rotation (CXR), arterial opacification ($\ge$ 250 HU) and motion artifacts (CTPA/CTA), or heart rate ($<$ 60--65 bpm) and ECG-gating (CCTA) before interpreting pathology.
 4. **Is there an immediate life-threatening red flag?** Screen first for tension pneumothorax, acute aortic syndrome, massive pulmonary embolism with RV strain, esophageal perforation, cardiac tamponade, or critical line/tube malposition.
 :::
@@ -11,213 +11,72 @@
 
 ---
 
-## 1. Modality Overview, Physics Essentials, and Contrast/Radiation Safety {#sec-thoracic-modality-overview}
+## 1. Chest Radiography (CXR): Complete Bedside and Ward Guide {#sec-cxr-complete}
 
-Selecting the right thoracic or cardiac imaging study requires matching spatial resolution, vascular opacification, cardiac gating, and radiation/contrast burden to the suspected pathophysiology [@abbara_2016; @gulati_2021; @harrison_2022].
+All plain chest radiography concepts—technical audit, systematic reading, landmarks, ICU support devices, classic signs, congenital patterns, and diagnostic accuracy—are consolidated in this opening section before transitioning to cross-sectional **Chest CT and Cardiac CT** in Sections 2--7.
 
-| Modality / Protocol | Primary Ward & ED Indications | Contrast & Acquisition Essentials | Typical Effective Dose (mSv) | Key Bedside Limitations |
+### 1.1 CXR Projections, Effective Dose, and Limitations
+
+| CXR Projection | Primary Ward & ED Indications | Technical Essentials | Effective Dose (mSv) | Key Bedside Limitations |
 | :--- | :--- | :--- | :--- | :--- |
-| **CXR (PA + Lateral)** | First-line triage for dyspnea, cough, fever, suspected pneumonia, CHF, pneumothorax, pleural effusion, and chronic TB screening | Upright, 180 cm FFD, full inspiration; no contrast | $\approx$ 0.1 | Low sensitivity for early CAP, small effusions ($<$ 150--200 mL), PE, and early ILD |
-| **Portable AP CXR** | Unstable, bedridden, or ICU patients; rapid verification of ETT, CVC, NGT, and chest tubes | Supine/semi-erect, shorter FFD; no contrast | $\approx$ 0.02--0.05 | Cardiac/mediastinal magnification; poor sensitivity for supine pneumothorax and posterior effusion |
-| **Non-Contrast Chest CT** | Pulmonary nodule follow-up, emphysema/bullae, calcifications, acute IMH pre-contrast pass, or severe contrast contraindication | Volumetric helical; no IV contrast | $\approx$ 1.5--5.0^a^ | Limited evaluation of hilar/mediastinal nodes, vascular lumen, and pleural enhancement |
-| **Contrast-Enhanced Chest CT** | Lung cancer staging, mediastinal/hilar masses, necrotizing pneumonia, empyema, and pleural thickening | Portal/venous delay ($\approx$ 35--60 s) after IV iodinated contrast | $\approx$ 5.0--7.0 | Suboptimal for subtle coronary lesions or dedicated pulmonary arterial timing |
-| **HRCT (High-Resolution CT)** | Suspected ILD (UIP, NSIP, OP, HP), bronchiectasis, small-airways disease, and immunocompromised/HIV lung infection | Thin slices ($\le$ 1.0--1.5 mm), sharp reconstruction kernel; non-contrast; add expiratory/prone views as needed | $\approx$ 1.5--3.0 | Does not exclude PE or evaluate mediastinal vascular pathology |
-| **CTPA / CTA Thoracic Aorta** | Acute PE (CTPA) or acute aortic syndrome: dissection, IMH, PAU (CTA aorta) | High-flow IV bolus (4--5 mL/s) + bolus tracking ($\ge$ 250 HU in MPA or aorta); CTA aorta requires non-contrast pass + ECG-gating of root | $\approx$ 5.0--10.0 | Contrast exposure, respiratory/pulsation artifacts; subsegmental PE overdiagnosis |
-| **Cardiac CT (CACS & CCTA)** | Primary prevention risk stratification (CACS); rule-out obstructive CAD in low-to-intermediate risk stable/acute chest pain (CCTA); pre-TAVR/PHV/CHD | CACS: non-contrast, 120 kVp, 3 mm, prospective ECG-triggered. CCTA: 0.5--0.75 mm, 5--7 mL/s contrast + saline chaser, target HR $<$ 60--65 bpm + SL nitroglycerin | CACS: $\approx$ 1.0--1.5; CCTA: 1.0--5.0 (prospective)^b^ vs 8.0--12.0 (retrospective) | Heavy calcification (CACS $>$ 400--1000) causes blooming; degraded by rapid AF or motion |
+| **Upright PA + Lateral** | First-line triage for dyspnea, cough, fever, suspected CAP, ADHF, pneumothorax, pleural effusion, and chronic TB screening | Erect, 180 cm FFD, full inspiration; X-ray beam enters posteriorly to minimize cardiac magnification | $\approx$ 0.1 | Low sensitivity for early CAP, small effusions ($<$ 150--200 mL), acute PE, early ILD, and PJP |
+| **Portable AP (Supine / Semi-Erect)** | Unstable, bedridden, or ICU patients; immediate verification of ETT, CVC, NGT, and chest tubes | Shorter FFD, anterior beam entry | $\approx$ 0.02--0.05 | **Cardiac & mediastinal magnification** (invalid CTR); misses $>$ 50% of supine pneumothoraces; pleural fluid layers posteriorly |
+| **Lateral Decubitus** | Confirming free-flowing vs. loculated pleural effusion (e.g., dengue plasma leakage, parapneumonic effusion) when USG is unavailable | Affected side down; fluid layer **$>$ 10 mm** between chest wall and lung edge suggests safe thoracentesis | $\approx$ 0.05 | Largely superseded by bedside **thoracic USG** (*Thoracic USG* chapter) for real-time localization |
 
-: Comparison of thoracic and cardiac imaging modalities, acquisition protocols, and effective radiation doses [@abbara_2016; @harrison_2022]. {#tbl-modality-comparison .striped .hover tbl-colwidths="[18,26,26,13,17]"}
+: Comparison of standard chest radiograph projections [@marino; @harrison_2022]. {#tbl-cxr-projections .striped .hover tbl-colwidths="[18,28,24,12,18]"}
 
-^a^ Low-dose chest CT protocols (e.g., lung cancer screening or thin-slice follow-up) deliver $\approx$ 1.0--1.5 mSv; standard non-contrast diagnostic chest CT averages $\approx$ 4.0--5.0 mSv.
-^b^ High-pitch dual-source prospective CCTA in patients with stable HR $<$ 60 bpm can achieve effective doses $<$ 1.0--2.0 mSv.
+### 1.2 Technical Audit (RIPE), Systematic ABCDE Workflow, and Reporting
 
-### Hounsfield Units (HU) and CT Windowing
+Before interpreting lung fields, audit image quality using **RIPE**:
 
-Computed tomography quantifies linear X-ray attenuation on the **Hounsfield Unit (HU)** scale, calibrated to water ($0$ HU) and air ($-1000$ HU). Because the human eye distinguishes only $\approx$ 30--40 shades of gray, CT datasets must be reviewed across dedicated **window width (WW)** and **window level (WL)** settings.
-
-| Tissue / Substance | Typical Attenuation (HU) | Practical Ward / Diagnostic Meaning |
-| :--- | :--- | :--- |
-| **Air** | $-1000$ | Trachea, pneumothorax, pneumomediastinum, gas-forming abscess, bulla |
-| **Aerated Lung Parenchyma** | $-900$ to $-700$ | Emphysema approaches $-950$ HU; ground-glass opacity rises toward $-500$ to $-300$ HU |
-| **Fat** | $-120$ to $-50$ | Mediastinal/epicardial fat, lipoma, mature teratoma, Morgagni hernia (distinguishes fat from consolidation), lipoid pneumonia |
-| **Water / Simple Effusion** | $0$ to $+20$ | Transudative pleural effusion, simple pericardial effusion, benign mediastinal cyst |
-| **Exudate / Chylothorax / Pus** | $+15$ to $+30$ | Complicated parapneumonic effusion or empyema (overlap exists; always correlate with pleural enhancement and Light's criteria) |
-| **Acute Blood / Hemothorax** | $+30$ to $+70$ | Acute hemothorax, hemopericardium, or acute aortic intramural hematoma ($>$ 50 HU on non-contrast scan) |
-| **Soft Tissue / Muscle / Unenhanced Blood** | $+40$ to $+60$ | Consolidation, solid pulmonary nodule, lymph nodes, myocardium, non-calcified atherosclerotic plaque (low-attenuation high-risk plaque $<$ 30 HU) |
-| **Calcification / Cortical Bone / Contrast** | $+130$ to $> +1000$ | Coronary calcium scoring threshold $\ge$ 130 HU; optimal arterial contrast opacification $\ge$ 250 HU; cortical bone $\approx$ $+700$ to $+1000$ HU |
-
-: Reference Hounsfield Unit (HU) attenuation values for thoracic and cardiac CT interpretation. {#tbl-hu-values .striped .hover tbl-colwidths="[25,20,55]"}
-
-| CT Window Preset | Window Width (WW) | Window Level (WL) | Primary Structures Evaluated |
-| :--- | :--- | :--- | :--- |
-| **Lung Window** | 1500--1600 HU | $-600$ to $-700$ HU | Lung parenchyma, secondary pulmonary lobules, bronchovascular bundles, interlobar fissures, airways, pneumothorax, and subpleural nodules |
-| **Mediastinal / Soft-Tissue Window** | 350--400 HU | $+40$ to $+50$ HU | Heart, pericardium, thoracic aorta, pulmonary arteries, lymph nodes, esophagus, pleural thickening/effusion, and chest wall soft tissues |
-| **Bone Window** | 2000--2500 HU | $+400$ to $+500$ HU | Thoracic spine, ribs, sternum, lytic/sclerotic metastases, and dense intralesional or vascular calcifications |
-
-: Standard thoracic CT window settings and anatomical targets. {#tbl-ct-windows .striped .hover tbl-colwidths="[22,18,18,42]"}
-
-### Iodinated Contrast Safety (ACR/NKF Consensus)
-
-Modern low-osmolality (LOCM) and iso-osmolality (IOCM) intravenous iodinated contrast agents carry a substantially lower nephrotoxic risk than historical intra-arterial ionic agents. The **ACR/NKF 2020 consensus** distinguishes **Contrast-Associated AKI (CA-AKI)** (any AKI within 48 hours of contrast regardless of cause) from true **Contrast-Induced AKI (CI-AKI)** (causal nephrotoxicity, which is rare with IV contrast when eGFR $\ge$ 30 mL/min/1.73 m$^2$) [@davenport_2020; @acr_contrast_2024].
-
-- **Renal Prophylaxis Thresholds:**
-  - **eGFR $\ge$ 45 mL/min/1.73 m$^2$:** Negligible risk of CI-AKI; no IV hydration prophylaxis required.
-  - **eGFR 30--44 mL/min/1.73 m$^2$:** Low risk; prophylaxis is not routinely required for IV contrast, though individualized hydration may be considered in patients with multiple risk factors (volume depletion, solitary kidney, nephrotoxins).
-  - **eGFR $<$ 30 mL/min/1.73 m$^2$ or Active AKI:** Administer **isotonic saline (0.9% NaCl)** at 1 mL/kg/h (or 300--500 mL bolus if urgent) for 3--4 hours before and 4--6 hours after contrast if volume status permits (avoid fluid overload in decompensated heart failure). Oral N-acetylcysteine and prophylactic hemodialysis are **not** recommended [@davenport_2020].
-  - **Life-Threatening Emergencies:** Never delay or withhold contrast-enhanced CTPA or CTA aorta solely for renal function when suspected PE or aortic dissection threatens life; proceed and optimize post-scan volume status.
-- **Metformin Management (ACR Manual):**
-  - **eGFR $\ge$ 30 mL/min/1.73 m$^2$ and no AKI (IV contrast):** No need to withhold metformin or recheck creatinine.
-  - **eGFR $<$ 30 mL/min/1.73 m$^2$, AKI, or intra-arterial contrast with renal embolization risk:** Hold metformin at the time of contrast administration for **48 hours** and restart only after renal function is confirmed stable [@acr_contrast_2024].
-- **Contrast Hypersensitivity Premedication:**
-  - **Seafood/shellfish or topical povidone-iodine allergy is NOT a contraindication** to iodinated contrast and does not warrant premedication.
-  - For prior **moderate-to-severe allergic-like reaction** to iodinated contrast when an alternative non-contrast modality is unsuitable: switch to a different low-osmolality agent and administer **oral prednisone 50 mg** at 13 h, 7 h, and 1 h pre-scan (or methylprednisolone 32 mg at 12 h and 2 h) plus **diphenhydramine 50 mg** PO/IV 1 h pre-scan. In urgent settings, use IV hydrocortisone 200 mg (or methylprednisolone 40 mg) every 4 hours until scan plus diphenhydramine 50 mg IV 1 hour prior [@acr_contrast_2024].
-
----
-
-## 2. Systematic Interpretation Protocol (CXR, Chest CT, and Cardiac CT) {#sec-systematic-protocol}
-
-Adopting an invariant search pattern prevents **satisfaction of search**—the most frequent source of missed pneumothoraces, spinal fractures, apical lung cancers, and malpositioned catheters.
-
-### Pre-Interpretation Technical Quality Check
-
-- **CXR — RIPE / PIER Audit:**
-  - **R (Rotation):** Spinous processes should lie equidistant between the medial ends of both clavicles. Rotation mimics mediastinal widening or unilateral hyperlucency.
-  - **I (Inspiration):** Count **5--7 anterior ribs** (or **8--10 posterior ribs**) above the mid-right hemidiaphragm. Poor inspiration crowds basilar vessels (pseudoconsolidation) and enlarges the cardiothoracic silhouette.
-  - **P (Projection & Position):** Verify PA vs. AP and erect vs. supine. AP projection magnifies the heart (do not diagnose cardiomegaly on AP film alone) and widens the mediastinum.
-  - **E (Exposure / Penetration):** Thoracic vertebral bodies and intervertebral disc spaces should be faintly visible behind the cardiac shadow without "burning out" peripheral lung markings.
-- **Chest CT / CTPA Quality Check:** Verify full craniocaudal coverage (lung apices through adrenal glands), absence of severe respiratory motion or beam-hardening streak artifacts, and **luminal opacification $\ge$ 250 HU** in the main pulmonary artery (CTPA) or thoracic aorta (CTA) [@abbara_2016].
-- **Cardiac CT (CCTA) Quality Check:** Confirm **heart rate control ($<$ 60--65 bpm)**, regular sinus rhythm (absence of stair-step misregistration), adequate sublingual nitroglycerin vasodilation, optimal coronary luminal attenuation ($\ge$ 250--300 HU), and minimal blooming from dense calcium or stents [@abbara_2016; @cury_2022].
-
-### Systematic Reading Workflow
+- **R (Rotation):** Thoracic spinous processes must lie equidistant between the medial ends of both clavicles. Rotation mimics mediastinal widening or unilateral hyperlucency.
+- **I (Inspiration):** Count **5--7 anterior ribs** (or **8--10 posterior ribs**) above the mid-right hemidiaphragm. Poor inspiration crowds basilar vessels (pseudoconsolidation) and artificially enlarges the cardiac silhouette.
+- **P (Projection & Position):** Confirm PA vs. AP and erect vs. supine. Never diagnose cardiomegaly on an AP supine film alone.
+- **E (Exposure / Penetration):** Thoracic vertebral bodies and intervertebral disc spaces should be faintly visible behind the cardiac shadow without "burning out" peripheral lung markings.
 
 ```{mermaid}
 flowchart LR
-    A["1. Clinical &amp; Technical Audit<br/>Verify ID, indication, prior films<br/>CXR: RIPE | CT: HU &ge; 250<br/>CCTA: HR &lt; 65 bpm, gating"] --> B["2. Structured Anatomical Sweep<br/>CXR: ABCDE + Lines/Tubes<br/>Chest CT: Airways &rarr; Lungs &rarr;<br/>Mediastinum &rarr; Pleura &rarr; Wall"]
-    B --> C["3. Synthesis &amp; Red Flags<br/>Screen critical emergencies<br/>Classify pattern (Fleischner /<br/>CAD-RADS 2.0) &amp; next step"]
+    A["1. CXR Technical Audit<br/>Verify Patient ID &amp; Priors<br/>RIPE: Rotation, Inspiration,<br/>Projection (PA/AP), Exposure"] --> B["2. Systematic ABCDE Sweep<br/>Airways &rarr; Breathing (Lungs/Pleura)<br/>&rarr; Circulation (Heart/Mediastinum)<br/>&rarr; Diaphragm &rarr; Bones &amp; Devices"]
+    B --> C["3. Hidden Zones &amp; Red Flags<br/>Apices, Hila, Retrocardiac,<br/>Subdiaphragmatic Space<br/>Screen Tension PTX &amp; Devices"]
 ```
 
-### Step-by-Step Modality Reading Protocols
+- **A — Airways:** Confirm midline trachea (slight rightward shift at aortic knob is normal), carina angle ($\approx$ 60--75 degrees), and patent mainstem bronchi.
+- **B — Breathing (Lungs & Pleura):** Compare upper, middle, and lower zones symmetrically; trace lung markings to the chest wall to exclude a visceral pleural line; inspect minor/major fissures and costophrenic angles.
+- **C — Circulation (Heart & Mediastinum):** Assess cardiothoracic ratio ($<$ 0.50 on upright PA), right and left cardiac borders (silhouette preservation), aortic knob, aortopulmonary window, hilar height, and paratracheal stripes.
+- **D — Diaphragm & Subdiaphragmatic Space:** Right hemidiaphragm normally sits 1--2 cm higher than the left. Check sharp costophrenic/cardiophrenic angles, gastric bubble, and free subdiaphragmatic air (pneumoperitoneum).
+- **E — Everything Else (Bones, Soft Tissues, Lines & Tubes):** Inspect ribs (fractures, notching), clavicles, spine, subcutaneous emphysema, and verify every **ETT, CVC, NGT, chest tube, and cardiac lead**.
 
 ::: {.panel-tabset}
 
-#### CXR (ABCDE + Lines)
-1. **A — Airways:** Confirm midline trachea (slight rightward shift at aortic knob is normal), inspect carina angle ($\approx$ 60--75 degrees) and mainstem bronchi for narrowing, mass, or displacement.
-2. **B — Breathing (Lungs & Pleura):** Compare symmetry across upper, middle, and lower zones (including apices, retrocardiac space, and retrodiaphragmatic sulci). Trace lung markings to the chest wall to exclude a visceral pleural line; inspect fissures and costophrenic angles.
-3. **C — Circulation (Heart & Mediastinum):** Assess cardiothoracic ratio ($<$ 0.50 on upright PA), right and left cardiac borders (silhouette preservation), aortic knob, aortopulmonary window, hilar size/height, and paratracheal stripes.
-4. **D — Diaphragm & Subdiaphragmatic Space:** Right hemidiaphragm is normally 1--2 cm higher than the left. Check sharp costophrenic and cardiophrenic angles, gastric bubble, and subdiaphragmatic free air (pneumoperitoneum).
-5. **E — Everything Else (Bones, Soft Tissues, Lines & Tubes):** Inspect ribs, clavicles, scapulae, spine, breast shadows, subcutaneous emphysema, and verify every **ETT, CVC, NGT, chest tube, and cardiac device** tip.
-
-#### Chest CT (Systematic Sweep)
-1. **Scout / Topogram:** Never skip the scout image—it reveals overall lung volume, foreign bodies, cervical/abdominal extensions, and gross alignment.
-2. **Airways (Lung Window):** Trace trachea, carina, lobar/segmental bronchi, and bronchioles for wall thickening, mucus impaction, stenosis, or bronchiectasis.
-3. **Lung Parenchyma (Lung Window + Coronal/Sagittal MPR):** Scroll lobe by lobe and use MIP (maximum intensity projection) for small nodules and MinIP (minimum intensity projection) for emphysema/air trapping/cysts.
-4. **Mediastinum & Great Vessels (Soft-Tissue Window):** Inspect thyroid, thymus/prevascular space, lymph node stations, esophagus, aorta (root to hiatus), pulmonary arteries (main to subsegmental), SVC/IVC, heart, and pericardium.
-5. **Pleura & Chest Wall (Lung + Soft-Tissue + Bone Windows):** Check pleural fluid, thickening, pneumothorax, axillae, breast tissue, ribs, and thoracic spine (sagittal view for compression fractures).
-6. **Upper Abdomen (Soft-Tissue Window):** Always review visualized liver dome, spleen, adrenals, kidneys, stomach, and gallbladder (crucial in dengue plasma leakage or metastatic staging).
-
-#### Cardiac CT (CACS & CCTA)
-1. **Non-Contrast CACS Pass (if acquired):** Quantify total and per-vessel Agatston score; note valvular (aortic/mitral annular) and pericardial calcification.
-2. **Global Quality & Coronary Origin:** Check contrast opacification, step/motion artifacts, aortic root anatomy, coronary ostia, anomalous origins/course, and coronary dominance.
-3. **Per-Vessel Coronary Analysis (18-Segment SCCT Model):** Trace LM $\rightarrow$ LAD/diagonals $\rightarrow$ LCx/OMs $\rightarrow$ RCA/PDA/PLV using axial slices plus curved multiplanar reformations (cMPR) and cross-sectional views.
-4. **Plaque & Stenosis Grading (CAD-RADS 2.0):** Classify maximal luminal stenosis (0--5), plaque composition (calcified, partially calcified, non-calcified), plaque burden (P1--P4), high-risk plaque features (HRP), and stents/grafts.
-5. **Non-Coronary Cardiac Structures:** Evaluate chamber sizes, myocardial thickness/thinning/hypoperfusion, interventricular septum, native/prosthetic valves, congenital shunts, pericardium, and left atrial appendage (LAA).
-6. **Extracardiac Review (Full FOV):** Always inspect the lungs, mediastinum, thoracic aorta, chest wall, and upper abdomen on the wide field-of-view reconstruction [@cury_2022].
-
-:::
-
-### Concise Clinical Reporting Templates
-
-::: {.panel-tabset}
-
-#### Normal CXR
+#### Normal CXR Template
 > **EXAM:** Chest Radiograph (PA and Lateral).
 > **TECHNIQUE:** Adequate inspiration, penetration, and alignment without significant rotation.
 > **FINDINGS:** Trachea is midline. Lungs are well expanded and clear without focal consolidation, interstitial edema, mass, or suspicious nodule. No pleural effusion or pneumothorax. Cardiothoracic ratio is within normal limits ($<$ 0.50) with normal mediastinal and hilar contours. Visualized osseous structures and upper abdomen are unremarkable.
 > **IMPRESSION:** Normal cardiopulmonary chest radiograph.
 
-#### Normal Chest CT
-> **EXAM:** CT Thorax with Intravenous Contrast.
-> **TECHNIQUE:** Volumetric helical acquisition from thoracic inlet to upper abdomen; diagnostic vascular opacification without significant motion artifact.
-> **FINDINGS:** Central airways are patent. Lung parenchyma is clear without consolidation, ground-glass opacity, suspicious pulmonary nodule, or fibrotic change. No pleural effusion, pleural thickening, or pneumothorax. Mediastinal and hilar lymph nodes are non-enlarged ($<$ 10 mm short axis). Heart size and pericardium are normal; thoracic aorta and pulmonary arteries are normal in caliber without filling defect or dissection. Visualized osseous structures and upper abdominal organs are unremarkable.
-> **IMPRESSION:** Normal contrast-enhanced CT of the thorax.
-
-#### Normal CCTA / CACS
-> **EXAM:** ECG-Gated Coronary CT Angiography with Calcium Score.
-> **TECHNIQUE:** Prospective ECG-triggered acquisition; mean HR 58 bpm (regular sinus rhythm) after oral metoprolol 50 mg and sublingual nitroglycerin 0.4 mg. Diagnostic image quality across all coronary segments.
-> **FINDINGS:** Total Agatston coronary artery calcium score is 0. Right-dominant coronary circulation with normal coronary origins and courses. LM, LAD, LCx, RCA, and major branches are completely free of calcified or non-calcified atherosclerotic plaque and luminal stenosis. Cardiac chambers, valves, pericardium, and ascending aorta are normal. No significant extracardiac abnormality on full FOV.
-> **IMPRESSION:** Normal coronary CT angiogram without atherosclerosis or stenosis (**CAD-RADS 0**; Agatston CACS = 0).
-
-#### Abnormal Report Example
-> **EXAM:** CT Pulmonary Angiography (CTPA).
-> **TECHNIQUE:** Bolus-tracked arterial phase; main pulmonary artery opacification 340 HU, diagnostic quality.
-> **FINDINGS:** Large saddle embolus straddling the main pulmonary artery bifurcation extending into bilateral lobar and segmental branches. Right ventricular dilatation with axial **RV:LV ratio = 1.35**, leftward bowing of the interventricular septum, and contrast reflux into the IVC and hepatic veins. Small peripheral wedge-shaped opacity in the right lower lobe consistent with pulmonary infarction. No aortic dissection or pneumothorax.
-> **IMPRESSION:** Acute extensive bilateral pulmonary embolism with saddle thrombus and CT signs of **right ventricular strain** (critical finding; urgent clinical correlation and ESC risk stratification recommended).
-
-:::
-
-### Video Demonstrations: Thoracic and Cardiac Radiology
-
-::: {.panel-tabset}
-
-#### CXR (RIPE & ABCDE)
+#### CXR Video Guide (RIPE & ABCDE)
 {{< video https://www.youtube.com/watch?v=e39pLXGjNbA title="Chest X-ray Interpretation | How to Read a CXR (Geeky Medics)" >}}
 
 **Key Teaching Points:**
 
-- Always perform the **RIPE** technical check before reading lung fields; poor inspiration and AP projection are the top causes of false-positive cardiomegaly and basilar opacities.
-- Follow the **ABCDE** sequence systematically, deliberately inspecting "hidden zones" (lung apices, hila, retrocardiac region, and below the hemidiaphragms).
-- Correlate every silhouette effacement with the adjacent anatomical lobe to localize pathology accurately.
-
-#### Chest CT Anatomy
-{{< video https://www.youtube.com/watch?v=tJPfcmA-WWs title="Introduction to CT Chest - Anatomy and Approach (Navigating Radiology)" >}}
-
-**Key Teaching Points:**
-
-- Master normal cross-sectional anatomy across lung, soft-tissue, and bone windows before attempting pattern recognition.
-- Trace lobar and segmental airways continuously while scrolling to anchor fissure anatomy and localize parenchymal lesions.
-- Always extend the search into the lower neck, axillae, chest wall, thoracic spine, and upper abdominal organs.
-
-#### Chest CT Search Pattern
-{{< video https://www.youtube.com/watch?v=9TdBLnSjACA title="How I Read a Chest CT (Thoracic Radiology)" >}}
-
-**Key Teaching Points:**
-
-- Use a fixed, repeatable checklist on every scan to eliminate satisfaction-of-search misses on busy ward/ED call shifts.
-- Review multiplanar reformats (coronal and sagittal) routinely to evaluate fissures, craniocaudal ILD gradients, central airways, and vertebral body heights.
-
-#### Cardiac CT & CAD-RADS
-{{< video https://www.youtube.com/watch?v=cvt3mfb6rp8 title="Understanding the Coronary CTA Report: CAD-RADS (SCCT)" >}}
-
-**Key Teaching Points:**
-
-- **CAD-RADS 2.0** standardizes CCTA communication by pairing maximal stenosis severity (0--5) with overall plaque burden (P1--P4) and clinical modifiers (`HRP`, `I`, `S`, `G`, `E`, `N`).
-- Non-obstructive plaque (CAD-RADS 1--2) still carries prognostic significance and should prompt preventive pharmacotherapy (e.g., statin initiation) rather than dismissal as a "normal" heart.
+- Perform the **RIPE** technical check before reading lung fields; poor inspiration and AP projection are the top causes of false-positive cardiomegaly and basilar opacities.
+- Follow the **ABCDE** sequence systematically, deliberately inspecting "hidden zones" (apices, hila, retrocardiac region, and below the hemidiaphragms).
 
 :::
 
----
+### 1.3 CXR Anatomical Landmarks and ICU Support Device Verification
 
-## 3. Essential Radiological Anatomy and Support Devices {#sec-radiological-anatomy}
-
-### Chest X-Ray Landmarks
-
-- **Right Mediastinal / Cardiac Border (Superior to Inferior):** Right brachiocephalic vein $\rightarrow$ superior vena cava (SVC) $\rightarrow$ **right atrium (RA)** $\rightarrow$ inferior vena cava (IVC) (@fig-cxr-anatomy).
-- **Left Mediastinal / Cardiac Border (Superior to Inferior):** Left subclavian artery $\rightarrow$ **aortic arch (knob)** $\rightarrow$ **aortopulmonary (AP) window** (normally concave or straight; convexity suggests lymphadenopathy or aneurysm) $\rightarrow$ **main/left pulmonary artery (MPA/LPA)** $\rightarrow$ **left atrial appendage (LAA)** (normally straight/slightly concave) $\rightarrow$ **left ventricle (LV)** (@fig-cxr-anatomy).
-- **Key Normal Measurements on Upright PA CXR:**
-  - **Left hilum** lies **1--2 cm higher** than the right hilum (due to the left pulmonary artery arching over the left main bronchus).
-  - **Right paratracheal stripe:** normal thickness **1--4 mm** (thickening $>$ 4 mm indicates paratracheal lymphadenopathy, pleural effusion, or hematoma).
-  - **Vascular pedicle width:** normally **$<$ 7 cm** (widening suggests volume overload or mediastinal hemorrhage).
-  - **Cardiothoracic ratio (CTR):** $<$ 0.50 on upright PA radiograph (invalid on supine AP films).
-- **Fissures & Hemidiaphragms:** Minor (horizontal) fissure separates RUL from RML (visible on frontal and lateral CXR); major (oblique) fissures are best seen on lateral CXR. Right hemidiaphragm sits 1--2 cm higher than the left because of the liver.
-
-### Verification of ICU and Ward Support Devices
+- **Right Mediastinal / Cardiac Border (Superior to Inferior):** Right brachiocephalic vein $\rightarrow$ SVC $\rightarrow$ **right atrium (RA)** $\rightarrow$ IVC (@fig-cxr-anatomy).
+- **Left Mediastinal / Cardiac Border (Superior to Inferior):** Left subclavian artery $\rightarrow$ **aortic knob** $\rightarrow$ **aortopulmonary (AP) window** (normally concave/straight; convexity suggests lymphadenopathy or aneurysm) $\rightarrow$ **MPA/LPA** $\rightarrow$ **left atrial appendage (LAA)** $\rightarrow$ **left ventricle (LV)** (@fig-cxr-anatomy).
+- **Key Normal Measurements on Upright PA CXR:** Left hilum is **1--2 cm higher** than right hilum; right paratracheal stripe **1--4 mm**; vascular pedicle width **$<$ 7 cm**; CTR **$<$ 0.50**.
 
 | Support Device | Optimal Tip Position on CXR | Dangerous Malpositions & Complications | Immediate Bedside Action |
 | :--- | :--- | :--- | :--- |
-| **Endotracheal Tube (ETT)** | **3--5 cm above the carina** (roughly T3--T5 level with neutral neck position; note chin flexion moves tip down $\approx$ 2 cm) | **Right mainstem intubation** (left lung atelectasis/white-out, right pneumothorax); high/supraglottic tip (accidental extubation, vocal cord injury); esophageal intubation | Withdraw or advance ETT under direct confirmation; re-auscultate bilaterally and repeat CXR |
-| **Central Venous Catheter (CVC)** | **Cavoatrial junction (CAJ)** ($\approx$ 2 vertebral bodies below carina, lower SVC; see @fig-cxr-cvc) | Right atrium/ventricle (arrhythmia, perforation/tamponade); high SVC or brachiocephalic/azygos vein (thrombosis); arterial placement (left of midline/aortic arch); post-insertion pneumothorax or hemothorax | Pull back if intra-atrial; do NOT infuse vesicants if malpositioned; transduce pressure/blood gas if arterial placement suspected |
-| **Nasogastric / Orogastric Tube (NGT/OGT)** | Midline down esophagus, crossing midline below diaphragm, with tip and side-port **$\ge$ 10 cm past GE junction** inside the stomach | **Tracheobronchial placement** (follows main bronchus, often RLL $\rightarrow$ pneumothorax or aspiration pneumonia); coiled in esophagus/pharynx | **Never feed or give meds before confirmation**; remove immediately if in airway and assess for pneumothorax |
-| **Chest Tube (WSD)** | All drainage side-holes (interruption in radiopaque stripe) **inside the pleural space**; aimed apically/anteriorly for pneumothorax or basally/posteriorly for effusion | Side-hole in subcutaneous chest wall (subcutaneous emphysema, persistent air leak); intraparenchymal placement; intrafissural entrapment; subdiaphragmatic/hepatic injury | Withdraw/replace under sterile protocol if side-hole is outside pleura; never advance an unsterile tube further in |
-| **Pacemaker / ICD Leads** | Smooth gentle curve via subclavian/SVC to **RA appendage** (J-loop) and **RV apex/septum** (plus coronary sinus for CRT) | Lead fracture, dislodgement ("Twiddler syndrome"), myocardial perforation (tip beyond cardiac silhouette), or post-implant pneumothorax | Obtain ECG + device interrogation; urgent echocardiography if perforation/tamponade suspected |
+| **Endotracheal Tube (ETT)** | **3--5 cm above the carina** ($\approx$ T3--T5 with neutral neck; chin flexion moves tip down $\approx$ 2 cm) | **Right mainstem intubation** (left lung atelectasis/white-out, right pneumothorax); high/supraglottic tip; esophageal intubation | Withdraw or advance ETT under direct confirmation; re-auscultate bilaterally and repeat CXR |
+| **Central Venous Catheter (CVC)** | **Cavoatrial junction (CAJ)** ($\approx$ 2 vertebral bodies below carina, lower SVC; @fig-cxr-cvc) | Right atrium/ventricle (arrhythmia, perforation); high SVC/azygos (thrombosis); arterial placement (left of midline/aortic arch); pneumothorax | Pull back if intra-atrial; do NOT infuse vesicants if malpositioned; transduce pressure/blood gas if arterial suspected |
+| **Nasogastric / Orogastric Tube (NGT/OGT)** | Midline down esophagus, crossing midline below diaphragm, tip and side-port **$\ge$ 10 cm past GE junction** in stomach | **Tracheobronchial placement** (follows main bronchus, often RLL $\rightarrow$ pneumothorax or aspiration); coiled in esophagus | **Never feed or give meds before confirmation**; remove immediately if in airway and assess for pneumothorax |
+| **Chest Tube (WSD)** | All drainage side-holes (gap in radiopaque stripe) **inside the pleural space**; apical/anterior for PTX, basal/posterior for effusion | Side-hole in subcutaneous chest wall (subcutaneous emphysema, air leak); intraparenchymal or subdiaphragmatic injury | Withdraw/replace under sterile protocol if side-hole is extrapleural; never advance an unsterile tube further in |
+| **Pacemaker / ICD Leads** | Smooth curve via subclavian/SVC to **RA appendage** (J-loop) and **RV apex/septum** (plus coronary sinus for CRT) | Lead fracture, dislodgement ("Twiddler syndrome"), myocardial perforation (tip beyond cardiac silhouette), post-implant PTX | Obtain ECG + device interrogation; urgent echocardiography if perforation/tamponade suspected |
 
 : Verification criteria for common thoracic support devices on ward and ICU chest radiographs [@marino]. {#tbl-support-devices .striped .hover tbl-colwidths="[16,26,34,24]"}
 
@@ -230,65 +89,25 @@ flowchart LR
 Essential frontal chest radiograph landmarks and bedside support-device verification.
 :::
 
-### Chest CT Anatomy: Secondary Pulmonary Lobule and ITMIG Mediastinum
+### 1.4 Classic CXR Signs, Red Flags, and Congenital Heart Disease Patterns
 
-- **Secondary Pulmonary Lobule (SPL):** The fundamental anatomical unit on HRCT (polygonal, 1--2.5 cm diameter). Its **core** contains the centrilobular bronchiole and pulmonary arteriole; its **periphery** is bounded by interlobular septa containing pulmonary venules and lymphatics. Micronodular ($<$ 3--5 mm) CT distribution maps directly to pathophysiology [@bankier_2024]:
-  - **Centrilobular (spares pleura/fissures by 5--10 mm):** Endobronchial infection (**active pulmonary TB** with tree-in-bud, bacterial bronchiolitis), **hypersensitivity pneumonitis** (ill-defined GGO nodules), respiratory bronchiolitis.
-  - **Perilymphatic (clusters along fissures, pleura, bronchovascular bundles):** Sarcoidosis, lymphangitic carcinomatosis, silicosis/coal worker's pneumoconiosis.
-  - **Random (uniformly scattered, touches fissures/pleura without predominance):** Hematogenous spread (**miliary TB**, hematogenous metastases, disseminated fungal infection).
-- **ITMIG Cross-Sectional Mediastinal Compartments:** Standardized CT-based classification replacing older lateral-CXR schemes [@carter_2017]:
-  1. **Prevascular (Anterior):** Posterior to sternum, anterior to pericardium/great vessels. Contains thymus, fat, lymph nodes, left brachiocephalic vein. Classic masses ("4 Ts"): **thymoma/thymic neoplasm, teratoma/germ cell tumor, thyroid goiter, lymphoma** (terrible lymphoma).
-  2. **Visceral (Middle):** From anterior pericardium/great vessels to a vertical line 1 cm posterior to the anterior margin of thoracic vertebral bodies. Contains **heart, pericardium, ascending/arch/descending aorta, SVC, pulmonary arteries, trachea, carina, esophagus, and mediastinal lymph nodes**. Masses: lymphadenopathy (TB, lymphoma, metastasis), duplication cysts (bronchogenic/esophageal), vascular aneurysms.
-  3. **Paravertebral (Posterior):** Posterior to the visceral-paravertebral boundary line along the thoracic spine and paravertebral sulci. Classic masses: **neurogenic tumors** (schwannoma, neurofibroma), paraspinal abscesses (e.g., **Pott disease / tuberculous spondylodiscitis**), extramedullary hematopoiesis.
+| CXR Sign / Pattern | Radiographic Appearance | Anatomical / Pathophysiologic Basis | Primary Differential Diagnoses | Key Mimics & Pitfalls |
+| :--- | :--- | :--- | :--- | :--- |
+| **Silhouette Sign** | Loss of crisp interface between heart, aorta, or diaphragm and adjacent lung | Two contiguous structures of equal soft-tissue density erase their radiographic border | RML pneumonia (right heart border), lingula (left heart border), lower lobes (hemidiaphragm), RUL (ascending aorta) | Pectus excavatum (blurs right heart border), pericardial fat pad, Morgagni hernia |
+| **Air Bronchogram** | Branching tubular lucencies outlined by dense opaque lung | Patent conducting airways surrounded by fluid-, pus-, blood-, or cell-filled alveoli | Bacterial pneumonia, pulmonary edema, ARDS, alveolar hemorrhage, lymphoma/adenocarcinoma | Absent if proximal bronchus is obstructed by tumor or mucus plug |
+| **Kerley B Lines** | Short (1--2 cm), thin, horizontal peripheral lines perpendicular to lateral pleura at bases (@fig-kerley-b) | Edematous or infiltrated interlobular septa of peripheral secondary pulmonary lobules | Left-sided heart failure (pulmonary venous hypertension; Spec $\approx$ 95--97%), lymphangitic carcinomatosis, viral pneumonia | Mild basilar subsegmental atelectasis or fibrotic scars (thicker/irregular) |
+| **Deep Sulcus Sign** | Abnormally deep, hyperlucent, sharpened lateral costophrenic sulcus on supine AP film | Free pleural air rises anteriorly and inferiorly into anterior costophrenic recess in supine patients | **Supine pneumothorax** (trauma, post-CVC, ICU barotrauma) | Severe COPD/hyperinflation; confirm immediately with bedside thoracic USG |
+| **Golden S Sign** | S-shaped contour of elevated minor fissure (concave laterally, convex medially) | Right upper lobe collapse pulled upward around a central obstructing hilar mass | **Central bronchogenic carcinoma** causing RUL atelectasis (rarely large TB/lymphoma nodes) | Simple non-obstructive RUL collapse lacks the medial convex mass bulge |
+| **Westermark Sign / Hampton Hump** | Focal peripheral oligemia (Westermark) or pleural-based wedge opacity pointing toward hilum (Hampton hump) | Distal pulmonary arterial hypoperfusion or hemorrhagic pulmonary infarction | **Acute pulmonary embolism** (sensitivity $\approx$ 10--25%; high specificity $\approx$ 90%+) | **Absence never excludes PE**; bullous emphysema mimics oligemia |
+| **Bat-Wing / Diffuse GGO Haze** | Bilateral symmetric perihilar alveolar-interstitial opacities (@fig-cxr-pjp) | Alveolar flooding or diffuse interstitial-alveolar exudate | Cardiogenic pulmonary edema, ARDS, diffuse alveolar hemorrhage, **HIV PJP** | **10--20% of PJP and 15--20% of ADHF have a normal CXR** |
 
-### Cardiac CT Anatomy
+: High-yield chest radiograph signs and bedside diagnostic pitfalls [@harrison_2022; @wang_2005]. {#tbl-cxr-signs .striped .hover tbl-colwidths="[16,20,20,22,22]"}
 
-- **Coronary Arterial Tree:**
-  - **Left Main (LM):** Arises from the left coronary sinus; bifurcates into the **LAD** (courses in anterior interventricular groove, gives off septal perforators and diagonal branches D1--D2) and **LCx** (courses in left AV groove, gives off obtuse marginal branches OM1--OM2), occasionally trifurcating with a **ramus intermedius**.
-  - **Right Coronary Artery (RCA):** Arises from the right coronary sinus; courses in the right AV groove.
-  - **Coronary Dominance:** Defined by which vessel supplies the **posterior descending artery (PDA)** and posterolateral branches: **right-dominant ($\approx$ 80--85%)**, left-dominant ($\approx$ 8--10%, from LCx), or co-dominant ($\approx$ 5--10%).
-- **Chambers, Valves, Pericardium, and LAA:** On axial CT, the **RV** is the most anterior chamber (directly behind the sternum), the **LA** is the most posterior chamber (directly anterior to the esophagus and descending aorta), and the interventricular septum is normally convex toward the RV. Normal pericardial thickness is **$<$ 2 mm** (upper limit 4 mm). The **left atrial appendage (LAA)** projects anteriorly from the LA beneath the pulmonary artery and is a prime site for thrombus in atrial fibrillation.
-
----
-
-## 4. Core Thoracic Patterns and Classic Radiological Signs (CXR and Chest CT) {#sec-core-patterns}
-
-Using standardized **Fleischner Society Glossary** terminology ensures unambiguous communication between internists, pulmonologists, cardiologists, and radiologists [@bankier_2024]:
-
-- **Alveolar / Airspace Disease:** Homogeneous increased attenuation obscuring underlying pulmonary vessels (**consolidation**), often accompanied by **air bronchograms** and lobar/segmental boundaries (pneumonia, pulmonary edema, hemorrhage, mucinous adenocarcinoma).
-- **Interstitial & Parenchymal Patterns:**
-  - **Ground-Glass Opacity (GGO):** Hazy increased attenuation with **preserved visibility of bronchial and vascular margins** (partial alveolar filling, interstitial thickening, or partial collapse—seen in PJP, viral pneumonia, early edema, NSIP, HP, adenocarcinoma spectrum).
-  - **Reticular / Interlobular Septal Thickening:** Smooth (hydrostatic pulmonary edema, pulmonary veno-occlusive disease), nodular (lymphangitic carcinomatosis, sarcoidosis), or irregular (fibrotic ILD).
-  - **Honeycombing:** Clustered, thick-walled, air-filled subpleural cystic spaces (typically 3--10 mm) in stacked layers representing irreversible end-stage fibrosis (**UIP**).
-- **Cavitation:** Gas-filled space within a consolidation, mass, or nodule caused by tissue necrosis; thick irregular walls ($>$ 15 mm) favor malignancy or necrotizing infection (TB, *Staphylococcus*, *Klebsiella*, melioidosis), whereas thin smooth walls ($<$ 4 mm) favor benign cysts, pneumatoceles, or healed TB cavities.
-
-| Sign / Pattern (Modality) | Imaging Appearance | Anatomical / Pathophysiologic Basis | Primary Differential Diagnoses | Diagnostic Utility | Key Mimics & Pitfalls |
-| :--- | :--- | :--- | :--- | :--- | :--- |
-| **Silhouette Sign** (CXR) | Loss of crisp interface between heart, aorta, or diaphragm and adjacent lung | Two contiguous structures of equal soft-tissue density erase their radiographic border | RML pneumonia (right heart border), lingula (left heart border), lower lobes (hemidiaphragm), RUL (right paratracheal/ascending aorta) | Localizes parenchymal/pleural lesions on frontal CXR without needing CT | Pectus excavatum (blurs right heart border), pericardial fat pad, Morgagni hernia |
-| **Air Bronchogram** (CXR / CT) | Branching tubular lucencies (air-filled bronchi) outlined by dense opaque lung | Patent conducting airways surrounded by fluid-, pus-, blood-, or cell-filled alveoli | Bacterial pneumonia, pulmonary edema, ARDS, alveolar hemorrhage, pulmonary infarction, lymphoma/adenocarcinoma | Confirms **intraparenchymal** airspace disease rather than pleural/mediastinal lesion | Absent if proximal bronchus is obstructed by tumor or mucus plug |
-| **Kerley B Lines** (CXR) | Short (1--2 cm), thin, horizontal peripheral lines perpendicular to lateral pleura at lung bases (@fig-kerley-b) | Edematous or infiltrated interlobular septa of peripheral secondary pulmonary lobules | Left-sided heart failure (hydrostatic edema), lymphangitic carcinomatosis, viral/atypical pneumonia, pneumoconiosis | High specificity ($\approx$ 95--97%) for interstitial pulmonary edema in acute dyspnea | Mild basilar subsegmental atelectasis or fibrotic scars (usually thicker/irregular) |
-| **Deep Sulcus Sign** (Supine AP CXR) | Abnormally deep, hyperlucent, sharpened lateral costophrenic sulcus | In supine patients, free pleural air rises anteriorly and inferiorly into the anterior costophrenic recess | **Supine pneumothorax** (trauma, post-CVC, barotrauma in ventilated ICU patients) | Crucial clue when classic apical visceral pleural line is absent on supine films | Severe COPD/hyperinflation; verify immediately with bedside thoracic USG |
-| **Golden S Sign** (CXR / CT) | S-shaped contour of the elevated minor fissure (concave laterally, convex medially) | Right upper lobe collapse pulled upward around a central obstructing hilar mass | **Central bronchogenic carcinoma** causing RUL atelectasis (rarely large TB/lymphoma nodal compression) | High suspicion for obstructive malignancy—mandates contrast chest CT and bronchoscopy | Simple non-obstructive RUL atelectasis lacks the medial convex mass bulge |
-| **Westermark Sign / Hampton Hump** (CXR) | Focal peripheral oligemia (Westermark) or pleural-based wedge opacity with rounded apex toward hilum (Hampton hump) | Distal pulmonary arterial hypoperfusion or hemorrhagic pulmonary infarction | **Acute pulmonary embolism** (sensitivity low $\approx$ 10--25%; specificity high $\approx$ 90%+) | Helpful ancillary clue when present, but **absence never excludes PE** | Bullous emphysema (mimics oligemia); peripheral pneumonia or subpleural infarct mimics |
-| **Tree-in-Bud Pattern** (HRCT / CT) | Centrilobular branching linear opacities with clustered 2--4 mm terminal nodular "buds" | Mucus, pus, or caseating granulomatous impaction within terminal/respiratory bronchioles | **Active pulmonary TB (endobronchial spread)**, NTM, bacterial/viral bronchiolitis, aspiration, ABPA | High specificity ($>$ 90%) for **infectious small-airways disease** in ward/tropical practice | Rare vascular mimics (pulmonary tumor thrombotic microangiopathy, IV talc granulomatosis) |
-| **Halo & Reverse Halo (Atoll) Sign** (CT) | **Halo:** solid nodule surrounded by GGO rim. **Reverse halo:** central GGO surrounded by dense ring of consolidation | **Halo:** hemorrhagic infarction around angioinvasive lesion. **Reverse halo:** central alveolar inflammation with peripheral organizing exudate | **Halo:** angioinvasive aspergillosis (neutropenia), hemorrhagic mets, TB. **Reverse halo:** **organizing pneumonia (OP)**, mucormycosis (neutropenia!), pulmonary infarct, TB | Context-dependent: halo in febrile neutropenia strongly suggests invasive mold; reverse halo in immunocompetent host favors OP | Never diagnose benign OP from reverse halo in a neutropenic/diabetic host without excluding **mucormycosis** |
-| **Crazy-Paving Pattern** (HRCT) | Patchy or diffuse GGO with superimposed smooth interlobular and intralobular septal thickening ("cobblestones") | Combined alveolar filling and septal edema/infiltration | **PJP**, ARDS, hydrostatic pulmonary edema, alveolar hemorrhage, pulmonary alveolar proteinosis (PAP), COVID-19/viral pneumonia, lipoid pneumonia | Narrows differential to acute alveolar-interstitial syndromes; correlate closely with tempo and immune status | Non-specific in isolation; acute onset favors edema/infection/hemorrhage, chronic favors PAP |
-| **Signet-Ring Sign** (HRCT) | Dilated, thick-walled bronchus (ring) adjacent to a smaller pulmonary artery branch (gem); **bronchoarterial ratio $>$ 1.0** | Irreversible bronchial dilation exceeding accompanying arteriole | **Bronchiectasis** (post-TB sequelae in Indonesia, recurrent infection, ABPA, traction bronchiectasis in UIP/NSIP) | Gold-standard CT criterion for bronchiectasis | High-altitude/hypoxic vasoconstriction or pulmonary embolism (shrunken artery mimics dilated bronchus) |
-| **Saddle PE & RV:LV Ratio $\ge$ 1.0** (CTPA) | Filling defect straddling MPA bifurcation + axial RV diameter $\ge$ LV diameter + septal flattening/bowing + IVC reflux (@fig-saddle-pe) | Acute pulmonary vascular obstruction causing abrupt RV afterload elevation and ventricular interdependence | **Acute intermediate-high or high-risk PE** | Predicts early hemodynamic decompensation and 30-day mortality; triggers immediate PERT/risk triage | Chronic pulmonary hypertension / cor pulmonale (check for thick RV free wall $>$ 5 mm indicating chronicity) |
-| **Intimal Flap / Double Lumen** (CTA Aorta) | Linear low-attenuation flap separating true and false aortic lumens (often with differential contrast timing; @fig-aortic-dissection) | Intimal tear with blood dissecting into the aortic media | **Acute aortic dissection** (Stanford A involving ascending aorta vs. Stanford B distal to left subclavian) | Sensitivity 98--100%, specificity 95--98% on ECG-gated CTA [@shiga_2006] | **Aortic root pulsation artifact** on non-gated CT (blurred, limited to 1--2 slices near root); venous streak artifact |
-
-: Master reference table of classic thoracic and cardiac radiological signs and patterns [@bankier_2024; @konstantinides_2019; @shiga_2006]. {#tbl-classic-signs .striped .hover tbl-colwidths="[14,18,18,18,16,16]"}
-
-::: {.callout-important title="Critical \"Do-Not-Miss\" Thoracic Imaging Red Flags"}
-Immediately communicate verbally to the primary team and initiate emergent stabilization if any of the following are identified:
-
-- **Tension Pneumothorax:** Large pleural lucency with absent peripheral lung markings, collapsed lung, **contralateral mediastinal/tracheal shift**, and ipsilateral hemidiaphragm depression (@fig-tension-ptx). *(Ideally diagnosed clinically; never delay needle/finger decompression for CXR!)*
-- **Acute Aortic Dissection (Stanford Type A / Complicated Type B) or Rupture:** Ascending aortic intimal flap, acute IMH ($>$ 50 HU on non-contrast pass), hemopericardium, mediastinal hematoma, or end-organ malperfusion.
-- **High-Risk / Massive PE with RV Strain:** Central/saddle thrombus with **RV:LV ratio $\ge$ 1.0**, interventricular septal bowing, and IVC contrast reflux—especially with hypotension or troponin/BNP elevation.
-- **Pneumomediastinum / Esophageal Perforation (Boerhaave Syndrome):** Linear air outlining mediastinal borders, continuous diaphragm sign, subcutaneous emphysema, and left-sided pleural effusion/hydropneumothorax after violent vomiting or endoscopy.
-- **Hemopericardium / Cardiac Tamponade:** High-attenuation ($+$ 30 to $+$ 70 HU) pericardial effusion with compression of right-sided chambers, IVC dilatation, and periportal edema (confirm hemodynamic compromise via bedside echocardiography).
-- **Critical Central Airway Compression:** $>$ 50--70% tracheal luminal narrowing from mediastinal mass, thyroid goiter, or vascular ring (high risk of collapse on supine positioning or induction).
-- **Life-Threatening Device Malposition:** Esophageal or right mainstem ETT, tracheobronchial NGT, intra-arterial or intra-cardiac perforating CVC, or extrapleural chest tube side-hole.
+::: {.callout-important title="Critical CXR Red Flags Requiring Immediate Action"}
+- **Tension Pneumothorax:** Large pleural lucency without peripheral lung markings, collapsed lung edge, depressed hemidiaphragm, and **contralateral mediastinal/tracheal shift** (@fig-tension-ptx). *(Diagnose clinically; never delay decompression for CXR!)*
+- **Widened Mediastinum ($>$ 8 cm) with Apical Cap / Tracheal Shift:** Suspect acute thoracic aortic dissection, traumatic aortic injury, or mediastinal hematoma—proceed immediately to ECG-gated CTA aorta.
+- **Pneumomediastinum / Continuous Diaphragm Sign / Subdiaphragmatic Free Air:** Suspect Boerhaave esophageal rupture, tracheobronchial injury, or hollow viscus perforation.
+- **Critical Line/Tube Malposition:** Right mainstem ETT causing contralateral white-out with *ipsilateral* tracheal pull, tracheobronchial NGT, or extrapleural chest tube side-hole.
 :::
 
 ::: {#fig-cxr-classic-redflags layout-ncol=2}
@@ -300,13 +119,297 @@ Immediately communicate verbally to the primary team and initiate emergent stabi
 Classic radiographic signs of interstitial pulmonary edema versus life-threatening tension pneumothorax.
 :::
 
+#### Classic CXR Patterns in Congenital Heart Disease
+
+On frontal CXR, categorize congenital heart anomalies first by **pulmonary vascularity** (shunt plethora vs. oligemia) and **chamber contour** [@baumgartner_2021]:
+
+| Congenital Lesion | Pulmonary Vascularity | Classic CXR Sign & Cardiac Silhouette | Key Clinical / Adult Ward Correlate |
+| :--- | :--- | :--- | :--- |
+| **Atrial Septal Defect (ASD)** | Increased (shunt plethora) | **RA and RV enlargement**, prominent main pulmonary artery (MPA), small aortic knob | Often asymptomatic until 3rd--5th decade; fixed split S2, atrial arrhythmias, paradoxical embolism |
+| **Ventricular Septal Defect (VSD) / PDA** | Increased (shunt plethora) | **LA and LV enlargement** + enlarged MPA; **PDA** additionally shows a **prominent aortic knob** | Unrepaired moderate-to-large shunts progress to irreversible **Eisenmenger syndrome** |
+| **Eisenmenger Syndrome** | Central plethora + peripheral oligemia | Markedly dilated central pulmonary arteries with abrupt **peripheral "pruning"** and occasional PA wall calcification | Late adult presentation with central cyanosis, clubbing, secondary erythrocytosis, and hemoptysis (high-yield in Southeast Asia) |
+| **Tetralogy of Fallot (ToF)** | Decreased (oligemia) | **"Boot-shaped heart" (*coeur en sabot*)**: upturned cardiac apex (RVH) + concave MPA bay (@fig-tof-boot); **right-sided aortic arch** in $\approx$ 25% | Repaired adults develop severe pulmonary regurgitation, RV dilatation, and ventricular arrhythmias |
+| **Ebstein Anomaly** | Decreased or normal | **"Box-shaped heart"** (globular cardiomegaly with massive RA enlargement and narrow vascular pedicle) | Severe tricuspid regurgitation, WPW/SVT, atrialized RV, and cyanosis via ASD/PFO |
+| **Coarctation of the Aorta** | Normal | **"Figure-of-3 sign"** (pre-stenotic arch + stenotic indentation + post-stenotic dilatation); **inferior rib notching** along posterior **ribs 3--8**^a^ | Adult upper-extremity hypertension with radio-femoral delay; strongly associated with **bicuspid aortic valve (50--75%)** |
+| **TAPVR (Supracardiac)** | Increased | **"Snowman" or "Figure-of-8" sign** (vertical vein + dilated left brachiocephalic vein + dilated SVC forming upper mediastinal bulge) | Classic board CXR sign; total anomalous drainage into systemic venous circulation |
+| **Scimitar Syndrome (PAPVR)** | Asymmetric (right hypoplasia) | Curved tubular opacity along right heart border descending toward IVC (**Turkish sword / scimitar sign**) + **right lung hypoplasia** and dextroposition | Partial anomalous right pulmonary venous drainage into IVC; often an incidental adult finding mimicking right lung collapse |
+| **d-Transposition (d-TGA)** | Increased | **"Egg-on-a-string" silhouette** (narrow superior mediastinal pedicle due to anteroposterior great-vessel alignment + cardiomegaly) | Adults are typically post-arterial switch or atrial switch (Mustard/Senning baffles) |
+
+: Classic chest radiograph patterns in congenital heart disease [@baumgartner_2021; @harrison_2022]. {#tbl-chd-cxr .striped .hover tbl-colwidths="[18,16,34,32]"}
+
+^a^ Rib notching spares ribs 1--2 (supplied by costocervical trunk proximal to the coarctation) and occurs bilaterally unless an aberrant subclavian artery arises distal to the stenosis.
+
+::: {#fig-cxr-pjp-tof layout-ncol=2}
+
+![Spectrum of *Pneumocystis jirovecii* pneumonia (PJP) on CXR ranging from subtle bilateral ground-glass haze (left) to extensive perihilar alveolar-interstitial opacities mimicking pulmonary edema (right). Source: Wikimedia Commons (CC BY 4.0).](images/thoracic/cxr_pjp_ggo.jpg){#fig-cxr-pjp fig-alt="Ground glass opacities in Pneumocystis pneumonia on chest radiographs"}
+
+![Classic "boot-shaped heart" (*coeur en sabot*) in Tetralogy of Fallot on frontal CXR, showing upturned cardiac apex from right ventricular hypertrophy, concave main pulmonary artery segment, and oligemic lung fields. Source: James Heilman, MD (Wikimedia Commons, CC BY-SA 3.0).](images/thoracic/cxr_tof_boot_shaped.jpg){#fig-tof-boot fig-alt="Boot-shaped heart in Tetralogy of Fallot on CXR"}
+
+Specialized CXR patterns: opportunistic PJP in HIV and congenital Tetralogy of Fallot.
+:::
+
+### 1.5 CXR Evidence-Based Diagnostic Performance
+
+| Target Condition on CXR | Sensitivity | Specificity | $\text{LR}+$ | $\text{LR}-$ | Clinical Takeaway |
+| :--- | :--- | :--- | :--- | :--- | :--- |
+| **Community-Acquired Pneumonia** [@self_2013] | 43--70%^a^ | 80--90% | $\approx$ 3.5--5.0 | $\approx$ 0.40--0.60 | Moderate rule-in, weak rule-out; normal CXR does **not** exclude early, dehydrated, retrocardiac, atypical, or neutropenic pneumonia |
+| **Pneumothorax (Supine AP vs. Upright PA)** [@alrajab_2013] | Supine: 35--50% (pooled 40%); Upright: 75--85% | 99% | $>$ 40 | Supine: 0.60; Upright: 0.20 | Supine CXR misses $>$ 50% of occult pneumothoraces; pair with bedside thoracic USG in trauma/ICU (*Thoracic USG*) |
+| **Acute Heart Failure** (venous congestion / interstitial edema) [@wang_2005] | Congestion: 54%; Edema: 34%; Cardiomegaly: 74% | Congestion: 96%; Edema: 97%; Cardiomegaly: 78% | 12.0 / 12.7 / 3.3 | 0.48 / 0.68 / 0.33 | Pulmonary venous congestion and interstitial edema strongly rule in ADHF, but **15--20% of ADHF patients have a normal CXR** |
+| **Pleural Effusion** (Supine AP vs. Upright PA) [@mcgee_2018] | Supine: 39--65%; Upright PA: $\approx$ 80--82% | 81--90% | $\approx$ 4.5--6.0 | $\approx$ 0.20--0.45 | Upright PA requires $\approx$ 150--200 mL to blunt the lateral costophrenic angle; lateral decubitus or USG detects $<$ 50 mL |
+
+: Evidence-based diagnostic performance of plain chest radiography. {#tbl-cxr-accuracy .striped .hover tbl-colwidths="[24,16,13,10,10,27]"}
+
+^a^ In ED cohorts benchmarked against chest CT, portable/frontal CXR sensitivity for pulmonary opacities can be as low as 43.5% with substantial inter-observer variability [@self_2013].
+
+---
+
+## 2. Thoracic and Cardiac CT: Modality Overview, Physics, and Contrast Safety {#sec-ct-physics-safety}
+
+From this section onward, the chapter focuses exclusively on **cross-sectional Chest CT and Cardiac CT** protocols, workstation operations, pathology, and clinical integration [@abbara_2016; @gulati_2021; @harrison_2022].
+
+### 2.1 CT Protocol Comparison
+
+| CT Protocol | Primary Ward & ED Indications | Contrast & Acquisition Essentials | Effective Dose (mSv) | Key Limitations |
+| :--- | :--- | :--- | :--- | :--- |
+| **Non-Contrast Chest CT** | Pulmonary nodule follow-up, emphysema/bullae, calcifications, acute IMH pre-contrast pass, or severe contrast contraindication | Volumetric helical; no IV contrast | $\approx$ 1.5--5.0^a^ | Limited evaluation of hilar/mediastinal nodes, vascular lumen, and pleural enhancement |
+| **Contrast-Enhanced Chest CT** | Lung cancer staging, mediastinal/hilar masses, necrotizing pneumonia, empyema, and pleural thickening | Portal/venous delay ($\approx$ 35--60 s) after IV iodinated contrast | $\approx$ 5.0--7.0 | Suboptimal for subtle coronary lesions or dedicated pulmonary arterial timing |
+| **HRCT (High-Resolution CT)** | Suspected ILD (UIP, NSIP, OP, HP), bronchiectasis, small-airways disease, and immunocompromised/HIV lung infection | Thin slices ($\le$ 1.0--1.5 mm), sharp kernel; non-contrast; add expiratory/prone views as needed | $\approx$ 1.5--3.0 | Does not exclude PE or evaluate mediastinal vascular pathology |
+| **CTPA / CTA Thoracic Aorta** | Acute PE (CTPA) or acute aortic syndrome: dissection, IMH, PAU (CTA aorta) | High-flow IV bolus (4--5 mL/s) + bolus tracking ($\ge$ 250 HU in MPA/aorta); CTA aorta requires non-contrast pass + ECG-gating of root | $\approx$ 5.0--10.0 | Contrast exposure, respiratory/pulsation artifacts; subsegmental PE overdiagnosis |
+| **Cardiac CT (CACS & CCTA)** | Primary prevention risk stratification (CACS); rule-out obstructive CAD in low-to-intermediate risk chest pain (CCTA); pre-TAVR, PHV, CHD | CACS: non-contrast, 120 kVp, 3 mm, prospective ECG-triggered. CCTA: 0.5--0.75 mm, 5--7 mL/s contrast + saline chaser, target HR $<$ 60--65 bpm + SL nitroglycerin | CACS: $\approx$ 1.0--1.5; CCTA: 1.0--5.0 (prospective)^b^ vs 8.0--12.0 (retrospective) | Heavy calcification (CACS $>$ 400--1000) causes blooming; degraded by rapid AF or motion |
+
+: Comparison of thoracic and cardiac CT protocols and effective radiation doses [@abbara_2016; @harrison_2022]. {#tbl-ct-modality-comparison .striped .hover tbl-colwidths="[18,26,26,13,17]"}
+
+^a^ Low-dose chest CT protocols (lung cancer screening or nodule follow-up) deliver $\approx$ 1.0--1.5 mSv; standard non-contrast diagnostic chest CT averages $\approx$ 4.0--5.0 mSv.
+^b^ Prospective Step & Shoot or high-pitch dual-source CCTA at HR $<$ 60 bpm typically achieves 1.0--2.5 mSv.
+
+### 2.2 Hounsfield Units (HU) and CT Windowing
+
+Computed tomography quantifies linear X-ray attenuation on the **Hounsfield Unit (HU)** scale, calibrated to water ($0$ HU) and air ($-1000$ HU). Every chest CT must be systematically reviewed across three core **window width (WW)** and **window level (WL)** presets.
+
+| Tissue / Substance | Typical Attenuation (HU) | Practical Ward / Diagnostic Meaning |
+| :--- | :--- | :--- |
+| **Air** | $-1000$ | Trachea, pneumothorax, pneumomediastinum, gas-forming abscess, bulla |
+| **Aerated Lung Parenchyma** | $-900$ to $-700$ | Emphysema approaches $-950$ HU; ground-glass opacity rises toward $-500$ to $-300$ HU |
+| **Fat** | $-120$ to $-50$ | Mediastinal/epicardial fat, lipoma, mature teratoma, Morgagni hernia, lipoid pneumonia |
+| **Water / Simple Effusion** | $0$ to $+20$ | Transudative pleural effusion, simple pericardial effusion, benign mediastinal cyst |
+| **Exudate / Chylothorax / Pus** | $+15$ to $+30$ | Complicated parapneumonic effusion or empyema (correlate with pleural enhancement and Light's criteria) |
+| **Acute Blood / Hemothorax** | $+30$ to $+70$ | Acute hemothorax, hemopericardium, or acute aortic intramural hematoma ($>$ 50 HU on non-contrast scan) |
+| **Soft Tissue / Muscle / Plaque** | $+40$ to $+60$ | Consolidation, solid nodule, lymph nodes, myocardium; low-attenuation high-risk coronary plaque $<$ 30 HU |
+| **Calcification / Bone / Contrast** | $+130$ to $> +1000$ | Coronary calcium threshold $\ge$ 130 HU; prosthetic pannus $\ge$ 145 HU; optimal arterial contrast $\ge$ 250 HU; cortical bone $\approx$ $+700$ to $+1000$ HU |
+
+: Reference Hounsfield Unit (HU) attenuation values for thoracic and cardiac CT interpretation. {#tbl-hu-values .striped .hover tbl-colwidths="[25,20,55]"}
+
+| CT Window Preset | Window Width (WW) | Window Level (WL) | Primary Structures Evaluated |
+| :--- | :--- | :--- | :--- |
+| **Lung Window** | 1500--1600 HU | $-600$ to $-700$ HU | Lung parenchyma, secondary pulmonary lobules, bronchovascular bundles, interlobar fissures, airways, pneumothorax, and subpleural nodules |
+| **Mediastinal / Soft-Tissue Window** | 350--400 HU | $+40$ to $+50$ HU | Heart, pericardium, thoracic aorta, pulmonary arteries, lymph nodes, esophagus, pleural thickening/effusion, and chest wall soft tissues |
+| **Bone Window** | 2000--2500 HU | $+400$ to $+500$ HU | Thoracic spine, ribs, sternum, lytic/sclerotic metastases, and dense intralesional or vascular calcifications |
+
+: Standard thoracic CT window settings and anatomical targets. {#tbl-ct-windows .striped .hover tbl-colwidths="[22,18,18,42]"}
+
+### 2.3 Iodinated Contrast Safety (ACR/NKF Consensus)
+
+The **ACR/NKF 2020 consensus** distinguishes **Contrast-Associated AKI (CA-AKI)** (any AKI within 48 hours of contrast regardless of cause) from true **Contrast-Induced AKI (CI-AKI)** (causal nephrotoxicity, which is rare with modern IV LOCM/IOCM when eGFR $\ge$ 30 mL/min/1.73 m$^2$) [@davenport_2020; @acr_contrast_2024]:
+
+- **Renal Prophylaxis Thresholds:**
+  - **eGFR $\ge$ 45 mL/min/1.73 m$^2$:** Negligible risk of CI-AKI; no IV hydration prophylaxis required.
+  - **eGFR 30--44 mL/min/1.73 m$^2$:** Low risk; prophylaxis not routinely required for IV contrast (individualize if volume depleted or solitary kidney).
+  - **eGFR $<$ 30 mL/min/1.73 m$^2$ or Active AKI:** Administer **isotonic saline (0.9% NaCl)** at 1 mL/kg/h (or 300--500 mL bolus if urgent) for 3--4 hours before and 4--6 hours after contrast if euvolemic (avoid overload in ADHF). Oral N-acetylcysteine and prophylactic hemodialysis are **not** recommended [@davenport_2020].
+  - **Life-Threatening Emergencies:** Never delay or withhold emergent CTPA or CTA aorta solely for renal function when suspected massive PE or aortic dissection threatens life.
+- **Metformin Management:** No need to hold metformin if **eGFR $\ge$ 30 mL/min/1.73 m$^2$** without AKI. If **eGFR $<$ 30 mL/min/1.73 m$^2$ or AKI**, hold metformin at contrast administration for **48 hours** and restart only after renal function is confirmed stable [@acr_contrast_2024].
+- **Contrast Hypersensitivity Premedication:** **Seafood/shellfish or topical povidone-iodine allergy is NOT a contraindication** and does not require premedication. For prior moderate-to-severe allergic-like reactions to iodinated contrast when non-contrast alternatives fail, switch contrast agent and give **prednisone 50 mg PO** at 13 h, 7 h, and 1 h prior plus **diphenhydramine 50 mg** PO/IV 1 h prior (urgent regimen: IV hydrocortisone 200 mg q4h until scan + diphenhydramine 50 mg IV 1 h prior) [@acr_contrast_2024].
+
+---
+
+## 3. Systematic CT Interpretation and Philips Ingenuity CT Workstation Operations {#sec-ct-systematic-philips}
+
+### 3.1 Systematic Chest CT and Cardiac CT Interpretation Workflow
+
+- **Chest CT / CTPA Quality Audit:** Confirm full craniocaudal coverage (lung apices through adrenal glands), absence of respiratory motion or streak artifacts, and **luminal opacification $\ge$ 250 HU** in the MPA (CTPA) or thoracic aorta (CTA) [@abbara_2016].
+- **Cardiac CT (CCTA) Quality Audit:** Confirm **HR $<$ 60--65 bpm**, regular sinus rhythm (minimal stair-step artifact), sublingual nitroglycerin vasodilation, coronary attenuation $\ge$ 250--300 HU, and check alternate cardiac phases before labeling any segment non-diagnostic [@abbara_2016; @cury_2022].
+
+```{mermaid}
+flowchart LR
+    A["1. CT Technical Audit<br/>Verify Coverage &amp; Windows<br/>CTPA/CTA: HU &ge; 250<br/>CCTA: HR &lt; 65 bpm, Gating"] --> B["2. Structured Anatomical Sweep<br/>Chest CT: Scout &rarr; Airways &rarr;<br/>Lungs &rarr; Mediastinum &rarr; Pleura<br/>Cardiac: CACS &rarr; Coronaries &rarr; Valves"]
+    B --> C["3. Synthesis &amp; Structured Report<br/>Screen Critical Red Flags<br/>Apply Fleischner / CAD-RADS 2.0<br/>Full-FOV Extracardiac Check"]
+```
+
+::: {.panel-tabset}
+
+#### Chest CT Search Pattern
+1. **Scout / Topogram:** Reveals overall lung volume, foreign bodies, cervical/abdominal extensions, and gross alignment.
+2. **Airways (Lung Window):** Trace trachea, carina, lobar/segmental bronchi, and bronchioles for wall thickening, impaction, stenosis, or bronchiectasis.
+3. **Lung Parenchyma (Lung Window + Coronal/Sagittal MPR):** Scroll lobe by lobe; use **MIP** (maximum intensity projection) for small pulmonary nodules and **MinIP** (minimum intensity projection) for emphysema, air trapping, and cysts.
+4. **Mediastinum & Great Vessels (Soft-Tissue Window):** Inspect thyroid, prevascular space, lymph node stations, esophagus, aorta (root to hiatus), pulmonary arteries (main to subsegmental), SVC/IVC, heart, and pericardium.
+5. **Pleura, Chest Wall & Bones (Lung + Soft-Tissue + Bone Windows):** Check pleural fluid/thickening, pneumothorax, axillae, ribs, and thoracic spine (sagittal view for compression fractures).
+6. **Upper Abdomen (Soft-Tissue Window):** Review liver dome, spleen, adrenals, kidneys, stomach, and gallbladder (critical in dengue plasma leakage and oncology staging).
+
+#### Cardiac CT Search Pattern
+1. **Non-Contrast CACS Pass (if acquired):** Quantify total and per-vessel Agatston score; note aortic/mitral annular and pericardial calcification.
+2. **Global Quality & Coronary Origin:** Check contrast opacification, step/motion artifacts, aortic root dimensions, coronary ostia, anomalous origins/courses, and coronary dominance.
+3. **Per-Vessel Coronary Analysis (18-Segment SCCT Model):** Trace LM $\rightarrow$ LAD/diagonals $\rightarrow$ LCx/OMs $\rightarrow$ RCA/PDA/PLV using axial slices plus **curved MPR (cMPR)** and cross-sectional views perpendicular to centerline.
+4. **Plaque & Stenosis Grading (CAD-RADS 2.0):** Classify maximal luminal stenosis (0--5), plaque composition, plaque burden (P1--P4), high-risk plaque features (HRP), and stents/grafts.
+5. **Non-Coronary Cardiac Structures:** Evaluate chamber sizes, myocardial thickness/hypoperfusion, interventricular septum, native/prosthetic valves, congenital shunts, pericardium, and LAA.
+6. **Extracardiac Review (Full FOV):** Always inspect the lungs, mediastinum, thoracic aorta, chest wall, and upper abdomen on the wide field-of-view reconstruction [@cury_2022].
+
+#### CT Reporting Templates
+**Normal Chest CT:**
+> **TECHNIQUE:** Volumetric helical CT thorax with IV contrast; diagnostic vascular opacification.
+> **FINDINGS:** Central airways are patent. Lung parenchyma is clear without consolidation, GGO, suspicious nodule, or fibrosis. No pleural effusion or pneumothorax. Mediastinal/hilar nodes $<$ 10 mm short axis. Heart, pericardium, thoracic aorta, and pulmonary arteries are normal. Osseous structures and upper abdomen are unremarkable.
+> **IMPRESSION:** Normal contrast-enhanced CT thorax.
+
+**Normal CCTA / CACS:**
+> **TECHNIQUE:** Prospective ECG-triggered CCTA; mean HR 58 bpm (sinus rhythm) after metoprolol 50 mg PO and nitroglycerin 0.4 mg SL. Diagnostic quality.
+> **FINDINGS:** Agatston CACS = 0. Right-dominant circulation; normal coronary origins/courses. LM, LAD, LCx, RCA, and major branches are free of plaque and stenosis. Chambers, valves, pericardium, ascending aorta, and full-FOV extracardiac structures are normal.
+> **IMPRESSION:** Normal CCTA (**CAD-RADS 0**; Agatston CACS = 0).
+
+**Abnormal CTPA Example:**
+> **FINDINGS:** Large saddle embolus at MPA bifurcation extending into bilateral lobar/segmental branches; axial **RV:LV ratio = 1.35**, leftward septal bowing, and IVC/hepatic vein contrast reflux; peripheral RLL wedge infarct.
+> **IMPRESSION:** Acute extensive bilateral PE with saddle thrombus and CT signs of **RV strain** (critical finding verbally communicated).
+
+#### CT Video Demonstrations
+{{< video https://www.youtube.com/watch?v=tJPfcmA-WWs title="Introduction to CT Chest - Anatomy and Approach (Navigating Radiology)" >}}
+
+{{< video https://www.youtube.com/watch?v=9TdBLnSjACA title="How I Read a Chest CT (Thoracic Radiology)" >}}
+
+{{< video https://www.youtube.com/watch?v=cvt3mfb6rp8 title="Understanding the Coronary CTA Report: CAD-RADS (SCCT)" >}}
+
+**Key Teaching Points:** Master cross-sectional anatomy across lung/soft-tissue/bone windows, use a fixed search checklist to prevent satisfaction-of-search misses, and report CCTA using standardized **CAD-RADS 2.0** stenosis + plaque burden (`P1--P4`) + modifiers.
+
+:::
+
+### 3.2 Philips Ingenuity CT and IntelliSpace Portal (ISP): Radiologist Operating Guide {#sec-philips-ingenuity}
+
+Many tertiary and referral hospitals in Indonesia operate the **Philips Ingenuity CT (64/128-slice Core/Elite)** paired with the **Philips IntelliSpace Portal (ISP)** thin-client workstation. Understanding scanner-side acquisition/reconstruction parameters and workstation post-processing directly improves diagnostic confidence and eliminates preventable artifacts.
+
+#### Scanner-Side Acquisition and Reconstruction Essentials (Ingenuity CT)
+
+- **iPatient & ExamCards:** Standardized protocol cards (*ExamCards*) pre-define both scan acquisition and automated post-processing outputs (thin axials, coronal/sagittal MPRs, MIPs) routed directly to ISP/PACS.
+- **Dose & Contrast Integration:**
+  - **DoseRight (ACS / Z-DOM / 3D-DOM):** Automated tube current modulation tailored to patient attenuation on the lateral/frontal surview; verify proper vertical isocentering on the surview to avoid dose inflation or peripheral noise.
+  - **SyncRight & Bolus Tracking:** Links the power injector directly to the scanner console. Place the **bolus-tracking ROI** in the **main pulmonary artery** (CTPA, trigger $\approx$ 100--120 HU) or **ascending/descending thoracic aorta** (CTA aorta / CCTA, trigger $\approx$ 120--150 HU).
+- **Cardiac Gating Modes on Ingenuity:**
+  - **Step & Shoot Cardiac (Prospective Axial Triggering):** Preferred low-dose protocol ($\approx$ 1--3 mSv) for stable sinus rhythm **HR $<$ 60--65 bpm**; includes real-time prospective arrhythmia rejection that pauses exposure during premature beats.
+  - **Retrospective ECG-Tagging (RateResponsive CV Toolkit):** Continuous helical scan with ECG-based dose modulation and **Adaptive Multicycle Reconstruction**; required for irregular rhythms, uncontrolled HR, or 4D functional/valvular cine analysis.
+- **Iterative Reconstruction (`iDose4` vs. `IMR`) — Critical HU Impact for Radiologists:** Philips **iDose4** (hybrid iterative, Levels 1--6) and **IMR** (*Iterative Model Reconstruction*, knowledge-based model-based IR) dramatically reduce image noise at low kVp (80--100 kVp). **Crucially, select the correct IMR image definition because edge-enhancing cardiac kernels alter Hounsfield Unit (HU) values:**
+
+| Philips IMR Image Definition | Equivalent `iDose4` Filter | Recommended Clinical Application | Effect on HU Value & Critical Pitfall |
+| :--- | :--- | :--- | :--- |
+| **Cardiac Routine** | `iDose4` with XCC / CC | Routine **CCTA** (sharp vessel edges with luminal enhancement) | **Increases HU value** — **DO NOT use for Agatston CACS** (falsely inflates calcium score) |
+| **Cardiac Sharp** | High-resolution cardiac | **Coronary stents**, small heavily calcified plaques, high-detail CCTA | **May increase HU value** — reduces stent blooming but increases background noise |
+| **Body Soft Tissue** | Standard soft-tissue | **Coronary Calcium Scoring (CACS)**, myocardium, delayed enhancement, mediastinum | **No effect on HU value** — preserves accurate 130 HU Agatston threshold and low-contrast soft-tissue detail |
+| **Body Routine** | `iDose4` with CB / XCB | General contrast Chest CT, CTPA, CTA aorta, unenhanced vessel analysis | **No effect on HU value** — reliable for HU measurement of effusions, IMH, and plaque attenuation |
+| **Body SharpPlus** | Lung / bone sharp kernel | **HRCT lung parenchyma** and **bone window** fine-detail review | **May increase HU value** — never use for mediastinal soft-tissue or plaque HU quantification |
+
+: Philips Ingenuity CT `IMR` and `iDose4` reconstruction definitions and their quantitative impact on HU values. {#tbl-philips-imr .striped .hover tbl-colwidths="[20,18,32,30]"}
+
+#### Radiologist Post-Processing Workflow on Philips IntelliSpace Portal (ISP)
+
+```{mermaid}
+flowchart LR
+    A["1. Patient Directory (ISP)<br/>Load Thin-Slice (0.6-0.9 mm)<br/>Verify Full-FOV Series &amp;<br/>Correct IMR / iDose4 Series"] --> B["2. Launch Dedicated App<br/>Thorax: CT Viewer / PAA / LNA<br/>Cardiac: Heartbeat-CS &rarr;<br/>Comprehensive Cardiac (CCA)"]
+    B --> C["3. Inspect, Edit &amp; Export<br/>Verify Centerlines / ECG Phase<br/>Grade Stenosis, RV:LV, Nodules<br/>Save Key Snapshots to PACS"]
+```
+
+::: {.panel-tabset}
+
+#### Thorax & CTPA (PAA / LNA)
+1. **Multi-Window Review (`CT Viewer`):** Load thin-slice (0.67--1.0 mm) `Body Routine` (mediastinum) and `Body SharpPlus` (lung) series simultaneously. Toggle **Slab MIP (5--10 mm)** to make peripheral lung nodules and vessels pop out, and **MinIP** to accentuate emphysema, cysts, and expiratory air trapping.
+2. **Pulmonary Embolism (`CT Pulmonary Artery Analysis / PAA`):**
+   - Launch **PAA** on the bolus-tracked CTPA dataset to run automated pulmonary arterial tree segmentation down to segmental/subsegmental branches.
+   - Scroll along curved/straightened vessel views to confirm true intraluminal filling defects (distinguishing mucus-filled bronchi or lymph nodes).
+   - Use built-in **RV/LV cardiac measurement tools** to extract the axial **RV:LV diameter ratio** ($\ge$ 1.0) and chamber volumes, and optionally toggle **PE CAD** strictly as a *second reader* after your primary read.
+3. **Pulmonary Nodules (`CT Lung Nodule Assessment / LNA`):** Click a target nodule for automated 3D volumetric segmentation, diameter measurement (mean of long/short axis per Fleischner 2017), and longitudinal **volume doubling time (VDT)** comparison against prior exams.
+
+#### Cardiac CT (Heartbeat-CS & CCA)
+1. **Calcium Scoring (`Heartbeat-CS`):**
+   - Load the **non-contrast 3 mm `Body Soft Tissue`** (or standard FBP/iDose) series—never the `Cardiac Routine` IMR series.
+   - Verify the **130 HU** color-overlay threshold; click and assign each calcified focus manually to **LM, LAD, LCx, or RCA** (exclude aortic wall, mitral annular, pericardial, and valvular calcium from the coronary Agatston total; score aortic valve separately for AVCS).
+2. **Coronary Analysis (`Comprehensive Cardiac Analysis / CCA`):**
+   - ISP automatically extracts the **3D Coronary Tree** (VR), **Cardiac Globe / Vessel Views**, and **Curved MPR (cMPR)** for LM, LAD, LCx, and RCA.
+   - **Mandatory Manual Verification:** Always inspect auto-tracked centerlines—software frequently jumps across bridging veins, heavy calcifications, or total occlusions; manually add seed points/edit centerlines where tracking breaks.
+   - Rotate the **cMPR 360 degrees** and inspect **perpendicular cross-sections** at the tightest narrowing vs. proximal/distal normal reference lumen to grade **CAD-RADS 2.0** stenosis, measure low-attenuation plaque ($<$ 30 HU), and calculate remodeling index.
+   - Inspect **Full-FOV Axial Slices** in `CT Viewer` before signing off to avoid missing lung cancer, PE, or aortic pathology.
+
+#### ECG Editing & Motion Rescue
+When coronary segments show blurring or stair-step misregistration on Ingenuity CT:
+
+1. **Multi-Phase Inspection:** In retrospective or padded prospective scans, scroll through reconstructed **R--R phases** (typically **70%, 75%, 78%** mid-diastole for HR $<$ 65 bpm; **35--45%** end-systole for HR $>$ 70 bpm or rapid RCA motion). Note that the **RCA** often looks sharpest in end-systole while the **LAD** is sharpest in mid-diastole.
+2. **ECG-Tag Editing (Scanner Console / ISP):** Open the **ECG Editor** when a single premature ventricular/atrial contraction (PVC/PAC) or faulty R-wave trigger causes a horizontal stair-step slab offset; **disable/delete the ectopic beat** or manually shift the R-peak tag, then trigger an **off-line retrospective reconstruction** without re-scanning the patient.
+3. **Blooming Mitigation:** For dense calcium or stents, switch to the **`Cardiac Sharp`** reconstruction and widen the vascular window (e.g., **WW 1200--1500 / WL 300--400 HU**) to inspect the true residual lumen inside the stent/calcified wall.
+
+#### TAVR, PHV & EP Planning
+- **Pre-TAVR (`CT TAVI / Aortic Valve Analysis`):** Load the **mid-systolic phase (20--40% R--R)**; align the double-oblique **basal virtual annular plane** connecting the three lowest cusp hinge points (nadir of RCC, LCC, NCC) to measure annular area, perimeter, and coronary ostial heights; use **AVA (Advanced Vessel Analysis)** on the non-gated run to measure minimal iliofemoral diameters and tortuosity.
+- **4D Prosthetic Valve Cine:** Load all 10--20 reconstructed phases (0--95% R--R) in cine loop mode on double-oblique en-face and long-axis planes to measure mechanical disk opening angles or detect bioprosthetic **HALT / RLM** and thrombus ($<$ 90--145 HU) vs. pannus ($\ge$ 145 HU).
+- **EP Ablation (`CT EP Planning`):** Semi-automatic 3D segmentation of the **left atrium, pulmonary vein ostia/variants, and LAA** (always review the 60--90 s delayed phase to exclude LAA thrombus before export to electroanatomic mapping systems).
+
+:::
+
+| Philips ISP Application | Primary Clinical Task | Key Radiologist Controls & Deliverables |
+| :--- | :--- | :--- |
+| **CT Viewer (MPR / MIP / MinIP)** | General Chest CT, HRCT, full-FOV extracardiac review | Lung/mediastinal/bone presets; 5--10 mm slab MIP (nodules) and MinIP (air trapping/cysts) |
+| **CT Pulmonary Artery Analysis (PAA)** | Acute & chronic PE (CTPA) | Automated PA tree tracking, straightened vessel views, **RV:LV ratio** quantification, optional PE CAD second reader |
+| **CT Lung Nodule Assessment (LNA)** | Incidental nodule & oncology follow-up | 3D volumetric segmentation, Fleischner mean diameter, longitudinal **volume doubling time (VDT)** |
+| **Heartbeat-CS** | Agatston CACS & AVCS | Non-contrast 3 mm `Body Soft Tissue` series; 130 HU threshold; per-vessel coronary vs. separate aortic valve scoring |
+| **Comprehensive Cardiac Analysis (CCA)** | CCTA & CAD-RADS 2.0 reporting | 3D coronary VR, auto-centerline cMPR (verify manually), cross-sectional % stenosis, plaque HU, and functional LV EF (if retrospective) |
+| **Advanced Vessel Analysis (AVA) / TAVI / EP** | CTA Aorta, pre-TAVR, AF ablation | True/false lumen tracking, systolic aortic annulus sizing, coronary ostial height, iliofemoral runoff, LA/PV 3D export |
+
+: Quick reference matrix of Philips IntelliSpace Portal (ISP) applications for thoracic and cardiac CT reading. {#tbl-philips-isp-apps .striped .hover tbl-colwidths="[28,26,46]"}
+
+---
+
+## 4. Chest CT Radiological Anatomy and Core Thoracic Patterns {#sec-chest-ct-anatomy-patterns}
+
+### 4.1 Secondary Pulmonary Lobule and ITMIG Mediastinal Compartments
+
+- **Secondary Pulmonary Lobule (SPL):** The fundamental anatomical unit on HRCT (polygonal, 1--2.5 cm diameter). Its **core** contains the centrilobular bronchiole and pulmonary arteriole; its **periphery** is bounded by interlobular septa containing pulmonary venules and lymphatics. Micronodular ($<$ 3--5 mm) CT distribution maps directly to pathophysiology [@bankier_2024]:
+  - **Centrilobular (spares pleura/fissures by 5--10 mm):** Endobronchial infection (**active pulmonary TB** with tree-in-bud, bacterial bronchiolitis), **hypersensitivity pneumonitis** (ill-defined GGO nodules), respiratory bronchiolitis.
+  - **Perilymphatic (clusters along fissures, pleura, bronchovascular bundles):** Sarcoidosis, lymphangitic carcinomatosis, silicosis/coal worker's pneumoconiosis.
+  - **Random (uniformly scattered, touches fissures/pleura without predominance):** Hematogenous spread (**miliary TB**, hematogenous metastases, disseminated fungal infection).
+- **ITMIG Cross-Sectional Mediastinal Compartments:** Standardized CT-based classification replacing older lateral-CXR schemes [@carter_2017]:
+  1. **Prevascular (Anterior):** Posterior to sternum, anterior to pericardium/great vessels. Contains thymus, fat, lymph nodes, left brachiocephalic vein. Classic masses ("4 Ts"): **thymoma/thymic neoplasm, teratoma/germ cell tumor, thyroid goiter, lymphoma**.
+  2. **Visceral (Middle):** From anterior pericardium/great vessels to a vertical line 1 cm posterior to the anterior margin of thoracic vertebral bodies. Contains **heart, pericardium, ascending/arch/descending aorta, SVC, pulmonary arteries, trachea, carina, esophagus, and mediastinal lymph nodes**. Masses: lymphadenopathy (TB, lymphoma, metastasis), duplication cysts (bronchogenic/esophageal), vascular aneurysms.
+  3. **Paravertebral (Posterior):** Posterior to the visceral-paravertebral boundary line along the thoracic spine and paravertebral sulci. Classic masses: **neurogenic tumors** (schwannoma, neurofibroma), paraspinal abscesses (e.g., **Pott disease / tuberculous spondylodiscitis**), extramedullary hematopoiesis.
+
+### 4.2 Fleischner Society CT Patterns and Master Chest CT Signs
+
+Using standardized **Fleischner Society Glossary** terminology ensures unambiguous communication across specialties [@bankier_2024]:
+
+- **Consolidation:** Homogeneous increased attenuation obscuring underlying vessels and airway walls, often with air bronchograms.
+- **Ground-Glass Opacity (GGO):** Hazy increased attenuation with **preserved visibility of bronchial and vascular margins** (partial alveolar filling, interstitial thickening, or partial collapse).
+- **Reticular / Septal Thickening:** Smooth (hydrostatic edema), nodular (lymphangitic carcinomatosis, sarcoidosis), or irregular (fibrotic ILD).
+- **Honeycombing:** Clustered, thick-walled, subpleural cystic airspaces (3--10 mm) in stacked layers representing irreversible end-stage fibrosis (**UIP**).
+- **Cavitation:** Gas-filled necrotic space within a consolidation/mass; thick irregular walls ($>$ 15 mm) favor malignancy or necrotizing infection (TB, *Staphylococcus*, *Klebsiella*, melioidosis), whereas thin smooth walls ($<$ 4 mm) favor benign cysts, pneumatoceles, or healed TB cavities.
+
+| Chest CT Sign / Pattern | CT Appearance | Pathophysiologic Basis | Primary Differential Diagnoses | Diagnostic Utility | Key Mimics & Pitfalls |
+| :--- | :--- | :--- | :--- | :--- | :--- |
+| **Tree-in-Bud Pattern** (HRCT) | Centrilobular branching linear opacities with clustered 2--4 mm terminal nodular "buds" | Mucus, pus, or caseating granulomatous impaction within terminal/respiratory bronchioles | **Active pulmonary TB (endobronchial spread)**, NTM, bacterial/viral bronchiolitis, aspiration, ABPA | High specificity ($>$ 90%) for **infectious small-airways disease** in Indonesian/tropical practice | Rare vascular mimics (pulmonary tumor thrombotic microangiopathy, IV talc granulomatosis) |
+| **Halo & Reverse Halo (Atoll) Sign** | **Halo:** solid nodule rimmed by GGO. **Reverse halo:** central GGO rimmed by dense consolidation ring | **Halo:** hemorrhagic infarction around angioinvasive lesion. **Reverse halo:** central alveolar inflammation + peripheral organizing exudate | **Halo:** angioinvasive aspergillosis (neutropenia), hemorrhagic mets, TB. **Reverse halo:** **organizing pneumonia (OP)**, mucormycosis (neutropenia!), pulmonary infarct, TB | Context-dependent: halo in febrile neutropenia strongly suggests invasive mold; reverse halo in immunocompetent host favors OP | Never call reverse halo benign OP in a neutropenic or DKA patient without excluding **mucormycosis** |
+| **Crazy-Paving Pattern** (HRCT) | Patchy or diffuse GGO with superimposed smooth interlobular and intralobular septal thickening | Combined alveolar filling and septal edema/infiltration | **PJP**, ARDS, hydrostatic edema, alveolar hemorrhage, pulmonary alveolar proteinosis (PAP), COVID-19/viral pneumonia, lipoid pneumonia | Narrows differential to acute alveolar-interstitial syndromes; correlate with tempo and immune status | Acute onset favors edema/infection/hemorrhage; chronic indolent course favors PAP |
+| **Signet-Ring Sign** (HRCT) | Dilated, thick-walled bronchus (ring) adjacent to smaller pulmonary artery (gem); **bronchoarterial ratio $>$ 1.0** | Irreversible bronchial dilation exceeding accompanying arteriole | **Bronchiectasis** (post-TB sequelae in Indonesia, recurrent infection, ABPA, traction bronchiectasis in UIP/NSIP) | Gold-standard CT criterion for bronchiectasis (plus lack of peripheral tapering) | Hypoxic vasoconstriction or PE (shrunken artery mimics dilated bronchus) |
+| **Split Pleura Sign** (Contrast CT) | Thickened, brightly enhancing visceral and parietal pleural layers separated by lenticular fluid | Fibrinous/purulent pleural inflammation with neovascularity | **Empyema**, complicated parapneumonic effusion, tuberculous pleuritis, hemothorax | High specificity for **exudative/infected pleural space** requiring drainage | Malignant pleural thickening is usually nodular/circumferential rather than smooth |
+| **Saddle PE & RV:LV Ratio $\ge$ 1.0** (CTPA) | Filling defect straddling MPA bifurcation + axial RV $\ge$ LV diameter + septal bowing + IVC reflux (@fig-saddle-pe) | Acute pulmonary vascular obstruction causing abrupt RV afterload elevation and ventricular interdependence | **Acute intermediate-high or high-risk PE** | Predicts early hemodynamic decompensation and 30-day mortality; triggers PERT/risk triage | Chronic pulmonary hypertension / cor pulmonale (check for thick RV free wall $>$ 5 mm indicating chronicity) |
+| **Intimal Flap / Double Lumen** (CTA Aorta) | Linear low-attenuation flap separating true and false aortic lumens (@fig-aortic-dissection) | Intimal tear with blood dissecting into the aortic media | **Acute aortic dissection** (Stanford Type A vs. Type B) | Sensitivity 98--100%, specificity 95--98% on ECG-gated CTA [@shiga_2006] | **Aortic root pulsation artifact** on non-gated CT (blurred, confined to 1--2 slices near root) |
+
+: Master reference table of high-yield Chest CT radiological signs and patterns [@bankier_2024; @konstantinides_2019; @shiga_2006]. {#tbl-ct-classic-signs .striped .hover tbl-colwidths="[14,18,18,18,16,16]"}
+
+::: {.callout-important title="Critical \"Do-Not-Miss\" Chest CT Red Flags"}
+Immediately communicate verbally to the primary team if any of the following are detected on Chest CT:
+
+- **Acute Aortic Dissection (Stanford Type A / Complicated Type B) or Rupture:** Ascending aortic intimal flap, acute IMH ($>$ 50 HU on non-contrast pass), hemopericardium, mediastinal hematoma, or end-organ malperfusion.
+- **High-Risk / Massive PE with RV Strain:** Central/saddle thrombus with **RV:LV ratio $\ge$ 1.0**, interventricular septal bowing, and IVC/hepatic vein contrast reflux.
+- **Esophageal Perforation (Boerhaave Syndrome) / Pneumomediastinum:** Periesophageal gas/fluid, mediastinal air tracking, and left hydropneumothorax after vomiting or instrumentation.
+- **Hemopericardium / Cardiac Tamponade:** High-attenuation ($+$ 30 to $+$ 70 HU) pericardial effusion compressing right-sided chambers with IVC dilatation and periportal edema.
+- **Critical Central Airway Compression:** $>$ 50--70% tracheal luminal narrowing from mediastinal mass, thyroid goiter, or vascular ring.
+:::
+
 ---
 
 ## 5. Dedicated Chest CT Applications: HRCT (ILD and Infections) and CTPA/CTA {#sec-dedicated-chest-ct}
 
-### High-Resolution CT (HRCT) in Interstitial Lung Disease (ILD)
+### 5.1 High-Resolution CT (HRCT) in Interstitial Lung Disease (ILD)
 
-Approximately **10--15% of patients with biopsy-proven diffuse infiltrative lung disease have a normal CXR**, making thin-slice ($\le$ 1.0--1.5 mm) volumetric non-contrast HRCT mandatory for ILD classification [@raghu_2022]. Prone views distinguish true subpleural reticulation from gravity-dependent posterior atelectasis, while expiratory views reveal small-airway **air trapping**.
+Approximately **10--15% of patients with biopsy-proven diffuse infiltrative lung disease have a normal CXR**, making thin-slice ($\le$ 1.0--1.5 mm) volumetric non-contrast HRCT mandatory for ILD classification [@raghu_2022]. Prone views distinguish true subpleural reticulation from gravity-dependent posterior atelectasis, while **end-expiratory views** reveal small-airway **air trapping**.
 
 | HRCT Pattern | Predominant Distribution | Hallmark HRCT Features | Key Clinical Associations | Features Against / Pitfalls |
 | :--- | :--- | :--- | :--- | :--- |
@@ -317,41 +420,32 @@ Approximately **10--15% of patients with biopsy-proven diffuse infiltrative lung
 
 : HRCT pattern differentiation in interstitial lung disease [@raghu_2022; @bankier_2024]. {#tbl-hrct-ild .striped .hover tbl-colwidths="[16,18,26,20,20]"}
 
-### Pulmonary Infections and Indonesian / Tropical Clinical Nuances
+![HRCT demonstrating classic Usual Interstitial Pneumonia (UIP) pattern with subpleural basal-predominant stacked honeycombing, reticulation, and traction bronchiectasis. Source: Darel Heitkamp, MD / Yale Rosen (Wikimedia Commons, CC BY-SA 2.0).](images/thoracic/hrct_uip_honeycombing.jpg){#fig-hrct-uip width="55%" fig-alt="HRCT showing UIP pattern with subpleural honeycombing"}
 
-In Indonesia and other tropical, TB-endemic settings, interpreting CXR and Chest CT requires integrating epidemiological pretest probability with radiologic morphology:
+### 5.2 Pulmonary Infections and Indonesian / Tropical Clinical Nuances on CT
 
 - **Active Pulmonary Tuberculosis vs. Post-TB Sequelae:**
-  - **Active Post-Primary TB:** Upper lobe apical/posterior segments or superior segment of lower lobes (S6); **tree-in-bud centrilobular nodules** (classic hallmark of endobronchial spread and infectivity), patchy consolidation, **thick-walled cavitations** (sometimes with air-fluid levels), **miliary nodules** (1--3 mm random distribution in hematogenous spread), and **low-attenuation/necrotic rim-enhancing mediastinal/hilar lymph nodes** (especially in primary TB and HIV).
-  - **Post-TB Sequelae (Inactive Scarring):** Apical fibronodular bands, architectural distortion, upward hilar retraction, **traction bronchiectasis**, volume loss, calcified granulomas/nodes, and apical pleural thickening. *Warning:* Radiologic "stability" cannot definitively exclude reactivation—always correlate with sputum AFB/GeneXpert (TCM) and clinical symptoms.
+  - **Active Post-Primary TB:** Upper lobe apical/posterior segments or superior segment of lower lobes (S6); **tree-in-bud centrilobular nodules** (classic hallmark of endobronchial spread and infectivity), patchy consolidation, **thick-walled cavitations**, **miliary nodules** (1--3 mm random distribution), and **low-attenuation/necrotic rim-enhancing mediastinal/hilar lymph nodes** (especially in primary TB and HIV).
+  - **Post-TB Sequelae (Inactive Scarring):** Apical fibronodular bands, architectural distortion, upward hilar retraction, **traction bronchiectasis**, volume loss, calcified granulomas/nodes, and apical pleural thickening. *Always correlate with sputum AFB/GeneXpert (TCM) rather than relying on imaging stability alone.*
   - **Aspergilloma (Mycetoma) in Healed TB Cavity:** Soft-tissue **fungus ball** within a preexisting upper-lobe cavity, outlined by a crescent of air (**Monod / air crescent sign**) that **shifts position on prone CT**; clinically presents with recurrent or massive hemoptysis.
-- **Dengue Plasma Leakage:** Rapidly developing **bilateral or predominantly right-sided pleural effusions** during the critical defervescence phase, frequently accompanied by ascites and gallbladder wall thickening on upper abdominal slices. *Ward pearl:* Bedside thoracic USG (*Thoracic USG* chapter) detects small dengue effusions earlier and without radiation compared to portable CXR; right lateral decubitus CXR is a historical alternative if USG is unavailable.
-- **Melioidosis (*Burkholderia pseudomallei*):** Endemic in Southeast Asia (especially in diabetic, CKD, or agricultural-exposure hosts). Acute septicemic form produces rapidly progressing multifocal necrotizing pneumonia, peripheral cavitating nodules (**septic pulmonary emboli**), and liver/splenic abscesses; subacute/chronic form produces **upper-lobe cavitary consolidation closely mimicking pulmonary TB**.
+- **Dengue Plasma Leakage (Incidental / Upper-Abdomen CT Slices):** Rapidly developing **bilateral or predominantly right-sided pleural effusions** during defervescence, accompanied by perihepatic ascites and edematous gallbladder wall thickening on lower thoracic/upper abdominal CT slices (bedside *Thoracic USG* remains preferred over CT for serial monitoring).
+- **Melioidosis (*Burkholderia pseudomallei*):** Endemic in Southeast Asia (diabetic, CKD, agricultural hosts). Acute septicemic form causes multifocal necrotizing pneumonia, peripheral cavitating nodules (**septic pulmonary emboli**), and liver/splenic abscesses; subacute/chronic form produces **upper-lobe cavitary consolidation closely mimicking pulmonary TB**.
 - **HIV / Immunocompromised Opportunistic Pneumonia:**
-  - **Pneumocystis jirovecii Pneumonia (PJP):** Typically occurs at CD4 $<$ 200 cells/$\mu$L. **CXR is normal in 10--20% of confirmed cases** (though progressive cases show bilateral perihilar ground-glass haze; @fig-cxr-pjp). HRCT shows **diffuse bilateral symmetric perihilar/upper-mid GGO**, often with **subpleural sparing**, crazy-paving, and upper-lobe **thin-walled cysts/pneumatoceles** (which predispose to spontaneous pneumothorax). Pleural effusion and lymphadenopathy are uncommon in isolated PJP.
+  - **Pneumocystis jirovecii Pneumonia (PJP):** CD4 $<$ 200 cells/$\mu$L. HRCT shows **diffuse bilateral symmetric perihilar/upper-mid GGO**, often with **subpleural sparing**, crazy-paving, and upper-lobe **thin-walled cysts/pneumatoceles** (predisposing to spontaneous pneumothorax). Pleural effusion and lymphadenopathy are uncommon in isolated PJP.
   - **Invasive Pulmonary Aspergillosis (IPA):** In severe neutropenia, early CT shows solid nodules surrounded by GGO (**halo sign**); during neutrophil recovery, cavitation produces the **air crescent sign**.
-  - **Pulmonary Cryptococcosis:** Solitary or multiple peripheral nodules/masses (often subpleural) with or without cavitation in HIV or immunocompetent hosts—frequently mistaken for TB or lung malignancy.
-- **Pleural Infection & Empyema:** Contrast-enhanced CT demonstrates the **split pleura sign** (thickened, brightly enhancing visceral and parietal pleural layers separated by a lenticular fluid collection), extrapleural fat stranding, and intralesional gas bubbles (indicative of bronchopleural fistula or gas-forming organisms).
+  - **Pulmonary Cryptococcosis:** Solitary or multiple peripheral subpleural nodules/masses with or without cavitation—frequently mistaken for TB or lung malignancy.
+- **Pleural Infection & Empyema:** Contrast-enhanced CT demonstrates the **split pleura sign** (enhancing thickened visceral and parietal pleurae around lenticular fluid), extrapleural fat stranding, and intralesional gas bubbles.
 
-::: {#fig-hrct-ild-pjp layout-ncol=2}
-
-![HRCT demonstrating classic Usual Interstitial Pneumonia (UIP) pattern with subpleural basal-predominant stacked honeycombing, reticulation, and traction bronchiectasis. Source: Darel Heitkamp, MD / Yale Rosen (Wikimedia Commons, CC BY-SA 2.0).](images/thoracic/hrct_uip_honeycombing.jpg){#fig-hrct-uip fig-alt="HRCT showing UIP pattern with subpleural honeycombing"}
-
-![Spectrum of *Pneumocystis jirovecii* pneumonia (PJP) on CXR ranging from subtle bilateral ground-glass haze (left) to extensive perihilar alveolar-interstitial opacities mimicking pulmonary edema (right). Source: Wikimedia Commons (CC BY 4.0).](images/thoracic/cxr_pjp_ggo.jpg){#fig-cxr-pjp fig-alt="Ground glass opacities in Pneumocystis pneumonia on chest radiographs"}
-
-Diffuse parenchymal lung disease patterns: fibrotic UIP on HRCT and opportunistic PJP.
-:::
-
-### CTPA and CTA Thoracic Aorta
+### 5.3 CTPA and CTA Thoracic Aorta
 
 - **Acute vs. Chronic Pulmonary Embolism (CTEPH):**
-  - **Acute PE:** Central or eccentric intraluminal filling defect forming **acute angles** with the vessel wall ("polo-mint sign" in cross-section, "railway-track sign" longitudinally; @fig-saddle-pe), often expanding the occluded artery, with peripheral wedge-shaped infarct. Always measure the **RV:LV diameter ratio** on axial views at the widest mid-ventricular level ($\ge$ 1.0 indicates RV strain) and inspect for septal bowing and IVC/hepatic vein contrast reflux [@konstantinides_2019].
-  - **Chronic PE / CTEPH:** Eccentric, wall-adherent calcified or smooth thrombus forming **obtuse angles** with the wall, **intraluminal webs/bands**, abrupt vessel narrowing/cut-off, enlarged main pulmonary artery ($>$ 29 mm or MPA:Aorta ratio $>$ 1.0), hypertrophied bronchial arteries, and **mosaic lung attenuation** (oligemic dark lobules alternating with hyperperfused brighter lobules).
+  - **Acute PE:** Central or eccentric intraluminal filling defect forming **acute angles** with the vessel wall ("polo-mint" or "railway-track" sign; @fig-saddle-pe), expanding the occluded artery, with peripheral wedge-shaped infarct. Always measure axial **RV:LV diameter ratio** ($\ge$ 1.0 indicates RV strain), septal bowing, and IVC/hepatic vein contrast reflux [@konstantinides_2019].
+  - **Chronic PE / CTEPH:** Eccentric, wall-adherent calcified or smooth thrombus forming **obtuse angles** with the wall, **intraluminal webs/bands**, abrupt vessel cut-off, enlarged MPA ($>$ 29 mm or MPA:Aorta $>$ 1.0), hypertrophied bronchial arteries, and **mosaic lung attenuation** (unchanged on expiration).
 - **Acute Aortic Syndrome (Mandatory Non-Contrast + ECG-Gated Arterial CTA):**
-  - **Aortic Dissection:** Intimal flap creating true and false lumens (@fig-aortic-dissection). **Stanford Type A** involves the ascending aorta (surgical emergency); **Stanford Type B** is confined distal to the left subclavian artery (medical impulse control unless complicated by rupture, malperfusion, or refractory pain). *Distinguishing true vs. false lumen:* The **true lumen** is usually smaller, contiguous with the aortic root, shows earlier denser contrast, and has outer wall calcifications; the **false lumen** is larger, shows slower opacification/thrombus, and exhibits the **beak sign** (acute angle between flap and outer wall) and **cobweb sign** (thin medial strands).
-  - **Intramural Hematoma (IMH):** Crescentic, high-attenuation ($>$ 50 HU) aortic wall thickening **visible on the non-contrast phase** without an intimal flap or contrast flow inside the wall (managed along Stanford A/B principles). *Omitting the non-contrast pass can miss IMH!*
-  - **Penetrating Atherosclerotic Ulcer (PAU):** Focal contrast-filled outpouching eroding through calcified intimal plaque into the media, usually in the descending thoracic aorta of older hypertensive patients.
-- **Limitations of "Triple Rule-Out" (TRO) CT:** Although TRO aims to exclude ACS, PE, and aortic dissection simultaneously, it requires wide craniocaudal coverage, ECG-gating, and complex triphasic contrast timing—resulting in **higher radiation dose (7--18 mSv)**, larger contrast volumes, more indeterminate scans, and **no proven survival advantage** over targeted CTPA, CTA aorta, or dedicated CCTA driven by clinical pretest probability [@gulati_2021].
+  - **Aortic Dissection:** Intimal flap creating true and false lumens (@fig-aortic-dissection). **Stanford Type A** involves the ascending aorta (surgical emergency); **Stanford Type B** is confined distal to the left subclavian artery. *True vs. false lumen:* **True lumen** is smaller, contiguous with the aortic root, shows earlier denser contrast, and has outer wall calcifications; **false lumen** is larger, shows slower opacification/thrombus, and exhibits the **beak sign** and **cobweb sign**.
+  - **Intramural Hematoma (IMH):** Crescentic, high-attenuation ($>$ 50 HU) aortic wall thickening **visible on the non-contrast phase** without an intimal flap (omitting the non-contrast pass can miss IMH).
+  - **Penetrating Atherosclerotic Ulcer (PAU):** Focal contrast-filled outpouching eroding through calcified intimal plaque into the media, usually in the descending thoracic aorta.
+- **Limitations of "Triple Rule-Out" (TRO) CT:** Requires wide coverage, ECG-gating, and complex triphasic contrast timing—producing **higher radiation dose (7--18 mSv)**, larger contrast volumes, and **no proven survival advantage** over targeted CTPA, CTA aorta, or dedicated CCTA driven by clinical pretest probability [@gulati_2021].
 
 ::: {#fig-vascular-emergencies layout-ncol=2}
 
@@ -364,41 +458,37 @@ Acute thoracic vascular emergencies on dedicated contrast-enhanced CT angiograph
 
 ---
 
-## 6. Cardiac CT: Calcium Scoring (CACS), CCTA, Congenital Anomalies, and Valvular Disease {#sec-cardiac-ct}
+## 6. Cardiac CT: CACS, CCTA (CAD-RADS 2.0), Congenital Anomalies, and Valvular Disease {#sec-cardiac-ct}
 
-### Patient Preparation, Acquisition, and Contraindications
+### 6.1 Cardiac CT Anatomy, Patient Preparation, and Acquisition
 
-Diagnostic CCTA depends heavily on pre-scan physiological optimization [@abbara_2016]:
+- **Coronary Tree & Chambers:** **Left Main (LM)** bifurcates into **LAD** (anterior interventricular groove; septal and diagonal branches) and **LCx** (left AV groove; obtuse marginals), occasionally with a ramus intermedius; **RCA** courses in the right AV groove. **Coronary dominance** is defined by which vessel supplies the **PDA**: right-dominant ($\approx$ 80--85%), left-dominant ($\approx$ 8--10%), or co-dominant ($\approx$ 5--10%). On axial CT, the **RV** is most anterior, the **LA** is most posterior, and normal pericardial thickness is **$<$ 2 mm** (upper limit 4 mm).
+- **Heart Rate Control:** Target **HR $<$ 60--65 bpm** (ideally $<$ 60 bpm for prospective triggering). Hold caffeine 12 h prior; give **metoprolol** (50--100 mg PO 1 h prior or 5 mg IV increments) or **ivabradine**/CCB if beta-blockers are contraindicated [@abbara_2016].
+- **Coronary Vasodilation:** Give **sublingual nitroglycerin (0.4--0.8 mg)** 3--5 minutes pre-scan to maximize luminal caliber and CT-FFR specificity. **Contraindications:** SBP $<$ 90 mmHg, severe AS, HOCM, or **PDE-5 inhibitor use** (sildenafil/vardenafil $<$ 24 h; tadalafil $<$ 48 h).
+- **General Contraindications to CCTA:** Hemodynamic instability or STEMI (proceed directly to emergent invasive angiography; see *Coronary Angiography*), uncompensated severe contrast allergy, or inability to hold breath.
 
-- **Heart Rate Control:** Target **HR $<$ 60--65 bpm** (ideally $<$ 60 bpm for prospective triggering or high-pitch spiral scans). Instruct patients to avoid caffeine/chronotropes on the morning of the scan. Administer **metoprolol** (50--100 mg PO 1 hour prior, or 5 mg IV increments every 5 minutes up to 15--25 mg) or **ivabradine** / non-dihydropyridine CCB when beta-blockers are contraindicated (active bronchospasm, high-grade AV block).
-- **Coronary Vasodilation:** Administer **sublingual nitroglycerin (0.4--0.8 mg)** 3--5 minutes before image acquisition to dilate epicardial vessels, maximize evaluable segments, and prevent falsely elevated stenosis or false-positive CT-FFR. **Contraindications:** SBP $<$ 90 mmHg, severe aortic stenosis, hypertrophic obstructive cardiomyopathy, or **PDE-5 inhibitor use** (sildenafil/vardenafil within 24 h; tadalafil within 48 h).
-- **ECG Synchronization Modes:**
-  - **Prospective ECG-Triggering ("Step-and-Shoot" or Single-Beat Wide-Detector):** X-ray tube fires only during mid-diastole ($\approx$ 70--80% R--R interval); **first-choice protocol** ($\approx$ 1--5 mSv; $<$ 1--2 mSv with dual-source high-pitch spiral) for regular HR $<$ 60--65 bpm.
-  - **Retrospective ECG-Gating:** Continuous helical exposure throughout the cardiac cycle (higher dose $\approx$ 8--12 mSv, mitigated by ECG-based tube current modulation); reserved for irregular rhythms (AF/ectopy), uncontrolled HR, or when ventricular ejection fraction / dynamic 4D valve motion is required.
-- **General Contraindications to CCTA:** Hemodynamic instability or STEMI (proceed directly to emergent invasive angiography; see *Coronary Angiography*), severe uncompensated contrast allergy, inability to cooperate/hold breath, or advanced renal failure when non-contrast/functional alternatives exist.
+### 6.2 Coronary Artery Calcium Scoring (CACS — Agatston Method)
 
-### Coronary Artery Calcium Scoring (CACS — Agatston Method)
-
-Acquired via a standardized non-contrast, prospectively ECG-triggered scan (120 kVp, 3 mm slice thickness, $\approx$ 1.0--1.5 mSv; @fig-cacs-agatston). Calcified plaque is defined as attenuation **$\ge$ 130 HU** over an area **$\ge$ 1 mm$^2$**, weighted by peak density factor (1--4) and summed across all coronary arteries.
+Acquired via non-contrast, prospectively ECG-triggered scan (120 kVp, 3 mm slice thickness, `Body Soft Tissue` kernel, $\approx$ 1.0--1.5 mSv; @fig-cacs-agatston). Calcified plaque is defined as attenuation **$\ge$ 130 HU** over **$\ge$ 1 mm$^2$**, weighted by peak density factor (1--4) and summed across all coronary vessels.
 
 | Agatston CACS | Plaque Burden Category | 10-Year ASCVD Risk & Primary Prevention Implications |
 | :--- | :--- | :--- |
 | **0** | No identifiable calcified plaque | **"Power of Zero":** Very low annualized MACE ($<$ 0.1--0.5%/yr). In asymptomatic borderline/intermediate risk (10-yr ASCVD risk 5--19.9%), safely supports **deferring statin therapy** (reassess in 3--5 yr), *except* in diabetes mellitus, active smoking, or strong premature family history [@arnett_2019; @blaha_2016]. |
-| **1--99** | Mild calcified plaque | Favors initiating moderate-intensity statin therapy (especially if age $\ge$ 55 yr or CACS $\ge$ 75th percentile for age/sex/race) alongside aggressive lifestyle modification. |
-| **100--399** | Moderate calcified plaque | **Initiate statin therapy** (moderate-to-high intensity); risk equals or exceeds secondary-prevention-like thresholds ($\ge$ 7.5--10% 10-yr risk). Consider low-dose aspirin only if bleeding risk is low. |
-| **$\ge$ 400**^a^ | Severe to extensive calcified plaque | **High-intensity statin** + intensive risk-factor control. *Technical caveat:* CACS $>$ 400--1000 markedly increases blooming artifact and reduces specificity of subsequent CCTA. |
+| **1--99** | Mild calcified plaque | Favors initiating moderate-intensity statin therapy (especially if age $\ge$ 55 yr or CACS $\ge$ 75th percentile) alongside lifestyle modification. |
+| **100--399** | Moderate calcified plaque | **Initiate statin therapy** (moderate-to-high intensity); risk equals or exceeds $\ge$ 7.5--10% 10-yr thresholds. Consider low-dose aspirin only if bleeding risk is low. |
+| **$\ge$ 400**^a^ | Severe to extensive calcified plaque | **High-intensity statin** + intensive risk-factor control. *Technical caveat:* CACS $>$ 400--1000 markedly increases blooming artifact and lowers CCTA specificity. |
 
 : Agatston Coronary Artery Calcium Score (CACS) risk stratification and primary prevention guidance [@arnett_2019; @blaha_2016]. {#tbl-cacs-stratification .striped .hover tbl-colwidths="[16,24,60]"}
 
 ^a^ Scores $\ge$ 1000 represent **extensive** calcification carrying MACE risk comparable to stable secondary prevention cohorts.
 
 ::: {.callout-warning title="Critical Caveat: CACS = 0 Does NOT Rule Out Acute Coronary Syndrome"}
-The **"Power of Zero"** applies strictly to **asymptomatic primary prevention** cohorts. In **acutely symptomatic** chest pain patients (especially younger adults and smokers), vulnerable culprit lesions are frequently **non-calcified ("soft") lipid-rich plaques** with an Agatston score of zero. Never use a standalone CACS of 0 to discharge an acute chest pain patient or exclude obstructive CAD [@gulati_2021].
+The **"Power of Zero"** applies strictly to **asymptomatic primary prevention** cohorts. In **acutely symptomatic** chest pain patients (especially younger adults and smokers), vulnerable culprit lesions are frequently **non-calcified ("soft") lipid-rich plaques** with an Agatston score of zero. Never use a standalone CACS of 0 to discharge an acute chest pain patient [@gulati_2021].
 :::
 
-### CAD-RADS 2.0 Standardized Reporting System
+### 6.3 CAD-RADS 2.0 Standardized Reporting System
 
-The **2022 CAD-RADS 2.0 consensus** (SCCT/ACC/ACR/NASCI) integrates **maximal luminal stenosis (0--5)**, **overall plaque burden (P1--P4)**, and **clinical modifiers** into a single actionable code (e.g., `CAD-RADS 3/P2/HRP`; see @fig-cadrads-4a) [@cury_2022].
+The **2022 CAD-RADS 2.0 consensus** integrates **maximal luminal stenosis (0--5)**, **overall plaque burden (P1--P4)**, and **clinical modifiers** into one actionable code (e.g., `CAD-RADS 3/P2/HRP`; see @fig-cadrads-4a) [@cury_2022].
 
 | CAD-RADS Category | Maximal Coronary Stenosis | Interpretation | Suggested Management (Stable Chest Pain) | Suggested Management (Acute Chest Pain, Neg Troponin/ECG) |
 | :--- | :--- | :--- | :--- | :--- |
@@ -413,22 +503,9 @@ The **2022 CAD-RADS 2.0 consensus** (SCCT/ACC/ACR/NASCI) integrates **maximal lu
 
 : CAD-RADS 2.0 stenosis classification and clinical management framework [@cury_2022]. {#tbl-cadrads .striped .hover tbl-colwidths="[14,15,17,27,27]"}
 
-- **Plaque Burden Grading (`P1`--`P4`):** Assigned whenever plaque is present (omitted for CAD-RADS 0) using CACS, Segment Involvement Score (SIS = number of segments with any plaque out of 16--18), or visual estimate [@cury_2022]:
-  - **P1 (Mild):** CACS 1--100 or SIS $\le$ 2.
-  - **P2 (Moderate):** CACS 101--300 or SIS 3--4.
-  - **P3 (Severe):** CACS 301--999 or SIS 5--7.
-  - **P4 (Extensive):** CACS $>$ 1000 or SIS $\ge$ 8 (warrants high-intensity preventive therapy regardless of stenosis grade).
-- **High-Risk Plaque (`HRP`) Features:** Applied when **$\ge$ 2 of 4** vulnerable plaque markers are present (predicts future ACS independently of stenosis severity):
-  1. **Low-attenuation plaque (LAP):** Focal non-calcified core **$<$ 30 HU** (lipid-rich necrotic core).
-  2. **Positive remodeling:** Outer vessel diameter at lesion / reference diameter **$\ge$ 1.1**.
-  3. **Spotty calcification:** Focal punctate calcium **$<$ 3 mm** within non-calcified plaque.
-  4. **Napkin-ring sign:** Low-attenuation central core rimmed by higher-attenuation ($<$ 130 HU) ring-like outer zone.
-- **Key CAD-RADS 2.0 Modifiers:**
-  - `N`: Non-diagnostic segment (placed before category if overriding, or as modifier if another segment already establishes higher stenosis).
-  - `S`: Coronary stent present (evaluate patency and in-stent restenosis).
-  - `G`: Coronary artery bypass graft (CABG) present (note patency and distal runoff).
-  - `E`: **Exceptions** — non-atherosclerotic coronary abnormalities (spontaneous coronary artery dissection [SCAD], anomalous origin/malignant course, coronary aneurysm, fistula, myocardial bridging, extrinsic compression).
-  - `I`: **Ischemia** — derived from **CT-FFR** ($\le$ 0.75 positive `I+`, 0.76--0.80 borderline `I+/-`, $>$ 0.80 negative `I-`) or stress CT perfusion (CTP).
+- **Plaque Burden (`P1`--`P4`):** Assigned whenever plaque is present: **P1 (Mild):** CACS 1--100 or SIS $\le$ 2; **P2 (Moderate):** CACS 101--300 or SIS 3--4; **P3 (Severe):** CACS 301--999 or SIS 5--7; **P4 (Extensive):** CACS $>$ 1000 or SIS $\ge$ 8 [@cury_2022].
+- **High-Risk Plaque (`HRP`):** Assigned when **$\ge$ 2 of 4** vulnerable features are present: (1) **low-attenuation plaque ($<$ 30 HU)**, (2) **positive remodeling ($\ge$ 1.1)**, (3) **spotty calcification ($<$ 3 mm)**, and (4) **napkin-ring sign**.
+- **Key Modifiers:** `N` (non-diagnostic), `S` (stent), `G` (bypass graft), `E` (non-atherosclerotic exceptions: SCAD, coronary anomaly, aneurysm, fistula, bridging), and `I` (ischemia via **CT-FFR** $\le$ 0.75 `I+`, 0.76--0.80 `I+/-`, $>$ 0.80 `I-`, or stress CTP).
 
 ::: {#fig-cardiac-ct-cacs-cadrads layout-ncol=2}
 
@@ -439,75 +516,34 @@ The **2022 CAD-RADS 2.0 consensus** (SCCT/ACC/ACR/NASCI) integrates **maximal lu
 Cardiac CT evaluation of calcific plaque burden (Agatston CACS) and luminal stenosis (CAD-RADS 2.0).
 :::
 
-### Congenital Heart Disease (CHD) and Coronary Anomalies (CXR and Cardiac CT) {#sec-chd-cardiac-ct}
+### 6.4 Cardiac CT in Adult Congenital Heart Disease (CHD) and Coronary Anomalies {#sec-chd-cardiac-ct}
 
-Adult congenital heart disease (ACHD) frequently presents to internal medicine wards in Indonesia either as **undiagnosed shunts** (e.g., secundum ASD, VSD, PDA progressing to pulmonary hypertension or Eisenmenger physiology) or as **post-repair adults** requiring surveillance for conduits, baffles, coarctation, or valvular sequelae [@baumgartner_2021].
+Cardiac CT provides isotropic submillimeter 3D spatial resolution superior to echocardiography for **extracardiac great vessels, pulmonary veins, systemic-to-pulmonary collaterals (MAPCAs), surgical conduits/stents, and coronary anomalies**, and is the preferred cross-sectional alternative when CMR is contraindicated [@han_2015; @baumgartner_2021].
 
-#### Classic Chest X-Ray Patterns in Congenital Heart Disease
+- **Sequential Segmental Interpretation:** Systematically verify: (1) **visceroatrial situs** (*solitus*, *inversus*, or *ambiguus*), (2) **AV connection**, (3) **VA connection**, (4) **systemic and pulmonary venous drainage**, (5) **septal integrity** (ASD/VSD), (6) **aortic arch sidedness/branching**, and (7) **coronary origins and courses** [@han_2015].
+- **Adult Shunts & Great Vessel Anomalies on CT:**
+  - **ASD Subtypes:** *Ostium secundum* (central fossa ovalis), *ostium primum* (inferior septum), **sinus venosus ASD** (SVC--RA or IVC--RA junction—**associated with PAPVR in $\approx$ 85--90%**, often missed on TTE but clearly shown on Cardiac CT), and *unroofed coronary sinus*.
+  - **Coarctation & Vascular Rings:** Defines luminal stenosis distal to the left subclavian artery, intercostal/internal mammary collaterals, double aortic arch, and right aortic arch with aberrant left subclavian artery (**Kommerell diverticulum**).
+- **Anomalous Coronary Arteries (ACAOS & ALCAPA):** CCTA is the **non-invasive gold standard** [@bigler_2022]:
+  - **High-Risk ("Malignant") ACAOS:** Origin from opposite sinus of Valsalva with **interarterial course** (between ascending aorta and MPA), **intramural course**, **slit-like or acute-angle ($<$ 45 degrees) takeoff**, and proximal elliptical compression. **L-ACAOS** (left coronary from right sinus) carries the highest sudden cardiac death (SCD) risk.
+  - **Benign Courses:** **Prepulmonic**, **retroaortic**, and **transseptal/subpulmonic** rarely cause ischemia.
+  - **ALCAPA:** Left coronary arising from the pulmonary artery; adult survivors display a **massively dilated, tortuous RCA** with extensive collaterals draining retrogradely into the MPA.
+- **CHD Technical Tailoring:** Adjust tube voltage (70--120 kVp) to body weight and limit ECG-gating to coronary/aortic-root/valvular questions [@han_2015]. In **Fontan or Glenn cavopulmonary shunts**, single-phase arm injection creates contrast streaming mimicking **PE ("pseudothrombus")**—use **dual-phase (arterial + 60--90 s delayed) or split-bolus protocols**.
 
-On frontal CXR, categorize congenital heart anomalies first by **pulmonary vascularity** (shunt plethora vs. oligemia) and **chamber contour**:
+### 6.5 Valvular Heart Disease and Prosthetic Heart Valve (PHV) Evaluation on Cardiac CT {#sec-valvular-cardiac-ct}
 
-| Congenital Lesion | Pulmonary Vascularity | Classic CXR Sign & Cardiac Silhouette | Key Clinical / Adult Ward Correlate |
-| :--- | :--- | :--- | :--- |
-| **Atrial Septal Defect (ASD)** | Increased (shunt plethora) | **RA and RV enlargement**, prominent main pulmonary artery (MPA), small aortic knob | Often asymptomatic until 3rd--5th decade; fixed split S2, atrial arrhythmias, paradoxical embolism |
-| **Ventricular Septal Defect (VSD) / PDA** | Increased (shunt plethora) | **LA and LV enlargement** + enlarged MPA; **PDA** additionally shows a **prominent aortic knob** | Unrepaired moderate-to-large shunts progress to irreversible **Eisenmenger syndrome** |
-| **Eisenmenger Syndrome** | Central plethora + peripheral oligemia | Markedly dilated central pulmonary arteries with abrupt **peripheral "pruning"** and occasional PA wall calcification | Late adult presentation with central cyanosis, clubbing, secondary erythrocytosis, and hemoptysis (high-yield in Southeast Asia) |
-| **Tetralogy of Fallot (ToF)** | Decreased (oligemia) | **"Boot-shaped heart" (*coeur en sabot*)**: upturned cardiac apex (RVH) + concave MPA bay (@fig-tof-boot); **right-sided aortic arch** in $\approx$ 25% | Repaired adults develop severe pulmonary regurgitation, RV dilatation, and ventricular arrhythmias |
-| **Ebstein Anomaly** | Decreased or normal | **"Box-shaped heart"** (globular cardiomegaly with massive RA enlargement and narrow vascular pedicle) | Severe tricuspid regurgitation, WPW/SVT, atrialized RV, and cyanosis via ASD/PFO |
-| **Coarctation of the Aorta** | Normal | **"Figure-of-3 sign"** (pre-stenotic arch + stenotic indentation + post-stenotic dilatation); **inferior rib notching** along posterior **ribs 3--8**^a^ | Adult upper-extremity hypertension with radio-femoral delay; strongly associated with **bicuspid aortic valve (50--75%)** |
-| **TAPVR (Supracardiac)** | Increased | **"Snowman" or "Figure-of-8" sign** (vertical vein + dilated left brachiocephalic vein + dilated SVC forming upper mediastinal bulge) | Classic board CXR sign; total anomalous drainage into systemic venous circulation |
-| **Scimitar Syndrome (PAPVR)** | Asymmetric (right hypoplasia) | Curved tubular opacity along right heart border descending toward IVC (**Turkish sword / scimitar sign**) + **right lung hypoplasia** and dextroposition | Partial anomalous right pulmonary venous drainage into IVC; often an incidental adult finding mimicking right lung collapse |
-| **d-Transposition (d-TGA)** | Increased | **"Egg-on-a-string" silhouette** (narrow superior mediastinal pedicle due to anteroposterior great-vessel alignment + cardiomegaly) | Adults are typically post-arterial switch (evaluate reimplanted coronaries/PA branches) or atrial switch (Mustard/Senning baffles) |
+While **echocardiography** (*Echocardiography* chapter) remains first-line for transvalvular hemodynamics, **ECG-gated Cardiac CT** provides essential quantitative calcification, anatomical sizing, perivalvular, and 4D leaflet-motion data [@vahanian_2022; @blanke_2019; @delgado_2023].
 
-: Classic chest radiograph patterns in congenital heart disease [@baumgartner_2021; @harrison_2022]. {#tbl-chd-cxr .striped .hover tbl-colwidths="[18,16,34,32]"}
-
-^a^ Rib notching spares ribs 1--2 (supplied by costocervical trunk proximal to the coarctation) and occurs bilaterally unless an aberrant subclavian artery arises distal to the stenosis.
-
-![Classic "boot-shaped heart" (*coeur en sabot*) in Tetralogy of Fallot on frontal CXR, showing upturned cardiac apex from right ventricular hypertrophy, concave main pulmonary artery segment, and oligemic lung fields. Source: James Heilman, MD (Wikimedia Commons, CC BY-SA 3.0).](images/thoracic/cxr_tof_boot_shaped.jpg){#fig-tof-boot width="55%" fig-alt="Boot-shaped heart in Tetralogy of Fallot on CXR"}
-
-#### Cardiac CT in Adult Congenital Heart Disease and Coronary Anomalies
-
-Cardiac CT offers isotropic submillimeter 3D spatial resolution superior to echocardiography for **extracardiac great vessels, pulmonary veins, systemic-to-pulmonary collaterals (MAPCAs), surgical conduits/stents, and coronary anomalies**, and serves as the preferred cross-sectional alternative when cardiac MRI is contraindicated (e.g., non-MRI-conditional pacing devices or claustrophobia) [@han_2015; @baumgartner_2021].
-
-- **Sequential Segmental Interpretation Approach:** Systematically verify: (1) **visceroatrial situs** (*solitus*, *inversus*, or *ambiguus*/heterotaxy), (2) **atrioventricular (AV) connection**, (3) **ventriculoarterial (VA) connection**, (4) **systemic and pulmonary venous drainage**, (5) **septal integrity** (ASD/VSD), (6) **aortic arch sidedness and branching**, and (7) **coronary artery origins and courses** [@han_2015].
-- **Adult Shunt & Great Vessel Highlights on CT:**
-  - **ASD Subtypes:** *Ostium secundum* (central fossa ovalis; most common), *ostium primum* (inferior septum, associated with cleft mitral valve), **sinus venosus ASD** (superior SVC--RA junction or inferior IVC--RA junction—**associated with PAPVR in $\approx$ 85--90% of cases**, often missed on TTE but clearly depicted on Cardiac CT), and *unroofed coronary sinus*.
-  - **Aortic Coarctation & Vascular Rings:** CTA defines exact luminal narrowing distal to the left subclavian artery, collateral networks (internal mammary and intercostal arteries), and vascular rings causing adult dysphagia/stridor (double aortic arch; right aortic arch with aberrant left subclavian artery and **Kommerell diverticulum**).
-- **Anomalous Coronary Arteries (ACAOS & ALCAPA):** CCTA is the **non-invasive gold standard** for delineating anomalous coronary origins and high-risk anatomical features [@bigler_2022]:
-  - **High-Risk ("Malignant") Features in ACAOS:** Anomalous origin from the opposite sinus of Valsalva with an **interarterial course** (passing between the ascending aorta and main pulmonary artery), **intramural course** within the aortic wall, **slit-like or acute-angle ($<$ 45 degrees) ostial takeoff**, and proximal elliptical luminal compression. **L-ACAOS** (left coronary from right sinus) carries substantially higher sudden cardiac death (SCD) risk than **R-ACAOS** (right coronary from left sinus).
-  - **Benign Courses:** **Prepulmonic** (anterior to RVOT), **retroaortic** (posterior to aortic root), and **transseptal/subpulmonic** (deep through infundibular septum below pulmonary valve) rarely cause ischemia unless complicated by atherosclerosis.
-  - **ALCAPA (Bland-White-Garland Syndrome):** Anomalous origin of the left coronary artery from the pulmonary artery; adult survivors display a **massively dilated, tortuous RCA** feeding extensive intercoronary collaterals that drain retrogradely into the main pulmonary artery (coronary steal).
-- **CHD Technical Tailoring:** Tailor scan coverage, tube potential (kVp by body weight), and contrast delivery to the exact anatomy and prior surgery [@han_2015]. In patients with **Fontan or Glenn cavopulmonary shunts**, standard single-phase arm injection creates dense contrast streaming in the Fontan conduit that mimics **pulmonary embolism ("pseudothrombus")**; use **dual-phase (arterial + 60--90 s venous delayed) or split-bolus protocols** and aggressive ALARA radiation dose reduction in young patients.
-
-### Valvular Heart Disease and Prosthetic Heart Valve (PHV) Evaluation on Cardiac CT {#sec-valvular-cardiac-ct}
-
-While **echocardiography** (*Echocardiography* chapter) remains the first-line modality for transvalvular hemodynamics (gradients, regurgitant jets), **ECG-gated Cardiac CT** provides essential quantitative anatomical, calcification, perivalvular, and 4D leaflet-motion data [@vahanian_2022; @blanke_2019; @delgado_2023].
-
-- **Acquisition Selection:**
-  - **Aortic Valve Calcium Scoring (AVCS):** Non-contrast, prospectively ECG-triggered scan (**120 kVp, 3 mm slice thickness**, identical to CACS).
-  - **Dynamic Valve Morphology, Pre-TAVR & Prosthetic Valve Function:** **Retrospective ECG-gated 4D multiphase (cine) CTA** reconstructing every 5--10% of the R--R interval to visualize leaflet opening (systole, 20--35% R--R) and coaptation (diastole, 70--80% R--R).
-
-#### Native Valvular Heart Disease on Cardiac CT
-
-- **Aortic Stenosis (AS) & Sex-Specific AVCS:** In **discordant low-flow, low-gradient AS** (echo AVA $\le$ 1.0 cm$^2$ with mean gradient $<$ 40 mmHg and preserved or reduced LVEF), non-contrast CT **AVCS** quantifies flow-independent calcific burden to confirm true severe AS [@pawade_2019; @vahanian_2022]:
-  - **Severe AS Likely:** **$\ge$ 2000 AU in men**; **$\ge$ 1200 AU in women**.
-  - **Severe AS Very Likely:** **$\ge$ 3000 AU in men**; **$\ge$ 1600 AU in women**.
-  - **Severe AS Unlikely:** **$<$ 1600 AU in men**; **$<$ 800 AU in women**.
-- **Bicuspid Aortic Valve (BAV) & Aortopathy:** Systolic 4D cine CT accurately classifies BAV morphology (**Sievers Type 0** [no raphe], **Type 1** [one raphe—most common, R--L cusp fusion], **Type 2** [two raphes]) when TTE windows are poor, permits geometric AVA planimetry, and mandates systematic measurement of the **aortic root and ascending aorta** to screen for BAV-associated aneurysm or coarctation.
-- **Pre-TAVR Planning Protocol (SCCT Standard):** Mandatory before transcatheter aortic valve replacement [@blanke_2019]:
-  - Measure **aortic annulus area, perimeter, and diameters in mid-systole (20--40% R--R)** (the annulus expands in systole; diastolic sizing risks undersizing and paravalvular leak).
-  - Measure **coronary ostial heights** (left or right coronary height $<$ 10--12 mm combined with narrow sinus of Valsalva carries high risk of **coronary occlusion** during deployment).
-  - Assess **LVOT/subannular calcification** (predicts annular rupture and paravalvular leak), membranous septum length (predicts conduction block/pacemaker need), optimal fluoroscopic coplanar deployment angles, and non-gated CTA of the **iliofemoral arterial tree** for access sizing.
-- **Mitral Valve Disease & MAC:** Cardiac CT maps circumferential **mitral annular calcification (MAC)** prior to surgery or transcatheter mitral valve replacement (TMVR, including **neo-LVOT** area prediction) and distinguishes benign **caseous calcification of the mitral annulus (CCMA)**—a smooth, rounded, hyperattenuating calcified posterior annular mass with toothpaste-like core—from abscess, thrombus, or cardiac tumor.
-- **Infective Endocarditis (IE) — ESC 2023 Class I Role:** ECG-gated Cardiac CT is strongly recommended in **native and prosthetic valve endocarditis** (especially aortic IE or inconclusive TEE) to detect **paravalvular abscess, pseudoaneurysm, intracardiac fistula, and valve perforation**, evaluate coronary anatomy pre-operatively without invasive catheter risk (avoiding vegetation dislodgement), and detect extracardiac **septic emboli** [@delgado_2023].
-
-#### Prosthetic Heart Valve (PHV) Evaluation on 4D Cardiac CT
-
-Acoustic shadowing from metallic cages and calcified rings limits echocardiography in prosthetic valves. **4D multiphase Cardiac CT** directly visualizes leaflet kinetics and periprosthetic pathology [@gunduz_2015; @vahanian_2022]:
-
-- **Mechanical Valves:** Measure precise **opening and closing leaflet angles** on cine CT against manufacturer specifications to diagnose restricted or frozen occluder disks.
-- **Bioprosthetic Valves (Surgical & TAVR):** Detect **HALT** (*Hypo-Attenuated Leaflet Thickening*—meniscal low-attenuation thickening at the leaflet base indicating subclinical leaflet thrombosis) and **RLM / HAM** (*Reduced Leaflet Motion* on 4D cine), as well as leaflet calcification/structural degeneration [@blanke_2019].
-- **Pitfall — Suture Pledgets:** Surgical felt pledgets placed around the prosthetic sewing ring appear as symmetric, regularly spaced hyperattenuating foci ($>$ 150--250 HU) on **non-contrast CT**—always compare non-contrast and contrast phases so pledgets are **never misdiagnosed as paravalvular leak or pseudoaneurysm**.
+- **Native Valvular Disease:**
+  - **Discordant Low-Flow, Low-Gradient AS (Non-Contrast AVCS):** Confirms true severe AS independently of flow [@pawade_2019; @vahanian_2022]: **Severe AS Likely** at **$\ge$ 2000 AU (men)** / **$\ge$ 1200 AU (women)**; **Very Likely** at **$\ge$ 3000 AU (men)** / **$\ge$ 1600 AU (women)**; **Unlikely** at **$<$ 1600 AU (men)** / **$<$ 800 AU (women)**.
+  - **Bicuspid Aortic Valve (BAV):** Systolic 4D cine CT classifies Sievers Types 0/1/2 and mandates measurement of the aortic root and ascending aorta for aortopathy.
+  - **Pre-TAVR Planning (SCCT Standard):** Measure **aortic annulus area/perimeter in mid-systole (20--40% R--R)**, **coronary ostial heights** ($<$ 10--12 mm risks coronary occlusion), LVOT calcification, membranous septum length, coplanar fluoroscopic angles, and non-gated **iliofemoral access CTA** [@blanke_2019].
+  - **Mitral Valve & MAC:** Maps circumferential MAC prior to surgery/TMVR (neo-LVOT prediction) and identifies benign **caseous calcification of the mitral annulus (CCMA)** (smooth hyperattenuating posterior annular mass, not abscess/tumor).
+  - **Infective Endocarditis (ESC 2023 Class I):** Detects **paravalvular abscess, pseudoaneurysm, intracardiac fistula, and valve perforation** in native/prosthetic IE, maps coronaries pre-operatively without invasive catheterization risk, and detects extracardiac septic emboli [@delgado_2023].
+- **Prosthetic Heart Valves (4D Multiphase Cine CT):**
+  - **Mechanical Valves:** Measures exact opening/closing disk angles to detect stuck/restricted leaflets.
+  - **Bioprosthetic Valves (Surgical & TAVR):** Detects **HALT** (*Hypo-Attenuated Leaflet Thickening*—subclinical leaflet thrombosis) and **RLM** (*Reduced Leaflet Motion*) [@blanke_2019].
+  - **Pitfall — Suture Pledgets:** Symmetric hyperattenuating felt pledgets ($>$ 150--250 HU) around the sewing ring on **non-contrast CT** must never be misdiagnosed as paravalvular leak or pseudoaneurysm.
 
 | Feature on Cardiac CT | Prosthetic Valve Thrombus | Prosthetic Valve Pannus (Fibrous Ingrowth) |
 | :--- | :--- | :--- |
@@ -515,13 +551,11 @@ Acoustic shadowing from metallic cages and calcified rings limits echocardiograp
 | **CT Attenuation (HU)**^a^ | **Lower attenuation: $<$ 90--145 HU** (typically **$<$ 90 HU** for fresh/subacute clot) | **Higher attenuation: $\ge$ 145 HU** (dense fibrous tissue; may contain foci of calcification) |
 | **Anatomical Location** | Extends onto **both ventricular and aortic/atrial surfaces** and into leaflet hinge points | Predominantly **subvalvular (ventricular side)** forming a smooth ring beneath the sewing ring |
 | **Morphology & Size** | Larger, irregular, lobulated, or mobile mass directly restricting disk/leaflet excursion | Smaller, concentric, semicircular or ring-like smooth narrowing of the subprosthetic orifice |
-| **Therapeutic Implication** | **Medical therapy possible:** intensified anticoagulation or slow-infusion thrombolysis (if eligible) | **Refractory to anticoagulation/thrombolysis:** requires surgical debridement or redo valve replacement |
+| **Therapeutic Implication** | **Medical therapy possible:** intensified anticoagulation or slow-infusion thrombolysis | **Refractory to anticoagulation/thrombolysis:** requires surgical debridement or redo valve replacement |
 
 : Cardiac CT differentiation of prosthetic heart valve thrombus versus pannus [@gunduz_2015; @vahanian_2022]. {#tbl-thrombus-vs-pannus .striped .hover tbl-colwidths="[22,39,39]"}
 
-^a^ An attenuation threshold of **$\ge$ 145 HU** demonstrates high accuracy (sensitivity $\approx$ 88%, specificity $\approx$ 96%) for distinguishing pannus from thrombus, though chronic organized thrombus (90--145 HU) can overlap and requires clinical/INR correlation [@gunduz_2015].
-
-#### Cardiac CT Triage in Valvular and Prosthetic Heart Valve Disease
+^a^ An attenuation threshold of **$\ge$ 145 HU** demonstrates sensitivity $\approx$ 88% and specificity $\approx$ 96% for pannus vs. thrombus, though chronic organized thrombus (90--145 HU) can overlap [@gunduz_2015].
 
 ```{mermaid}
 flowchart LR
@@ -533,76 +567,64 @@ flowchart LR
     B3 --> C3["&lt; 90-145 HU / HALT: Thrombus<br/>&ge; 145 HU Subvalvular: Pannus<br/>Exclude Suture Pledget Mimic"]
 ```
 
-#### Additional Non-Coronary Indications for Cardiac CT
-
-- **Constrictive Pericarditis:** Gold standard for detecting **pericardial calcification** and thickening ($>$ 4 mm), accompanied by conical/tubular ventricular deformity, biatrial enlargement, and IVC dilatation (complements hemodynamic assessment on *Echocardiography*).
-- **Left Atrial Appendage (LAA) Thrombus:** High sensitivity for excluding LAA thrombus prior to cardioversion or AF ablation when **a delayed-phase scan (60--90 seconds post-injection)** is added—critical to differentiate true thrombus (persistent filling defect on delayed phase) from slow-flow **circulatory stasis** (fills in on delayed phase).
+- **Additional Non-Coronary Indications:** **Constrictive pericarditis** (pericardial calcification and thickening $>$ 4 mm) and **LAA thrombus exclusion** (requires **60--90 s delayed-phase scan** to distinguish true thrombus from slow-flow circulatory stasis).
 
 ---
 
-## 7. Evidence-Based Diagnostic Performance and Pitfalls {#sec-diagnostic-performance}
+## 7. CT Diagnostic Performance, Pitfalls, and Special Populations {#sec-ct-performance-safety}
 
-Interpreting thoracic and cardiac imaging quantitatively prevents both premature rule-out of serious disease and over-testing in low-pretest-probability patients [@mcgee_2018].
+### 7.1 Evidence-Based Diagnostic Performance (Chest CT and Cardiac CT)
 
-| Modality & Target Condition | Sensitivity | Specificity | $\text{LR}+$ | $\text{LR}-$ | Clinical Takeaway |
+| CT Modality & Target Condition | Sensitivity | Specificity | $\text{LR}+$ | $\text{LR}-$ | Clinical Takeaway |
 | :--- | :--- | :--- | :--- | :--- | :--- |
-| **CXR: Community-Acquired Pneumonia** [@self_2013] | 43--70%^a^ | 80--90% | $\approx$ 3.5--5.0 | $\approx$ 0.40--0.60 | Moderate rule-in, weak rule-out; normal CXR does **not** exclude early, dehydrated, retrocardiac, atypical, or neutropenic pneumonia |
-| **CXR: Pneumothorax (Supine AP vs. Upright PA)** [@alrajab_2013] | Supine: 35--50% (pooled 40%); Upright: 75--85% | 99% | $>$ 40 | Supine: 0.60; Upright: 0.20 | Supine CXR misses $>$ 50% of occult pneumothoraces; integrate bedside thoracic USG in trauma/ICU (see *Thoracic USG*) |
-| **CXR: Acute Heart Failure** (pulmonary venous congestion / interstitial edema) [@wang_2005] | Congestion: 54%; Edema: 34%; Cardiomegaly: 74% | Congestion: 96%; Edema: 97%; Cardiomegaly: 78% | 12.0 / 12.7 / 3.3 | 0.48 / 0.68 / 0.33 | Pulmonary venous congestion and interstitial edema strongly rule in ADHF, but **15--20% of ADHF patients have a normal CXR** |
-| **CXR: Pleural Effusion** (Supine AP vs. Upright PA) [@mcgee_2018] | Supine: 39--65%; Upright PA: $\approx$ 80--82% | 81--90% | $\approx$ 4.5--6.0 | $\approx$ 0.20--0.45 | Upright PA requires $\approx$ 150--200 mL to blunt the lateral costophrenic angle; lateral decubitus or USG detects $<$ 50 mL |
 | **CTPA: Acute Pulmonary Embolism** (PIOPED II / modern MDCT) [@stein_2006; @konstantinides_2019] | PIOPED II: 83%; Modern $\ge$ 64-row: 90--96% | 95--98% | 16.5--20.0+ | 0.05--0.18 | Excellent rule-in/rule-out in concordant PTP; **negative CTPA in high-PTP patient still carries residual risk** (evaluate for DVT/alternative test) |
 | **CTA Aorta: Acute Thoracic Aortic Dissection** [@shiga_2006] | 98--100% | 95--98% | 13.9--25.0+ | 0.01--0.02 | Rapid non-invasive gold standard; ECG-gating eliminates ascending aortic root pulsation false positives |
-| **CCTA: Obstructive CAD ($\ge$ 50% Stenosis)** [@haase_2019] | **95.2%** (93--97%) | **79.2%** (75--83%) | 4.6 | **0.06** | **NPV 95--99%** in low-to-intermediate PTP (15--50%); optimal anatomical **rule-out** test, whereas positive moderate lesions often need functional correlation |
-| **CACS = 0: Long-Term ASCVD Events** (Asymptomatic) [@blaha_2016] | N/A (prognostic risk marker) | High negative risk reclassification | N/A | $\approx$ 0.20--0.30 (for 10-yr CHD events) | Strongest negative risk marker in primary prevention (annualized MACE $<$ 0.1--0.5%); **invalid for ruling out ACS** |
+| **CCTA: Obstructive CAD ($\ge$ 50% Stenosis)** [@haase_2019] | **95.2%** (93--97%) | **79.2%** (75--83%) | 4.6 | **0.06** | **NPV 95--99%** in low-to-intermediate PTP (15--50%); optimal anatomical **rule-out** test, whereas moderate lesions need functional correlation |
+| **CACS = 0: Long-Term ASCVD Events** (Asymptomatic) [@blaha_2016] | N/A (prognostic risk marker) | High negative risk reclassification | N/A | $\approx$ 0.20--0.30 (10-yr CHD) | Strongest negative risk marker in primary prevention (annualized MACE $<$ 0.1--0.5%); **invalid for ruling out ACS** |
 
-: Evidence-based diagnostic performance of thoracic and cardiac imaging modalities. {#tbl-diagnostic-accuracy .striped .hover tbl-colwidths="[22,15,13,10,10,30]"}
+: Evidence-based diagnostic performance of Chest CT and Cardiac CT modalities. {#tbl-ct-diagnostic-accuracy .striped .hover tbl-colwidths="[24,15,13,10,10,28]"}
 
-^a^ In ED cohorts benchmarked against chest CT, portable/frontal CXR sensitivity for pulmonary opacities can be as low as 43.5% with substantial inter-observer variability [@self_2013].
+### 7.2 Key CT Artifacts and Pitfalls
 
-### Key Artifacts and Interpretive Pitfalls
+- **Calcium & Stent Blooming Artifact:** Dense coronary calcium (CACS $>$ 400--1000) or small stents ($<$ 3.0 mm) cause partial-volume averaging that **overestimates luminal stenosis** and reduces CCTA specificity.
+- **Motion & Stair-Step Artifacts:** Elevated HR ($>$ 65--70 bpm), rapid AF, PVCs, or poor breath-hold create slab misregistration or blurred vessel margins mimicking non-calcified stenosis.
+- **Ascending Aortic Pulsation Artifact:** Non-ECG-gated CT/CTPA can produce a systolic double-contour shadow at the aortic root mimicking Stanford Type A dissection; verify across contiguous slices or repeat with ECG-gating.
+- **Subsegmental & Indeterminate PE:** Isolated subsegmental filling defects have low PPV ($\approx$ 25% in PIOPED II) and high false-positive rates; perform bilateral leg venous USG and assess cardiopulmonary reserve before committing low-risk patients to anticoagulation [@stein_2006; @konstantinides_2019].
 
-- **Portable AP Magnification:** Shorter source-to-detector distance and anterior cardiac position artificially enlarge the cardiac silhouette and mediastinum—never diagnose cardiomegaly or widened mediastinum on an AP supine film without clinical correlation or comparison with prior upright PA films.
-- **Calcium & Stent Blooming Artifact:** High-density coronary calcium (CACS $>$ 400--1000) or metallic stents ($<$ 3.0 mm diameter) cause partial-volume averaging that makes the bright structure appear larger than its true size, **overestimating luminal stenosis** and lowering CCTA specificity.
-- **Motion & Stair-Step Artifacts:** Elevated HR ($>$ 65--70 bpm), rapid atrial fibrillation, frequent PVCs, or poor breath-hold create slab misregistration ("stair-step") or blurred coronary margins that mimic non-calcified stenosis.
-- **Ascending Aortic Pulsation Artifact:** On non-ECG-gated chest CT/CTPA, systolic motion of the aortic root creates a double-contour shadow mimicking a Stanford Type A intimal flap; confirm across consecutive slices (true flap extends smoothly across multiple centimeters and respects anatomical planes) or repeat with ECG-gating.
-- **Subsegmental & Indeterminate PE:** Isolated subsegmental filling defects have a low positive predictive value ($\approx$ 25% in PIOPED II) and high false-positive rate due to breathing motion, mucus-filled bronchi, or poor opacification; assess bilateral lower-extremity venous USG and clinical reserve before committing low-risk patients to anticoagulation [@stein_2006; @konstantinides_2019].
-
----
-
-## 8. Special Populations and Patient Safety {#sec-special-populations}
+### 7.3 Special Populations and Patient Safety
 
 | Patient Population | Key Risk / Diagnostic Pitfall | Practical Imaging Strategy & Risk Mitigation |
 | :--- | :--- | :--- |
-| **Pregnancy & Lactation** | Maternal/clinician radiation fear causing delayed diagnosis of fatal PE or dissection; unnecessary interruption of breastfeeding | **Fetal dose is far below the 50--100 mGy deterministic threshold:** CXR $<$ 0.01 mGy; CTPA 0.01--0.66 mGy; V/Q 0.1--0.8 mGy [@acog_2017]. For suspected PE: start with **bilateral leg compression USG** (if DVT+, treat without radiation) $\rightarrow$ **CXR** $\rightarrow$ **V/Q scan** if CXR normal (lower maternal breast dose) vs. **low-dose CTPA** if CXR abnormal or V/Q unavailable. **Breastfeeding does NOT need to be interrupted** after IV iodinated contrast ($<$ 1% excreted in milk; $<$ 1% absorbed by infant gut) [@acr_contrast_2024]. |
-| **CKD (eGFR $<$ 30) or Active AKI** | Risk of CA-AKI / CI-AKI; metformin-associated lactic acidosis; unjustified withholding of emergent scans | Use non-contrast alternatives (HRCT, USG, V/Q) if clinically equivalent. If IV iodinated contrast is required: give **isotonic saline** 1 mL/kg/h 3--4 h pre and 4--6 h post (if euvolemic), minimize contrast volume, **hold metformin for 48 h**, and recheck creatinine. **Never withhold emergent CTPA/CTA aorta** for suspected massive PE or aortic dissection [@davenport_2020]. |
-| **Severe Iodinated Contrast Allergy** | Recurrent anaphylaxis, bronchospasm, or laryngeal edema (breakthrough reactions can occur despite premedication) | Verify reaction history (seafood/betadine allergy is NOT relevant; hives/anaphylaxis to IV contrast IS). Prefer non-contrast modality (V/Q for PE, TEE/MRA for aorta, stress echo/nuclear for CAD). If IV contrast is unavoidable: **switch contrast agent + corticosteroid/antihistamine premedication** and ensure full anaphylaxis resuscitation readiness [@acr_contrast_2024]. |
-| **Arrhythmia (Rapid AF) or Extensive Calcification (CACS $>$ 400--1000)** | Severe motion/stair-step artifact and calcium blooming cause non-diagnostic CCTA or high false-positive rates | Avoid routine CCTA in uncontrolled rapid AF or known extensive calcification (ESC Class III when extensive calcium precludes reliable assessment) [@vrints_2024]. Choose **functional stress imaging** (stress echo, CMR, SPECT/PET) or **invasive coronary angiography** (*Coronary Angiography*). If CCTA is essential, use dual-source/wide-detector scanners with systolic triggering. |
-| **Critically Ill ICU Patients** | High risk of hypoxia, hypotension, or line dislodgement during CT transport; low sensitivity of portable supine AP CXR | Pair portable AP CXR with bedside **thoracic USG** (*Thoracic USG*) and **echocardiography** (*Echocardiography*) to diagnose pneumothorax, effusion, pulmonary edema, and RV strain at the bedside. Transport to CT only when findings will directly alter management (e.g., CTPA, CTA aorta, occult empyema/abscess) with full ICU monitoring escort. |
-| **Immunocompromised / Neutropenic / HIV** | High false-negative CXR rate (10--20% in PJP; early angioinvasive mold or miliary TB invisible on CXR) | Maintain a **low threshold for early non-contrast HRCT** whenever persistent fever, hypoxemia, or dyspnea occurs despite a normal CXR. In neutropenic hosts, promptly recognize **halo sign** (angioinvasive aspergillosis) and **reverse halo sign** (mucormycosis). |
+| **Pregnancy & Lactation** | Radiation fear delaying diagnosis of fatal PE/dissection; unnecessary breastfeeding interruption | **Fetal dose is far below the 50--100 mGy deterministic threshold:** CXR $<$ 0.01 mGy; CTPA 0.01--0.66 mGy; V/Q 0.1--0.8 mGy [@acog_2017]. Suspected PE: **leg compression USG** $\rightarrow$ **CXR** $\rightarrow$ **V/Q** if CXR normal vs. **low-dose CTPA** if CXR abnormal or V/Q unavailable. **Do NOT interrupt breastfeeding** after IV iodinated contrast [@acr_contrast_2024]. |
+| **CKD (eGFR $<$ 30) or Active AKI** | Risk of CA-AKI / CI-AKI; metformin-associated lactic acidosis; withholding emergent scans | Use non-contrast alternatives (HRCT, USG, V/Q) if equivalent. If IV contrast needed: **isotonic saline** 1 mL/kg/h 3--4 h pre and 4--6 h post (if euvolemic), minimize volume, **hold metformin 48 h**. **Never withhold emergent CTPA/CTA aorta** for life-threatening PE or dissection [@davenport_2020]. |
+| **Severe Iodinated Contrast Allergy** | Recurrent anaphylaxis or bronchospasm (breakthrough reactions possible) | Seafood/betadine allergy is irrelevant. Prefer non-contrast modality (V/Q, TEE/MRA, stress echo). If IV contrast unavoidable: **switch contrast agent + corticosteroid/antihistamine premedication** with full resuscitation readiness [@acr_contrast_2024]. |
+| **Arrhythmia (Rapid AF) or Extensive Calcification (CACS $>$ 400--1000)** | Severe motion/stair-step artifact and calcium blooming cause non-diagnostic CCTA | Avoid routine CCTA in uncontrolled rapid AF or extensive calcification [@vrints_2024]. Choose **functional stress imaging** (stress echo, CMR, SPECT/PET) or **invasive coronary angiography** (*Coronary Angiography*). |
+| **Critically Ill ICU Patients** | Transport risk (hypoxia, hypotension, line dislodgement) | Pair portable AP CXR with bedside **thoracic USG** and **echocardiography**; transport to CT only when findings directly change management with full ICU monitoring escort. |
+| **Immunocompromised / Neutropenic / HIV** | High false-negative CXR rate (10--20% in PJP; invisible early mold/miliary TB) | Maintain a **low threshold for early non-contrast HRCT** for persistent fever/hypoxemia despite normal CXR; screen for **halo** (IPA) and **reverse halo** (mucormycosis). |
 
 : Imaging adaptations and patient safety protocols in high-risk clinical populations [@acog_2017; @davenport_2020; @acr_contrast_2024; @vrints_2024]. {#tbl-special-populations .striped .hover tbl-colwidths="[20,30,50]"}
 
 ---
 
-## 9. Clinical Pearls and Syndromic Imaging Algorithms {#sec-clinical-algorithms}
+## 8. Clinical Pearls and Syndromic Imaging Algorithms {#sec-clinical-algorithms}
 
 ::: {.callout-note title="Ward & ED Clinical Pearls"}
-- **A Normal CXR Does Not Rule Out Serious Cardiopulmonary Disease:** Acute PE, thoracic aortic dissection, early CAP, PJP, early ILD, and up to 15--20% of acute decompensated heart failure episodes can present with an unremarkable frontal radiograph.
-- **Always Pair CTPA with Pretest Probability (Wells or YEARS) + D-Dimer:** Unselected CTPA ordering increases radiation, contrast risk, and incidental/subsegmental false positives without improving outcomes. Use age-adjusted D-dimer ($\text{Age} \times 10\ \mu\text{g/L}$ for age $>$ 50 yr) in low/intermediate-risk patients [@konstantinides_2019].
-- **CCTA Is a Premier Rule-Out Test—Not a Universal Chest Pain Scan:** Maximize its 95--99% NPV in low-to-intermediate risk stable or acute chest pain without known obstructive CAD. Do **not** order CCTA for STEMI, high-risk NSTE-ACS, or patients with known extensive coronary calcification/stents [@gulati_2021; @vrints_2024].
-- **Indonesia / TB-Endemic Diagnostic Pitfall (TB vs. Lung Malignancy):** Pulmonary TB and bronchogenic carcinoma overlap heavily on CXR and CT (upper-lobe cavitation, spiculated masses, mediastinal lymphadenopathy, pleural effusion). Never treat an unconfirmed pulmonary mass empirically as TB indefinitely without microbiologic confirmation (sputum GeneXpert/AFB) and timely CT reassessment or tissue biopsy; conversely, always exclude active TB before immunosuppression or invasive sampling.
+- **A Normal CXR Does Not Rule Out Serious Cardiopulmonary Disease:** Acute PE, aortic dissection, early CAP, PJP, early ILD, and up to 15--20% of ADHF episodes can present with an unremarkable frontal radiograph.
+- **Always Pair CTPA with Pretest Probability (Wells/YEARS) + Age-Adjusted D-Dimer:** Reduces unnecessary radiation, contrast exposure, and subsegmental false positives [@konstantinides_2019].
+- **CCTA Is a Premier Rule-Out Test—Not a Universal Chest Pain Scan:** Maximize its 95--99% NPV in low-to-intermediate risk chest pain without known obstructive CAD; do **not** order CCTA for STEMI, high-risk NSTE-ACS, or known extensive coronary calcium [@gulati_2021; @vrints_2024].
+- **Indonesia / TB-Endemic Pitfall (TB vs. Lung Cancer):** Pulmonary TB and bronchogenic carcinoma overlap heavily on CXR and CT. Always obtain microbiologic confirmation (sputum GeneXpert/AFB) and timely CT reassessment or biopsy—never treat an unconfirmed mass empirically as TB indefinitely.
 :::
 
 ### Syndromic Modality Selection Matrix
 
 | Clinical Scenario | First-Line Modality & Protocol | Key Target Findings | Immediate Next Step |
 | :--- | :--- | :--- | :--- |
-| **Suspected CAP / Pleural Effusion** | Upright PA + Lateral CXR (add bedside thoracic USG if effusion/supine) | Lobar/patchy consolidation, air bronchograms, blunted costophrenic angle | Treat empirically; if complicated effusion/empyema suspected, proceed to contrast Chest CT + diagnostic thoracentesis |
-| **Suspected Acute PE (Hemodynamically Stable)** | Wells/YEARS + D-dimer $\rightarrow$ **CTPA** if elevated or high PTP | Intraluminal PA filling defect, **RV:LV $\ge$ 1.0**, septal bowing, IVC reflux | Anticoagulate; stratify mortality risk (sPESI, troponin, BNP, echo RV function) |
-| **Suspected Acute PE (Shock / Unstable)** | Immediate bedside **Echocardiography** (see *Echocardiography*) $\rightarrow$ CTPA only if stabilized | Acute RV dilatation/McConnell sign, mobile right-heart thrombus | If CTPA unavailable/unsafe and RV overload confirmed without alternative cause, initiate reperfusion/thrombolysis [@konstantinides_2019] |
-| **Suspected Acute Aortic Syndrome** | **Non-contrast + ECG-gated CTA** (entire thoracic & abdominal aorta) | Intimal flap (Stanford A vs. B), acute IMH ($>$ 50 HU non-contrast), PAU, hemopericardium | Immediate impulse control (IV beta-blocker targeting HR $<$ 60 bpm, SBP 100--120 mmHg) + emergent cardiothoracic surgery for Type A |
-| **Stable Chest Pain (Low-to-Intermediate PTP)** | **CCTA** (if regular HR, low calcium expected) or functional stress imaging | CAD-RADS 0--5, plaque burden P1--P4, HRP features | CAD-RADS 0--2: GDMT/statin; CAD-RADS 3: functional testing/CT-FFR; CAD-RADS 4B/5: invasive angiography |
-| **Chronic Dyspnea / Suspected ILD or HIV Hypoxemia (Normal CXR)** | **Non-contrast volumetric HRCT** (add prone & expiratory views for ILD) | UIP vs. NSIP vs. OP vs. HP; diffuse GGO + cysts (PJP); tree-in-bud (TB) | Multidisciplinary ILD discussion (MDD) or targeted BAL/microbiologic workup (GeneXpert, PJP PCR/stain) |
+| **Suspected CAP / Pleural Effusion** | Upright PA + Lateral CXR (add bedside thoracic USG if effusion/supine) | Consolidation, air bronchograms, blunted costophrenic angle | Treat empirically; if complicated effusion/empyema suspected, proceed to contrast Chest CT + thoracentesis |
+| **Suspected Acute PE (Stable)** | Wells/YEARS + D-dimer $\rightarrow$ **CTPA** if elevated or high PTP | Intraluminal PA filling defect, **RV:LV $\ge$ 1.0**, septal bowing, IVC reflux | Anticoagulate; stratify mortality risk (sPESI, troponin, BNP, echo RV function) |
+| **Suspected Acute PE (Shock)** | Immediate bedside **Echocardiography** $\rightarrow$ CTPA only if stabilized | Acute RV dilatation/McConnell sign, mobile right-heart thrombus | If CTPA unsafe/unavailable and RV overload confirmed, initiate reperfusion/thrombolysis [@konstantinides_2019] |
+| **Suspected Acute Aortic Syndrome** | **Non-contrast + ECG-gated CTA** (entire thoracic & abdominal aorta) | Intimal flap (Stanford A vs. B), acute IMH ($>$ 50 HU), PAU, hemopericardium | Immediate impulse control (IV beta-blocker: HR $<$ 60, SBP 100--120 mmHg) + emergent surgery for Type A |
+| **Stable Chest Pain (Low-to-Int PTP)** | **CCTA** (if regular HR, low calcium) or functional stress imaging | CAD-RADS 0--5, plaque burden P1--P4, HRP features | CAD-RADS 0--2: GDMT/statin; CAD-RADS 3: CT-FFR/stress; CAD-RADS 4B/5: ICA |
+| **Suspected ILD or HIV Hypoxemia (Normal CXR)** | **Non-contrast volumetric HRCT** (add prone & expiratory views for ILD) | UIP vs. NSIP vs. OP vs. HP; diffuse GGO + cysts (PJP); tree-in-bud (TB) | Multidisciplinary ILD discussion (MDD) or targeted BAL/microbiology (GeneXpert, PJP) |
 
 : Rapid ward and ED syndromic selection matrix for thoracic and cardiac imaging. {#tbl-syndromic-matrix .striped .hover tbl-colwidths="[22,24,26,28]"}
 
@@ -668,227 +690,194 @@ flowchart LR
 
 ---
 
-## 10. Clinical Cases and Self-Assessment {#sec-clinical-cases}
+## 9. Clinical Cases, 10-Domain Checklist, and Board Self-Assessment {#sec-clinical-cases}
 
-### Case 1 (Patient Safety): Acute Dyspnea in Pregnancy
+### 9.1 Clinical Ward and ED Cases
 
-A **29-year-old woman at 28 weeks' gestation** presents to the ED with sudden-onset pleuritic right chest pain and dyspnea. Vitals: HR 114 bpm, RR 24/min, BP 112/70 mmHg, SpO$_2$ 94% on room air. Right calf circumference is 3 cm larger than the left. An intern hesitates to order imaging because of "teratogenic radiation risk to the fetus."
+#### Case 1 (Patient Safety): Acute Dyspnea in Pregnancy
+A **29-year-old woman at 28 weeks' gestation** presents with sudden-onset pleuritic right chest pain and dyspnea (HR 114 bpm, RR 24/min, SpO$_2$ 94%, right calf 3 cm larger than left). An intern hesitates to order imaging due to "fetal teratogenic radiation risk."
 
-**Questions:** (1) What is the correct stepwise imaging sequence? (2) How do you counsel the patient regarding fetal radiation dose and postpartum breastfeeding if CTPA is needed?
-
-::: {.callout-tip title="Show Clinical Interpretation & Management" collapse="true"}
-1. **Stepwise Diagnostic Algorithm:** Because clinical probability is high with unilateral leg swelling, start immediately with **bilateral lower-extremity compression ultrasonography** (zero radiation). If proximal DVT is confirmed, initiate therapeutic low-molecular-weight heparin (LMWH) without requiring thoracic radiation. If leg USG is negative, obtain an **upright CXR** (fetal dose $<$ 0.01 mGy) to guide the next test: if CXR is normal, a **perfusion (V/Q) scan** minimizes maternal breast radiation; if CXR is abnormal or V/Q is unavailable, proceed directly to **low-dose CTPA** [@konstantinides_2019; @acog_2017].
-2. **Radiation & Contrast Counseling:** Fetal radiation exposure from CXR ($<$ 0.01 mGy) and CTPA (0.01--0.66 mGy) is **orders of magnitude below the 50--100 mGy deterministic threshold** for teratogenicity or pregnancy loss; the mortality risk of missed maternal PE far outweighs theoretical radiation risk [@acog_2017]. Should iodinated contrast be administered during lactation, **breastfeeding does not need to be interrupted** [@acr_contrast_2024].
-:::
-
-### Case 2 (Emergency CXR/CT & Renal Safety): Tearing Chest Pain with Stage 4 CKD
-
-A **64-year-old man** with long-standing uncontrolled hypertension and **CKD Stage 4 (baseline eGFR 24 mL/min/1.73 m$^2$)** presents with abrupt, maximal-intensity tearing interscapular pain. BP is 196/104 mmHg in the right arm and 158/86 mmHg in the left arm. Portable AP CXR shows a widened superior mediastinum with leftward tracheal deviation. The resident asks whether to delay CTA for 6 hours of IV saline hydration or switch to a non-contrast CT alone.
-
-**Questions:** (1) Should IV iodinated contrast be withheld or delayed? (2) What exact CT protocol is required, and what findings confirm the diagnosis?
+**Questions:** (1) What is the correct stepwise imaging sequence? (2) How do you counsel her regarding fetal radiation dose and postpartum breastfeeding if CTPA is needed?
 
 ::: {.callout-tip title="Show Clinical Interpretation & Management" collapse="true"}
-1. **Contrast Safety in Emergencies:** **Do NOT withhold or delay emergent CTA** for renal function when acute aortic dissection is suspected—untreated Stanford Type A dissection carries $\approx$ 1--2% mortality per hour. Proceed immediately with minimized contrast volume, institute cautious isotonic saline hydration post-scan (avoiding pulmonary edema), and hold metformin for 48 hours if prescribed [@davenport_2020].
-2. **Mandatory Protocol & Findings:** Perform a **non-contrast pass first** (essential to detect acute hyperattenuating $>$ 50 HU **intramural hematoma** and displaced intimal calcifications), followed immediately by an **ECG-gated arterial-phase CTA** covering the entire thoracic and abdominal aorta (eliminating ascending root pulsation artifact). An **intimal flap dividing true and false lumens** extending into the ascending aorta confirms **Stanford Type A dissection** (CTA sensitivity 98--100%) [@shiga_2006]. Initiate immediate IV beta-blocker impulse control (target HR $<$ 60 bpm, SBP 100--120 mmHg) and emergent cardiothoracic surgical consultation.
+1. **Stepwise Algorithm:** Start with **bilateral lower-extremity compression USG** (zero radiation). If proximal DVT is confirmed, initiate therapeutic LMWH without thoracic radiation. If leg USG is negative, obtain an **upright CXR** (fetal dose $<$ 0.01 mGy): if normal, a **perfusion (V/Q) scan** minimizes maternal breast dose; if abnormal or V/Q unavailable, proceed to **low-dose CTPA** [@konstantinides_2019; @acog_2017].
+2. **Safety Counseling:** Fetal exposure from CXR ($<$ 0.01 mGy) and CTPA (0.01--0.66 mGy) is far below the **50--100 mGy deterministic threshold** [@acog_2017]. **Breastfeeding does not need to be interrupted** after IV iodinated contrast [@acr_contrast_2024].
 :::
 
-### Case 3 (HRCT / HIV & Tropical Nuance): Hypoxemia with a Normal CXR
+#### Case 2 (Emergency CTA & Renal Safety): Tearing Chest Pain with Stage 4 CKD
+A **64-year-old man** with uncontrolled hypertension and **CKD Stage 4 (eGFR 24 mL/min/1.73 m$^2$)** presents with abrupt tearing interscapular pain (BP 196/104 right arm vs. 158/86 left arm; widened mediastinum on portable CXR).
 
-A **34-year-old man** newly diagnosed with HIV (CD4 count **42 cells/$\mu$L**, not yet on ART) in Bali presents with 3 weeks of progressive exertional dyspnea, dry cough, and low-grade fever. Resting SpO$_2$ is 91% (dropping to 84% on ambulation). **Upright PA CXR appears completely normal.**
-
-**Questions:** (1) Does the normal CXR exclude opportunistic pneumonia? (2) What imaging study should you order next, and what CT findings distinguish PJP from active pulmonary TB?
+**Questions:** (1) Should IV iodinated contrast be delayed for hydration? (2) What exact CT protocol is required?
 
 ::: {.callout-tip title="Show Clinical Interpretation & Management" collapse="true"}
-1. **CXR Limitation:** No. Approximately **10--20% of patients with *Pneumocystis jirovecii* pneumonia (PJP)**—as well as early miliary TB—present with a normal CXR despite significant hypoxemia.
-2. **Next Study & HRCT Differentiation:** Order an urgent **non-contrast volumetric HRCT**. Classic **PJP** demonstrates **diffuse bilateral perihilar/upper-mid ground-glass opacities (GGO)**, often with **subpleural sparing**, crazy-paving, and upper-lobe **thin-walled cysts/pneumatoceles** (note absence of significant pleural effusion or necrotic lymphadenopathy). In contrast, **active pulmonary TB** in Indonesia typically exhibits **centrilobular tree-in-bud nodules**, upper-lobe consolidation/thick-walled cavitation, **random miliary micronodules**, or **necrotic rim-enhancing mediastinal lymph nodes** (common in advanced HIV). Always obtain sputum/induced-sputum GeneXpert (TCM) alongside empiric high-dose TMP-SMX (plus corticosteroids given hypoxemia) because HIV co-infection with TB and PJP occurs frequently.
+1. **Contrast Safety:** **Do NOT withhold or delay emergent CTA** for renal function—untreated Stanford Type A dissection carries $\approx$ 1--2% mortality per hour. Proceed immediately with minimized contrast volume, give cautious post-scan isotonic saline if euvolemic, and hold metformin for 48 hours [@davenport_2020].
+2. **Protocol & Action:** Perform a **non-contrast pass first** (detects $>$ 50 HU **intramural hematoma**), followed by **ECG-gated arterial CTA** of the entire thoracic and abdominal aorta (eliminates root pulsation artifact) [@shiga_2006]. Start immediate IV beta-blocker impulse control (HR $<$ 60 bpm, SBP 100--120 mmHg) and emergent cardiothoracic surgery consultation for Type A dissection.
 :::
 
-### Case 4 (Cardiac CT): Stable Exertional Chest Pain and CAD-RADS 2.0
+#### Case 3 (HRCT / HIV & Tropical Nuance): Hypoxemia with a Normal CXR
+A **34-year-old man** with newly diagnosed HIV (CD4 **42 cells/$\mu$L**, ART-naive) in Bali presents with 3 weeks of exertional dyspnea, dry cough, and SpO$_2$ 91% (84% on ambulation). **Upright PA CXR is normal.**
 
-A **54-year-old man** with hypertension and hyperlipidemia presents to the outpatient clinic with 4 months of intermittent substernal chest tightness on brisk walking (intermediate pretest probability $\approx$ 25%). Resting ECG and baseline troponin are normal; HR is 58 bpm in sinus rhythm. He undergoes CACS and prospective ECG-triggered CCTA:
-
-- **Agatston CACS:** 145
-- **Coronary Findings:** Right-dominant circulation. Proximal LAD shows a **60% luminal diameter stenosis** caused by a partially calcified plaque demonstrating **low-attenuation core ($<$ 30 HU)** and **positive remodeling (RI = 1.25)**. Mild non-obstructive plaques ($<$ 30%) are noted in 3 additional segments (total 4 segments involved).
-
-**Questions:** (1) Assign the full **CAD-RADS 2.0** code. (2) What is the appropriate clinical management?
+**Questions:** (1) Does a normal CXR exclude opportunistic pneumonia? (2) What study comes next, and how does HRCT distinguish PJP from active TB?
 
 ::: {.callout-tip title="Show Clinical Interpretation & Management" collapse="true"}
-1. **CAD-RADS 2.0 Classification:** **`CAD-RADS 3/P2/HRP`** [@cury_2022]:
-   - **`3`:** Maximal stenosis is **50--69%** (moderate stenosis in proximal LAD).
-   - **`P2`:** Moderate plaque burden (CACS 101--300 and SIS = 4 segments).
-   - **`HRP`:** Presence of **$\ge$ 2 high-risk plaque features** (low-attenuation plaque $<$ 30 HU + positive remodeling $\ge$ 1.1).
-2. **Clinical Management:** Initiate aggressive **guideline-directed medical therapy** (high-intensity statin targeting stringent LDL-C reduction, antiplatelet consideration, and antianginal therapy) given moderate plaque burden and vulnerable `HRP` morphology. Because visual 50--69% stenosis does not reliably confirm hemodynamic ischemia, perform **functional assessment** (**CT-FFR** on the existing high-quality dataset if available, or noninvasive stress imaging) before deciding on invasive coronary angiography (*Coronary Angiography*) [@gulati_2021; @vrints_2024].
+1. **CXR Limitation:** No—**10--20% of PJP** and early miliary TB cases present with a normal CXR.
+2. **HRCT Differentiation:** Order urgent **non-contrast volumetric HRCT**. **PJP** shows diffuse bilateral perihilar/upper-mid **GGO** with **subpleural sparing**, crazy-paving, and upper-lobe **thin-walled cysts** (minimal effusion/nodes). **Active TB** shows **centrilobular tree-in-bud nodules**, upper-lobe thick-walled cavitation, **random miliary micronodules**, or **necrotic rim-enhancing mediastinal nodes**. Obtain sputum GeneXpert alongside empiric TMP-SMX + corticosteroids.
 :::
 
-### Case 5 (ICU Device Verification & Pulmonary Nodule Triage): Post-Intubation Desaturation and Incidental RUL Nodule
+#### Case 4 (Cardiac CT): Stable Exertional Chest Pain and CAD-RADS 2.0
+A **54-year-old man** with stable exertional chest tightness (intermediate PTP $\approx$ 25%, HR 58 bpm) undergoes CACS and prospective CCTA: **Agatston CACS = 145**; proximal LAD **60% stenosis** by partially calcified plaque with **low-attenuation core ($<$ 30 HU)** and **positive remodeling (RI = 1.25)**; mild plaque in 3 additional segments (SIS = 4).
 
-A **62-year-old Indonesian man** (35 pack-year smoker) is intubated in the ICU for severe COPD exacerbation. Ten minutes post-intubation, peak airway pressures spike and SpO$_2$ drops to 86%. Portable AP CXR reveals **complete white-out of the left hemithorax with ipsilateral (leftward) tracheal shift**, and the **ETT tip projects 3 cm below the carina into the right mainstem bronchus**. After immediate correction, he recovers and undergoes a chest CT for persistent hemoptysis, which reveals a solitary **10 mm spiculated solid nodule in the right upper lobe** without tree-in-bud opacities or calcifications.
-
-**Questions:** (1) Explain the portable CXR findings and immediate bedside action. (2) How do you triage the 10 mm solid RUL nodule using Fleischner 2017 guidelines with Indonesian TB-endemic context?
+**Questions:** (1) Assign the full **CAD-RADS 2.0** code. (2) What is the next clinical step?
 
 ::: {.callout-tip title="Show Clinical Interpretation & Management" collapse="true"}
-1. **ICU Device Crisis:** **Right mainstem bronchus intubation** occluded the left mainstem bronchus, causing rapid **left lung absorptive atelectasis** (complete white-out *with ipsilateral mediastinal/tracheal pull*—distinguishing collapse from massive effusion or tension pneumothorax, which push the mediastinum contralaterally). **Action:** Deflate the cuff, withdraw the ETT by $\approx$ 5--6 cm to sit **3--5 cm above the carina**, re-confirm bilateral breath sounds, and obtain a repeat CXR [@marino].
-2. **Nodule Triage (Fleischner 2017 + Endemic TB):** In a high-risk smoker with a solitary **solid nodule $>$ 8 mm** (10 mm) with **spiculated margins and upper-lobe location**, Fleischner 2017 recommends active diagnostic evaluation: **3-month follow-up CT, PET-CT, or tissue sampling (CT-guided biopsy/bronchoscopy)** depending on surgical candidacy and malignancy probability [@macmahon_2017]. *Indonesian clinical nuance:* Because solitary tuberculoma can closely mimic lung cancer (and also produces false-positive FDG avidity on PET-CT), obtain **sputum GeneXpert (TCM)/AFB** and carefully evaluate for prior films or subtle endobronchial satellite nodules prior to—or alongside—histopathologic biopsy to avoid both missed carcinoma and inappropriate empiric therapy.
+1. **Classification:** **`CAD-RADS 3/P2/HRP`** (`3` = 50--69% moderate stenosis; `P2` = CACS 101--300 / SIS 3--4; `HRP` = $\ge$ 2 high-risk plaque features) [@cury_2022].
+2. **Management:** Initiate aggressive **GDMT** (high-intensity statin + antianginal therapy) and obtain **functional ischemia assessment** (**CT-FFR** or noninvasive stress imaging) before deciding on invasive coronary angiography [@gulati_2021; @vrints_2024].
 :::
 
-### 10-Domain Thoracic and Cardiac Imaging Interpretation Checklist
+#### Case 5 (ICU Device Verification & Pulmonary Nodule Triage)
+A **62-year-old Indonesian man** (35 pack-year smoker) desaturates to SpO$_2$ 86% 10 minutes after ICU intubation. Portable AP CXR shows **complete left hemithorax white-out with ipsilateral (leftward) tracheal shift** and the **ETT tip 3 cm below the carina in the right mainstem bronchus**. After recovery, Chest CT for hemoptysis reveals a solitary **10 mm spiculated solid RUL nodule**.
+
+**Questions:** (1) Explain the CXR crisis and immediate fix. (2) Triage the 10 mm nodule under Fleischner 2017 + endemic TB context.
+
+::: {.callout-tip title="Show Clinical Interpretation & Management" collapse="true"}
+1. **ICU Crisis:** **Right mainstem intubation** causing left absorptive atelectasis (white-out with *ipsilateral* tracheal pull). Deflate cuff, withdraw ETT $\approx$ 5--6 cm to sit **3--5 cm above the carina**, re-auscultate, and repeat CXR [@marino].
+2. **Nodule Triage:** High-risk solitary **solid nodule $>$ 8 mm** with spiculated margins requires **3-month CT, PET-CT, or tissue biopsy** [@macmahon_2017]. In TB-endemic Indonesia, check **sputum GeneXpert/AFB** alongside tissue diagnosis because tuberculoma mimics lung cancer and causes false-positive PET-CT avidity.
+:::
+
+### 9.2 10-Domain Thoracic and Cardiac Imaging Interpretation Checklist
 
 | Domain | Key Verification Items | High-Stakes Miss to Prevent |
 | :--- | :--- | :--- |
 | **1. Clinical & Safety Pre-Check** | Pretest probability (Wells/CAD PTP), eGFR, metformin, contrast allergy, pregnancy status | Unjustified CTPA/CCTA; preventable anaphylaxis or missed emergent scan over creatinine |
-| **2. Technical Quality** | CXR: RIPE; CTPA/CTA: arterial HU $\ge$ 250; CCTA: HR $<$ 60--65 bpm, gating, nitroglycerin | AP pseudocardiomegaly; ascending root pulsation artifact called as Type A dissection |
-| **3. Support Devices & Tubes** | ETT (3--5 cm above carina), CVC (CAJ), NGT (below diaphragm in stomach), chest tube side-holes | Right mainstem intubation; tracheobronchial NGT feeding; arterial CVC |
-| **4. Airways & Hila** | Tracheal midline/caliber, carina, bronchi (bronchiectasis/impaction), hilar symmetry (L $>$ R by 1--2 cm) | Critical tracheal compression; Golden S sign of central obstructing lung cancer |
+| **2. Technical Quality & Workstation** | CXR: RIPE; CTPA/CTA: HU $\ge$ 250; CCTA: HR $<$ 60--65 bpm, gating, `Body Soft Tissue` for CACS | AP pseudocardiomegaly; ascending root pulsation artifact; `Cardiac Routine` IMR inflating CACS |
+| **3. Support Devices & Tubes** | ETT (3--5 cm above carina), CVC (CAJ), NGT (stomach), chest tube side-holes | Right mainstem intubation; tracheobronchial NGT feeding; arterial CVC |
+| **4. Airways & Hila** | Tracheal midline/caliber, carina, bronchi, hilar symmetry (L $>$ R by 1--2 cm) | Critical tracheal compression; Golden S sign of central obstructing lung cancer |
 | **5. Lung Parenchyma** | Fleischner pattern (consolidation, GGO, reticulation, honeycombing, tree-in-bud, cavitation, nodules) | Normal CXR in PJP/early ILD; mistaking active TB or mucormycosis for benign OP |
 | **6. Pleura & Fissures** | Visceral pleural line, deep sulcus sign, effusion volume/loculation, split pleura sign, fissures | Supine tension pneumothorax; undrained empyema |
-| **7. Mediastinum & Great Vessels** | ITMIG compartments, aortic caliber/wall (non-contrast IMH + flap), pulmonary arteries (saddle/lobar PE), pneumomediastinum | Stanford Type A dissection/IMH; Boerhaave esophageal rupture |
-| **8. Heart, Valves, CHD & Coronaries** | RV:LV $\ge$ 1.0, pericardium, LAA (delayed phase), CACS & CAD-RADS 2.0 (P1--P4, HRP), AVCS/PHV (thrombus vs. pannus), shunts & ACAOS | Massive PE RV strain; LM/3-vessel CAD; malignant L-ACAOS; IE abscess/pseudoaneurysm |
-| **9. Chest Wall, Bones & Upper Abdomen** | Ribs (notching/fractures), thoracic spine (sagittal views), soft tissues, liver dome, adrenals, free subdiaphragmatic air | Occult pneumoperitoneum; vertebral compression/metastasis; dengue ascites/GB wall edema |
+| **7. Mediastinum & Great Vessels** | ITMIG compartments, aortic wall (non-contrast IMH + flap), pulmonary arteries (saddle PE), pneumomediastinum | Stanford Type A dissection/IMH; Boerhaave esophageal rupture |
+| **8. Heart, Valves, CHD & Coronaries** | RV:LV $\ge$ 1.0, pericardium, LAA (delayed phase), CACS & CAD-RADS 2.0 (P1--P4, HRP), AVCS/PHV, shunts & ACAOS | Massive PE RV strain; LM/3-vessel CAD; malignant L-ACAOS; IE abscess/pseudoaneurysm |
+| **9. Chest Wall, Bones & Upper Abdomen** | Ribs (notching/fractures), thoracic spine (sagittal views), liver dome, adrenals, free subdiaphragmatic air | Occult pneumoperitoneum; vertebral metastasis; dengue ascites/GB wall edema |
 | **10. Comparison & Communication** | Compare with prior imaging; apply Fleischner/CAD-RADS/ESC actions; direct verbal handover for critical results | Undocumented nodule growth; delayed intervention for life-threatening red flags |
 
 : Ten-domain resident checklist for safe, systematic thoracic and cardiac imaging interpretation. {#tbl-10-domain-checklist .striped .hover tbl-colwidths="[22,42,36]"}
 
-### Board-Style Self-Assessment Questions (Internal Medicine and Radiology) {#sec-board-mcqs}
-
-These single-best-answer vignettes mirror **ABIM / PAPDI Internal Medicine** and **ABR / FRCR Radiology** examination standards.
+### 9.3 Board-Style Self-Assessment Questions (Internal Medicine and Radiology) {#sec-board-mcqs}
 
 #### Question 1 (Valvular Cardiac CT — Discordant Aortic Stenosis)
-A **76-year-old woman** with exertional dyspnea has a transthoracic echocardiogram showing a calcified trileaflet aortic valve, aortic valve area (AVA) **0.82 cm$^2$**, mean transvalvular gradient **31 mmHg**, stroke volume index **31 mL/m$^2$**, and LVEF **60%** (paradoxical low-flow, low-gradient AS). A non-contrast ECG-triggered cardiac CT reports an **Aortic Valve Calcium Score (AVCS) of 1,450 Agatston units (AU)**. Which statement best interprets this finding?
+A **76-year-old woman** with exertional dyspnea has TTE showing AVA **0.82 cm$^2$**, mean gradient **31 mmHg**, stroke volume index **31 mL/m$^2$**, and LVEF **60%**. Non-contrast ECG-triggered cardiac CT reports an **Aortic Valve Calcium Score (AVCS) of 1,450 AU**. Which statement is most accurate?
 
-- **A.** Severe aortic stenosis is unlikely because the score is below 2,000 AU.
-- **B.** Severe aortic stenosis is likely because the score exceeds the sex-specific threshold for women ($\ge$ 1,200 AU).
-- **C.** The study is non-diagnostic because AVCS requires intravenous contrast and retrospective gating.
-- **D.** An AVCS of 1,450 AU indicates moderate AS and mandates a dobutamine stress echocardiogram before deciding severity.
+- **A.** Severe AS is unlikely because the score is below 2,000 AU.
+- **B.** Severe AS is likely because the score exceeds the sex-specific threshold for women ($\ge$ 1,200 AU).
+- **C.** The study is non-diagnostic because AVCS requires IV contrast and retrospective gating.
+- **D.** An AVCS of 1,450 AU mandates a dobutamine stress echo before deciding severity.
 - **E.** AVCS cannot be used when LVEF is preserved ($\ge$ 50%).
 
 ::: {.callout-tip title="Show Answer & Board Rationale (Q1)" collapse="true"}
-**Correct Answer: B.**
-
-- **Rationale:** Women develop hemodynamically severe aortic stenosis with substantially lower absolute valvular calcium loads (and proportionally more leaflet fibrosis) than men. Per ESC/EACTS and ACC/AHA guidelines, **severe AS is likely** at sex-specific AVCS thresholds of **$\ge$ 1,200 AU in women** and **$\ge$ 2,000 AU in men** (very likely at $\ge$ 1,600 AU in women and $\ge$ 3,000 AU in men) [@pawade_2019; @vahanian_2022].
-- **Why other choices are wrong:** **A** misapplies the male threshold (2,000 AU) to a female patient. **C** is incorrect because AVCS uses a non-contrast, prospectively ECG-triggered 120 kVp, 3 mm protocol. **D** and **E** are wrong because non-contrast AVCS is specifically recommended in *paradoxical* (preserved-EF) low-flow, low-gradient AS, where dobutamine stress echo is less helpful than in reduced-EF AS.
+**Correct Answer: B.** Women develop hemodynamically severe AS at lower absolute calcium loads than men; **severe AS is likely** at **$\ge$ 1,200 AU in women** and **$\ge$ 2,000 AU in men** (very likely at $\ge$ 1,600 AU in women / $\ge$ 3,000 AU in men) [@pawade_2019; @vahanian_2022].
 :::
 
 #### Question 2 (Prosthetic Heart Valve CT — Thrombus vs. Pannus)
-A **58-year-old man** who underwent mechanical bileaflet aortic valve replacement 6 years ago presents with progressive dyspnea over 10 months. His INR has remained consistently therapeutic (2.5--3.2). TTE shows an elevated mean aortic gradient (44 mmHg), but acoustic shadowing limits leaflet visualization. **4D ECG-gated Cardiac CT** demonstrates a **circumferential, ring-like mass confined to the subvalvular (ventricular) aspect** beneath the prosthetic sewing ring with a mean attenuation of **182 HU** and mildly reduced occluder opening angle. What is the most likely diagnosis and definitive management?
+A **58-year-old man** 6 years post-mechanical AVR (therapeutic INR 2.5--3.2) has progressive dyspnea and elevated mean gradient (44 mmHg). **4D Cardiac CT** shows a **circumferential subvalvular (ventricular-side) ring-like mass** beneath the sewing ring measuring **182 HU**. What is the most likely diagnosis and management?
 
-- **A.** Acute prosthetic valve thrombosis; initiate slow-infusion IV alteplase.
+- **A.** Acute prosthetic valve thrombosis; slow-infusion IV alteplase.
 - **B.** Subclinical bioprosthetic HALT; switch warfarin to apixaban.
 - **C.** Prosthetic valve pannus ingrowth; refer for surgical reintervention.
 - **D.** Normal surgical suture pledgets; reassure and repeat TTE in 1 year.
-- **E.** Paravalvular mycotic pseudoaneurysm; start empiric vancomycin and gentamicin.
+- **E.** Paravalvular mycotic pseudoaneurysm; empiric antibiotics.
 
 ::: {.callout-tip title="Show Answer & Board Rationale (Q2)" collapse="true"}
-**Correct Answer: C.**
-
-- **Rationale:** Chronic progressive onset years after surgery, therapeutic INR, **subvalvular (ventricular-side) ring-like location**, and **high CT attenuation ($\ge$ 145 HU)** are classic for **fibrous pannus ingrowth** [@gunduz_2015]. Unlike thrombus, pannus **does not respond to anticoagulation or thrombolysis** and requires surgical excision or redo valve replacement.
-- **Why other choices are wrong:** **A** (thrombus) typically shows lower attenuation ($<$ 90--145 HU), acute/subacute presentation, subtherapeutic INR, and extension onto both sides of the leaflets. **B** applies to bioprosthetic valves (and DOACs are contraindicated in mechanical valves). **D** (suture pledgets) are discrete, symmetric hyperdense foci outside the lumen on non-contrast scans that do not cause elevated transvalvular gradients. **E** presents as a contrast-filled outpouching communicating with the lumen in febrile IE patients.
+**Correct Answer: C.** Chronic onset years post-op, therapeutic INR, subvalvular ring-like location, and high CT attenuation (**$\ge$ 145 HU**) are classic for **fibrous pannus**, which is refractory to thrombolysis/anticoagulation and requires surgical reintervention [@gunduz_2015].
 :::
 
 #### Question 3 (Adult Congenital Heart Disease — Shunts & Venous Anomalies)
-A **41-year-old woman** presents with exertional dyspnea and unexplained right atrial and right ventricular dilatation on TTE. Standard TTE windows fail to visualize an interatrial defect clearly. ECG-gated Cardiac CT reveals a **superior interatrial septal defect directly at the SVC--right atrial junction**, along with the **right upper pulmonary vein draining directly into the distal SVC**. What is the correct diagnosis?
+A **41-year-old woman** with unexplained RA/RV dilatation has ECG-gated Cardiac CT showing a **superior interatrial septal defect at the SVC--RA junction** and the **right upper pulmonary vein draining directly into the distal SVC**. What is the diagnosis?
 
 - **A.** Ostium secundum ASD with Scimitar syndrome.
 - **B.** Superior sinus venosus ASD with partial anomalous pulmonary venous return (PAPVR).
 - **C.** Ostium primum ASD with persistent left SVC.
-- **D.** Unroofed coronary sinus with total anomalous pulmonary venous return (TAPVR).
-- **E.** Patent foramen ovale with pulmonary arteriovenous malformation.
+- **D.** Unroofed coronary sinus with TAPVR.
+- **E.** Patent foramen ovale with pulmonary AVM.
 
 ::: {.callout-tip title="Show Answer & Board Rationale (Q3)" collapse="true"}
-**Correct Answer: B.**
-
-- **Rationale:** **Superior sinus venosus ASD** sits high near the SVC--RA cavoatrial junction (frequently missed on standard TTE acoustic windows) and is classically associated with **PAPVR of the right upper (and/or middle) pulmonary vein into the SVC** in $\approx$ 85--90% of cases [@baumgartner_2021]. Cardiac CT is ideal for defining both the defect and anomalous venous drainage before surgical repair.
-- **Why other choices are wrong:** **A** (Scimitar syndrome) involves anomalous right pulmonary venous drainage inferiorly into the **IVC** with right lung hypoplasia. **C** (ostium primum) sits inferiorly adjacent to the AV valves. **D** (TAPVR) means *all* four pulmonary veins drain anomalously into systemic veins, which is incompatible with unrecognized survival to age 41 without major mixing lesions.
+**Correct Answer: B.** **Superior sinus venosus ASD** sits at the SVC--RA junction and is associated with **PAPVR of the right upper/middle pulmonary veins into the SVC** in $\approx$ 85--90% of cases [@baumgartner_2021].
 :::
 
 #### Question 4 (Coronary Anomalies — High-Risk ACAOS)
-A **21-year-old male athlete** collapses with exertional syncope during competitive soccer. Resting ECG and TTE are unremarkable. **Coronary CT Angiography (CCTA)** reveals an **anomalous left main coronary artery originating from the right sinus of Valsalva** with a **slit-like ostium, acute-angle takeoff, and an intramural course passing between the ascending aorta and main pulmonary artery**. Which anatomical feature most strongly confers high risk for sudden cardiac death?
+A **21-year-old male athlete** with exertional syncope undergoes CCTA showing an **anomalous left main coronary artery originating from the right sinus of Valsalva** with a **slit-like ostium and intramural course passing between the ascending aorta and main pulmonary artery**. Which feature most strongly confers high risk for sudden cardiac death?
 
-- **A.** Prepulmonic course anterior to the right ventricular outflow tract.
+- **A.** Prepulmonic course anterior to the RVOT.
 - **B.** Retroaortic course posterior to the non-coronary sinus.
 - **C.** Interarterial and intramural course of an anomalous left coronary artery (L-ACAOS).
 - **D.** Myocardial bridging of the mid-LAD without systolic compression.
 - **E.** Right-dominant coronary circulation.
 
 ::: {.callout-tip title="Show Answer & Board Rationale (Q4)" collapse="true"}
-**Correct Answer: C.**
-
-- **Rationale:** **L-ACAOS** (left coronary artery originating from the right sinus of Valsalva) traversing an **interarterial and intramural** course with a slit-like ostium carries the highest risk of exercise-induced lateral luminal compression, myocardial ischemia, and sudden cardiac death, representing a **Class I indication for surgical repair (coronary unroofing)** [@baumgartner_2021; @bigler_2022].
-- **Why other choices are wrong:** **A** (prepulmonic) and **B** (retroaortic) are **benign** coronary anomaly courses. **D** and **E** are common normal/benign variants.
+**Correct Answer: C.** **L-ACAOS** with an **interarterial and intramural** course carries the highest risk of exercise-induced compression and sudden cardiac death (Class I indication for surgical unroofing) [@baumgartner_2021; @bigler_2022].
 :::
 
-#### Question 5 (Congenital CXR Board Classic — Coarctation of the Aorta)
-A **27-year-old man** is evaluated for resistant hypertension (right arm BP 178/102 mmHg, femoral pulses diminished and delayed). Upright PA CXR shows a **"figure-of-3" indentation** along the proximal descending thoracic aortic contour and **scalloped erosions along the inferior margins of posterior ribs 4 through 7 bilaterally**. Which concomitant cardiac anomaly is most frequently present and should be actively screened on Cardiac CT or echocardiography?
+#### Question 5 (Congenital CXR Classic — Coarctation of the Aorta)
+A **27-year-old man** with resistant hypertension and radio-femoral delay has an upright PA CXR showing a **"figure-of-3" aortic contour** and **inferior rib notching of posterior ribs 4--7 bilaterally**. Which concomitant cardiac anomaly is most frequently present?
 
-- **A.** Ebstein anomaly of the tricuspid valve.
+- **A.** Ebstein anomaly.
 - **B.** Bicuspid aortic valve (BAV).
-- **C.** Ostium primum atrial septal defect.
-- **D.** Anomalous left coronary artery from the pulmonary artery (ALCAPA).
+- **C.** Ostium primum ASD.
+- **D.** ALCAPA.
 - **E.** Persistent truncus arteriosus.
 
 ::: {.callout-tip title="Show Answer & Board Rationale (Q5)" collapse="true"}
-**Correct Answer: B.**
-
-- **Rationale:** The "figure-of-3" aortic contour and **inferior posterior rib notching of ribs 3--8** (from dilated collateral intercostal arteries) are pathognomonic CXR signs of **coarctation of the aorta**. Coarctation is associated with a **bicuspid aortic valve in 50--75% of cases** (and also increased risk of ascending aortopathy and intracranial berry aneurysms) [@baumgartner_2021].
-- **Why other choices are wrong:** None of the other anomalies share this classic association with adult aortic coarctation.
+**Correct Answer: B.** Coarctation of the aorta is associated with a **bicuspid aortic valve in 50--75% of cases**, necessitating screening of the aortic valve and ascending aorta [@baumgartner_2021].
 :::
 
-#### Question 6 (Thoracic Vascularity — Pulmonary Venous vs. Arterial Hypertension)
-A **36-year-old woman** with an unrepaired large VSD since childhood presents with progressive cyanosis, clubbing, and exertional dyspnea. Which chest radiograph finding is **NOT** a feature of pulmonary venous hypertension (left-sided cardiogenic pulmonary edema), and instead specifically points toward **pulmonary arterial hypertension (PAH / Eisenmenger physiology)**?
+#### Question 6 (Pulmonary Venous vs. Arterial Hypertension on CXR)
+A **36-year-old woman** with an unrepaired VSD presents with cyanosis and clubbing. Which CXR finding is **NOT** a feature of pulmonary venous hypertension (cardiogenic edema), and instead indicates **pulmonary arterial hypertension (Eisenmenger physiology)**?
 
-- **A.** Cephalization (upper lobe pulmonary venous redistribution).
-- **B.** Kerley B lines at the peripheral lung bases.
+- **A.** Cephalization (upper-lobe venous redistribution).
+- **B.** Kerley B lines.
 - **C.** Perihilar "bat-wing" alveolar opacities.
 - **D.** Markedly dilated central pulmonary arteries with abrupt peripheral vascular "pruning."
 - **E.** Bilateral pleural effusions.
 
 ::: {.callout-tip title="Show Answer & Board Rationale (Q6)" collapse="true"}
-**Correct Answer: D.**
-
-- **Rationale:** Left-sided heart failure (**pulmonary venous hypertension**) progresses through three classic radiographic stages: (1) upper-lobe venous **redistribution (cephalization)**, (2) interstitial edema (**Kerley B lines**, peribronchial cuffing, pleural effusions), and (3) alveolar flooding (**bat-wing edema**). In contrast, disproportionate central pulmonary artery enlargement with abrupt tapering and **peripheral "pruning"** is a hallmark of **pulmonary arterial hypertension (PAH)**—seen in Eisenmenger syndrome, idiopathic PAH, and CTEPH.
+**Correct Answer: D.** Disproportionate central pulmonary artery enlargement with abrupt **peripheral pruning** is the classic radiographic signature of **pulmonary arterial hypertension (PAH)**, whereas A, B, C, and E reflect left-sided pulmonary venous hypertension.
 :::
 
 #### Question 7 (HRCT Protocol — Mosaic Attenuation Workup)
-An **inspiratory volumetric HRCT** in a 52-year-old woman with chronic exertional dyspnea shows geographic areas of alternating higher and lower lung attenuation (**mosaic attenuation**). Which additional imaging acquisition is **most helpful** to determine whether this mosaic pattern is caused by **small-airways disease (air trapping)** versus pulmonary vascular disease (e.g., CTEPH) or patchy ground-glass ILD?
+An inspiratory volumetric HRCT shows **mosaic attenuation**. Which additional acquisition is **most helpful** to confirm **small-airways disease (air trapping)**?
 
-- **A.** Upright lateral decubitus chest radiograph.
+- **A.** Upright lateral decubitus CXR.
 - **B.** End-expiratory HRCT acquisition.
 - **C.** Non-contrast prone chest CT only.
 - **D.** Prospective non-contrast coronary calcium score.
 - **E.** Standard 5 mm thick-slice contrast CT in inspiration.
 
 ::: {.callout-tip title="Show Answer & Board Rationale (Q7)" collapse="true"}
-**Correct Answer: B.**
-
-- **Rationale:** On **end-expiratory HRCT**, normal aerated lung increases in attenuation (becomes brighter) and decreases in cross-sectional area, whereas regions affected by **small-airways obstruction** (e.g., constrictive bronchiolitis, hypersensitivity pneumonitis, asthma) fail to empty and remain abnormally dark (**air trapping**), accentuating the mosaic contrast [@bankier_2024].
-- **Why other choices are wrong:** **C** (prone CT) is used to differentiate gravity-dependent posterior atelectasis from true subpleural fibrosis, not to demonstrate expiratory air trapping. **A**, **D**, and **E** cannot evaluate dynamic small-airway emptying.
+**Correct Answer: B.** On **end-expiratory HRCT**, normal lung increases in attenuation while obstructed lobules fail to empty and remain dark (**air trapping**), accentuating mosaic contrast [@bankier_2024].
 :::
 
 #### Question 8 (Infective Endocarditis & Prosthetic Valve Pitfalls)
-A **65-year-old man** with a surgical bioprosthetic aortic valve implanted 2 years ago presents with persistent *Staphylococcus aureus* bacteremia and new first-degree AV block (PR interval 260 ms). Transesophageal echocardiography is suboptimal anteriorly due to prosthetic acoustic shadowing. **ECG-gated Cardiac CT** (non-contrast + arterial contrast phase) shows a **contrast-filled 14 mm outpouching** extending from the aortic root into the aorto-mitral intervalvular fibrosa and symmetric 250 HU foci along the outer sewing ring visible identically on the non-contrast pass. How should these two CT findings be interpreted?
+A **65-year-old man** with a surgical bioprosthetic aortic valve has *S. aureus* bacteremia and new first-degree AV block. ECG-gated Cardiac CT shows a **contrast-filled 14 mm outpouching** from the aortic root into the aorto-mitral intervalvular fibrosa plus symmetric 250 HU foci along the outer sewing ring visible identically on the non-contrast pass. How should these be interpreted?
 
-- **A.** Both represent benign post-operative suture pledgets; continue antibiotics alone.
-- **B.** Perivalvular pseudoaneurysm (indication for urgent surgery) plus benign surgical suture pledgets.
+- **A.** Both are benign suture pledgets; continue antibiotics alone.
+- **B.** Perivalvular pseudoaneurysm (urgent surgical indication) plus benign surgical suture pledgets.
 - **C.** Prosthetic valve thrombus plus severe coronary artery calcification.
-- **D.** Normal post-surgical aortic root remodeling plus paravalvular abscess.
-- **E.** Benign caseous mitral annular calcification plus bioprosthetic HALT.
+- **D.** Normal post-surgical remodeling plus paravalvular abscess.
+- **E.** Caseous MAC plus bioprosthetic HALT.
 
 ::: {.callout-tip title="Show Answer & Board Rationale (Q8)" collapse="true"}
-**Correct Answer: B.**
-
-- **Rationale:** New AV conduction block in aortic valve endocarditis is a red flag for **perivalvular extension** into the membranous septum/conduction system. A contrast-filled cavity communicating with the aortic root/LVOT represents a **perivalvular pseudoaneurysm**—an ESC Class I indication for **urgent cardiac surgery** [@delgado_2023]. Meanwhile, symmetric high-attenuation foci present identically on the **non-contrast phase** along the sewing ring represent **surgical felt suture pledgets**, a classic board mimic of paravalvular leak or pseudoaneurysm.
+**Correct Answer: B.** A contrast-filled cavity communicating with the aortic root represents a **perivalvular pseudoaneurysm** (urgent surgery per ESC 2023 IE guidelines) [@delgado_2023], while symmetric hyperdense foci unchanged on the non-contrast pass are **benign surgical felt suture pledgets**.
 :::
 
-### High-Yield Board References and Question Banks {#sec-board-references}
+### 9.4 High-Yield Board References and Question Banks {#sec-board-references}
 
 | Study Resource / Guideline | Target Audience | Core Strengths for Board & Ward Mastery |
 | :--- | :--- | :--- |
 | **Felson's Principles of Chest Roentgenology** (Goodman) | IM & Junior Radiology Residents | Programmed self-instruction on CXR silhouette sign, lobar collapse, fissures, and pulmonary patterns |
 | **Webb, Müller & Naidich's High-Resolution CT of the Lung** (6th Ed.) | Pulmonology & Radiology Residents | Definitive reference for secondary pulmonary lobule, UIP/NSIP/HP/OP, and diffuse airways disease |
-| **Fleischner Society Glossary (2024) & Nodule Guidelines (2017)** [@bankier_2024; @macmahon_2017] | IM, Pulmonology & Radiology | Standardized CT lexicon and high-yield incidental solid/subsolid nodule triage tested on all boards |
+| **Fleischner Society Glossary (2024) & Nodule Guidelines (2017)** [@bankier_2024; @macmahon_2017] | IM, Pulmonology & Radiology | Standardized CT lexicon and high-yield incidental solid/subsolid nodule triage |
 | **SCCT Guidelines & CAD-RADS 2.0 (2022)** [@abbara_2016; @cury_2022; @blanke_2019; @han_2015] | Cardiology, IM & Radiology | Authoritative frameworks for CCTA acquisition, CAD-RADS 2.0 reporting, pre-TAVR CT, and CHD CT |
 | **ESC Guidelines: Acute PE, CCS, VHD, ACHD, Endocarditis** [@konstantinides_2019; @vrints_2024; @vahanian_2022; @baumgartner_2021; @delgado_2023] | IM & Cardiology Residents | Evidence-based algorithms linking pretest probability, AVCS cutoffs, CTPA RV strain, and IE Cardiac CT |
 | **MKSAP (ACP) & UWorld / AMBOSS Internal Medicine** | ABIM / PAPDI IM Boards | High-yield clinical vignettes testing CXR red flags, Wells/CTPA safety, CACS/CCTA appropriateness, and AVCS |
 | **Radiopaedia Courses, Core Radiology (Mandell), & Crack the Core (Promisloff)** | ABR / FRCR Radiology Boards | Pattern-based CXR, HRCT, CTPA, CHD, and Cardiac CT cases with classic "Aunt Minnie" signs |
-| **Naveed Ahmad, MD — HRCT & Chest Radiology MCQ Bank** | Pulmonology & Radiology Trainees | Dedicated 100-question HRCT, ICU CXR, and Cardiac CT interactive teaching files and board-style MCQs |
+| **Philips Ingenuity CT & IntelliSpace Portal Clinical Application Guides** | Radiology Residents & Fellows | Scanner-specific `iDose4`/`IMR` kernel selection, `CCA` centerline editing, `PAA`, `LNA`, and ECG-editing workflows |
 
-: Curated textbooks, society guidelines, and question banks for Internal Medicine and Radiology board preparation. {#tbl-board-resources .striped .hover tbl-colwidths="[30,22,48]"}
+: Curated textbooks, society guidelines, workstation manuals, and question banks for Internal Medicine and Radiology board preparation. {#tbl-board-resources .striped .hover tbl-colwidths="[30,22,48]"}
