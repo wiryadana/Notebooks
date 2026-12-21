@@ -22,6 +22,7 @@ book:
         - abdominal_exam.qmd
         - pelvis_gynecology_exam.qmd
         - male_genital_exam.qmd
+        - anorectal_exam.qmd
         - upper_extremity_exam.qmd
         - lower_extremity_exam.qmd
         - back_exam.qmd
@@ -123,6 +124,9 @@ format:
       light: zephyr   # Tema flatly/litera/zephyr seringkali lebih elegan untuk teks panjang
       dark: darkly       # Berikan opsi dark mode pembaca
     css: styles.css
+    include-in-header:
+      text: |
+        <meta name="referrer" content="strict-origin-when-cross-origin" />
     fontsize: 1.1em      # Sedikit membesarkan ukuran font dasar
     linestretch: 1.6     # Memberikan jarak antar baris agar paragraf tidak menumpuk
     toc: true
