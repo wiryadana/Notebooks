@@ -124,6 +124,11 @@ format:
       light: zephyr   # Tema flatly/litera/zephyr seringkali lebih elegan untuk teks panjang
       dark: darkly       # Berikan opsi dark mode pembaca
     css: styles.css
+    grid:
+      sidebar-width: 250px
+      body-width: 920px      # Default Quarto ~800px; diperlebar agar tabel 6 kolom lega
+      margin-width: 240px    # Ruang Daftar Isi Bab di kanan
+      gutter-width: 1.8rem   # Jarak aman antara konten/tabel dan Daftar Isi Bab
     include-in-header:
       text: |
         <meta name="referrer" content="strict-origin-when-cross-origin" />

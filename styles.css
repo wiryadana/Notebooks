@@ -24,3 +24,57 @@ body.quarto-dark .mermaid-js marker path {
   fill: #adb5bd !important;
   stroke: #adb5bd !important;
 }
+
+/* === 1. Cegah kolom utama melar menembus jalur CSS Grid === */
+main.content,
+#quarto-document-content {
+  min-width: 0;
+}
+
+/* === 2. Batasi lebar wadah tabel Quarto agar tidak pernah menabrak TOC === */
+figure.quarto-float-tbl,
+.quarto-float-tbl {
+  max-width: 100%;
+}
+
+figure.quarto-float-tbl > div,
+.quarto-float-tbl > figure > div {
+  width: 100%;
+  max-width: 100%;
+  overflow-x: auto;
+  -webkit-overflow-scrolling: touch;
+}
+
+/* === 3. Optimalkan tipografi & pemenggalan kata di dalam tabel === */
+main.content table.table,
+main.content table {
+  width: 100%;
+  max-width: 100%;
+  font-size: 0.86rem;      /* Mengimbangi fontsize: 1.1em global agar tabel 6 kolom lega */
+  line-height: 1.45;
+  table-layout: fixed;     /* Memaksa lebar kolom tunduk pada tbl-colwidths & batas container */
+}
+
+main.content table th,
+main.content table td {
+  padding: 0.45rem 0.55rem;
+  vertical-align: top;
+  overflow-wrap: break-word;
+  word-wrap: break-word;
+  hyphens: auto;
+}
+
+/* Pastikan rumus MathJax panjang tidak merusak lebar sel tabel */
+main.content table mjx-container {
+  max-width: 100%;
+  overflow-x: auto;
+  overflow-y: hidden;
+}
+
+/* === 4. Cegah judul panjang di Daftar Isi Bab (TOC) terpotong di tepi kanan === */
+#quarto-margin-sidebar #TOC,
+#quarto-margin-sidebar #TOC a {
+  overflow-wrap: anywhere;
+  word-break: break-word;
+  white-space: normal;
+}
