@@ -1,5 +1,760 @@
-# Thoracic Examination
+# Thoracic Physical Examination {#sec-thoracic-exam}
 
-This is a book created from markdown and executable code.
+::: {.callout-note}
+## Core Bedside Questions on the Ward and in the Emergency Department
+Every focused or comprehensive cardiopulmonary examination should rapidly answer four clinical questions:
 
-See @knuth84 for additional discussion of literate programming.
+1. **Immediate Cardiopulmonary Threat:** Are there signs of hemodynamic collapse or impending respiratory failure (tension pneumothorax, cardiac tamponade, acute aortic dissection, massive pulmonary embolism, cardiogenic shock, or a "silent chest" in severe asthma)?
+2. **Pulmonary & Pleural Syndrome:** Do asymmetric or diffuse chest findings point toward alveolar consolidation (e.g., bacterial pneumonia or pulmonary tuberculosis), pleural effusion, pneumothorax, lobar atelectasis, interstitial fibrosis, or airflow obstruction (COPD/asthma)?
+3. **Volume Status & Hemodynamic Profile:** What do the jugular venous pressure (JVP), lung bases, and peripheral perfusion reveal about intracardiac filling pressures and cardiac output (Nohria–Stevenson profile)?
+4. **Valvular, Pericardial, or Structural Pathology:** Are abnormal precordial impulses, heart sounds, rubs, or murmurs indicative of structural heart disease—including rheumatic heart disease (RHD) and cor pulmonale, which remain highly prevalent in Indonesia and tropical settings?
+:::
+
+## 1. Essential Clinical Anatomy & Cardiopulmonary Physiology {#sec-thoracic-anatomy}
+
+Accurate bedside localization requires translating external bony and soft-tissue landmarks into underlying pulmonary lobes, pleural reflections, and cardiac acoustic zones [@bickley_2021; @degowin_2015].
+
+### Thoracic Surface Landmarks & Vertical Reference Lines
+
+- **Sternal Angle (Angle of Louis):** The horizontal ridge at the manubriosternal junction (~$162^\circ$). It articulates with the **2nd costal cartilage** bilaterally; the **2nd intercostal space (ICS)** lies immediately inferior to the 2nd rib. Internally, it corresponds to the **T4–T5 intervertebral disc**, the carina (tracheal bifurcation), the boundary between superior and inferior mediastinum, and the start/termination of the aortic arch [@bickley_2021].
+- **Rib & Intercostal Space Counting:** Locate the sternal angle, slide laterally onto the 2nd rib, and count ribs and interspaces obliquely downward along the midclavicular or sternal border (avoid counting straight down the sternum, where lower costal cartilages crowd together).
+- **Posterior Landmark (*Vertebra Prominens*):** Flex the patient's neck; the most prominent lower cervical spinous process is usually **C7** (occasionally T1 is equally prominent). The **inferior angle of the scapula** typically lies at the level of the **7th rib or 7th ICS** (T7–T8) with arms at the sides.
+- **Vertical Reference Lines:**
+  - *Anterior:* Midsternal line; right and left midclavicular lines (MCL).
+  - *Lateral:* Anterior axillary line (AAL), midaxillary line (MAL), and posterior axillary line (PAL).
+  - *Posterior:* Vertebral (midspinal) line; right and left midscapular lines (through the inferior scapular angle).
+
+### Pulmonary Lobes, Fissures, and Thoracoabdominal Borders
+
+- **Anterior Chest:** Dominated by the **upper lobes** (and the **right middle lobe** between the 4th and 6th ribs anteriorly on the right; its left counterpart is the lingula).
+- **Posterior Chest:** Dominated by the **lower lobes** from approximately T3 downward; the upper lobes project only above the scapular spine.
+- **Lateral Chest (Axilla):** The only surface region providing direct access to **all lobes** (upper, middle/lingula, and lower).
+- **Oblique (Major) Fissures:** Trace bilaterally from the **T2–T3 spinous process** posteriorly, across the **5th rib in the MAL**, to the **6th rib in the MCL** anteriorly [@bickley_2021].
+- **Horizontal (Minor) Fissure (Right Lung Only):** Runs horizontally from the **right 4th costal cartilage** to meet the right oblique fissure at the **5th rib in the MAL**.
+- **Inferior Lung & Pleural Borders:** At mid-inspiration, the inferior lung margin lies near the **6th rib (MCL)**, **8th rib (MAL)**, and **10th thoracic spinous process (midscapular line)**; the parietal pleura extends roughly two ribs lower (8th, 10th, and 12th ribs), forming the costodiaphragmatic recess where pleural fluid accumulates first.
+- **Lung–Liver & Lung–Stomach Borders:** On the right anterior chest, pulmonary resonance transitions to hepatic dullness at the **5th–6th ICS in the MCL** (*lung–liver border*). On the left lower anterior chest, resonance transitions to gastric tympany over **Traube's space** (bounded superiorly by the 6th rib, laterally by the MAL, and inferiorly by the left costal margin); obliteration of Traube's space suggests left pleural effusion, splenomegaly, or a full stomach.
+
+### Cardiac Valve Anatomy vs. Acoustic Auscultation Areas
+
+Cardiac valve sounds radiate downstream in the **direction of blood flow** rather than directly over the anatomic valve rings, which cluster tightly behind the left sternal border (3rd–4th ICS) [@bickley_2021; @degowin_2015].
+
+| Auscultation Area | Surface Location | Primary Acoustic Target | Anatomical Caveat |
+|---|---|---|---|
+| **Aortic area** | Right 2nd ICS, parasternal border | Aortic valve closure ($A_2$), aortic stenosis (AS) ejection murmur | Anatomic valve lies deeper behind left 3rd ICS; flow projects upward/right into ascending aorta |
+| **Pulmonic area** | Left 2nd ICS, parasternal border | Pulmonic valve closure ($P_2$), pulmonic stenosis (PS), $S_2$ splitting | Best site to evaluate physiologic, wide, fixed, and paradoxical $S_2$ splitting |
+| **Erb's point** | Left 3rd ICS, parasternal border | Early diastolic murmur of aortic regurgitation (AR), pericardial rub | Central listening post for both base and lower sternal border events |
+| **Tricuspid area** | Left 4th–5th ICS, lower sternal border (LLSB) | Tricuspid regurgitation (TR), tricuspid stenosis (TS), ventricular septal defect (VSD), RV $S_3$/$S_4$ | Right-sided murmurs intensify with inspiration (Carvallo's sign) |
+| **Mitral (apical) area** | Left 5th ICS, MCL (at the PMI) | Mitral closure ($M_1$), mitral regurgitation (MR), mitral stenosis (MS) rumble, LV $S_3$/$S_4$ | Shift laterally/inferiorly with LV dilation; evaluate with bell in left lateral decubitus |
+
+: Standard cardiac auscultation areas versus anatomical valve projection. {#tbl-cardiac-areas .striped .hover tbl-colwidths="[18,22,30,30]"}
+
+### Cardiac Cycle Physiology & Jugular Venous Waveforms
+
+- **First Heart Sound ($S_1$):** Marks the onset of ventricular systole via mitral ($M_1$) and tricuspid ($T_1$) valve closure; loudest at the apex. Loud $S_1$ occurs in early rheumatic MS (mobile leaflets snapping shut), hyperdynamic states, or short PR intervals; soft $S_1$ occurs in first-degree AV block, severe calcific MS, or severe LV systolic dysfunction.
+- **Second Heart Sound ($S_2$):** Marks the end of ventricular systole via aortic ($A_2$) and pulmonic ($P_2$) valve closure; loudest at the base.
+  - *Physiologic splitting:* During inspiration, negative intrathoracic pressure augments RV filling and prolongs RV ejection, delaying $P_2$ ($A_2$ precedes $P_2$); components merge on expiration.
+  - *Wide (persistent) splitting:* Split throughout respiration, widening further on inspiration—seen in right bundle branch block (RBBB), severe PS, or severe MR (early $A_2$).
+  - *Fixed splitting:* Split interval remains constant across inspiration and expiration—classic for **atrial septal defect (ASD)**.
+  - *Paradoxical (reversed) splitting:* $A_2$ is delayed past $P_2$, so splitting **narrows on inspiration** and widens on expiration—seen in left bundle branch block (LBBB), severe AS, or RV pacing.
+- **Third Heart Sound ($S_3$, Ventricular Gallop):** Low-pitched early diastolic sound immediately after $S_2$ caused by rapid passive ventricular filling against a dilated or volume-overloaded ventricle (physiologic in children, young adults $<$ 35–40 years, and pregnancy; pathologic in older adults with heart failure or severe MR/AR).
+- **Fourth Heart Sound ($S_4$, Atrial Gallop):** Low-pitched late diastolic (presystolic) sound immediately before $S_1$ generated by forceful atrial contraction into a stiff, non-compliant ventricle (LV hypertrophy, hypertension, AS, acute myocardial ischemia). **Absent in atrial fibrillation.**
+- **Jugular Venous Pressure (JVP) Anatomy & Waveforms:** The **right internal jugular vein (IJV)** travels in a nearly straight line through the right brachiocephalic vein and superior vena cava (SVC) into the right atrium without intervening valves, functioning as a natural bedside manometer [@applefeld_1990; @bickley_2021].
+  - **`a` wave:** Right atrial contraction (presystolic, just before carotid upstroke).
+  - **`c` wave:** Early systolic upward bulging of the tricuspid valve into the right atrium (usually not distinct at the bedside).
+  - **`x` descent:** Systolic atrial relaxation and downward descent of the tricuspid annulus during RV ejection (dominant inward movement timed with carotid pulse).
+  - **`v` wave:** Passive venous filling of the right atrium against a closed tricuspid valve in late systole.
+  - **`y` descent:** Early diastolic passive emptying of the right atrium into the RV immediately after tricuspid valve opening.
+
+---
+
+## 2. Standard Physical Examination Protocol {#sec-thoracic-protocol}
+
+### Preparation, Ergonomics & Stethoscope Technique
+
+- **Environment & Draping:** Ensure warm, quiet lighting (tangential light improves visualization of JVP and precordial impulses). Stand on the **patient's right side**. Expose the thorax adequately while preserving dignity—for female patients, keep the anterior chest covered during the posterior exam and drape one hemithorax at a time anteriorly [@bickley_2021].
+- **Standard Positioning:**
+  1. *Seated upright* (arms crossed over shoulders to abduct scapulae): Posterior and lateral pulmonary exam; sitting leaning forward in end-expiration for AR murmur and pericardial rub.
+  2. *Supine at $30^\circ$–$45^\circ$*: Anterior pulmonary exam, JVP and carotid assessment, precordial palpation, and baseline cardiac auscultation.
+  3. *Left lateral decubitus (LLD)*: Brings the LV apex closest to the chest wall to unmask the PMI, $S_3$, $S_4$, and the low-pitched diastolic rumble of rheumatic MS.
+- **Diaphragm vs. Bell:** Press the **diaphragm firmly** for high-pitched sounds (normal/abnormal lung sounds, $S_1$, $S_2$, systolic murmurs, AR murmur, friction rubs). Apply the **bell lightly** (just enough to form an air seal; excessive pressure stretches skin into a makeshift diaphragm) for low-pitched sounds ($S_3$, $S_4$, MS diastolic rumble) [@bickley_2021].
+
+### Integrated Bedside Thoracic Examination Sequence
+
+```{mermaid}
+flowchart LR
+    A["1. General & Peripheral<br/>Vitals, SpO2, work of breathing<br/>Hands, face, cyanosis, edema"] --> B["2. Pulmonary (Seated/Supine)<br/>Inspect, palpate expansion/fremitus<br/>Percuss & auscultate ladder-style"]
+    B --> C["3. Neck & Precordium (30°-45°)<br/>JVP, AJR, carotid upstroke<br/>PMI, RV heave, thrills"]
+    A -.->|"Red Flags:<br/>Shock / Hypoxia / Stridor"| D["Stabilize First<br/>O2, airway, IV access<br/>Immediate ECG & POCUS"]
+    C --> E["4. Cardiac Auscultation<br/>All 5 areas (diaphragm + bell)<br/>Time S1/S2 with carotid pulse"]
+    E --> F["5. Dynamic Maneuvers<br/>LLD, lean forward, inspiration<br/>Valsalva, squat-stand, handgrip"]
+```
+
+### Step-by-Step Examination by Modality
+
+::: {.panel-tabset}
+
+#### General Survey
+- **Observe before touching:** Level of consciousness, ability to speak in full sentences, tripod positioning, pursed-lip breathing, diaphoresis, cachexia (chronic TB, malignancy, advanced COPD), or pallor.
+- **Vital Signs:** Respiratory rate (count unobtrusively for 30–60 s; tachypnea $>$ 20/min is an early marker of cardiopulmonary decompensation), pulse oximetry ($\text{SpO}_2$), heart rate and rhythm, bilateral blood pressures (if aortic dissection or subclavian stenosis suspected), and temperature.
+- **Work of Breathing:** Accessory muscle recruitment (sternocleidomastoid, scalenes), nasal flaring, suprasternal/intercostal retractions, and asynchronous thoracoabdominal motion.
+
+#### Pulmonary Exam
+Perform **Inspection $\rightarrow$ Palpation $\rightarrow$ Percussion $\rightarrow$ Auscultation (I–P–P–A)** systematically over the posterior, lateral, and anterior chest in a **ladder-like side-to-side pattern** comparing symmetric zones at each level [@bickley_2021; @degowin_2015].
+
+1. **Inspection:** Chest symmetry, AP:transverse diameter, spinal curvature (kyphoscoliosis), scars (thoracotomy, median sternotomy, chest tube), localized retraction (apical post-TB fibrosis), or unilateral bulging (massive effusion, tension pneumothorax).
+2. **Palpation:**
+   - *Tracheal position:* Gently place index finger in suprasternal notch alongside the trachea to assess midline alignment.
+   - *Tenderness & subcutaneous emphysema:* Palpate costochondral junctions, ribs, and interspaces for focal tenderness or crepitus.
+   - *Chest expansion:* Posteriorly, place thumbs at the level of the 10th ribs pointing toward the spine (pinching a small medial skin fold) and wrap fingers laterally; anteriorly, place thumbs along the costal margins [@bickley_2021; @degowin_2015]. Observe symmetric thumb divergence ($\ge$ 3–5 cm) on deep inspiration.
+   - *Tactile fremitus:* Use the ulnar border or palmar base of the hand while the patient says *"ninety-nine"* or *"tujuh puluh tujuh"*, comparing symmetric lung fields.
+3. **Percussion:**
+   - Strike the distal interphalangeal joint of the firmly pressed pleximeter finger with a crisp wrist flick. Compare symmetric zones top-to-bottom anteriorly, laterally, and posteriorly (avoiding the scapulae).
+   - *Diaphragmatic excursion:* Posteriorly in the midscapular line, percuss downward during full expiration to mark the resonance-to-dullness transition; repeat at full sustained inspiration. Normal descent is **3–5.5 cm** bilaterally.
+   - *Anterior lung–liver border:* Percuss down the right MCL to locate hepatic dullness (typically 5th–6th ICS; shifted downward in COPD hyperinflation).
+4. **Auscultation:** Instruct the patient to breathe deeply through an open mouth. Listen to at least one complete inspiratory–expiratory cycle at each symmetric site (6–8 pairs posteriorly, 2–3 laterally, 4–6 anteriorly) noting breath sound quality, intensity, I:E ratio, and adventitious sounds. If abnormalities are detected, add voice transmission tests (egophony, bronchophony, whispered pectoriloquy).
+
+#### Neck Vessels
+1. **Positioning:** Elevate the head of bed to **$30^\circ$–$45^\circ$**, turn the patient's head slightly to the left, and relax the sternocleidomastoid muscle. Use tangential lighting across the right neck.
+2. **Distinguishing IJV vs. Carotid Artery:**
+   - *IJV:* Usually **biphasic** (two visible inward descents—`x` and `y`—per heartbeat), non-palpable, obliterated by gentle pressure at the base of the neck, height **falls with inspiration** and changes with torso angle, rises with abdominal compression [@bickley_2021].
+   - *Carotid:* Single brisk outward thrust, palpable, unaffected by light root-of-neck compression, respiration, or torso position.
+3. **Measuring JVP:** Identify the highest point of oscillation in the right IJV. Measure the **vertical distance** (using two rulers at a $90^\circ$ angle) above the **sternal angle**.
+   - **Normal:** $\le$ 3 cm above the sternal angle ($\approx \le$ 8 cm $\text{H}_2\text{O}$ CVP, adding the standard 5 cm vertical offset to the right atrium).
+   - **Elevated:** $>$ 3 cm above the sternal angle ($>$ 8 cm $\text{H}_2\text{O}$). If the meniscus is obscured at $45^\circ$, sit the patient upright ($90^\circ$); if invisible at $30^\circ$, lower toward $0^\circ$.
+4. **Abdominojugular (Hepatojugular) Reflux (AJR):** Apply firm, steady mid-abdominal pressure (20–35 mmHg) for **10–30 seconds** while the patient breathes quietly (avoid breath-holding/Valsalva). A **positive test** is a sustained JVP elevation of $>$ 3 cm throughout compression that drops abruptly upon release, indicating elevated right-sided filling pressures or impaired RV compliance [@mcgee_2018].
+5. **Carotid Palpation & Auscultation:** Auscultate for bruits first (diaphragm over mid-carotid during brief breath-hold). Palpate **one carotid at a time** below the carotid sinus (never simultaneously, to avoid syncope/bradycardia), assessing amplitude and upstroke contour.
+
+#### Precordium
+1. **Inspection:** Look tangentially across the chest for visible apical impulses, parasternal lifts, sternotomy scars, or implantable device pockets (pacemaker/ICD).
+2. **Apical Impulse (PMI):** Palpate the left 5th ICS at the MCL with fingerpads; if impalpable supine, roll the patient into the **left lateral decubitus (LLD)** position (note that LLD shifts the PMI slightly laterally, so interpret location supine and character in LLD).
+   - *Normal PMI:* Localized ($<$ 2.5 cm diameter, roughly 1 ICS), tapping, lasting $<$ 50% of systole, located at or medial to the 5th ICS MCL.
+   - *Abnormal:* Laterally displaced ($>$ 10 cm from midsternal line or lateral to MCL) indicates LV dilation; **sustained** impulse (lasting $\ge$ 2/3 of systole up to $S_2$) indicates LV pressure overload (AS, hypertension); **hyperdynamic** (brisk, large amplitude, non-sustained) indicates LV volume overload (MR, AR, severe anemia).
+3. **RV Heave / Lift:** Place the heel of the right hand firmly over the left lower sternal border (LLSB, 3rd–5th ICS) with fingers elevated; a sustained upward systolic thrust indicates RV hypertrophy/pressure overload (pulmonary hypertension, cor pulmonale, severe MS).
+4. **Palpable $P_2$ & Thrills:** Palpate the left 2nd ICS for a crisp diastolic tap (pulmonary hypertension) and sweep the ball of the hand (metacarpophalangeal joints) across all cardiac areas for **thrills** (palpable low-frequency vibrations defining a **Levine grade $\ge$ IV/VI** murmur).
+
+#### Cardiac Auscultation
+1. **Systematic Sweep:** Inch the stethoscope across all five zones (Aortic $\rightarrow$ Pulmonic $\rightarrow$ Erb's $\rightarrow$ Tricuspid $\rightarrow$ Mitral, or apex-to-base) using the **diaphragm**, then repeat at the apex and LLSB with the **bell** [@bickley_2021].
+2. **Timing Rule:** Always identify $S_1$ and $S_2$ by **simultaneously palpating the carotid artery**—never the radial artery (pulse wave delay can reverse systole and diastole during tachycardia). $S_1$ coincides with the onset of the carotid upstroke; $S_2$ occurs just after the carotid peak.
+3. **Structured Analysis (Per Site):** Isolate one component at a time: (1) $S_1$ intensity, (2) $S_2$ intensity and respiratory splitting, (3) extra sounds ($S_3$, $S_4$, opening snap, ejection click, pericardial knock), (4) systolic murmurs, (5) diastolic murmurs or friction rubs.
+4. **Murmur Characterization (7 Attributes):** Timing (early/mid/late/holosystolic, early/mid/late diastolic, continuous), Shape (crescendo–decrescendo, plateau, decrescendo), Location of maximum intensity, Radiation (carotids, axilla, back), Pitch/Quality (harsh, blowing, musical, rumbling), Dynamic maneuver response, and **Levine Intensity Scale (I–VI)**:
+   - **Grade I:** Faint, audible only with intense concentration in a quiet room.
+   - **Grade II:** Soft, readily heard immediately on placing the stethoscope.
+   - **Grade III:** Moderately loud, **no thrill**.
+   - **Grade IV:** Loud, **accompanied by a palpable thrill**.
+   - **Grade V:** Very loud with thrill; audible with stethoscope rim barely touching the chest.
+   - **Grade VI:** Audible with stethoscope lifted just off the chest wall; prominent thrill.
+
+#### Dynamic Maneuvers
+Bedside maneuvers alter venous return (preload) and systemic vascular resistance (afterload) to differentiate murmurs in real time [@mcgee_2018; @bickley_2021]:
+
+- **Deep Inspiration (Carvallo's Sign):** Increases venous return to the right heart $\rightarrow$ **amplifies right-sided murmurs** (TR, PS, PR, TS); left-sided murmurs remain unchanged or soften.
+- **Sitting Upright, Leaning Forward, Full Expiration:** Brings the aortic root and pericardium closest to the chest wall $\rightarrow$ unmasks the faint, high-pitched early diastolic decrescendo murmur of **AR** (left 3rd ICS, diaphragm) and **pericardial friction rubs**.
+- **Left Lateral Decubitus (LLD):** Brings the LV apex against the chest wall $\rightarrow$ enhances **$S_3$, $S_4$**, and the low-pitched mid-diastolic rumble of **rheumatic MS** (apex, bell).
+- **Valsalva Strain (Phase II) & Squat-to-Stand:** Decreases preload and LV cavity volume $\rightarrow$ **intensifies HCM** (worsens dynamic LVOT obstruction) and moves **MVP** click/murmur earlier; **softens** AS, MR, AR, MS, and TR.
+- **Passive Leg Raise / Prompt Squatting:** Increases preload (and afterload with squatting) $\rightarrow$ **softens HCM**, delays/shortens **MVP**, and **amplifies** AS, MR, AR, and MS.
+- **Sustained Isometric Handgrip (30–60 s):** Increases systemic afterload $\rightarrow$ **amplifies MR, AR, and VSD** (higher LV-to-LA/aortic/RV regurgitant gradient) and **softens HCM** (higher afterload splints the LVOT open); AS typically softens or remains unchanged.
+
+:::
+
+### Standard Clinical Documentation Templates
+
+::: {.panel-tabset}
+
+#### Normal Exam
+> **General:** Alert, breathing comfortably in room air, speaking in full sentences without accessory muscle use.
+> **Thorax & Lungs:** Symmetric chest contour and expansion bilaterally; trachea midline. Tactile fremitus normal and symmetric. Lungs resonant to percussion throughout; diaphragmatic excursion 4 cm bilaterally. Breath sounds vesicular bilaterally without crackles, wheezes, rhonchi, or pleural rub.
+> **Cardiovascular:** JVP 2 cm above sternal angle at $30^\circ$ (estimated CVP 7 cm $\text{H}_2\text{O}$); abdominojugular reflux negative. Carotid upstrokes brisk ($2+$) and symmetric without bruits. PMI non-displaced, localized at left 5th ICS MCL, tapping; no RV heave or thrills. Regular rate and rhythm; normal $S_1$ and physiologically split $S_2$; no $S_3$, $S_4$, murmurs, or pericardial rub. Radial and pedal pulses $2+$ symmetric; no peripheral edema.
+
+#### Abnormal: ADHF & Effusion
+> **General:** Mildly tachypneic (RR 24/min), propped upright at $60^\circ$, $\text{SpO}_2$ 92% on room air.
+> **Thorax & Lungs:** Decreased expansion at right base; trachea midline. Tactile fremitus absent and percussion stony dull over right lower posterior third (below T7), with absent breath sounds in that zone. Fine late-inspiratory bibasilar crackles audible above the effusion line and over the left lower lobe.
+> **Cardiovascular:** JVP elevated to 8 cm above sternal angle at $45^\circ$ (estimated CVP 13 cm $\text{H}_2\text{O}$) with prominent `v` waves and positive abdominojugular reflux. PMI displaced to left 6th ICS anterior axillary line, diffuse (3.5 cm). Tachycardic, regular; soft $S_1$, loud $P_2$, audible low-pitched apical $S_3$ gallop in LLD, and grade III/VI holosystolic blowing murmur at apex radiating to left axilla (unchanged on inspiration, louder with handgrip). Warm extremities with $2+$ bilateral pitting pretibial edema (Nohria–Stevenson **Warm–Wet**).
+
+#### Abnormal: Lobar Pneumonia
+> **General:** Febrile ($38.9^\circ\text{C}$), flushed, mild respiratory distress, RR 26/min, $\text{SpO}_2$ 93% on room air.
+> **Thorax & Lungs:** Mildly lagging inspiratory expansion over right lower hemithorax; trachea midline. Increased tactile fremitus and percussion dullness over right infrascapular region. Bronchial breath sounds with coarse inspiratory crackles, positive egophony ("E" to "A" change), and whispered pectoriloquy over right lower lobe. Left lung clear and resonant.
+> **Cardiovascular:** JVP 2 cm above sternal angle at $30^\circ$. Regular tachycardia (HR 112 bpm); crisp $S_1$/$S_2$, no gallops, murmurs, or rubs. Extremities warm, CRT $<$ 2 s, no calf swelling.
+
+:::
+
+### Bedside Video Demonstrations
+
+::: {.panel-tabset}
+
+#### Pulmonary OSCE
+{{< video https://www.youtube.com/watch?v=q6w3CClfhdk title="Respiratory Examination OSCE Guide — Geeky Medics" >}}
+
+**Key Teaching Points:**
+
+- Demonstrates full I–P–P–A workflow from general survey and hands (clubbing, asterixis) through anterior and posterior chest fields.
+- Highlights symmetric side-to-side ladder comparison during percussion, auscultation, and vocal resonance testing.
+- Reinforces cricosternal distance, tracheal alignment, and checking sacral/pedal edema for cor pulmonale.
+
+#### Cardiac OSCE
+{{< video https://www.youtube.com/watch?v=rqdQV2M60ec title="Cardiovascular Examination OSCE Guide — Geeky Medics" >}}
+
+**Key Teaching Points:**
+
+- Integrates peripheral stigmata, radial/carotid pulse assessment, JVP/hepatojugular reflux, precordial palpation, and structured four-valve auscultation.
+- Demonstrates core accentuation maneuvers: left lateral decubitus (MS rumble), leaning forward in end-expiration (AR), and radiation to the carotids (AS) and axilla (MR).
+- Concludes with posterior lung base auscultation and sacral/pedal edema assessment to capture congestive signs.
+
+#### JVP Assessment
+{{< video https://www.youtube.com/watch?v=baxNxWIWdK8 title="Examination of the Jugular Venous Pressure — AMBOSS" >}}
+
+**Key Teaching Points:**
+
+- Illustrates optimal $30^\circ$–$45^\circ$ torso positioning and tangential lighting to locate the internal jugular venous meniscus between the heads of the sternocleidomastoid.
+- Shows the two-ruler vertical measurement technique above the sternal angle plus the 5 cm right-atrial offset.
+- Reviews practical bedside criteria separating venous pulsations from the carotid arterial impulse.
+
+#### Precordial & PMI
+{{< video https://www.youtube.com/watch?v=jhUgnuVe_jU title="Precordial Movements: The Double Impulse — Stanford Medicine 25" >}}
+
+**Key Teaching Points:**
+
+- Real-patient bedside footage illustrating how careful tangential inspection and light palpation detect abnormal precordial motion before touching the stethoscope.
+- Demonstrates a palpable presystolic component ($S_4$ impulse) creating a double apical impulse in cardiomyopathy/stiff LV.
+- Emphasizes correlating visual/tactile precordial motion with cardiac cycle timing.
+
+#### Percussion & Voice
+{{< video https://www.youtube.com/watch?v=E3FW11Mbb0I title="Percussion & Auscultation of the Lungs — Geeky Medics" >}}
+
+**Key Teaching Points:**
+
+- Focuses specifically on wrist-driven percussion mechanics, pleximeter finger positioning, and avoiding bony interference over the scapulae.
+- Shows clean side-to-side auditory comparison for breath sound symmetry and vocal resonance (bronchophony/egophony).
+- Practical reference for rapid differentiation of consolidation versus pleural effusion at the bedside.
+
+#### Lung Sounds
+{{< video https://www.youtube.com/watch?v=xddT24a5XYc title="Lung Sounds & Respiratory Auscultation — Geeky Medics" >}}
+
+**Key Teaching Points:**
+
+- Side-by-side acoustic comparisons of normal vesicular breathing, inspiratory stridor, polyphonic wheeze, coarse crackles, and fine crackles.
+- Trains rapid ear recognition of continuous musical sounds (airway narrowing) versus discontinuous explosive sounds (small-airway reopening or secretions).
+- Useful calibration tool for differentiating fine "Velcro" crackles (fibrosis/pulmonary edema) from coarse airway crackles (pneumonia/bronchiectasis).
+
+#### Heart Murmurs
+{{< video https://www.youtube.com/watch?v=Q5-0mSydRR4 title="Heart Murmur Sounds & Accentuation Maneuvers — Geeky Medics" >}}
+
+**Key Teaching Points:**
+
+- Pairs real digital-stethoscope audio of normal $S_1$/$S_2$, AS, AR, MR, and MS with their primary auscultatory landmarks.
+- Demonstrates how pitch and timing immediately distinguish crescendo–decrescendo ejection murmurs (AS) from plateau holosystolic murmurs (MR) and diastolic rumbles (MS).
+- Reinforces pairing each murmur with its highest-yield positional accentuation maneuver.
+
+:::
+
+---
+
+## 3. System-Based Thoracic Examination {#sec-system-based-thoracic}
+
+### Chest Wall & Respiratory Mechanics
+
+- **Thoracic Configuration:**
+  - *Normal adult:* Elliptical cross-section; AP:transverse ratio approximately $1:2$ (0.5–0.75).
+  - *Barrel chest:* AP:transverse ratio $\ge 1:1$ with horizontal ribs, widened subcostal angle ($> 90^\circ$), and dorsal kyphosis—classic for COPD/emphysema (also seen in normal aging).
+  - *Pectus excavatum (funnel chest):* Posterior depression of the lower sternum; may displace the PMI leftward and produce a benign flow murmur; severe cases cause restrictive physiology or RV compression.
+  - *Pectus carinatum (pigeon chest):* Anterior sternal protrusion; typically cosmetic unless part of Marfan syndrome or severe childhood asthma/rickets.
+  - *Kyphoscoliosis:* Combined spinal deformity reducing thoracic compliance; severe angles (Cobb $> 100^\circ$) predispose to chronic hypercapnic respiratory failure and **cor pulmonale**.
+- **Abnormal Breathing Patterns:**
+  - *Kussmaul respiration:* Deep, rapid, labored breathing without pauses—respiratory compensation for severe metabolic acidosis (diabetic ketoacidosis, uremia, lactic acidosis).
+  - *Cheyne–Stokes respiration:* Cyclical waxing-and-waning tidal volume alternating with periods of apnea (15–30 s)—advanced heart failure (prolonged circulation time), stroke, or brainstem pathology.
+  - *Biot's (ataxic) respiration:* Completely irregular, unpredictable depth and rate with erratic apneas—medullary respiratory center injury (imminent respiratory arrest).
+- **Mechanical Distress Signs:**
+  - *Hoover's sign:* Paradoxical **inward** movement of the lower lateral costal margins during inspiration due to horizontal flattening of the diaphragm in severe COPD hyperinflation [@mcgee_2018].
+  - *Paradoxical abdominal breathing (abdominal paradox):* Inward retraction of the abdomen during inspiration while the rib cage expands—indicates severe **diaphragmatic fatigue or bilateral diaphragmatic paralysis** and impending ventilatory failure.
+
+### Pulmonary Parenchyma, Airways & Pleura
+
+| Sound Category | Acoustic Characteristics | Mechanism | Primary Clinical Associations |
+|---|---|---|---|
+| **Vesicular** | Soft, low-pitched; inspiration $>$ expiration (I:E $\approx$ 3:1), no pause | Normal airflow across small airways/alveoli | Normal peripheral lung parenchyma |
+| **Bronchovesicular** | Intermediate pitch/intensity; I $\approx$ E | Mixed central/peripheral transmission | Normal over 1st–2nd ICS anteriorly & interscapular area; abnormal if peripheral |
+| **Bronchial (tubular)** | Loud, harsh, hollow, high-pitched; E $\ge$ I with brief gap between I and E | High-frequency central airway sound conducted unimpeded through airless solid lung | Lobar consolidation (pneumonia, TB), compressed lung above large effusion |
+| **Fine crackles** | High-pitched, brief, crisp ("Velcro" or hair rubbing); late inspiratory | Explosive reopening of deflated small airways/alveoli | Interstitial pulmonary fibrosis (basal, bilateral), cardiogenic pulmonary edema, early pneumonia |
+| **Coarse crackles** | Low-pitched, loud, bubbling; early inspiratory & expiratory; may clear with cough | Air bubbling through secretions in larger airways | Bronchiectasis, chronic bronchitis, resolving pneumonia, severe pulmonary edema |
+| **Wheezes** | High-pitched, musical, continuous ($>$ 250 ms); predominantly expiratory | Oscillation of narrowed bronchial walls | **Polyphonic:** Asthma, COPD, cardiac asthma. **Monophonic (fixed):** Endobronchial tumor, foreign body, TB bronchostenosis |
+| **Rhonchi** | Low-pitched, snoring/rattling, continuous; often clears after coughing | Mucus/secretions vibrating in large bronchi | Acute/chronic bronchitis, retained secretions |
+| **Stridor** | Loud, high-pitched, monophonic, predominantly **inspiratory** (audible without stethoscope) | Turbulent flow through narrowed extrathoracic upper airway | Laryngeal edema, vocal cord paralysis, tracheal stenosis, foreign body (airway emergency) |
+| **Pleural friction rub** | Coarse, grating/creaking ("leather on leather"), biphasic (late I + early E), localized | Inflamed visceral and parietal pleural surfaces sliding together | Pleurisy, pneumonia, pulmonary embolism with infarction, TB pleuritis; **disappears on breath-hold** |
+
+: Classification of normal and adventitious lung sounds [@bohadana_2014; @bickley_2021]. {#tbl-lung-sounds .striped .hover tbl-colwidths="[16,28,24,32]"}
+
+- **Voice Transmission Tests (Over Suspected Consolidation):** Air-filled alveoli normally filter out high-frequency voice components; fluid-filled consolidated alveoli (with a patent bronchus) transmit them clearly [@bohadana_2014]:
+  - *Egophony:* Patient says *"eee"*; examiner hears nasal *"aaa"* ("E-to-A change").
+  - *Bronchophony:* Spoken *"ninety-nine"* sounds abnormally loud and distinct.
+  - *Whispered pectoriloquy:* Whispered *"one-two-three"* is heard crisply and intelligibly.
+
+### Jugular Venous Pressure & Waveform Interpretation
+
+| JVP Finding | Visual / Bedside Pattern | Hemodynamic Mechanism | Key Clinical Etiologies |
+|---|---|---|---|
+| **Absent `a` wave** | Loss of presystolic positive wave; irregular rhythm | Loss of coordinated right atrial contraction | Atrial fibrillation |
+| **Giant `a` wave** | Prominent, sharp presystolic impulse coinciding with $S_1$ | Forceful RA contraction against stiff RV or stenotic valve | Pulmonary hypertension (cor pulmonale), severe PS, tricuspid stenosis, RV hypertrophy |
+| **Cannon `a` waves** | Irregularly intermittent, towering systolic venous surges | RA contracts against a **closed** tricuspid valve (AV dissociation) | Complete (3rd-degree) AV block, ventricular tachycardia, junctional rhythm |
+| **Giant `v` (`cv`) wave** | Large systolic outward wave mimicking carotid pulse (may wiggle earlobe) | Systolic regurgitant jet from RV into RA obliterating the `x` descent | Moderate-to-severe **tricuspid regurgitation** (often secondary to RHD or pulmonary hypertension) |
+| **Steep `y` descent** | Rapid, sharp diastolic collapse (Friedreich's sign) | Unimpeded rapid early RV filling halted abruptly by rigid pericardium | **Constrictive pericarditis** (common post-TB in Indonesia), severe TR, restrictive cardiomyopathy |
+| **Blunted / absent `y` descent** | Prominent `x` descent with flat/absent diastolic `y` descent | High intrapericardial pressure impedes passive early diastolic RV filling | **Cardiac tamponade** |
+| **Kussmaul's sign** | Paradoxical **rise** (or lack of fall) in JVP during inspiration | Stiff/constrained RV cannot accept increased inspiratory venous return | Constrictive pericarditis, RV myocardial infarction, restrictive cardiomyopathy, severe cor pulmonale (typically **absent** in pure tamponade) |
+
+: Bedside interpretation of abnormal jugular venous waveforms [@applefeld_1990; @mcgee_2018]. {#tbl-jvp-waveforms .striped .hover tbl-colwidths="[18,26,28,28]"}
+
+### Arterial Pulses & Bedside Blood Pressure
+
+- **Pulsus Paradoxus (Sphygmomanometer Technique):** An exaggerated inspiratory drop in systolic BP **$>$ 10 mmHg** (strict tamponade threshold $>$ 12 mmHg) during quiet normal breathing [@roy_2007; @mcgee_2018]:
+  1. Inflate cuff above systolic pressure; deflate slowly (2–3 mmHg/s) while the patient breathes quietly (no deep breaths).
+  2. Note the pressure where Korotkoff sounds are **first heard intermittently during expiration only** ($P_{\text{exp}}$).
+  3. Continue deflating slowly and note the pressure where Korotkoff sounds are **heard continuously throughout both inspiration and expiration** ($P_{\text{cont}}$).
+  4. $\text{Pulsus paradoxus} = P_{\text{exp}} - P_{\text{cont}}$. Values $>$ 10 mmHg indicate cardiac tamponade, severe acute asthma/COPD exacerbation (extreme negative intrathoracic pressure swings), or massive PE.
+- **Pulsus Alternans:** Regular rhythm with alternating strong and weak arterial beats (best detected by cuff auscultation where Korotkoff rate doubles as cuff pressure drops)—signifies severe LV systolic failure.
+- **Pulsus Parvus et Tardus:** Weak amplitude (*parvus*) and delayed, slowly rising peak (*tardus*) at the carotid artery—classic high-specificity finding of **severe aortic stenosis** [@mcgee_2018].
+- **Water-Hammer (Collapsing) Pulse:** Rapid, forceful upstroke followed by abrupt collapse, accentuated by raising the patient's wrist vertically above heart level; accompanied by wide pulse pressure ($\text{SBP} - \text{DBP} > 60$ mmHg or $> 50\%$ of SBP)—**chronic severe AR**, PDA, severe anemia, thyrotoxicosis, AV fistula.
+- **Pulsus Bisferiens:** Double-peaked systolic arterial pulse felt at the carotid/brachial artery—seen in **combined AS + AR**, severe isolated AR, or **hypertrophic obstructive cardiomyopathy (HCM)**.
+- **Inter-Arm Blood Pressure Differential:** Measure BP in both arms in any patient with acute severe chest/back pain. A systolic difference **$\ge$ 20 mmHg** increases suspicion for **acute thoracic aortic dissection** (or subclavian artery stenosis) [@klompas_2002; @gulati_2021].
+
+### Heart Sounds, Murmurs & Valvular Assessment
+
+- **Systolic Murmurs:**
+  - *Aortic Stenosis (AS):* Harsh, mid-systolic crescendo–decrescendo murmur best at right 2nd ICS, radiating to the **carotids** (and occasionally the apex as a high-pitched musical sound—*Gallavardin phenomenon*). Severity markers: late-peaking murmur, soft/absent $A_2$, paradoxical $S_2$ splitting, *pulsus parvus et tardus*.
+  - *Mitral Regurgitation (MR):* High-pitched, blowing, plateau **holosystolic** murmur best at the apex, radiating to the **left axilla** (posterior leaflet prolapse may radiate anteriorly to the base). Louder with handgrip/squatting; softer with Valsalva.
+  - *Tricuspid Regurgitation (TR):* Soft, blowing holosystolic murmur at the LLSB that **intensifies on inspiration (Carvallo's sign)**; look for giant `v` waves and a pulsatile liver.
+  - *Hypertrophic Cardiomyopathy (HCM):* Harsh mid-systolic crescendo–decrescendo murmur at LLSB/apex without carotid radiation; uniquely **louder with Valsalva/standing** and **softer with squatting/handgrip**.
+  - *Innocent / Flow Murmurs:* Grade I–II/VI, early-to-mid systolic, soft, localized along the left sternal border without radiation, normal $S_1$/$S_2$, no thrills or symptoms (common in young adults, pregnancy, fever, severe anemia, thyrotoxicosis).
+- **Diastolic Murmurs (Always Pathologic — Warrant Echocardiography):**
+  - *Aortic Regurgitation (AR):* High-pitched, blowing **early diastolic decrescendo** murmur best heard at Erb's point (left 3rd ICS; right 2nd ICS if aortic root dilation) using the **diaphragm** with the patient sitting upright, leaning forward, in full expiration.
+  - *Mitral Stenosis (MS) — Rheumatic Heart Disease Context:* In Indonesia, RHD remains the leading cause of MS, often presenting in young-to-middle-aged adults with dyspnea, hemoptysis, atrial fibrillation, or cardioembolic stroke. Listen at the **apex in LLD with the bell** for a crisp loud $S_1$, an early diastolic **opening snap (OS)** (shorter $S_2$–OS interval = higher LA pressure = more severe stenosis), followed by a **low-pitched mid-diastolic rumbling murmur** with presystolic accentuation (lost in AF).
+- **Continuous Murmurs:** Span both systole and diastole without pausing at $S_2$—classic "machinery" murmur below the left clavicle in **patent ductus arteriosus (PDA)**; differentiate from benign cervical venous hum (obliterated by gentle jugular pressure) and mammary souffle of pregnancy.
+- **Pericardial Friction Rub:** Scratchy, superficial, high-pitched sound classically **triphasic** (atrial systole, ventricular systole, early ventricular diastole), loudest at the LLSB with patient leaning forward in expiration; **persists during breath-hold** (unlike a pleural rub).
+
+### Bedside Hemodynamic Profiling in Heart Failure (Nohria–Stevenson)
+
+Classify every hospitalized acute decompensated heart failure (ADHF) patient into one of four quadrants based solely on bedside signs of **congestion ("Wet" vs. "Dry")** and **peripheral perfusion ("Warm" vs. "Cold")** to guide immediate diuretic, vasodilator, or inotrope therapy [@nohria_2003]:
+
+- **Congestion ("Wet"):** Orthopnea/PND, elevated JVP ($>$ 3 cm above sternal angle), positive AJR, $S_3$ gallop, hepatomegaly/ascites, peripheral edema, pulmonary crackles (note: crackles are often absent in chronic HF).
+- **Hypoperfusion ("Cold"):** Narrow proportional pulse pressure ($[\text{SBP}-\text{DBP}]/\text{SBP} < 25\%$), cool/mottled extremities, delayed CRT ($>$ 3 s), altered mentation, oliguria, *pulsus alternans*, or symptomatic hypotension.
+
+---
+
+## 4. Characteristic Abnormal Signs {#sec-abnormal-signs}
+
+### Core Pulmonary & Cardiovascular Bedside Signs
+
+| Sign / Finding (Modality) | Clinical Description | Examination Technique | Underlying Pathophysiology & Etiologies | Diagnostic Value | Important Limitations |
+|---|---|---|---|---|---|
+| **Tracheal deviation** *(Inspection / Palpation)* | Lateral shift of cervical trachea off midline; ipsilateral SCM head prominence (*Trail's sign*) | Palpate gently in suprasternal notch with index finger | **Pushed away:** Tension pneumothorax, massive pleural effusion, large mediastinal mass. **Pulled toward:** Upper lobe fibrosis (post-TB), lobar collapse, pneumonectomy | High specificity for significant mediastinal shift when clearly displaced | Subtle deviation is common in normal individuals; absence never rules out tension pneumothorax [@mcgee_2018] |
+| **Hoover's sign** *(Inspection / Palpation)* | Paradoxical inward draw of lower lateral costal margins on inspiration | Observe/palpate costal margins at anterior/midaxillary lines during quiet inspiration | Flattened, low-lying diaphragm pulls lower ribs horizontally inward instead of lifting upward; severe COPD/emphysema | $\text{LR}+$ 4.2, Spec 86% for severe airflow obstruction [@mcgee_2018] | Requires quiet breathing; obesity or splinting complicates observation |
+| **Egophony** *(Auscultation)* | Spoken *"eee"* heard through stethoscope as nasal *"aaa"* | Auscultate symmetric lung zones while patient says *"eee"* | Consolidated fluid-filled lung transmits higher-frequency formants while filtering lower ones; lobar pneumonia, compressive atelectasis above effusion | $\text{LR}+$ 4.1, Spec 96–99% for pneumonia [@metlay_1997; @mcgee_2018] | Very low sensitivity (4–16%); absent in early/patchy infiltrates or bronchial obstruction |
+| **Hamman's crunch** *(Auscultation)* | Rasping, crackling/crunching sound synchronized with **heartbeat** | Auscultate left sternal border in LLD during **breath-hold** | Heart beating against air trapped in mediastinal tissues; **pneumomediastinum** (Boerhaave syndrome, asthma barotrauma, trauma) | High specificity when synchronous with cardiac cycle and persists during apnea | Low sensitivity (~20–50%); can be confused with pericardial friction rub |
+| **Pemberton's sign** *(Inspection)* | Facial plethora, cyanosis, non-pulsatile JVD, and inspiratory stridor within 60 s of arm elevation | Have patient raise both arms overhead until touching the sides of the head for 1 min | Thoracic inlet compression obstructing SVC venous return ("cork effect"); retrosternal goiter, anterior mediastinal mass (thymoma, lymphoma), SVC syndrome | Classic bedside marker of thoracic inlet obstruction | Stop immediately if syncope or stridor occurs; sensitivity not well quantified |
+| **Kussmaul's sign** *(Inspection)* | Paradoxical rise (or failure to fall) in JVP during inspiration | Observe right IJV meniscus height at $30^\circ$–$45^\circ$ during normal inspiration | Impaired RV compliance prevents accommodation of increased inspiratory venous return; constrictive pericarditis (e.g., TB), RV MI, restrictive cardiomyopathy | Strong bedside clue favoring constrictive physiology or RV failure over pure tamponade | Absent in many cases; also seen in severe tricuspid stenosis or massive PE [@mcgee_2018] |
+| **Pulsus paradoxus** *(BP Cuff / Palpation)* | Inspiratory drop in SBP $>$ 10 mmHg (or $>$ 12 mmHg) | Slow cuff deflation (2–3 mmHg/s) during quiet breathing; measure $P_{\text{exp}} - P_{\text{cont}}$ | Enhanced ventricular interdependence inside a tight pericardial sac or extreme intrathoracic pressure swings; **cardiac tamponade**, severe asthma/COPD, massive PE | For tamponade ($>$ 12 mmHg): Sens 98%, Spec 83%, $\text{LR}+$ 5.9, $\text{LR}-$ 0.03 [@roy_2007] | May be **absent** in tamponade with severe AR, ASD, extreme hypotension, or preexisting high LVEDP |
+| **Carvallo's sign** *(Auscultation)* | Increased intensity of murmur during slow, deep inspiration | Auscultate LLSB with diaphragm during inspiration vs. end-expiration | Negative intrathoracic pressure augments systemic venous return and RV stroke volume; **TR**, PS, PR, TS | Sens 61–100%, Spec 88%, $\text{LR}+$ 8.3 for right-sided regurgitation [@mcgee_2018] | Blunted when RV has already failed severely (fixed stroke volume) or hyperinflation dampens sound |
+| **Gallavardin phenomenon** *(Auscultation)* | High-pitched, musical systolic murmur heard at the **apex** mimicking MR | Compare harsh base murmur (right 2nd ICS) with musical apical component; check carotid radiation and handgrip | High-frequency vibrations from calcified aortic cusps transmit selectively to the LV apex; calcific **aortic stenosis** in older adults | Prevents misdiagnosing severe AS as isolated MR | Can coexist with true MR; handgrip increases MR but not AS |
+| **Austin Flint murmur** *(Auscultation)* | Low-pitched mid-to-late diastolic apical rumble without an opening snap | Auscultate apex in LLD with **bell** in a patient with known AR | Regurgitant AR jet impinges on anterior mitral leaflet, causing functional mitral stenosis; **severe chronic AR** | Marker of hemodynamically severe AR | Mimics rheumatic MS; lacks loud $S_1$ and opening snap; differentiate via TTE |
+| **Graham Steell murmur** *(Auscultation)* | High-pitched early diastolic decrescendo murmur along left 2nd–3rd ICS | Auscultate left upper sternal border with diaphragm; assess for loud $P_2$ and RV heave | High-pressure pulmonic regurgitation secondary to severe **pulmonary hypertension** (often complicating rheumatic MS or cor pulmonale) | Suggests severe pulmonary hypertension (PASP $>$ 50–60 mmHg) | Difficult to distinguish from mild AR at the bedside without echocardiography |
+| **Pericardial knock** *(Auscultation)* | Crisp, high-pitched early diastolic sound slightly earlier and louder than $S_3$ | Auscultate LLSB/apex with diaphragm/bell during inspiration | Abrupt cessation of rapid early ventricular filling against a rigid, calcified pericardium; **constrictive pericarditis** | High specificity when paired with elevated JVP, steep `y` descent, and Kussmaul's sign | Present in only ~30–50% of constrictive pericarditis; easily mistaken for $S_3$ or MS opening snap |
+| **$S_3$ ventricular gallop** *(Auscultation)* | Low-pitched early diastolic sound ("Ken-tuc-ky" cadence) | Auscultate apex with **bell** (light seal) in **LLD**; LLSB for RV $S_3$ | Rapid passive filling decelerating against a volume-overloaded or failing ventricle; **HFrEF**, severe MR/AR | $\text{LR}+$ 11.0 for HF in ED dyspnea; Spec 95–99% [@wang_2005; @mcgee_2018] | Low sensitivity (13–52%); poor inter-observer agreement; physiologic in young adults/pregnancy |
+
+: High-yield pulmonary and cardiovascular abnormal signs [@mcgee_2018; @bickley_2021; @degowin_2015]. {#tbl-abnormal-signs .striped .hover tbl-colwidths="[14,17,17,22,15,15]"}
+
+### Classical / Historical Signs (Non-Routine)
+
+::: {.callout-warning}
+## Clinical Context on Classical Eponyms
+The peripheral signs of chronic severe aortic regurgitation and Ewart's sign listed below are **historical/classical bedside phenomena** frequently tested in clinical vignettes and oral exams. Because their sensitivities are low-to-moderate and they are absent in acute AR, they are **not routine diagnostic determinants** and must never delay echocardiography [@choudhry_1999; @mcgee_2018].
+:::
+
+| Classical Eponym | Modality & Finding | Underlying Condition | Bedside Caveat |
+|---|---|---|---|
+| **Corrigan's pulse** | Visible, bounding carotid pulsation with abrupt collapse ("dancing carotids") | Chronic severe AR | Reflects wide pulse pressure; also seen in severe anemia or thyrotoxicosis |
+| **Quincke's pulse** | Alternating systolic flushing and diastolic blanching of nailbed under gentle pressure | Chronic severe AR | Non-specific capillary pulsation seen in high-output states |
+| **de Musset's sign** | Subtle rhythmic head bobbing synchronous with each systole | Chronic severe AR | Rare late sign of severe hemodynamic volume overload |
+| **Duroziez's sign** | Systolic + diastolic to-and-fro bruit over femoral artery with gentle proximal/distal stethoscope compression | Chronic severe AR | Moderate specificity ($\text{LR}+$ 3.2–10 in older studies); requires careful pressure modulation [@choudhry_1999] |
+| **Traube's pistol-shot** | Booming systolic (and diastolic) "pistol-shot" sounds over uncompressed femoral artery | Chronic severe AR | Low sensitivity; largely historical |
+| **Hill's sign** | Popliteal cuff SBP exceeds brachial cuff SBP by $\ge$ 20 mmHg ($>$ 40–60 mmHg suggests severe AR) | Chronic severe AR | Physiological cuff artifact from wide pulse wave amplification; $\text{LR}+$ 17.3 at $>$ 60 mmHg in select series [@mcgee_2018] |
+| **Ewart's sign** | Patch of percussion dullness, bronchial breath sounds, and egophony below the **left scapular angle** | Large pericardial effusion | Compression of left lower lobe by massively distended pericardial sac; largely superseded by bedside FoCUS |
+
+: Classical and historical thoracic signs (non-routine) [@choudhry_1999; @mcgee_2018]. {#tbl-classical-signs .striped .hover tbl-colwidths="[18,32,20,30]"}
+
+::: {.callout-important}
+## Thoracic Red Flags Requiring Immediate Resuscitation & Escalation
+- **Tension Pneumothorax:** Acute dyspnea, hypotension/shock, severe hypoxemia, unilateral absent breath sounds, hyperresonance, distended neck veins, +/- contralateral tracheal shift $\rightarrow$ **Immediate needle/finger thoracostomy** (do NOT delay for CXR).
+- **Cardiac Tamponade:** Hypotension, tachycardia, elevated JVP, pulsus paradoxus $>$ 10–12 mmHg, muffled heart sounds. **Caveat:** Full *Beck's triad* (hypotension + JVD + muffled heart sounds) is insensitive and often absent in subacute malignant/TB effusions $\rightarrow$ **Urgent FoCUS and pericardiocentesis** [@roy_2007].
+- **Acute Aortic Dissection:** Sudden tearing/ripping chest or interscapular pain, pulse deficit, inter-arm SBP differential $\ge$ 20 mmHg, new early diastolic AR murmur, or focal neurologic deficit $\rightarrow$ **Immediate IV anti-impulse therapy ($\beta$-blocker first) and CTA aorta** [@klompas_2002; @gulati_2021].
+- **Massive (High-Risk) Pulmonary Embolism:** Acute shock/hypotension, hypoxemia, clear lungs, elevated JVP, acute RV strain on ECG/FoCUS $\rightarrow$ **Urgent systemic thrombolysis / PERT activation** [@konstantinides_2019].
+- **Acute Pulmonary Edema / Cardiogenic Shock:** Diffuse crackles, pink frothy sputum, $\text{SpO}_2 < 90\%$, cold mottled extremities, SBP $<$ 90 mmHg or narrow pulse pressure $\rightarrow$ **NIV/intubation, IV diuretics/vasodilators or inotropes, urgent 12-lead ECG**.
+- **"Silent Chest" in Acute Severe Asthma:** Exhausted, hypoxic, tachycardic patient with **absent wheezes** and markedly diminished breath sounds $\rightarrow$ **Impending respiratory arrest** (airflow too low to generate wheeze); prepare immediate bronchodilators, IV magnesium, and airway support.
+- **Acute Severe MR or AR:** Sudden flash pulmonary edema + cardiogenic shock (e.g., papillary muscle rupture post-MI, infective endocarditis leaflet destruction); **murmur is often short and soft** because pressures equalize rapidly $\rightarrow$ **Emergent TTE/TEE and cardiothoracic surgical consult**.
+:::
+
+---
+
+## 5. Extra-Thoracic Findings in Thoracic Disease {#sec-extrathoracic}
+
+Thoracic pathology frequently announces itself outside the rib cage before auscultation begins [@bickley_2021; @delgado_2023].
+
+| Anatomical Region | Specific Physical Finding | Primary Thoracic / Cardiopulmonary Associations | Bedside Pearl |
+|---|---|---|---|
+| **Hands & Nails** | **Digital clubbing** (loss of Lovibond angle $> 180^\circ$; obliterated **Schamroth's window**) | Lung cancer, bronchiectasis, IPF, chronic empyema, pulmonary TB with fibrosis, cyanotic CHD, infective endocarditis (IE) | **Uncommon in uncomplicated COPD**; clubbing in a COPD patient mandates workup for occult lung malignancy or bronchiectasis |
+| **Hands & Nails** | **Tar staining** (yellow-brown 2nd/3rd fingers) | Heavy tobacco exposure (COPD, bronchogenic carcinoma, CAD) | High-yield visual clue to cumulative smoking burden |
+| **Hands & Nails** | **Osler nodes** (painful, red nodules on finger/toe pads); **Janeway lesions** (painless erythematous/hemorrhagic palmar/plantar macules); **splinter hemorrhages** | Infective endocarditis (IE) — immune-complex vasculitis vs. septic microemboli [@delgado_2023] | Check nailbeds, palms, and soles in every febrile patient with a new/changing regurgitant murmur |
+| **Hands & Nails** | **Peripheral cyanosis** (cool blue digits/nailbeds) & **asterixis** (coarse flapping tremor on wrist dorsiflexion) | Low cardiac output/shock (cold cyanosis); **hypercapnic encephalopathy** ($\text{CO}_2$ narcosis in COPD exacerbation) | Always test asterixis in drowsy COPD patients receiving supplemental $\text{O}_2$ |
+| **Face, Eyes & Mouth** | **Central cyanosis** (bluish tongue & oral mucosa) | Hypoxemia ($\ge$ 5 g/dL deoxygenated Hb; typically $\text{SpO}_2 < 85\%$ in non-anemic patients), right-to-left shunt | Unreliable in severe anemia (may remain pink despite profound hypoxia) |
+| **Face, Eyes & Mouth** | **Malar flush** (*facies mitralis* — plum-red cheeks) | Chronic severe **rheumatic mitral stenosis** (low cardiac output + cutaneous vasodilation) | High clinical relevance in Indonesian internal medicine wards |
+| **Face, Eyes & Mouth** | **Xanthelasma / corneal arcus** ($<$ 45 yr); **Horner's syndrome** (ptosis, miosis, anhidrosis); **poor dentition / caries** | Hyperlipidemia/CAD; **Pancoast (apical lung) tumor** invading sympathetic chain; streptococcal **IE** | Examine mouth in suspected IE; check ipsilateral C8–T1 hand wasting in Horner's syndrome |
+| **Neck** | **Supraclavicular / cervical lymphadenopathy** (especially left Virchow's node); **Oliver's tracheal tug** | Metastatic lung/thoracic malignancy, **TB lymphadenitis**, lymphoma; **thoracic aortic arch aneurysm** (downward systolic pull on cricoid) | Firm, non-tender, matted nodes raise suspicion for TB or malignancy |
+| **Abdomen** | **Congestive hepatopathy** (tender, smooth hepatomegaly); **pulsatile liver**; **ascites** | Right heart failure, **cor pulmonale**, severe TR (systolic hepatic expansion), constrictive pericarditis | A systolic pulsatile liver strongly supports severe TR; disproportionate ascites vs. leg edema suggests constrictive pericarditis |
+| **Lower Extremities** | **Bilateral symmetric pitting edema** (pretibial/presacral); **unilateral asymmetric calf swelling** ($\ge$ 3 cm difference) | Right-sided/biventricular HF, cor pulmonale, constrictive pericarditis; **deep vein thrombosis (DVT)** preceding acute PE | Always inspect/measure both calves and check sacral edema in bedbound HF patients [@konstantinides_2019] |
+
+: High-yield extra-thoracic manifestations of cardiopulmonary disease [@bickley_2021; @mcgee_2018; @delgado_2023]. {#tbl-extrathoracic .striped .hover tbl-colwidths="[16,28,30,26]"}
+
+---
+
+## 6. Evidence-Based Physical Diagnosis {#sec-ebpd}
+
+No single thoracic sign reliably rules in or rules out cardiopulmonary disease in isolation. Bedside reasoning should update pre-test probability probabilistically using **Likelihood Ratios (LRs)** [@mcgee_2002; @mcgee_2018].
+
+### McGee's Bedside Probability Rule
+
+| Positive LR ($\text{LR}+$) | Approximate Absolute Increase in Probability | Negative LR ($\text{LR}-$) | Approximate Absolute Decrease in Probability |
+|---|---|---|---|
+| **2** | $+15\%$ | **0.5** | $-15\%$ |
+| **5** | $+30\%$ | **0.2** | $-30\%$ |
+| **10** | $+45\%$ | **0.1** | $-45\%$ |
+
+: McGee's rapid bedside approximation for pre-test probabilities between 10% and 90% [@mcgee_2002; @mcgee_2018]. {#tbl-mcgee-rule .striped .hover tbl-colwidths="[20,30,20,30]"}
+
+### Audited Diagnostic Accuracy of Key Thoracic Findings
+
+| Target Condition | Physical Examination Finding | Sens (%) | Spec (%) | $\text{LR}+$ | $\text{LR}-$ | Bedside Takeaway |
+|---|---|---|---|---|---|---|
+| **Pneumonia**^a^ | Asymmetric chest expansion | 4 | 100 | 44.1 | NS | Extremely specific when present, but rare |
+| | Egophony ("E" to "A") | 4–16 | 96–99 | 4.1 | NS | Strong rule-in sign; absence does not exclude |
+| | Bronchial breath sounds | 14 | 96 | 3.3 | NS | Moderately increases probability of lobar consolidation |
+| | Percussion dullness | 4–26 | 82–99 | 3.0 | NS | Useful when clustered with fever/tachycardia (Heckerling) |
+| | Crackles (rales) | 19–67 | 36–94 | 1.8 | 0.8 | Modest standalone value; combine with vitals & CXR/LUS |
+| **Pleural Effusion**^b^ | Conventional percussion dullness | 73 | 91 | 8.7 | 0.31 | Best standard bedside sign; shifts probability ~+40% |
+| | Asymmetric chest expansion | 74 | 91 | 8.1 | 0.29 | High accuracy for moderate-to-large effusions |
+| | Reduced tactile fremitus | 82 | 86 | 5.7 | 0.21 | Strong differentiator from consolidation (where fremitus rises) |
+| | Diminished breath sounds | 88 | 83 | 5.2 | 0.14 | Best negative LR to help rule out large effusion |
+| | Abnormal auscultatory percussion | 58–96 | 85–95 | 18.6 | 0.07–0.5 | High pooled accuracy in Wong et al., but inter-study heterogeneity |
+| **COPD / Airflow Obstruction**^c^ | Diminished breath sound intensity | 37 | 90 | 3.7 | 0.7 | Markedly reduced intensity reaches $\text{LR}+$ 10.2 |
+| | Hoover's sign | 58 | 86 | 4.2 | 0.5 | Reliable indicator of severe hyperinflation |
+| | Forced expiratory time $\ge$ 9 s | 48 | 88 | 4.1 | 0.5 | FET $<$ 3 s lowers probability ($\text{LR}-$ 0.4) |
+| | Max laryngeal height $\le$ 4 cm | 36 | 90 | 3.6 | 0.7 | Quick bedside screen for hyperinflation |
+| | Unforced wheezing | 15–56 | 86–99 | 2.7–4.0 | 0.8 | Specific when present; absence common in stable COPD |
+| **Heart Failure / High Filling Pressures**^d^ | $S_3$ gallop (ED dyspnea) | 13–52 | 95–99 | 11.0 | 0.88 | Powerful rule-in sign for HF/elevated PCWP; rarely heard |
+| | Displaced PMI (for LVEF $<$ 40–50%) | 42–66 | 93–96 | 8.0–16.0 | 0.4–0.6 | Strongest single precordial marker of LV systolic dysfunction |
+| | Abdominojugular reflux | 24–72 | 84–96 | 6.4–8.0 | 0.3–0.8 | High specificity for elevated PCWP ($>$ 15 mmHg) |
+| | Elevated JVP ($>$ 3 cm above angle) | 39 | 92 | 5.1 | 0.66 | Cornerstone of bedside volume assessment |
+| | Pulmonary crackles | 60 | 78 | 2.8 | 0.51 | Moderate LR; frequently absent in chronic ADHF |
+| | Orthopnea | 50 | 77 | 2.2 | 0.65 | Useful historical adjunct to JVP and $S_3$ |
+| **Aortic Stenosis** (Mod–Severe)^e^ | *Pulsus parvus et tardus* | 42 | 95 | 6.8–9.2 | 0.6 | Highest-yield peripheral severity marker |
+| | Diminished or absent $S_2$ | 44 | 92 | 4.5–5.0 | 0.6 | Reflects immobility of heavily calcified cusps |
+| | Murmur radiating to right carotid | 71–85 | 68–80 | 2.6–3.0 | 0.1–0.4 | **Absence** of murmur over right clavicle strongly argues against severe AS ($\text{LR}-$ 0.1) |
+| **Mitral Regurgitation** (Mod–Severe)^e^ | Apical holosystolic murmur ($\ge$ III/VI) | 63–85 | 81–94 | 4.5–6.5 | 0.2–0.4 | Amplified by handgrip ($\text{LR}+$ 8.5); check axillary radiation |
+| **Cardiac Tamponade**^f^ | Pulsus paradoxus $>$ 12 mmHg | 98 | 83 | 5.9 | 0.03 | Strongest bedside rule-in/rule-out sign in known effusion ($>$ 10 mmHg: $\text{LR}+$ 3.3) |
+| **Pneumothorax**^g^ | Unilateral absent/reduced breath sounds | 50–84 | 93–98 | 10–15+ | 0.2–0.5 | High specificity in large PTX; misses small/occult PTX (verify with LUS) |
+
+: Evidence-based diagnostic accuracy of thoracic physical examination findings. {#tbl-ebpd-thoracic .striped .hover tbl-colwidths="[14,22,8,8,9,9,30]"}
+
+^a^ Pneumonia reference standard: chest radiograph [@metlay_1997; @heckerling_1990; @mcgee_2018].
+^b^ Pleural effusion reference standard: chest radiograph/CT [@wong_2009; @kalantri_2007; @mcgee_2018].
+^c^ COPD reference standard: spirometry ($\text{FEV}_1/\text{FVC} < 0.70$) [@straus_2000; @mcgee_2018].
+^d^ Heart failure/LVSD reference standard: clinical HF diagnosis, echocardiography, or PCWP [@wang_2005; @madhok_2008; @mcgee_2018].
+^e^ Valvular lesions reference standard: Doppler echocardiography [@etchells_1997; @mcgee_2018].
+^f^ Cardiac tamponade accuracy derived among patients with known pericardial effusion [@roy_2007; @mcgee_2018].
+^g^ Pneumothorax clinical exam sensitivity drops sharply in small/supine trauma PTX; lung ultrasound achieves Sens ~79–91%, Spec ~98% [@alrajab_2013; @mcgee_2018].
+
+### Key Diagnostic Limitations
+
+- **Inter-Observer Variability:** Agreement is only fair-to-moderate ($\kappa \approx$ 0.3–0.5) for subtle findings such as $S_3$ gallop, faint crackles, and mild percussion dullness [@mcgee_2018].
+- **Low Standalone Sensitivity:** Normal auscultation does **not** exclude early pneumonia, small pneumothorax, pulmonary embolism, chronic decompensated HF, or acute aortic dissection.
+- **Power of Clustering:** Combining independent signs (e.g., Heckerling criteria for pneumonia: temperature $> 37.8^\circ\text{C}$, HR $>$ 100/min, crackles, diminished breath sounds, absence of asthma; or elevated JVP + $S_3$ + displaced PMI for HFrEF) substantially outperforms any single maneuver [@heckerling_1990; @wang_2005].
+
+---
+
+## 7. Special Populations {#sec-special-populations}
+
+| Population | Key Physiological / Anatomical Alterations | Bedside Examination Pitfalls | Practical Adjustments |
+|---|---|---|---|
+| **Older Adults** | Blunted febrile/tachycardic response; stiff chest wall & calcified aortic cusps; basal atelectasis | Pneumonia presents as delirium or falls without fever/crackles; **aortic sclerosis** (grade I–II/VI mid-systolic murmur, normal $S_2$, brisk carotid) mimics AS; stiff arteries mask *pulsus parvus et tardus* | Always verify respiratory rate & $\text{SpO}_2$; differentiate aortic sclerosis from severe AS by $S_2$ crispness and carotid delay; lower threshold for CXR/LUS and TTE |
+| **Obesity** | Thickened chest wall and adipose neck tissue attenuate acoustic and vibratory transmission | Distant breath and heart sounds; PMI frequently impalpable; JVP landmarks obscured; false percussion dullness | Focus on **end-expiration** breath-hold for heart sounds; use LLD for apex; leverage **bedside POCUS** (IVC, internal jugular vein ultrasound, LUS) when JVP/auscultation are non-diagnostic |
+| **Pregnancy** | 30–50% plasma volume expansion; upward diaphragmatic elevation (4 cm); physiological hyperventilation | Benign **physiologic $S_3$**, grade I–II/VI systolic ejection flow murmur, mammary souffle, slight leftward PMI shift, mild peripheral edema, and physiologic dyspnea | **Diastolic murmurs, grade $\ge$ III/VI systolic murmurs, $S_4$, elevated JVP, or diffuse crackles are ALWAYS abnormal** and demand urgent evaluation (e.g., rheumatic MS decompensation, peripartum cardiomyopathy, PE) |
+| **COPD / Hyperinflation** | Increased lung volume interposes air between heart and anterior chest wall; depressed diaphragm | Muffled/distant heart sounds; apical PMI impalpable at 5th ICS; liver pushed down mimicking hepatomegaly | Palpate/auscultate the heart in the **subxiphoid (epigastric) area**; measure true **liver span** (percuss upper border downward) to distinguish ptosis from true hepatomegaly |
+| **ICU / Mechanically Ventilated** | Supine immobility; positive-pressure ventilation (PEEP); circuit tubing & ambient monitor noise | Posterior lung fields hard to access; ventilator tubing moisture mimics coarse crackles; JVP reflects PEEP as well as preload | Temporarily pause suction/nebulizers; log-roll with nursing assistance to examine posterior bases; integrate **daily LUS and FoCUS** as standard extensions of the stethoscope |
+| **Prosthetic Heart Valves** | Mechanical valves (tilting-disc, bileaflet) generate sharp, metallic opening/closing clicks; bioprosthetic valves sound near-normal | Soft mid-systolic flow murmurs across aortic prostheses are often normal; **muffled/absent mechanical clicks** signal valve thrombosis/pannus | Know valve type and position; any **new regurgitant murmur** (especially diastolic in aortic prosthesis or holosystolic in mitral prosthesis) or diminished click warrants urgent TTE/TEE/cardiac CT [@vahanian_2022] |
+| **Female Patients** | Variable breast tissue over anterior lower thorax and left 5th ICS (mitral area) | Auscultating or percussing directly through dense breast tissue dampens breath sounds, $S_3$, and MS/MR murmurs | Offer a **chaperone** per institutional policy; drape one hemithorax at a time; ask the patient to gently displace her own breast upward/laterally with her hand when examining the PMI and lower anterior lung fields [@bickley_2021] |
+
+: Thoracic examination adaptations and pitfalls in special populations [@bickley_2021; @mcgee_2018; @vahanian_2022]. {#tbl-special-pop .striped .hover tbl-colwidths="[16,26,28,30]"}
+
+---
+
+## 8. Clinical Pearls & POCUS Integration {#sec-pearls-pocus}
+
+::: {.callout-note}
+## High-Yield Ward & ED Clinical Pearls
+- **Clear Lungs Do Not Exclude Decompensated Heart Failure:** Up to 80% of patients with chronic HFrEF and PCWP $>$ 20 mmHg lack pulmonary crackles due to chronic pulmonary lymphatic hypertrophy and enhanced interstitial clearance—rely on **JVP, AJR, orthopnea, and $S_3$** instead [@wang_2005; @mcgee_2018].
+- **Never Confuse a "Silent Chest" for Improvement:** In acute severe asthma, disappearing wheezes paired with worsening tachypnea, exhaustion, or hypercapnia mean critically low airflow—not bronchodilation.
+- **Time Every Murmur Against the Carotid Pulse:** Rapid tachycardia blurs the distinction between systole and diastole; pairing the stethoscope with carotid palpation prevents misclassifying a diastolic MS rumble as systolic MR.
+- **Monophonic vs. Polyphonic Wheeze:** Diffuse polyphonic wheezes point to asthma/COPD; a **localized, fixed monophonic wheeze** (unchanged after coughing) suggests focal large-airway obstruction (endobronchial carcinoma, foreign body, or tuberculous bronchostenosis) and warrants chest CT/bronchoscopy.
+- **Tropical / Indonesian Ward Lens:** Always examine the apex in LLD with the bell in young adults presenting with new atrial fibrillation, hemoptysis, or unexplained stroke (**rheumatic mitral stenosis**), and examine the upper posterior lung zones and supraclavicular fossae carefully in subacute cough/weight loss (**pulmonary TB**).
+:::
+
+### Physical Exam ↔ Bedside Cardiopulmonary POCUS Correlation
+
+Point-of-care ultrasound (POCUS) acts as a "fifth pillar" (*insonation*) that resolves bedside ambiguity in real time [@lichtenstein_2008; @alrajab_2013].
+
+| Clinical Question / Bedside Finding | Lung Ultrasound (LUS) / FoCUS Finding | Diagnostic Correlation & Actionable Impact |
+|---|---|---|
+| **Clear vs. congested lungs** *(Crackles absent or equivocal)* | **A-lines** (horizontal pleural reverberations) vs. **$\ge$ 3 B-lines** per interspace in $\ge$ 2 bilateral zones | Bilateral diffuse B-lines ("interstitial syndrome") strongly support cardiogenic pulmonary edema or ARDS/ILD; predominant A-lines favor COPD/asthma or PE [@lichtenstein_2008] |
+| **Unilateral absent breath sounds & hyperresonance** *(Suspected PTX)* | **Absent lung sliding**, absent B-lines, M-mode **barcode (stratosphere) sign**, identification of **lung point** | Presence of lung sliding rules out PTX at that site ($\text{NPV} \approx 100\%$); a **lung point** is ~100% specific for pneumothorax [@alrajab_2013; @lichtenstein_2008] |
+| **Unilateral dullness & absent breath sounds** *(Effusion vs. consolidation)* | **Anechoic/hypoechoic pleural space**, **quad sign**, **sinusoid sign**, and thoracic **spine sign** | Confirms pleural effusion, estimates volume, detects septations/loculations (complicated TB/parapneumonic effusion), and guides safe thoracentesis |
+| **Dullness, bronchial breath sounds, egophony** *(Suspected consolidation)* | **Tissue-like sign** (hepatization), irregular **shred sign**, dynamic **air bronchograms** | Distinguishes bacterial/TB pneumonia (dynamic air bronchograms) from resorptive atelectasis (static air bronchograms) [@lichtenstein_2008] |
+| **Elevated JVP, hypotension, pulsus paradoxus** *(Tamponade vs. RV failure)* | **FoCUS:** Pericardial effusion with **diastolic RV collapse / systolic RA collapse** & plethoric IVC | Immediately confirms tamponade physiology and differentiates it from massive PE (**dilated RV, septal flattening / D-sign, McConnell's sign**) or severe LV failure |
+| **Equivocal JVP / volume status** *(Obesity, ventilated patient)* | **IVC diameter & collapsibility** (subcostal view): $< 2.1$ cm collapsing $> 50\%$ ($\text{RAP} \approx$ 3 mmHg) vs. $> 2.1$ cm collapsing $< 50\%$ ($\text{RAP} \approx$ 15 mmHg); **IJV ultrasound** | Guides fluid resuscitation vs. diuresis; note limitations in mechanically ventilated patients and severe TR |
+| **Displaced PMI, $S_3$, shock** *(Suspected HFrEF)* | **FoCUS:** Visual LVEF estimation, increased **EPSS** ($>$ 7–10 mm) in PLAX view | Rapidly differentiates cardiogenic shock (depressed LV) from distributive/hypovolemic shock (hyperdynamic "kissing" LV walls) |
+
+: Correlation between thoracic physical examination findings and bedside cardiopulmonary POCUS [@lichtenstein_2008; @alrajab_2013]. {#tbl-pocus-thoracic .striped .hover tbl-colwidths="[26,34,40]"}
+
+### From Bedside Finding → Initial Lab & First-Line Diagnostic Modality
+
+| Bedside Clinical Syndrome | Immediate Bedside / Lab Panel | First-Line Imaging / Definitive Study |
+|---|---|---|
+| **Acute ischemic chest pain / diaphoresis / $S_3$** | **12-lead ECG within 10 min**, serial hs-Troponin, CBC, BMP, lipid panel | Urgent coronary angiography (STEMI / high-risk NSTEMI) or TTE/stress/CCTA [@gulati_2021] |
+| **Tearing pain + pulse/BP deficit ($\ge$ 20 mmHg) + new AR** | 12-lead ECG, type & crossmatch, D-dimer (low-risk only), renal function | **CTA thoracic & abdominal aorta** (or bedside TEE if too unstable for CT) [@klompas_2002; @gulati_2021] |
+| **Acute dyspnea + clear lungs + tachycardia / unilateral leg swelling** | 12-lead ECG, $\text{SpO}_2$/ABG, **D-dimer** (only if low/intermediate Wells pretest probability), hs-Troponin, BNP | **CT Pulmonary Angiography (CTPA)**; bedside FoCUS + lower-extremity compression USG if unstable [@konstantinides_2019] |
+| **Fever + focal dullness / bronchial breath sounds / egophony** | CBC, CRP/procalcitonin, BMP, sputum Gram stain/culture + **GeneXpert MTB/RIF** (if subacute/TB risk), blood cultures (if severe) | **Chest radiograph (PA/lateral)** + bedside **LUS** |
+| **Unilateral stony dullness + absent fremitus/breath sounds** | Diagnostic thoracentesis (**Light's criteria**: pleural/serum protein & LDH, cell count, glucose, pH, Gram/AFB/culture, **ADA** for TB, cytology) | **Bedside LUS + CXR**; contrast chest CT if complex/malignant/empyema |
+| **Elevated JVP + $S_3$ + orthopnea / edema (ADHF)** | 12-lead ECG, **BNP / NT-proBNP**, hs-Troponin, BMP (creatinine/electrolytes), LFTs, CBC, TSH | **CXR + LUS** (congestion) and **Transthoracic Echocardiogram (TTE)** [@wang_2005] |
+| **Pathologic murmur (systolic $\ge$ III/VI, any diastolic, symptomatic)** | 12-lead ECG; **3 sets blood cultures** if febrile/IE suspected [@delgado_2023] | **Transthoracic Echocardiogram (TTE)** with Doppler [@vahanian_2022] |
+| **Severe COPD/asthma exacerbation / asterixis** | **ABG** (or VBG + $\text{SpO}_2$ to assess $\text{PaCO}_2$ and pH), CBC, electrolytes, ECG | **CXR** (exclude pneumothorax, pneumonia, pulmonary edema) |
+
+: Diagnostic escalation matrix from bedside thoracic findings to first-line investigations. {#tbl-lab-imaging-matrix .striped .hover tbl-colwidths="[30,35,35]"}
+
+---
+
+## 9. Syndromic Bedside Algorithms {#sec-thoracic-algorithms}
+
+### Focused Clinical Syndromic Profiles
+
+::: {.panel-tabset}
+
+#### Pulmonary & Pleural
+
+| Syndrome | Trachea | Chest Expansion | Tactile Fremitus | Percussion | Breath Sounds | Adventitious / Voice |
+|---|---|---|---|---|---|---|
+| **Consolidation** *(Pneumonia/TB)* | Midline | Reduced ipsilateral | **Increased** | Dull | **Bronchial** | Coarse crackles, **egophony, bronchophony** |
+| **Pleural Effusion** *(TB/HF/malignant)* | Midline (or **away** if massive) | Reduced ipsilateral | **Decreased / absent** | **Stony dull** | **Decreased / absent** | None over fluid (egophony just above fluid line) |
+| **Pneumothorax** | Midline (or **away** if tension) | Reduced ipsilateral | **Decreased / absent** | **Hyperresonant** | **Decreased / absent** | None |
+| **Lobar Atelectasis** *(Obstructive)* | **Toward** lesion | Reduced ipsilateral | **Decreased / absent** | Dull | **Decreased / absent** | None (patent bronchus mimics consolidation) |
+| **Interstitial Fibrosis** | Midline (or toward if unilateral apical TB) | Reduced bilaterally | Normal or increased | Normal | Vesicular / harsh | **Fine late-inspiratory "Velcro" crackles** |
+| **COPD / Asthma** | Midline | Reduced bilaterally | Decreased | Normal or hyperresonant | Diminished; prolonged expiration | **Polyphonic expiratory wheezes** (+/- silent chest if severe) |
+
+: Classic bedside differentiation of pulmonary and pleural syndromes [@bickley_2021; @degowin_2015]. {#tbl-pulm-syndromes .striped .hover tbl-colwidths="[18,12,13,13,13,15,16]"}
+
+#### Heart Failure (Nohria)
+
+| Profile | Congestion ("Wet") | Hypoperfusion ("Cold") | Classic Bedside Signs | Primary Therapeutic Direction |
+|---|---|---|---|---|
+| **Warm–Dry** *(Profile A)* | Absent | Absent | Normal JVP, clear lungs, warm extremities, normal pulse pressure | Maintain/optimize chronic GDMT; look for non-HF causes of dyspnea |
+| **Warm–Wet** *(Profile B)* | **Present** | Absent | Elevated JVP, $S_3$, orthopnea, edema, +/- crackles; **warm extremities**, SBP normal/high | **IV loop diuretics** + vasodilators (if hypertensive); most common ADHF presentation |
+| **Cold–Wet** *(Profile C)* | **Present** | **Present** | Elevated JVP, $S_3$, pulmonary edema + **cool extremities**, narrow pulse pressure, oliguria, hypotension | **Inotropes / vasopressors** (+/- mechanical support) + cautious diuresis once perfused; highest mortality [@nohria_2003] |
+| **Cold–Dry** *(Profile L)* | Absent | **Present** | Low/normal JVP, clear lungs + **cool extremities**, narrow pulse pressure, dizziness/hypotension | **Cautious small fluid challenge** (if preload-depleted) or inotropes; hold/reduce diuretics |
+
+: Nohria–Stevenson bedside hemodynamic profiles in acute heart failure [@nohria_2003]. {#tbl-nohria .striped .hover tbl-colwidths="[16,12,14,30,28]"}
+
+#### Valvular Lesions
+
+| Lesion | Timing & Shape | Best Site & Radiation | Key Associated Signs | Dynamic Maneuver Response |
+|---|---|---|---|---|
+| **Aortic Stenosis (AS)** | Mid-systolic crescendo–decrescendo | Right 2nd ICS $\rightarrow$ **carotids** | *Pulsus parvus et tardus*, soft/absent $A_2$, sustained PMI, $S_4$ | $\uparrow$ Squatting; $\downarrow$ Valsalva/standing; $\leftrightarrow/\downarrow$ Handgrip |
+| **Mitral Regurgitation (MR)** | Holosystolic plateau | Apex $\rightarrow$ **left axilla** | Displaced hyperdynamic PMI, soft $S_1$, $S_3$ (severe) | **$\uparrow$ Handgrip** & squatting; $\downarrow$ Valsalva/standing |
+| **Tricuspid Regurgitation (TR)** | Holosystolic blowing | LLSB | Giant `v` waves, pulsatile liver, RV heave, ascites | **$\uparrow$ Inspiration (Carvallo)** |
+| **HCM (Obstructive)** | Mid-systolic crescendo–decrescendo | LLSB / apex (no carotid radiation) | *Pulsus bisferiens*, double apical impulse, $S_4$ | **$\uparrow$ Valsalva & standing**; **$\downarrow$ Squatting & handgrip** |
+| **Aortic Regurgitation (AR)** | Early diastolic decrescendo | Erb's point (left 3rd ICS) | Wide pulse pressure, water-hammer pulse, Austin Flint rumble | **$\uparrow$ Leaning forward in expiration**, handgrip, squatting |
+| **Mitral Stenosis (MS)** *(RHD)* | Mid-diastolic rumble (+ presystolic) | Apex (LLD, **bell**) | Loud $S_1$, **opening snap**, malar flush, AF, loud $P_2$/RV heave | **$\uparrow$ LLD & mild exercise**; $\downarrow$ Valsalva |
+
+: Summary of major valvular murmurs and dynamic bedside responses [@mcgee_2018; @vahanian_2022]. {#tbl-valvular .striped .hover tbl-colwidths="[16,16,18,24,26]"}
+
+#### Pericardial Syndromes
+
+| Feature | Acute Pericarditis | Cardiac Tamponade | Constrictive Pericarditis |
+|---|---|---|---|
+| **Chest Pain** | Sharp, pleuritic, **better leaning forward** | Variable / absent (dyspnea & shock predominate) | Usually absent (chronic right-sided congestion) |
+| **JVP & Waveforms** | Normal | **Markedly elevated**; blunted/absent `y` descent | **Markedly elevated**; **steep `y` descent** |
+| **Kussmaul's Sign** | Absent | Usually **absent** | **Present** (classic) |
+| **Pulsus Paradoxus** | Absent (unless evolving effusion) | **Present** ($>$ 10–12 mmHg; key hallmark) | Absent or mild (~20%) |
+| **Auscultation** | **Triphasic pericardial friction rub** | Muffled/distant heart sounds; tachycardia | **Pericardial knock** (early diastolic) |
+| **Indonesian Context** | Viral/idiopathic, uremic, TB | Malignant, **TB pericarditis**, post-procedural | **Post-TB pericarditis** is a major etiology |
+
+: Bedside differentiation of pericardial syndromes [@roy_2007; @mcgee_2018]. {#tbl-pericardial .striped .hover tbl-colwidths="[18,26,28,28]"}
+
+#### Acute Chest Pain
+
+| Etiology | Classic Pain & History | Key Physical Findings | Immediate Next Action |
+|---|---|---|---|
+| **Acute Coronary Syndrome (ACS)** | Substernal pressure/heaviness; radiates to **both arms** ($\text{LR}+$ up to 7.1) or right shoulder; diaphoresis | Often normal; check for **$S_3$**, new MR murmur, hypotension, crackles | 12-lead ECG ($<$ 10 min), hs-Troponin, ACS protocol [@fanaroff_2015; @gulati_2021] |
+| **Acute Aortic Dissection** | Abrupt maximal tearing/ripping chest or interscapular pain | Inter-arm SBP diff $\ge$ 20 mmHg, pulse deficit, new AR murmur, focal neuro deficit | IV $\beta$-blocker (HR $<$ 60, SBP 100–120), emergent **CTA aorta** [@klompas_2002] |
+| **Pulmonary Embolism (PE)** | Sudden pleuritic pain + dyspnea; immobilization/surgery/cancer | Tachycardia, tachypnea, hypoxemia, **clear lungs**, unilateral calf swelling, loud $P_2$ | Wells score, D-dimer or **CTPA**, bedside FoCUS if unstable [@konstantinides_2019] |
+| **Pneumothorax** | Sudden unilateral pleuritic pain + dyspnea (tall thin male, COPD, trauma) | Unilateral absent breath sounds, hyperresonance (+/- shock/JVD if tension) | Needle decompression if tension; LUS / CXR if stable |
+| **Acute Pericarditis** | Sharp pleuritic pain worse supine, **relieved sitting forward** | **Pericardial friction rub** persisting on breath-hold; low-grade fever | 12-lead ECG (diffuse ST elevation, PR depression), TTE (rule out effusion) |
+| **Musculoskeletal / Chest Wall** | Sharp, localized, reproducible with movement or deep breath | Pain **fully reproduced by focal palpation** (costochondritis; $\text{LR}+$ 0.2–0.4 for ACS) | Exclude life threats first; analgesia/reassurance [@fanaroff_2015] |
+
+: Rapid bedside triage profiles for acute chest pain [@fanaroff_2015; @gulati_2021]. {#tbl-chest-pain .striped .hover tbl-colwidths="[18,26,30,26]"}
+
+:::
+
+### Algorithm 1: Acute Dyspnea and Hypoxemia {#sec-alg-dyspnea}
+
+```{mermaid}
+flowchart LR
+    A["Acute Dyspnea / Hypoxemia<br/>Check ABCs, SpO2, BP, RR"] --> B{"Unstable / Red Flags?<br/>Shock, stridor, silent chest,<br/>SpO2 < 88%"}
+    B -->|"Yes"| C["Immediate Resuscitation<br/>O2/airway, needle decomp if tension<br/>Stat ECG + bedside LUS/FoCUS"]
+    B -->|"No"| D{"Lung Auscultation &<br/>JVP Assessment"}
+    D -->|"Diffuse crackles /<br/>High JVP / S3"| E["Cardiogenic Pulmonary Edema<br/>LUS B-lines, ECG, BNP, CXR<br/>NIV + IV diuretic/vasodilator"]
+    D -->|"Wheezes / Prolonged E<br/>Normal JVP"| F["Obstructive Airway<br/>Asthma vs. COPD Exacerbation<br/>Bronchodilators, steroids, ABG"]
+    D -->|"Asymmetric findings"| G["Focal Pleural / Parenchymal<br/>See Algorithm 2<br/>LUS + CXR"]
+    D -->|"Clear lungs +<br/>Hypoxemia / Tachycardia"| H["Vascular / Metabolic<br/>Rule out PE (CTPA), Tamponade,<br/>Severe Anemia, Acidosis"]
+```
+
+### Algorithm 2: Asymmetric Pulmonary Findings {#sec-alg-asymmetric}
+
+```{mermaid}
+flowchart LR
+    A["Unilateral / Asymmetric<br/>Lung Exam Findings"] --> B{"Percussion Note Over<br/>Affected Hemithorax"}
+    B -->|"Hyperresonant +<br/>Absent breath sounds"| C["Pneumothorax<br/>Shock/JVD? Decompress now<br/>Stable? Confirm with LUS/CXR"]
+    B -->|"Dull or Stony Dull"| D{"Tactile Fremitus &<br/>Breath Sound Quality"}
+    D -->|"Increased fremitus<br/>Bronchial sounds / Egophony"| E["Alveolar Consolidation<br/>Bacterial Pneumonia vs. TB<br/>CXR, LUS, sputum/GeneXpert"]
+    D -->|"Decreased / Absent fremitus<br/>& Diminished breath sounds"| F{"Tracheal Alignment &<br/>Bedside LUS"}
+    F -->|"Midline or pushed away<br/>LUS: anechoic fluid + spine sign"| G["Pleural Effusion<br/>Diagnostic thoracentesis<br/>Light's criteria, ADA, cytology"]
+    F -->|"Pulled toward lesion<br/>LUS: no fluid, tissue sign"| H["Lobar Atelectasis /<br/>Post-TB Fibrosis<br/>CXR / CT chest +/- bronchoscopy"]
+```
+
+### Algorithm 3: Acute Chest Pain Bedside Triage {#sec-alg-chestpain}
+
+```{mermaid}
+flowchart LR
+    A["Acute Chest Pain<br/>12-Lead ECG < 10 min<br/>Bilateral BP + SpO2"] --> B{"High-Risk Exam Features?<br/>Pulse/BP deficit >= 20 mmHg,<br/>new AR, focal neuro deficit"}
+    B -->|"Yes"| C["Suspect Aortic Dissection<br/>IV beta-blocker first<br/>Emergent CTA Aorta"]
+    B -->|"No"| D{"Cardiopulmonary Signs<br/>& Pain Character"}
+    D -->|"Bilateral arm radiation,<br/>diaphoresis, S3, hypotension"| E["High-Risk ACS Pathway<br/>Serial ECG + hs-Troponin<br/>Antiplatelet / Cath lab"]
+    D -->|"Pleuritic + clear lungs<br/>+ tachycardia / DVT"| F["Suspect Acute PE<br/>Wells score + D-dimer / CTPA<br/>Bedside FoCUS if shock"]
+    D -->|"Unilateral absent sounds<br/>or Friction rub"| G["Pneumothorax vs.<br/>Acute Pericarditis<br/>LUS/CXR or TTE + NSAID/colchicine"]
+    D -->|"Reproducible chest wall<br/>tenderness; normal ECG/trop"| H["Musculoskeletal Pain<br/>Costochondritis / strain<br/>Exclude visceral mimics first"]
+```
+
+### Algorithm 4: Systolic Murmur Differentiation {#sec-alg-systolic}
+
+```{mermaid}
+flowchart LR
+    A["Systolic Murmur<br/>Time with Carotid Pulse"] --> B{"Murmur Timing &<br/>Shape"}
+    B -->|"Holosystolic<br/>(Plateau)"| C{"Best Location &<br/>Dynamic Response"}
+    C -->|"Apex -> Axilla<br/>Louder w/ Handgrip"| D["Mitral Regurgitation (MR)<br/>Check displaced PMI & S3<br/>Order TTE"]
+    C -->|"LLSB<br/>Louder w/ Inspiration"| E["Tricuspid Regurgitation (TR)<br/>Check giant v waves / liver<br/>Assess for PHTN / RHD"]
+    B -->|"Mid-Systolic<br/>(Crescendo-Decrescendo)"| F{"Valsalva Strain /<br/>Squat-to-Stand Response"}
+    F -->|"Louder w/ Valsalva & Standing<br/>Softer w/ Squatting & Handgrip"| G["Hypertrophic Cardiomyopathy<br/>Bisferiens pulse, S4<br/>Urgent TTE; avoid dehydration"]
+    F -->|"Softer w/ Valsalva<br/>Right 2nd ICS -> Carotids"| H["Aortic Stenosis vs. Flow<br/>Tardus pulse + soft S2 = Severe AS<br/>Grade I-II, normal S2 = Sclerosis/Flow"]
+```
+
+### Algorithm 5: Diastolic Murmur and Wide Pulse Pressure {#sec-alg-diastolic}
+
+```{mermaid}
+flowchart LR
+    A["Diastolic Murmur<br/>(Always Pathologic)<br/>Schedule TTE"] --> B{"Pitch, Timing &<br/>Best Auscultation Site"}
+    B -->|"High-pitched, blowing<br/>Early diastolic decrescendo<br/>Left 3rd ICS (leaning forward)"| C{"Pulse Pressure &<br/>Peripheral Pulses"}
+    C -->|"Wide pulse pressure<br/>Water-hammer pulse"| D["Aortic Regurgitation (AR)<br/>Check Austin Flint rumble<br/>Rule out dissection if acute"]
+    C -->|"Normal pulse pressure<br/>Loud P2 + RV heave"| E["Pulmonic Regurgitation<br/>Graham Steell murmur<br/>Evaluate severe PHTN / MS"]
+    B -->|"Low-pitched, rumbling<br/>Mid-diastolic (bell, LLD)<br/>at Cardiac Apex"| F{"S1 Intensity &<br/>Opening Snap (OS)"}
+    F -->|"Loud S1 + OS<br/>Malar flush / AF"| G["Mitral Stenosis (RHD)<br/>Shorter S2-OS = Severe MS<br/>TTE + anticoagulation if AF"]
+    F -->|"Soft S1, no OS<br/>Concurrent AR murmur"| H["Austin Flint Murmur<br/>Functional MS from severe AR<br/>Confirm severity on TTE"]
+```
+
+### Algorithm 6: Elevated JVP and Suspected Tamponade / Right Heart Failure {#sec-alg-jvp}
+
+```{mermaid}
+flowchart LR
+    A["Elevated JVP > 3 cm<br/>Above Sternal Angle<br/>(CVP > 8 cm H2O)"] --> B{"Hemodynamic Stability &<br/>Pulsus Paradoxus > 10-12 mmHg?"}
+    B -->|"Hypotensive / Paradoxus +<br/>Blunted y descent"| C["Suspect Cardiac Tamponade<br/>Emergent FoCUS<br/>Urgent Pericardiocentesis"]
+    B -->|"Stable or Paradoxus -<br/>Assess Waveform & Kussmaul"| D{"Dominant Waveform &<br/>Cardiopulmonary Context"}
+    D -->|"Steep y descent +<br/>Kussmaul + Knock"| E["Constrictive Pericarditis<br/>Check TB history & ascites<br/>TTE + Cardiac CT/MRI"]
+    D -->|"Giant v waves +<br/>Carvallo + Pulsatile liver"| F["Severe TR / Cor Pulmonale<br/>Assess COPD, TB fibrosis, PE,<br/>or left-sided RHD (MS)"]
+    D -->|"Cannon a waves<br/>or Absent a waves"| G["Arrhythmia Mechanism<br/>AV dissociation vs. AF<br/>Immediate 12-Lead ECG"]
+    D -->|"Positive AJR + S3 +<br/>Displaced PMI"| H["Biventricular / LV Failure<br/>Classify Nohria-Stevenson<br/>BNP, CXR/LUS, TTE"]
+```
+
+---
+
+## 10. Clinical Cases & Self-Assessment {#sec-thoracic-cases}
+
+### Case 1: Subacute Dyspnea and Unilateral Chest Dullness
+
+A 32-year-old man from Denpasar presents to the Internal Medicine clinic with 3 weeks of progressive exertional dyspnea, non-productive cough, right-sided pleuritic chest pain, night sweats, and 4 kg weight loss. Vital signs: T $37.9^\circ\text{C}$, HR 102 bpm, BP 118/74 mmHg, RR 22/min, $\text{SpO}_2$ 95% on room air. Examination reveals reduced expansion over the right lower hemithorax, trachea slightly shifted to the left, absent tactile fremitus below the right T6 level, stony dullness to percussion, and absent breath sounds over the right lower two-thirds posteriorly. Bedside lung ultrasound shows a large anechoic pleural fluid collection with thin fibrin strands and a positive thoracic spine sign.
+
+**Questions:** (1) What is the bedside pulmonary syndrome and most likely underlying etiology in this setting? (2) How do the percussion and fremitus findings distinguish this from lobar pneumonia? (3) What is the priority diagnostic procedure and fluid panel?
+
+::: {.callout-tip collapse="true"}
+## Case 1 Discussion & Answers
+1. **Syndrome & Etiology:** **Large right-sided pleural effusion** (stony dullness $\text{LR}+$ 8.7; asymmetric expansion $\text{LR}+$ 8.1; reduced fremitus $\text{LR}+$ 5.7; absent breath sounds $\text{LR}+$ 5.2 [@wong_2009; @mcgee_2018]). Given subacute constitutional symptoms in an Indonesian adult, **tuberculous pleurisy** is the leading differential (followed by parapneumonic effusion or malignancy).
+2. **Effusion vs. Consolidation:** In lobar pneumonia, fluid-filled alveoli with a patent bronchus **increase** tactile fremitus and produce **bronchial** breath sounds with egophony. In pleural effusion, fluid in the pleural space insulates sound transmission, **abolishing** fremitus and breath sounds while pushing the trachea away when massive.
+3. **Priority Workup:** Ultrasound-guided **diagnostic (and therapeutic, if dyspneic) thoracentesis**. Send pleural fluid for Light's criteria (protein, LDH with paired serum levels), nucleated cell count/differential (lymphocyte predominance typical in TB), glucose, pH, Gram stain/bacterial culture, AFB/GeneXpert MTB/RIF, **adenosine deaminase (ADA; typically $>$ 40 U/L in TB pleurisy)**, and cytology.
+:::
+
+### Case 2: Progressive Orthopnea with "Clear Lungs"
+
+A 64-year-old man with ischemic cardiomyopathy (LVEF 28%) presents to the ED with 1 week of worsening orthopnea, abdominal fullness, and bilateral ankle swelling. Vital signs: BP 108/72 mmHg, HR 96 bpm, RR 22/min, $\text{SpO}_2$ 94% on room air. Chest auscultation reveals **vesicular breath sounds bilaterally without crackles or wheezes**. However, JVP is 9 cm above the sternal angle at $45^\circ$ with a positive abdominojugular reflux, the PMI is displaced to the left 6th ICS anterior axillary line, and a soft low-pitched $S_3$ gallop is audible at the apex in LLD. His hands and feet are warm with CRT $<$ 2 s and $3+$ bilateral pitting edema to the knees.
+
+**Questions:** (1) Does the absence of pulmonary crackles rule out acute decompensated heart failure? Explain physiologically. (2) What is his Nohria–Stevenson hemodynamic profile? (3) Which physical findings carry the highest positive likelihood ratios here?
+
+::: {.callout-tip collapse="true"}
+## Case 2 Discussion & Answers
+1. **Absence of Crackles:** **No.** In chronic HFrEF, pulmonary lymphatic drainage hypertrophies and alveolar-capillary membranes remodel, clearing interstitial fluid efficiently despite markedly elevated pulmonary capillary wedge pressure ($\text{PCWP} > 20$ mmHg). Crackles have only moderate sensitivity (60%) and an unhelpful $\text{LR}-$ of 0.51 [@wang_2005; @mcgee_2018].
+2. **Nohria–Stevenson Profile:** **Warm–Wet (Profile B)** — overt congestion (elevated JVP, positive AJR, $S_3$, orthopnea, $3+$ edema) with preserved peripheral perfusion (warm extremities, proportional pulse pressure $[108-72]/108 = 33\%$, brisk CRT). First-line therapy is **IV loop diuretics** (avoid withholding diuretics solely because the lungs sound clear).
+3. **Highest-Yield Signs:** **$S_3$ gallop** ($\text{LR}+$ 11.0 for HF in ED dyspnea), **displaced PMI** ($\text{LR}+$ 8.0–16.0 for LV systolic dysfunction), **positive AJR** ($\text{LR}+$ 6.4–8.0), and **elevated JVP** ($\text{LR}+$ 5.1) [@wang_2005; @madhok_2008; @mcgee_2018].
+:::
+
+### Case 3: Syncope and a Harsh Systolic Murmur
+
+A 58-year-old man presents after an exertional syncopal episode while climbing stairs. BP is 124/82 mmHg, HR 78 bpm regular. Precordial palpation reveals a sustained, non-displaced PMI. Auscultation detects a harsh grade IV/VI mid-systolic crescendo–decrescendo murmur best heard along the left lower sternal border without carotid radiation, alongside a crisp $S_2$ and an audible $S_4$. When the patient performs a **Valsalva strain (Phase II)**, the murmur **increases markedly in intensity**; upon **prompt squatting**, the murmur **nearly disappears**.
+
+**Questions:** (1) What is the most likely diagnosis, and how do the dynamic maneuvers distinguish it from severe calcific aortic stenosis? (2) Why is distinguishing these two entities critical before starting antihypertensive or diuretic therapy?
+
+::: {.callout-tip collapse="true"}
+## Case 3 Discussion & Answers
+1. **Diagnosis & Differentiation:** **Hypertrophic obstructive cardiomyopathy (HCM)** with dynamic LV outflow tract (LVOT) obstruction.
+   - *HCM:* Decreasing preload (Valsalva, standing) shrinks the LV cavity, bringing the hypertrophied septum and anterior mitral leaflet closer together and **increasing** murmur intensity ($\text{LR}+$ 16.0 for Valsalva amplification; $\text{LR}+$ 5.9 for squat-to-stand) [@mcgee_2018]. Increasing preload/afterload (squatting, handgrip) expands the LV cavity and **softens** the murmur. Carotid upstrokes remain brisk (or *bisferiens*), $S_2$ stays crisp, and radiation to the carotids is absent.
+   - *Severe AS:* Fixed valvular orifice—Valsalva **softens** the murmur (less transvalvular flow), squatting **intensifies** it, $S_2$ is diminished/absent, carotid upstroke is *parvus et tardus*, and the murmur radiates to the carotids.
+2. **Safety Implication:** Patients with obstructive HCM are **preload-dependent**; aggressive diuretics, vasodilators (nitrates, dihydropyridine CCBs), or digoxin reduce LV cavity size or increase contractility, catastrophically worsening LVOT obstruction and syncope. Confirm urgently with TTE and initiate $\beta$-blocker therapy.
+:::
+
+### Case 4: Emergency Safety Case — Hypotension and Rising JVP
+
+A 46-year-old woman receiving chemotherapy for stage IV lung adenocarcinoma arrives at the ED with 2 days of rapidly worsening dyspnea and lightheadedness. Vital signs: BP 84/60 mmHg, HR 128 bpm, RR 28/min, $\text{SpO}_2$ 93% on 4 L/min nasal cannula. Lungs are clear bilaterally. Neck veins are distended to the angle of the mandible at $45^\circ$ with a visible systolic `x` descent but a **blunted `y` descent**. Heart sounds are distant without murmurs or rubs. Using a sphygmomanometer during quiet breathing, Korotkoff sounds appear intermittently during expiration at **86 mmHg** and become continuous throughout respiration at **68 mmHg**.
+
+**Questions:** (1) Calculate the pulsus paradoxus and identify the life-threatening diagnosis. (2) Why is relying on "full Beck's triad" potentially dangerous in subacute cases? (3) What are the immediate bedside diagnostic and therapeutic actions?
+
+::: {.callout-tip collapse="true"}
+## Case 4 Discussion & Answers
+1. **Pulsus Paradoxus & Diagnosis:** $\text{Pulsus paradoxus} = 86 - 68 = \mathbf{18\text{ mmHg}}$ (markedly abnormal; threshold $>$ 10–12 mmHg carries Sens 98%, Spec 83%, $\text{LR}+$ 5.9, $\text{LR}-$ 0.03 for tamponade in pericardial effusion [@roy_2007]). The diagnosis is **cardiac tamponade** (likely malignant pericardial effusion).
+2. **Limitation of Beck's Triad:** Although this patient happens to have hypotension, JVD, and muffled heart sounds, the classic triad is present in a minority of subacute tamponade cases (e.g., hypertensive patients may present with "normal" BP despite tamponade, and muffled sounds are subjective). **Elevated JVP, tachycardia, and pulsus paradoxus $>$ 12 mmHg** are far more sensitive bedside triggers.
+3. **Immediate Actions:** Perform **emergent bedside FoCUS** (confirm circumferential pericardial effusion with diastolic RV collapse/systolic RA collapse and plethoric IVC). Administer cautious IV crystalloid bolus as a temporizing bridge (avoid positive-pressure intubation if possible, as it plunges venous return and precipitates cardiac arrest), and proceed to **urgent ultrasound-guided pericardiocentesis** with pericardial drain placement.
+:::
+
+### 10-Domain Thoracic (Pulmonary & Cardiac) OSCE Checklist
+
+| Domain | Required Bedside Competency | High-Yield OSCE Checkpoint |
+|---|---|---|
+| **1. Preparation & Safety** | Hand hygiene, patient identification, consent, proper draping, chaperone offer | Position bed at $30^\circ$–$45^\circ$ (cardiac) and upright (posterior lungs); stand on patient's right |
+| **2. General & Peripheral Survey** | Vital signs ($\text{RR}$, $\text{SpO}_2$, HR, BP), work of breathing, hands/face/legs | Explicitly check digital clubbing (Schamroth's window), central cyanosis, IE stigmata, and pedal/sacral edema |
+| **3. Chest Inspection & Mechanics** | Anterior/posterior symmetry, AP:transverse ratio, scars, spinal curvature | Identify barrel chest, Hoover's sign, accessory muscle use, or unilateral lag |
+| **4. Pulmonary Palpation** | Tracheal alignment, chest expansion (anterior & posterior), tactile fremitus | Check trachea gently in suprasternal notch; compare symmetric zones top-to-bottom |
+| **5. Pulmonary Percussion** | Ladder-style symmetric percussion anteriorly, laterally, and posteriorly | Include posterior diaphragmatic excursion (3–5.5 cm) or anterior lung–liver border |
+| **6. Pulmonary Auscultation** | Open-mouth deep breaths across symmetric zones (including axillae) | Classify normal vs. adventitious sounds; add egophony/whispered pectoriloquy if dullness/bronchial sounds present |
+| **7. Neck Vessels (JVP & Carotid)** | Right IJV vertical height above sternal angle ($+5$ cm), waveform, AJR, carotid upstroke | Distinguish IJV from carotid; auscultate carotid bruits before unilateral palpation |
+| **8. Precordial Palpation** | PMI location/size/duration (supine & LLD), RV heave at LLSB, thrills, palpable $P_2$ | State PMI in ICS + MCL reference; sweep all zones with palm for thrills |
+| **9. Cardiac Auscultation & Maneuvers** | All 5 areas (diaphragm + bell), time $S_1$/$S_2$ with **carotid pulse**, dynamic maneuvers | Always include LLD (bell at apex for MS/$S_3$) and leaning forward in expiration (diaphragm at LLSB/Erb's for AR) |
+| **10. Synthesis & Clinical Plan** | Concise bedside summary, syndromic differential, probabilistic reasoning, red-flag triage | Integrate targeted investigations (ECG, CXR/LUS, TTE, labs) and immediate stabilization when red flags exist |
+
+: 10-domain Thoracic (Pulmonary & Cardiac) OSCE assessment checklist. {#tbl-thoracic-osce .striped .hover tbl-colwidths="[22,38,40]"}
