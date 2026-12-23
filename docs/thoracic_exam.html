@@ -955,8 +955,9 @@ window.Quarto = {
   <li><a href="#jugular-venous-pressure-waveform-interpretation" id="toc-jugular-venous-pressure-waveform-interpretation" class="nav-link" data-scroll-target="#jugular-venous-pressure-waveform-interpretation"><span class="header-section-number">5.3.3</span> Jugular Venous Pressure &amp; Waveform Interpretation</a></li>
   <li><a href="#arterial-pulses-bedside-blood-pressure" id="toc-arterial-pulses-bedside-blood-pressure" class="nav-link" data-scroll-target="#arterial-pulses-bedside-blood-pressure"><span class="header-section-number">5.3.4</span> Arterial Pulses &amp; Bedside Blood Pressure</a></li>
   <li><a href="#heart-sounds-murmurs-valvular-assessment" id="toc-heart-sounds-murmurs-valvular-assessment" class="nav-link" data-scroll-target="#heart-sounds-murmurs-valvular-assessment"><span class="header-section-number">5.3.5</span> Heart Sounds, Murmurs &amp; Valvular Assessment</a></li>
-  <li><a href="#bedside-hemodynamic-profiling-in-heart-failure-nohriastevenson" id="toc-bedside-hemodynamic-profiling-in-heart-failure-nohriastevenson" class="nav-link" data-scroll-target="#bedside-hemodynamic-profiling-in-heart-failure-nohriastevenson"><span class="header-section-number">5.3.6</span> Bedside Hemodynamic Profiling in Heart Failure (Nohria–Stevenson)</a></li>
-  <li><a href="#sec-thoracic-devices" id="toc-sec-thoracic-devices" class="nav-link" data-scroll-target="#sec-thoracic-devices"><span class="header-section-number">5.3.7</span> Thoracic Medical Devices, Drains &amp; Indwelling Hardware</a></li>
+  <li><a href="#sec-thoracic-audio" id="toc-sec-thoracic-audio" class="nav-link" data-scroll-target="#sec-thoracic-audio"><span class="header-section-number">5.3.6</span> Interactive Bedside Auscultation Audio Library</a></li>
+  <li><a href="#bedside-hemodynamic-profiling-in-heart-failure-nohriastevenson" id="toc-bedside-hemodynamic-profiling-in-heart-failure-nohriastevenson" class="nav-link" data-scroll-target="#bedside-hemodynamic-profiling-in-heart-failure-nohriastevenson"><span class="header-section-number">5.3.7</span> Bedside Hemodynamic Profiling in Heart Failure (Nohria–Stevenson)</a></li>
+  <li><a href="#sec-thoracic-devices" id="toc-sec-thoracic-devices" class="nav-link" data-scroll-target="#sec-thoracic-devices"><span class="header-section-number">5.3.8</span> Thoracic Medical Devices, Drains &amp; Indwelling Hardware</a></li>
   </ul></li>
   <li><a href="#sec-abnormal-signs" id="toc-sec-abnormal-signs" class="nav-link" data-scroll-target="#sec-abnormal-signs"><span class="header-section-number">5.4</span> 4. Characteristic Abnormal Signs</a>
   <ul class="collapse">
@@ -1157,6 +1158,23 @@ window.Quarto = {
 <li><strong><code>y</code> descent:</strong> Early diastolic passive emptying of the right atrium into the RV immediately after tricuspid valve opening.</li>
 </ul></li>
 </ul>
+<div class="audio-inline">
+  <strong>Quick Audio — Core Heart Sounds (Use Headphones):</strong>
+  <div style="display:grid; grid-template-columns:repeat(auto-fit, minmax(220px, 1fr)); gap:0.6rem; margin-top:0.4rem;">
+    <div><small><strong>Normal S1–S2</strong> (Apex, supine)</small>
+      <audio controls="" loop="" preload="none"><source src="sound/Michigan/01_apex_normal_s1_s2_supine_bell.mp3" type="audio/mpeg"></audio>
+    </div>
+    <div><small><strong>Persistent Split S2</strong> (Pulmonic)</small>
+      <audio controls="" loop="" preload="none"><source src="sound/Michigan/19_pulm_spilt_s2_persistent_supine_diaph.mp3" type="audio/mpeg"></audio>
+    </div>
+    <div><small><strong>S3 Gallop</strong> (Apex, LLD, bell)</small>
+      <audio controls="" loop="" preload="none"><source src="sound/Michigan/05_apex_s3_lld_bell.mp3" type="audio/mpeg"></audio>
+    </div>
+    <div><small><strong>S4 Gallop</strong> (Apex, LLD, bell)</small>
+      <audio controls="" loop="" preload="none"><source src="sound/Michigan/03_apex_s4_lld_bell.mp3" type="audio/mpeg"></audio>
+    </div>
+  </div>
+</div>
 <hr>
 </section>
 </section>
@@ -1243,6 +1261,10 @@ window.Quarto = {
 <li><strong>Abdominojugular (Hepatojugular) Reflux (AJR):</strong> Apply firm, steady mid-abdominal pressure (20–35 mmHg) for <strong>10–30 seconds</strong> while the patient breathes quietly (avoid breath-holding/Valsalva). A <strong>positive test</strong> is a sustained JVP elevation of <span class="math inline">\(&gt;\)</span> 3 cm throughout compression that drops abruptly upon release, indicating elevated right-sided filling pressures or impaired RV compliance <span class="citation" data-cites="mcgee_2018">(<a href="references.html#ref-mcgee_2018" role="doc-biblioref">McGee 2018</a>)</span>.</li>
 <li><strong>Carotid Palpation &amp; Auscultation:</strong> Auscultate for bruits first (diaphragm over mid-carotid during brief breath-hold). Palpate <strong>one carotid at a time</strong> below the carotid sinus (never simultaneously, to avoid syncope/bradycardia), assessing amplitude and upstroke contour.</li>
 </ol>
+<div class="audio-inline">
+  <strong>Reference Audio — Carotid Bruit (70% Left Carotid Stenosis):</strong>
+  <audio controls="" loop="" preload="none"><source src="sound/Wikimedia/Carotid Bruit_MurmurO.ogg" type="audio/ogg"></audio>
+</div>
 </div>
 <div id="tabset-1-4" class="tab-pane" role="tabpanel" aria-labelledby="tabset-1-4-tab">
 <ol type="1">
@@ -1300,11 +1322,19 @@ window.Quarto = {
 <blockquote class="blockquote">
 <p><strong>General:</strong> Mildly tachypneic (RR 24/min), propped upright at <span class="math inline">\(60^\circ\)</span>, <span class="math inline">\(\text{SpO}_2\)</span> 92% on room air. <strong>Thorax &amp; Lungs:</strong> Decreased expansion at right base; trachea midline. Tactile fremitus absent and percussion stony dull over right lower posterior third (below T7), with absent breath sounds in that zone. Fine late-inspiratory bibasilar crackles audible above the effusion line and over the left lower lobe. <strong>Cardiovascular:</strong> JVP elevated to 8 cm above sternal angle at <span class="math inline">\(45^\circ\)</span> (estimated CVP 13 cm <span class="math inline">\(\text{H}_2\text{O}\)</span>) with prominent <code>v</code> waves and positive abdominojugular reflux. PMI displaced to left 6th ICS anterior axillary line, diffuse (3.5 cm). Tachycardic, regular; soft <span class="math inline">\(S_1\)</span>, loud <span class="math inline">\(P_2\)</span>, audible low-pitched apical <span class="math inline">\(S_3\)</span> gallop in LLD, and grade III/VI holosystolic blowing murmur at apex radiating to left axilla (unchanged on inspiration, louder with handgrip). Warm extremities with <span class="math inline">\(2+\)</span> bilateral pitting pretibial edema (Nohria–Stevenson <strong>Warm–Wet</strong>).</p>
 </blockquote>
+<div class="audio-inline">
+  <strong>Matched Teaching Recording — S3 Gallop + Holosystolic Murmur (Apex, LLD, Bell):</strong>
+  <audio controls="" loop="" preload="none"><source src="sound/Michigan/12_apex_s3__holo_sys_mur_lld_bell.mp3" type="audio/mpeg"></audio>
+</div>
 </div>
 <div id="tabset-2-3" class="tab-pane" role="tabpanel" aria-labelledby="tabset-2-3-tab">
 <blockquote class="blockquote">
 <p><strong>General:</strong> Febrile (<span class="math inline">\(38.9^\circ\text{C}\)</span>), flushed, mild respiratory distress, RR 26/min, <span class="math inline">\(\text{SpO}_2\)</span> 93% on room air. <strong>Thorax &amp; Lungs:</strong> Mildly lagging inspiratory expansion over right lower hemithorax; trachea midline. Increased tactile fremitus and percussion dullness over right infrascapular region. Bronchial breath sounds with coarse inspiratory crackles, positive egophony (“E” to “A” change), and whispered pectoriloquy over right lower lobe. Left lung clear and resonant. <strong>Cardiovascular:</strong> JVP 2 cm above sternal angle at <span class="math inline">\(30^\circ\)</span>. Regular tachycardia (HR 112 bpm); crisp <span class="math inline">\(S_1\)</span>/<span class="math inline">\(S_2\)</span>, no gallops, murmurs, or rubs. Extremities warm, CRT <span class="math inline">\(&lt;\)</span> 2 s, no calf swelling.</p>
 </blockquote>
+<div class="audio-inline">
+  <strong>Matched Teaching Recording — Inspiratory Crackles in Pneumonia:</strong>
+  <audio controls="" loop="" preload="none"><source src="sound/Wikimedia/Crackles_pneumoniaO.ogg" type="audio/ogg"></audio>
+</div>
 </div>
 <div id="tabset-2-4" class="tab-pane" role="tabpanel" aria-labelledby="tabset-2-4-tab">
 <blockquote class="blockquote">
@@ -1317,7 +1347,7 @@ window.Quarto = {
 <section id="bedside-video-demonstrations" class="level3" data-number="5.2.5">
 <h3 data-number="5.2.5" class="anchored" data-anchor-id="bedside-video-demonstrations"><span class="header-section-number">5.2.5</span> Bedside Video Demonstrations</h3>
 <div class="tabset-margin-container"></div><div class="panel-tabset">
-<ul class="nav nav-tabs" role="tablist"><li class="nav-item" role="presentation"><a class="nav-link active" id="tabset-3-1-tab" data-bs-toggle="tab" data-bs-target="#tabset-3-1" role="tab" aria-controls="tabset-3-1" aria-selected="true" href="">Pulmonary OSCE</a></li><li class="nav-item" role="presentation"><a class="nav-link" id="tabset-3-2-tab" data-bs-toggle="tab" data-bs-target="#tabset-3-2" role="tab" aria-controls="tabset-3-2" aria-selected="false" href="">Cardiac OSCE</a></li><li class="nav-item" role="presentation"><a class="nav-link" id="tabset-3-3-tab" data-bs-toggle="tab" data-bs-target="#tabset-3-3" role="tab" aria-controls="tabset-3-3" aria-selected="false" href="">JVP Assessment</a></li><li class="nav-item" role="presentation"><a class="nav-link" id="tabset-3-4-tab" data-bs-toggle="tab" data-bs-target="#tabset-3-4" role="tab" aria-controls="tabset-3-4" aria-selected="false" href="">Precordial &amp; PMI</a></li><li class="nav-item" role="presentation"><a class="nav-link" id="tabset-3-5-tab" data-bs-toggle="tab" data-bs-target="#tabset-3-5" role="tab" aria-controls="tabset-3-5" aria-selected="false" href="">Percussion &amp; Voice</a></li><li class="nav-item" role="presentation"><a class="nav-link" id="tabset-3-6-tab" data-bs-toggle="tab" data-bs-target="#tabset-3-6" role="tab" aria-controls="tabset-3-6" aria-selected="false" href="">Lung Sounds</a></li><li class="nav-item" role="presentation"><a class="nav-link" id="tabset-3-7-tab" data-bs-toggle="tab" data-bs-target="#tabset-3-7" role="tab" aria-controls="tabset-3-7" aria-selected="false" href="">Heart Murmurs</a></li></ul>
+<ul class="nav nav-tabs" role="tablist"><li class="nav-item" role="presentation"><a class="nav-link active" id="tabset-3-1-tab" data-bs-toggle="tab" data-bs-target="#tabset-3-1" role="tab" aria-controls="tabset-3-1" aria-selected="true" href="">Pulmonary OSCE</a></li><li class="nav-item" role="presentation"><a class="nav-link" id="tabset-3-2-tab" data-bs-toggle="tab" data-bs-target="#tabset-3-2" role="tab" aria-controls="tabset-3-2" aria-selected="false" href="">Cardiac OSCE</a></li><li class="nav-item" role="presentation"><a class="nav-link" id="tabset-3-3-tab" data-bs-toggle="tab" data-bs-target="#tabset-3-3" role="tab" aria-controls="tabset-3-3" aria-selected="false" href="">JVP Assessment</a></li><li class="nav-item" role="presentation"><a class="nav-link" id="tabset-3-4-tab" data-bs-toggle="tab" data-bs-target="#tabset-3-4" role="tab" aria-controls="tabset-3-4" aria-selected="false" href="">Precordial &amp; PMI</a></li><li class="nav-item" role="presentation"><a class="nav-link" id="tabset-3-5-tab" data-bs-toggle="tab" data-bs-target="#tabset-3-5" role="tab" aria-controls="tabset-3-5" aria-selected="false" href="">Percussion &amp; Voice</a></li><li class="nav-item" role="presentation"><a class="nav-link" id="tabset-3-6-tab" data-bs-toggle="tab" data-bs-target="#tabset-3-6" role="tab" aria-controls="tabset-3-6" aria-selected="false" href="">Lung Sounds</a></li><li class="nav-item" role="presentation"><a class="nav-link" id="tabset-3-7-tab" data-bs-toggle="tab" data-bs-target="#tabset-3-7" role="tab" aria-controls="tabset-3-7" aria-selected="false" href="">Lung Sounds</a></li></ul>
 <div class="tab-content">
 <div id="tabset-3-1" class="tab-pane active" role="tabpanel" aria-labelledby="tabset-3-1-tab">
 <div class="quarto-video ratio ratio-16x9"><iframe data-external="1" src="https://www.youtube.com/embed/q6w3CClfhdk" title="Respiratory Examination OSCE Guide — Geeky Medics" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen=""></iframe></div>
@@ -1366,25 +1396,129 @@ window.Quarto = {
 </div>
 <div id="tabset-3-6" class="tab-pane" role="tabpanel" aria-labelledby="tabset-3-6-tab">
 <div class="quarto-video ratio ratio-16x9"><iframe data-external="1" src="https://www.youtube.com/embed/xddT24a5XYc" title="Lung Sounds &amp; Respiratory Auscultation — Geeky Medics" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen=""></iframe></div>
+</div>
+<div id="tabset-3-7" class="tab-pane" role="tabpanel" aria-labelledby="tabset-3-7-tab">
+<div id="tbl-audio-lungs" class="striped hover quarto-float quarto-figure quarto-figure-center anchored" data-tbl-colwidths="[26,38,36]">
+<figure class="quarto-float quarto-float-tbl figure">
+<figcaption class="quarto-float-caption-top quarto-float-caption quarto-float-tbl" id="tbl-audio-lungs-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+Table&nbsp;5.1: Interactive pulmonary auscultation audio library combining HF_Lung_V1 and Wikimedia Commons recordings (HTML edition; see <a href="#fig-lung-sounds" class="quarto-xref">Figure&nbsp;<span>5.1</span></a> and Section 2 video demonstrations for bronchial breathing and pleural friction rub).
+</figcaption>
+<div aria-describedby="tbl-audio-lungs-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<table class="table-striped table-hover caption-top table">
+<colgroup>
+<col style="width: 26%">
+<col style="width: 38%">
+<col style="width: 36%">
+</colgroup>
+<thead>
+<tr class="header">
+<th>Pulmonary Sound (Source)</th>
+<th>Acoustic Cue &amp; Clinical Context</th>
+<th>Audio Player</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td><strong>Vesicular (Normal)</strong> <em>(HF_LungV1)</em></td>
+<td>Soft, low-pitched peripheral breath sound; inspiration longer than expiration</td>
+<td><audio controls="" loop="" preload="none"><source src="sound/HF_LungV1/Vesicular/steth_20180816_11_09_13.wav" type="audio/wav"></audio></td>
+</tr>
+<tr class="even">
+<td><strong>Fine “Velcro” Crackles — IPF</strong> <em>(Wikimedia)</em></td>
+<td>Crisp, high-pitched, late-inspiratory popping typical of interstitial pulmonary fibrosis</td>
+<td><audio controls="" loop="" preload="none"><source src="sound/Wikimedia/IPF_Lung_Sound.ogg" type="audio/ogg"></audio></td>
+</tr>
+<tr class="odd">
+<td><strong>Crackles — Pneumonia</strong> <em>(Wikimedia)</em></td>
+<td>Distinct inspiratory crackles recorded in bacterial pneumonia</td>
+<td><audio controls="" loop="" preload="none"><source src="sound/Wikimedia/Crackles_pneumoniaO.ogg" type="audio/ogg"></audio></td>
+</tr>
+<tr class="even">
+<td><strong>Crackles — Sample 1</strong> <em>(HF_LungV1)</em></td>
+<td>Discontinuous adventitious crackles (digital stethoscope)</td>
+<td><audio controls="" loop="" preload="none"><source src="sound/HF_LungV1/Crackles/steth_20190516_14_24_19.wav" type="audio/wav"></audio></td>
+</tr>
+<tr class="odd">
+<td><strong>Crackles — Sample 2</strong> <em>(HF_LungV1)</em></td>
+<td>Alternate discontinuous crackles recording for bedside comparison</td>
+<td><audio controls="" loop="" preload="none"><source src="sound/HF_LungV1/Crackles/steth_20190626_12_02_15.wav" type="audio/wav"></audio></td>
+</tr>
+<tr class="even">
+<td><strong>Wheezing — Sample 1</strong> <em>(HF_LungV1)</em></td>
+<td>Continuous high-pitched musical sound from small-airway narrowing (asthma/COPD)</td>
+<td><audio controls="" loop="" preload="none"><source src="sound/HF_LungV1/Wheezing/steth_20181001_11_02_11.wav" type="audio/wav"></audio></td>
+</tr>
+<tr class="odd">
+<td><strong>Wheezing — Sample 2</strong> <em>(HF_LungV1)</em></td>
+<td>Alternate continuous wheeze recording</td>
+<td><audio controls="" loop="" preload="none"><source src="sound/HF_LungV1/Wheezing/steth_20190531_15_06_07.wav" type="audio/wav"></audio></td>
+</tr>
+<tr class="even">
+<td><strong>Wheeze (Noise-Reduced)</strong> <em>(Wikimedia)</em></td>
+<td>Filtered clinical wheeze recording highlighting musical expiratory tone</td>
+<td><audio controls="" loop="" preload="none"><source src="sound/Wikimedia/Wheeze2O_noise_reduced.ogg" type="audio/ogg"></audio></td>
+</tr>
+<tr class="odd">
+<td><strong>Wheeze (Original)</strong> <em>(Wikimedia)</em></td>
+<td>Unfiltered stethoscope wheeze recording</td>
+<td><audio controls="" loop="" preload="none"><source src="sound/Wikimedia/Wheeze2O.ogg" type="audio/ogg"></audio></td>
+</tr>
+<tr class="even">
+<td><strong>Rhonchi — Sample 1</strong> <em>(HF_LungV1)</em></td>
+<td>Continuous low-pitched, snoring/rattling sound from large-airway secretions</td>
+<td><audio controls="" loop="" preload="none"><source src="sound/HF_LungV1/Rhonchi/steth_20181113_12_47_56.wav" type="audio/wav"></audio></td>
+</tr>
+<tr class="odd">
+<td><strong>Rhonchi — Sample 2</strong> <em>(HF_LungV1)</em></td>
+<td>Alternate low-pitched rhonchi recording</td>
+<td><audio controls="" loop="" preload="none"><source src="sound/HF_LungV1/Rhonchi/steth_20190128_12_36_04.wav" type="audio/wav"></audio></td>
+</tr>
+<tr class="even">
+<td><strong>Stridor (Noise-Reduced)</strong> <em>(Wikimedia)</em></td>
+<td>High-pitched upper-airway inspiratory/biphasic obstruction (airway red flag)</td>
+<td><audio controls="" loop="" preload="none"><source src="sound/Wikimedia/Stridor_NP_OGG_2.ogg" type="audio/ogg"></audio></td>
+</tr>
+<tr class="odd">
+<td><strong>Stridor (Alternate)</strong> <em>(Wikimedia)</em></td>
+<td>Alternate upper-airway stridor recording</td>
+<td><audio controls="" loop="" preload="none"><source src="sound/Wikimedia/Stridor_2OGG.ogg" type="audio/ogg"></audio></td>
+</tr>
+<tr class="even">
+<td><strong>Stridor — Sample 1</strong> <em>(HF_LungV1)</em></td>
+<td>Digital stethoscope stridor recording</td>
+<td><audio controls="" loop="" preload="none"><source src="sound/HF_LungV1/Stridor/steth_20180908_17_02_16.wav" type="audio/wav"></audio></td>
+</tr>
+<tr class="odd">
+<td><strong>Stridor — Sample 2</strong> <em>(HF_LungV1)</em></td>
+<td>Alternate stethoscope stridor recording</td>
+<td><audio controls="" loop="" preload="none"><source src="sound/HF_LungV1/Stridor/steth_20190516_14_50_11.wav" type="audio/wav"></audio></td>
+</tr>
+</tbody>
+</table>
+</div>
+</figure>
+</div>
+</div>
+</div>
+</div>
+<p><small><em>Audio Attribution &amp; Licensing:</em> Cardiac recordings sourced from the University of Michigan Heart Sound &amp; Murmur Library (CC BY-SA 4.0) and the University of Washington School of Medicine auscultation collection (verify redistribution terms prior to public web hosting). Pulmonary and vascular recordings sourced from the HF_Lung_V1 database (Heroic Faith Medical Science / Hsu et al., CC BY 4.0) and Wikimedia Commons clinical recordings (James Heilman, MD / IPFeditor, CC BY-SA 3.0).</small></p>
 <p><strong>Key Teaching Points:</strong></p>
 <ul>
 <li>Side-by-side acoustic comparisons of normal vesicular breathing, inspiratory stridor, polyphonic wheeze, coarse crackles, and fine crackles.</li>
 <li>Trains rapid ear recognition of continuous musical sounds (airway narrowing) versus discontinuous explosive sounds (small-airway reopening or secretions).</li>
 <li>Useful calibration tool for differentiating fine “Velcro” crackles (fibrosis/pulmonary edema) from coarse airway crackles (pneumonia/bronchiectasis).</li>
 </ul>
-</div>
-<div id="tabset-3-7" class="tab-pane" role="tabpanel" aria-labelledby="tabset-3-7-tab">
+<section id="heart-murmurs" class="level4" data-number="5.2.5.1">
+<h4 data-number="5.2.5.1" class="anchored" data-anchor-id="heart-murmurs"><span class="header-section-number">5.2.5.1</span> Heart Murmurs</h4>
 <div class="quarto-video ratio ratio-16x9"><iframe data-external="1" src="https://www.youtube.com/embed/Q5-0mSydRR4" title="Heart Murmur Sounds &amp; Accentuation Maneuvers — Geeky Medics" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen=""></iframe></div>
 <p><strong>Key Teaching Points:</strong></p>
 <ul>
 <li>Pairs real digital-stethoscope audio of normal <span class="math inline">\(S_1\)</span>/<span class="math inline">\(S_2\)</span>, AS, AR, MR, and MS with their primary auscultatory landmarks.</li>
 <li>Demonstrates how pitch and timing immediately distinguish crescendo–decrescendo ejection murmurs (AS) from plateau holosystolic murmurs (MR) and diastolic rumbles (MS).</li>
-<li>Reinforces pairing each murmur with its highest-yield positional accentuation maneuver.</li>
+<li>Reinforces pairing each murmur with its highest-yield positional accentuation maneuver. :::</li>
 </ul>
-</div>
-</div>
-</div>
 <hr>
+</section>
 </section>
 </section>
 <section id="sec-system-based-thoracic" class="level2" data-number="5.3">
@@ -1512,6 +1646,23 @@ Figure&nbsp;5.1: Acoustic schematic of normal breath sounds (pitch represented b
 <li><em>Whispered pectoriloquy:</em> Whispered <em>“one-two-three”</em> is heard crisply and intelligibly.</li>
 </ul></li>
 </ul>
+<div class="audio-inline">
+  <strong>Quick Audio — Core Pulmonary Sounds (Use Headphones):</strong>
+  <div style="display:grid; grid-template-columns:repeat(auto-fit, minmax(220px, 1fr)); gap:0.6rem; margin-top:0.4rem;">
+    <div><small><strong>Normal Vesicular</strong> (HF_LungV1)</small>
+      <audio controls="" loop="" preload="none"><source src="sound/HF_LungV1/Vesicular/steth_20180816_11_09_13.wav" type="audio/wav"></audio>
+    </div>
+    <div><small><strong>Fine "Velcro" Crackles</strong> (IPF)</small>
+      <audio controls="" loop="" preload="none"><source src="sound/Wikimedia/IPF_Lung_Sound.ogg" type="audio/ogg"></audio>
+    </div>
+    <div><small><strong>Expiratory Wheeze</strong> (HF_LungV1)</small>
+      <audio controls="" loop="" preload="none"><source src="sound/HF_LungV1/Wheezing/steth_20181001_11_02_11.wav" type="audio/wav"></audio>
+    </div>
+    <div><small><strong>Upper-Airway Stridor</strong> (Filtered)</small>
+      <audio controls="" loop="" preload="none"><source src="sound/Wikimedia/Stridor_NP_OGG_2.ogg" type="audio/ogg"></audio>
+    </div>
+  </div>
+</div>
 </section>
 <section id="jugular-venous-pressure-waveform-interpretation" class="level3" data-number="5.3.3">
 <h3 data-number="5.3.3" class="anchored" data-anchor-id="jugular-venous-pressure-waveform-interpretation"><span class="header-section-number">5.3.3</span> Jugular Venous Pressure &amp; Waveform Interpretation</h3>
@@ -1623,6 +1774,331 @@ Figure&nbsp;5.2: Phonocardiogram illustration mapping the acoustic timing, wavef
 </figcaption>
 </figure>
 </div>
+</section>
+<section id="sec-thoracic-audio" class="level3" data-number="5.3.6">
+<h3 data-number="5.3.6" class="anchored" data-anchor-id="sec-thoracic-audio"><span class="header-section-number">5.3.6</span> Interactive Bedside Auscultation Audio Library</h3>
+<p>Use headphones or earphones to appreciate low-frequency sounds (<span class="math inline">\(S_3\)</span>, <span class="math inline">\(S_4\)</span>, and mitral stenosis rumble). Recordings loop continuously to mirror bedside auscultation. Playing a new track automatically pauses the previous one.</p>
+<div class="tabset-margin-container"></div><div class="panel-tabset">
+<ul class="nav nav-tabs" role="tablist"><li class="nav-item" role="presentation"><a class="nav-link active" id="tabset-4-1-tab" data-bs-toggle="tab" data-bs-target="#tabset-4-1" role="tab" aria-controls="tabset-4-1" aria-selected="true" href="">Apex &amp; Gallops</a></li><li class="nav-item" role="presentation"><a class="nav-link" id="tabset-4-2-tab" data-bs-toggle="tab" data-bs-target="#tabset-4-2" role="tab" aria-controls="tabset-4-2" aria-selected="false" href="">Aortic &amp; Pulmonic</a></li><li class="nav-item" role="presentation"><a class="nav-link" id="tabset-4-3-tab" data-bs-toggle="tab" data-bs-target="#tabset-4-3" role="tab" aria-controls="tabset-4-3" aria-selected="false" href="">Washington Set</a></li><li class="nav-item" role="presentation"><a class="nav-link" id="tabset-4-4-tab" data-bs-toggle="tab" data-bs-target="#tabset-4-4" role="tab" aria-controls="tabset-4-4" aria-selected="false" href="">Lung Sounds</a></li></ul>
+<div class="tab-content">
+<div id="tabset-4-1" class="tab-pane active" role="tabpanel" aria-labelledby="tabset-4-1-tab">
+<div id="tbl-audio-umich-apex" class="striped hover quarto-float quarto-figure quarto-figure-center anchored" data-tbl-colwidths="[46,54]">
+<figure class="quarto-float quarto-float-tbl figure">
+<figcaption class="quarto-float-caption-top quarto-float-caption quarto-float-tbl" id="tbl-audio-umich-apex-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+Table&nbsp;5.2: University of Michigan cardiac auscultation library — apical recordings and phonocardiograms.
+</figcaption>
+<div aria-describedby="tbl-audio-umich-apex-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<table class="table-striped table-hover caption-top table">
+<colgroup>
+<col style="width: 46%">
+<col style="width: 54%">
+</colgroup>
+<thead>
+<tr class="header">
+<th>Finding &amp; Phonocardiogram</th>
+<th>Auscultation Details &amp; Audio Player</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td><strong>01. Normal Single <span class="math inline">\(S_1\)</span> &amp; <span class="math inline">\(S_2\)</span></strong> <br> <img src="sound/Michigan/single_s1_s2_normal.png" class="pcg-img figure-img" alt="Single S1 and S2 phonocardiogram"></td>
+<td>Apex, supine, bell. Crisp baseline cadence; systole shorter than diastole. <br> <audio controls="" loop="" preload="none"><source src="sound/Michigan/01_apex_normal_s1_s2_supine_bell.mp3" type="audio/mpeg"></audio></td>
+</tr>
+<tr class="even">
+<td><strong>02. Split <span class="math inline">\(S_1\)</span> (Normal)</strong> <br> <img src="sound/Michigan/split_s1_normal.png" class="pcg-img figure-img" alt="Split S1 phonocardiogram"></td>
+<td>Apex, supine, bell. Subtle separation of <span class="math inline">\(M_1\)</span>–<span class="math inline">\(T_1\)</span> components. <br> <audio controls="" loop="" preload="none"><source src="sound/Michigan/02_apex_split_s1_supine_bell.mp3" type="audio/mpeg"></audio></td>
+</tr>
+<tr class="odd">
+<td><strong>03. <span class="math inline">\(S_4\)</span> Gallop</strong> <br> <img src="sound/Michigan/s4_gallop.png" class="pcg-img figure-img" alt="S4 gallop phonocardiogram"></td>
+<td>Apex, LLD, bell. Low-pitched presystolic sound (“Ten-nes-see”) from stiff LV. <br> <audio controls="" loop="" preload="none"><source src="sound/Michigan/03_apex_s4_lld_bell.mp3" type="audio/mpeg"></audio></td>
+</tr>
+<tr class="even">
+<td><strong>04. Mid-Systolic Click (MVP)</strong> <br> <img src="sound/Michigan/mid-systolic-click_mitral_valve_prolapse.png" class="pcg-img figure-img" alt="Mid-systolic click MVP phonocardiogram"></td>
+<td>Apex, supine, bell. Crisp non-ejection click typical of mitral valve prolapse. <br> <audio controls="" loop="" preload="none"><source src="sound/Michigan/04_apex_mid_sys_click_supine_bell.mp3" type="audio/mpeg"></audio></td>
+</tr>
+<tr class="odd">
+<td><strong>05. <span class="math inline">\(S_3\)</span> Gallop</strong> <br> <img src="sound/Michigan/s3_gallop.png" class="pcg-img figure-img" alt="S3 gallop phonocardiogram"></td>
+<td>Apex, LLD, bell. Low-pitched early diastolic sound (“Ken-tuc-ky”) in volume overload/HF. <br> <audio controls="" loop="" preload="none"><source src="sound/Michigan/05_apex_s3_lld_bell.mp3" type="audio/mpeg"></audio></td>
+</tr>
+<tr class="even">
+<td><strong>06. Early Systolic Murmur</strong> <br> <img src="sound/Michigan/early-systolic-murmur.png" class="pcg-img figure-img" alt="Early systolic murmur phonocardiogram"></td>
+<td>Apex, supine, bell. Decrescendo murmur confined to early systole. <br> <audio controls="" loop="" preload="none"><source src="sound/Michigan/06_apex_early_sys_mur_supine_bell.mp3" type="audio/mpeg"></audio></td>
+</tr>
+<tr class="odd">
+<td><strong>07. Mid-Systolic Murmur</strong> <br> <img src="sound/Michigan/mid-systolic-murmur.png" class="pcg-img figure-img" alt="Mid-systolic murmur phonocardiogram"></td>
+<td>Apex, supine, bell. Crescendo–decrescendo contour ending before <span class="math inline">\(S_2\)</span>. <br> <audio controls="" loop="" preload="none"><source src="sound/Michigan/07_apex_mid_sys_mur_supine_bell.mp3" type="audio/mpeg"></audio></td>
+</tr>
+<tr class="even">
+<td><strong>08. Late Systolic Murmur</strong> <br> <img src="sound/Michigan/late-systolic-murmur.png" class="pcg-img figure-img" alt="Late systolic murmur phonocardiogram"></td>
+<td>Apex, supine, bell. Builds toward <span class="math inline">\(S_2\)</span> (e.g., MVP or papillary muscle dysfunction). <br> <audio controls="" loop="" preload="none"><source src="sound/Michigan/08_apex_late_sys_mur_supine_bell.mp3" type="audio/mpeg"></audio></td>
+</tr>
+<tr class="odd">
+<td><strong>09. Holosystolic Murmur</strong> <br> <img src="sound/Michigan/holosystolic-murmur.png" class="pcg-img figure-img" alt="Holosystolic murmur phonocardiogram"></td>
+<td>Apex, supine, bell. Uniform plateau spanning <span class="math inline">\(S_1\)</span> to <span class="math inline">\(S_2\)</span> (classic MR). <br> <audio controls="" loop="" preload="none"><source src="sound/Michigan/09_apex_holo_sys_mur_supine_bell.mp3" type="audio/mpeg"></audio></td>
+</tr>
+<tr class="even">
+<td><strong>10. Click + Late Systolic Murmur</strong> <br> <img src="sound/Michigan/systolic_click_with_late_systolic_murmur.png" class="pcg-img figure-img" alt="Systolic click with late systolic murmur phonocardiogram"></td>
+<td>Apex, LLD, bell. Click triggers late-systolic MR murmur in MVP; shifts earlier with Valsalva. <br> <audio controls="" loop="" preload="none"><source src="sound/Michigan/10_apex_sys_click__late_sys_mur_lld_bell.mp3" type="audio/mpeg"></audio></td>
+</tr>
+<tr class="odd">
+<td><strong>11. <span class="math inline">\(S_4\)</span> + Mid-Systolic Murmur</strong> <br> <img src="sound/Michigan/s4_and_mid-systolic_murmur.png" class="pcg-img figure-img" alt="S4 and mid-systolic murmur phonocardiogram"></td>
+<td>Apex, LLD, bell. Seen in LV pressure overload (AS, HCM, hypertension). <br> <audio controls="" loop="" preload="none"><source src="sound/Michigan/11_apex_s4__mid_sys_mur_lld_bell.mp3" type="audio/mpeg"></audio></td>
+</tr>
+<tr class="even">
+<td><strong>12. <span class="math inline">\(S_3\)</span> + Holosystolic Murmur</strong> <br> <img src="sound/Michigan/s3_and_holosystolic_murmur.png" class="pcg-img figure-img" alt="S3 and holosystolic murmur phonocardiogram"></td>
+<td>Apex, LLD, bell. Classic severe MR or dilated LV with secondary MR. <br> <audio controls="" loop="" preload="none"><source src="sound/Michigan/12_apex_s3__holo_sys_mur_lld_bell.mp3" type="audio/mpeg"></audio></td>
+</tr>
+<tr class="odd">
+<td><strong>13. Opening Snap + Diastolic Rumble (MS)</strong> <br> <img src="sound/Michigan/mitral_opening_snap_and_diastolic_murmur.png" class="pcg-img figure-img" alt="Mitral opening snap and diastolic murmur phonocardiogram"></td>
+<td>Apex, LLD, bell. Crisp <span class="math inline">\(S_1\)</span>, sharp OS after <span class="math inline">\(S_2\)</span>, low-pitched mid-diastolic rumble (rheumatic MS). <br> <audio controls="" loop="" preload="none"><source src="sound/Michigan/13_apex_os__dias_mur_lld_bell.mp3" type="audio/mpeg"></audio></td>
+</tr>
+</tbody>
+</table>
+</div>
+</figure>
+</div>
+</div>
+<div id="tabset-4-2" class="tab-pane" role="tabpanel" aria-labelledby="tabset-4-2-tab">
+<div id="tbl-audio-umich-base" class="striped hover quarto-float quarto-figure quarto-figure-center anchored" data-tbl-colwidths="[46,54]">
+<figure class="quarto-float quarto-float-tbl figure">
+<figcaption class="quarto-float-caption-top quarto-float-caption quarto-float-tbl" id="tbl-audio-umich-base-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+Table&nbsp;5.3: University of Michigan cardiac auscultation library — aortic and pulmonic recordings.
+</figcaption>
+<div aria-describedby="tbl-audio-umich-base-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<table class="table-striped table-hover caption-top table">
+<colgroup>
+<col style="width: 46%">
+<col style="width: 54%">
+</colgroup>
+<thead>
+<tr class="header">
+<th>Finding &amp; Phonocardiogram</th>
+<th>Auscultation Details &amp; Audio Player</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td><strong>14. Aortic Normal <span class="math inline">\(S_1\)</span> &amp; <span class="math inline">\(S_2\)</span></strong> <br> <img src="sound/Michigan/aortic-normal_s1_s2.png" class="pcg-img figure-img" alt="Aortic area normal S1 S2 phonocardiogram"></td>
+<td>Aortic area (R 2nd ICS), sitting, bell. <span class="math inline">\(S_2\)</span> typically louder than <span class="math inline">\(S_1\)</span> at the base. <br> <audio controls="" loop="" preload="none"><source src="sound/Michigan/14_aortic_normal_s1_s2_sitting_bell.mp3" type="audio/mpeg"></audio></td>
+</tr>
+<tr class="even">
+<td><strong>15. Aortic Systolic Murmur + Absent <span class="math inline">\(S_2\)</span></strong> <br> <img src="sound/Michigan/aortic-systolic_murmur_with_absent_s2.png" class="pcg-img figure-img" alt="Aortic systolic murmur with absent S2 phonocardiogram"></td>
+<td>Aortic area, sitting, bell. Diminished/absent <span class="math inline">\(A_2\)</span> suggests heavily calcified severe AS. <br> <audio controls="" loop="" preload="none"><source src="sound/Michigan/15_aortic_sys_mur__absent_s2_sitting_bell.mp3" type="audio/mpeg"></audio></td>
+</tr>
+<tr class="odd">
+<td><strong>16. Aortic Early Diastolic Murmur (AR)</strong> <br> <img src="sound/Michigan/aortic-early_diastolic_murmur.png" class="pcg-img figure-img" alt="Aortic early diastolic decrescendo murmur phonocardiogram"></td>
+<td>Aortic area/Erb’s point, sitting, bell. Early diastolic decrescendo blowing murmur of AR. <br> <audio controls="" loop="" preload="none"><source src="sound/Michigan/16_aortic_early_dias_mur_sitting_bell.mp3" type="audio/mpeg"></audio></td>
+</tr>
+<tr class="even">
+<td><strong>17. Aortic Systolic + Diastolic Murmurs</strong> <br> <img src="sound/Michigan/aortic-systolic_and_diastolic_murmurs.png" class="pcg-img figure-img" alt="Combined aortic systolic and diastolic murmurs phonocardiogram"></td>
+<td>Aortic area, sitting, bell. To-and-fro murmur of mixed aortic stenosis and regurgitation. <br> <audio controls="" loop="" preload="none"><source src="sound/Michigan/17_aortic_sys__dias_mur_sitting_bell.mp3" type="audio/mpeg"></audio></td>
+</tr>
+<tr class="odd">
+<td><strong>18. Pulmonic Single <span class="math inline">\(S_2\)</span></strong> <br> <img src="sound/Michigan/pulmonic-single_s2.png" class="pcg-img figure-img" alt="Pulmonic area single S2 phonocardiogram"></td>
+<td>Pulmonic area (L 2nd ICS), supine, diaphragm. Baseline unsplit <span class="math inline">\(S_2\)</span>. <br> <audio controls="" loop="" preload="none"><source src="sound/Michigan/18_pulm_single_s2_supine_diaph.mp3" type="audio/mpeg"></audio></td>
+</tr>
+<tr class="even">
+<td><strong>19. Persistent Split <span class="math inline">\(S_2\)</span></strong> <br> <em>No matching PNG in folder</em></td>
+<td>Pulmonic area, supine, diaphragm. Split persists across respiration (e.g., RBBB, ASD if fixed, PS). <br> <audio controls="" loop="" preload="none"><source src="sound/Michigan/19_pulm_spilt_s2_persistent_supine_diaph.mp3" type="audio/mpeg"></audio></td>
+</tr>
+<tr class="odd">
+<td><strong>20. Transient (Physiologic) Split <span class="math inline">\(S_2\)</span></strong> <br> <img src="sound/Michigan/pulmonic-split_s2_transient.png" class="pcg-img figure-img" alt="Pulmonic transient physiologic split S2 phonocardiogram"></td>
+<td>Pulmonic area, supine, diaphragm. <span class="math inline">\(A_2\)</span>–<span class="math inline">\(P_2\)</span> widens during inspiration and fuses on expiration. <br> <audio controls="" loop="" preload="none"><source src="sound/Michigan/20_pulm_spilt_s2_transient_supine_diaph.mp3" type="audio/mpeg"></audio></td>
+</tr>
+<tr class="even">
+<td><strong>21. Ejection Systolic Murmur + Transient Split <span class="math inline">\(S_2\)</span></strong> <br> <img src="sound/Michigan/pulmonic-ejection_systolic_murmur_with_transient_splitting_s2.png" class="pcg-img figure-img" alt="Pulmonic ejection systolic murmur with transient split S2"></td>
+<td>Pulmonic area, supine, diaphragm. Typical benign/flow murmur or mild pulmonic stenosis. <br> <audio controls="" loop="" preload="none"><source src="sound/Michigan/21_pulm_eject_sys_mur__trans_split_s2_supine_diaph.mp3" type="audio/mpeg"></audio></td>
+</tr>
+<tr class="odd">
+<td><strong>22. Split <span class="math inline">\(S_2\)</span> + Ejection Systolic Murmur</strong> <br> <em>No matching PNG in folder</em></td>
+<td>Pulmonic area, supine, diaphragm. Persistent split <span class="math inline">\(S_2\)</span> with flow murmur (e.g., ASD pattern). <br> <audio controls="" loop="" preload="none"><source src="sound/Michigan/22_pulm_split_s2__eject_sys_mur_supine_diaph.mp3" type="audio/mpeg"></audio></td>
+</tr>
+<tr class="even">
+<td><strong>23. Ejection Murmur + Single <span class="math inline">\(S_2\)</span> + Ejection Click</strong> <br> <img src="sound/Michigan/pulmonic-ejection_systolic_murmur_single_s2_ejection_click.png" class="pcg-img figure-img" alt="Pulmonic ejection systolic murmur with single S2 and ejection click"></td>
+<td>Pulmonic area, supine, diaphragm. High-pitched systolic ejection click preceding murmur (PS / bicuspid valve). <br> <audio controls="" loop="" preload="none"><source src="sound/Michigan/23_pulm_eject_sys_mur__single_s2__eject_click_supine_diaph.mp3" type="audio/mpeg"></audio></td>
+</tr>
+</tbody>
+</table>
+</div>
+</figure>
+</div>
+</div>
+<div id="tabset-4-3" class="tab-pane" role="tabpanel" aria-labelledby="tabset-4-3-tab">
+<div id="tbl-audio-uw" class="striped hover quarto-float quarto-figure quarto-figure-center anchored" data-tbl-colwidths="[28,36,36]">
+<figure class="quarto-float quarto-float-tbl figure">
+<figcaption class="quarto-float-caption-top quarto-float-caption quarto-float-tbl" id="tbl-audio-uw-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+Table&nbsp;5.4: University of Washington cardiac auscultation collection.
+</figcaption>
+<div aria-describedby="tbl-audio-uw-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<table class="table-striped table-hover caption-top table">
+<colgroup>
+<col style="width: 28%">
+<col style="width: 36%">
+<col style="width: 36%">
+</colgroup>
+<thead>
+<tr class="header">
+<th>Sound / Lesion</th>
+<th>Acoustic Cue to Listen For</th>
+<th>Audio Player</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td><strong>Normal <span class="math inline">\(S_1\)</span>–<span class="math inline">\(S_2\)</span></strong></td>
+<td>Crisp baseline “lub-dub” cadence</td>
+<td><audio controls="" loop="" preload="none"><source src="sound/Washington/normal.mp3" type="audio/mpeg"></audio></td>
+</tr>
+<tr class="even">
+<td><strong>Split <span class="math inline">\(S_2\)</span></strong></td>
+<td>Audible <span class="math inline">\(A_2\)</span>–<span class="math inline">\(P_2\)</span> separation</td>
+<td><audio controls="" loop="" preload="none"><source src="sound/Washington/splits21.mp3" type="audio/mpeg"></audio></td>
+</tr>
+<tr class="odd">
+<td><strong><span class="math inline">\(S_4\)</span> Gallop</strong></td>
+<td>Presystolic atrial gallop before <span class="math inline">\(S_1\)</span></td>
+<td><audio controls="" loop="" preload="none"><source src="sound/Washington/s41.mp3" type="audio/mpeg"></audio></td>
+</tr>
+<tr class="even">
+<td><strong>Innocent / Flow Murmur</strong></td>
+<td>Soft, brief, vibratory early-to-mid systolic murmur</td>
+<td><audio controls="" loop="" preload="none"><source src="sound/Washington/innocent.mp3" type="audio/mpeg"></audio></td>
+</tr>
+<tr class="odd">
+<td><strong>Aortic Stenosis (Early Peak)</strong></td>
+<td>Milder AS; crescendo–decrescendo peaking early</td>
+<td><audio controls="" loop="" preload="none"><source src="sound/Washington/as-early.mp3" type="audio/mpeg"></audio></td>
+</tr>
+<tr class="even">
+<td><strong>Aortic Stenosis (Late Peak)</strong></td>
+<td>Severe AS; harsh murmur peaking late toward <span class="math inline">\(S_2\)</span></td>
+<td><audio controls="" loop="" preload="none"><source src="sound/Washington/lateas.mp3" type="audio/mpeg"></audio></td>
+</tr>
+<tr class="odd">
+<td><strong>Mitral Regurgitation (MR)</strong></td>
+<td>Blowing holosystolic plateau murmur</td>
+<td><audio controls="" loop="" preload="none"><source src="sound/Washington/mr.mp3" type="audio/mpeg"></audio></td>
+</tr>
+<tr class="even">
+<td><strong>Aortic Regurgitation (AR)</strong></td>
+<td>High-pitched early diastolic decrescendo murmur</td>
+<td><audio controls="" loop="" preload="none"><source src="sound/Washington/ar.mp3" type="audio/mpeg"></audio></td>
+</tr>
+<tr class="odd">
+<td><strong>Mitral Stenosis (MS)</strong></td>
+<td>Low-pitched mid-diastolic rumble (RHD prototype)</td>
+<td><audio controls="" loop="" preload="none"><source src="sound/Washington/ms.mp3" type="audio/mpeg"></audio></td>
+</tr>
+<tr class="even">
+<td><strong>Pulmonic Stenosis (PS)</strong></td>
+<td>Harsh crescendo–decrescendo murmur at L 2nd ICS</td>
+<td><audio controls="" loop="" preload="none"><source src="sound/Washington/ps.mp3" type="audio/mpeg"></audio></td>
+</tr>
+<tr class="odd">
+<td><strong>Atrial Septal Defect (ASD)</strong></td>
+<td>Wide, fixed <span class="math inline">\(S_2\)</span> split with soft pulmonic flow murmur</td>
+<td><audio controls="" loop="" preload="none"><source src="sound/Washington/asd.mp3" type="audio/mpeg"></audio></td>
+</tr>
+<tr class="even">
+<td><strong>Ventricular Septal Defect (VSD)</strong></td>
+<td>Harsh holosystolic murmur at LLSB</td>
+<td><audio controls="" loop="" preload="none"><source src="sound/Washington/vsd.mp3" type="audio/mpeg"></audio></td>
+</tr>
+<tr class="odd">
+<td><strong>Patent Ductus Arteriosus (PDA)</strong></td>
+<td>Continuous “machinery” murmur peaking at <span class="math inline">\(S_2\)</span></td>
+<td><audio controls="" loop="" preload="none"><source src="sound/Washington/pda.mp3" type="audio/mpeg"></audio></td>
+</tr>
+<tr class="even">
+<td><strong>Pericardial Friction Rub (1)</strong></td>
+<td>Scratchy, superficial pericardial rub</td>
+<td><audio controls="" loop="" preload="none"><source src="sound/Washington/rub.mp3" type="audio/mpeg"></audio></td>
+</tr>
+<tr class="odd">
+<td><strong>Pericardial Friction Rub (2)</strong></td>
+<td>Alternate recording (persists on breath-hold)</td>
+<td><audio controls="" loop="" preload="none"><source src="sound/Washington/rub2.mp3" type="audio/mpeg"></audio></td>
+</tr>
+</tbody>
+</table>
+</div>
+</figure>
+</div>
+</div>
+<div id="tabset-4-4" class="tab-pane" role="tabpanel" aria-labelledby="tabset-4-4-tab">
+<div id="tbl-audio-lungs-slot" class="striped hover quarto-float quarto-figure quarto-figure-center anchored" data-tbl-colwidths="[24,36,40]">
+<figure class="quarto-float quarto-float-tbl figure">
+<figcaption class="quarto-float-caption-top quarto-float-caption quarto-float-tbl" id="tbl-audio-lungs-slot-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+Table&nbsp;5.5: Placeholder slots for pulmonary auscultation audio files (add <code>.mp3</code> files to <code>sound/Lungs/</code> when ready).
+</figcaption>
+<div aria-describedby="tbl-audio-lungs-slot-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<table class="table-striped table-hover caption-top table">
+<colgroup>
+<col style="width: 24%">
+<col style="width: 36%">
+<col style="width: 40%">
+</colgroup>
+<thead>
+<tr class="header">
+<th>Pulmonary Sound</th>
+<th>Acoustic Cue</th>
+<th>Folder Slot (Add <code>.mp3</code> Files Here)</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td><strong>Vesicular (Normal)</strong></td>
+<td>Soft, low-pitched; long inspiration</td>
+<td><em>Pending local file:</em> <code>sound/Lungs/lung_vesicular.mp3</code></td>
+</tr>
+<tr class="even">
+<td><strong>Bronchial</strong></td>
+<td>Harsh, hollow; E <span class="math inline">\(\ge\)</span> I with pause</td>
+<td><em>Pending local file:</em> <code>sound/Lungs/lung_bronchial.mp3</code></td>
+</tr>
+<tr class="odd">
+<td><strong>Fine Crackles</strong></td>
+<td>Crisp late-inspiratory “Velcro” pops</td>
+<td><em>Pending local file:</em> <code>sound/Lungs/lung_fine_crackles.mp3</code></td>
+</tr>
+<tr class="even">
+<td><strong>Coarse Crackles</strong></td>
+<td>Low-pitched early-I bubbling</td>
+<td><em>Pending local file:</em> <code>sound/Lungs/lung_coarse_crackles.mp3</code></td>
+</tr>
+<tr class="odd">
+<td><strong>Expiratory Wheeze</strong></td>
+<td>Continuous musical whistling</td>
+<td><em>Pending local file:</em> <code>sound/Lungs/lung_wheeze.mp3</code></td>
+</tr>
+<tr class="even">
+<td><strong>Inspiratory Stridor</strong></td>
+<td>Loud upper-airway inspiratory sound</td>
+<td><em>Pending local file:</em> <code>sound/Lungs/lung_stridor.mp3</code></td>
+</tr>
+<tr class="odd">
+<td><strong>Pleural Friction Rub</strong></td>
+<td>Biphasic “leather-on-leather” grating</td>
+<td><em>Pending local file:</em> <code>sound/Lungs/lung_pleural_rub.mp3</code></td>
+</tr>
+</tbody>
+</table>
+</div>
+</figure>
+</div>
+</div>
+</div>
+</div>
+<p><small><em>Audio Attribution &amp; Licensing:</em> Cardiac recordings sourced from the University of Michigan Heart Sound &amp; Murmur Library (CC BY-SA 4.0) and the University of Washington School of Medicine auscultation collection.</small></p>
+<script>
+document.addEventListener('play', function(e) {
+  if (e.target.tagName === 'AUDIO') {
+    document.querySelectorAll('audio').forEach(function(audio) {
+      if (audio !== e.target) audio.pause();
+    });
+  }
+}, true);
+</script>
 <div class="callout callout-style-default callout-tip callout-titled">
 <div class="callout-header d-flex align-content-center">
 <div class="callout-icon-container">
@@ -1651,16 +2127,16 @@ Figure&nbsp;5.3: Visual mnemonic summarizing valvular murmur timing (<code>MR. A
 </figure>
 </div>
 </section>
-<section id="bedside-hemodynamic-profiling-in-heart-failure-nohriastevenson" class="level3" data-number="5.3.6">
-<h3 data-number="5.3.6" class="anchored" data-anchor-id="bedside-hemodynamic-profiling-in-heart-failure-nohriastevenson"><span class="header-section-number">5.3.6</span> Bedside Hemodynamic Profiling in Heart Failure (Nohria–Stevenson)</h3>
+<section id="bedside-hemodynamic-profiling-in-heart-failure-nohriastevenson" class="level3" data-number="5.3.7">
+<h3 data-number="5.3.7" class="anchored" data-anchor-id="bedside-hemodynamic-profiling-in-heart-failure-nohriastevenson"><span class="header-section-number">5.3.7</span> Bedside Hemodynamic Profiling in Heart Failure (Nohria–Stevenson)</h3>
 <p>Classify every hospitalized acute decompensated heart failure (ADHF) patient into one of four quadrants based solely on bedside signs of <strong>congestion (“Wet” vs.&nbsp;“Dry”)</strong> and <strong>peripheral perfusion (“Warm” vs.&nbsp;“Cold”)</strong> to guide immediate diuretic, vasodilator, or inotrope therapy <span class="citation" data-cites="nohria_2003">(<a href="references.html#ref-nohria_2003" role="doc-biblioref">Nohria et al. 2003</a>)</span>:</p>
 <ul>
 <li><strong>Congestion (“Wet”):</strong> Orthopnea/PND, elevated JVP (<span class="math inline">\(&gt;\)</span> 3 cm above sternal angle), positive AJR, <span class="math inline">\(S_3\)</span> gallop, hepatomegaly/ascites, peripheral edema, pulmonary crackles (note: crackles are often absent in chronic HF).</li>
 <li><strong>Hypoperfusion (“Cold”):</strong> Narrow proportional pulse pressure (<span class="math inline">\([\text{SBP}-\text{DBP}]/\text{SBP} &lt; 25\%\)</span>), cool/mottled extremities, delayed CRT (<span class="math inline">\(&gt;\)</span> 3 s), altered mentation, oliguria, <em>pulsus alternans</em>, or symptomatic hypotension.</li>
 </ul>
 </section>
-<section id="sec-thoracic-devices" class="level3" data-number="5.3.7">
-<h3 data-number="5.3.7" class="anchored" data-anchor-id="sec-thoracic-devices"><span class="header-section-number">5.3.7</span> Thoracic Medical Devices, Drains &amp; Indwelling Hardware</h3>
+<section id="sec-thoracic-devices" class="level3" data-number="5.3.8">
+<h3 data-number="5.3.8" class="anchored" data-anchor-id="sec-thoracic-devices"><span class="header-section-number">5.3.8</span> Thoracic Medical Devices, Drains &amp; Indwelling Hardware</h3>
 <p>Hospitalized internal medicine and ICU patients frequently carry indwelling thoracic devices that directly alter physical findings and represent high-stakes sources of infection, thrombosis, or mechanical failure. Always inspect and examine hardware systematically during chest inspection, palpation, and auscultation <span class="citation" data-cites="roberts_2023 blomstrom_2020">(<a href="references.html#ref-roberts_2023" role="doc-biblioref">Roberts et al. 2023</a>; <a href="references.html#ref-blomstrom_2020" role="doc-biblioref">Blomström-Lundqvist et al. 2020</a>)</span>.</p>
 <div id="fig-thoracic-devices-map" class="quarto-float quarto-figure quarto-figure-center anchored" alt="Anatomical map of the anterior and lateral thorax showing inspection zones for subclavian central lines, CIED pockets, sternotomy scars, implantable loop recorders, chest tubes, and pericardial drains or LVAD drivelines">
 <figure class="quarto-float quarto-float-fig figure">
@@ -1672,18 +2148,13 @@ Figure&nbsp;5.4: Anatomical surface map of common thoracic medical devices and p
 </figcaption>
 </figure>
 </div>
-<div id="tbl-thoracic-devices" class="striped hover quarto-float quarto-figure quarto-figure-center anchored" data-tbl-colwidths="[20,22,28,30]">
-<figure class="quarto-float quarto-float-tbl figure">
-<figcaption class="quarto-float-caption-top quarto-float-caption quarto-float-tbl" id="tbl-thoracic-devices-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
-Table&nbsp;5.1: Systematic bedside physical examination of thoracic medical devices, drains, and indwelling hardware <span class="citation" data-cites="roberts_2023 blomstrom_2020 mermel_2009 vahanian_2022">(<a href="references.html#ref-roberts_2023" role="doc-biblioref">Roberts et al. 2023</a>; <a href="references.html#ref-blomstrom_2020" role="doc-biblioref">Blomström-Lundqvist et al. 2020</a>; <a href="references.html#ref-mermel_2009" role="doc-biblioref">Mermel et al. 2009</a>; <a href="references.html#ref-vahanian_2022" role="doc-biblioref">Vahanian et al. 2022</a>)</span>.
-</figcaption>
-<div aria-describedby="tbl-thoracic-devices-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
-<table class="table-striped table-hover caption-top table">
+<table class="caption-top table">
+<caption>Systematic bedside physical examination of thoracic medical devices, drains, and indwelling hardware <span class="citation" data-cites="roberts_2023 blomstrom_2020 mermel_2009 vahanian_2022">(<a href="references.html#ref-roberts_2023" role="doc-biblioref">Roberts et al. 2023</a>; <a href="references.html#ref-blomstrom_2020" role="doc-biblioref">Blomström-Lundqvist et al. 2020</a>; <a href="references.html#ref-mermel_2009" role="doc-biblioref">Mermel et al. 2009</a>; <a href="references.html#ref-vahanian_2022" role="doc-biblioref">Vahanian et al. 2022</a>)</span>.</caption>
 <colgroup>
-<col style="width: 20%">
-<col style="width: 22%">
-<col style="width: 28%">
-<col style="width: 30%">
+<col style="width: 25%">
+<col style="width: 25%">
+<col style="width: 25%">
+<col style="width: 25%">
 </colgroup>
 <thead>
 <tr class="header">
@@ -1698,7 +2169,7 @@ Table&nbsp;5.1: Systematic bedside physical examination of thoracic medical devi
 <td><strong>Chest Tube / WSD &amp; Pleural Catheters</strong> <em>(4th–5th ICS, AAL–MAL — Triangle of Safety; or indwelling tunneled pleural catheter)</em></td>
 <td>Intact occlusive dressing; all side-holes (<strong>sentinel hole</strong>) inside chest; respiratory fluid fluctuation (<strong>tidaling</strong>) in water-seal chamber; canister kept below chest level</td>
 <td>Inspect dressing, suture security, and tubing for kinks/dependent loops; palpate surrounding skin for <strong>subcutaneous emphysema (crepitus)</strong>; observe water-seal tidaling, bubbling (air leak), and hourly fluid volume/color</td>
-<td><strong>Sentinel hole visible</strong> outside skin (tube migration); sudden loss of tidaling with worsening dyspnea (occlusion/kink); continuous brisk bubbling (bronchopleural fistula or circuit leak); frank blood <strong><span class="math inline">\(&gt;\)</span> 200 mL/h</strong> or <strong><span class="math inline">\(\ge\)</span> 1,000–1,500 mL</strong> initial output <span class="citation" data-cites="roberts_2023">(<a href="references.html#ref-roberts_2023" role="doc-biblioref">Roberts et al. 2023</a>)</span></td>
+<td><strong>Sentinel hole visible</strong> outside skin (tube migration); sudden loss of tidaling with worsening dyspnea (occlusion/kink); continuous brisk bubbling (bronchopleural fistula or circuit leak); frank blood <span class="math inline">\(&gt;\)</span> 200 mL/h or <span class="math inline">\(\ge\)</span> 1,000–1,500 mL initial output <span class="citation" data-cites="roberts_2023">(<a href="references.html#ref-roberts_2023" role="doc-biblioref">Roberts et al. 2023</a>)</span></td>
 </tr>
 <tr class="even">
 <td><strong>Pericardial Drain / Pigtail</strong> <em>(Subxiphoid or left apical exit)</em></td>
@@ -1708,7 +2179,7 @@ Table&nbsp;5.1: Systematic bedside physical examination of thoracic medical devi
 </tr>
 <tr class="odd">
 <td><strong>CIED: Pacemaker, ICD, CRT &amp; S-ICD</strong> <em>(Left/right infraclavicular pocket; S-ICD at left midaxillary line)</em></td>
-<td>Flat, non-tender, mobile healed scar over generator; RV pacing may cause <strong>paradoxical <span class="math inline">\(S_2\)</span> splitting</strong> (LBBB-like activation)</td>
+<td>Flat, non-tender, mobile healed scar over generator; RV pacing may cause <strong>paradoxical</strong> <span class="math inline">\(S_2\)</span> splitting (LBBB-like activation)</td>
 <td>Inspect and gently palpate pocket for erythema, warmth, fluctuance, hematoma, or <strong>skin thinning/tenting</strong>; check for pectoral or diaphragmatic twitching; inspect JVP for cannon <code>a</code> waves (pacemaker syndrome / AV dissociation)</td>
 <td><strong>Pocket erythema, fluctuance, sinus tract, or impending hardware erosion</strong> (CIED infection/IE — <strong>NEVER aspirate the pocket</strong>); new pericardial friction rub post-implant (lead perforation); twisted/coiled palpable leads (<em>Twiddler’s syndrome</em>) <span class="citation" data-cites="blomstrom_2020 delgado_2023">(<a href="references.html#ref-blomstrom_2020" role="doc-biblioref">Blomström-Lundqvist et al. 2020</a>; <a href="references.html#ref-delgado_2023" role="doc-biblioref">Delgado et al. 2023</a>)</span></td>
 </tr>
@@ -1744,9 +2215,6 @@ Table&nbsp;5.1: Systematic bedside physical examination of thoracic medical devi
 </tr>
 </tbody>
 </table>
-</div>
-</figure>
-</div>
 <div id="fig-thoracic-devices-wsd" class="quarto-float quarto-figure quarto-figure-center anchored" alt="Two-panel clinical guide showing three-chamber water-seal chest tube bedside checks on the left and CIED pocket infection, tunneled catheter migration, and central venous thrombosis red flags on the right">
 <figure class="quarto-float quarto-float-fig figure">
 <div aria-describedby="fig-thoracic-devices-wsd-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
@@ -2885,9 +3353,9 @@ Figure&nbsp;5.6: Visual mnemonic anchoring the five core causes of digital clubb
 <section id="focused-clinical-syndromic-profiles" class="level3" data-number="5.9.1">
 <h3 data-number="5.9.1" class="anchored" data-anchor-id="focused-clinical-syndromic-profiles"><span class="header-section-number">5.9.1</span> Focused Clinical Syndromic Profiles</h3>
 <div class="tabset-margin-container"></div><div class="panel-tabset">
-<ul class="nav nav-tabs" role="tablist"><li class="nav-item" role="presentation"><a class="nav-link active" id="tabset-4-1-tab" data-bs-toggle="tab" data-bs-target="#tabset-4-1" role="tab" aria-controls="tabset-4-1" aria-selected="true" href="">Pulmonary &amp; Pleural</a></li><li class="nav-item" role="presentation"><a class="nav-link" id="tabset-4-2-tab" data-bs-toggle="tab" data-bs-target="#tabset-4-2" role="tab" aria-controls="tabset-4-2" aria-selected="false" href="">Heart Failure (Nohria)</a></li><li class="nav-item" role="presentation"><a class="nav-link" id="tabset-4-3-tab" data-bs-toggle="tab" data-bs-target="#tabset-4-3" role="tab" aria-controls="tabset-4-3" aria-selected="false" href="">Valvular Lesions</a></li><li class="nav-item" role="presentation"><a class="nav-link" id="tabset-4-4-tab" data-bs-toggle="tab" data-bs-target="#tabset-4-4" role="tab" aria-controls="tabset-4-4" aria-selected="false" href="">Pericardial Syndromes</a></li><li class="nav-item" role="presentation"><a class="nav-link" id="tabset-4-5-tab" data-bs-toggle="tab" data-bs-target="#tabset-4-5" role="tab" aria-controls="tabset-4-5" aria-selected="false" href="">Acute Chest Pain</a></li></ul>
+<ul class="nav nav-tabs" role="tablist"><li class="nav-item" role="presentation"><a class="nav-link active" id="tabset-5-1-tab" data-bs-toggle="tab" data-bs-target="#tabset-5-1" role="tab" aria-controls="tabset-5-1" aria-selected="true" href="">Pulmonary &amp; Pleural</a></li><li class="nav-item" role="presentation"><a class="nav-link" id="tabset-5-2-tab" data-bs-toggle="tab" data-bs-target="#tabset-5-2" role="tab" aria-controls="tabset-5-2" aria-selected="false" href="">Heart Failure (Nohria)</a></li><li class="nav-item" role="presentation"><a class="nav-link" id="tabset-5-3-tab" data-bs-toggle="tab" data-bs-target="#tabset-5-3" role="tab" aria-controls="tabset-5-3" aria-selected="false" href="">Valvular Lesions</a></li><li class="nav-item" role="presentation"><a class="nav-link" id="tabset-5-4-tab" data-bs-toggle="tab" data-bs-target="#tabset-5-4" role="tab" aria-controls="tabset-5-4" aria-selected="false" href="">Pericardial Syndromes</a></li><li class="nav-item" role="presentation"><a class="nav-link" id="tabset-5-5-tab" data-bs-toggle="tab" data-bs-target="#tabset-5-5" role="tab" aria-controls="tabset-5-5" aria-selected="false" href="">Acute Chest Pain</a></li></ul>
 <div class="tab-content">
-<div id="tabset-4-1" class="tab-pane active" role="tabpanel" aria-labelledby="tabset-4-1-tab">
+<div id="tabset-5-1" class="tab-pane active" role="tabpanel" aria-labelledby="tabset-5-1-tab">
 <table class="caption-top table">
 <caption>Classic bedside differentiation of pulmonary and pleural syndromes <span class="citation" data-cites="bickley_2021 degowin_2015">(<a href="references.html#ref-bickley_2021" role="doc-biblioref">Bickley et al. 2021</a>; <a href="references.html#ref-degowin_2015" role="doc-biblioref">LeBlond et al. 2015</a>)</span>.</caption>
 <colgroup>
@@ -2967,8 +3435,25 @@ Figure&nbsp;5.6: Visual mnemonic anchoring the five core causes of digital clubb
 </tr>
 </tbody>
 </table>
+<div class="audio-inline">
+  <strong>Syndromic Audio Contrast — Consolidation vs. Interstitial Fibrosis vs. Obstructive Airway:</strong>
+  <div style="display:grid; grid-template-columns:repeat(auto-fit, minmax(220px, 1fr)); gap:0.6rem; margin-top:0.4rem;">
+    <div><small><strong>Pneumonia Crackles</strong> (Consolidation)</small>
+      <audio controls="" loop="" preload="none"><source src="sound/Wikimedia/Crackles_pneumoniaO.ogg" type="audio/ogg"></audio>
+    </div>
+    <div><small><strong>Fine "Velcro" Crackles</strong> (IPF / Fibrosis)</small>
+      <audio controls="" loop="" preload="none"><source src="sound/Wikimedia/IPF_Lung_Sound.ogg" type="audio/ogg"></audio>
+    </div>
+    <div><small><strong>Polyphonic Wheeze</strong> (COPD / Asthma)</small>
+      <audio controls="" loop="" preload="none"><source src="sound/Wikimedia/Wheeze2O_noise_reduced.ogg" type="audio/ogg"></audio>
+    </div>
+    <div><small><strong>Low-Pitched Rhonchi</strong> (Secretions)</small>
+      <audio controls="" loop="" preload="none"><source src="sound/HF_LungV1/Rhonchi/steth_20181113_12_47_56.wav" type="audio/wav"></audio>
+    </div>
+  </div>
 </div>
-<div id="tabset-4-2" class="tab-pane" role="tabpanel" aria-labelledby="tabset-4-2-tab">
+</div>
+<div id="tabset-5-2" class="tab-pane" role="tabpanel" aria-labelledby="tabset-5-2-tab">
 <table class="caption-top table">
 <caption>Nohria–Stevenson bedside hemodynamic profiles in acute heart failure <span class="citation" data-cites="nohria_2003">(<a href="references.html#ref-nohria_2003" role="doc-biblioref">Nohria et al. 2003</a>)</span>.</caption>
 <colgroup>
@@ -3019,7 +3504,7 @@ Figure&nbsp;5.6: Visual mnemonic anchoring the five core causes of digital clubb
 </tbody>
 </table>
 </div>
-<div id="tabset-4-3" class="tab-pane" role="tabpanel" aria-labelledby="tabset-4-3-tab">
+<div id="tabset-5-3" class="tab-pane" role="tabpanel" aria-labelledby="tabset-5-3-tab">
 <table class="caption-top table">
 <caption>Summary of major valvular murmurs and dynamic bedside responses <span class="citation" data-cites="mcgee_2018 vahanian_2022">(<a href="references.html#ref-mcgee_2018" role="doc-biblioref">McGee 2018</a>; <a href="references.html#ref-vahanian_2022" role="doc-biblioref">Vahanian et al. 2022</a>)</span>.</caption>
 <colgroup>
@@ -3083,8 +3568,22 @@ Figure&nbsp;5.6: Visual mnemonic anchoring the five core causes of digital clubb
 </tr>
 </tbody>
 </table>
+<div class="audio-inline">
+  <strong>Bedside Severity Contrast — Aortic Stenosis Early vs. Late Peak:</strong>
+  <div style="display:grid; grid-template-columns:repeat(auto-fit, minmax(220px, 1fr)); gap:0.6rem; margin-top:0.4rem;">
+    <div><small><strong>Early-Peaking AS</strong> (Milder)</small>
+      <audio controls="" loop="" preload="none"><source src="sound/Washington/as-early.mp3" type="audio/mpeg"></audio>
+    </div>
+    <div><small><strong>Late-Peaking AS</strong> (Severe)</small>
+      <audio controls="" loop="" preload="none"><source src="sound/Washington/lateas.mp3" type="audio/mpeg"></audio>
+    </div>
+    <div><small><strong>Mitral Stenosis</strong> (RHD Rumble)</small>
+      <audio controls="" loop="" preload="none"><source src="sound/Washington/ms.mp3" type="audio/mpeg"></audio>
+    </div>
+  </div>
 </div>
-<div id="tabset-4-4" class="tab-pane" role="tabpanel" aria-labelledby="tabset-4-4-tab">
+</div>
+<div id="tabset-5-4" class="tab-pane" role="tabpanel" aria-labelledby="tabset-5-4-tab">
 <table class="caption-top table">
 <caption>Bedside differentiation of pericardial syndromes <span class="citation" data-cites="roy_2007 mcgee_2018">(<a href="references.html#ref-roy_2007" role="doc-biblioref">Roy et al. 2007</a>; <a href="references.html#ref-mcgee_2018" role="doc-biblioref">McGee 2018</a>)</span>.</caption>
 <colgroup>
@@ -3140,8 +3639,12 @@ Figure&nbsp;5.6: Visual mnemonic anchoring the five core causes of digital clubb
 </tr>
 </tbody>
 </table>
+<div class="audio-inline">
+  <strong>Reference Audio — Pericardial Friction Rub:</strong>
+  <audio controls="" loop="" preload="none"><source src="sound/Washington/rub.mp3" type="audio/mpeg"></audio>
 </div>
-<div id="tabset-4-5" class="tab-pane" role="tabpanel" aria-labelledby="tabset-4-5-tab">
+</div>
+<div id="tabset-5-5" class="tab-pane" role="tabpanel" aria-labelledby="tabset-5-5-tab">
 <table class="caption-top table">
 <caption>Rapid bedside triage profiles for acute chest pain <span class="citation" data-cites="fanaroff_2015 gulati_2021">(<a href="references.html#ref-fanaroff_2015" role="doc-biblioref">Fanaroff et al. 2015</a>; <a href="references.html#ref-gulati_2021" role="doc-biblioref">Gulati et al. 2021</a>)</span>.</caption>
 <colgroup>
@@ -3378,6 +3881,10 @@ Figure&nbsp;5.6: Visual mnemonic anchoring the five core causes of digital clubb
 <section id="case-2-progressive-orthopnea-with-clear-lungs" class="level3" data-number="5.10.2">
 <h3 data-number="5.10.2" class="anchored" data-anchor-id="case-2-progressive-orthopnea-with-clear-lungs"><span class="header-section-number">5.10.2</span> Case 2: Progressive Orthopnea with “Clear Lungs”</h3>
 <p>A 64-year-old man with ischemic cardiomyopathy (LVEF 28%) presents to the ED with 1 week of worsening orthopnea, abdominal fullness, and bilateral ankle swelling. Vital signs: BP 108/72 mmHg, HR 96 bpm, RR 22/min, <span class="math inline">\(\text{SpO}_2\)</span> 94% on room air. Chest auscultation reveals <strong>vesicular breath sounds bilaterally without crackles or wheezes</strong>. However, JVP is 9 cm above the sternal angle at <span class="math inline">\(45^\circ\)</span> with a positive abdominojugular reflux, the PMI is displaced to the left 6th ICS anterior axillary line, and a soft low-pitched <span class="math inline">\(S_3\)</span> gallop is audible at the apex in LLD. His hands and feet are warm with CRT <span class="math inline">\(&lt;\)</span> 2 s and <span class="math inline">\(3+\)</span> bilateral pitting edema to the knees.</p>
+<div class="audio-inline">
+  <strong>Case 2 Bedside Audio Clue — Apical S3 Gallop (LLD, Bell):</strong>
+  <audio controls="" loop="" preload="none"><source src="sound/Michigan/05_apex_s3_lld_bell.mp3" type="audio/mpeg"></audio>
+</div>
 <p><strong>Questions:</strong> (1) Does the absence of pulmonary crackles rule out acute decompensated heart failure? Explain physiologically. (2) What is his Nohria–Stevenson hemodynamic profile? (3) Which physical findings carry the highest positive likelihood ratios here?</p>
 <div class="callout callout-style-default callout-tip callout-titled">
 <div class="callout-header d-flex align-content-center collapsed" data-bs-toggle="collapse" data-bs-target=".callout-13-contents" aria-controls="callout-13" aria-expanded="false" aria-label="Toggle callout">

@@ -78,3 +78,33 @@ main.content table mjx-container {
   word-break: break-word;
   white-space: normal;
 }
+
+/* Compact responsive audio players & phonocardiograms */
+.audio-inline {
+  margin: 0.4rem 0 0.9rem 0;
+  padding: 0.55rem 0.75rem;
+  border-radius: 6px;
+  border-left: 3px solid var(--bs-primary, #3459e6);
+  background: rgba(128, 128, 128, 0.08);
+}
+
+.audio-inline audio,
+table audio {
+  width: 100%;
+  min-width: 180px;
+  max-width: 320px;
+  height: 34px;
+  display: block;
+  margin-top: 0.35rem;
+}
+
+.pcg-img {
+  width: 100%;
+  max-width: 340px;
+  height: auto;
+  background: #ffffff;
+  padding: 4px;
+  border-radius: 6px;
+  border: 1px solid rgba(0, 0, 0, 0.12);
+  display: block;
+}
