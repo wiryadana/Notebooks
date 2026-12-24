@@ -1,5 +1,779 @@
-# Movement Examination
+# Gait, Posture, Motor System & Movement Disorders Physical Examination {#sec-movement-exam}
 
-This is a book created from markdown and executable code.
+::: {.callout-note}
+## Core Bedside Questions in Internal Medicine & Emergency Practice
+Every motor, gait, and movement disorders examination at the ward, clinic, or emergency department bedside should answer four prioritized questions:
 
-See @knuth84 for additional discussion of literate programming.
+1. **Neuroanatomic Localization:** Where along the motor neuraxis does weakness or incoordination localize—upper motor neuron (UMN), lower motor neuron (LMN), neuromuscular junction (NMJ), skeletal muscle, basal ganglia, cerebellar vermis/hemisphere, or dorsal columns?
+2. **Phenomenologic Classification:** Is the dominant movement syndrome *hypokinetic* (parkinsonism, freezing, magnetic gait) or *hyperkinetic* (tremor, chorea/ballism, dystonia, myoclonus/asterixis, akathisia, tics), and which of the eight classic gait patterns is present?
+3. **Time-Critical, Toxic-Metabolic & Tropical Emergencies:** Are there life-threatening or immediately reversible internal medicine conditions—Neuroleptic Malignant Syndrome (NMS), Serotonin Syndrome, generalized tetanus, acute ventilatory weakness (Guillain–Barré syndrome [GBS], myasthenic crisis, thyrotoxic periodic paralysis [TPP]), diabetic striatopathy, Wilson disease, or iatrogenic parkinsonism (flunarizine/metoclopramide)?
+4. **Functional Mobility, Fall Risk & Device Integrity:** What is the patient's objective geriatric fall risk (Timed Up and Go [TUG], $4\text{-m}$ gait speed, Pull test), and are implanted neuromodulation systems (DBS, intrathecal baclofen pump) or assistive mobility devices functioning safely?
+:::
+
+*Chapter Scope & Cross-References:* Cranial nerve assessment, coma/delirium scales (GCS, FOUR, CAM), acute vestibular HINTS testing, acute stroke NIHSS workflows, and meningeal signs are detailed in `head_ENT_neurology_exam.qmd`. Focal upper/lower limb entrapment neuropathies and peripheral joint maneuvers are covered in `upper_extremity_exam.qmd` and `lower_extremity_exam.qmd`, while spinal radiculopathy, cauda equina syndrome, and myelopathic sensory levels are detailed in `back_exam.qmd`. This chapter synthesizes the integrated bedside motor, tone, reflex, cerebellar, gait, movement disorder, and geriatric mobility examination.
+
+---
+
+## Essential Clinical Anatomy & Functional Landmarks (Internal Medicine Focus)
+
+Normal posture, locomotion, and skilled movement require synchronized output across six functional neural networks converging on the anterior horn cell—the **final common pathway** [@bickley_2021; @blumenfeld_2022; @campbell_2019]:
+
+* **Corticospinal (Pyramidal / UMN) System:** Originates in the primary motor cortex (Betz cells), descends through the posterior limb of the internal capsule and cerebral peduncles, and decussates ($85$–$90\%$) at the medullary pyramids before synapsing on spinal anterior horn cells. Lesions above the medullary decussation cause **contralateral** spastic paresis; lesions below cause **ipsilateral** spastic paresis [@bickley_2021; @leblond_2020].
+* **Lower Motor Unit (LMN $\rightarrow$ NMJ $\rightarrow$ Muscle):** Comprises the anterior horn cell, ventral spinal root, plexus, peripheral nerve, presynaptic/postsynaptic neuromuscular junction (acetylcholine release and nicotinic receptors), and skeletal muscle fibers. Disruption yields flaccid, fatigable, or proximal myopathic phenotypes without pyramidal signs [@blumenfeld_2022; @harrison_2022].
+* **Basal Ganglia–Thalamocortical Circuitry:** Integrates striatum (caudate and putamen), globus pallidus internus/externus (GPi/GPe), subthalamic nucleus (STN), and substantia nigra pars compacta (SNc). Nigrostriatal dopamine stimulates the **direct pathway** ($\text{D}_1$ receptors $\rightarrow$ inhibits GPi $\rightarrow$ disinhibits thalamus $\rightarrow$ facilitates movement) and inhibits the **indirect pathway** ($\text{D}_2$ receptors $\rightarrow$ modulates GPe–STN–GPi $\rightarrow$ suppresses unwanted movement). Dopamine depletion or GPi overactivity produces **hypokinesia/parkinsonism**, whereas loss of indirect-pathway/STN braking produces **hyperkinesia** (chorea, hemiballismus, dystonia) [@blumenfeld_2022; @kalia_2015].
+* **Cerebellum (Midline Vermis vs. Lateral Hemispheres):** The **vermis** stabilizes axial posture and gait (damage produces wide-based truncal/gait ataxia, often sparing supine limb tests, as in alcoholic rostral vermis degeneration). Each **lateral hemisphere** coordinates **ipsilateral** limb trajectory and timing via double-crossed cerebello-thalamo-cortical loops (damage produces ipsilateral dysmetria, intention tremor, dysdiadochokinesia, and hypotonia) [@mcgee_2018; @blumenfeld_2022].
+* **Dorsal Columns–Medial Lemniscus:** Transmits joint proprioception and vibration from large myelinated fibers up the ipsilateral dorsal columns before decussating in the lower medulla. Dysfunction (e.g., vitamin $\text{B}_{12}$ deficiency, diabetic polyneuropathy, neurosyphilis) produces **sensory ataxia** compensated by vision (**positive Romberg sign**) [@mcgee_2018; @campbell_2019].
+* **Frontal–Subcortical Gait Networks:** Periventricular white-matter loops linking supplementary motor cortex, basal ganglia, and brainstem locomotor centers govern gait initiation and turning. Ventriculomegaly (Normal Pressure Hydrocephalus [NPH]) or small-vessel leukoaraiosis produces **frontal gait apraxia ("magnetic gait")** with preserved supine leg cycling [@relkin_2005; @mcgee_2018].
+
+| Functional System / Level | Dominant Motor Deficit | Muscle Tone | Deep Tendon Reflexes (DTR) | Muscle Bulk & Fasciculations | Signature Bedside Localizing Clues |
+|---|---|---|---|---|---|
+| **Upper Motor Neuron (UMN)** | Pyramidal weakness (arm extensors $>$ flexors; leg flexors $>$ extensors); fine dexterity loss | Velocity-dependent **spasticity** (clasp-knife) | Hyperreflexia ($3+$–$4+$), sustained clonus, **Babinski+** | Minimal late disuse atrophy; no fasciculations | Pronator drift, hemiplegic/scissoring gait, Hoffman+, contralateral cortical or ipsilateral cord signs |
+| **Lower Motor Neuron (LMN)** | Segmental, root, nerve, or length-dependent distal weakness | **Flaccid** (hypotonia) | Hyporeflexia or areflexia ($0$–$1+$), plantar flexor/absent | Marked early **atrophy** and **fasciculations** | Steppage gait, stocking-glove sensory loss (neuropathy), or pure motor wasting (ALS/anterior horn) |
+| **Neuromuscular Junction (NMJ)** | **Fatigable** ocular, bulbar, neck flexor, and proximal limb weakness | Normal or mildly reduced | Normal (MG) or reduced with post-exercise facilitation (LEMS) | Preserved bulk; no fasciculations | Ptosis/diplopia worsening on $60\text{ s}$ upgaze, low Single-Breath Count, normal sensation |
+| **Skeletal Muscle (Myopathy)** | **Symmetric proximal** limb-girdle weakness (rising from chair, combing hair) | Normal or mildly reduced | Preserved until severe end-stage wasting | Proximal wasting late (or calf pseudohypertrophy); no fasciculations | **Gowers' sign**, Trendelenburg/waddling gait, intact sensation; myalgia/high CK in myositis |
+| **Basal Ganglia (Extrapyramidal)** | No true pyramidal paralysis; **bradykinesia** (hypokinetic) or involuntary movements (hyperkinetic) | **Rigidity** (velocity-independent lead-pipe / cogwheel) or dystonia | Normal (or hyporeflexic in NMS) | Normal bulk; no fasciculations | Pill-rolling rest tremor ($4$–$6\text{ Hz}$), shuffling/festinating gait, postural instability, chorea/dystonia |
+| **Cerebellum vs. Dorsal Columns** | No primary weakness (strength $\ge 4/5$ needed to test coordination) | Mild **hypotonia** (cerebellar) or normal (dorsal column) | Pendular DTR (cerebellar) or diminished ankle jerks (neuropathy) | Normal bulk; no fasciculations | **Cerebellar:** wide-based gait, ipsilateral dysmetria, Romberg negative; **Dorsal column:** stomping gait, Romberg positive |
+
+: Neuroanatomic localization matrix for bedside motor, tone, reflex, and coordination findings. {#tbl-movement-localization .striped .hover tbl-colwidths="[16,18,14,16,14,22]"}
+
+![Functional neuroanatomy and motor localization: corticospinal/motor unit matrix (UMN vs. LMN vs. NMJ vs. muscle), basal ganglia direct versus indirect pathways, and cerebellar vermis/hemisphere versus dorsal column ataxia.](images/movement_motor_pathways_localization.png){#fig-movement-motor-pathways width="98%" fig-alt="Three-panel medical textbook schematic illustrating upper and lower motor unit pathways with clinical comparison table, basal ganglia direct and indirect loops, and cerebellar vermis/hemisphere versus spinal dorsal column ataxia."}
+
+---
+
+## Standard Physical Examination Protocol (Safe, Systematic & Fall-Protected)
+
+The motor and movement examination **begins the instant the patient enters the consultation room or sits at the bedside**: observe spontaneous posture, blink rate (hypomimia), resting involuntary movements, voice volume, and whether the patient uses armrests to stand [@bickley_2021; @campbell_2019].
+
+* **Essential Bedside Equipment:** Reflex hammer (Queen Square, Babinski, or Taylor), $128\text{ Hz}$ tuning fork, penlight, blank paper and pen (micrographia and **Archimedes spiral** testing), stopwatch (TUG and $4\text{-m}$ gait speed), standard armchair ($46\text{ cm}$ seat height), and a clear, well-lit $3$–$6\text{ m}$ walking corridor.
+* **Mandatory Safety Prerequisite:** Always screen for orthostatic dizziness, acute spinal instability, and severe lower-limb weakness before standing the patient. Maintain close **fall-spotting stance** (standing slightly behind and lateral to the patient with arms ready) during stance, tandem gait, Romberg, Pull test, and TUG.
+
+### Standardized Bedside Examination Workflow
+
+```{mermaid}
+flowchart LR
+    A["1. Observation at Rest<br/>Posture, hypomimia, voice,<br/>spontaneous tremor/chorea,<br/>chair-rise without arms"] --> B["2. Gait, Stance & Balance<br/>Free walk, turns, heel/toe,<br/>tandem, Romberg, Pull test,<br/>TUG & 4-m speed (Fall-Spot!)"]
+    B --> C["3. Tone & Bradykinesia<br/>Slow vs fast passive stretch,<br/>Froment activation, paratonia,<br/>finger/foot tapping decrement"]
+    C --> D["4. Strength (MRC) & Reflexes<br/>Proximal vs distal power,<br/>pronator drift, NMJ fatigue & SBC,<br/>DTR 0-4+, clonus, Babinski"]
+    D --> E["5. Coordination & Provocation<br/>F-N-F, H-K-S, RAM, rebound,<br/>tremor states & spiral,<br/>asterixis, Hoover & entrainment"]
+```
+
+::: {.callout-tip}
+## High-Yield Bedside Mnemonic: 5-Step Motor & Movement Exam (`P-G-T-M-C`)
+* **P** — **Posture & spontaneous movements** (rest tremor, hypomimia, chorea, dystonia, voice)
+* **G** — **Gait, stance, Romberg & Pull test** (with active fall spotting and TUG/speed timing)
+* **T** — **Tone & bradykinesia** (velocity-dependent spasticity vs. lead-pipe/cogwheel rigidity + Froment vs. paratonia)
+* **M** — **Motor power (MRC $0$–$5$), drift & reflexes** (proximal vs. distal, NMJ fatigability/SBC, DTR, clonus, Babinski)
+* **C** — **Coordination, tremor taxonomy & provocative tests** (cerebellar tests, spiral, asterixis, Hoover/entrainment)
+:::
+
+### Step-by-Step Examination Technique by Modality
+
+::: {.panel-tabset}
+
+#### 1. Posture & Face/Voice
+* **General Posture & Spontaneous Activity:** Inspect sitting and standing alignment for stooped camptocormia or Pisa syndrome (lateral trunk flexion in PD/MSA), cervical dystonia (torticollis/anterocollis), trismus/opisthotonus (tetanus), or generalized restlessness (akathisia).
+* **Face, Blinking & Speech:** Note reduced spontaneous blinking ($< 10\text{/min}$), masked facies (*hypomimia*), orofacial tardive dyskinesia (lip smacking, tongue thrusting), and voice cadence—hypophonic monotone (PD), scanning explosive speech (cerebellar), strained spastic dysarthria (UMN/pseudobulbar), or nasal fatigable speech (MG) [@campbell_2019].
+* **Inspection of Muscle Bulk & Fasciculations:** Expose shoulders, hands (first dorsal interosseous, thenar/hypothenar eminences), thighs, calves, and tongue at rest for asymmetric wasting or fine irregular fasciculations (tap muscle lightly to elicit if suspected) [@bickley_2021].
+
+#### 2. Gait, Balance & Pull Test
+* **Free Walk & Turning ($3$–$6\text{ m}$):** Observe initiation (hesitation/freezing), base width, stride length, foot clearance, heel strike, symmetric arm swing, and $180^\circ$ turn (**en-bloc turning requiring $> 2$–$3$ steps** suggests parkinsonism or frontal gait disorder) [@mcgee_2018; @bickley_2021].
+* **Provocative Gait:** Test **toe walking** ($\text{S}_1$/gastrocnemius), **heel walking** ($\text{L}_4$–$\text{L}_5$/tibialis anterior; unmasks subtle foot drop), and **tandem (heel-to-toe) walking** (sensitive for mild midline cerebellar or sensory ataxia) [@bickley_2021].
+* **Romberg Test:** Feet together, arms across chest, eyes open $10\text{ s}$ (if unstable with eyes open, suggests cerebellar/vestibular/severe weakness; do not close eyes safely without support), then close eyes $20$–$30\text{ s}$ while actively spotting. Loss of balance only with eyes closed is a **positive Romberg sign** (proprioceptive/dorsal column loss) [@mcgee_2018].
+* **Retropulsion Pull Test:** Stand directly behind the patient, explain clearly (*"I will pull your shoulders backward; take a step back if needed—I will catch you"*), and deliver one brisk firm tug backward on both shoulders. Normal: recovers in $1$–$2$ steps. Abnormal: $\ge 3$ steps backward (*retropulsion*) or falls into examiner's arms without stepping [@postuma_2015].
+* **Geriatric Mobility Metrics:** Measure **Timed Up and Go (TUG)** (stand from standard armchair, walk $3\text{ m}$, turn, return, sit), **usual $4\text{-m}$ gait speed**, and **5-Times Sit-to-Stand** without using arms [@barry_2014; @cruz_jentoft_2019].
+
+#### 3. Tone & Bradykinesia
+* **Passive Tone Differentiation:** Support forearm/hand or thigh/ankle; ask patient to stay completely relaxed ("let your arm go heavy"). Move joint **slowly** and then **briskly** through flexion, extension, and wrist pronation-supination [@bickley_2021; @campbell_2019]:
+  * **Spasticity (UMN):** Velocity-dependent catch during fast stretch, often with sudden release (*clasp-knife*), predominant in arm flexors and leg extensors (grade via Modified Ashworth Scale $0$–$4$).
+  * **Rigidity (Extrapyramidal):** Uniform resistance throughout range in both flexion and extension regardless of speed (*lead-pipe*) or ratchet-like rhythmic interruption (*cogwheel*). If subtle, apply **Froment's activation maneuver** (patient opens/closes or taps the contralateral hand on thigh while you passively flex/extend the tested wrist).
+  * **Paratonia (*Gegenhalten*):** Variable, involuntary resistance proportional to examiner force that increases with faster handling (diffuse frontal/dementia dysfunction).
+* **Bradykinesia (MDS Essential Criterion):** Test **finger tapping** (thumb-index taps as big and fast as possible, $10$–$15$ repetitions), **hand opening-closing**, **pronation-supination**, and **heel stomping/toe tapping**. True parkinsonian bradykinesia requires **slowness PLUS progressive decrement in amplitude or speed (*sequence effect*)** or hesitations/arrests—not merely slow stiff movement from arthritis or spasticity [@postuma_2015].
+
+#### 4. Strength, Drift & Reflexes
+* **MRC Muscle Strength Grading ($0$–$5$):** $0$ = no contraction; $1$ = flicker/trace; $2$ = full movement with gravity eliminated; $3$ = moves against gravity only; $4$ = moves against moderate resistance ($4-$, $4$, $4+$); $5$ = normal full power. Always compare **proximal** (deltoid, iliopsoas, quadriceps) vs. **distal** (wrist/finger extensors, interossei, tibialis anterior, EHL) and **left vs. right** [@leblond_2020].
+* **Subtle Pyramidal & Functional Screening:** Perform **pronator drift** (arms extended forward, palms up, eyes closed for $30$–$45\text{ s}$; downward drift + forearm pronation signals contralateral UMN lesion) and **forearm rolling test** [@mcgee_2018].
+* **NMJ Fatigability & Ventilatory Screening:** Sustained upgaze $60\text{ s}$ (worsening ptosis/diplopia), repeated shoulder abduction, neck flexor strength, and **Single-Breath Count (SBC)** (deep breath, count aloud smoothly at $\sim 2\text{ numbers/s}$ in one exhalation; $< 20$ warns of ventilatory weakness, $< 10$–$15$ signals impending respiratory failure) [@gilhus_2016; @leonhard_2019].
+* **Deep Tendon Reflexes ($0$–$4+$) & Pathologic Reflexes:** Test biceps ($\text{C}_5$–$\text{C}_6$), brachioradialis ($\text{C}_5$–$\text{C}_6$), triceps ($\text{C}_7$), patellar ($\text{L}_3$–$\text{L}_4$), and Achilles ($\text{S}_1$, observing relaxation phase for Woltman's sign). Grade $0$ = absent, $1+$ = diminished (use **Jendrassik maneuver**—clenching teeth or pulling interlocked fingers—before calling absent), $2+$ = normal, $3+$ = brisk, $4+$ = hyperactive with **clonus** (test ankle clonus via brisk sustained dorsiflexion; $\ge 5$ sustained beats or spontaneous clonus is pathologic). Test **Babinski** (lateral sole to medial forefoot) and **Hoffmann** signs [@bickley_2021; @mcgee_2018].
+
+#### 5. Coordination & Provocation
+* **Cerebellar Tests (Valid Only if Strength $\ge 4/5$):** **Finger-to-nose-to-finger** (full arm extension to unmask terminal intention tremor and dysmetria), **heel-to-shin** (eyes open, then eyes closed to separate cerebellar overshoot from dorsal column wandering), **rapid alternating movements** (thigh patting or hand flipping for dysdiadochokinesia), and guarded **Stewart–Holmes rebound test** [@mcgee_2018; @leblond_2020].
+* **Systematic Tremor Activation:** Inspect hands in five states: (1) **complete rest** (forearms fully supported on thighs while counting backward mentally to uncover latent PD tremor), (2) **outstretched posture** ($90^\circ$ forward arms, fingers spread; hold $20$–$30\text{ s}$ to catch **re-emergent PD tremor**), (3) **wing-beating posture** (shoulders abducted, elbows flexed, fingertips near nose without touching—amplifies proximal **Wilson** or midbrain Holmes tremor), (4) **kinetic/intention** (finger-to-nose), and (5) **Archimedes spiral & handwriting** (micrographia in PD vs. consistent directional oscillation axis in essential tremor) [@bhatia_2018].
+* **Asterixis (*Negative Myoclonus*):** Outstretched arms, wrists fully dorsiflexed, fingers spread for $30\text{ s}$; observe for brief, arrhythmic, sudden downward flapping lapses of posture followed by active recovery [@campbell_2019].
+* **Positive Functional Signs:** Perform **Hoover's sign** (palpate downward pressure of the "weak" supine heel while patient flexes the contralateral hip against resistance) and **tremor entrainment** (ask patient to tap a paced $1$–$3\text{ Hz}$ rhythm with the unaffected hand/foot and observe whether the tremulous limb shifts frequency to match or pauses) [@espay_2018; @daum_2014].
+
+:::
+
+### Standardized Bedside Documentation Templates
+
+::: {.panel-tabset}
+
+#### Normal Exam
+> **General & Posture:** Upright posture, normal blink rate, fluent non-dysarthric speech; no spontaneous tremor, chorea, dystonia, or fasciculations.
+> **Gait & Balance:** Normal narrow-based gait with symmetric arm swing and smooth $1$-step turns; heel, toe, and tandem walks intact; Romberg negative; Pull test negative (recovers in $1$ step); TUG $8.2\text{ s}$, $4\text{-m}$ gait speed $1.25\text{ m/s}$.
+> **Tone & Bradykinesia:** Normal passive tone bilaterally without spasticity, rigidity, or paratonia; rapid finger tapping and heel stomping full amplitude without sequence decrement.
+> **Motor & Reflexes:** Muscle bulk symmetric; MRC $5/5$ across all proximal and distal upper/lower extremity myotomes; no pronator drift; DTR $2+$ symmetric throughout; no ankle clonus; plantar responses flexor bilaterally.
+> **Coordination:** Finger-to-nose, heel-to-shin, and rapid alternating movements smooth bilaterally; no rest, postural, or kinetic tremor; no asterixis.
+
+#### Idiopathic PD
+> **General & Posture:** Mildly stooped posture, hypomimia with decreased blink rate, soft hypophonic voice; asymmetric $5\text{ Hz}$ right-hand pill-rolling rest tremor diminishing on reach, re-emerging $6\text{ s}$ after outstretched posture.
+> **Gait & Balance:** Short-stepped shuffling gait with absent right arm swing and en-bloc $4$-step turn; Romberg negative; Pull test shows $2$-step recovery without fall; TUG $13.8\text{ s}$.
+> **Tone & Bradykinesia:** Right wrist cogwheel rigidity accentuated by contralateral Froment activation; right finger tapping and foot stomping show marked amplitude and speed decrement (sequence effect); left side minimally affected.
+> **Motor & Reflexes:** MRC $5/5$ throughout; DTR $2+$ symmetric; plantars flexor; vertical gaze intact; orthostatic BP drop $6/4\text{ mmHg}$ (negative). Medication review confirms no dopamine-receptor blockers (flunarizine/metoclopramide/antipsychotics).
+
+#### Serotonin vs. NMS Alert
+> **Ward Emergency Assessment (Serotonin Syndrome Pattern):** Temp $39.2^\circ\text{C}$, HR $128\text{ bpm}$, BP $158/94\text{ mmHg}$, diaphoretic, agitated/confused after linezolid + tramadol added to chronic sertraline.
+> **Motor & Reflexes:** Lower-extremity predominant rigidity ($>$ upper limbs), hyperreflexia $4+$ at knees/ankles, **spontaneous bilateral ankle clonus** ($> 10$ beats) and horizontal **ocular clonus**, mydriasis, hyperactive bowel sounds. Meets **Hunter Serotonin Toxicity Criteria** (contrasts with NMS lead-pipe rigidity + hyporeflexia + absent clonus). Offending serotonergic agents stopped immediately; IV fluids, active cooling, lorazepam, and cyproheptadine initiated.
+
+#### Acute Flaccid Weakness (GBS/TPP)
+> **Acute Ward/ED Assessment:** Afebrile, HR $114\text{ bpm}$, RR $22\text{ /min}$, $\text{SpO}_2$ $98\%$ RA, **Single-Breath Count (SBC) $16$** (serial monitoring q2h).
+> **Motor & Reflexes:** Symmetric flaccid quadriparesis, proximal legs $2/5$, distal legs $3/5$, proximal arms $3/5$, neck flexors $3/5$; muscle bulk intact without fasciculations; DTR $0$–$1+$ globally; plantars absent/flexor; sensation intact without spinal sensory level; cranial nerves intact without ptosis/ophthalmoplegia. Urgent serum $\text{K}^+$, ECG, TSH/FT4 (rule out TPP), and FVC/NIF ordered; ICU/neurology notified for ventilatory trajectory.
+
+#### NPH / Geriatric Fall Risk
+> **General & Gait:** Alert with mild executive slowing and urinary urgency history. Stands from armchair only with both armrests; upright trunk with **wide-based, short-stepped "magnetic" gait** (feet appear glued to floor on start hesitation and turns, yet arm swing is preserved and supine bicycling is fluid).
+> **Mobility & Tone:** TUG $21.5\text{ s}$ (high fall risk), $4\text{-m}$ gait speed $0.58\text{ m/s}$, 5x Sit-to-Stand $19\text{ s}$; Pull test positive (retropulsion $> 4$ steps, caught by examiner). Mild limb paratonia (*gegenhalten*) without true asymmetric cogwheel rigidity or rest tremor; DTR $2+$; plantars flexor. Non-contrast brain MRI/CT ordered to evaluate ventriculomegaly and Evans index.
+
+:::
+
+### Bedside Video Demonstrations
+
+::: {.panel-tabset}
+
+#### Gait & Cerebellar OSCE
+{{< video https://www.youtube.com/watch?v=4Ii_lFmd7hw title="Cerebellar Examination - OSCE Guide (Geeky Medics)" >}}
+
+**Key Teaching Points:**
+
+* Begin standing with natural gait, tandem heel-to-toe walk, and Romberg test (always fall-spotting) before moving to seated speech, nystagmus, finger-to-nose, rebound, tone, dysdiadochokinesia, and heel-to-shin.
+* Distinguish midline vermis lesions (gait/truncal ataxia with eyes open or closed) from lateral cerebellar hemisphere lesions (ipsilateral limb dysmetria and intention tremor).
+
+#### Parkinsonism & Pull Test
+{{< video https://www.youtube.com/watch?v=cxHpFWKIfGw title="Stanford Neurologist: Parkinson's Disease Physical Exam (Stanford Medicine 25)" >}}
+
+**Key Teaching Points:**
+
+* Demonstrates all four cardinal parkinsonian domains on a real patient: bradykinesia (progressive amplitude/speed decrement), rigidity with contralateral Froment activation, rest vs. postural/kinetic tremor, and gait/turning/chair-rise/Pull test.
+* Watch specifically for reduced unilateral arm swing and multi-step en-bloc turning during free hallway walking.
+
+#### Upper Limb Motor & Reflexes
+{{< video https://www.youtube.com/watch?v=4uAAjYzi7SY title="Upper Limb Neurological Examination - OSCE Guide (Geeky Medics)" >}}
+
+**Key Teaching Points:**
+
+* Systematic flow from inspection (wasting, fasciculations) and pronator drift to passive tone assessment, myotomal MRC strength grading ($\text{C}_5$–$\text{T}_1$), deep tendon reflexes, and upper-limb coordination.
+* Keep wrists and elbows supported smoothly during passive motion to separate spastic velocity-dependent catch from extrapyramidal rigidity.
+
+#### Lower Limb Gait, Clonus & DTR
+{{< video https://www.youtube.com/watch?v=IdmQSVZN05I title="Lower Limb Neurological Examination - OSCE Guide (Geeky Medics)" >}}
+
+**Key Teaching Points:**
+
+* Integrates gait observation, Romberg stance, lower-limb tone (leg roll and knee lift), sustained ankle clonus testing, myotomal power ($\text{L}_2$–$\text{S}_1$), patellar/Achilles DTRs, Babinski response, and heel-to-shin testing.
+* Always use reinforcement (Jendrassik maneuver) before documenting true areflexia in suspected GBS or neuropathy.
+
+#### Tremor Differentiation
+{{< video https://www.youtube.com/watch?v=zn1pbKcLhYU title="Parkinson's Disease Real Patient Tremor Exam (Stanford Medicine 25)" >}}
+
+**Key Teaching Points:**
+
+* Contrasts low-frequency asymmetric pill-rolling rest tremor ($4$–$6\text{ Hz}$, suppressed during reach) against higher-frequency bilateral postural/kinetic essential tremor ($6$–$12\text{ Hz}$).
+* Reinforces that bradykinesia—not tremor alone—is mandatory to establish parkinsonism.
+
+#### Asterixis & TUG Mobility
+{{< video https://www.youtube.com/watch?v=sEnp2ss8VoA title="Asterixis / Flapping Tremor Demonstration (Med School Made Easy)" >}}
+
+{{< video https://www.youtube.com/watch?v=-XFxbaOWDCs title="Timed Up and Go (TUG) Test for Fall Risk Assessment (JAMA Network)" >}}
+
+**Key Teaching Points:**
+
+* **Asterixis** is a brief, arrhythmic, involuntary lapse of extensor tone (*negative myoclonus*), requiring $20$–$30\text{ s}$ of sustained wrist dorsiflexion to elicit reliably.
+* **TUG** evaluates functional transfer, straight-line walking ($3\text{ m}$), turning, and sitting; combine timing ($\ge 12$–$13.5\text{ s}$) with qualitative observation of hesitation, base width, and turning stability.
+
+:::
+
+---
+
+## System-Based Motor, Gait & Movement Disorders Examination
+
+### Eight Classic Clinical Gait Patterns & Geriatric Mobility Benchmarks
+
+| Gait Pattern | Core Kinematic Signature | Primary Neuroanatomic Site | Representative Internal Medicine Etiologies | Key Differentiating Bedside Maneuver |
+|---|---|---|---|---|
+| **1. Hemiplegic (Circumduction)** | Affected arm flexed/adducted; stiff extended leg swings outward in semicircle to clear toes | Contralateral UMN (cortex, internal capsule, brainstem) | Ischemic/hemorrhagic stroke, space-occupying brain lesion | Ipsilateral hyperreflexia, spasticity, Babinski+, pronator drift |
+| **2. Parkinsonian (Shuffling / Festinating)** | Stooped posture, flexed hips/knees, narrow base, asymmetric reduced arm swing, tiny shuffling steps that accelerate (*festination*) | Nigrostriatal basal ganglia | Idiopathic PD, drug-induced parkinsonism (flunarizine/antipsychotics), MSA/PSP | Multi-step en-bloc turning, bradykinesia decrement, cogwheel rigidity, retropulsion on Pull test |
+| **3. Cerebellar Ataxic (Wide-Based)** | Wide stance, irregular lurching/staggering steps ("drunken"), poor tandem walk | Cerebellar vermis or hemispheres | Acute cerebellar stroke, alcohol toxicity, phenytoin/lithium, paraneoplastic degeneration | **Unsteady with eyes open AND closed** (Romberg negative); ipsilateral dysmetria/nystagmus |
+| **4. Sensory Ataxic (High-Stepping Stomping)** | Patient watches feet intensely; lifts feet high and slams heels down ("double-tap") | Dorsal columns or large-fiber sensory nerves | Vitamin $\text{B}_{12}$ deficiency, diabetic/uremic neuropathy, tabes dorsalis | **Positive Romberg sign**; marked worsening in dark; lost vibration/proprioception |
+| **5. Steppage (Foot-Drop)** | Exaggerated hip and knee flexion so drooping plantarflexed forefoot clears floor; forefoot slaps | Common peroneal nerve, $\text{L}_5$ root, sciatic nerve, or distal neuropathy | Peroneal compression (crossed legs/bedridden), $\text{L}_5$ radiculopathy, mononeuritis multiplex, leprosy | Cannot **heel-walk**; weak ankle dorsiflexion (MRC $< 5/5$); check ankle inversion (spared in peroneal, weak in $\text{L}_5$) |
+| **6. Trendelenburg (Waddling)** | Contralateral pelvis drops during single-leg stance; trunk lurches over stance hip (*waddling* if bilateral) | Proximal hip abductors (gluteus medius) or superior gluteal nerve | Steroid/statin/hypothyroid myopathy, polymyositis/dermatomyositis, osteomalacia, muscular dystrophy | Positive **Gowers' sign**, inability to rise from chair without arms, preserved DTRs |
+| **7. Spastic Scissoring** | Bilateral stiff extended legs, adducted thighs crossing midline, toe-dragging/equinus | Bilateral corticospinal tracts (spinal cord $>$ brain) | Cervical spondylotic myelopathy, spinal cord compression, $\text{B}_{12}$ subacute combined degeneration, HTLV-1/hereditary spastic paraparesis | Bilateral hyperreflexia, ankle clonus, Babinski+, sensory level on trunk (see `back_exam.qmd`) |
+| **8. Apraxic / Magnetic (Frontal)** | Upright trunk, **wide base**, preserved arm swing, start hesitation ("feet glued to floor", slipping clutch) | Frontal–subcortical white matter / periventricular loops | **Normal Pressure Hydrocephalus (NPH)**, multi-infarct vascular leukoaraiosis, frontal lobe tumor | **Supine leg cycling is smooth** despite severe standing/walking freezing; Hakim–Adams triad (gait + incontinence + dementia) |
+
+: Eight classic clinical gait patterns, localization, and bedside differentiation [@bickley_2021; @mcgee_2018; @campbell_2019; @relkin_2005]. {#tbl-movement-gait-patterns .striped .hover tbl-colwidths="[16,24,16,22,22]"}
+
+**Geriatric Mobility & Sarcopenia Bedside Cutoffs:**
+
+* **Timed Up and Go (TUG):** Normal $< 10\text{ s}$; **$\ge 12$–$13.5\text{ s}$** flags impaired mobility and increased fall risk in community-dwelling older adults, prompting multifactorial fall evaluation [@barry_2014].
+* **Usual $4\text{-m}$ Gait Speed:** **$< 0.8\text{ m/s}$** defines severe sarcopenia/frailty and predicts hospitalization, disability, and mortality (EWGSOP2 consensus) [@cruz_jentoft_2019].
+* **5-Times Sit-to-Stand Test:** **$> 15\text{ s}$** (arms folded across chest) indicates reduced lower-limb functional strength/sarcopenia and elevated fall risk [@cruz_jentoft_2019].
+
+![Schematic atlas of the eight classic clinical gait patterns illustrating characteristic posture, stride mechanics, limb trajectories, and neuroanatomic etiologies.](images/movement_gait_patterns_atlas.png){#fig-movement-gait-atlas width="98%" fig-alt="Four-by-two medical atlas showing eight classic gait patterns: hemiplegic circumduction, parkinsonian shuffling, cerebellar wide-based, sensory stomping, steppage foot-drop, Trendelenburg waddling, spastic scissoring, and apraxic magnetic gait."}
+
+---
+
+### Movement Disorder & Acute Weakness Emergencies (Internal Medicine, ED & Tropical Focus)
+
+| Emergency Syndrome | Typical Precipitant & Onset | Neuromuscular & Tone Signature | Reflexes & Autonomic/Systemic Clues | Immediate Bedside Priority |
+|---|---|---|---|---|
+| **Neuroleptic Malignant Syndrome (NMS)** | Dopamine antagonists (haloperidol, risperidone, metoclopramide); subacute ($1$–$3\text{ days}$) | Generalized **"lead-pipe" rigidity** (arms $=$ legs), bradykinesia, mutism/stupor | **Hyporeflexia/bradyreflexia**, NO clonus; fever $> 38^\circ\text{C}$, labile BP, diaphoresis, **CK markedly elevated** ($> 1000\text{ U/L}$) | Stop dopamine blocker, aggressive cooling & IV hydration, benzodiazepines, bromocriptine or dantrolene [@gurrera_2011; @harrison_2022] |
+| **Serotonin Syndrome (Hunter Criteria)** | SSRI/SNRI + **tramadol, linezolid**, MAOI, fentanyl, ondansetron; **rapid** ($< 24\text{ h}$) | Tremor, agitation, hypertonicity (**legs $>$ arms**), **spontaneous/inducible or ocular clonus** | **Hyperreflexia ($3+$–$4+$)**, mydriasis, diaphoresis, **diarrhea/hyperactive bowel sounds**, fever | Stop serotonergic drugs, cooling, IV benzodiazepines, **cyproheptadine** (5-$\text{HT}_{2A}$ antagonist) [@dunkley_2003; @boyer_2005] |
+| **Parkinsonism-Hyperpyrexia / Acute ITB Withdrawal** | Abrupt **levodopa cessation** (NPO/ward error) or **empty/kinked intrathecal baclofen pump** ($18$–$72\text{ h}$) | Severe akinetic rigidity (L-dopa) or rebound **severe spasticity, pruritus, seizures** (ITB) | Hyperthermia, autonomic storm, rhabdomyolysis, DIC, multi-organ failure (high mortality) | **Restore levodopa** (NG tube/rotigotine patch) or **emergent oral/IV benzodiazepine + baclofen + neurosurgery ITB refill** [@saulino_2016] |
+| **Acute Drug-Induced Dystonia** | Metoclopramide, haloperidol, prochlorperazine (often young adults); hours to days | Painful sustained twisting: **oculogyric crisis** (upward gaze), torticollis, opisthotonus, **laryngospasm** | Alert, anxious, normal reflexes; airway threatened if laryngeal dystonia present | **IV/IM diphenhydramine or benztropine/trihexyphenidyl** (dramatic response within minutes); stop culprit drug |
+| **Generalized Tetanus (Indonesian Tropical Focus)** | *Clostridium tetani* (dirty puncture wound, diabetic ulcer, dental/otologic source); $3$–$21\text{ days}$ | **Trismus** (lockjaw), **risus sardonicus**, board-like abdomen, **opisthotonus**, painful **stimulus-evoked spasms** | Fully conscious during spasms; severe autonomic instability (labile BP/HR, fever); **normal sensation** | Quiet dark room, early **airway protection**, **HTIG**, metronidazole, wound debridement, IV diazepam/midazolam + $\text{MgSO}_4$ [@yen_2020] |
+| **Guillain–Barré Syndrome (GBS)** | Post-infectious (*C. jejuni*, dengue/Zika, respiratory virus); days to $< 4\text{ wk}$ | **Symmetric ascending flaccid weakness** (legs $\rightarrow$ arms $\rightarrow$ bulbar/respiratory) | **Areflexia/hyporeflexia**, mild distal paresthesias, dysautonomia (arrhythmia/BP swings); **no fever/sensory level** | Serial **SBC, FVC, NIF** (do NOT wait for $\text{SpO}_2$ drop!); ICU standby, IVIG or plasma exchange [@leonhard_2019] |
+| **Myasthenic Crisis** | Infection, surgery, **aminoglycosides/fluoroquinolones/$\text{Mg}^{2+}$/steroid initiation** | Rapidly worsening **bulbar** (dysphagia, dysarthria), **neck flexor**, ptosis, & ventilatory weakness | **Normal DTRs**, normal sensation, intact cognition; fatigability on sustained effort | Serial **SBC, FVC, NIF**, early elective intubation, **hold pyridostigmine once intubated**, IVIG/PLEX [@gilhus_2016] |
+| **Thyrotoxic Periodic Paralysis (TPP — Asian/Indonesian Focus)** | Young Asian/Indonesian **male** after **heavy carbohydrate meal**, exertion, or steroids; acute overnight | Symmetric **flaccid quadriparesis (proximal $>$ distal)**; **spares cranial, ocular & usually respiratory muscles** | **Hyporeflexia/areflexia**, tachycardia, subtle goiter/tremor, **severe hypokalemia** ($\text{K}^+ < 2.5\text{ mEq/L}$), U-waves/arrhythmia | **Non-selective $\beta$-blocker (propranolol)** + **cautious KCl** (monitor closely for **rebound hyperkalemia**!) + treat hyperthyroidism [@kung_2006] |
+
+: High-stakes movement disorder and acute neuromuscular emergencies in Internal Medicine wards and emergency departments. {#tbl-movement-emergencies .striped .hover tbl-colwidths="[16,18,22,22,22]"}
+
+---
+
+### Hypokinetic (Parkinsonism) vs. Hyperkinetic Syndromes & Metabolic/Drug Causes
+
+#### Parkinsonism Differential Diagnosis (MDS Framework & Indonesian Drug Audit)
+
+| Parkinsonian Syndrome | Core Bedside Motor Pattern | Distinguishing Red-Flag Clues | Levodopa Response | Key Internal Medicine Action |
+|---|---|---|---|---|
+| **Idiopathic Parkinson Disease (PD)** | **Asymmetric** bradykinesia (sequence effect) + $4$–$6\text{ Hz}$ pill-rolling rest tremor and/or cogwheel rigidity | Hyposmia, RBD (dream enactment), constipation precede motor onset; gradual course | **Robust & sustained** ($> 70$–$100\%$ improvement) | Apply MDS criteria [@postuma_2015]; rule out drugs before labeling PD |
+| **Drug-Induced Parkinsonism (High Yield in Indonesia)** | Often **symmetric**, subacute bradykinesia & rigidity; **rest tremor often absent**; perioral rabbit syndrome/akathisia | Exposure to **flunarizine/cinnarizine** (very commonly prescribed for dizziness/migraine in Indonesia), **metoclopramide**, antipsychotics, valproate, amiodarone | Poor (does not require chronic L-dopa) | **Medication reconciliation & withdrawal**; recovery may take $3$–$12\text{ months}$ [@shin_2012] |
+| **Multiple System Atrophy (MSA-P / MSA-C)** | Symmetric akinetic-rigid parkinsonism and/or cerebellar ataxia | **Severe early autonomic failure** (orthostatic hypotension $\ge 30/15\text{ mmHg}$, urinary incontinence/retention, ED), stridor, anterocollis | Poor or transient (early orofacial dyskinesia) | Screen orthostatic vitals & PVR; autonomic support |
+| **Progressive Supranuclear Palsy (PSP)** | Axial rigidity (neck $>$ limbs), **upright/extended posture** (not stooped), staring face | **Early backward falls** ($< 1\text{ yr}$), **vertical supranuclear gaze palsy** (downgaze first), positive **applause sign**, pseudobulbar affect | Minimal/none | Fall protection, swallow safety (aspiration risk), MRI midbrain ("hummingbird sign") [@dubois_2005] |
+| **Corticobasal Degeneration (CBD)** | Markedly **asymmetric** limb rigidity, dystonia, focal myoclonus | **Alien limb phenomenon**, asymmetric ideomotor apraxia, cortical sensory loss (agraphesthesia) | Poor | Multidisciplinary neuro-rehabilitation |
+| **Dementia with Lewy Bodies (DLB)** | Symmetric mild parkinsonism with fluctuating attention | **Early visual hallucinations**, cognitive decline before or within $1\text{ yr}$ of parkinsonism, **severe neuroleptic sensitivity** | Modest (hallucinations limit dose) | **STRICTLY AVOID typical antipsychotics** (haloperidol can trigger fatal rigidity/NMS) |
+| **Vascular Parkinsonism & NPH** | **"Lower-body parkinsonism"**: wide-based shuffling or **magnetic gait**; upper limbs spared | Stepwise vascular history (HTN/DM/lacunes) or **Hakim–Adams triad** (NPH: gait + urinary urgency + cognitive slowing) | Poor (vascular); NPH responds to **CSF tap test/shunt** | Brain MRI/CT; high-volume lumbar puncture tap test with pre/post TUG for NPH [@relkin_2005] |
+
+: Clinical differentiation of idiopathic Parkinson disease, atypical parkinsonism, drug-induced parkinsonism, and NPH [@postuma_2015; @shin_2012; @relkin_2005]. {#tbl-movement-parkinsonism .striped .hover tbl-colwidths="[18,22,24,14,22]"}
+
+#### Tremor Taxonomy & Hyperkinetic Syndromes (Metabolic, Toxic & Autoimmune)
+
+| Tremor / Hyperkinetic Phenotype | Frequency & Activation State | Bedside Hallmarks & Spiral / Maneuver | Major Internal Medicine & Indonesian Etiologies |
+|---|---|---|---|
+| **Parkinsonian Rest Tremor** | $4$–$6\text{ Hz}$; maximal at **rest**, suppressed on reach, **re-emergent** after $3$–$10\text{ s}$ posture | Asymmetric pill-rolling thumb-index, jaw/lip (spares head); micrographia on writing | Idiopathic PD, drug-induced parkinsonism [@bhatia_2018] |
+| **Essential Tremor (ET)** | $6$–$12\text{ Hz}$; **bilateral postural & kinetic** (writing, pouring) | Symmetric or slightly asymmetric; head ("yes/no") & voice tremor; alcohol-responsive; **axis-aligned oscillations on spiral** | Familial/idiopathic ET (exclude hyperthyroidism and drugs first) [@bhatia_2018] |
+| **Enhanced Physiologic Tremor** | $8$–$12\text{ Hz}$; fine, low-amplitude **postural** (place paper over outstretched fingers to amplify) | Symmetric, non-progressive, no rigidity/bradykinesia | **Hyperthyroidism**, $\beta_2$-agonists (salbutamol), caffeine, **alcohol withdrawal**, hypoglycemia, lithium, valproate, tacrolimus |
+| **Cerebellar / Intention Tremor** | $3$–$5\text{ Hz}$; **kinetic/intention**, amplitude crescendos approaching target | Dysmetria, overshoot on finger-to-nose, wide-based gait, scanning speech | Cerebellar stroke, MS, chronic alcohol, phenytoin/amiodarone toxicity |
+| **Wing-Beating (Rubral / Holmes) Tremor** | $2$–$5\text{ Hz}$; coarse, proximal **postural & kinetic** (worst with elbows flexed, shoulders abducted) | Violent flapping of proximal arms + dysarthria/dystonia | **Wilson disease ($< 40\text{ yr}$ + Kayser–Fleischer ring + liver disease)** [@schilsky_2022]; midbrain/cerebellar peduncle lesion |
+| **Functional Tremor** | Variable frequency & axis; abrupt onset | **Positive entrainment** (frequency shifts to contralateral tapping rhythm), **distractibility** (pauses with mental tasks) | Functional neurological movement disorder (positive rule-in signs required) [@espay_2018] |
+| **Asterixis (*Negative Myoclonus*)** | Arrhythmic brief lapses ($50$–$200\text{ ms}$) on **sustained wrist dorsiflexion** | Sudden downward flap + brisk voluntary correction; usually bilateral (unilateral = contralateral thalamic/parietal lesion) | **Hepatic encephalopathy**, **uremia**, **hypercapnia ($\text{CO}_2$ narcosis)**, severe hypomagnesemia, phenytoin/gabapentin |
+| **Positive Myoclonus** | Sudden brief lightning-like shock jerks (positive muscle contraction) | Multifocal or stimulus-sensitive; worsens with action | **Cefepime neurotoxicity** (CKD!), **gabapentin/pregabalin**, opioids, uremia, post-hypoxic (Lance–Adams), CJD |
+| **Chorea & Hemiballismus** | Non-rhythmic, random, flowing "dance-like" jerks (*chorea*) or violent proximal flinging (*ballism*) | **Milkmaid's grip** (waxing-waning squeeze), **darting tongue** (motor impersistence) | **Diabetic striatopathy** (nonketotic hyperglycemia — very common in IM wards!) [@chua_2020], **Sydenham chorea** (rheumatic fever), **SLE/APS**, hyperthyroidism, basal ganglia stroke, Huntington disease |
+| **Dystonia & Akathisia** | *Dystonia:* sustained twisting postures (sensory trick/*geste antagoniste*). *Akathisia:* inner restlessness + pacing/rocking | Cervical torticollis, writer's cramp, oculogyric crisis; akathisia relieved momentarily by walking | Antipsychotics, **metoclopramide**, Wilson disease, tardive syndromes, genetic dystonias |
+
+: Bedside classification of tremors and hyperkinetic movement syndromes in Internal Medicine [@bhatia_2018; @chua_2020; @schilsky_2022; @espay_2018]. {#tbl-movement-hyperkinetic .striped .hover tbl-colwidths="[18,20,30,32]"}
+
+![Three-column clinical reference atlas: spectrum of tremors and hyperkinesias, acute movement and neuromuscular weakness emergencies, and implanted neuromodulation and assistive mobility devices.](images/movement_hyperkinetic_emergencies_devices.png){#fig-movement-hyperkinetic-emergencies width="98%" fig-alt="Three-column medical textbook chart depicting rest/essential/intention/asterixis/chorea phenotypes, NMS/Serotonin/Tetanus/Acute Flaccid Weakness emergency cards, and DBS, ITB pump, and cane/AFO mobility device schematics."}
+
+---
+
+### Neuromodulation & Assistive Mobility Devices Assessment
+
+| Device Category | Bedside Inspection & Verification | Critical Safety Alerts & Complications | Ward / ED Management Rule |
+|---|---|---|---|
+| **Deep Brain Stimulation (DBS)** | Palpate infraclavicular/abdominal **IPG battery**, check scalp burr-hole scars & retroauricular extension lead for erythema, erosion, or tethering; confirm ON/OFF state with patient programmer | **Battery depletion / abrupt OFF** $\rightarrow$ severe rebound parkinsonism/status dystonicus; **infection/hardware erosion**; **ECG artifact** mimicking atrial fibrillation/flutter | **NEVER perform MRI** without verifying MRI-conditional model & switching to MRI mode; **STRICTLY AVOID monopolar electrocautery** (thermal brain injury) and diathermy [@okun_2012] |
+| **Intrathecal Baclofen (ITB) Pump** | Palpate abdominal subcutaneous disc reservoir for pocket fluid/erythema; check refill date card & audible alarm beeps | **Underdose / empty pump / catheter kink** $\rightarrow$ **Acute Baclofen Withdrawal** (rebound spasticity, pruritus, fever, seizures, rhabdomyolysis, death); **overdose** $\rightarrow$ flaccidity, coma, respiratory arrest | **Medical emergency:** if withdrawal suspected, give high-dose **IV benzodiazepines + oral baclofen + urgent neurosurgery/rehab pump interrogation** [@saulino_2016] |
+| **LCIG (Duodopa) & Apomorphine Pumps** | Inspect PEG-J gastrojejunostomy tube (LCIG) or subcutaneous infusion nodules (apomorphine) for leakage, buried bumper, skin necrosis, or dislodgement | Tube dislocation causes abrupt **OFF-state / akinetic crisis**; peripheral neuropathy ($\text{B}_{12}$/folate depletion) with chronic LCIG | Keep backup oral levodopa conversion plan on ward; monitor $\text{B}_{12}$/homocysteine |
+| **Cane, Walker / Rollator, AFO & Wheelchair** | Check cane height (**handle at wrist crease** with $20^\circ$–$30^\circ$ elbow flexion), rubber tip wear, **contralateral hand placement** (opposite weak/painful leg); check AFO skin pressure points over malleoli/fibular head | Wrong-sided cane or overly tall walker worsens imbalance; tight AFO causes peroneal nerve compression or diabetic foot ulcer | Verify contralateral cane use, intact nonslip ferrules, wheel locks on rollators/wheelchairs, and daily diabetic foot inspection under AFO |
+
+: Bedside assessment and critical safety protocols for neuromodulation implants and assistive mobility devices [@okun_2012; @saulino_2016]. {#tbl-movement-devices .striped .hover tbl-colwidths="[18,26,28,28]"}
+
+---
+
+## Characteristic Abnormal Signs
+
+### Core Motor, Gait & Movement Examination Signs
+
+| Sign / Finding (Modality) | Clinical Description | Examination Technique | Underlying Pathophysiology & Etiologies | Diagnostic Value | Important Limitations |
+|---|---|---|---|---|---|
+| **Bradykinesia with Sequence Effect** (Active motor) | Slowness of movement initiation with **progressive loss of amplitude/speed** or arrests | Rapid wide thumb-index tapping, hand opening, and heel stomping ($10$–$15$ reps) | Nigrostriatal dopamine loss impairing motor scaling (PD, MSA, PSP, drug-induced) | **Mandatory core sign** of parkinsonism [@postuma_2015] | Arthritis, severe spasticity, or depression cause slowness **without** true progressive decrement |
+| **Cogwheel / Lead-Pipe Rigidity** (Passive tone) | Uniform bidirectional resistance (*lead-pipe*) or ratchet-like catch (*cogwheel*) independent of stretch speed | Slow and fast passive wrist/elbow flexion-extension + contralateral **Froment activation** | Basal ganglia disinhibition of long-latency stretch reflexes; cogwheeling = rigidity + superimposed tremor | Strong predictor of parkinsonism ($\text{LR}+ \approx 2.8$–$4.5$); lead-pipe + fever = NMS [@mcgee_2018] | Easily confused with frontal **paratonia (*gegenhalten*)** in demented older adults |
+| **Velocity-Dependent Spasticity** (Passive tone) | Resistance rises with **rapid** passive stretch, often followed by sudden *clasp-knife* release | Slow vs. brisk passive elbow extension or knee flexion | Loss of supraspinal inhibition over spinal $\gamma$/$\alpha$ stretch reflexes (stroke, myelopathy, MS) | High specificity for chronic UMN lesion | Absent in acute spinal/cerebral shock (first hours–days after stroke/cord injury) |
+| **Pronator Drift** (Postural UMN) | Downward drift and forearm pronation of one outstretched arm | Arms extended forward, palms up, eyes closed for $30$–$45\text{ s}$ | Subtle pyramidal weakness (extensors/supinators weaker than flexors/pronators) | Very high specificity ($\text{LR}+ \approx 9.6$) for focal contralateral cerebral lesion [@mcgee_2018] | Upward/outward drift without pronation suggests cerebellar or proprioceptive loss; isolated elbow flexion may be functional |
+| **Sustained Ankle Clonus** (Reflex) | $\ge 5$ rhythmic involuntary plantarflexion beats (or spontaneous clonus) | Brisk, sustained passive ankle dorsiflexion with knee slightly flexed | Extreme loss of descending inhibition or serotonergic spinal hyperexcitability (UMN lesion; **Serotonin Syndrome**) | Core **Hunter criterion** for Serotonin Syndrome ($\text{Sens } 84\%, \text{Spec } 97\%$) [@dunkley_2003] | $1$–$3$ unsustained beats may be normal in anxious young adults; severe rigidity in late Serotonin Syndrome can mask clonus |
+| **Asymmetric Pill-Rolling Rest Tremor** (Inspection) | $4$–$6\text{ Hz}$ rhythmic thumb-index rubbing at complete rest; diminishes on reach | Hands fully relaxed on thighs during mental distraction (serial $7$s) | Basal ganglia–cerebellothalamic oscillator driven by dopaminergic loss (Idiopathic PD) | High specificity for PD ($\text{LR}+ \approx 4.0$–$10.0$ when combined with bradykinesia) [@rao_2003; @mcgee_2018] | Absent in $20$–$30\%$ of PD (akinetic-rigid phenotype); severe advanced ET can show mild rest component |
+| **Asterixis (*Negative Myoclonus*)** (Postural) | Sudden, brief, arrhythmic downward wrist flap followed by active recovery | Outstretched arms, maximal wrist extension, fingers spread for $30\text{ s}$ | Intermittent $50$–$200\text{ ms}$ EMG silence in postural extensor tone (hepatic, uremic, hypercapnic encephalopathy) | High bedside value for metabolic encephalopathy; unilateral points to focal contralateral thalamic/brainstem stroke | Requires patient cooperation; absent in deep coma (test hip abduction/foot dorsiflexion if unable to lift arms) |
+| **Romberg's Sign** (Stance) | Steady with feet together and eyes open; sways/falls immediately upon closing eyes | Stand feet together, arms crossed, fall-spot closely; eyes open $10\text{ s}$, then closed $20$–$30\text{ s}$ | Vision compensates for **dorsal column / proprioceptive loss** ($\text{B}_{12}$, diabetic neuropathy, tabes) | Distinguishes **sensory ataxia** from cerebellar ataxia (cerebellar is unstable with eyes open too) [@mcgee_2018] | Cannot be interpreted as positive if patient cannot stand with eyes open; vestibular lesions sway toward affected ear |
+| **Retropulsion on Pull Test** (Balance) | $\ge 3$ backward steps or unrecovered fall when pulled briskly | Stand behind, give clear warning, deliver one brisk firm backward shoulder tug | Impaired axial postural reflexes (PD Hoehn–Yahr $\ge 3$, early in PSP/MSA/NPH) | Strong marker of postural instability and recurrent falls | Poor inter-rater reliability if pull is too gentle or unexpected without prior warning |
+| **Magnetic / Apraxic Gait** (Gait) | Wide-based, upright trunk, feet seem glued to floor during initiation/turns | Free walk $6\text{ m}$ + supine leg cycling test | Frontal–subcortical gait circuit disruption (**NPH**, vascular leukoaraiosis) | Key bedside gateway to reversible **NPH** when paired with incontinence & cognitive decline [@relkin_2005] | Non-specific for NPH alone; requires MRI/CT ventriculomegaly and CSF tap-test verification |
+| **Hoover's Sign & Tremor Entrainment** (Functional) | Involuntary hip extension strength normalizes during contralateral hip flexion; tremor frequency adopts contralateral tapping cadence | Palpate supine "weak" heel during opposite hip flexion; pace opposite hand at $1$–$3\text{ Hz}$ | Attention-dependent dissociation between voluntary effort and intact automatic motor pathways | High specificity ($\text{Spec } 90$–$100\%$, $\text{LR}+ > 10$) as positive **rule-in** signs for functional weakness/tremor [@daum_2014; @espay_2018] | Must NOT be used as diagnosis of exclusion; functional and organic disorders can coexist |
+| **Woltman's Hung-Up Reflex** (Reflex) | Normal brisk contraction followed by **visibly prolonged relaxation phase** of Achilles jerk | Patient kneeling on chair facing back, tap Achilles tendon, watch foot return speed | Slowed sarcoplasmic reticulum $\text{Ca}^{2+}$ reuptake in skeletal muscle (**hypothyroidism**) | High specificity ($\text{LR}+ \approx 3.4$–$7.5$) for overt hypothyroidism [@indra_2004; @mcgee_2018] | Modest sensitivity; may also occur in hypothermia, severe neuropathy, or $\beta$-blocker use |
+| **Gowers' Sign** (Functional power) | Patient rises from floor by pushing buttocks up and "climbing" hands up shins and thighs | Ask patient to rise from low chair or floor without support (spot safely) | Severe proximal pelvic girdle and quadriceps weakness (steroid/statin/inflammatory myopathy, osteomalacia, dystrophy) | Classic bedside proof of proximal myopathy | Painful knee/hip osteoarthritis can mimic compensatory hand-pushing |
+| **Trismus, Risus Sardonicus & Reflex Spasms** (Inspection) | Inability to open jaw ($< 2$–$3$ fingerbreadths), fixed sardonic grin, painful generalized extensor spasms on noise/touch | Inspect jaw opening, facial tension, abdominal rigidity; **avoid unnecessary noxious provocation** | Tetanospasmin blocks spinal/brainstem **glycine & GABA** inhibitory interneurons (**tetanus**) | **Clinical diagnosis** (cultures negative in $> 50\%$); triggers immediate HTIG + airway protocol [@yen_2020] | Differentiate from dental/peritonsillar abscess (unilateral oral pain/swelling), strychnine poisoning, or acute dystonia |
+
+: Core abnormal motor, tone, reflex, gait, and movement signs [@mcgee_2018; @bickley_2021; @postuma_2015; @dunkley_2003; @daum_2014]. {#tbl-movement-core-signs .striped .hover tbl-colwidths="[14,18,16,18,16,18]"}
+
+---
+
+### Classical, Historical & Forgotten Signs (*Forgotten Pearls*)
+
+::: {.callout-warning}
+## Absolute Safety Rules Before Eliciting Classical Bedside Signs
+Classical and historical signs refine neuroanatomic localization, **never** justify delaying life-saving resuscitation, airway security, emergency potassium correction, rapid cooling, culprit-drug cessation, or urgent neuroimaging. Enforce three non-negotiable bedside safety rules:
+
+1. **ALWAYS Maintain Active Fall Spotting:** Stand immediately behind or beside the patient with arms ready before performing the **Romberg test**, **Pull test**, **Tandem gait**, or **Timed Up and Go (TUG)**.
+2. **NEVER Wait for $\text{SpO}_2$ Desaturation in Acute Neuromuscular Weakness:** Pulse oximetry drops **late** in hypercapnic ventilatory failure (GBS, myasthenic crisis, botulism, TPP). Track **Single-Breath Count (SBC)** ($< 20$ concerning; $< 10$–$15$ impending respiratory arrest), serial FVC, NIF, and neck flexor power.
+3. **NEVER Abruptly Withhold Levodopa or Allow an ITB Pump to Run Dry:** Sudden dopaminergic withdrawal in hospitalized NPO patients precipitates lethal **Parkinsonism-Hyperpyrexia Syndrome**; an empty or obstructed intrathecal baclofen pump causes fatal **Acute Baclofen Withdrawal Syndrome**.
+:::
+
+| Classical / Forgotten Sign | Technique & Bedside Finding | Pathophysiological Basis & Etiology | Forgotten Pearl / Bedside Caveat |
+|---|---|---|---|
+| **Froment's Cogwheel Activation Maneuver** | Passively flex/extend patient's relaxed wrist while asking them to tap or open/close the **contralateral** hand; latent rigidity/cogwheeling markedly increases | Contralateral voluntary motor drive recruits basal ganglia overflow, unmasking subclinical extrapyramidal tone | Distinct from ulnar-nerve Froment's pinch sign; indispensable for detecting **early asymmetric PD** when passive tone at rest feels normal [@campbell_2019] |
+| **Myerson's Glabellar Tap Sign** | Stand out of direct visual line; tap rhythmically over glabella ($1\text{ Hz}$). Normal blinking habituates after $3$–$5$ taps; **persistent blinking** is positive | Disinhibition of brainstem trigeminofacial reflex arc (PD, diffuse frontal/dementia syndromes) | Low specificity on its own—positive in Alzheimer disease, hydrocephalus, and healthy older adults; **never diagnose PD from Myerson alone** [@mcgee_2018] |
+| **Applause Sign (*Signe des Trois Coups*)** | Demonstrate clapping exactly **three times** briskly and ask patient to copy. Positive if patient claps $> 3$ times (perseverative clapping) | Frontal–striatal motor stop-signal failure (**PSP**, corticobasal syndrome, frontal dementia) | Helps separate **PSP** ($\sim 70\%$ positive) from early idiopathic PD, though also seen in advanced cortical dementias [@dubois_2005] |
+| **Pronator Drift & Barré's Sign** | *Upper limb:* palms-up arms drift downward and pronate. *Lower limb (Barré):* prone patient flexes knees to $90^\circ$; paretic leg slowly sinks | Subtle corticospinal tract weakness (pyramidal flexors/pronators overpower weak extensors/supinators) | More sensitive than formal MRC $5/5$ testing for subtle hemispheric strokes or mass lesions [@mcgee_2018] |
+| **Gowers' Sign** | Rising from seated floor position by turning prone, extending knees with hands on ground, then "walking" hands up shins and thighs | Proximal hip extensor/quadriceps weakness (inflammatory/steroid/endocrine myopathies, muscular dystrophies) | In frail adults, test by asking patient to **rise from a low armless chair with arms crossed** rather than placing them on the floor [@leblond_2020] |
+| **Woltman's Sign** | Visually delayed relaxation ("hung-up") phase of Achilles deep tendon reflex (best seen kneeling on chair) | Slowed skeletal muscle $\text{Ca}^{2+}$ reuptake into sarcoplasmic reticulum in **overt hypothyroidism** | Elicit at bedside when evaluating unexplained proximal myopathy, fatigue, or elevated CK before ordering invasive biopsies [@indra_2004] |
+| **Asterixis (*Flapping Negative Myoclonus*)** | Arrhythmic brief downward drop of dorsiflexed wrists (or dorsiflexed feet/protruded tongue) after $5$–$30\text{ s}$ | Brief ($50$–$200\text{ ms}$) silent periods on EMG interrupting tonic postural discharge (hepatic, uremic, hypercapnic encephalopathy) | Often misnamed a "tremor"—it is actually **negative myoclonus**; check **milkmaid's grip** (squeezing examiner's fingers) in drowsy cirrhotic patients unable to hold arms up |
+| **Hoover's Sign & Tremor Entrainment** | *Hoover:* absent voluntary hip extension in "weak" leg returns powerfully when contralateral hip flexes against resistance. *Entrainment:* tremor shifts to contralateral tapping frequency | Functional dissociation between explicit motor intent and intact involuntary synergistic pathways | Powerful **positive rule-in signs** for functional weakness/tremor ($\text{Spec } > 90\%$); share findings neutrally and constructively with patients [@daum_2014; @espay_2018] |
+| **Romberg's Sign** | Standing feet together stable with eyes open, immediate sway/fall on eye closure | Two of three balance inputs (vision, vestibular, proprioception) are needed; eye closure exposes **dorsal column** failure | **Not a cerebellar test**—cerebellar patients already sway with eyes open! Originally described by Moritz Romberg for tabes dorsalis [@mcgee_2018] |
+| **Stewart–Holmes Rebound Sign** | Patient flexes elbow forcefully against examiner's pull; sudden release fails to brake forearm (examiner's free arm **must shield patient's face**) | Delayed antagonist triceps recruitment in **ipsilateral cerebellar hemisphere** disease | Always guard the patient's face with your opposite forearm or stand laterally pulling away from the face [@leblond_2020] |
+| **Babinski & Hoffmann's Signs** | *Babinski:* slow extensor hallux + fanning toes on lateral plantar stroke. *Hoffmann:* flicking distal middle-finger nail causes reflexive thumb/index flexion | Loss of corticospinal inhibition over spinal flexor-withdrawal/stretch arcs (UMN lesion; cervical myelopathy) | **Bilateral symmetric Hoffmann** occurs in anxious normal adults—only **asymmetry** or accompanying hyperreflexia/Babinski carries strong localizing value [@mcgee_2018] |
+| **Gegenhalten / Paratonia** | Involuntary variable resistance to passive movement that **increases proportionally** with examiner force/speed ("seems to fight you") | Bilateral frontal lobe / subcortical white-matter degeneration (dementia, delirium, NPH) | Classic mimic of parkinsonian rigidity on geriatric wards; unlike rigidity, resistance varies unpredictably and eases with gentle slow distraction [@campbell_2019] |
+
+: Classical, historical, and forgotten motor and movement signs with bedside caveats. {#tbl-movement-forgotten-signs .striped .hover tbl-colwidths="[18,26,26,30]"}
+
+::: {.callout-tip}
+## Forgotten Bedside Pearls Worth Keeping in Modern Practice
+1. **Wartenberg's Pendulum Test for Tone:** Seat the patient at the bed edge with legs dangling freely, lift both knees into full extension, and let go. Normal legs swing $6$–$7$ smooth cycles in the sagittal plane; **rigid** parkinsonian legs drop slowly and stop after $1$–$2$ damped swings, while **spastic** legs swing jerkily out of plane [@mcgee_2018].
+2. **Supine Bicycling Separates Frontal Gait Apraxia (NPH) From Weakness:** Patients with severe NPH "magnetic gait" who appear glued to the floor when standing often pedal smoothly in the air while supine—confirming higher-level gait apraxia rather than primary paralysis.
+3. **Milkmaid's Grip Unmasks Asterixis in Drowsy Cirrhotic Patients:** When a patient with Grade 2 hepatic encephalopathy cannot sustain wrist dorsiflexion, have them squeeze your index and middle fingers tightly; intermittent involuntary relaxations reveal subclinical negative myoclonus.
+4. **The "Paper Test" for Fine Physiologic/Hyperthyroid Tremor:** Placing a single sheet of standard A4 paper across outstretched pronated fingers visually amplifies subtle high-frequency ($8$–$12\text{ Hz}$) thyrotoxic or adrenergic tremor that escapes naked-eye inspection.
+5. **Chair-Wheelchair Test for Functional Gait:** Patients with severe bizarre astasia-abasia who lurch dramatically while walking often propel a swivel office chair forward smoothly using their legs—demonstrating preserved lower-limb strength and automatic motor programming [@mcgee_2018].
+:::
+
+![Visual mnemonic poster summarizing the 5-step P-G-T-M-C bedside examination, motor localization matrix (UMN, LMN, NMJ, myopathy), and five critical movement and weakness danger clues.](images/visual_mnemonic_movement_exam_signs.png){#fig-visual-mnemonic-movement width="98%" fig-alt="Academic visual mnemonic poster with three panels: 5-step P-G-T-M-C bedside exam sequence, 4-row UMN/LMN/NMJ/Myopathy localization matrix, and 5 critical danger clue alert cards."}
+
+::: {.callout-important}
+## Critical Movement & Motor Examination Red Flags (Immediate Escalation)
+1. **Fever + Rigidity or Clonus + Autonomic Instability:** Suspect **NMS**, **Serotonin Syndrome**, malignant catatonia, or **abrupt levodopa / ITB pump withdrawal** $\rightarrow$ stop offending drugs (or restore L-dopa/baclofen), cool aggressively, monitor CK/renal function.
+2. **Acute Progressive Flaccid Weakness + Low SBC ($< 20$) / Dysphagia / Neck Flexor Weakness:** Suspect **GBS**, **Myasthenic Crisis**, botulism, or **Thyrotoxic Periodic Paralysis (TPP)** $\rightarrow$ urgent $\text{K}^+$, ECG, serial FVC/NIF, early ICU airway planning.
+3. **Trismus + Board-Like Rigidity + Stimulus-Evoked Spasms:** Suspect **Generalized Tetanus** $\rightarrow$ immediate airway readiness, dark quiet room, HTIG, metronidazole, IV benzodiazepines/$\text{MgSO}_4$.
+4. **Acute Unilateral Hemichorea–Hemiballismus:** Check **stat fingerstick glucose** and **non-contrast head CT** immediately (**Diabetic Striatopathy** vs. acute subthalamic/striatal stroke).
+5. **Any Movement Disorder (Tremor, Dystonia, Parkinsonism, Chorea) in Age $< 40\text{ yr}$:** Mandatory screening for **Wilson Disease** (slit-lamp Kayser–Fleischer ring, ceruloplasmin, $24\text{-h}$ urine copper, LFTs).
+6. **Bilateral Spastic/Ataxic Gait + Saddle Anesthesia or Urinary Retention:** Suspect **Acute Myelopathy / Spinal Cord Compression** $\rightarrow$ emergent whole-spine MRI (see `back_exam.qmd`).
+7. **Early Falls ($< 1\text{ yr}$) + Vertical Gaze Palsy OR Magnetic Gait + Incontinence + Cognitive Decline:** Differentiate atypical parkinsonism (**PSP/MSA**) from **treatable NPH** (brain MRI + CSF tap test).
+8. **Acute Painful Cervical/Ocular/Laryngeal Spasm After Antiemetic or Antipsychotic:** **Acute Dystonic Reaction** $\rightarrow$ immediate IV/IM anticholinergic/antihistamine (diphenhydramine/benztropine) and airway check.
+:::
+
+---
+
+## Extra-Motor Correlation & Benign Variants vs. Catastrophic/Treatable Masqueraders
+
+### Systemic & Extra-Motor Bedside Correlations
+
+| Extra-Motor / Systemic Finding | Associated Motor or Movement Sign | High-Probability Internal Medicine Diagnosis | Immediate Bedside / Diagnostic Step |
+|---|---|---|---|
+| **Jaundice, spider angiomata, ascites, fetor hepaticus** | Bilateral **asterixis**, dysarthria, psychomotor slowing | **Hepatic encephalopathy** (or acquired hepatocerebral degeneration) | Check ammonia/LFTs, screen precipitants (GI bleed, SBP, constipation), lactulose |
+| **Kayser–Fleischer ring** (golden-brown corneal rim), unexplained cirrhosis, Coombs-negative hemolysis | **Wing-beating tremor**, dystonia, dysarthria, parkinsonism in age **$< 40\text{ yr}$** | **Wilson disease** [@schilsky_2022] | Ophthalmologic **slit-lamp exam**, serum ceruloplasmin, $24\text{-h}$ urine copper, liver panel |
+| **Tachycardia, goiter, lid lag, warm moist skin, weight loss** | Fine $8$–$12\text{ Hz}$ postural tremor **OR** acute hypokalemic flaccid quadriparesis (young Asian male) | **Hyperthyroidism / Thyrotoxic Periodic Paralysis (TPP)** [@kung_2006] | Stat serum $\text{K}^+$, ECG, TSH/FT4; propranolol + cautious potassium repletion |
+| **Periorbital edema, coarse dry skin, bradycardia, hoarseness** | Proximal weakness + **Woltman's hung-up Achilles reflex** | **Overt hypothyroidism / hypothyroid myopathy** [@indra_2004] | TSH, FT4, serum CK (often markedly elevated mimicking polymyositis) |
+| **Severe polyuria/polydipsia, extreme hyperglycemia without ketoacidosis** | Abrupt unilateral **hemichorea–hemiballismus** | **Diabetic striatopathy** [@chua_2020] | Stat capillary/venous glucose, urine/serum ketones, non-contrast head CT / T1-MRI |
+| **Cardiac murmur (mitral regurgitation), migratory polyarthritis, erythema marginatum** | Subacute generalized or hemichorea, milkmaid's grip, emotional lability (youth/young adult) | **Sydenham chorea (Acute Rheumatic Fever — endemic in Indonesia)** | ASO/anti-DNase B titers, echocardiography, Jones criteria evaluation |
+| **Severe orthostatic hypotension ($\ge 30/15\text{ mmHg}$), urinary retention, cold violaceous hands** | Symmetric akinetic-rigid parkinsonism or cerebellar ataxia | **Multiple System Atrophy (MSA)** | Supine-to-standing BP ($3\text{ min}$), bladder scan PVR, autonomic/neurology referral |
+| **Beefy glossitis, pallor, macrocytic anemia, hypersegmented neutrophils** | **Sensory ataxia** (Romberg+) + **bilateral Babinski+** (mixed UMN + dorsal column) | **Vitamin $\text{B}_{12}$ deficiency (Subacute Combined Degeneration)** | Serum $\text{B}_{12}$, methylmalonic acid/homocysteine, CBC/peripheral smear, spine MRI |
+| **Dirty puncture wound, foot ulcer, unimmunized status** | **Trismus**, risus sardonicus, opisthotonus, stimulus-evoked spasms | **Generalized tetanus** [@yen_2020] | Clinical diagnosis—immediate airway readiness, HTIG, metronidazole, benzodiazepines |
+| **Medication list: flunarizine, cinnarizine, metoclopramide, haloperidol, cefepime, gabapentin, steroids** | Symmetric parkinsonism, acute dystonia, akathisia, multifocal myoclonus, or proximal myopathy | **Iatrogenic drug-induced movement disorder / myopathy** [@shin_2012] | Full drug & *jamu*/herbal steroid reconciliation; withdraw culprit & assess renal function |
+
+: Systemic and extra-motor clues linking bedside movement abnormalities to underlying Internal Medicine disorders. {#tbl-movement-extramotor .striped .hover tbl-colwidths="[26,24,24,26]"}
+
+---
+
+### Separating Benign Variants & Common Movement Complaints From Catastrophic & Treatable Masqueraders
+
+#### Benign Variants & Stable Common Movement Complaints
+
+| Benign / Stable Condition | Reassuring Bedside Features | Key Clinical Differentiators | Appropriate Bedside Action |
+|---|---|---|---|
+| **Enhanced Physiologic Tremor** | Fine symmetric $8$–$12\text{ Hz}$ postural tremor; normal tone, reflexes, and gait | Triggered by caffeine, anxiety, fatigue, salbutamol, or temporary stress; absent at rest | Screen TSH/medications; reassure and reduce adrenergic triggers |
+| **Uncomplicated Essential Tremor** | Long-standing bilateral postural/kinetic hand tremor ($6$–$12\text{ Hz}$), often familial, improves with small alcohol dose | No bradykinesia, no rigidity, no postural instability; consistent axis on Archimedes spiral | Reassurance; propranolol or primidone if functionally disabling [@bhatia_2018] |
+| **Benign Fasciculation Syndrome** | Intermittent calf/eyelid/hand twitches worse with caffeine, stress, or exercise | **Normal MRC $5/5$ strength, NO atrophy, normal DTRs**, no Babinski/bulbar signs | Reassure; avoid premature ALS labeling when motor exam is strictly normal [@mcgee_2018] |
+| **Simple Nocturnal Leg Cramps** | Brief painful nocturnal calf tightening relieved by passive stretching | Normal motor strength, pulses, reflexes, and neurological exam | Stretching hygiene; check electrolytes/medications (diuretics, statins) [@garrison_2020] |
+| **Mild Presbyastasis (Age-Related Slowing)** | Mildly slowed stride with preserved arm swing and normal strength | No focal UMN/LMN signs, TUG $< 12\text{ s}$, no magnetic freezing or falls | Strength/balance exercise prescription, vision/footwear check |
+| **Stable Levodopa-Responsive Idiopathic PD** | Established asymmetric PD with predictable ON/OFF control and intact swallow | No fever, no abrupt motor crash, stable orthostatics | **Strictly preserve exact levodopa dosing schedule** during hospital stays |
+| **Uncomplicated Functional Tremor / Weakness** | Variable amplitude/frequency; **positive entrainment, distractibility, or Hoover's sign** | Normal reflexes and tone; inconsistent performance across tasks | Communicate positive rule-in diagnosis empathetically; structured physiotherapy [@espay_2018] |
+
+: Benign and stable movement presentations with reassuring bedside criteria. {#tbl-movement-benign .striped .hover tbl-colwidths="[22,26,26,26]"}
+
+#### Catastrophic, Toxic-Metabolic & Treatable Masqueraders
+
+| Dangerous / Treatable Masquerader | Common Benign Mimic It Imitates | Red-Flag Clue That Exposes It | Consequence of Missed Diagnosis |
+|---|---|---|---|
+| **NMS / Serotonin Syndrome / ITB or L-Dopa Withdrawal** | Sepsis with delirium, psychotic agitation, or worsening PD | **Fever + lead-pipe rigidity (NMS)** or **clonus/hyperreflexia (Serotonin)** + autonomic lability + drug trigger/stop | Rhabdomyolysis, AKI, DIC, hyperthermic cardiovascular collapse, death |
+| **GBS / Myasthenic Crisis / TPP** | Functional leg weakness, severe fatigue, or benign myalgia | **Ascending areflexia (GBS)**, **bulbar/neck fatigue (MG)**, **young male + $\text{K}^+ < 2.5$ (TPP)**, **SBC $< 20$** | Sudden hypercapnic respiratory arrest or hypokalemic ventricular arrhythmia |
+| **Generalized Tetanus** | TMJ disorder, dental abscess, acute dystonia, or seizure | **Trismus + risus sardonicus + painful stimulus-triggered spasms** with intact consciousness | Laryngospasm, hypoxic arrest, refractory autonomic storm |
+| **Diabetic Striatopathy & Acute Basal Ganglia Stroke** | Focal seizure, functional jerks, or tardive dyskinesia | **Abrupt unilateral hemichorea–hemiballismus** + extreme nonketotic hyperglycemia (or vascular risk) | Physical exhaustion, rhabdomyolysis, missed acute stroke intervention |
+| **Wilson Disease & Drug Parkinsonism (Flunarizine/Metoclopramide)** | Essential tremor, anxiety, or "idiopathic Parkinson disease" | **Age $< 40\text{ yr}$ + liver/KF ring** (Wilson); **symmetric akinesia + flunarizine/metoclopramide use** | Irreversible cirrhosis/neurologic disability (Wilson); unnecessary lifelong L-dopa (drug PD) |
+| **Normal Pressure Hydrocephalus (NPH)** | Alzheimer dementia or "normal aging gait" | **Magnetic wide-based gait** (with intact supine cycling) + urinary urgency + cognitive slowing | Preventable wheelchair dependence and recurrent injurious falls |
+| **Cervical Myelopathy / Cord Compression** | Peripheral neuropathy or osteoarthritic gait slowing | **Bilateral spastic/scissoring gait + brisk DTRs + Babinski+ + sensory level/sphincter changes** | Permanent paraplegia/quadriplegia if decompression is delayed |
+
+: Catastrophic emergencies and high-yield treatable masqueraders not to miss in Internal Medicine. {#tbl-movement-catastrophic .striped .hover tbl-colwidths="[24,20,30,26]"}
+
+::: {.callout-tip}
+## High-Yield Red-Flag Filter: `R-A-C-E`
+Before labeling any tremor, stiffness, gait slowing, or weakness benign, screen **`R-A-C-E`**:
+
+* **R** — **Rigidity or clonus + fever** (NMS, Serotonin Syndrome, ITB/L-dopa withdrawal, tetanus)
+* **A** — **Acute ascending, bulbar, or respiratory weakness** (GBS, myasthenic crisis, TPP — check SBC & $\text{K}^+$!)
+* **C** — **Chorea, asterixis, or acute dystonia** (diabetic striatopathy, basal ganglia stroke, hepatic/uremic encephalopathy, drug toxicity)
+* **E** — **Early falls, young-onset ($< 40\text{ yr}$), or asymmetric myelopathy** (PSP/MSA, Wilson disease, treatable NPH, cervical cord compression)
+:::
+
+### Bedside Triage: Benign Variants vs. Catastrophic & Treatable Masqueraders
+
+```{mermaid}
+flowchart LR
+    A["Motor, Gait or<br/>Movement Complaint"] --> B{"Any R-A-C-E<br/>Red Flag?"}
+    B -->|"Yes: Fever + Rigidity/Clonus<br/>or Acute Weakness/Trismus"| C["Emergent Stabilization<br/>Airway/SBC, Stat K+/Glucose,<br/>Stop Culprit / Cooling / HTIG,<br/>Urgent Head/Spine Imaging"]
+    B -->|"Yes: Subacute/Young/Falls<br/>or Drug Exposure"| D["Targeted Reversible Workup<br/>Full Drug Audit (Flunarizine),<br/>Wilson/B12/TSH Panel,<br/>Brain MRI & NPH Tap Test"]
+    B -->|"No R-A-C-E Flags"| E{"Positive Rule-In Sign<br/>or Classic Stable Pattern?"}
+    E -->|"Yes (ET, Physiologic,<br/>Benign Fasciculation, Hoover+)"| F["Reassure & Conservative Care<br/>Trigger Reduction, PT/Fall Safety,<br/>Routine Outpatient Follow-Up"]
+    E -->|"Uncertain / Progressive"| D
+```
+
+![Visual mnemonic comparison poster distinguishing benign variants and stable movement complaints from catastrophic and treatable masqueraders, anchored by the R-A-C-E red-flag filter.](images/visual_mnemonic_benign_vs_catastrophic_movement.png){#fig-visual-mnemonic-benign-catastrophic-movement width="98%" fig-alt="Side-by-side medical comparison poster contrasting six benign stable movement conditions in green against six catastrophic and treatable masqueraders in red, with a bottom R-A-C-E red-flag filter banner."}
+
+---
+
+## Evidence-Based Physical Diagnosis
+
+Bedside motor and movement signs operate probabilistically rather than as binary absolutes. Apply **McGee's bedside likelihood ratio (LR) rule** to translate findings into post-test probability shifts [@mcgee_2002; @mcgee_2018]:
+
+| Likelihood Ratio ($\text{LR}+$ or $\text{LR}-$) | Approximate Shift in Diagnostic Probability | Bedside Interpretation |
+|---|---|---|
+| $\text{LR}+ \ge 10$ / $\text{LR}- \le 0.1$ | $+45\%$ / $-45\%$ | Large, often decisive shift (strong rule-in / rule-out) |
+| $\text{LR}+ \approx 5$ / $\text{LR}- \approx 0.2$ | $+30\%$ / $-30\%$ | Moderate clinically meaningful shift |
+| $\text{LR}+ \approx 2$ / $\text{LR}- \approx 0.5$ | $+15\%$ / $-15\%$ | Small shift; must combine with history and other signs |
+| $\text{LR} \approx 1.0$ | $0\%$ | No diagnostic value in isolation |
+
+: McGee's simplified bedside likelihood ratio translation guide [@mcgee_2002]. {#tbl-movement-mcgee-rule .striped .hover tbl-colwidths="[30,30,40]"}
+
+### Diagnostic Accuracy of Key Gait, Motor & Movement Examination Findings
+
+| Target Condition & Bedside Finding | Sensitivity | Specificity | $\text{LR}+$ | $\text{LR}-$ | Bedside Takeaway |
+|---|---|---|---|---|---|
+| **Idiopathic Parkinson Disease:** Asymmetric rest tremor [@rao_2003; @mcgee_2018] | $65$–$75\%$ | $82$–$95\%$ | $4.0$–$10.0$ | $0.3$–$0.4$ | Strong rule-in when paired with bradykinesia; absence does not exclude akinetic-rigid PD |
+| **Idiopathic Parkinson Disease:** Bradykinesia (MDS core criterion) [@postuma_2015] | $88$–$98\%$ | $65$–$80\%$ | $2.8$–$4.5$ | $0.05$–$0.2$ | Essential prerequisite—absence argues strongly against parkinsonism |
+| **Idiopathic Parkinson Disease:** Cogwheel rigidity [@rao_2003; @mcgee_2018] | $70$–$85\%$ | $70$–$85\%$ | $2.8$–$4.5$ | $0.2$–$0.4$ | Useful supporting sign; enhance sensitivity using Froment activation |
+| **Idiopathic Parkinson Disease:** MDS clinical criteria (movement specialist vs. general clinician) [@postuma_2015] | $90$–$95\%$ (specialist) | $85$–$92\%$ (specialist) | $6.0$–$11.0$ | $0.06$–$0.12$ | Accuracy drops to $\sim 75\%$ in non-specialists, largely due to missed **drug-induced** and atypical parkinsonism |
+| **Focal Cerebral / UMN Lesion:** Pronator drift [@mcgee_2018] | $45$–$60\%$ | $94$–$98\%$ | $9.6$ | $0.45$–$0.55$ | High rule-in value for subtle contralateral pyramidal lesion; insensitive alone |
+| **Focal Cerebral / UMN Lesion:** Babinski sign [@mcgee_2018] | $35$–$55\%$ | $95$–$99\%$ | $8.5$–$15.0$ | $0.5$–$0.65$ | Classic high-specificity UMN marker; absent in acute stroke/spinal shock |
+| **Focal Cerebral / UMN Lesion:** Asymmetric hyperreflexia [@mcgee_2018] | $40$–$65\%$ | $85$–$95\%$ | $4.0$–$7.0$ | $0.4$–$0.6$ | Side-to-side asymmetry is far more diagnostic than bilaterally brisk reflexes |
+| **Cervical Myelopathy / UMN:** Hoffmann's sign [@mcgee_2018] | $45$–$60\%$ | $75$–$85\%$ | $2.2$–$3.5$ | $0.5$–$0.7$ | Weak standalone test; meaningful primarily when **asymmetric** or combined with gait/Babinski signs |
+| **Serotonin Syndrome:** Hunter Serotonin Toxicity Criteria [@dunkley_2003] | $84\%$ | $97\%$ | $28.0$ | $0.16$ | Superior accuracy over Sternbach criteria; **spontaneous, inducible, or ocular clonus** drives specificity |
+| **Functional Leg Weakness:** Positive Hoover's sign [@daum_2014; @espay_2018] | $63$–$94\%$ | $95$–$100\%$ | $> 15.0$ | $0.06$–$0.37$ | Robust positive rule-in sign; avoids unnecessary diagnostic escalation when organic red flags are absent |
+| **Functional Tremor:** Tremor entrainment / distractibility [@daum_2014; @espay_2018] | $70$–$90\%$ | $90$–$100\%$ | $> 10.0$ | $0.1$–$0.3$ | Confirms functional tremor mechanism; test both contralateral tapping and serial subtraction |
+| **Geriatric Fall Risk:** Timed Up and Go (TUG $\ge 12$–$13.5\text{ s}$) [@barry_2014] | $31$–$60\%$ | $74$–$88\%$ | $1.8$–$3.0$ | $0.5$–$0.8$ | Modest standalone fall predictor (high false-negative rate); best used as a **mobility screening gateway** alongside gait quality |
+| **Geriatric Frailty / Adverse Outcomes:** Gait speed $< 0.8\text{ m/s}$ [@cruz_jentoft_2019] | $65$–$85\%$ | $65$–$80\%$ | $2.2$–$3.8$ | $0.25$–$0.45$ | Strong, reproducible bedside vital sign for severe sarcopenia, disability, and mortality |
+| **Hypothyroidism:** Delayed Achilles reflex relaxation (Woltman's sign) [@indra_2004; @mcgee_2018] | $48$–$77\%$ | $86$–$95\%$ | $3.4$–$7.5$ | $0.3$–$0.6$ | High specificity when clearly seen; normal reflex does not exclude subclinical/mild hypothyroidism |
+| **Sensory Ataxia (Proprioceptive Loss):** Positive Romberg's sign [@mcgee_2018] | $55$–$75\%$ | $85$–$95\%$ | $4.5$–$8.0$ | $0.3$–$0.5$ | Useful to separate dorsal column/large-fiber neuropathy from cerebellar ataxia |
+
+: Evidence-based diagnostic accuracy of bedside gait, motor, and movement examination findings. {#tbl-movement-ebpd .striped .hover tbl-colwidths="[22,10,10,10,10,38]"}
+
+### Key Diagnostic Limitations to Keep in Mind
+
+* **Low Standalone Specificity of Primitive/Release Signs:** *Myerson's glabellar tap* and *bilateral symmetric Hoffmann's signs* occur frequently in healthy anxious adults or non-specific dementia and must never anchor a diagnosis in isolation [@mcgee_2018].
+* **TUG False Negatives for Single Falls:** A fast TUG ($< 12\text{ s}$) does **not** rule out future falls in older adults with orthostatic hypotension, visual impairment, polypharmacy, or environmental hazards [@barry_2014].
+* **Medication Anchoring Bias:** Prematurely diagnosing "idiopathic Parkinson disease" without checking for **flunarizine, cinnarizine, metoclopramide, or antipsychotics** is one of the most common preventable diagnostic errors in Internal Medicine clinics across Indonesia [@shin_2012].
+* **Positive Rule-In Principle for Functional Disorders:** Functional movement disorders and functional weakness must be diagnosed using reproducible **positive bedside signs** (*Hoover's sign*, *tremor entrainment*, *distractibility*)—never merely because a scan is normal or symptoms appear unusual [@espay_2018].
+
+---
+
+## Special Populations
+
+| Patient Population | Key Examination Modifications | High-Yield Diagnostic Pitfalls & Priorities |
+|---|---|---|
+| **Older Adults, Geriatric & Dementia Patients** | Always perform active **fall spotting**; assess TUG, $4\text{-m}$ gait speed, and 5x Sit-to-Stand; evaluate supine leg cycling if unable to initiate walking | **Paratonia (*gegenhalten*)** mimics parkinsonian rigidity; **polypharmacy** (anticholinergics, sedatives, flunarizine) drives falls/parkinsonism; screen **treatable NPH** vs. vascular parkinsonism |
+| **Critically Ill / ICU & Bedbound Patients** | Skip standing gait; perform MRC sum-score ($12$ muscle groups, max $60$; $< 48$ = **ICU-Acquired Weakness**), test ankle clonus, plantar response, and milkmaid's grip/hip asterixis in bed | **Critical Illness Polyneuropathy/Myopathy (CIP/CIM)** causes ventilator weaning failure [@kress_2014]; **cefepime/uremic myoclonus** mimics non-convulsive seizures; check SBC/NIF prior to extubation |
+| **Diabetes, Cirrhosis & Chronic Kidney Disease (CKD)** | Pair motor exam with $128\text{ Hz}$ vibration, monofilament, Romberg, and sustained wrist extension for asterixis; inspect for diabetic foot ulcers before gait tests | **Diabetic striatopathy** (abrupt hemichorea with nonketotic hyperglycemia) [@chua_2020]; hepatic/uremic **asterixis**; **gabapentin/cefepime myoclonus** in low eGFR; **Restless Legs Syndrome (RLS)** in CKD/iron deficiency [@allen_2014] |
+| **Young Adults ($< 40\text{ yr}$) & Adolescents** | Always examine cornea (refer for slit-lamp KF ring), liver/spleen, cardiac murmurs, and thyroid; test wing-beating tremor posture | **Mandatory rule-out of Wilson disease** [@schilsky_2022]; screen **Sydenham chorea** (rheumatic fever), **TPP** (young Asian males with hypokalemic paralysis), SLE/APS chorea, and acute drug dystonia |
+| **Indonesian Tropical & Endemic Settings** | Screen vaccination status, puncture/foot wounds, herbal/*jamu* steroid use, and over-the-counter vertigo/antiemetic pills | **Generalized tetanus** (trismus/opisthotonus) [@yen_2020]; **Sydenham chorea**; **organophosphate** fasciculations/cholinergic weakness; **thiamine (beriberi)/$\text{B}_{12}$** neuropathy; **flunarizine** parkinsonism & **jamu-steroid** proximal myopathy |
+| **Psychiatric Patients & Dopaminergic / Serotonergic Users** | Perform baseline and serial **AIMS** screening for tardive dyskinesia, assess subjective/objective **akathisia** (Barnes scale), and check ankle/ocular clonus + vitals whenever fever or agitation arises | **Akathisia** is frequently misdiagnosed as worsening psychosis—increasing antipsychotics worsens it catastrophically; **DLB** patients suffer life-threatening sensitivity to haloperidol; verify exact L-dopa schedules during admissions |
+
+: Tailored bedside motor and movement examination considerations across high-risk Internal Medicine populations. {#tbl-movement-special-pop .striped .hover tbl-colwidths="[22,36,42]"}
+
+---
+
+## Clinical Pearls & Bedside Diagnostic Tools Integration
+
+::: {.callout-note}
+## High-Yield Internal Medicine Ward & ED Clinical Pearls
+* **Audit the Medication List Before Diagnosing Parkinson Disease:** In Indonesian outpatient and inpatient practice, chronic **flunarizine/cinnarizine** (for dizziness/migraine), **metoclopramide**, and antipsychotics are leading reversible causes of symmetric parkinsonism [@shin_2012].
+* **Clonus = Serotonin; Lead-Pipe + Hyporeflexia = NMS:** Both syndromes cause fever, delirium, and autonomic storm, but **spontaneous/inducible/ocular clonus and $4+$ lower-limb hyperreflexia** point strongly to Serotonin Syndrome (Hunter criteria), whereas **diffuse lead-pipe rigidity, blunted reflexes, and soaring CK** point to NMS [@dunkley_2003; @gurrera_2011].
+* **Sudden Hemichorea in an Older Diabetic Patient = Stat Glucose & Head CT:** **Diabetic striatopathy** produces dramatic unilateral chorea–ballism with nonketotic hyperglycemia and contralateral putaminal hyperdensity on CT / T1-MRI—often reversible with aggressive glycemic control [@chua_2020].
+* **Every Movement Disorder Under Age $40$ Gets a Wilson Workup:** Never dismiss tremor, dysarthria, or focal dystonia in a young adult as stress or essential tremor without checking ceruloplasmin, LFTs, $24\text{-h}$ urine copper, and slit-lamp exam [@schilsky_2022].
+* **Young Asian Male + Acute Flaccid Quadriparesis = Check $\text{K}^+$ & TSH Immediately:** **Thyrotoxic Periodic Paralysis (TPP)** mimics GBS at first glance; treat with **propranolol** and cautious KCl to avoid lethal **rebound hyperkalemia** [@kung_2006].
+* **Single-Breath Count Beats Pulse Oximetry in GBS & Myasthenic Crisis:** An alert patient with $\text{SpO}_2$ $99\%$ and an **SBC dropping from $24$ to $12$** is heading toward sudden hypercapnic arrest—escalate airway monitoring early [@leonhard_2019; @gilhus_2016].
+:::
+
+::: {.callout-tip}
+## High-Yield Bedside Mnemonic: Drug Triggers of Movement Syndromes (`F-M-A-C-S`)
+* **F** — **Flunarizine / cinnarizine** $\rightarrow$ symmetric drug-induced parkinsonism (highly prevalent in Indonesia)
+* **M** — **Metoclopramide / antipsychotics** $\rightarrow$ acute dystonia, akathisia, parkinsonism, tardive dyskinesia, NMS
+* **A** — **Antidepressants (SSRI/SNRI) + Tramadol / Linezolid** $\rightarrow$ Serotonin Syndrome (clonus + hyperreflexia + fever)
+* **C** — **Cefepime / Gabapentin / Opioids (in CKD)** $\rightarrow$ encephalopathy + multifocal myoclonus/asterixis
+* **S** — **Steroids / Statins** $\rightarrow$ proximal limb-girdle myopathy (Gowers' sign, normal DTRs)
+:::
+
+### Correlation: Bedside Examination $\leftrightarrow$ Scales, Labs & Neurodiagnostics
+
+| Bedside Tool / Diagnostic Modality | Primary Bedside Trigger | Key Parameter / Cutoff | Direct Clinical Decision Impact |
+|---|---|---|---|
+| **TUG, $4\text{-m}$ Gait Speed & Pull Test** | Geriatric mobility decline, recurrent falls, suspected NPH or PD | TUG $\ge 12$–$13.5\text{ s}$; speed $< 0.8\text{ m/s}$; 5x STS $> 15\text{ s}$; Pull $\ge 3$ steps | Triggers multifactorial fall intervention, PT/assistive device prescription, or pre/post CSF tap-test quantification in NPH |
+| **Archimedes Spiral & Handwriting** | Unclear tremor phenotype or early parkinsonism | Micrographia (PD); unidirectional oscillation axis (ET); chaotic variable spiral (functional/cerebellar) | Rapid, zero-cost bedside documentation tracking tremor severity and medication response |
+| **Single-Breath Count (SBC), FVC & NIF** | Suspected GBS, myasthenic crisis, botulism, or acute generalized weakness | **SBC $< 20$** (alert); **SBC $< 10$–$15$**, FVC $< 20\text{ mL/kg}$, NIF worse than $-30\text{ cmH}_2\text{O}$ ("$20/30/40$ rule") | Guides ICU transfer and proactive elective intubation before $\text{SpO}_2$ desaturation [@leonhard_2019] |
+| **Targeted Metabolic / Toxic Lab Panel** | Acute weakness, chorea, tremor, myoclonus, rigidity, or young-onset movement disorder | $\text{K}^+$, $\text{Mg}^{2+}$, $\text{Ca}^{2+}$, glucose/ketones, **TSH/FT4**, **CK**, LFTs/ammonia, creatinine, $\text{B}_{12}$, **ceruloplasmin/$24\text{-h}$ urine Cu** | Rapidly diagnoses TPP, diabetic striatopathy, NMS rhabdomyolysis, hepatic/uremic asterixis, $\text{B}_{12}$ deficiency, and Wilson disease |
+| **Head CT, Brain/Spine MRI & DaTscan** | Focal/acute movement onset, NPH triad, spastic myelopathy, or diagnostic uncertainty (PD vs. ET/drug PD) | Putaminal CT/T1 hyperdensity (diabetic striatopathy); Evans index $> 0.3$ (NPH); midbrain atrophy (PSP); cord compression (MRI); abnormal striatal DaT (degenerative PD vs. normal in ET/drug PD) | Rules out stroke/mass/myelopathy emergently; differentiates degenerative parkinsonism from drug-induced/ET when clinical doubt persists |
+| **EMG / NCS & Slit-Lamp Ophthalmoscopy** | Ambiguous LMN vs. NMJ vs. myopathy weakness; any movement disorder age $< 40\text{ yr}$ | Demyelinating/axonal conduction block (GBS); decremental RNS (MG); myopathic MUAPs; golden-brown **Kayser–Fleischer ring** | Confirms neuromuscular localization and confirms corneal copper deposition in $> 95\%$ of neurologic Wilson disease [@schilsky_2022] |
+
+: Integration of bedside functional scales, targeted laboratories, neuroimaging, and electrodiagnostics. {#tbl-movement-tools .striped .hover tbl-colwidths="[22,22,26,30]"}
+
+### Bedside Action Matrix: From Finding $\rightarrow$ Immediate Test, Lab & Urgent Action
+
+| Dominant Bedside Finding | Immediate Bedside Test | Priority Lab Panel | Urgent Imaging / Consultation |
+|---|---|---|---|
+| **Fever + Rigidity or Clonus** | Check ankle & ocular clonus, bowel sounds, medication chart (last $72\text{ h}$) | CK, CBC, Cr/BUN, electrolytes, LFTs, VBG/lactate, myoglobin | Stop culprit; cool + IV fluids; ICU/toxicology; head CT/LP only if CNS infection possible |
+| **Acute Flaccid Quadriparesis** | **Single-Breath Count**, neck flexor power, sensory level, ECG | **Stat $\text{K}^+$**, $\text{Mg}^{2+}$, $\text{PO}_4^{3-}$, TSH/FT4, CK | If $\text{K}^+$ normal: serial FVC/NIF, Neurology/ICU (GBS/MG), spine MRI if sensory level/sphincter signs |
+| **Abrupt Unilateral Chorea / Ballism** | Fingerstick glucose, NIHSS focal screen, cardiac auscultation | Venous glucose, $\text{HbA}_{1\text{c}}$, ketones, TSH, ANA/APS (if young) | **Urgent non-contrast head CT** (diabetic striatopathy vs. basal ganglia stroke) $\rightarrow$ brain MRI |
+| **New Parkinsonism / Shuffling Gait** | Full **drug reconciliation** (flunarizine/metoclopramide), orthostatic BP, vertical gaze, Pull test, TUG | TSH, $\text{B}_{12}$, LFTs (+ ceruloplasmin if $< 40\text{ yr}$) | Brain MRI if atypical signs, early falls, or NPH magnetic gait; withdraw offending dopamine blocker |
+| **Trismus + Stimulus Spasms** | Gentle jaw/abdomen inspection (**minimize noise/light provocation**), wound inspection | CK, electrolytes, renal panel (clinical diagnosis—do not await culture) | **Immediate ICU/Anesthesia airway standby**, HTIG, metronidazole, benzodiazepines/$\text{MgSO}_4$ |
+| **DBS / ITB Pump Deterioration** | Inspect skin/scar/pocket, verify programmer battery or pump refill card/alarm | CK, electrolytes, lactate, blood cultures (if hardware infection) | **Urgent Neurosurgery / Movement Specialist**; NO unapproved MRI or monopolar cautery (DBS); emergent benzos + baclofen (ITB withdrawal) |
+
+: Rapid point-of-care action matrix linking bedside motor and movement findings to immediate diagnostic and therapeutic escalation. {#tbl-movement-action-matrix .striped .hover tbl-colwidths="[22,24,24,30]"}
+
+---
+
+## Syndromic Bedside Algorithms
+
+### Rapid Bedside Clinical Profiles
+
+::: {.panel-tabset}
+
+#### Hypokinetic / Parkinsonism
+* **Idiopathic PD:** Asymmetric bradykinesia (sequence decrement) + $4$–$6\text{ Hz}$ rest tremor and/or cogwheel rigidity, sustained levodopa response, no early falls/dysautonomia.
+* **Drug-Induced (Indonesia Priority):** Symmetric akinetic-rigid syndrome, minimal rest tremor, active/recent **flunarizine, cinnarizine, metoclopramide**, antipsychotics, or valproate.
+* **Parkinson-Plus:** Early severe orthostatic hypotension/incontinence (**MSA**); vertical downgaze palsy + early backward falls + applause sign (**PSP**); alien limb + asymmetric apraxia (**CBD**); early visual hallucinations + neuroleptic hypersensitivity (**DLB**).
+* **NPH / Vascular:** Wide-based **magnetic gait** with upright trunk, preserved arm swing & smooth supine cycling + incontinence + dementia (NPH) vs. stepwise vascular lower-body parkinsonism.
+
+#### Tremor Profiles
+* **Rest ($4$–$6\text{ Hz}$):** Asymmetric pill-rolling, dampens on reach, re-emerges after posture pause $\rightarrow$ **PD**.
+* **Postural/Kinetic ($6$–$12\text{ Hz}$):** Bilateral hands $\pm$ head/voice, alcohol-responsive, axis-aligned spiral, no bradykinesia $\rightarrow$ **Essential Tremor**.
+* **Enhanced Physiologic ($8$–$12\text{ Hz}$):** Fine, symmetric, paper-amplified $\rightarrow$ **Hyperthyroidism, $\beta$-agonists, caffeine, alcohol withdrawal, lithium/valproate**.
+* **Cerebellar ($3$–$5\text{ Hz}$):** Terminal crescendo overshoot on finger-to-nose + dysmetria $\rightarrow$ **Cerebellar stroke/MS/alcohol/phenytoin**.
+* **Wing-Beating ($2$–$5\text{ Hz}$):** Coarse proximal flapping on abducted-flexed arms + age $< 40$ + liver/KF ring $\rightarrow$ **Wilson Disease**.
+* **Functional:** Sudden onset, variable frequency, **positive entrainment & distractibility**.
+
+#### Hyperkinetic Profiles
+* **Chorea / Hemiballismus:** Irregular flowing jerks or violent proximal flinging, milkmaid's grip $\rightarrow$ **Diabetic Striatopathy** (elderly DM + high glucose), basal ganglia stroke, **Sydenham chorea**, SLE/APS, Huntington.
+* **Dystonia:** Sustained twisting posture $\pm$ sensory trick $\rightarrow$ **Acute drug dystonia** (metoclopramide/antipsychotics), Wilson disease, tardive/focal dystonia.
+* **Myoclonus & Asterixis:** Sudden positive shock jerks (**cefepime, gabapentin, opioids, uremia**) vs. sudden negative extensor flaps (**hepatic, uremic, hypercapnic encephalopathy**).
+* **Akathisia vs. Tics:** Inner restlessness + leg pacing after dopamine blockers (akathisia) vs. brief stereotyped movements preceded by premonitory urge and briefly suppressible (tics).
+
+#### Acute Weakness / Gait Loss
+* **UMN (Stroke / Myelopathy):** Hemiplegic circumduction or bilateral spastic scissoring, brisk DTRs, Babinski+, sensory level (cord).
+* **GBS (AIDP/AMAN):** Symmetric ascending flaccid weakness, **areflexia**, normal/mild sensory symptoms, **ventilatory & autonomic risk**.
+* **Myasthenic Crisis:** Fatigable ocular, **bulbar** (dysphagia/dysarthria), and neck flexor weakness, **normal DTRs**, intact sensation.
+* **TPP (Asian Male):** Acute post-carbohydrate/overnight proximal-predominant flaccid quadriparesis, hyporeflexia, **$\text{K}^+ < 2.5\text{ mEq/L}$**, tachycardia, suppressed TSH.
+* **Myopathy:** Symmetric proximal limb-girdle weakness, Gowers' sign, Trendelenburg gait, preserved DTRs (steroids, statins, hypothyroidism, inflammatory myositis).
+
+#### Movement Emergencies
+* **NMS:** Dopamine blocker + fever + **lead-pipe rigidity** + **hyporeflexia** + high CK ($1$–$3\text{ d}$).
+* **Serotonin Syndrome:** Serotonergic combo (SSRI + **tramadol/linezolid**) + fever + **spontaneous/inducible/ocular clonus** + **$4+$ hyperreflexia** + diarrhea ($< 24\text{ h}$).
+* **Generalized Tetanus:** Dirty wound + **trismus + risus sardonicus + painful reflex spasms** + intact sensorium.
+* **Acute Dystonia:** Metoclopramide/antipsychotic + acute oculogyric crisis/torticollis/laryngospasm.
+* **Withdrawal Storms:** Abrupt **levodopa stop** (Parkinsonism-Hyperpyrexia) or **empty ITB pump** (rebound spasticity + pruritus + seizures).
+
+:::
+
+### Algorithm 1: Febrile Rigidity / Clonus & Acute Movement Emergency Triage
+
+```{mermaid}
+flowchart LR
+    A["Febrile Rigidity, Spasms<br/>or Acute Movement Crisis"] --> B{"Dominant Neuromuscular<br/>& Trigger Pattern?"}
+    B -->|"Clonus (Spont/Induc/Ocular)<br/>+ Hyperreflexia + SSRI/Tramadol/Linezolid"| C["Serotonin Syndrome (Hunter)<br/>Stop Agents, Cooling, IV Benzo,<br/>Cyproheptadine"]
+    B -->|"Lead-Pipe Rigidity + Hyporeflexia<br/>+ High CK + Dopamine Blocker"| D["Neuroleptic Malignant Syndrome<br/>Stop Blocker, Cooling, IV Fluids,<br/>Bromocriptine / Dantrolene"]
+    B -->|"Trismus + Risus Sardonicus<br/>+ Stimulus Spasms (Alert)"| E["Generalized Tetanus<br/>Quiet Room, Airway Standby,<br/>HTIG, Metronidazole, Benzo/MgSO4"]
+    B -->|"Stopped L-Dopa or<br/>Empty ITB Pump"| F["Withdrawal Storm<br/>Restore L-Dopa Immediately OR<br/>IV Benzo + Oral Baclofen + Pump Rescue"]
+```
+
+### Algorithm 2: Acute Generalized Weakness & Respiratory-Risk Triage
+
+```{mermaid}
+flowchart LR
+    A["Acute Generalized Weakness<br/>Check SBC, Neck Flexors, ECG,<br/>Stat K+ & Sensory Level"] --> B{"Spinal Sensory Level<br/>or Sphincter / UMN Signs?"}
+    B -->|"Yes"| C["Suspected Acute Myelopathy<br/>Emergent Spine MRI +<br/>Neurosurgery / Steroids if Indicated"]
+    B -->|"No (Flaccid / Pure Motor)"| D{"Stat Serum K+ &<br/>Reflex / Bulbar Pattern?"}
+    D -->|"K+ < 2.5 + Young Male /<br/>Tachycardia / High-Carb Trigger"| E["Thyrotoxic Periodic Paralysis<br/>Check TSH/FT4; Propranolol +<br/>Cautious KCl (Watch Rebound K+!)"]
+    D -->|"Normal K+ + Ascending<br/>Areflexia (Legs -> Arms)"| F["Guillain-Barre Syndrome<br/>Serial SBC/FVC/NIF, ICU Standby,<br/>LP/NCS, IVIG or PLEX"]
+    D -->|"Normal K+ + Fatigable<br/>Ocular/Bulbar + Normal DTR"| G["Myasthenic Crisis / Botulism<br/>Serial SBC/FVC/NIF, Early Airway,<br/>Hold Pyridostigmine if Intubated, IVIG/PLEX"]
+```
+
+### Algorithm 3: Parkinsonism & Shuffling / Magnetic Gait Workup
+
+```{mermaid}
+flowchart LR
+    A["Bradykinesia / Rigidity<br/>or Shuffling / Magnetic Gait"] --> B{"Medication Audit:<br/>Flunarizine, Metoclopramide,<br/>Antipsychotics, Valproate?"}
+    B -->|"Yes (Often Symmetric,<br/>No Rest Tremor)"| C["Suspected Drug-Induced<br/>Parkinsonism<br/>Withdraw Culprit & Follow 3-12 mo"]
+    B -->|"No Culprit Drug"| D{"Red Flags: Early Falls,<br/>Vertical Gaze, Orthostasis,<br/>Magnetic Gait + Incontinence?"}
+    D -->|"Magnetic Gait + Incontinence<br/>+ Cognitive Decline"| E["Suspected NPH<br/>Brain MRI (Ventriculomegaly) +<br/>High-Volume CSF Tap Test (Pre/Post TUG)"]
+    D -->|"Early Falls / Gaze Palsy /<br/>Severe Orthostasis / Hallucinations"| F["Atypical Parkinsonism<br/>PSP / MSA / CBD / DLB<br/>MRI + Avoid Typical Antipsychotics"]
+    D -->|"Asymmetric Rest Tremor +<br/>Decrement, No Red Flags"| G["Idiopathic Parkinson Disease<br/>MDS Criteria; Check Wilson if < 40 yr;<br/>Trial Levodopa Response"]
+```
+
+### Algorithm 4: Bedside Tremor Classification
+
+```{mermaid}
+flowchart LR
+    A["Rhythmic Tremor<br/>Assess Rest, Posture,<br/>Wing-Beating, Kinetic & Spiral"] --> B{"Dominant Activation<br/>State?"}
+    B -->|"Maximal at Rest (4-6 Hz)<br/>Asymmetric Pill-Rolling"| C["Parkinsonian Tremor<br/>Check Bradykinesia, Rigidity<br/>& Drug Audit (PD vs Drug PD)"]
+    B -->|"Postural / Kinetic<br/>Bilateral (6-12 Hz)"| D{"Systemic Trigger or<br/>Proximal Wing-Beating?"}
+    D -->|"Hyperthyroid / Beta-Agonist /<br/>Alcohol Withdrawal / Caffeine"| E["Enhanced Physiologic Tremor<br/>Check TSH, Electrolytes & Drugs"]
+    D -->|"Age < 40 + Wing-Beating<br/>+ Liver / Dysarthria"| F["Rule Out Wilson Disease<br/>Slit-Lamp KF Ring, Ceruloplasmin,<br/>24-h Urine Copper"]
+    D -->|"Chronic Familial + Axis Spiral<br/>No Systemic Cause"| G["Essential Tremor<br/>Reassure or Propranolol / Primidone"]
+    B -->|"Terminal Intention Overshoot<br/>OR Positive Entrainment"| H["Cerebellar (Brain MRI/Toxins)<br/>vs. Functional Tremor<br/>(Entrainment + Distractibility)"]
+```
+
+### Algorithm 5: Acute Chorea, Dystonia & Myoclonus / Asterixis Metabolic-Toxic Triage
+
+```{mermaid}
+flowchart LR
+    A["Acute Hyperkinesia:<br/>Chorea, Dystonia, Myoclonus<br/>or Asterixis"] --> B{"Dominant Movement<br/>Phenotype?"}
+    B -->|"Acute Unilateral Chorea /<br/>Hemiballismus"| C["Stat Glucose + Ketones +<br/>Non-Contrast Head CT<br/>Diabetic Striatopathy vs. BG Stroke"]
+    B -->|"Subacute Chorea in Youth<br/>or Autoimmune Clues"| D["Sydenham Chorea (ASO/Echo)<br/>vs. SLE/APS / Hyperthyroidism /<br/>Wilson Disease (< 40 yr)"]
+    B -->|"Acute Painful Focal Twisting<br/>After Antiemetic/Antipsychotic"| E["Acute Dystonic Reaction<br/>IV/IM Diphenhydramine or Benztropine;<br/>Check Airway (Laryngospasm)"]
+    B -->|"Asterixis (Negative Flap) or<br/>Multifocal Positive Myoclonus"| F["Metabolic / Drug Encephalopathy<br/>Check LFT/Ammonia, Cr/eGFR, ABG/CO2,<br/>Stop Cefepime / Gabapentin / Opioids"]
+```
+
+### Algorithm 6: Ataxia, Geriatric Fall Risk & Neuromodulation Device (DBS / ITB) Triage
+
+```{mermaid}
+flowchart LR
+    A["Ataxia, Recurrent Falls,<br/>or Implanted DBS / ITB Pump"] --> B{"Implanted Neuromodulation<br/>Device Present?"}
+    B -->|"Yes (DBS or ITB Pump)"| C["Device Safety & Integrity Check<br/>DBS: Battery/Infection + MRI/Cautery Alert<br/>ITB: Empty Pump = Urgent Withdrawal Rescue"]
+    B -->|"No Device: Assess Ataxia<br/>& Mobility (Fall-Spot!)"| D{"Romberg Test &<br/>Cerebellar Signs?"}
+    D -->|"Romberg+ / Stomping Gait /<br/>Vibration Loss"| E["Sensory Ataxia<br/>Check B12, HbA1c, Neuropathy,<br/>Spine MRI if Myelopathy"]
+    D -->|"Unsteady Eyes Open +<br/>Dysmetria / Nystagmus"| F["Cerebellar Ataxia<br/>Acute = Urgent MRI/Stroke;<br/>Subacute = Alcohol, Phenytoin, Paraneoplastic"]
+    D -->|"No Ataxia: TUG >= 12-13.5 s<br/>or Gait Speed < 0.8 m/s"| G["High Geriatric Fall Risk<br/>Orthostatics, Drug Review, Vision,<br/>PT Strength & Contralateral Cane/Walker Fit"]
+```
+
+---
+
+## Clinical Cases & Self-Assessment
+
+### Case 1: Fever, Agitation, and Lower-Limb Clonus in a Hospitalized Diabetic Ward Patient
+
+A 52-year-old man with type 2 diabetes mellitus and chronic major depression (maintained on sertraline $100\text{ mg}$ daily) is hospitalized for an infected diabetic foot ulcer. Over the last $18\text{ hours}$, his ward regimen was escalated with intravenous **linezolid** for MRSA coverage and oral **tramadol** for wound pain. He becomes acutely agitated, tremulous, and confused. Vitals: Temp $39.2^\circ\text{C}$, HR $130\text{ bpm}$, BP $162/96\text{ mmHg}$, RR $24\text{ /min}$. On exam, he is profusely diaphoretic with dilated pupils, hyperactive bowel sounds, increased lower-limb tone, **$4+$ patellar/Achilles hyperreflexia**, **spontaneous bilateral ankle clonus**, and horizontal **ocular clonus**.
+
+*Questions:* (1) What is the primary bedside diagnosis and which validated criteria confirm it? (2) Which key physical signs distinguish this syndrome from Neuroleptic Malignant Syndrome (NMS)? (3) What are the immediate ward management steps?
+
+::: {.callout-note collapse="true"}
+## Answer & Bedside Reasoning (Case 1)
+1. **Diagnosis:** **Serotonin Syndrome**, confirmed immediately by the **Hunter Serotonin Toxicity Criteria** (exposure to serotonergic agents—sertraline + linezolid [weak MAOI] + tramadol—plus **spontaneous clonus** and **ocular clonus** with agitation/diaphoresis/hyperthermia; $\text{Sens } 84\%, \text{Spec } 97\%$) [@dunkley_2003; @boyer_2005].
+2. **Differentiation From NMS:** Serotonin Syndrome develops **rapidly ($< 24\text{ h}$)** and produces **neuromuscular hyperexcitability** (spontaneous/inducible/ocular clonus, $4+$ lower-limb-predominant hyperreflexia, tremor, mydriasis, hyperactive bowel sounds/diarrhea). In contrast, **NMS** follows dopamine-receptor blockade over **$1$–$3\text{ days}$** and causes uniform **lead-pipe rigidity**, **hyporeflexia**, **absent clonus**, and markedly elevated serum CK [@gurrera_2011].
+3. **Immediate Management:** Discontinue **all** serotonergic agents immediately (switch linezolid to non-serotonergic MRSA therapy such as vancomycin/daptomycin; stop tramadol and sertraline), initiate aggressive external cooling and IV crystalloids, administer **IV benzodiazepines** (lorazepam/diazepam) to control agitation and muscular hyperthermia, and give **cyproheptadine** ($12\text{ mg}$ loading dose orally/NG, then $2\text{ mg}$ every $2\text{ h}$ until response). Avoid physical restraints (worsen isometric rhabdomyolysis).
+:::
+
+---
+
+### Case 2: Acute Overnight Flaccid Quadriparesis in a Young Indonesian Man
+
+A 27-year-old Indonesian man presents to the emergency department at 05:00 AM unable to rise from bed. The previous evening, he played futsal and ate a large late-night rice and sweet-tea meal. He reports mild intermittent palpitations and $4\text{ kg}$ weight loss over $3\text{ months}$ but no recent diarrhea or respiratory infection. Vitals: Temp $36.9^\circ\text{C}$, HR $118\text{ bpm}$ (regular), BP $136/68\text{ mmHg}$, RR $18\text{ /min}$, $\text{SpO}_2$ $99\%$ RA, **Single-Breath Count $28$**. Neurologic exam shows symmetric **flaccid quadriparesis** (hips/shoulders $2/5$, ankles/wrists $3/5$), diminished DTRs ($1+$), flexor plantars, intact sensation without a spinal sensory level, and normal cranial nerves/swallowing. Subtle fine finger tremor was noted prior to paralysis. Stat serum **$\text{K}^+ = 1.9\text{ mEq/L}$**, ECG shows prominent U-waves and QT prolongation, and subsequent **TSH is $< 0.01\text{ mIU/L}$** with elevated FT4.
+
+*Questions:* (1) What is the diagnosis and underlying mechanism? (2) How do bedside findings separate this from Guillain–Barré syndrome (GBS)? (3) What critical therapeutic pitfall must be avoided during potassium replacement?
+
+::: {.callout-note collapse="true"}
+## Answer & Bedside Reasoning (Case 2)
+1. **Diagnosis & Mechanism:** **Thyrotoxic Periodic Paralysis (TPP)**—a classic Internal Medicine emergency strongly overrepresented in young East and Southeast Asian males. Thyroid hormone excess plus post-prandial insulin surge and $\beta_2$-adrenergic stimulation massively upregulate skeletal muscle **$\text{Na}^+/\text{K}^+$-ATPase**, driving abrupt **intracellular $\text{K}^+$ shift** (not true total-body potassium depletion) [@kung_2006].
+2. **Differentiation From GBS:** TPP develops over **hours** (often overnight after high-carbohydrate meals/exercise), exhibits **proximal $>$ distal** flaccid weakness, usually **spares cranial, ocular, and respiratory muscles**, shows hyperadrenergic clues (tachycardia, wide pulse pressure), and is confirmed immediately by **severe hypokalemia** ($\text{K}^+ < 2.5\text{ mEq/L}$) and suppressed TSH. GBS evolves over days, typically ascends distally $\rightarrow$ proximally with areflexia and normal $\text{K}^+$, and frequently threatens ventilation/bulbar function [@leonhard_2019].
+3. **Critical Management Pitfall:** Administer **non-selective $\beta$-blocker (propranolol)** to halt intracellular $\text{K}^+$ shifting and give **cautious, low-dose KCl** ($10$–$20\text{ mEq/h}$ with continuous cardiac telemetry and frequent $\text{K}^+$ checks; avoid dextrose-containing IV fluids!). Overaggressive potassium repletion risks **life-threatening rebound hyperkalemia** once potassium shifts back out of skeletal muscle cells [@kung_2006].
+:::
+
+---
+
+### Case 3: Abrupt Unilateral Flinging Limb Movements in an Elderly Diabetic Woman
+
+A 68-year-old woman with poorly controlled type 2 diabetes mellitus (non-adherent to insulin for $2\text{ months}$) is brought to the ward for $2\text{ days}$ of continuous, wild, involuntary jerking and flinging movements strictly involving her **right arm and right leg**. She is fully alert and exhausted; movements disappear during sleep. Motor strength is $5/5$, reflexes $2+$ symmetric, plantars flexor, and no sensory or cranial nerve deficits are present. Capillary blood glucose is **$495\text{ mg/dL}$** with negative urine ketones and normal venous pH ($7.38$). Non-contrast head CT shows **well-defined hyperdensity in the left putamen** without mass effect or surrounding edema.
+
+*Questions:* (1) What is the diagnosis and neuroanatomic explanation? (2) Why does nonketotic hyperglycemia preferentially trigger this syndrome? (3) What is the cornerstone of management?
+
+::: {.callout-note collapse="true"}
+## Answer & Bedside Reasoning (Case 3)
+1. **Diagnosis & Localization:** **Diabetic Striatopathy** (nonketotic hyperglycemic hemichorea–hemiballismus). The **left putaminal** lesion disrupts contralateral indirect-pathway striatal inhibition, disinhibiting thalamocortical motor output and producing continuous **right-sided** chorea–ballism [@chua_2020].
+2. **Pathophysiology:** Severe nonketotic hyperglycemia causes hyperosmolarity, regional striatal microvascular hypoperfusion, and metabolic depletion of **GABA** (as brain cells rapidly consume acetoacetate/GABA as alternative energy substrates in the absence of ketones), removing striatal GABAergic braking on the thalamus [@chua_2020].
+3. **Management:** **Aggressive glycemic normalization** (IV hydration and insulin infusion/regimen) is the definitive treatment and leads to clinical and radiographic resolution in most patients over days to weeks. Short-term symptomatic dopamine receptor blockade (e.g., haloperidol or risperidone) or benzodiazepines may be added cautiously if violent movements risk injury or rhabdomyolysis.
+:::
+
+---
+
+### Case 4: Rapidly Progressive "Parkinsonism" vs. Treatable Magnetic Gait
+
+*Part A:* A 66-year-old woman is referred to the Internal Medicine clinic for "rapidly progressive Parkinson disease" over $4\text{ months}$. Examination reveals **symmetric** bradykinesia, bilateral mild lead-pipe rigidity, stooped posture, and **absent rest tremor**. Vertical gaze, orthostatic blood pressure, and cognition are normal. Detailed medication review reveals she has taken **flunarizine $10\text{ mg}$ nightly for $14\text{ months}$** prescribed at a local clinic for mild dizziness.
+
+*Part B:* The next patient, a 72-year-old man, presents with $9\text{ months}$ of progressive walking difficulty, urinary urgency/incontinence, and mild short-term memory slowing. He stands with an upright trunk and **wide-based "magnetic" gait** (start hesitation and tiny shuffling steps, TUG $23\text{ s}$), yet exhibits normal arm swing, no rest tremor or cogwheel rigidity, and **smooth bicycling leg movements while supine**.
+
+*Questions:* (1) What is the most likely diagnosis in Part A and how should it be managed? (2) What is the syndrome in Part B and which bedside-to-imaging pathway confirms treatability?
+
+::: {.callout-note collapse="true"}
+## Answer & Bedside Reasoning (Case 4)
+1. **Part A — Drug-Induced Parkinsonism (Flunarizine):** Flunarizine and cinnarizine are calcium-channel blockers with potent striatal $\text{D}_2$-receptor antagonist activity and long tissue half-lives—representing one of the most frequent reversible causes of **symmetric, non-tremor-dominant parkinsonism** in older Indonesian adults [@shin_2012]. Management is **immediate discontinuation of flunarizine** and patient counseling that recovery may take **$3$–$12\text{ months}$** (avoid initiating chronic unnecessary levodopa unless underlying degenerative PD unmasks itself after washout).
+2. **Part B — Normal Pressure Hydrocephalus (NPH):** Demonstrates the classic **Hakim–Adams triad** (magnetic/apraxic gait + urinary urgency/incontinence + subcortical cognitive slowing) with the hallmark dissociation between severe standing gait freezing and intact supine leg cycling [@relkin_2005]. Confirm ventriculomegaly (Evans index $> 0.3$, disproportionately enlarged subarachnoid-space hydrocephalus [DESH]) on brain MRI, followed by a **large-volume lumbar puncture CSF tap test ($30$–$50\text{ mL}$)** with objective pre- and post-tap **TUG / $10\text{-m}$ walk** measurement to identify ventriculoperitoneal shunt responders.
+:::
+
+---
+
+### Case 5: Young-Onset Wing-Beating Tremor and Mild Thrombocytopenia
+
+A 23-year-old male university student presents with $10\text{ months}$ of worsening slurred speech, declining academic performance, right-hand cramping while writing (focal dystonia), and a coarse, violent proximal arm tremor that becomes dramatic when he **abducts his shoulders and flexes his elbows with fingertips near his nose** (*wing-beating tremor*). Routine labs from primary care show platelets $118{,}000\text{ /}\mu\text{L}$ and mildly elevated AST/ALT ($68/74\text{ U/L}$) despite negative viral hepatitis serologies and no alcohol intake.
+
+*Questions:* (1) What single must-not-miss diagnosis explains both the movement disorder and hematologic/hepatic labs? (2) Which specific bedside/ophthalmologic sign and laboratory trio confirm it?
+
+::: {.callout-note collapse="true"}
+## Answer & Bedside Reasoning (Case 5)
+1. **Diagnosis:** **Wilson Disease** (autosomal recessive *ATP7B* copper-transport disorder). Any patient **$< 40\text{ years}$** presenting with unexplained tremor (especially proximal **wing-beating tremor**), dystonia, dysarthria, or parkinsonism—particularly alongside silent portal hypertension/thrombocytopenia or transaminitis—requires mandatory exclusion of Wilson disease [@schilsky_2022].
+2. **Confirmatory Evaluation:** Refer for **slit-lamp ophthalmologic examination** to detect golden-brown **Kayser–Fleischer rings** in Descemet's membrane (present in $> 95\%$ of neurologic Wilson cases), combined with **low serum ceruloplasmin** ($< 20\text{ mg/dL}$), **elevated $24\text{-hour}$ urinary copper excretion** ($> 40$–$100\text{ }\mu\text{g/24 h}$), brain MRI (bilateral basal ganglia/midbrain "face of the giant panda" T2 hyperintensity), and *ATP7B* genetic testing. Lifelong **copper chelation** (D-penicillamine or trientine) and/or **zinc salts** prevents fatal progression.
+:::
+
+---
+
+### Case 6: Lockjaw and Stimulus-Triggered Spasms vs. Cirrhotic Flapping
+
+A 48-year-old Indonesian rice farmer presents to the emergency department $10\text{ days}$ after stepping on a rusty nail while working barefoot; he cleaned the puncture wound at home and has no tetanus booster history. Over $48\text{ hours}$, he developed progressive jaw stiffness (**trismus**—mouth opens $< 1.5\text{ cm}$), fixed grimacing (**risus sardonicus**), board-like abdominal rigidity, and excruciating generalized **opisthotonic extensor spasms** triggered whenever bright overhead lights are switched on or his bed is bumped. He remains fully conscious and terrified between spasms. Vitals: Temp $38.4^\circ\text{C}$, HR $124\text{ bpm}$, BP fluctuating between $178/104$ and $96/60\text{ mmHg}$.
+
+*Questions:* (1) What is the bedside diagnosis and its neurochemical mechanism? (2) What are the immediate five-pillar ED/ICU management priorities? (3) Briefly contrast this with how **hepatic asterixis** presents in a cirrhotic ward patient.
+
+::: {.callout-note collapse="true"}
+## Answer & Bedside Reasoning (Case 6)
+1. **Diagnosis & Mechanism:** **Generalized Tetanus**. *Clostridium tetani* produces **tetanospasmin**, which travels retrogradely along peripheral motor axons to spinal and brainstem inhibitory interneurons, cleaving synaptobrevin and blocking **glycine and GABA** release—causing unopposed alpha-motor neuron firing and autonomic storms [@yen_2020]. Diagnosis is **strictly clinical**.
+2. **Immediate Five-Pillar Management:**
+   * **Airway & Environment:** Early proactive endotracheal intubation/tracheostomy readiness (laryngospasm risk) and placement in a **quiet, darkened ICU room** minimizing tactile/auditory stimuli.
+   * **Neutralize Unbound Toxin:** **Human Tetanus Immunoglobulin (HTIG)** IM immediately (plus start active tetanus toxoid vaccination at a separate site).
+   * **Eradicate Source:** **IV metronidazole** (preferred over penicillin, which antagonizes GABA) + surgical wound debridement *after* HTIG and sedation.
+   * **Control Spasms:** High-dose **IV benzodiazepines** (diazepam/midazolam infusion) $\pm$ neuromuscular blockade if refractory.
+   * **Control Autonomic Instability:** **IV magnesium sulfate ($\text{MgSO}_4$)** infusion (targeting $2$–$4\text{ mmol/L}$ while monitoring patellar reflexes/respiration) and labetalol/morphine as needed.
+3. **Contrast With Hepatic Asterixis:** Unlike tetanus's painful tonic hypertonicity and intact consciousness, **hepatic asterixis** presents in a drowsy/encephalopathic cirrhotic patient as **painless, brief, arrhythmic downward wrist flaps (*negative myoclonus*)** elicited only during active sustained posture against gravity, with normal jaw opening and no stimulus-triggered opisthotonus.
+:::
+
+---
+
+### 10-Domain Gait, Motor & Movement Disorders Physical Examination OSCE Checklist
+
+| Domain | Key Bedside Competency | Completed ($\square$) |
+|---|---|---|
+| **1. Preparation & Safety** | Introduces self, washes hands, explains exam, screens orthostasis/cord safety, positions **active fall-spotting stance** before any standing maneuver | $\square$ |
+| **2. Rest Inspection & Voice** | Observes posture, spontaneous blink rate/hypomimia, voice quality, muscle bulk/fasciculations, and resting involuntary movements (tremor, chorea, dystonia) | $\square$ |
+| **3. Free & Provocative Gait** | Evaluates $3$–$6\text{ m}$ walk (base, stride, arm swing, turns), heel walk, toe walk, and tandem gait; correctly identifies gait pattern | $\square$ |
+| **4. Stance, Romberg & Pull Test** | Executes Romberg (eyes open $\rightarrow$ closed with spotting) and Retropulsion Pull test with clear verbal warning and firm single pull | $\square$ |
+| **5. Geriatric Mobility Metrics** | Properly conducts and interprets **Timed Up and Go (TUG)** ($\ge 12$–$13.5\text{ s}$), **$4\text{-m}$ gait speed** ($< 0.8\text{ m/s}$), or **5x Sit-to-Stand** ($> 15\text{ s}$) | $\square$ |
+| **6. Tone & Bradykinesia** | Differentiates velocity-dependent **spasticity**, **lead-pipe/cogwheel rigidity** (with Froment activation), and **paratonia**; tests finger/foot tapping for **sequence-effect decrement** | $\square$ |
+| **7. Strength, Drift & Ventilatory Screen** | Grades proximal vs. distal **MRC $0$–$5$** power symmetrically, tests **pronator drift**, and performs **Single-Breath Count (SBC)** / NMJ fatigability when acute weakness suspected | $\square$ |
+| **8. Reflexes & Pathologic Signs** | Grades DTRs $0$–$4+$ (with Jendrassik if diminished), tests **sustained ankle clonus** (Hunter criteria/UMN), Babinski, and relaxation phase (Woltman) | $\square$ |
+| **9. Coordination, Tremor & Provocation** | Performs finger-to-nose, heel-to-shin, RAM; classifies tremor across **rest, posture, wing-beating, kinetic & spiral**; screens **asterixis** and positive functional signs (**Hoover / entrainment**) | $\square$ |
+| **10. Synthesis, Drug Audit & Device Safety** | Localizes lesion (UMN/LMN/NMJ/muscle/BG/cerebellum/dorsal column), audits culprit drugs (**flunarizine, metoclopramide, serotonergics**), checks **DBS/ITB/cane fit**, and escalates **R-A-C-E** red flags | $\square$ |
+
+: Ten-domain OSCE competency checklist for gait, posture, motor system, and movement disorders examination. {#tbl-movement-osce .striped .hover tbl-colwidths="[22,68,10]"}
