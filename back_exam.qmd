@@ -1,5 +1,805 @@
-# Back Examination
+# Back, Spine & Flank Physical Examination {#sec-back-exam}
 
-This is a book created from markdown and executable code.
+::: {.callout-note}
+## Core Bedside Questions on the Ward and in the ED
+Every focused examination of the back, spine, and flank in Internal Medicine should rapidly answer four clinical questions:
 
-See @knuth84 for additional discussion of literate programming.
+1. **Is there an acute neurovascular or spinal compression emergency?** (Cauda equina syndrome, acute spinal cord compression, spinal epidural abscess/hematoma, unstable vertebral fracture, or ruptured abdominal aortic aneurysm / acute aortic dissection.)
+2. **Is axial pain mechanical or inflammatory?** (Distinguishing self-limited lumbar strain, facet osteoarthritis, disc herniation, and spinal stenosis from axial spondyloarthritis [axSpA] using ASAS criteria and spinal mobility metrics.)
+3. **Is the pain actually referred from non-spinal viscera or the flank?** (Pyelonephritis, obstructing ureterolithiasis, retroperitoneal hemorrhage, pancreatitis, posterior peptic ulcer, biliary disease, or pre-eruptive thoracolumbar herpes zoster.)
+4. **Are there red flags for spinal infection or malignancy—including tropical/endemic etiologies?** (Tuberculous spondylitis [*Pott's disease*], pyogenic spondylodiscitis from *Staphylococcus aureus* bacteremia or endocarditis, multiple myeloma, or vertebral metastases.)
+:::
+
+---
+
+## Essential Clinical Anatomy {#sec-back-anatomy}
+
+A systematic bedside approach evaluates the posterior torso **level by level**—integrating bony architecture, neural canal transitions, sacroiliac biomechanics, and retroperitoneal visceral projections [@bickley_2021; @leblond_2020].
+
+### Level-by-Level Clinical Anatomy
+
+* **Cervical Spine (C1–C7):** Forms a gentle physiologic lordosis (C2–T2) with maximal mobility; C7 (*vertebra prominens*) marks the surface transition to the thoracic spine. Cervical radiculopathy, myelopathy, and C1–C2 atlantoaxial subluxation (e.g., rheumatoid arthritis) are detailed in the Neck Physical Examination chapter (`neck_exam.qmd`).
+* **Thoracic Spine (T1–T12):** Forms a physiologic posterior convexity (kyphosis, T2–T12) stabilized by the rib cage, limiting flexion and making **non-traumatic thoracic back pain a clinical red flag** for osteoporotic compression fracture, metastatic infiltration, multiple myeloma, or tuberculous spondylitis (*Pott's disease*) [@bickley_2021; @garg_2011]. Visceral pain from the heart, thoracic aorta, esophagus, gallbladder, and pancreas frequently refers to the **T1–T6** or lower thoracic interscapular zones [@leblond_2020].
+* **Lumbar Spine (L1–L5):** Forms a physiologic posterior concavity (lordosis, T12–S1) bearing high axial loads. Over $95\%$ of symptomatic lumbar intervertebral disc herniations occur at **L4–L5** (compressing the traversing L5 root) and **L5–S1** (compressing the traversing S1 root) [@bickley_2021; @mcgee_2018].
+  * **Conus Medullaris & Cauda Equina:** In adults, the spinal cord terminates as the *conus medullaris* at the **L1–L2** vertebral level. Below L1–L2, lumbosacral nerve roots descend within the thecal sac as the *cauda equina* (L2–S5) [@bickley_2021].
+  * **Tuffier's Intercristal Line:** A horizontal line joining the superior borders of both iliac crests intersects the midline at approximately the **L4 spinous process or L4–L5 interspace**, serving as the standard surface landmark for safe lumbar puncture below the conus medullaris (L3–L4 or L4–L5) [@bickley_2021].
+  * **Facet (Zygapophysial) Joints:** Paired posterior synovial joints that resist axial rotation and extension; facet osteoarthritis characteristically worsens with lumbar extension and ipsilateral rotation.
+* **Sacrum, Coccyx & Sacroiliac (SI) Joints:** Five fused sacral vertebrae articulate laterally with the ilia at the **SI joints**, whose inferior-anterior portion is synovial and posterior portion is ligamentous. The **posterior superior iliac spines (PSIS)**—visible as sacral dimples—correspond to the **S2 level** and serve as the anchor for the Modified Schober's test and SI provocation maneuvers [@firestein_2021; @laslett_2005]. Sacral roots **S2–S4** supply perineal ("saddle") sensation and parasympathetic bladder/bowel sphincter control.
+* **Flank, Costovertebral Angle (CVA) & Retroperitoneum:** The **CVA** is the acute angle formed by the inferior border of the 12th rib and the lateral margin of the thoracic-lumbar paraspinal muscles; the kidneys lie retroperitoneally beneath this angle (the right kidney sits slightly lower due to the liver) [@bickley_2021]. Anterior to the lumbar transverse processes lie the **psoas major** and **quadratus lumborum** muscles; tuberculous or pyogenic vertebral infection readily tracks along the psoas sheath to produce a cold or purulent **psoas abscess** pointing toward the groin or flank [@leblond_2020; @khanna_2019].
+
+![Clinical anatomy of the back, spine, and flank showing regional vertebral curves, pathologic deformities (gibbus and scoliosis), conus medullaris and cauda equina levels, posterior surface landmarks (C7, CVA, Tuffier's line, PSIS, SI joints), and key lumbosacral dermatome/myotome signature zones.](images/back_spine_clinical_anatomy.png){#fig-back-spine-anatomy width="98%" fig-alt="Schematic medical illustration of back, spine, and flank clinical anatomy across lateral spine curves, posterior bony and renal landmarks, and L4 to S4 dermatomes"}
+
+| Level / Region | Key Anatomical Landmarks | Primary Pain Generators & Visceral Projections | High-Yield Bedside Correlation |
+| :--- | :--- | :--- | :--- |
+| **Cervical (C1–C7)** | C7 *vertebra prominens*; spinous alignment | Discs, facets, cervical cord (see `neck_exam.qmd`) | Lhermitte's sign, Spurling test, UMN myelopathy |
+| **Thoracic (T1–T12)** | Scapular spine ($\approx$ T3), inferior scapular angle ($\approx$ T7–T8) | Vertebral bodies, costovertebral joints; aorta, heart, pancreas, gallbladder | Focal kyphosis (*gibbus*) in Pott's TB; compression fracture; Boas' sign |
+| **Lumbar (L1–L5)** | Conus medullaris (L1–L2); Tuffier's line (L4–L5); facet joints | L4–L5 / L5–S1 discs, facets, paraspinal muscles; abdominal aorta, retroperitoneum | Modified Schober's test; L4/L5/S1 radiculopathy; safe LP window |
+| **Sacral & SI Joint** | PSIS dimples ($\approx$ S2); sacral hiatus; gluteal cleft | SI joint synovium & ligaments; S2–S4 cauda equina roots | Alternating buttock pain (axSpA); FABER/Gaenslen; saddle anesthesia |
+| **Flank & CVA** | 12th rib margin $\leftrightarrow$ paraspinal border; psoas sheath | Renal capsule, proximal ureter, retroperitoneal fat, psoas muscle | CVA percussion tenderness; Grey Turner's sign; psoas sign / hip flexion contracture |
+
+: Level-by-level clinical anatomy and bedside correlates of the back, spine, and flank. {#tbl-back-anatomy .striped .hover tbl-colwidths="[16,26,30,28]"}
+
+---
+
+## Standard Physical Examination Protocol {#sec-back-protocol}
+
+### Preparation, Exposure & Positioning Sequence
+
+* **Environment & Draping:** Ensure adequate overhead lighting and privacy. Provide an open-back hospital gown exposing the spine from the **occiput/C7 down to the gluteal cleft**, while permitting access to the flanks and lower extremities [@bickley_2021].
+* **Ergonomic Positional Flow:** Organize maneuvers by patient posture to minimize painful repositioning: **Standing $\rightarrow$ Gait $\rightarrow$ Seated $\rightarrow$ Supine $\rightarrow$ Prone/Lateral** [@leblond_2020]. Skip standing or prone maneuvers immediately if acute spinal instability, severe trauma, suspected ruptured AAA, or acute cord compression is present.
+
+```{mermaid}
+%%| fig-cap: "Standard ergonomic sequence for bedside back, spine, and flank examination."
+%%| label: fig-back-exam-workflow
+flowchart LR
+    A["1. Standing & Gait<br/>Alignment, Adam's bend<br/>Heel/toe walk, ROM<br/>Modified Schober's, OWD"] --> B["2. Seated<br/>Skin/flank inspection<br/>Spinal & CVA percussion<br/>Patellar/Achilles DTRs<br/>Seated motor/sensory"]
+    B --> C["3. Supine & Prone<br/>SLR & Crossed SLR<br/>FABER & Gaenslen SIJ<br/>Reverse SLR (prone)<br/>Selective saddle/DRE & devices"]
+```
+
+### Step-by-Step Examination by Modality
+
+::: {.panel-tabset}
+
+#### 1. Stance & Gait
+
+* **General Gait:** Observe stride symmetry, antalgic limp, **wide-based/ataxic gait** (cervical/thoracic myelopathy or lumbar spinal stenosis), or **foot-drop steppage gait** (L5 radiculopathy vs. common peroneal neuropathy).
+* **Functional Myotome Screen:**
+  * **Heel walk:** Tests ankle dorsiflexion (**L4–L5**).
+  * **Toe walk:** Tests ankle plantarflexion (**S1**).
+  * **Single-leg squat / rise from chair:** Screens proximal hip/quadriceps weakness (**L2–L4** or myopathy).
+* **Posterior & Lateral Alignment:** Assess shoulder height, scapular symmetry, iliac crest level (*pelvic obliquity*), gluteal fold symmetry, and sagittal curves (cervical/lumbar lordosis, thoracic kyphosis).
+  * **Adam's Forward Bend Test:** View tangentially from behind as the patient bends forward with knees straight; a unilateral **thoracic rib hump** or lumbar paraspinal prominence indicates **structural scoliosis** (persists on flexion) vs. functional/postural curve [@leblond_2020].
+  * **Sharp Angular Kyphosis (*Gibbus*):** Inspect for focal knuckle-like posterior angulation of one or two spinous processes—a classic structural hallmark of **tuberculous spondylitis (*Pott's disease*)** or severe wedge compression fracture [@garg_2011].
+
+#### 2. Skin & Flank
+
+* **Dermatomal Lesions:** Inspect the thoracic and lumbar flanks carefully for grouped **erythematous vesicles or crusted lesions respecting the midline** (*herpes zoster*—note that neuropathic burning pain may precede the rash by 2–5 days).
+* **Ecchymosis & Mass Lesions:** Look for **Grey Turner's sign** (bluish-purple flank ecchymosis from retroperitoneal hemorrhage, e.g., severe pancreatitis or ruptured AAA), flank fullness, or cold abscess sinuses tracking from the thoracolumbar spine or groin [@leblond_2020; @orient_2018].
+* **Midline Cutaneous Stigmata:** Note surgical scars, sacral dimples, hairy tufts (*faun's tail*), hemangiomas, or lipomas (occult spinal dysraphism), and *café-au-lait* macules / neurofibromas (neurofibromatosis).
+* **Sacral Pressure Zones:** In bedbound, elderly, or neuro-impaired patients, always turn the patient to inspect the **sacrum, coccyx, and ischial tuberosities** for erythema, eschar, or pressure ulcers.
+
+#### 3. Palpation & CVA
+
+* **Spinous Process Palpation:** Palpate each spinous process sequentially from C7 to S1 with the thumb or index finger. Note focal bony tenderness and palpate for a **step-off deformity** (commonly at L4–L5 or L5–S1 in **spondylolisthesis**) [@bickley_2021; @leblond_2020].
+* **Closed-Fist Spinal Percussion:** Gently percuss down the midline spinous processes with the ulnar aspect of a lightly closed fist (or reflex hammer). Sharp, focal, reproducible bony percussion tenderness raises suspicion for **vertebral compression fracture, spondylodiscitis/epidural abscess, or vertebral metastasis** [@mcgee_2018].
+* **Paraspinal & Sciatic Palpation:** Palpate paravertebral musculature for hypertonicity, tender knots, or spasm; palpate the **sciatic notch** (midpoint between greater trochanter and ischial tuberosity) and **SI joint sulcus** (just medial and inferior to the PSIS).
+* **CVA Percussion (Murphy's Kidney Punch):** With the patient seated leaning slightly forward, place your non-dominant palm flat over the **costovertebral angle** (below the 12th rib lateral to the paraspinal muscles) and strike the dorsum gently with the ulnar surface of your closed fist—always compare bilaterally, starting on the asymptomatic side [@bickley_2021]. A sharp internal wince indicates renal capsular distension/inflammation (pyelonephritis, obstructing stone, perinephric abscess).
+
+#### 4. ROM & axSpA Metrics
+
+* **Active Lumbar ROM (Stabilize Pelvis):** Assess flexion (normal $75^\circ$–$90^\circ$; lumbar lordosis should flatten smoothly), extension ($20^\circ$–$30^\circ$; worsens facet OA and spinal stenosis), lateral bending ($25^\circ$–$35^\circ$ bilaterally), and seated thoracic rotation ($30^\circ$–$45^\circ$).
+* **Modified Schober's Test (MST):** With the patient standing erect, draw a horizontal line joining both **PSIS** (midline = $0$ cm). Mark **$5$ cm below** and **$10$ cm above** this line (total baseline = **$15$ cm**). Ask the patient to bend forward maximally with knees extended and re-measure between the upper and lower marks [@firestein_2021].
+  * **Normal:** Expansion $\ge 5$ cm (final distance $\ge 20$ cm).
+  * **Abnormal:** Expansion $< 5$ cm indicates restricted lumbar flexion (seen in axSpA/ankylosing spondylitis and advanced degenerative/structural disease).
+* **Occiput-to-Wall Distance (OWD) / Tragus-to-Wall:** Have the patient stand with heels and buttocks against a flat wall, knees straight, looking straight ahead. Normal OWD is **$0$ cm** (tragus-to-wall $< 15$ cm); OWD $> 0$ cm reflects fixed thoracic kyphosis or cervical ankylosis (axSpA or multiple osteoporotic compression fractures) [@green_2004; @firestein_2021].
+* **Chest Expansion:** Measure thoracic circumference at the **4th intercostal space** (or xiphoid level in women) from maximal forced expiration to maximal inspiration. Expansion **$< 2.5$ cm** is abnormal and supports costovertebral ankylosis in axSpA [@firestein_2021].
+
+#### 5. Neuro & SIJ Tests
+
+* **Straight Leg Raise (Lasègue) & Bragard's:** Supine patient; passively lift the extended leg by the ankle. **Positive SLR:** Reproduces sharp, radiating **radicular pain down the posterior leg below the knee between $30^\circ$ and $70^\circ$** (tight hamstrings or isolated back ache is negative). Lower the leg $5^\circ$ until pain eases and **dorsiflex the ankle (Bragard's sign)**—recurrence of radicular pain confirms sciatic neural tension (L4–S1) [@mcgee_2018; @leblond_2020].
+* **Crossed (Contralateral) SLR:** Raising the **unaffected** leg reproduces radicular pain down the **affected** leg—highly specific for lumbar disc herniation [@mcgee_2018].
+* **Femoral Nerve Stretch (Reverse SLR):** Prone patient; passively flex the knee and gently extend the hip. Anterior thigh pain indicates upper lumbar nerve root irritation (**L2–L4**) [@mcgee_2018; @leblond_2020].
+* **Lower-Limb Neurologic Localization:** Test myotomes (L2 hip flexion, L3–L4 knee extension, L4 ankle dorsiflexion, L5 great-toe [EHL] extension and hip abduction, S1 plantarflexion), dermatomal pinprick/light touch signature zones, patellar (L3–L4), medial hamstring (L5), and Achilles (S1) reflexes, plus **Babinski sign and ankle clonus** to screen for upper motor neuron (UMN) cord compression [@mcgee_2018].
+* **Selective Saddle & Sphincter Assessment:** Perform **only when red flags for cauda equina or conus medullaris syndrome exist**—test perianal light touch/pinprick (S2–S4) and digital rectal sphincter tone/voluntary squeeze (cross-reference `anorectal_exam.qmd`), paired with **bedside bladder POCUS for post-void residual (PVR)** [@tabrah_2022].
+* **SI Joint Provocation Cluster (Laslett):** Individual SI tests have modest specificity; **$\ge 3$ positive maneuvers** (distraction, thigh thrust, compression, **Gaenslen's test**, sacral thrust, plus **FABER/Patrick's test** causing posterior SI pain rather than anterior groin pain) significantly increase probability of SI joint pain [@laslett_2005].
+
+#### 6. Devices & Sites
+
+* **Epidural Catheter:** Inspect dressing integrity, catheter migration marks, insertion-site erythema/purulence, and test bilateral lower-limb motor power—new progressive motor block or severe midline back pain mandates immediate exclusion of **epidural hematoma or abscess** [@horlocker_2018].
+* **Lumbar Drain / Post-LP Site:** Check for clear fluid leakage (CSF leak), soaked dressings, postural headache, meningismus, or localized erythema.
+* **Percutaneous Nephrostomy (PCN) Tube:** Inspect flank exit site for purulence, skin maceration, suture security, tubing kinks, and urine clarity/output (frank hematuria or sudden anuria suggests dislodgement or obstruction).
+* **Spinal Hardware & Laminectomy Scars:** Inspect for wound dehiscence, fluctuance, serous/purulent drainage, or palpable prominence of pedicle screws/rods.
+* **TLSO Brace:** Verify proper sternal-pubic alignment and inspect underlying skin over bony prominences (iliac crests, scapulae, spinous processes) for pressure necrosis.
+* **Sacral Pressure Injury & NPWT (VAC):** Check airtight polyurethane seal, continuous negative-pressure suction, canister output character, and periwound erythema/undermining.
+
+:::
+
+![Key bedside special maneuvers of the spine, nerve roots, sacroiliac joint, and flank: Modified Schober's test, occiput-to-wall distance, straight leg raise with Bragard's dorsiflexion, femoral nerve stretch (reverse SLR), FABER and Gaenslen's SI provocation, and CVA percussion.](images/back_special_maneuvers_exam.png){#fig-back-special-maneuvers width="98%" fig-alt="Six-panel medical textbook diagram illustrating Modified Schober test, occiput-to-wall distance, straight leg raise, femoral nerve stretch, FABER and Gaenslen tests, and CVA percussion"}
+
+### Standard Clinical Documentation Templates
+
+::: {.panel-tabset}
+
+#### Normal Back Exam
+
+> **Back, Spine & Flank:** Normal upright posture and unassisted gait; able to heel-walk and toe-walk bilaterally. Physiologic cervical/lumbar lordosis and thoracic kyphosis without scoliosis, gibbus, or step-off. Skin intact over torso, flanks, and sacrum without rash, ecchymosis, sinus tracts, or pressure injury. Non-tender to palpation and closed-fist percussion along C7–S1 spinous processes, paraspinal musculature, and SI joints. Bilateral CVA percussion non-tender. Full painless lumbar ROM; Modified Schober's test expands from $15$ cm to $21$ cm ($+6$ cm); occiput-to-wall distance $0$ cm. Supine straight leg raise negative bilaterally to $80^\circ$; FABER negative. Lower-limb strength $5/5$ across L2–S1, intact sensation, $2+$ symmetric patellar/Achilles reflexes, flexor plantar responses.
+
+#### Acute L5/S1 Radiculopathy
+
+> **Back, Spine & Flank:** Antalgic gait favoring the right leg; unable to walk comfortably on right toes (S1) / difficulty right heel-walk (L5). Mild flattening of lumbar lordosis with right paraspinal spasm; no midline step-off or bony percussion tenderness. Bilateral CVA non-tender. Forward flexion limited by right posterior leg pain. **Right supine SLR positive at $45^\circ$** reproducing shooting pain below the knee into the lateral foot, exacerbated by ankle dorsiflexion (Bragard's positive); crossed SLR negative. Motor: right EHL $4/5$ (L5) or plantarflexion $4/5$ (S1); sensory diminished at lateral heel (S1) / dorsal foot (L5); right Achilles reflex $1+$ vs. $2+$ left. Plantar responses downgoing; no saddle sensory loss; bladder POCUS PVR $25$ mL.
+
+#### Suspected axSpA
+
+> **Back, Spine & Flank:** Young adult with subtle loss of lumbar lordosis and mild forward-stooped cervical-thoracic posture. Skin clear over back (psoriatic plaques checked at scalp/elbows/gluteal cleft). Mild tenderness over bilateral SI joint sulci; no focal spinous percussion tenderness; CVA non-tender. **Lumbar flexion markedly restricted: Modified Schober's test expands $+2.5$ cm ($15 \rightarrow 17.5$ cm); occiput-to-wall distance $3.5$ cm; chest expansion at 4th ICS $2.0$ cm.** Bilateral FABER, thigh thrust, and Gaenslen's tests provoke deep posterior buttock/SI pain. SLR negative bilaterally; lower-limb neurologic examination $5/5$ and symmetric; bilateral Achilles tendon insertions tender (enthesitis).
+
+#### Suspected Pott's / Infection
+
+> **Back, Spine & Flank:** Guarded posture; reluctant to flex trunk. Inspection reveals a **subtle focal angular kyphosis (*gibbus*) at T11–T12** without overlying erythema or sinus tract. **Marked focal closed-fist percussion tenderness at T11–T12** with bilateral paraspinal spasm; CVA non-tender. Right hip held slightly flexed with pain on passive hip extension (positive psoas stretch). Neurologic exam: bilateral lower-limb weakness $4/5$ iliopsoas/quadriceps, **hyperreflexia ($3+$) at knees and ankles with 3 beats of unsustained clonus and upgoing right plantar response (Babinski positive)**, and decreased pinprick sensation below T12 dermatome—urgent contrast whole-spine MRI ordered.
+
+#### Acute Flank Pain (Renal)
+
+> **Back, Spine & Flank:** Restless and febrile ($38.9^\circ\text{C}$) / writhing intermittently in colicky pain. Normal spinal alignment and full painless active lumbar flexion/extension; spinous processes and paraspinal muscles non-tender to palpation and percussion. No flank ecchymosis or dermatomal vesicular rash. **Marked right CVA percussion tenderness** eliciting sharp wince; left CVA non-tender. Abdomen soft without pulsatile mass or peritonitis; right lower quadrant/inguinal radiation without rebound. Lower-limb motor, sensory, and reflex exam intact bilaterally.
+
+:::
+
+### Verified Bedside Video Demonstrations
+
+::: {.panel-tabset}
+
+#### Spine OSCE
+
+{{< video https://www.youtube.com/watch?v=5_txE56X2-8 title="Spine Examination - OSCE Guide (Geeky Medics)" >}}
+
+* **Key Teaching Points:** Demonstrates the classic **Look $\rightarrow$ Feel $\rightarrow$ Move $\rightarrow$ Special Tests** sequence across cervical, thoracic, and lumbar regions, including gait inspection, spinous/paraspinal palpation, Schober's test, straight leg raise, and femoral nerve stretch.
+
+#### Low Back Approach
+
+{{< video https://www.youtube.com/watch?v=q1gX9hORtLY title="Approach to Low Back Pain Physical Exam (Stanford Medicine 25)" >}}
+
+* **Key Teaching Points:** Integrates bedside Internal Medicine reasoning—combining gait/heel-toe testing, seated vs. supine radicular checks, hip vs. spine differentiation, and red-flag screening for cauda equina and vascular mimics.
+
+#### Straight Leg Raise
+
+{{< video https://www.youtube.com/watch?v=LdAD9GNv8FI title="Straight Leg Raise (Lasègue's Test) for Lumbar Radiculopathy (Physiotutors)" >}}
+
+* **Key Teaching Points:** Emphasizes true radicular criteria (reproduction of shooting leg pain below the knee at $30^\circ$–$70^\circ$, augmented by Bragard's ankle dorsiflexion) and warns against misinterpreting isolated hamstring tightness as a positive test.
+
+#### Modified Schober's
+
+{{< video https://www.youtube.com/watch?v=B9RaFB5BwrQ title="Modified Schober's Test for Ankylosing Spondylitis (BJC Health)" >}}
+
+* **Key Teaching Points:** Clearly illustrates locating both PSIS landmarks, marking $5$ cm below and $10$ cm above ($15$ cm total), and interpreting maximal forward-flexion expansion ($\ge 5$ cm normal; $< 5$ cm restricted lumbar mobility).
+
+#### SIJ Provocation
+
+{{< video https://www.youtube.com/watch?v=id4GqQ82BiM title="Thigh Thrust Test for Sacroiliac Joint Provocation (Physiotutors)" >}}
+
+* **Key Teaching Points:** Demonstrates longitudinal femoral shear across the stabilized sacrum—the most sensitive single maneuver within Laslett's composite SI joint provocation cluster (combine with distraction, compression, Gaenslen's, and sacral thrust).
+
+#### CVA Percussion
+
+{{< video https://www.youtube.com/watch?v=fSIiAH1KaJI title="Costovertebral Angle (CVA) Tenderness Assessment (RegisteredNurseRN)" >}}
+
+* **Key Teaching Points:** Shows surface localization of the 12th rib and vertebral margin, flat non-dominant hand placement over the CVA, and controlled ulnar-fist percussion comparing the asymptomatic side first.
+
+#### Cauda Equina Screen
+
+{{< video https://www.youtube.com/watch?v=U5Ogs4uLzJY title="Cauda Equina Syndrome Clinical Assessment OSCE (Dr James Gill)" >}}
+
+* **Key Teaching Points:** Highlights focused red-flag questioning and bedside screening for bilateral sciatica, urinary retention/hesitancy, perineal saddle numbness, and rapid escalation to emergency MRI and neurosurgery.
+
+:::
+
+---
+
+## System-Based Back, Spine & Flank Examination {#sec-back-system}
+
+### Mechanical vs. Inflammatory Back Pain (ASAS Criteria)
+
+Distinguishing **inflammatory back pain (IBP)** from mechanical low back pain prevents the common 5-to-8-year diagnostic delay in **axial spondyloarthritis (axSpA)** (encompassing non-radiographic axSpA and radiographic ankylosing spondylitis) [@sieper_2009; @rudwaleit_2009].
+
+::: {.callout-tip}
+## High-Yield Mnemonic: `ASAS-5` for Inflammatory Back Pain
+In chronic back pain lasting **$\ge 3$ months**, suspect IBP when **$\ge 4$ of 5 ASAS criteria** are present [@sieper_2009]:
+
+1. **Age at onset $< 40$ years** (ASAS axSpA classification entry threshold $< 45$ years).
+2. **Slow / insidious onset** (gradual over weeks to months, no sudden lifting trigger).
+3. **Activity improves pain** (exercise, walking, and warm showers ease stiffness).
+4. **Static rest does NOT improve pain** (prolonged sitting or lying flat worsens ache).
+5. **Second-half-of-the-night pain** (wakes patient at 3:00–5:00 AM, relieved upon getting up).
+
+*Supporting clinical clues:* Morning stiffness **$> 30$–$60$ min**, alternating left/right buttock pain, and marked relief within 24–48 h of full-dose NSAIDs.
+:::
+
+| Clinical Feature | Mechanical Back Pain (Strain, Facet OA, Disc, Stenosis) | Inflammatory Back Pain (axSpA / Ankylosing Spondylitis) |
+| :--- | :--- | :--- |
+| **Typical Age at Onset** | Any adult age (facet OA & stenosis typically $> 50$–$60$ yrs) | Young adults (**$< 40$ yrs** per ASAS IBP; $< 45$ yrs for axSpA classification) [@sieper_2009; @rudwaleit_2009] |
+| **Mode of Onset** | Acute or subacute; often linked to lifting, twisting, or axial load | **Insidious** over weeks to months; chronic ($\ge 3$ months) |
+| **Effect of Exercise / Movement** | Worsens with loading, bending, or standing | **Improves with exercise** and physical activity |
+| **Effect of Rest** | Usually **improves with rest** or recumbency (except severe disc/stenosis) | **No improvement with rest**; worsens with immobility |
+| **Nocturnal Pattern** | Occasional positional discomfort when turning in bed | **Wakes patient in the second half of the night**; eased by getting up and walking |
+| **Morning Stiffness** | Absent or brief (**$< 30$ min**) | Prolonged (**$> 30$–$60$ min**) |
+| **Buttock / Extra-Spinal Clues** | Unilateral radicular leg pain or localized paraspinal ache | **Alternating buttock pain**; uveitis, psoriasis, IBD, Achilles/plantar enthesitis, dactylitis |
+| **Key Bedside Mobility Metrics** | Focal guarding; normal chest expansion & OWD (unless osteoporotic fracture) | **Modified Schober's $< 5$ cm**, **chest expansion $< 2.5$ cm**, **OWD $> 0$ cm**, positive SIJ cluster |
+
+: Bedside differentiation of mechanical low back pain versus inflammatory back pain (axSpA). {#tbl-back-mech-vs-ibp .striped .hover tbl-colwidths="[22,39,39]"}
+
+---
+
+### Radiculopathy Localization, Conus Medullaris & Cauda Equina Syndrome
+
+More than $95\%$ of lumbar disc herniations compress the **L5** or **S1** root, while **L4** involvement accounts for most remaining cases [@bickley_2021; @mcgee_2018]. Differentiating **conus medullaris syndrome** (mixed UMN/LMN lesion at L1–L2) from **cauda equina syndrome** (pure LMN polyradiculopathy below L1–L2) guides emergency MRI localization [@leblond_2020; @lavy_2022].
+
+| Nerve Root (Common Disc) | Pain & Sensory Signature Zone | Primary Myotome (Motor Deficit) | Deep Tendon Reflex | Provocative Maneuver |
+| :--- | :--- | :--- | :--- | :--- |
+| **L2–L3** (L1–L2 / L2–L3) | Anterior-medial thigh to medial knee | Hip flexion (iliopsoas), hip adduction | Patellar (mildly reduced) | **Reverse SLR (Femoral stretch)** |
+| **L4** (L3–L4) | Anterior thigh crossing knee to **medial malleolus** | **Knee extension (quadriceps)** & ankle dorsiflexion (tibialis anterior) | **Diminished Patellar (L3–L4)** | Reverse SLR $\pm$ SLR |
+| **L5** (L4–L5) | Lateral calf to **dorsum of foot & great toe** (3rd MTP) | **Great-toe extension (EHL)**, ankle dorsiflexion (foot drop), **hip abduction (gluteus medius)**^a^ | **Medial hamstring reflex** (asymmetric) [@mcgee_2018] | **Supine SLR & Crossed SLR** |
+| **S1** (L5–S1) | Posterior thigh/calf to **lateral heel & lateral foot** | **Ankle plantarflexion (gastrocnemius/soleus)**, toe-walk weakness, ipsilateral calf wasting | **Diminished Achilles (S1)** | **Supine SLR & Crossed SLR** |
+
+: Bedside neuroanatomical localization of lumbosacral radiculopathy. {#tbl-back-radiculopathy .striped .hover tbl-colwidths="[16,24,26,18,16]"}
+
+^a^ Testing **hip abduction (gluteus medius, L5)** separates an L5 radiculopathy (weak hip abduction + weak ankle inversion/dorsiflexion) from a common peroneal neuropathy at the fibular head (preserved hip abduction and ankle inversion) [@mcgee_2018].
+
+| Clinical Parameter | Conus Medullaris Syndrome (T12–L2 Cord Termination) | Cauda Equina Syndrome (L2–S5 Nerve Roots) |
+| :--- | :--- | :--- |
+| **Onset & Symmetry** | Sudden, typically **bilateral and symmetric** | Acute or subacute; often **asymmetric** bilateral radicular symptoms |
+| **Pain Pattern** | Mild-to-moderate midline low back or perineal ache | **Severe radicular pain** (often bilateral sciatica) |
+| **Sensory Deficit** | Symmetric perianal ("saddle") anesthesia with sensory dissociation | Asymmetric saddle/perineal hypoesthesia (**S2–S4**) |
+| **Motor & Reflexes** | Mixed **UMN + LMN** (symmetric mild weakness; **preserved/brisk knee jerks**, absent ankle jerks, **$\pm$ Babinski sign**) | Pure **LMN** (asymmetric flaccid weakness, **hyporeflexia/areflexia** of knee and ankle jerks, **plantar flexor/absent**) |
+| **Bladder & Bowel** | **Early, prominent** urinary retention/incontinence and fecal incontinence | Urinary retention (overflow incontinence, **PVR $> 100$–$200$ mL**) and diminished sphincter tone; often progresses rapidly |
+
+: Bedside distinction between conus medullaris syndrome and cauda equina syndrome. {#tbl-back-conus-vs-ces .striped .hover tbl-colwidths="[22,39,39]"}
+
+::: {.callout-tip}
+## High-Yield Mnemonic: `S-A-D-D-L-E` for Cauda Equina Syndrome
+Trigger emergency whole-lumbosacral MRI if acute back/leg pain presents with any of the following [@lavy_2022]:
+
+* **S — Saddle numbness** (perineal/perianal sensory loss to light touch or pinprick).
+* **A — Acute urinary retention** (hesitancy, overflow dribbling, or bladder POCUS **PVR $> 100$–$200$ mL**).
+* **D — Defecation / sphincter loss** (fecal incontinence or lax anal tone—though normal DRE never excludes CES).
+* **D — Double (bilateral) sciatica** or rapidly progressive bilateral leg weakness.
+* **L — Loss of sexual function** (new erectile dysfunction or reduced genital sensation).
+* **E — Emergency decompression** (time-critical surgical window to preserve sphincter function).
+:::
+
+---
+
+### Infectious & Structural Spine Pathology (Tropical & Ward Focus)
+
+In Indonesian and tropical Internal Medicine wards, **tuberculous spondylitis (*Pott's disease*)** remains a major cause of chronic thoracic/lumbar back pain and non-traumatic paraparesis, whereas **pyogenic spondylodiscitis and spinal epidural abscess (SEA)** predominate in patients with *S. aureus* bacteremia, diabetes mellitus, hemodialysis catheters, or infective endocarditis [@garg_2011; @berbari_2015; @darouiche_2006].
+
+::: {.callout-tip}
+## High-Yield Mnemonic: `P-O-T-T` for Spinal Tuberculosis (*Pott's Disease*)
+Suspect spinal TB in endemic settings when chronic back pain exhibits [@garg_2011; @khanna_2019]:
+
+* **P — Progressive thoracic/thoracolumbar pain** (subacute-to-chronic over months; often mild or absent high fever).
+* **O — Osseous collapse & *Gibbus*** (anterior vertebral body destruction causing sharp angular kyphosis, sparing the disc early compared with pyogenic infection).
+* **T — Tracking cold abscess (*Psoas*)** (flank/inguinal fluctuant mass or hip flexion contracture without warm overlying skin).
+* **T — Tract signs (UMN myelopathy)** (insidious spastic paraparesis, hyperreflexia, clonus, and sensory level).
+:::
+
+| Pathology | Typical Clinical Context & Course | Key Physical Exam Findings | Critical Ward Pitfalls |
+| :--- | :--- | :--- | :--- |
+| **Tuberculous Spondylitis (*Pott's Disease*)** | Young-to-middle-aged adults in TB-endemic regions (Indonesia), HIV, or prior pulmonary TB; **insidious over months** [@garg_2011] | Focal lower thoracic/upper lumbar percussion tenderness; **angular *gibbus* deformity**; cold paraspinal or **psoas abscess** (hip flexion attitude); insidious UMN paraparesis | Often afebrile or low-grade evening fevers; normal chest X-ray does NOT exclude spinal TB; delayed diagnosis causes irreversible cord compression |
+| **Pyogenic Spondylodiscitis / Spinal Epidural Abscess (SEA)** | Diabetes, hemodialysis/CVC, PWID, skin infection, recent spinal procedure, or **infective endocarditis** (*S. aureus* most common); **days to weeks** [@darouiche_2006; @berbari_2015] | Severe constant midline back pain with **focal percussion tenderness**; paraspinal spasm; progression through Heusner's 4 stages: back pain $\rightarrow$ radiculopathy $\rightarrow$ weakness $\rightarrow$ paralysis | **Classic triad (fever + back pain + neurologic deficit) is present in $< 15\%$ of cases at presentation** [@davis_2004]; half are misdiagnosed initially; obtain blood cultures + urgent contrast MRI |
+| **Osteoporotic Vertebral Compression Fracture** | Older adults ($> 65$ yrs), postmenopausal women, or **chronic corticosteroid therapy** (including herbal/*jamu* containing hidden steroids); minor or no trauma [@green_2004] | Acute focal thoracic/lumbar percussion tenderness; **height loss $> 4$ cm**; **wall-occiput distance $> 0$ cm**; **rib-to-pelvis distance $< 2$ fingerbreadths**; progressive smooth kyphosis | Do not assume benign osteoporosis without excluding **multiple myeloma** or metastatic pathologic fracture (check CBC, calcium, creatinine, SPEP, and MRI if red flags exist) |
+
+: Comparison of infectious and structural spinal pathologies relevant to Internal Medicine and tropical clinical practice. {#tbl-back-infectious-structural .striped .hover tbl-colwidths="[20,26,28,26]"}
+
+---
+
+### Flank, Renal & Visceral Referred Back Pain
+
+A cardinal rule of Internal Medicine bedside diagnosis is that **severe acute back or flank pain paired with a completely normal spinal range of motion and no midline vertebral tenderness strongly points to an extra-spinal visceral or vascular catastrophe** [@leblond_2020; @orient_2018].
+
+| Non-Spinal Etiology | Classic Pain Location & Radiation | Key Bedside Clues (Back, Flank & Extra-Spinal) | Urgent Action / Differentiator |
+| :--- | :--- | :--- | :--- |
+| **Ruptured AAA / Symptomatic AAA** | Severe sudden low back, flank, or groin pain in smokers $> 60$ yrs | **Normal spinal ROM**; pulsatile, expansile mid-abdominal mass; hypotension/syncope; flank ecchymosis (*Grey Turner's*) [@lederle_1999] | Immediate **bedside abdominal aorta POCUS** + vascular surgery activation (do not delay unstable patient for CT) |
+| **Acute Aortic Dissection** | Sudden maximal-at-onset **tearing/ripping interscapular pain** migrating downward | Hypertension or hypotension; **inter-arm SBP difference $> 20$ mmHg**; pulse deficit; new aortic regurgitation murmur; focal stroke/paraplegia [@klompas_2002] | Emergent CT angiography (CTA) of chest/abdomen/pelvis; immediate heart-rate and BP control |
+| **Acute Pyelonephritis** | Unilateral flank/CVA ache with fever, rigors, nausea, dysuria | **Positive CVA percussion tenderness (Murphy's punch)**; fever $> 38^\circ\text{C}$; normal spinal percussion & ROM [@johnson_2018] | Urinalysis, urine/blood cultures, empiric IV antibiotics; renal POCUS/CT if obstructed or failing to defervesce |
+| **Obstructing Ureterolithiasis (Renal Colic)** | Severe waxing-and-waning flank pain radiating to **ipsilateral groin/scrotum/labia** | Patient **writhing/restless** (unable to lie still—unlike peritonitis); CVA tenderness; microscopic/gross hematuria; afebrile unless infected | Renal POCUS (hydronephrosis) / low-dose non-contrast CT KUB; **fever + obstructing stone = urologic emergency** |
+| **Acute Pancreatitis / Posterior Peptic Ulcer** | Deep, boring epigastric pain radiating straight through to **mid-back (T10–L2)** | Relieved slightly by leaning forward; epigastric tenderness; **Grey Turner's** or Cullen's sign in hemorrhagic pancreatitis [@leblond_2020] | Serum lipase, abdominal imaging, hemodynamic resuscitation |
+| **Acute Cholecystitis / Biliary Colic** | RUQ/epigastric pain radiating to **right inferior scapular tip** | Positive **Murphy's sign** anteriorly; **Boas' sign** (hyperesthesia below right scapula, T7–T9) [@orient_2018] | RUQ ultrasound + liver biochemistry |
+| **Thoracolumbar Herpes Zoster** | Burning, hyperesthetic unilateral band along a single thoracic or lumbar dermatome | **Allodynia** precedes grouped vesicles by 2–5 days; lesions strictly **stop at the midline** | Re-inspect skin at 48–72 h if unexplained unilateral dermatomal burning pain; start antiviral promptly |
+
+: Non-spinal visceral, renal, and vascular causes of acute back and flank pain. {#tbl-back-visceral-referred .striped .hover tbl-colwidths="[20,25,30,25]"}
+
+---
+
+### Back & Flank Medical Devices, Procedural Sites & Sacral Wounds
+
+Hospitalized Internal Medicine patients frequently carry neuraxial catheters, urologic drains, spinal hardware, or sacral wound dressings that require deliberate posterior inspection during daily rounds [@horlocker_2018].
+
+![Inspection zones for medical devices, procedural sites, and sacral wounds of the back, spine, and flank: epidural catheter, lumbar drain/post-LP site, percutaneous nephrostomy tube, spinal hardware/laminectomy scar, TLSO brace, and sacral pressure injury with NPWT.](images/back_devices_procedures.png){#fig-back-devices width="98%" fig-alt="Medical schematic diagram of posterior torso showing six inspection zones for back and flank devices including epidural catheter, lumbar drain, nephrostomy tube, spinal hardware, TLSO brace, and sacral VAC dressing"}
+
+| Device / Site | Expected Normal Bedside Finding | Red-Flag Complication Signs | Immediate Bedside Action |
+| :--- | :--- | :--- | :--- |
+| **Epidural Catheter** | Clean occlusive dressing; intact migration mark; symmetric mild sensory analgesia with preserved motor power | **New/progressive lower-limb motor weakness**, severe midline back pain, saddle numbness, or site purulence/fever | **Stop infusion**, check anticoagulants/platelets, perform urgent neuro exam; **stat MRI** for epidural hematoma or abscess [@horlocker_2018] |
+| **Lumbar Drain / Post-LP Site** | Dry sterile dressing at L3–L4/L4–L5; controlled CSF output (for drain) | Persistent clear fluid soaking dressing (**CSF leak**), severe orthostatic headache, photophobia, meningismus, or purulence | Verify drain clamp/height; evaluate for post-dural puncture headache vs. iatrogenic meningitis |
+| **Percutaneous Nephrostomy (PCN) Tube** | Secure flank suture/disc; clear-to-light-yellow continuous urine flow into dependent bag | Sudden **anuria/decreased output**, gross clots/hematuria, urine leaking around tube, flank pain/fever, or tube dislodgement | Check for tubing kinks first; gentle sterile saline flush only if ordered; urgent urology/IR consult for dislodgement or urosepsis |
+| **Spinal Hardware & Laminectomy Scars** | Well-approximated midline incision; dry, non-erythematous, stable alignment | Wound dehiscence, fluctuance, purulent/clear CSF drainage, increasing percussion pain, or palpable hardware prominence | Blood cultures + inflammatory markers; avoid blind probing; spine surgery consult & contrast MRI/CT |
+| **TLSO Brace** | Snug neutral alignment supporting thoracic/lumbar curve; intact skin beneath straps | Erythema, blistering, or skin breakdown over iliac crests, sternum, scapulae, or spinous processes; new neuro deficit | Remove brace only in supine log-roll precautions if unstable; pad pressure points & reassess fit |
+| **Sacral Pressure Injury & NPWT (VAC)** | Intact airtight film seal; compressed black foam; serosanguinous canister output; clean wound edges | Lost vacuum seal ($> 2$ h), **bright red active bleeding** in canister, foul purulence, advancing cellulitis, or exposed sacral bone (osteomyelitis) | Clamp/stop VAC immediately if active hemorrhage; stage ulcer (NPIAP Stages 1–4/Unstageable); assess offloading and nutrition |
+
+: Bedside inspection guide for back, spine, and flank medical devices and sacral wounds. {#tbl-back-devices .striped .hover tbl-colwidths="[18,24,30,28]"}
+
+---
+
+## Characteristic Abnormal Signs {#sec-back-abnormal-signs}
+
+### Core Back, Spine & Flank Abnormal Findings
+
+| Sign / Finding (Modality) | Clinical Description | Examination Technique | Underlying Pathophysiology & Etiologies | Diagnostic Value | Important Limitations |
+| :--- | :--- | :--- | :--- | :--- | :--- |
+| **Ipsilateral Straight Leg Raise (Lasègue)** *(Provocation)* | Radiating sharp pain down posterior leg **below the knee** at $30^\circ$–$70^\circ$ | Supine; lift extended leg passively by ankle; confirm with Bragard's ankle dorsiflexion | Mechanical traction on compressed **L5 or S1 nerve root** (lumbar disc herniation, lateral recess stenosis) | High sensitivity ($\approx 80\%$–$92\%$) for surgical lumbar disc herniation ($\text{LR}- \approx 0.2$–$0.3$) [@mcgee_2018; @van_der_windt_2010] | Low specificity ($\approx 25\%$–$45\%$); hamstring tightness and back-only pain are frequent false positives |
+| **Crossed (Contralateral) SLR** *(Provocation)* | Lifting **healthy** leg provokes radicular pain in **affected** leg | Supine; passively elevate contralateral extended leg | Contralateral traction shifts dural sac medially against a large/central-paracentral herniated disc | **High specificity ($\approx 88\%$–$90\%$)**; strong rule-in ($\text{LR}+ \approx 3.4$–$4.3$) [@mcgee_2018; @van_der_windt_2010] | Low sensitivity ($\approx 25\%$–$30\%$); absence never rules out disc herniation |
+| **Reverse SLR (Femoral Nerve Stretch)** *(Provocation)* | Pain radiating into **anterior thigh** | Prone; passively flex knee and gently extend hip | Traction on **L2–L4 nerve roots** or femoral nerve (upper lumbar disc, psoas hematoma/abscess) | Very high specificity for L2–L4 radiculopathy when paired with quadriceps weakness [@mcgee_2018] | False positive in tight rectus femoris, hip osteoarthritis, or SI joint pathology |
+| **Modified Schober's Test $< 5$ cm** *(Mobility)* | Lumbar segment fails to lengthen by $\ge 5$ cm on full flexion | Mark PSIS midline, $5$ cm below, $10$ cm above ($15$ cm); measure again at maximal forward flexion | Loss of lumbar segmental flexion from syndesmophytes, enthesitis, or severe spondylosis (**axSpA**) | Standard reproducible measure of spinal mobility impairment in established axSpA [@firestein_2021] | Often **normal in early non-radiographic axSpA**; reduced in severe acute spasm or elderly OA |
+| **Occiput-to-Wall Distance $> 0$ cm** *(Inspection/Metric)* | Occiput cannot touch wall with heels and buttocks flat against wall | Standing erect against flat wall, horizontal gaze; measure gap in cm | Fixed thoracic hyperkyphosis or cervical ankylosis (**osteoporotic compression fractures**, **axSpA**) | Strong predictor of occult thoracic vertebral fracture ($\text{LR}+ \approx 4.6$) [@green_2004] | Non-specific in severe age-related postural kyphosis or Parkinsonism |
+| **Rib-to-Pelvis Distance $< 2$ Fingerbreadths** *(Palpation/Metric)* | Narrowed vertical gap between inferior costal margin and iliac crest | Seated or standing; insert examiner's fingers horizontally in midaxillary line | Truncal height loss from **lumbar/lower thoracic vertebral compression fractures** | Useful bedside rule-in for occult lumbar compression fracture ($\text{LR}+ \approx 3.8$) [@green_2004] | Confounded by severe scoliosis or extreme obesity |
+| **Focal Spinal Percussion Tenderness** *(Percussion)* | Sharp, reproducible localized bony pain on midline fist tap | Gently tap spinous processes C7–S1 with ulnar closed fist | Periosteal/endplate inflammation or cortical disruption (**fracture, spondylodiscitis/SEA, metastasis/myeloma**) | Increases probability of structural/infectious vertebral pathology ($\text{LR}+ \approx 2.4$–$3.5$ for fracture) [@mcgee_2018; @downie_2013] | Moderate sensitivity; painless in some indolent metastases or early spondylodiscitis |
+| **CVA Percussion Tenderness** *(Percussion)* | Deep, sharp flank wince on gentle percussion below 12th rib | Non-dominant palm flat on CVA; gentle ulnar fist tap bilaterally | Stretching of inflamed **renal capsule** (**acute pyelonephritis**, obstructing stone, perinephric abscess) | Supports upper urinary tract involvement in febrile UTI ($\text{LR}+ \approx 1.7$–$2.5$) [@bent_2002; @mcgee_2018] | False positive in retrocecal appendicitis, lower-rib fracture, herpes zoster, or paraspinal strain |
+| **Gibbus Deformity** *(Inspection)* | Sharp, localized posterior angular kyphosis ("knuckle") | Inspect sagittal profile standing/seated and palpate midline step | Anterior vertebral body collapse with preserved posterior elements (**Pott's TB spondylitis**, wedge fracture) | High clinical specificity for destructive anterior vertebral collapse in TB-endemic regions [@garg_2011] | Late structural sign; absence does not exclude early spinal TB |
+| **Saddle Anesthesia** *(Neurologic)* | Diminished light touch/pinprick in perineum, buttocks, and inner thighs | Bilateral cotton wisp and pinprick across **S2–S4** perianal/perineal skin | Compression of sacral nerve roots (**cauda equina** or **conus medullaris** syndrome) | High specificity ($\approx 85\%$–$95\%$) for cauda equina compression [@mcgee_2018; @lavy_2022] | Low sensitivity ($\approx 30\%$–$50\%$); absence does NOT rule out early CES |
+| **Babinski Sign / Ankle Clonus** *(Neurologic)* | Upgoing great toe with fanning; rhythmic sustained ankle beats | Stroke lateral-to-medial plantar border; brisk ankle dorsiflexion | Corticospinal tract (**UMN**) compression above L1–L2 (**cervical/thoracic myelopathy, Pott's, metastatic cord compression**) | High specificity for central/spinal cord lesion above conus medullaris [@mcgee_2018] | Absent in cauda equina syndrome (LMN lesion) and sometimes absent in early cord compression |
+| **Shopping-Cart Sign** *(Functional History/Gait)* | Leg pain/heaviness relieved by leaning forward over a cart or sitting | Observe stooped walking posture and rapid symptom relief on trunk flexion | Flexion widens central spinal canal and relieves buckling of ligamentum flavum (**lumbar spinal stenosis**) | Pain relief with sitting/flexion yields $\text{LR}+ \approx 3.1$–$3.3$ for lumbar stenosis [@suri_2010] | Must differentiate from vascular claudication (check pedal pulses and ABI; see `lower_extremity_exam.qmd`) |
+| **Grey Turner's Sign** *(Inspection)* | Bluish-purple or yellowish ecchymosis over one or both flanks | Inspect flanks carefully under good lighting in supine/lateral decubitus | Retroperitoneal blood tracking along fascial planes (**hemorrhagic pancreatitis, ruptured AAA, retroperitoneal bleed**) | High specificity for significant retroperitoneal hemorrhage [@leblond_2020; @orient_2018] | Very low sensitivity; typically appears **24–48 hours late**—never wait for it in acute shock |
+
+: Core characteristic abnormal findings on back, spine, and flank examination. {#tbl-back-abnormal-signs .striped .hover tbl-colwidths="[16,16,16,18,17,17]"}
+
+---
+
+### Classical, Historical & Forgotten Signs (*Forgotten Pearls*)
+
+::: {.callout-warning}
+## Clinical Caution on Historical Signs & Waddell's Non-Organic Signs
+The classical bedside maneuvers below enrich pattern recognition and neuroanatomical localization, but **must never delay urgent MRI, CTA, or surgical consultation** when red flags are present.
+
+In particular, **Waddell's non-organic signs MUST NEVER be used to label a patient as malingering ("faking") or to exclude serious organic spinal pathology** [@waddell_1980; @fishbain_2003]. Systematic reviews demonstrate that Waddell's signs correlate with pain-related distress, fear-avoidance, or complex psychosocial comorbidity—NOT deception—and frequently coexist with genuine structural, neoplastic, or infectious spine disease.
+:::
+
+| Classical / Forgotten Sign | Technique & Bedside Finding | Pathophysiological Basis & Etiology | Forgotten Pearl / Bedside Caveat |
+| :--- | :--- | :--- | :--- |
+| **Lasègue's & Bragard's Signs** | Supine SLR reproduces leg pain at $30^\circ$–$70^\circ$ (Lasègue); lowering leg $5^\circ$ and passively dorsiflexing ankle re-triggers radicular pain (Bragard) | Progressive mechanical tension on L5–S1 nerve roots and sciatic trunk across a herniated disc [@mcgee_2018] | First published by Lazarević (1880) before Lasègue's student Forst (1881); Bragard's separates true neural tension from hamstring tightness |
+| **Bowstring (Cram) Sign** | At angle of positive SLR, flex knee slightly to relieve pain, then press firmly with thumbs in the **popliteal fossa** over the tibial nerve—reproducing radiating leg pain | Direct mechanical compression of a taut, inflamed sciatic/tibial nerve bowstrung across the popliteal fossa [@leblond_2020] | Helpful confirmatory check when hip arthritis or tight hamstrings confound a standard SLR |
+| **Naffziger's Test** | Gentle bilateral internal jugular vein compression for 10–30 s (or patient cough/Valsalva) reproduces radicular back-to-leg pain | Raises intracranial and intrathecal CSF venous pressure, distending the thecal sac against an intraspinal space-occupying lesion [@orient_2018] | Avoid jugular compression in carotid atherosclerosis or elevated ICP; **seated Valsalva/cough** is safer and yields similar intrathecal pressure testing |
+| **Gibbus Deformity (Pott's)** | Sharp, localized angular posterior prominence of 1–2 thoracic or thoracolumbar spinous processes | Anterior vertebral body caseous destruction and wedge collapse from *Mycobacterium tuberculosis* (**Pott's disease**) [@garg_2011] | Distinguished from senile osteoporosis, which produces a smooth, rounded multi-level kyphosis rather than a sharp knuckle |
+| **Modified Schober's & Chest Expansion** | Lumbar skin distraction $< 5$ cm on flexion ($15$ cm baseline) and 4th-ICS chest expansion $< 2.5$ cm | Entheseal ossification (syndesmophytes) of lumbar spine and costovertebral ankylosis in **ankylosing spondylitis / axSpA** [@firestein_2021] | Always record baseline centimeters serially in clinic to track longitudinal ankylosis and response to therapy/physiotherapy |
+| **Gaenslen's & Patrick (FABER) Tests** | **Gaenslen:** Supine at table edge; flex contralateral hip to chest while hyperextending test hip off edge. **FABER:** Figure-of-4 external rotation; posterior buttock pain = SIJ | High anterior-posterior rotational shear across the **sacroiliac joint** and anterior SI ligaments [@laslett_2005; @leblond_2020] | In FABER, **groin pain** localizes to the hip joint/iliopsoas, whereas **posterior PSIS pain** localizes to the SI joint—always ask *where* it hurts |
+| **Murphy's Kidney Punch (CVA)** | Gentle ulnar-fist tap over flat palm at the costovertebral angle elicits sharp internal wince | Transmitted percussion shock stretches an edematous, inflamed renal capsule (pyelonephritis, obstructing stone) [@bickley_2021] | Never strike directly onto bare skin with a hard blow; tap gently on the **asymptomatic side first** to establish patient baseline |
+| **Grey Turner's Flank Ecchymosis** | Purplish-blue to greenish-brown discoloration of lateral abdominal wall and flank | Retroperitoneal blood dissects along transversalis fascia to subcutaneous tissue (hemorrhagic pancreatitis, ruptured AAA) [@orient_2018; @fox_1966] | Pair inspection with **Cullen's sign** (periumbilical) and **Fox's sign** (inguinal ligament ecchymosis) in suspected retroperitoneal bleeding |
+| **Lhermitte's Sign** | Active or passive neck flexion elicits an electric-shock sensation shooting down the spine into the trunk or legs | Mechanical stretch of demyelinated or compressed dorsal columns in the cervical/upper thoracic cord (MS, cervical myelopathy, vitamin B12 deficiency) [@bickley_2021] | Ask specifically about "electric shock" on looking down—often volunteered only when prompted |
+| **Beevor's Sign** | Supine patient performs a partial sit-up (chin to chest) against resistance; the **umbilicus migrates cephalad** ($> 1$ cm) | Selective weakness of lower abdominal wall (T11–T12) with preserved upper rectus (T7–T10) localizes a **spinal cord lesion at T10** (or FSHD) [@orient_2018] | One of the cleanest purely bedside localizers of a mid-to-lower thoracic spinal cord lesion before MRI |
+| **Waddell's Non-Organic Signs** | Five categories: superficial/non-anatomic tenderness, simulation (axial loading/en-bloc rotation), distraction (supine vs. seated SLR), regional non-dermatomal weakness/sensory loss, overreaction | Reflects **central pain amplification, fear-avoidance, or psychological distress** alongside chronic low back pain [@waddell_1980; @fishbain_2003] | **Never equate $\ge 3/5$ signs with malingering** and never withhold red-flag workup; interpret only as a cue for multidisciplinary biopsychosocial care |
+
+: Classical, historical, and forgotten bedside signs of the back, spine, and flank. {#tbl-back-forgotten-signs .striped .hover tbl-colwidths="[18,26,28,28]"}
+
+::: {.callout-tip}
+## Forgotten Bedside Pearls Worth Keeping in Modern Practice
+1. **The Heel-Drop Test for Occult Spinal Infection or Fracture:** Having an ambulatory patient rise onto tiptoes and drop sharply onto their heels transmits an axial shockwave that pinpoints subtle vertebral osteomyelitis, spondylodiscitis, or compression fracture when light palpation is equivocal [@leblond_2020].
+2. **Test Hip Abduction (Gluteus Medius) in Every Foot Drop:** Weak ankle dorsiflexion + **weak hip abduction** localizes to the **L5 nerve root**; weak dorsiflexion + **strong hip abduction** localizes distally to the **common peroneal nerve** [@mcgee_2018].
+3. **Ask "Where Does FABER Hurt?":** Anterior groin pain during Patrick/FABER signals hip joint or iliopsoas pathology; deep posterior PSIS/buttock pain signals sacroiliac joint pathology.
+4. **Always Compare Supine vs. Seated Straight Leg Raise Cautiously:** Seated knee extension has *lower sensitivity* than traditional supine SLR for true radiculopathy [@mcgee_2018]; discrepancy alone should not dismiss a genuine disc herniation.
+5. **Check Beevor's Sign in Thoracic Myelopathy:** Upward migration of the umbilicus during neck/trunk flexion immediately points to a **T10 spinal cord level**, narrowing MRI targeting in resource-limited wards.
+:::
+
+![Visual mnemonic poster summarizing acute back pain red-flag emergencies (TUNA FISH) and side-by-side comparison of ASAS inflammatory back pain versus mechanical back pain.](images/visual_mnemonic_back_red_flags.png){#fig-visual-mnemonic-back-redflags width="98%" fig-alt="Academic visual mnemonic poster displaying TUNA FISH back pain red flags on the left and ASAS inflammatory versus mechanical back pain comparison on the right"}
+
+::: {.callout-important}
+## Back, Spine & Flank Red Flags Requiring Immediate Escalation
+* **Cauda Equina Syndrome (CES):** New urinary retention (bladder POCUS **PVR $> 100$–$200$ mL**) or overflow incontinence, saddle anesthesia (S2–S4), fecal incontinence, or bilateral progressive leg weakness $\rightarrow$ **Emergent lumbosacral MRI & neurosurgery**.
+* **Acute Spinal Cord Compression / Myelopathy:** Subacute-to-acute paraparesis, sensory level across trunk, UMN signs (Babinski, clonus, hyperreflexia) $\rightarrow$ **Emergent whole-spine MRI** (consider IV dexamethasone if metastatic epidural cord compression suspected).
+* **Spinal Epidural Abscess (SEA) / Pyogenic Spondylodiscitis:** Severe progressive midline back pain + fever/chills, IV drug use, hemodialysis/CVC, diabetes, or *S. aureus* bacteremia (even without fever or neuro deficit!) $\rightarrow$ **Blood cultures, empiric IV antibiotics (hold only briefly if stable & biopsy imminent; never delay in sepsis/neuro deficit), stat contrast MRI**.
+* **Ruptured AAA / Acute Aortic Dissection:** Sudden tearing interscapular or severe back/flank pain with **normal spinal ROM**, hypotension, pulsatile abdominal mass, or pulse/BP differential $\rightarrow$ **Bedside aorta POCUS / emergent CTA & vascular/cardiothoracic surgery**.
+* **Unstable Vertebral Fracture:** High-energy trauma, or minor trauma in ankylosing spondylitis ("bamboo spine" chalk-stick fracture) or severe osteoporosis with focal tenderness/neuro deficit $\rightarrow$ **Strict spinal precautions & urgent CT/MRI**.
+* **Metastatic Epidural Cord Compression (MECC):** Any **known cancer patient** with new-onset or worsening midline/nocturnal back pain $\rightarrow$ **Urgent whole-spine MRI** before motor deficits emerge.
+* **Post-Epidural Catheter Hematoma:** New severe back pain or progressive leg motor block in a patient with a recent/indwelling epidural catheter (especially on anticoagulants) $\rightarrow$ **Stop infusion, stat coagulation labs & reversal, emergent MRI & surgical decompression within 8–12 hours** [@horlocker_2018].
+:::
+
+---
+
+## Extra-Spinal Clues & Benign Back Pain vs. Systemic Masqueraders {#sec-back-systemic}
+
+### Extra-Spinal Systemic Correlation Table
+
+| Extra-Spinal Physical Finding | Target Exam Site | Key Systemic / Visceral Diagnosis to Suspect |
+| :--- | :--- | :--- |
+| **Acute painful red eye, photophobia (anterior uveitis); scaly plaques; nail pitting; Achilles enthesitis** | Eyes, scalp/elbows/gluteal cleft, nails, heels | **Axial spondyloarthritis (axSpA) / ankylosing spondylitis** or psoriatic spondylitis [@firestein_2021] |
+| **New regurgitant heart murmur, Osler nodes, Janeway lesions, splinter hemorrhages, fever** | Precordium, palms/soles, nailbeds | **Infective endocarditis** complicated by hematogenous **pyogenic spondylodiscitis / SEA** [@delgado_2023] |
+| **Pulsatile expansile abdominal mass, abdominal bruit, inter-arm SBP $> 20$ mmHg, unequal pulses** | Abdomen, bilateral brachial/femoral pulses | **Abdominal aortic aneurysm (AAA)** or **acute aortic dissection** [@lederle_1999; @klompas_2002] |
+| **Chronic cough, apical crackles, matted cervical lymphadenopathy (*scrofula*), cachexia** | Lungs, cervical nodes (`neck_exam.qmd`) | **Tuberculous spondylitis (*Pott's disease*)** with concurrent pulmonary or extrapulmonary TB [@garg_2011] |
+| **Pallor, bone pain elsewhere (ribs/sternum), confusion/dehydration, weight loss** | Conjunctivae, sternum/ribs, mental status | **Multiple myeloma** (`C-R-A-B`: hypercalcemia, renal failure, anemia, lytic bone lesions) or **metastatic carcinoma** [@rajkumar_2014] |
+| **Grouped dermatomal vesicles or crusted plaques stopping cleanly at midline** | Anterior/lateral chest or abdominal wall | **Thoracolumbar herpes zoster** (pain may precede rash by 2–5 days) |
+| **Bilateral shoulder & pelvic girdle morning stiffness $> 45$ min in adults $> 50$ yrs** | Shoulders, hips, temporal arteries | **Polymyalgia rheumatica (PMR)** $\pm$ giant cell arteritis [@buttgereit_2016] |
+
+: Extra-spinal physical findings that point toward systemic or visceral causes of back pain. {#tbl-back-extraspinal .striped .hover tbl-colwidths="[34,26,40]"}
+
+---
+
+### Separating Common Benign Non-Specific Back Pain From Systemic & Visceral Masqueraders
+
+Over $85\%$ of primary-care low back pain presentations are **benign and non-specific**, resolving substantially within 4–6 weeks without advanced imaging [@qaseem_2017]. The Internist's core task is to recognize benign mechanical patterns confidently while filtering out life- or cord-threatening masqueraders.
+
+#### Common Benign Non-Specific Back Pain Syndromes
+
+| Benign Mechanical Syndrome | Classic Symptom Pattern | Focused Physical Exam Findings | Bedside Management Principle |
+| :--- | :--- | :--- | :--- |
+| **Acute Myofascial / Lumbar Strain** | Aching paraspinal low back pain after lifting/overuse; worse with bending, better with rest; no leg radiation | Paraspinal tenderness/spasm; intact midline spinous alignment; negative SLR; normal neuro exam | Reassurance, remain active, short-course NSAIDs/heat; **no routine imaging in first 4–6 weeks** [@qaseem_2017] |
+| **Facet Joint Osteoarthritis** | Chronic aching low back pain radiating to buttocks/posterior thigh (above knee); worse with **extension, standing, and rotation** | Localized paraspinal tenderness $2$–$3$ cm lateral to midline; pain on extension-rotation; negative SLR; normal neuro exam | Core stabilization physiotherapy, weight management, multimodal analgesia |
+| **Uncomplicated Lumbar Disc Herniation** | Acute unilateral sharp sciatica radiating below knee; worse with sitting, coughing, or flexion | Positive ipsilateral SLR ($30^\circ$–$70^\circ$) $\pm$ single-root L5/S1 sensory or reflex change; **no CES or progressive foot drop** | Conservative care for 4–6 weeks (most improve spontaneously); urgent MRI only if progressive weakness or CES [@qaseem_2017] |
+| **Lumbar Spinal Stenosis** | Older adult ($> 65$ yrs); bilateral gluteal/thigh heaviness on walking (**neurogenic claudication**), relieved rapidly by sitting or leaning forward (**shopping-cart sign**) | Stooped posture, wide-based gait, pain on lumbar extension; preserved pedal pulses (rules out PAD); negative SLR [@suri_2010] | Flexion-based physiotherapy, gait aids; elective MRI if severe functional limitation or surgical candidate |
+| **Benign Mechanical SIJ / Piriformis Pain** | Unilateral deep buttock ache triggered by prolonged sitting, single-leg loading, or pregnancy/postpartum | Localized PSIS (*Fortin finger*) or deep gluteal tenderness; $\ge 3$ positive SIJ provocation tests without inflammatory nocturnal features | Pelvic stabilization exercises, load modification; exclude axSpA if age $< 40$ yrs with IBP features |
+
+: Common benign non-specific mechanical back pain syndromes in outpatient and ward practice. {#tbl-back-benign-syndromes .striped .hover tbl-colwidths="[20,28,28,24]"}
+
+#### Systemic & Visceral Masqueraders of Back Pain
+
+| Systemic / Visceral Masquerader | Why It Mimics Routine Back Pain | Decisive Clues Against Benign Strain | First-Line Confirmatory Step |
+| :--- | :--- | :--- | :--- |
+| **Multiple Myeloma & Vertebral Metastasis** | Subacute-to-chronic axial ache in adults $> 50$ yrs | **Constant night/rest pain**, history of cancer, unexplained weight loss, focal percussion pain, **anemia/hypercalcemia/renal injury** (`C-R-A-B`) [@rajkumar_2014] | CBC, CMP (Ca, Cr), ESR/CRP, SPEP/free light chains; **urgent whole-spine MRI** |
+| **Pott's Disease (TB Spine)** | Chronic insidious thoracic/lumbar ache in young adults without high fever | Months of progression, evening sweats/weight loss, **angular *gibbus***, cold psoas abscess, UMN hyperreflexia [@garg_2011] | Contrast spine MRI, ESR/CRP, CXR, CT-guided biopsy (AFB/GeneXpert MTB/RIF & culture) |
+| **Spinal Epidural Abscess / IE Spondylodiscitis** | Acute back ache initially without neurologic deficits or high fever | Diabetes, HD/CVC, PWID, skin infection, recent *S. aureus* bacteremia, heart murmur, **severe focal percussion pain** [@darouiche_2006] | Blood cultures ($\ge 2$ sets), ESR/CRP (sens $> 94\%$), **emergent contrast spine MRI**; TTE/TEE if IE suspected |
+| **AAA / Acute Aortic Dissection** | Sudden severe lumbar, flank, or interscapular pain | **Normal spinal ROM & zero spinous tenderness**, smoker/HTN $> 60$ yrs, hypotension, pulsatile mass, pulse/BP deficit [@lederle_1999; @klompas_2002] | Immediate **bedside aorta POCUS** (AAA) and **emergent CTA** |
+| **Pyelonephritis / Obstructing Stone** | Unilateral flank and lower thoracic/lumbar pain | **Positive CVA tenderness**, fever/chills, dysuria, hematuria, colicky radiation to groin, normal spine ROM [@johnson_2018] | Urinalysis, urine/blood cultures, renal POCUS / non-contrast CT KUB |
+| **Pancreatitis / Retroperitoneal Bleed** | Boring mid-back or flank pain (worse supine) | Epigastric tenderness, alcohol/gallstones/anticoagulants, hypotension, falling Hb, **Grey Turner's sign** | Serum lipase, CBC/coags, abdominal/retroperitoneal CT |
+| **Herpes Zoster (Pre-Eruptive)** | Severe unilateral thoracic/lumbar radicular-like pain | Burning hyperesthesia/allodynia in a single dermatomal strip before vesicles appear; normal MRI/spine exam | Re-examine skin in 48–72 h; clinical diagnosis once grouped vesicles erupt |
+| **Polymyalgia Rheumatica / Osteomalacia** | Diffuse bilateral hip/gluteal and low back stiffness/ache | Age $> 50$ yrs, **bilateral shoulder + pelvic girdle morning stiffness $> 45$ min**, markedly elevated ESR/CRP (PMR); proximal myopathy + diffuse bone tenderness (osteomalacia) [@buttgereit_2016] | ESR/CRP (PMR); 25-OH vitamin D, Ca, PO4, ALP, PTH (osteomalacia) |
+
+: High-risk systemic and visceral masqueraders of back and flank pain. {#tbl-back-masqueraders .striped .hover tbl-colwidths="[20,24,30,26]"}
+
+::: {.callout-tip}
+## High-Yield Triage Filter: `S-N-A-P` Red-Flag Screen & `C-R-A-B` for Myeloma
+Apply the 4-point **`S-N-A-P` filter** before diagnosing benign mechanical back pain:
+
+* **S — Systemic / Spine Infection:** Fever, cancer history, weight loss, TB exposure, IVDU, hemodialysis, chronic steroids.
+* **N — Neurologic Emergency:** Saddle numbness, urinary retention (**PVR $> 100$–$200$ mL**), progressive foot drop, or UMN cord signs.
+* **A — Aorta & Visceral Check:** Severe pain with **normal spine ROM** $\rightarrow$ examine aorta, pulses, CVA, abdomen, and skin.
+* **P — Persistent / Inflammatory:** Failure to improve after **4–6 weeks**, or chronic pain **$\ge 3$ months** in age $< 40$ yrs with **ASAS IBP** criteria.
+
+*Myeloma Screen (`C-R-A-B`):* Unexplained back pain $> 50$ yrs + **C**alcium elevated, **R**enal insufficiency, **A**nemia, or lytic **B**one pain/fracture warrants immediate SPEP/FLC workup [@rajkumar_2014].
+:::
+
+```{mermaid}
+%%| fig-cap: "Bedside triage distinguishing common benign non-specific back pain from systemic, neurovascular, and visceral masqueraders."
+%%| label: fig-back-benign-vs-systemic
+flowchart LR
+    A["Back / Flank Pain<br/>Apply S-N-A-P Filter"] --> B["Neuro/Vascular Red Flag?<br/>CES, UMN cord, SEA,<br/>AAA/Dissection, Cancer"]
+    A --> C["Normal Spine ROM?<br/>CVA tenderness, colic,<br/>abdominal/rash clues"]
+    A --> D["No Red Flags &<br/>Mechanical Spine Exam"]
+    B --> E["Emergent MRI / CTA /<br/>Aorta & Bladder POCUS<br/>Urgent Specialty Consult"]
+    C --> F["Target Visceral Source<br/>UA, lipase, renal POCUS,<br/>skin re-check (Zoster)"]
+    D --> G["Age < 40 & >= 3 mo IBP?<br/>Yes: axSpA workup<br/>No: Conservative care 4-6 wks"]
+```
+
+![Visual mnemonic poster contrasting common benign mechanical back pain syndromes against systemic and visceral masqueraders, anchored by the S-N-A-P bedside red-flag filter.](images/visual_mnemonic_benign_vs_systemic_back.png){#fig-visual-mnemonic-benign-systemic-back width="98%" fig-alt="Three-column visual mnemonic poster comparing benign back pain, systemic and visceral masqueraders, and the S-N-A-P red-flag filter"}
+
+---
+
+## Evidence-Based Physical Diagnosis {#sec-back-ebm}
+
+### McGee's Bedside Likelihood Ratio Rule
+
+Apply **McGee's 2–5–10 Rule** to translate physical examination likelihood ratios ($\text{LR}$) directly into approximate post-test probability shifts at the bedside [@mcgee_2002; @mcgee_2018]:
+
+| Likelihood Ratio ($\text{LR}+$) | Approximate Probability Increase | Likelihood Ratio ($\text{LR}-$) | Approximate Probability Decrease |
+| :--- | :--- | :--- | :--- |
+| **$\text{LR}+ \approx 2$** | $+15\%$ | **$\text{LR}- \approx 0.5$** | $-15\%$ |
+| **$\text{LR}+ \approx 5$** | $+30\%$ | **$\text{LR}- \approx 0.2$** | $-30\%$ |
+| **$\text{LR}+ \approx 10$** | $+45\%$ | **$\text{LR}- \approx 0.1$** | $-45\%$ |
+
+: McGee's simplified bedside likelihood ratio translation rule (accurate for pre-test probabilities between $10\%$ and $90\%$). {#tbl-back-mcgee-rule .striped .hover tbl-colwidths="[25,25,25,25]"}
+
+### Diagnostic Accuracy of Key Back and Spine Examination Findings
+
+| Condition & Bedside Finding | Sens ($\%$) | Spec ($\%$) | $\text{LR}+$ | $\text{LR}-$ | Bedside Takeaway |
+| :--- | :--- | :--- | :--- | :--- | :--- |
+| **Lumbar Disc Herniation (Sciatica)** [@mcgee_2018; @van_der_windt_2010] | | | | | |
+| Ipsilateral Straight Leg Raise (supine) | $80$–$92$ | $25$–$45$ | $1.3$–$1.5$ | **$0.2$–$0.3$** | Sensitive screening test; a **negative supine SLR** substantially lowers probability of surgical L5/S1 herniation |
+| **Crossed Straight Leg Raise** | $25$–$30$ | **$88$–$90$** | **$3.4$–$4.3$** | $0.8$ | **Strongest bedside rule-in** for disc herniation; poor sensitivity so absence does not exclude it |
+| Weak ankle dorsiflexion / EHL (L4–L5) | $37$–$62$ | $51$–$91$ | $1.7$–$4.9$ | $0.6$–$0.7$ | Supports radiculopathy and localizes to L4–L5 when combined with sensory/SLR findings |
+| Diminished Achilles reflex (S1) | $48$–$55$ | $80$–$89$ | **$2.7$–$4.3$** | $0.6$ | High specificity for S1 root compression in patients with sciatica |
+| Ipsilateral calf wasting ($\ge 1$ cm difference) | $43$ | $82$ | **$2.4$–$5.2$** | $0.7$ | Objective sign of subacute/chronic S1 motor axon loss |
+| **Lumbar Spinal Stenosis** [@suri_2010] | | | | | |
+| Pain improves when seated / trunk flexed | $46$–$52$ | $83$–$85$ | **$3.1$–$3.3$** | $0.6$ | **Shopping-cart / flexion relief** strongly shifts probability toward neurogenic stenosis |
+| Wide-based gait | $41$ | **$97$** | **$13.0$** | $0.6$ | Highly specific bedside marker of symptomatic lumbar spinal stenosis |
+| Age $> 65$ years | $77$ | $69$ | $2.5$ | $0.3$ | Absence of older age makes degenerative central stenosis much less likely |
+| **Vertebral Compression Fracture** [@green_2004; @downie_2013; @mcgee_2018] | | | | | |
+| **Wall-occiput distance $> 0$ cm** | $60$ | $87$ | **$4.6$** | $0.5$ | Practical office/ward screen for occult thoracic compression fractures |
+| **Rib-to-pelvis distance $< 2$ fingerbreadths** | $88$ | $77$ | **$3.8$** | **$0.2$** | High sensitivity for lumbar compression fracture in older adults |
+| Focal spinal percussion tenderness | $65$ | $73$ | $2.4$ | $0.5$ | Moderate rule-in; interpret together with age and steroid exposure |
+| Prolonged corticosteroid use | $15$–$25$ | **$95$–$99$** | **$4.0$–$12.0$** | $0.8$ | Strong risk multiplier—always ask about hidden steroids in *jamu* or OTC pain remedies |
+| **Spinal Malignancy** [@deyo_1992; @downie_2013; @mcgee_2018] | | | | | |
+| **Previous history of cancer** | $31$–$55$ | **$98$** | **$15.0$–$23.7$** | $0.5$–$0.7$ | **Single strongest bedside predictor of spinal malignancy**; mandates prompt imaging |
+| Age $> 50$ yrs + failure to improve $> 1$ month | $31$–$77$ | $71$–$90$ | $2.2$–$3.0$ | $0.3$–$0.7$ | Absence of all four (age $> 50$, cancer history, weight loss, failure to improve) gives $\text{LR}- < 0.1$ [@deyo_1992] |
+| Unexplained weight loss | $15$ | $94$ | $2.7$ | $0.9$ | Raises suspicion when positive; normal weight does not exclude metastasis |
+| **Cauda Equina Syndrome (CES)** [@tabrah_2022; @mcgee_2018; @lavy_2022] | | | | | |
+| Urinary retention (PVR $> 100$–$200$ mL) | $80$–$90$ | $70$–$95$ | **$3.0$–$18.0$** | **$0.1$–$0.2$** | **Most sensitive bedside finding**; always quantify objectively with bladder POCUS |
+| Saddle anesthesia (S2–S4) | $35$–$55$ | $85$–$95$ | $3.5$–$7.0$ | $0.5$–$0.7$ | High specificity, but poor sensitivity—cannot rule out CES if absent |
+| Reduced anal sphincter tone on DRE | **$22$–$50$** | $70$–$85$ | $1.3$–$2.5$ | $0.7$–$0.9$ | **Poor sensitivity and poor inter-rater reliability**; normal DRE NEVER excludes CES [@tabrah_2022] |
+| **Spinal Epidural Abscess & Acute Pyelonephritis** [@davis_2004; @bent_2002; @mcgee_2018] | | | | | |
+| Classic SEA triad (fever + back pain + neuro deficit) | **$< 15$** | High | High | **$0.9$** | **Dangerous to wait for the triad**—screen via risk factors (IVDU, HD, DM, bacteremia) + ESR/CRP |
+| CVA percussion tenderness (acute pyelonephritis) | $65$–$70$ | $60$–$75$ | $1.7$–$2.5$ | $0.5$ | Useful adjunct with fever and pyuria; neither confirms nor excludes pyelonephritis in isolation |
+
+: Evidence-based diagnostic accuracy of key back, spine, and flank physical examination findings. {#tbl-back-ebm-accuracy .striped .hover tbl-colwidths="[28,10,10,11,11,30]"}
+
+### Diagnostic Limitations of the Physical Examination
+
+* **Poor Single-Sign Localization in Non-Specific Back Pain:** Individual palpation or ROM tests cannot reliably identify the exact pain generator (disc vs. facet vs. ligament) in benign mechanical low back pain [@qaseem_2017].
+* **High Rate of Incidental MRI Findings:** Over $30\%$–$50\%$ of asymptomatic adults aged $> 40$ years harbor disc bulges or degenerative facet changes on lumbar MRI; imaging abnormalities are clinically meaningful **only when concordant with the bedside dermatomal/myotomal examination**.
+* **Inadequate Sensitivity of Classic Triads and DRE:** Waiting for the full spinal epidural abscess triad ($< 15\%$ sensitivity) or relying on normal anal tone on DRE ($22\%$–$50\%$ sensitivity) to exclude cauda equina syndrome leads to catastrophic irreversible paralysis [@davis_2004; @tabrah_2022].
+* **Delayed Cutaneous & Structural Signs:** Grey Turner's sign, zoster vesicles, and Pott's gibbus deformity are often absent early in disease; maintain a low threshold for repeat examination and timely imaging.
+
+---
+
+## Special Populations {#sec-back-special-pop}
+
+| Population | Key Etiologic Priorities | Examination Adaptations & Bedside Caveats | Diagnostic / Imaging Nuances |
+| :--- | :--- | :--- | :--- |
+| **Older Adults ($> 65$ yrs) & Chronic Steroid Users** | Osteoporotic compression fracture, lumbar spinal stenosis, **multiple myeloma**, vertebral metastasis, **ruptured AAA** | Measure **wall-occiput distance**, **rib-to-pelvis distance**, and serial height; always palpate abdominal aorta and check pedal pulses; gently avoid aggressive cervical/lumbar rotation | Lower threshold for radiographs/MRI and myeloma labs (`C-R-A-B`); ask specifically about chronic self-medicated steroids / unlabelled herbal *jamu* |
+| **Immunocompromised, PWID, Hemodialysis & Indwelling Catheters** | **Pyogenic spondylodiscitis & spinal epidural abscess (*S. aureus*, MRSA, Gram-negatives)**, fungal/TB spine | Fever is frequently **blunted or absent**; inspect dialysis CVC, AVF, injection sites, and cardiac auscultation for endocarditis; perform careful midline fist percussion | Obtain blood cultures + ESR/CRP ($> 94\%$ sensitivity) early; **emergent contrast whole-spine MRI**—skip-level multifocal lesions occur in $10\%$–$20\%$ |
+| **Patients With Known Malignancy** | **Metastatic epidural cord compression (MECC)** (lung, breast, prostate, renal, myeloma, lymphoma) | Treat **any new midline or nocturnal back pain as vertebral metastasis until proven otherwise**; check thoracic sensory level, Babinski, clonus, and bladder PVR | Order **urgent whole-spine MRI** (multiple levels often involved) BEFORE gait loss occurs—ambulatory status at treatment predicts outcome |
+| **Pregnant Patients** | Physiologic **pelvic girdle / SIJ pain** (relaxin-mediated), **acute pyelonephritis of pregnancy**, lumbar disc herniation | Avoid prolonged supine positioning after 20 weeks (use left lateral tilt to prevent aortocaval compression); CVA percussion and urinalysis are mandatory in febrile flank pain | **Non-contrast MRI** and renal POCUS are preferred; avoid gadolinium and ionizing CT unless maternal life-threatening emergency [@acog_2017] |
+| **Young Adults ($< 40$ Years)** | **Axial spondyloarthritis (axSpA / AS)**, disc herniation, spondylolysis, infectious sacroiliitis | Do **NOT** reflexively label chronic back pain as "mechanical strain"—apply **ASAS-5 IBP criteria**, Modified Schober's, chest expansion, and extra-articular screen (uveitis, psoriasis, IBD, heel enthesitis) [@sieper_2009] | Plain SIJ X-rays are often **normal in early nr-axSpA**; order **STIR-sequence SIJ MRI**, CRP/ESR, and HLA-B27 when IBP is present |
+| **Indonesian & Tropical Endemic Population** | **Tuberculous spondylitis (*Pott's disease*)**, melioidosis/salmonella spondylitis, late-presenting paraparesis | Actively inspect for **angular *gibbus***, cold flank/inguinal **psoas abscess**, hip flexion contracture, cervical lymphadenopathy, and subtle UMN spasticity [@garg_2011; @khanna_2019] | Screen concurrently for pulmonary TB (CXR/sputum GeneXpert); **contrast spine MRI** shows subligamentous spread and paraspinal/psoas abscesses |
+
+: Adjustments and clinical caveats for back, spine, and flank examination across special populations. {#tbl-back-special-pop .striped .hover tbl-colwidths="[18,24,30,28]"}
+
+---
+
+## Clinical Pearls & Point-of-Care Ultrasound Integration {#sec-back-pearls-pocus}
+
+::: {.callout-note}
+## High-Yield Ward & ED Clinical Pearls
+1. **Known Cancer + New Back Pain = Urgent MRI:** A prior malignancy carries the highest bedside positive likelihood ratio ($\text{LR}+ \approx 15$–$24$) for spinal cancer; never wait for leg weakness or sphincter loss to image [@downie_2013].
+2. **Never Wait for the Epidural Abscess Triad:** Fewer than $15\%$ of SEA patients display fever + back pain + neurologic deficit initially [@davis_2004]. Severe localized back pain plus bacteremia risk (diabetes, hemodialysis, PWID, CVC) warrants immediate ESR/CRP, blood cultures, and contrast MRI.
+3. **Quantify Post-Void Residual (PVR) With Bladder POCUS in Every Suspected CES:** Normal DRE sphincter tone is insensitive ($22\%$–$50\%$); measuring **PVR $> 100$–$200$ mL** immediately after voiding provides objective bedside evidence of neurogenic retention [@tabrah_2022].
+4. **Severe Acute Back/Flank Pain + Normal Spine Exam = Check the Aorta:** In older smokers or hypertensive patients, preserved spinal ROM and absent spinous tenderness shift diagnostic focus instantly to **ruptured AAA or acute aortic dissection**.
+5. **Respect Choosing Wisely for Benign Acute LBP:** Avoid routine plain X-rays or MRI during the **first 4–6 weeks** of uncomplicated mechanical low back pain without red flags—early routine imaging increases unnecessary procedures without improving patient outcomes [@qaseem_2017].
+:::
+
+### Physical Exam $\leftrightarrow$ Bedside Back & Flank POCUS Correlation
+
+Point-of-care ultrasound complements—but does not replace—definitive spinal MRI or aortic CTA (cross-reference detailed scanning protocols in `abdominal_usg.qmd`).
+
+| Bedside Physical Finding | Targeted POCUS Window | Sonographic Finding | Immediate Clinical Utility |
+| :--- | :--- | :--- | :--- |
+| Severe acute low back/flank pain $\pm$ pulsatile abdomen or hypotension | **Abdominal Aorta POCUS** (curvilinear, transverse & sagittal; see `abdominal_usg.qmd`) | Suprarenal/infrarenal aortic diameter **$\ge 3.0$ cm** (aneurysm; $> 5.5$ cm high rupture risk), intraluminal flap, or free retroperitoneal/intraperitoneal fluid | Rapid 60-second rule-in for **symptomatic/ruptured AAA** in unstable ED patients without leaving the resuscitation bay |
+| Suspected cauda equina syndrome or urinary hesitancy | **Bladder POCUS** (curvilinear, transverse & sagittal) | Calculated **Post-Void Residual (PVR)** ($0.52 \times W \times H \times L$) **$> 100$–$200$ mL** | Objective bedside screen for neurogenic urinary retention (far more reliable than suprapubic percussion or DRE alone) |
+| Acute unilateral flank pain, CVA tenderness, or obstructed PCN tube | **Renal POCUS** (right/left coronal flank views; see `abdominal_usg.qmd`) | Pelvicalyceal dilation (**hydronephrosis**), perinephric fluid collection, or absent ureteral jet | Rapidly identifies **obstructing ureterolithiasis** or obstructed pyelonephritis requiring urgent urologic decompression |
+| Difficult lumbar puncture landmarks (obesity, edema, scoliosis) or fluctuant paraspinal swelling | **Lumbar Spine / Paraspinal Soft-Tissue POCUS** (curvilinear/linear paramedian sagittal & transverse) | Real-time visualization of **spinous processes, interlaminar window (L3–L4 / L4–L5), depth to ligamentum flavum**, or hypoechoic/swirling paraspinal fluid pocket | Dramatically increases first-pass LP success in obese patients and distinguishes superficial paraspinal abscess from cellulitis |
+
+: Integration of back, spine, and flank physical examination with point-of-care ultrasound (POCUS). {#tbl-back-pocus .striped .hover tbl-colwidths="[25,23,26,26]"}
+
+### From Bedside Finding $\rightarrow$ Initial Lab & First-Line Diagnostic Modality
+
+| Bedside Presentation | Initial Priority Laboratory Panel | First-Line Imaging / Diagnostic Modality |
+| :--- | :--- | :--- |
+| **Suspected Cauda Equina / Acute Cord Compression** | CBC, BMP, coagulation profile (pre-op) | **Emergent whole-lumbosacral or whole-spine MRI** (non-contrast $\pm$ contrast if tumor/infection suspected) + **Bladder POCUS PVR** |
+| **Suspected Spinal Epidural Abscess / Pyogenic Spondylodiscitis** | **Blood cultures ($\ge 2$ sets)**, CBC, ESR, CRP, BMP, procalcitonin | **Urgent MRI with and without IV gadolinium** (gold standard; $> 90\%$ sensitivity) [@berbari_2015]; TTE/TEE if *S. aureus* bacteremia |
+| **Suspected Pott's Disease (TB Spine)** | CBC, ESR, CRP, HIV screen, sputum AFB/GeneXpert | **Contrast spine MRI** + chest radiograph; CT-guided vertebral/psoas abscess biopsy for AFB, GeneXpert MTB/RIF & TB culture [@garg_2011] |
+| **Suspected Axial Spondyloarthritis (IBP $< 40$ yrs)** | **ESR, CRP, HLA-B27** (normal CRP does NOT exclude axSpA) | **Pelvic AP X-ray** (sacroiliitis) $\rightarrow$ if normal/equivocal, **STIR/T1 MRI of sacroiliac joints** (detects early bone marrow edema) [@rudwaleit_2009] |
+| **Older Adult / Steroid User With Focal Percussion Pain** | CBC, Ca, Cr, albumin, ALP, 25-OH Vit D; **SPEP/SFLC** if myeloma suspected | **Plain AP/lateral thoracic-lumbar X-rays** (initial compression fracture screen) $\rightarrow$ **MRI** if neurologic deficit, malignancy risk, or acute vs. chronic staging needed |
+| **Suspected Ruptured AAA / Aortic Dissection** | Type & screen/crossmatch, CBC, lactate, troponin, creatinine | **Bedside Aorta POCUS** (unstable AAA) $\rightarrow$ **Emergent CTA chest/abdomen/pelvis** (stable AAA or suspected dissection) |
+| **Acute Flank Pain + CVA Tenderness** | **Urinalysis**, urine culture, blood cultures (if febrile/septic), BMP, pregnancy test | **Renal POCUS** or **low-dose non-contrast CT KUB** (stone); contrast CT/US if complicated pyelonephritis or persistent fever $> 48$–$72$ h |
+
+: Bedside-to-diagnostic matrix linking back, spine, and flank findings to first-line labs and imaging. {#tbl-back-diagnostic-matrix .striped .hover tbl-colwidths="[28,32,40]"}
+
+---
+
+## Syndromic Bedside Algorithms {#sec-back-algorithms}
+
+### Focused Syndromic Clinical Profiles
+
+::: {.panel-tabset}
+
+#### Mechanical vs. IBP
+
+* **Mechanical Low Back Pain:** Variable age, load/movement-triggered, improves with rest, morning stiffness $< 30$ min, normal chest expansion; manage conservatively unless red flags emerge.
+* **Inflammatory Back Pain (axSpA):** Age $< 40$ yrs, insidious $\ge 3$ months, wakes patient in 2nd half of night, improves with exercise (not rest), morning stiffness $> 30$–$60$ min, alternating buttock pain, Modified Schober's $< 5$ cm, extra-articular uveitis/psoriasis/IBD/enthesitis.
+
+#### Radiculopathy vs. Stenosis vs. Myelopathy
+
+* **Radiculopathy (LMN single root):** Sharp unilateral dermatomal leg pain, positive supine/crossed SLR (L5/S1) or reverse SLR (L2–L4), single-root motor/reflex loss.
+* **Lumbar Spinal Stenosis:** Older adult, bilateral neurogenic claudication relieved by flexion/sitting (*shopping-cart sign*), wide-based gait, intact pulses, typically negative SLR.
+* **Myelopathy (UMN cord above L1–L2):** Bilateral leg spasticity/weakness, sensory level on trunk, hyperreflexia, clonus, **Babinski positive**, Lhermitte's or Beevor's sign—emergent MRI.
+
+#### Infectious Spine
+
+* **Pott's Disease (TB Spine):** Indolent months-long thoracic/thoracolumbar pain, evening sweats/weight loss, **angular *gibbus***, cold psoas abscess, gradual UMN paraparesis; high prevalence in Indonesia.
+* **Pyogenic Spondylodiscitis / SEA:** Acute-to-subacute severe focal midline pain in DM, HD/CVC, PWID, or endocarditis (*S. aureus*); classic triad present in $< 15\%$; ESR/CRP elevated in $> 94\%$; urgent blood cultures + contrast MRI.
+
+#### Visceral & Vascular
+
+* **AAA / Aortic Dissection:** Sudden tearing interscapular or severe lumbar/flank pain with **normal spinal ROM**, hypotension, pulsatile mass, or pulse/BP discrepancy.
+* **Renal / GI / Cutaneous:** CVA tenderness + fever (pyelonephritis) or writhing groin-radiating colic (stone); epigastric-to-back boring pain (pancreatitis/posterior ulcer); unilateral dermatomal burning pain $\rightarrow$ vesicles (herpes zoster).
+
+#### CES vs. Conus
+
+* **Cauda Equina Syndrome (L2–S5):** Severe asymmetric bilateral sciatica, LMN hyporeflexia/areflexia, saddle numbness, urinary retention (**PVR $> 100$–$200$ mL**), variable DRE tone.
+* **Conus Medullaris Syndrome (L1–L2):** Sudden symmetric perineal anesthesia, early prominent bladder/bowel incontinence, mild symmetric leg weakness, **mixed UMN/LMN signs** (brisk knee jerks or Babinski with absent ankle jerks).
+
+:::
+
+### Algorithm 1: Acute Low Back Pain Triage (Red Flags vs. Uncomplicated Strain)
+
+```{mermaid}
+%%| fig-cap: "Bedside triage algorithm for acute low back pain (< 6 weeks)."
+%%| label: fig-alg-acute-lbp
+flowchart LR
+    A["Acute Low Back Pain<br/>(< 6 Weeks)<br/>History & Focused Exam"] --> B["Any Red Flag Present?<br/>CES, UMN cord, SEA risk,<br/>Cancer, Trauma, AAA"]
+    A --> C["No Red Flags<br/>Unilateral Sciatica?<br/>Positive SLR (30-70 deg)"]
+    A --> D["No Red Flags &<br/>Localized Mechanical<br/>Paraspinal Pain"]
+    B --> E["Immediate Targeted Workup<br/>Urgent MRI / CTA / POCUS<br/>& Specialty Escalation"]
+    C --> F["Conservative Care 4-6 Wks<br/>Reassess for Foot Drop<br/>or Progressive Deficit"]
+    D --> G["No Routine Imaging<br/>Active Mobilization &<br/>Short-Course Analgesia"]
+```
+
+### Algorithm 2: Suspected Cauda Equina Syndrome / Acute Spinal Cord Compression
+
+```{mermaid}
+%%| fig-cap: "Emergency bedside pathway for suspected cauda equina syndrome or acute spinal cord compression."
+%%| label: fig-alg-ces-cord
+flowchart LR
+    A["Back Pain + Neuro Alert<br/>Bilateral Leg Weakness,<br/>Saddle Numbness, or<br/>Urinary Difficulty"] --> B["Rapid Bedside Triad<br/>1. UMN vs LMN Exam<br/>2. S2-S4 Saddle Sensation<br/>3. Bladder POCUS PVR"]
+    B --> C["PVR > 100-200 mL,<br/>Saddle Loss, or<br/>UMN Cord Signs"]
+    B --> D["Normal PVR < 100 mL,<br/>Intact S2-S4 &<br/>Single-Root LMN Only"]
+    C --> E["STAT Whole-Spine MRI<br/>Urgent Neurosurgery Consult<br/>(IV Steroids if MECC)"]
+    D --> F["Close Observation &<br/>Return Precautions<br/>Elective MRI if Persistent"]
+```
+
+### Algorithm 3: Chronic Back Pain in Young Adults (Inflammatory axSpA vs. Mechanical)
+
+```{mermaid}
+%%| fig-cap: "Diagnostic pathway for chronic low back pain (>= 3 months) in adults under 40 years."
+%%| label: fig-alg-young-axspa
+flowchart LR
+    A["Chronic Back Pain >= 3 Mo<br/>Onset Age < 40 Years"] --> B["Screen ASAS-5 IBP Criteria<br/>Insidious, Night Pain,<br/>Better w/ Exercise, Not Rest"]
+    B --> C[">= 4/5 IBP Criteria or<br/>Uveitis/Psoriasis/IBD/<br/>Schober < 5 cm"]
+    B --> D["Mechanical Pattern<br/>Worse w/ Load,<br/>Morning Stiffness < 30 min"]
+    C --> E["CRP/ESR, HLA-B27 &<br/>Pelvic SIJ X-Ray<br/>(STIR SIJ MRI if Normal)"]
+    D --> F["Exclude TB / Structural<br/>Red Flags -> Targeted<br/>Rehab & Core Therapy"]
+```
+
+### Algorithm 4: Febrile Back Pain (SEA vs. Pott's Disease vs. Pyelonephritis)
+
+```{mermaid}
+%%| fig-cap: "Bedside differentiation of febrile back or flank pain in ward and tropical settings."
+%%| label: fig-alg-febrile-back
+flowchart LR
+    A["Fever + Back / Flank Pain<br/>Check Vitals, Spine ROM,<br/>Midline & CVA Percussion"] --> B["Focal Spine Percussion Pain<br/>or DM / HD / PWID / IE<br/>(Acute-Subacute)"]
+    A --> C["Subacute/Chronic Thoracic<br/>Pain, Night Sweats,<br/>Gibbus or Psoas Sign"]
+    A --> D["Normal Spine ROM +<br/>Marked CVA Tenderness<br/>& Urinary Symptoms"]
+    B --> E["Suspect SEA / Spondylodiscitis<br/>Blood Cultures, ESR/CRP,<br/>STAT Contrast Spine MRI"]
+    C --> F["Suspect Pott's TB Spine<br/>Contrast Spine MRI, CXR,<br/>Biopsy (GeneXpert/AFB)"]
+    D --> G["Suspect Pyelonephritis<br/>UA, Cultures, IV Antibiotics<br/>Renal POCUS if Obstructed"]
+```
+
+### Algorithm 5: Acute Severe Back/Flank Pain in Older Adults (AAA vs. Fracture vs. Myeloma)
+
+```{mermaid}
+%%| fig-cap: "Approach to acute severe back or flank pain in adults over 60 years."
+%%| label: fig-alg-older-acute
+flowchart LR
+    A["Severe Back / Flank Pain<br/>Age > 60 Years"] --> B["Normal Spine ROM,<br/>Hypotension, Pulsatile Mass,<br/>or Pulse/BP Deficit"]
+    A --> C["Focal Midline Percussion<br/>Pain, Steroid Use, or<br/>Height Loss / OWD > 0 cm"]
+    A --> D["Constant Night Pain,<br/>Weight Loss, Cancer Hx,<br/>or C-R-A-B Features"]
+    B --> E["Suspect AAA / Dissection<br/>Bedside Aorta POCUS &<br/>Emergent CTA + Surgery"]
+    C --> F["Suspect Compression Fx<br/>Spine X-Ray / MRI &<br/>Screen Osteoporosis/Myeloma"]
+    D --> G["Suspect Myeloma / Mets<br/>CBC, Ca, Cr, SPEP/FLC &<br/>Urgent Whole-Spine MRI"]
+```
+
+### Algorithm 6: Sciatica & Leg-Radiating Back Pain (L4 vs. L5 vs. S1 vs. Stenosis)
+
+```{mermaid}
+%%| fig-cap: "Bedside localization of leg-radiating back pain across L4, L5, S1 radiculopathy and lumbar spinal stenosis."
+%%| label: fig-alg-sciatica
+flowchart LR
+    A["Back Pain Radiating<br/>to Lower Extremity"] --> B["Anterior Thigh / Medial Shin<br/>Weak Quad, Low Patellar DTR<br/>Positive Reverse SLR"]
+    A --> C["Lateral Calf / Dorsal Foot<br/>Weak EHL & Hip Abduction<br/>Positive Supine/Crossed SLR"]
+    A --> D["Posterior Calf / Lateral Heel<br/>Weak Plantarflexion,<br/>Low Achilles DTR, +SLR"]
+    A --> E["Bilateral Thigh/Calf Ache<br/>Worse Walking, Better Sitting<br/>(Shopping-Cart Sign), -SLR"]
+    B --> F["L4 (or L2-L3)<br/>Upper Lumbar<br/>Radiculopathy"]
+    C --> G["L5 Radiculopathy<br/>(Usually L4-L5 Disc)<br/>Exclude Peroneal Palsy"]
+    D --> H["S1 Radiculopathy<br/>(Usually L5-S1 Disc)"]
+    E --> I["Lumbar Spinal Stenosis<br/>Confirm Intact Pulses/ABI<br/>vs Vascular Claudication"]
+```
+
+---
+
+## Clinical Cases & Self-Assessment {#sec-back-cases}
+
+### Case 1: Acute Low Back Pain With Urinary Hesitancy in the ED
+
+A 46-year-old warehouse worker presents with 3 days of worsening low back pain radiating down both posterior legs after lifting heavy crates. Over the past 10 hours, he has felt "numbness when wiping after using the toilet" and difficulty initiating urination. Exam shows bilateral positive supine SLR at $35^\circ$, right EHL $4/5$, diminished bilateral Achilles reflexes, and decreased pinprick sensation over the perineum. Digital rectal examination reveals borderline-normal resting tone, but bedside bladder POCUS immediately after a small void shows a **PVR of $340$ mL**.
+
+::: {.callout-tip collapse="true"}
+## Clinical Reasoning & Answer
+* **Primary Diagnosis:** **Acute Cauda Equina Syndrome (CES)**—likely secondary to a large central L4–L5 or L5–S1 disc herniation.
+* **Key Bedside Pearls:** Bilateral sciatica, perineal **saddle anesthesia (S2–S4)**, and objective urinary retention (**PVR $> 100$–$200$ mL** on bladder POCUS) establish a neurosurgical emergency. Crucially, **borderline-normal DRE anal tone does NOT exclude CES** (DRE sensitivity is only $22\%$–$50\%$) [@tabrah_2022].
+* **Immediate Action:** Insert a Foley catheter for bladder decompression, obtain **emergent lumbosacral MRI**, and notify neurosurgery/orthopedic spine immediately for urgent surgical decompression.
+:::
+
+---
+
+### Case 2: Chronic Thoracic Back Pain and Progressive Leg Stiffness in a Young Indonesian Adult
+
+A 31-year-old man from rural Bali presents to the Internal Medicine ward with 7 months of progressive mid-to-lower thoracic back pain, $6$ kg weight loss, and evening sweats. Over the last 3 weeks, he noticed frequent tripping and stiff legs. Exam reveals a thin afebrile man ($37.4^\circ\text{C}$) with a **sharp angular posterior prominence (*gibbus*) at T10–T11** and localized closed-fist percussion tenderness. Lower-limb exam demonstrates $4/5$ symmetric hip flexion, **$3+$ patellar and Achilles reflexes, bilateral ankle clonus, upgoing plantar responses (Babinski positive)**, and diminished pinprick sensation below the umbilicus (T10).
+
+::: {.callout-tip collapse="true"}
+## Clinical Reasoning & Answer
+* **Primary Diagnosis:** **Tuberculous Spondylitis (*Pott's Disease*) with Thoracic Spinal Cord Compression** (myelopathy at T10).
+* **Key Bedside Pearls:** Chronic indolent progression, constitutional TB symptoms, a sharp **angular *gibbus*** (anterior vertebral body destruction), and **UMN tract signs** (spasticity, hyperreflexia, clonus, Babinski, T10 sensory level) distinguish thoracic cord compression from benign mechanical pain or cauda equina syndrome [@garg_2011; @khanna_2019]. Note that high fever is commonly absent.
+* **Immediate Action:** Urgent **contrast whole-spine MRI** (assess cord compression, subligamentous spread, and paraspinal/psoas abscesses), chest X-ray/sputum GeneXpert, HIV test, CT-guided biopsy for GeneXpert MTB/RIF & culture, early initiation of anti-tuberculosis therapy (ATT), and spine surgery consultation for cord decompression/stabilization.
+:::
+
+---
+
+### Case 3: Nocturnal Back Pain and Morning Stiffness in a 28-Year-Old Man
+
+A 28-year-old software engineer reports 14 months of insidious deep low back and alternating left/right buttock pain. The pain wakes him reliably at **4:00 AM**, improves markedly after a hot shower and jogging, and is accompanied by **90 minutes of morning stiffness**. He was treated for a "painful red right eye" (acute anterior uveitis) 6 months ago. Exam reveals flattening of lumbar lordosis, **Modified Schober's test $+2.5$ cm ($15 \rightarrow 17.5$ cm)**, chest expansion $2.2$ cm at the 4th ICS, positive bilateral FABER/thigh-thrust posterior buttock pain, and tenderness over the left Achilles insertion. SLR is negative and neurologic exam is normal.
+
+::: {.callout-tip collapse="true"}
+## Clinical Reasoning & Answer
+* **Primary Diagnosis:** **Axial Spondyloarthritis (axSpA) / Ankylosing Spondylitis**.
+* **Key Bedside Pearls:** Meets all **5/5 ASAS Inflammatory Back Pain criteria** (onset $< 40$ yrs, insidious, improves with exercise, no relief with rest, second-half-of-the-night pain) plus alternating buttock pain, prolonged morning stiffness ($> 30$ min), restricted spinal mobility (**Modified Schober's $< 5$ cm**, chest expansion $< 2.5$ cm), enthesitis, and **acute anterior uveitis** [@sieper_2009; @rudwaleit_2009].
+* **Next Steps:** Order CRP/ESR, **HLA-B27**, and **pelvic AP radiograph** (followed by **STIR-sequence SIJ MRI** if plain films are normal or equivocal), initiate full-dose NSAID trial + daily spinal extension physiotherapy, and co-manage with Rheumatology.
+:::
+
+---
+
+### Case 4: Progressive Back Pain in a Hemodialysis Patient Without High Fever
+
+A 59-year-old woman with type 2 diabetes on maintenance hemodialysis via a tunneled right internal jugular catheter presents with 10 days of worsening, constant lower-lumbar back pain unrelieved by lying flat. Three weeks ago she was briefly treated for exit-site erythema. She is afebrile ($37.6^\circ\text{C}$), BP $138/82$ mmHg, HR $102$/min. Exam reveals **severe focal midline percussion tenderness at L3–L4** with paraspinal guarding; CVA is non-tender, SLR is negative, and lower-limb motor power is currently $5/5$.
+
+::: {.callout-tip collapse="true"}
+## Clinical Reasoning & Answer
+* **Primary Diagnosis:** **High-Probability Pyogenic Spondylodiscitis / Early Spinal Epidural Abscess (SEA)** (likely *Staphylococcus aureus* hematogenous seeding from the dialysis catheter).
+* **Key Bedside Pearls:** **Do not be falsely reassured by the absence of high fever or motor deficits**—the classic SEA triad occurs in **$< 15\%$** of cases at presentation, and neurologic collapse (Heusner Stage 3–4) can occur abruptly from vascular thrombophlebitis or abscess expansion [@davis_2004; @darouiche_2006].
+* **Immediate Action:** Draw **$\ge 2$ sets of peripheral + catheter blood cultures**, check CBC, ESR, and CRP (sensitivity $> 94\%$), obtain **urgent contrast lumbar/whole-spine MRI**, arrange echocardiogram to exclude concurrent infective endocarditis, and coordinate empiric anti-MRSA + Gram-negative IV antibiotics with Infectious Disease and Spine Surgery.
+:::
+
+---
+
+### Case 5: Sudden Severe Back and Flank Pain With a Normal Spine Examination
+
+A 71-year-old man with a 45-pack-year smoking history and poorly controlled hypertension presents to the ED with sudden, severe left flank and lower back pain starting 1 hour ago, accompanied by brief diaphoresis. Vitals: BP $96/58$ mmHg, HR $114$/min, temp $36.6^\circ\text{C}$. On careful supine/lateral assessment, spinous processes are **completely non-tender to palpation and percussion**, SLR is negative, and lower-limb strength/reflexes are intact. Abdominal exam reveals mild deep tenderness and a **deep, pulsatile expansile mid-abdominal mass**; femoral pulses are symmetric.
+
+::: {.callout-tip collapse="true"}
+## Clinical Reasoning & Answer
+* **Primary Diagnosis:** **Ruptured (or Impending Rupture) Abdominal Aortic Aneurysm (AAA)** masquerading as acute back/flank pain or renal colic.
+* **Key Bedside Pearls:** Severe acute back/flank pain in an older smoker with **no vertebral tenderness and normal spinal mechanics** is a vascular catastrophe until excluded. Hypotension + flank pain + pulsatile mass demands zero diagnostic delay [@lederle_1999].
+* **Immediate Action:** Large-bore IV access, type & crossmatch, immediate **60-second bedside abdominal aorta POCUS** (confirming dilated aorta $\ge 3.0$ cm), permissive hypotension, and **emergent vascular surgery activation** (go directly to OR if unstable; CTA only if hemodynamically stable).
+:::
+
+---
+
+### Case 6: Subacute Nocturnal Back Pain, Fatigue, and Normocytic Anemia
+
+A 64-year-old retired teacher presents with 8 weeks of progressive, constant thoracic and lumbar back pain that worsens at night and prevents him from sleeping flat. He has lost $4$ kg and feels chronically thirsty and constipated. Exam reveals conjunctival pallor, **wall-occiput distance $3.0$ cm**, focal tenderness over T8 and L2 spinous processes, and diffuse rib tenderness. Neurologic exam shows $5/5$ strength, normal reflexes, and no sensory level. Initial labs reveal Hb $9.1$ g/dL (normocytic), creatinine $2.1$ mg/dL, and corrected calcium $11.6$ mg/dL.
+
+::: {.callout-tip collapse="true"}
+## Clinical Reasoning & Answer
+* **Primary Diagnosis:** **Multiple Myeloma** presenting with pathologic vertebral compression fractures (`C-R-A-B` criteria: hyper**C**alcemia, **R**enal impairment, **A**nemia, lytic **B**one disease) [@rajkumar_2014].
+* **Key Bedside Pearls:** Age $> 50$ years, constant nocturnal pain unresponsive to conservative therapy for $> 1$ month, focal percussion tenderness, and **wall-occiput distance $> 0$ cm** (compression fracture) with systemic pallor/hypercalcemia symptoms mandate immediate hematologic and spinal imaging workup rather than empiric osteoporosis therapy alone.
+* **Immediate Action:** Order **SPEP/immunofixation, serum free light chains (SFLC)**, total protein/albumin, and **urgent whole-spine MRI** (plain X-rays miss up to $30\%$ of lytic lesions and cannot detect impending epidural cord compression), plus aggressive IV normal saline hydration for hypercalcemia and Hematology-Oncology consultation.
+:::
+
+---
+
+### 10-Domain Back, Spine & Flank Physical Examination OSCE Checklist
+
+| Domain | Required Bedside Steps & Competency Standard | Completed ($\square$) |
+| :--- | :--- | :---: |
+| **1. Introduction & Exposure** | Hand hygiene, consent, pain check, chaperone if needed; expose C7 to gluteal cleft and flanks with proper draping | $\square$ |
+| **2. Gait & Functional Screen** | Observe normal gait, antalgia/ataxia; test **heel-walk (L4–L5)** and **toe-walk (S1)** | $\square$ |
+| **3. Standing Alignment & Skin** | Inspect sagittal curves (lordosis/kyphosis/*gibbus*), coronal symmetry, **Adam's forward bend**, flank skin (zoster, Grey Turner's), and sacral pressure zones | $\square$ |
+| **4. Spine & Paraspinal Palpation** | Palpate C7–S1 spinous processes (assess step-off), paraspinal muscles, SIJ sulci; perform **closed-fist spinal percussion** | $\square$ |
+| **5. Flank & CVA Assessment** | Locate 12th rib/CVA bilaterally; perform gentle **Murphy's kidney punch** starting on asymptomatic side | $\square$ |
+| **6. Active ROM & axSpA Metrics** | Test lumbar flexion, extension, lateral bending, rotation; correctly perform **Modified Schober's test** ($5$ cm below + $10$ cm above PSIS; normal $\ge 5$ cm), **OWD**, and **chest expansion** | $\square$ |
+| **7. Nerve Root Provocation** | Perform supine **SLR ($30^\circ$–$70^\circ$) + Bragard's dorsiflexion**, **Crossed SLR**, and prone **Reverse SLR (L2–L4)** | $\square$ |
+| **8. Focused Neurologic Exam** | Assess L2–S1 myotomes (including **hip abduction** for L5), signature dermatomes, patellar/Achilles DTRs, **Babinski/clonus (UMN)**, and selective **saddle/PVR screen** if red flags exist | $\square$ |
+| **9. SI Joint & Device Check** | Perform composite SIJ provocation (**FABER, thigh thrust, Gaenslen's**) distinguishing groin vs. posterior pain; inspect any epidural catheter, PCN, hardware, brace, or sacral wound | $\square$ |
+| **10. Synthesis & Red-Flag Plan** | Articulate mechanical vs. IBP vs. visceral/infectious/neoplastic differential, apply **S-N-A-P** red flags, and recommend evidence-based POCUS/labs/MRI without inappropriate early imaging | $\square$ |
+
+: 10-Domain Back, Spine, and Flank Physical Examination OSCE Assessment Checklist. {#tbl-back-osce-checklist .striped .hover tbl-colwidths="[22,66,12]"}

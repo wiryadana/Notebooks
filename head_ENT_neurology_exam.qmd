@@ -1,5 +1,734 @@
-# Head, ENT, Neurological Examination
+# Head, ENT & Neurological Physical Examination {#sec-head-ent-neuro-exam}
 
-This is a book created from markdown and executable code.
+::: {.callout-note}
+## Core Bedside Questions in Internal Medicine
+A focused head, ear–nose–throat (ENT), and neurological examination answers four urgent clinical questions at the ward or emergency department (ED) bedside:
 
-See @knuth84 for additional discussion of literate programming.
+1. **Is there a time-critical neurovascular, intracranial, infectious, or neuromuscular emergency?** (Acute ischemic or hemorrhagic stroke, posterior-circulation infarction presenting as vertigo, brain herniation, bacterial/tuberculous/cryptococcal meningitis, status epilepticus, or impending respiratory failure from myasthenic crisis or Guillain–Barré syndrome.)
+2. **Is there an acute sight-threatening, invasive tropical/diabetic, or oncologic head-and-ENT process?** (Giant cell arteritis, acute angle-closure glaucoma, rhino-orbital-cerebral mucormycosis in diabetic ketoacidosis, malignant otitis externa, or nasopharyngeal carcinoma presenting with unilateral middle-ear effusion and cranial neuropathy.)
+3. **Where does the neurological or ENT lesion localize anatomically?** (Cerebral cortex vs. subcortical white matter vs. brainstem crossed tracts vs. spinal cord vs. peripheral nerve/neuromuscular junction; conductive vs. sensorineural hearing loss; central vs. peripheral vestibular or facial palsy.)
+4. **Are there systemic internal medicine clues or complications of cranial/ENT/neurological devices?** (Endocrine/rheumatologic facial phenotypes, auricular tophi, leprosy nerve thickening, or dysfunction/infection of ventriculoperitoneal shunts, external ventricular drains, nasal packs, or cochlear implants.)
+
+*Cross-reference note:* Detailed oral cavity, oropharyngeal, salivary gland, and temporomandibular joint (TMJ) examination is covered in the **Oral Cavity & Oropharyngeal Examination** chapter (`mouth_exam.qmd`); cervical vascular, thyroid, and lymph node evaluation in the **Neck Physical Examination** chapter (`neck_exam.qmd`); advanced retinal and optic disc assessment in **Fundoscopy** (`fundoscopy.qmd`); and detailed hyperkinetic/hypokinetic movement semiology in **Movement Disorders Examination** (`movement_exam.qmd`).
+:::
+
+## 1. Essential Clinical Anatomy & Functional Landmarks (Internal Medicine Focus)
+
+Accurate bedside localization requires mapping surface craniofacial, otorhinolaryngologic, and ocular landmarks directly onto central and peripheral neural pathways [@bickley_2021; @leblond_2020; @blumenfeld_2022].
+
+### Cranium, Scalp, Face & Superficial Temporal Artery
+- **Cranial vault & skull base:** Frontal, parietal, temporal, and occipital bones protect the cerebral hemispheres and posterior fossa; basal skull fractures track blood along fascial planes to the mastoid (Battle's sign) or periorbital tissues (raccoon eyes) and breach the cribriform plate or petrous temporal bone (CSF leak) [@leblond_2020].
+- **Superficial temporal artery:** Terminal branch of the external carotid artery coursing immediately anterior and slightly superior to the tragus over the temporal bone before dividing into frontal and parietal branches; normally soft, pulsatile, and occasionally tortuous in thin older adults, it becomes thickened, tender, beaded, or pulseless in giant cell arteritis (GCA) [@leblond_2020; @smetana_2002].
+- **Facial cutaneous & cranial nerve landmarks:** The supraorbital (CN V1), infraorbital (CN V2), and mental (CN V3) foramina align vertically along the mid-pupillary line; peripheral nerve trunks (great auricular nerve over the sternocleidomastoid, supraorbital nerve) become palpably thickened in Hansen's disease (leprosy) [@who_leprosy_2018].
+
+### Eyes, Pupillary Pathways & Extraocular Muscles
+- **Pupillary light reflex arc:** Afferent limb travels via retina $\rightarrow$ optic nerve (CN II) $\rightarrow$ optic chiasm (nasal fibers decussate) $\rightarrow$ optic tract $\rightarrow$ pretectal nucleus in dorsal midbrain $\rightarrow$ bilateral Edinger–Westphal nuclei; efferent parasympathetic limb travels superficially along the superomedial surface of CN III $\rightarrow$ ciliary ganglion $\rightarrow$ pupillary sphincter [@blumenfeld_2022]. Because parasympathetic fibers lie superficially on CN III, external compression (e.g., posterior communicating artery [PCom] aneurysm or uncal herniation) causes pupillary dilation early, whereas diabetic microvascular ischemia affects the central nerve core and typically spares the pupil [@mcgee_2018; @blumenfeld_2022].
+- **Oculosympathetic pathway (Horner's triad):** Three-neuron arc descending from the hypothalamus through the lateral brainstem and cervical cord to the ciliospinal center of Budge (C8–T2), exiting over the lung apex to the superior cervical ganglion, and ascending along the internal carotid artery to Müller's muscle (upper/lower lid tone) and pupillary dilator [@blumenfeld_2022].
+- **Extraocular muscles (EOM):** Controlled by CN VI (lateral rectus), CN IV (superior oblique; intorts and depresses adducted eye), and CN III (all remaining EOM plus levator palpebrae superioris). See `fundoscopy.qmd` for expanded retinal vascular and optic disc grading.
+
+### Ear, Tympanic Membrane, Nose & Paranasal Sinuses
+- **External & middle ear:** The auricle (fibroelastic cartilage spared in the fleshy lobule) channels sound through the S-shaped external auditory canal (EAC) to the translucent, pearly-gray tympanic membrane (TM). Key otoscopic landmarks on the right TM include the **pars flaccida** superiorly, **short process and handle (manubrium) of the malleus**, central **umbo**, **pars tensa**, and an anteroinferior **cone of light** (5 o'clock on the right, 7 o'clock on the left) [@bickley_2021; @leblond_2020]. The mastoid air cells communicate posteriorly with the middle ear; the Eustachian tube connects the middle ear to the **fossa of Rosenmüller** in the lateral nasopharynx, explaining why nasopharyngeal carcinoma (NPC) classically causes unilateral otitis media with effusion (OME) in adults [@chen_2019].
+- **Inner ear (labyrinth):** Cochlea (auditory hair cells) and vestibule/semicircular canals (vestibulo-ocular reflex [VOR] and balance) via CN VIII.
+- **Nose & paranasal sinuses:** The anterior nasal septum houses **Kiesselbach's plexus** (Little's area), the anastomosis of internal and external carotid branches responsible for $90\%$–$95\%$ of anterior epistaxis; posterior epistaxis originates from the **sphenopalatine artery** (Woodruff's plexus) [@tunkel_2020]. Frontal, anterior ethmoid, and maxillary sinuses drain into the **osteomeatal complex** beneath the middle turbinate; only the frontal and maxillary sinuses are directly accessible to bedside palpation [@bickley_2021].
+
+### Cranial Nerves I–XII & Descending/Ascending Neural Tracts
+
+| CN | Name & Brainstem Origin | Primary Clinical Functions | Rapid Bedside Test | Classic Localization Clue |
+| :---: | :--- | :--- | :--- | :--- |
+| **I** | Olfactory (telencephalon / cribriform plate) | Smell | Non-irritating odor (coffee, soap) per nostril with eyes closed | Unilateral anosmia: frontal base mass or cribriform fracture; bilateral: viral URI, COVID-19, Parkinsonism |
+| **II** | Optic (diencephalon / CNS tract) | Visual acuity, fields, afferent light reflex | Near card, confrontation fields, swinging flashlight (RAPD), funduscopy | Monocular loss: pre-chiasmal; bitemporal: chiasm; homonymous hemianopia: retrochiasmal |
+| **III** | Oculomotor (midbrain) | Lid elevation, SR/IR/MR/IO EOM, pupillary constriction | Lid height, H-pattern EOM, direct/consensual light reflex | Ptosis + "down-and-out" eye; dilated fixed pupil = PCom aneurysm/herniation; pupil-sparing = diabetic ischemia |
+| **IV** | Trochlear (dorsal midbrain; only nerve exiting dorsally) | Superior oblique (depresses adducted eye, intorts) | Look down and in; inspect for compensatory head tilt | Vertical diplopia worse descending stairs or reading; head tilts *away* from affected eye |
+| **V** | Trigeminal (pons; spinal nucleus to C2) | Facial sensation (V1–V3), mastication, corneal afferent | Light touch/pinprick V1–V3, masseter clench, corneal reflex | V1 herpes zoster ophthalmicus (Hutchinson's sign); absent bilateral blink on corneal touch = V1 afferent lesion |
+| **VI** | Abducens (pontomedullary junction) | Lateral rectus (abduction) | Horizontal lateral gaze; diplopia worse at distance | False localizing sign in raised ICP (TB/cryptococcal meningitis); cavernous sinus invasion in NPC |
+| **VII** | Facial (pons) | Facial expression, anterior $2/3$ taste, stapedius, lacrimation, corneal efferent | Raise eyebrows, squeeze eyes shut, smile/show teeth | Forehead spared = contralateral UMN (stroke); total ipsilateral hemiface = LMN (Bell's, Ramsay Hunt, leprosy) |
+| **VIII** | Vestibulocochlear (pontomedullary / CPA) | Hearing (cochlear) and equilibrium/VOR (vestibular) | Whispered voice, 512 Hz Weber/Rinne, HINTS (if AVS) | Asymmetric SNHL + facial/corneal numbness = cerebellopontine angle (CPA) schwannoma |
+| **IX** | Glossopharyngeal (medulla) | Posterior pharynx sensation, gag afferent, posterior $1/3$ taste | Palatal touch/gag reflex (tested with CN X) | Loss of gag afferent; glossopharyngeal neuralgia |
+| **X** | Vagus (medulla) | Palate/pharynx/larynx motor, gag efferent, voice | Say "Ah" (uvula/palate rise), cough quality, phonation | Uvula deviates *away* from weak side; hoarseness/bovine cough (recurrent laryngeal palsy) |
+| **XI** | Spinal accessory (medulla / C1–C5 cord) | Sternocleidomastoid (SCM) and upper trapezius | Turn head against resistance (tests contralateral SCM), shoulder shrug | Ipsilateral shoulder droop + weak head turn *away* from lesion |
+| **XII** | Hypoglossal (medulla) | Intrinsic and extrinsic tongue muscles | Protrude tongue, push cheek with tongue, inspect bulk/fasciculations | Protruded tongue deviates *toward* weak LMN side ("licks the lesion") with ipsilateral atrophy/fasciculations |
+
+: Cranial Nerves I–XII Bedside Quick-Reference for Internal Medicine [@bickley_2021; @mcgee_2018; @blumenfeld_2022]. {#tbl-cn-quick-ref .striped .hover tbl-colwidths="[6,20,24,24,26]"}
+
+![Clinical anatomy atlas of the right tympanic membrane, 512 Hz Weber and Rinne tuning fork principles, lateral nasal wall with Kiesselbach's plexus and paranasal sinuses, and inferior brainstem cranial nerves I–XII.](images/head_ent_clinical_anatomy_landmarks.png){#fig-head-ent-anatomy width="98%" fig-alt="Four-panel medical atlas showing normal right tympanic membrane landmarks, 512 Hz Weber and Rinne conductive versus sensorineural hearing loss logic, sagittal lateral nasal wall with Kiesselbach plexus and paranasal sinuses, and brainstem origins of cranial nerves I through XII."}
+
+### Motor & Sensory Pathway Localization
+
+| Anatomic Site | Weakness Pattern | Tone & Muscle Bulk | Deep Tendon & Pathologic Reflexes | Key Accompanying Localizing Clues |
+| :--- | :--- | :--- | :--- | :--- |
+| **Cerebral hemisphere (UMN)** | Contralateral face (lower) + arm +/or leg (pyramidal distribution) | Spastic (clasp-knife)^a^; no early atrophy | Hyperreflexia, clonus, Babinski $(+)$, Hoffmann $(+)$ | Aphasia (dominant), neglect (nondominant), homonymous hemianopia, cortical sensory loss, seizures |
+| **Brainstem (UMN + CN nuclei)** | **Crossed signs:** ipsilateral CN deficit + contralateral hemiparesis | Spastic contralaterally | Contralateral Babinski $(+)$ and hyperreflexia | Midbrain: ipsilateral CN III (Weber); Pons: ipsilateral CN VI/VII (Millard–Gubler); Lateral medulla: ipsilateral Horner + dysphagia/ataxia + contralateral body pain/temp loss (Wallenberg) |
+| **Spinal cord (UMN + segmental LMN)** | Ipsilateral below lesion (hemisection) or bilateral para-/tetraparesis | Spastic below level; flaccid at lesion myotome | Hyperreflexia below level; areflexia at lesion level | Dermatomal **sensory level**, bladder/bowel dysfunction; Brown-Séquard (ipsilateral vibration/proprioception + contralateral pain/temp loss); no facial involvement |
+| **Anterior horn / root / peripheral nerve (LMN)** | Myotomal (root), single nerve, or stocking-glove (polyneuropathy) | Flaccid/hypotonic; early prominent **atrophy & fasciculations** | Hyporeflexia or **areflexia**; plantar flexor/absent | Radicular pain (root); symmetric distal vibration/pinprick loss (DM/B12 polyneuropathy); ascending areflexia (GBS) |
+| **Neuromuscular junction (NMJ)** | Proximal, ocular (ptosis/diplopia), and bulbar; **fatigable** (worsens with use) | Normal; no atrophy | Normal (MG) or reduced facilitating after exercise (LEMS) | **No sensory loss**; positive ice-pack test; fluctuating course over hours |
+| **Primary muscle (myopathy)** | Symmetric proximal limb-girdle (hip/shoulder) and neck flexors | Normal or mildly reduced; late atrophy without fasciculations | Preserved until severe late atrophy | **No sensory loss**; elevated CK; difficulty rising from chair or combing hair |
+
+: Bedside Localization of Motor and Sensory Tract Lesions [@leblond_2020; @mcgee_2018; @campbell_2019]. {#tbl-motor-localization .striped .hover tbl-colwidths="[18,22,18,18,24]"}
+
+^a^ In hyperacute UMN lesions (first hours to days of stroke or spinal shock), tone and deep tendon reflexes may transiently be flaccid/depressed before spasticity and hyperreflexia emerge [@leblond_2020].
+
+![Visual comparison of major pupillary and oculomotor syndromes, central versus peripheral facial nerve (CN VII) palsy pathways, and bedside acute red eye triage.](images/neuro_pupils_eye_cn7_localization.png){#fig-neuro-pupils-cn7 width="98%" fig-alt="Three-panel medical schematic comparing RAPD, compressive versus ischemic CN III palsy, Horner syndrome, Argyll Robertson pupil, and Adie tonic pupil alongside central UMN versus peripheral LMN CN VII facial paralysis and acute red eye triage for AACG, uveitis, keratitis, and orbital cellulitis."}
+
+---
+
+## 2. Standard Physical Examination Protocol
+
+### Equipment Preparation
+- **Visual & Ocular:** Penlight (bright focused beam), Rosenbaum near-vision card (or Snellen chart), direct ophthalmoscope, and topical fluorescein strips (if keratitis is suspected).
+- **ENT:** Otoscope with appropriately sized sterile specula and pneumatic insufflation bulb; nasal speculum (or wide otoscope speculum) and tongue depressor; **512 Hz tuning fork** (auditory Weber/Rinne within conversational speech frequency $500$–$3000\text{ Hz}$).
+- **Neurological:** **128 Hz tuning fork** (dorsal column vibration), reflex hammer (Queen Square or Taylor), cotton wisp, sterile broken wooden applicator or neurotip (pain/pinprick), $10\text{-g}$ monofilament (diabetic screen), and pocket reference cards for **GCS**, **FOUR Score**, **CAM**, and **NIHSS** [@bickley_2021; @mcgee_2018].
+
+### Standard Head, ENT & Neurological Examination Workflow
+
+```{mermaid}
+flowchart LR
+  A["1. Rapid Stabilization & Mentation<br/>Airway, vitals, GCS/FOUR,<br/>CAM delirium & speech screen"] --> B["2. Head, Face, Eyes & ENT<br/>Temporal arteries (>50 yrs),<br/>acuity, RAPD, EOM, otoscopy, nose"]
+  B --> C["3. Cranial Nerves & Vestibular<br/>CN I-XII sweep; HINTS only if AVS<br/>or Dix-Hallpike if episodic"]
+  C --> D["4. Motor, Reflexes & Sensory<br/>Pronator drift, tone, MRC 0-5,<br/>DTR, Babinski, 128 Hz vibration"]
+  D --> E["5. Cerebellum, Gait & Meninges<br/>Finger-to-nose, heel-to-shin,<br/>Romberg, gait, nuchal rigidity"]
+```
+
+### Systematic Modality-by-Modality Examination
+
+::: {.panel-tabset}
+#### 1. Head, Face & Temporal Arteries
+1. **General facial phenotype:** Inspect at rest for symmetry, expression (*hypomimia* vs. *risus sardonicus*), malar rash, Cushingoid fullness, acromegalic brow/jaw prominence, periorbital edema, or xanthelasma [@bickley_2021].
+2. **Scalp & cranium:** Part hair systematically to inspect for lacerations, hematomas, psoriasis plaques, alopecia, surgical scars, or subcutaneous shunt tubing; palpate skull contour, mastoid processes, and orbital/zygomatic rims [@leblond_2020].
+3. **Temporal arteries (mandatory if age $> 50$ years with headache, visual symptoms, or unexplained fever/ESR):** Lightly palpate anterior and slightly superior to each tragus, tracing the frontal branch across the temple for tenderness, thickening, nodularity ("beading"), or diminished/absent pulsation [@smetana_2002].
+4. **Paranasal sinuses:** Palpate/gently percuss frontal sinuses (beneath medial supraorbital ridge) and maxillary sinuses (over malar eminences) for focal tenderness; note unilateral swelling or infraorbital hypesthesia [@bickley_2021].
+
+#### 2. Eyes, Pupils & Visual Fields
+1. **Visual acuity (mandatory baseline):** Test each eye separately with corrective lenses using a near card at $35\text{ cm}$ (or finger counting, hand motion, light perception if severely reduced); use a pinhole if refractive error is uncorrected.
+2. **Visual fields by confrontation:** Test monocularly (cover opposite eye) across all four quadrants using static finger counting, then test binocularly with simultaneous bilateral stimuli to detect visual extinction/neglect or homonymous hemianopia [@bickley_2021].
+3. **External & red eye screen:** Inspect eyelids (ptosis, lid lag, lagophthalmos), conjunctiva, sclera, and cornea with oblique penlight illumination; check for ciliary flush, corneal haze, hypopyon, proptosis, or stony-hard globe palpation (gentle closed-lid comparison if AACG is suspected).
+4. **Pupils & swinging flashlight test:** Measure baseline pupil diameters in dim and bright light (note whether anisocoria is greater in bright light [efferent parasympathetic defect] or dim light [sympathetic/Horner's defect]). Test direct and consensual constriction, then perform the **swinging flashlight test** (alternating $2$–$3\text{ s}$ per eye in a dimly lit room) to detect a **relative afferent pupillary defect (RAPD)** [@mcgee_2018].
+5. **EOM & bedside fundoscopy:** Trace a wide "H" pattern to assess all six cardinal gazes, diplopia, and gaze-evoked nystagmus; test convergence/accommodation. Screen the red reflex and optic disc margins for papilledema or disc pallor (see `fundoscopy.qmd` for full technique).
+
+#### 3. Ear, Otoscopy, Tuning Forks & Nose
+1. **Auricle & mastoid:** Inspect pinna for tophi, chondritis (sparing lobule), vesicles (concha/EAC in Ramsay Hunt), Battle's sign, or postauricular erythema/fluctuance; tug pinna and press tragus (pain suggests otitis externa).
+2. **Otoscopy:** Pull adult pinna **upward and backward** to straighten the cartilaginous canal; brace the ulnar hand against the patient's cheek for safety [@leblond_2020]. Inspect canal skin (edema, discharge, granulation tissue on the canal floor in malignant OE) and TM color, translucency, landmarks (malleus, umbo, cone of light), bulging/retraction, air–fluid levels, or perforation. Use pneumatic insufflation when available to verify TM mobility.
+3. **Hearing & 512 Hz tuning forks:** Screen with the **whispered voice test** (stand behind patient at arm's length, mask non-test ear by rubbing tragus, exhale, and whisper three random numbers/letters). Reserve **512 Hz Weber** (mid-forehead/vertex) and **Rinne** (mastoid process vs. $1$–$2\text{ cm}$ outside EAC) to classify unilateral loss once detected [@bagai_2006; @mcgee_2018].
+4. **Anterior rhinoscopy:** Elevate nasal tip with thumb and inspect with bright light/speculum for septal deviation, perforation, saddle-nose collapse, boggy pale turbinates, translucent polyps, active anterior bleeding (Kiesselbach's plexus), or **black necrotic eschar** on the septum/turbinates in diabetic or immunocompromised hosts [@bickley_2021; @cornely_2019].
+
+#### 4. Mental Status, Consciousness & Language
+1. **Level of consciousness:** Score **Glasgow Coma Scale (GCS, $3$–$15$)** (Eye $1$–$4$, Verbal $1$–$5$, Motor $1$–$6$) [@teasdale_1974]; in intubated, aphasic, or ICU patients, score the **FOUR Score ($0$–$16$)** (Eye, Motor, Brainstem reflexes, Respiration, each $0$–$4$), which detects locked-in syndrome and brainstem herniation missed by GCS [@wijdicks_2005].
+2. **Delirium screen (Confusion Assessment Method — CAM):** Requires **(1) Acute onset and fluctuating course** AND **(2) Inattention** (e.g., months backward or serial 7s) PLUS either **(3) Disorganized thinking** OR **(4) Altered level of consciousness** [@inouye_1990; @wong_2010].
+3. **Orientation & memory:** Person, place, time, situation; 3-word immediate registration and 5-minute delayed recall.
+4. **Language (aphasia) vs. articulation (dysarthria):** Evaluate **fluency** (spontaneous speech), **comprehension** (multi-step commands), **repetition** ("no ifs, ands, or buts"), and **naming** (pen, watch). Distinguish Broca (non-fluent, comprehension intact), Wernicke (fluent paraphasic, poor comprehension), and conduction aphasia (impaired repetition) from dysarthria (slurred articulation with intact grammar/comprehension) [@blumenfeld_2022].
+
+#### 5. Cranial Nerves & Vestibular (HINTS)
+1. **Systematic CN I–XII sweep:** Follow @tbl-cn-quick-ref sequentially. Always test upper face (**forehead wrinkling and tight eye closure**) alongside lower face (**smile/show teeth**) to separate central UMN from peripheral LMN CN VII palsy [@leblond_2020; @mcgee_2018].
+2. **HINTS exam (strictly for Acute Vestibular Syndrome [AVS]):** Perform **ONLY** in patients with **acute, continuous vertigo, nausea/vomiting, gait instability, and spontaneous/gaze-evoked nystagmus** [@kattah_2009; @edlow_2023]:
+  - **Head Impulse (HI):** Patient fixates on examiner's nose; apply rapid, small-amplitude ($10^\circ$–$20^\circ$), unpredictable horizontal head turns. *Normal* (eyes stay locked, no catch-up saccade) = **central stroke danger sign**; *abnormal* (corrective catch-up saccade) = peripheral vestibulopathy.
+  - **Nystagmus (N):** Observe primary gaze and lateral gaze ($30^\circ$ left/right). *Direction-changing horizontal* or *pure vertical/torsional* = **central**; *unidirectional horizontal* = peripheral.
+  - **Test of Skew (TS):** Perform alternating cover test while fixating on examiner's nose. Any *vertical ocular refixation* = **central**; no vertical shift = peripheral.
+3. **Dix–Hallpike maneuver (strictly for brief, triggered episodic positional vertigo):** Perform **ONLY** when history suggests benign paroxysmal positional vertigo (BPPV) without spontaneous nystagmus at rest and without cervical spine instability; look for delayed ($2$–$20\text{ s}$), fatigable, upbeat-torsional nystagmus lasting $< 60\text{ s}$ [@bhattacharyya_2017].
+
+#### 6. Motor, Sensory, Reflexes, Gait & Meninges
+1. **Inspection, pronator drift & tone:** Inspect for wasting and fasciculations. Hold arms outstretched, palms up, eyes closed for $10\text{ s}$ to detect subtle **pronator drift** (forearm pronation + downward drift) [@mcgee_2018]. Passively flex/extend elbows, wrists, knees, and ankles to assess spasticity, rigidity, or flaccidity.
+2. **Strength (MRC $0$–$5$ scale):** Grade bilateral proximal and distal myotomes ($0$ = no flicker, $1$ = flicker, $2$ = movement without gravity, $3$ = against gravity only, $4$ = against moderate resistance, $5$ = full power); test finger-tapping speed for subtle UMN slowing.
+3. **Reflexes:** Score deep tendon reflexes ($0$ = absent, $1+$ = diminished/reinforcement only, $2+$ = normal, $3+$ = brisk, $4+$ = sustained clonus) at biceps (C5–C6), brachioradialis (C6), triceps (C7), patellar (L3–L4), and Achilles (S1). Test plantar response (**Babinski**), ankle clonus, and **Hoffmann's sign**.
+4. **Sensation:** Compare right vs. left and distal vs. proximal across **spinothalamic** (pinprick/temperature) and **dorsal column** (128 Hz vibration at great toe/malleolus and joint proprioception) modalities; map a truncal sensory level if myelopathy is suspected.
+5. **Coordination & gait:** Finger-to-nose (dysmetria/intention tremor), rapid alternating movements (dysdiadochokinesia), heel-to-shin, **Romberg test** (tests dorsal column proprioception, not cerebellar function), casual gait, and tandem gait.
+6. **Meningeal signs (when CNS infection or SAH is suspected, after excluding cervical spine trauma):** Passive neck flexion (**nuchal rigidity**), **Kernig's sign** (hip/knee flexed $90^\circ$, pain/resistance on knee extension), **Brudzinski's sign** (involuntary hip/knee flexion on passive neck flexion), and **jolt accentuation** (horizontal head rotation $2$–$3\text{ Hz}$) [@attia_1999].
+:::
+
+### Standardized Bedside Documentation Templates
+
+::: {.panel-tabset}
+#### Normal Exam
+> **Head/ENT:** Normocephalic, atraumatic; scalp clear; superficial temporal arteries soft, nontender, symmetric pulses bilaterally. Visual acuity 20/20 OU (corrected), fields full to confrontation, PERRLA ($3\text{ mm} \rightarrow 2\text{ mm}$), no RAPD, EOM intact without nystagmus or ptosis; red reflex intact OU, sharp disc margins bilaterally. External ears and mastoids nontender; EACs clear; TMs pearly gray with intact light reflex and landmarks bilaterally; whispered voice intact AU. Nasal mucosa pink, septum midline without polyps, bleeding, or eschar; frontal/maxillary sinuses nontender.
+> **Neurology:** Alert, oriented $\times 4$ (GCS 15, CAM negative); fluent speech without dysarthria or aphasia. CN II–XII intact and symmetric. Normal bulk and tone; no pronator drift; strength MRC 5/5 throughout all extremities. DTRs $2+$ symmetric; plantars flexor bilaterally. Intact light touch, pinprick, 128 Hz vibration, and proprioception distally. Finger-to-nose and heel-to-shin intact; Romberg negative; normal casual and tandem gait. Neck supple without nuchal rigidity.
+
+#### Acute Posterior Stroke (HINTS+)
+> **General/Neuro:** Alert, GCS 15, distressed with continuous vertigo, vomiting, and severe truncal ataxia (unable to stand unsupported). **Oculomotor/HINTS:** Spontaneous horizontal nystagmus changing direction with eccentric gaze (left-beating on left gaze, right-beating on right gaze); **horizontal Head Impulse Test normal** bilaterally (no corrective catch-up saccade); **vertical skew deviation present** on alternating cover test (left hypertropia). Subtle left limb dysmetria on finger-to-nose; NIHSS 3 (limb ataxia + mild dysarthria). **Impression:** HINTS central pattern (`INFARCT` positive) — high probability of acute posterior-circulation stroke despite normal early non-contrast head CT; urgent MRI-DWI/MRA and stroke team activation initiated.
+
+#### Suspected TB / Bacterial Meningitis
+> **General/Neuro:** Febrile ($38.4^\circ\text{C}$), lethargic (GCS 13: E3 V4 M6), CAM positive for acute inattention and drowsiness. Photophobic with positive **nuchal rigidity** (chin unable to reach chest); Kernig and Brudzinski equivocal. **Cranial nerves:** Right lateral gaze palsy (CN VI abducens palsy) with binocular horizontal diplopia; pupils $3\text{ mm}$ equal and reactive; blurred nasal optic disc margins bilaterally. Motor MRC 5/5 symmetrically without focal hemiparesis; plantars flexor. **Impression:** Subacute/acute meningoencephalitis with elevated ICP (CN VI palsy, papilledema) — blood cultures, empiric antimicrobials/dexamethasone, urgent head CT prior to lumbar puncture with opening pressure, CSF CrAg, and GeneXpert MTB/RIF Ultra.
+
+#### MG Crisis / GBS Assessment
+> **Respiratory/Bulbar:** Tachypneic (RR $26/\text{min}$), weak nasal speech, pooling of oral secretions, **single-breath count 14** (high risk of ventilatory failure). **Neuro:** Bilateral asymmetric ptosis worsening on sustained upgaze ($30\text{ s}$) with $> 2\text{ mm}$ improvement after 2-minute **ice-pack test** (or, in GBS: symmetric ascending lower-to-upper extremity flaccid weakness MRC 2/5 legs, 3/5 arms, global **areflexia** $0/4$, intact sensory level). **Action:** Immediate ICU transfer, serial bedside FVC/NIF monitoring, avoid neuromuscular-blocking triggers, prepare for elective airway protection.
+
+#### Diabetic Mucormycosis / Malignant OE
+> **Head/ENT (DKA patient):** Severe right-sided facial/retro-orbital pain, periorbital edema, mild proptosis, and restricted EOM in all directions (complete ophthalmoplegia) with decreased V1/V2 facial sensation. **Anterior rhinoscopy & palate:** Dry, **black necrotic eschar** adherent to the right middle turbinate and anterior nasal septum with pale insensate mucosa. *(Alternative Malignant OE presentation: severe nocturnal otalgia, purulent otorrhea, edematous EAC with fleshy granulation tissue on the bony-cartilaginous floor and ipsilateral LMN CN VII weakness.)* **Action:** Emergent ENT/ophthalmology consultation, contrast CT/MRI orbits–sinuses–brain, immediate liposomal amphotericin B (or antipseudomonal therapy for malignant OE), and aggressive DKA/glycemic correction.
+:::
+
+### Bedside Video Demonstrations
+
+::: {.panel-tabset}
+#### Cranial Nerves OSCE
+{{< video https://www.youtube.com/watch?v=yZ5kV7dJoZw title="Cranial Nerve Examination OSCE Guide (Geeky Medics)" >}}
+
+**Key Teaching Points:**
+
+- Perform a smooth rostrocaudal sweep (CN I–XII) grouping functionally paired nerves (CN II/III pupils, CN III/IV/VI EOM, CN IX/X palate/phonation).
+- Always examine **both upper and lower facial musculature** (forehead wrinkling and eye closure vs. smile) to differentiate central UMN from peripheral LMN CN VII lesions.
+- Inspect the resting tongue inside the mouth for fasciculations/atrophy before asking the patient to protrude it (deviation toward the weak LMN side).
+
+#### HINTS Exam (Vertigo)
+{{< video https://www.youtube.com/watch?v=1q-VTKPweuk title="The HINTS Exam for Acute Vestibular Syndrome (Dr. Peter Johns)" >}}
+
+**Key Teaching Points:**
+
+- Apply HINTS **exclusively** to patients with continuous **Acute Vestibular Syndrome (AVS)** and spontaneous/gaze-evoked nystagmus; applying HINTS to episodic BPPV causes false-positive "normal" head impulse results.
+- Keep head impulse turns small ($10^\circ$–$20^\circ$), brisk, and unpredictable while the patient locks gaze on the examiner's nose.
+- Remember the counterintuitive trap: a **normal** head impulse test in a continuously dizzy patient with nystagmus points to a **central posterior-circulation stroke**.
+
+#### Otoscopy & Tuning Forks
+{{< video https://www.youtube.com/watch?v=FE0sot4OoAE title="Otoscopy Ear Examination (Oxford Medical Education)" >}}
+
+{{< video https://www.youtube.com/watch?v=qYaU5Xo2i58 title="Rinne and Weber Tuning Fork Tests OSCE (Geeky Medics)" >}}
+
+**Key Teaching Points:**
+
+- Pull the adult pinna **up and back**, brace the hand holding the otoscope against the patient's cheek, and systematically identify the malleus handle, umbo, pars flaccida/tensa, and anteroinferior cone of light.
+- Strike a **512 Hz** tuning fork softly on the forearm or rubber pad (avoid metal surfaces that create overtones) and reserve Weber/Rinne for classifying laterality after an abnormal whispered voice screen.
+
+#### Pupils & RAPD
+{{< video https://www.youtube.com/watch?v=LA042jJcR1Q title="Optic Nerve and Pupillary Reflex Examination OSCE (Geeky Medics)" >}}
+
+**Key Teaching Points:**
+
+- Perform the **swinging flashlight test** in a dimly lit room with the patient fixating on a distant target (eliminating the near accommodation reflex).
+- In a positive **RAPD (Marcus Gunn pupil)**, swinging the light from the normal eye to the diseased optic nerve produces paradoxical **dilation of both pupils** due to weaker afferent input.
+
+#### Limb & Cerebellar Exam
+{{< video https://www.youtube.com/watch?v=4uAAjYzi7SY title="Upper Limb Neurological Examination OSCE (Geeky Medics)" >}}
+
+{{< video https://www.youtube.com/watch?v=Imu1kk_gOKA title="Cerebellum Examination (Stanford Medicine 25)" >}}
+
+**Key Teaching Points:**
+
+- Start motor testing with **pronator drift** (eyes closed, palms up for $10\text{ s}$) — one of the most sensitive bedside screens for subtle contralateral pyramidal (UMN) weakness.
+- Evaluate cerebellar hemispheres via ipsilateral dysmetria (finger-to-nose, heel-to-shin) and dysdiadochokinesia, and evaluate the cerebellar vermis via truncal stability and tandem gait.
+
+#### Meningeal Signs
+{{< video https://www.youtube.com/watch?v=qXrp1-1gSQ0 title="Examining for Meningeal Irritation (Macleod's Clinical Examination)" >}}
+
+**Key Teaching Points:**
+
+- Ensure cervical spine trauma is excluded before testing passive neck flexion for **nuchal rigidity** or **Brudzinski's sign**.
+- Maintain a low threshold for neuroimaging and lumbar puncture: absence of Kernig's or Brudzinski's signs never rules out bacterial, tuberculous, or cryptococcal meningitis.
+:::
+
+---
+
+## 3. System-Based Head, ENT & Neurological Examination
+
+### Acute Neurological Emergencies
+
+| Emergency Syndrome | Core Bedside Examination Findings | Key Scoring / Localizing Metric | Immediate Bedside Action |
+| :--- | :--- | :--- | :--- |
+| **Acute Ischemic / Hemorrhagic Stroke** | Sudden focal deficit: contralateral hemiparesis/pronator drift, UMN facial droop (forehead spared), aphasia/dysarthria, gaze preference (eyes look *toward* hemispheric lesion, *away* from pontine lesion), visual field cut | **NIHSS** ($0$–$42$ across 11 domains: LOC, gaze, fields, facial palsy, arm/leg motor, ataxia, sensory, language, dysarthria, extinction) [@brott_1989; @powers_2019] | Note exact "last known well" time; fingerstick glucose; emergent non-contrast head CT + CTA to determine IV thrombolysis / thrombectomy eligibility |
+| **Posterior-Circulation Stroke (AVS)** | Continuous acute vertigo, nausea/vomiting, severe truncal/gait ataxia, $\pm$ diplopia, dysphagia, dysarthria, Horner's, or crossed sensory loss | **HINTS** (`INFARCT`): normal HIT, direction-changing/vertical nystagmus, or vertical skew deviation; add **HINTS+** (new unilateral hearing loss = AICA stroke) [@kattah_2009; @edlow_2023] | Treat as acute stroke even if early CT (and early MRI $< 24$–$48\text{ h}$) is negative; admit for stroke care, MRI-DWI/MRA |
+| **Bacterial vs. TB vs. Cryptococcal Meningitis / Cerebral Malaria** | **Bacterial:** acute ($< 24$–$48\text{ h}$) high fever, headache, AMS, nuchal rigidity. **TB meningitis (Indonesia):** subacute ($> 1$–$2$ weeks), low-grade fever, cranial nerve palsies (CN VI, III, VII), hydrocephalus, minimal early meningismus [@thwaites_2013]. **Cryptococcal (HIV):** subacute severe headache, raised ICP, CN VI palsy, papilledema, minimal fever/neck stiffness [@who_crypto_2022]. **Cerebral malaria / Dengue encephalopathy:** unarousable coma, febrile seizures, retinopathy, hepatosplenomegaly/petechiae [@who_malaria_2023; @who_dengue_2009] | **Classic triad** (fever + neck stiffness + AMS) present in $< 50\%$; check optic discs, CN VI, focal signs, petechial rash, and HIV/TB clues | Never delay empiric IV antibiotics + dexamethasone for bacterial meningitis; head CT before LP if immunocompromised, papilledema, focal deficit, seizure, or GCS $< 10$; measure LP opening pressure |
+| **Coma, Raised ICP & Brain Herniation** | **Uncal (transtentorial):** ipsilateral blown fixed CN III pupil $\rightarrow$ contralateral (or ipsilateral Kernohan) hemiparesis $\rightarrow$ stupor/coma. **Central:** progressive Cheyne–Stokes $\rightarrow$ pinpoint/midposition fixed pupils $\rightarrow$ decorticate $\rightarrow$ decerebrate posturing. **Cushing's triad:** hypertension (widened pulse pressure), bradycardia, irregular respiration | **GCS ($3$–$15$)** vs. **FOUR Score ($0$–$16$)** (superior in intubated ICU patients by capturing pupillary/corneal/cough reflexes and respiratory pattern) [@teasdale_1974; @wijdicks_2005] | Elevate head of bed $30^\circ$, protect airway, hyperosmolar therapy (mannitol / hypertonic saline), emergent head CT & neurosurgery |
+| **Neuromuscular Respiratory Crisis (MG vs. GBS vs. Tetanus/Botulism)** | **Myasthenia gravis (MG):** fluctuating/fatigable ptosis, diplopia, nasal dysarthria, weak neck flexion, preserved DTRs, positive ice-pack test [@gilhus_2016]. **Guillain–Barré (GBS):** ascending symmetric flaccid weakness (post-diarrheal/URI), global **areflexia**, facial diplegia, autonomic instability [@leonhard_2019]. **Tetanus:** trismus (*lockjaw*), *risus sardonicus*, opisthotonos, preserved sensorium. **Botulism:** descending bulbar/ocular paralysis, dilated sluggish pupils | **Single-breath count $< 20$** (correlates with FVC $< 1.0$–$1.5\text{ L}$), neck flexor weakness, paradoxical abdominal breathing, bedside FVC ($< 20\text{ mL/kg}$) / NIF ($< 30\text{ cm H}_2\text{O}$) ("20-30-40 rule") | Transfer to ICU early; avoid waiting for hypercapnia/hypoxemia on ABG before intubation; initiate IVIG/plasmapheresis (MG/GBS) or TIG/metronidazole (tetanus) |
+
+: Acute Neurological Emergencies Encountered in Internal Medicine Wards and EDs [@mcgee_2018; @harrison_2022; @powers_2019; @leonhard_2019]. {#tbl-acute-neuro-emergencies .striped .hover tbl-colwidths="[18,32,25,25]"}
+
+![Bedside HINTS examination comparing dangerous central posterior-circulation stroke against benign peripheral vestibular neuritis, paired with motor tract and brainstem crossed-syndrome localization.](images/neuro_hints_stroke_tracts.png){#fig-neuro-hints-tracts width="98%" fig-alt="Two-panel medical schematic showing the three-step HINTS examination matrix for central stroke versus peripheral vestibular neuritis on the left, and descending corticospinal UMN, brainstem crossed signs, LMN, and neuromuscular junction localization pathways on the right."}
+
+### ENT, Ophthalmic & Tropical/Indonesian Head Emergencies
+
+| Condition | High-Risk Host / Context | Classic Bedside Physical Signs | Key Differential / Pitfall | Urgent Action |
+| :--- | :--- | :--- | :--- | :--- |
+| **Rhino-Orbital-Cerebral Mucormycosis** | Diabetic ketoacidosis (DKA), uncontrolled DM, high-dose steroids, neutropenia | Unilateral facial/retro-orbital pain, proptosis, chemosis, ophthalmoplegia (CN III/IV/VI), V1/V2 hypesthesia, **black necrotic nasal/palatal eschar** [@cornely_2019] | Early nasal mucosa may appear pale/insensate *before* turning black; frequently misdiagnosed as bacterial sinusitis | Emergent ENT endoscopy + biopsy/KOH, contrast CT/MRI, immediate IV **liposomal amphotericin B**, surgical debridement, reverse DKA |
+| **Malignant (Necrotizing) Otitis Externa** | Older adults with diabetes mellitus or immunocompromised state (*Pseudomonas aeruginosa*) | Severe nocturnal otalgia out of proportion to exam, purulent otorrhea, **granulation tissue on EAC floor** (bony–cartilaginous junction), ipsilateral LMN CN VII (or IX–XII) palsy | Mistaken for routine otitis externa failing topical drops | High-resolution temporal bone CT/MRI, deep culture, prolonged systemic antipseudomonal therapy, ENT consult |
+| **Nasopharyngeal Carcinoma (NPC)** | High incidence in Indonesia/Southeast Asia (EBV-associated; adults $> 35$–$40$ years) | **Unilateral otitis media with effusion** (dull/retracted TM, conductive loss: Weber to affected ear, Rinne negative), blood-tinged nasal discharge/epistaxis, **CN VI palsy** (cavernous sinus invasion), firm painless Level II/V cervical node [@chen_2019] | Adult unilateral OME treated repeatedly as "allergic Eustachian dysfunction" without nasopharyngoscopy | Urgent ENT **flexible nasopharyngoscopy** + biopsy of fossa of Rosenmüller; neck/skull-base MRI |
+| **Acute Angle-Closure Glaucoma (AACG) vs. Uveitis vs. Orbital Cellulitis** | Older/hyperopic adults, evening/mydriatic trigger (AACG); HLA-B27/TB/SLE (uveitis); sinusitis (orbital cellulitis) | **AACG:** severe monocular pain + headache/vomiting, **mid-dilated fixed pupil**, steamy/hazy cornea, stony-hard globe. **Anterior uveitis:** ciliary flush, **miotic pupil**, photophobia, hypopyon. **Orbital cellulitis:** proptosis, **painful restricted EOM**, visual loss/RAPD | AACG headache + dilated pupil can mimic SAH/PCom aneurysm; preseptal cellulitis spares EOM and vision | Emergent ophthalmology consult; IOP-lowering drops + IV acetazolamide/mannitol (AACG); IV broad-spectrum antibiotics + orbital CT (orbital cellulitis) |
+| **Giant Cell Arteritis (GCA)** | Adults $> 50$ years (peak $70$–$80$ years); associated with polymyalgia rheumatica | New temporal headache, **jaw claudication**, scalp tenderness, **beaded/thickened/tender/pulseless temporal artery**, diplopia or sudden monocular vision loss (AION) [@smetana_2002; @buttgereit_2016] | Normal temporal artery palpation does **not** exclude GCA ($\text{LR}- = 0.53$) | Draw ESR/CRP and start **immediate high-dose systemic corticosteroids** (IV methylprednisolone if visual loss) *before* temporal artery biopsy/ultrasound |
+| **Posterior vs. Anterior Epistaxis** | Hypertension, anticoagulants/antiplatelets, cirrhosis/thrombocytopenia, elderly | **Anterior ($90\%$):** visible bleeding at Kiesselbach's plexus, stops with $15\text{-min}$ alar compression. **Posterior ($10\%$):** profuse bilateral/posterior pharyngeal blood trickling despite anterior pack [@tunkel_2020] | Swallowed blood hides true hemorrhage volume and causes melena/hematemesis | Airway protection, firm nasal compression + topical vasoconstrictor; posterior balloon/ENT endoscopic cautery for posterior bleed |
+| **Ramsay Hunt Syndrome (Herpes Zoster Oticus)** | Older adults, immunocompromised, HIV | Severe otalgia, **vesicular rash in concha/EAC** (or anterior tongue/palate), ipsilateral **LMN CN VII palsy** $\pm$ vertigo/SNHL (CN VIII) [@leblond_2020] | Vesicles may appear *after* facial palsy (zoster sine herpete); worse prognosis than idiopathic Bell's palsy | Early oral antiviral (valacyclovir/acyclovir) + corticosteroids within $72\text{ h}$; corneal lubrication/taping |
+| **Leprosy (Hansen's Disease) Head Clues** | Endemic across Indonesia | **Madarosis** (lateral eyebrow loss), leonine facies, nasal septal collapse/saddle nose, **palpable thickened great auricular or supraorbital nerves**, LMN CN VII **lagophthalmos** (corneal exposure keratitis) [@who_leprosy_2018] | Missed in non-dermatology wards; lagophthalmos leads to silent blindness | Slit-skin smear / dermatology & neurology co-management; aggressive ocular protection + WHO multidrug therapy |
+
+: High-Risk ENT, Ophthalmic, and Tropical/Indonesian Head Emergencies [@bickley_2021; @leblond_2020; @cornely_2019; @chen_2019]. {#tbl-ent-tropical-emergencies .striped .hover tbl-colwidths="[17,17,28,18,20]"}
+
+![Clinical overview of high-risk tropical and systemic head-and-ENT emergencies alongside key ward and ICU cranial, ENT, and neurological medical devices.](images/head_ent_neuro_emergencies_devices.png){#fig-head-ent-emergencies-devices width="98%" fig-alt="Two-band clinical textbook illustration showing top band with rhino-orbital mucormycosis, nasopharyngeal carcinoma, malignant otitis externa, Ramsay Hunt syndrome, and giant cell arteritis, and bottom band with VP shunt, EVD/ICP monitor, anterior/posterior nasal packing, and cochlear implant."}
+
+### Systemic Internal Medicine Facial & Head Clues
+
+| Systemic Condition | Characteristic Craniofacial / ENT Physical Clues | Bedside Internal Medicine Correlation |
+| :--- | :--- | :--- |
+| **Cushing's Syndrome** | Rounded plethoric *moon face*, facial hirsutism, acne, supraclavicular fat pads | Check exogenous steroid/herbal (*jamu*) use, proximal myopathy, violaceous striae, hypertension |
+| **Acromegaly** | Frontal bossing, enlarged nose/ears, prognathism, dental splaying, macroglossia | Check bitemporal hemianopia (pituitary macroadenoma), spade-like hands, sleep apnea |
+| **Hypothyroidism (Myxedema)** | Puffy periorbital/non-pitting facial edema, coarse hair, lateral eyebrow thinning, macroglossia | Check delayed Achilles reflex relaxation phase (Woltman's sign), bradycardia, hypothermia |
+| **Graves' Orbitopathy** | Bilateral (or asymmetric) proptosis, lid retraction (Dalrymple), lid lag (von Graefe), chemosis | Check visual acuity/color vision/RAPD for compressive optic neuropathy; see `neck_exam.qmd` |
+| **Systemic Sclerosis (Scleroderma)** | Tight shiny facial skin, pinched *beaked nose*, radial perioral furrows, *microstomia*, mat telangiectasias | Check Raynaud's, sclerodactyly, bibasilar Velcro crackles (ILD), and pulmonary hypertension |
+| **SLE & Dermatomyositis** | **SLE:** erythematous malar butterfly rash sparing nasolabial folds. **DM:** violaceous periorbital *heliotrope rash* + lid edema | Differentiate from rosacea/seborrheic dermatitis (which involve nasolabial folds); check proximal muscle strength |
+| **Parkinsonism** | Reduced blink rate, expressionless *hypomimia* (masked facies), seborrhea, hypophonia | Assess cogwheel rigidity, bradykinesia, and postural instability (see `movement_exam.qmd`) |
+| **Gout vs. Relapsing Polychondritis** | **Gout:** painless chalky white **auricular tophi** on helix/antihelix. **Relapsing polychondritis:** erythematous, swollen, tender pinna **sparing the non-cartilaginous lobule** | Differentiate polychondritis from bacterial auricular cellulitis (which involves the lobule); screen airway/tracheal chondritis |
+| **GPA (Granulomatosis with Polyangiitis) & Hansen's** | **Saddle-nose deformity** (collapsed cartilaginous nasal bridge), septal perforation, bloody crusting | Check ANCA, pulmonary nodules/cavities, hematuria (GPA) vs. anesthetic skin patches/nerve thickening (leprosy) |
+| **Dyslipidemia / Wilson's / Alcohol** | **Xanthelasma** (yellowish medial eyelid plaques), premature arcus cornealis; golden-brown **Kayser–Fleischer ring** at superior/inferior corneal limbus (Wilson's); bilateral parotid enlargement (cirrhosis/alcohol) | Screen fasting lipids, slit-lamp exam for KF ring in young patients with cirrhosis or neuropsychiatric decline |
+
+: Systemic Internal Medicine Phenotypes Identifiable on Head, Face, and ENT Inspection [@bickley_2021; @orient_2018; @harrison_2022]. {#tbl-systemic-facial-clues .striped .hover tbl-colwidths="[22,42,36]"}
+
+### Head, ENT & Neuro Medical Devices Assessment
+
+| Indwelling / External Device | Focused Bedside Inspection & Palpation | Key Complication Signs (Infection / Malfunction) | Critical Bedside Safety Rule |
+| :--- | :--- | :--- | :--- |
+| **Ventriculoperitoneal (VP) Shunt** | Inspect scalp incision, behind-ear valve site, and subcutaneous neck/chest track; gently palpate tubing continuity without compressing the valve | Scalp erythema, fluctuance, CSF fluid tracking along tunnel, fever, headache, vomiting, drowsiness, **CN VI palsy**, or papilledema (obstruction or shunt infection) [@tunkel_2017] | **NEVER repeatedly or forcefully pump the VP shunt reservoir** — pumping has poor diagnostic value and risks drawing choroid plexus into the ventricular catheter, causing occlusion or intracranial hemorrhage |
+| **External Ventricular Drain (EVD) / ICP Monitor** | Verify transducer/drip chamber is **zeroed at the external auditory meatus (tragus)**; inspect dressing dryness, CSF color/clarity, hourly output ($\text{mL/h}$), and ICP waveform | Sudden drop in output (occlusion) or excessive drainage (overdrainage/SDH), turbid/bloody CSF, fever/meningismus (ventriculitis), sustained ICP $> 20\text{ mmHg}$ [@tunkel_2017] | Clamp EVD strictly per protocol before changing bed height or transporting patient; avoid unsterile sampling |
+| **Anterior / Posterior Nasal Packing & Epistaxis Balloon** | Inspect external nares and columella for pressure blanching/necrosis; inspect posterior oropharynx for persistent bright-red bleeding or displaced balloon; check $\text{SpO}_2$ | Fever, hypotension, diffuse erythroderma (**staphylococcal toxic shock syndrome**), septal hematoma/necrosis, hypoxia/hypercapnia (nasopulmonary reflex), or aspiration [@tunkel_2020] | Document exact insertion time and pack count; posterior balloons require monitored inpatient/telemetry care and prompt ENT removal (usually $24$–$72\text{ h}$) |
+| **Cochlear Implant & Hearing Aids** | Inspect retroauricular skin over internal magnet/receiver-stimulator for erythema, skin thinning, or extrusion; verify battery/earmold cleanliness in hearing aids | Postauricular swelling/cellulitis, meningitis risk (pneumococcal), device extrusion, sudden hearing drop due to cerumen-occluded earmold | **Verify MRI compatibility** (magnet strength / head wrap / removal protocol) before ordering brain MRI; never use monopolar electrocautery nearby |
+| **Ocular Prosthesis & Contact Lenses (ICU / Comatose)** | Gently retract eyelids in every comatose/ICU patient to check for retained contact lenses, unilateral prosthetic eye (fixed pupil mimic!), lagophthalmos, and corneal clarity | Corneal abrasion/ulceration, bacterial keratitis, exposure keratopathy, or **false "blown fixed pupil" alarm** from an unrecognized ocular prosthesis | Remove contact lenses promptly upon ICU admission; protect incomplete lid closure with lubricating ointment and gentle horizontal lid taping |
+
+: Ward and ICU Bedside Evaluation of Head, ENT, and Neurological Medical Devices [@tunkel_2017; @tunkel_2020; @marino]. {#tbl-neuro-ent-devices .striped .hover tbl-colwidths="[18,26,28,28]"}
+
+---
+
+## 4. Characteristic Abnormal Signs
+
+### High-Yield Head, ENT & Neurological Physical Signs
+
+| Sign / Finding (Modality) | Clinical Description | Examination Technique | Underlying Pathophysiology & Etiologies | Diagnostic Value | Important Limitations |
+| :--- | :--- | :--- | :--- | :--- | :--- |
+| **HINTS Central Pattern (`INFARCT`)** *(Oculomotor)* | Normal HIT, direction-changing/vertical nystagmus, **or** vertical skew deviation in continuous vertigo | Perform HIT, eccentric gaze nystagmus, and alternating cover test in AVS patient | Intact peripheral VOR arc (normal HIT) or central brainstem/cerebellar gaze-holding / otolith-ocular pathway injury (PICA/AICA/basilar stroke) | Very high sensitivity ($96\%$–$100\%$) and specificity ($94\%$–$96\%$) in trained hands; outperforms early MRI-DWI ($< 24$–$48\text{ h}$) [@kattah_2009] | **Invalid** in patients without continuous AVS/nystagmus (e.g., BPPV); lower accuracy without bedside training [@edlow_2023] |
+| **RAPD (Marcus Gunn Pupil)** *(Visual/Pupillary)* | Paradoxical bilateral pupillary dilation when bright light swings from normal eye to affected eye | Swinging flashlight test ($2$–$3\text{ s}$/eye) in dim room with distant gaze fixation | Asymmetric reduction in afferent retinal/optic nerve input (optic neuritis, AION/GCA, central retinal artery occlusion, compressive optic neuropathy) | Objective localizer of pre-chiasmal afferent lesion; never caused by cataract or refractive error [@mcgee_2018] | Absent in symmetric bilateral optic neuropathy; requires at least one functional efferent pupil (can use "reverse RAPD") |
+| **CN III Palsy (Compressive vs. Ischemic)** *(Oculomotor)* | Severe ptosis, eye resting "down and out"; **dilated fixed pupil** (compressive) vs. **reactive normal pupil** (microvascular) | Inspect lids, pupils in bright/dim light, and H-pattern EOM | Compression of superficial parasympathetic fibers (PCom aneurysm, uncal herniation) vs. central vasa nervorum infarction (diabetes, hypertension) | Pupil involvement mandates emergent CTA/MRA for aneurysm [@mcgee_2018; @blumenfeld_2022] | Incomplete pupil-sparing CN III palsy can still harbor an evolving aneurysm; monitor closely and image if partial or young |
+| **Horner's Syndrome** *(Autonomic/Ocular)* | Ipsilateral mild ptosis ($1$–$2\text{ mm}$), miosis (anisocoria greater in dark), apparent enophthalmos, $\pm$ facial anhidrosis | Compare pupils in dim vs. bright light; check dilation lag over $5$–$15\text{ s}$ in darkness | Interruption of 3-neuron oculosympathetic pathway: brainstem stroke (Wallenberg), Pancoast lung tumor, **internal carotid artery dissection**, cavernous sinus lesion | Painful acute Horner's + neck/head pain = **carotid dissection** until excluded by CTA/MRA [@blumenfeld_2022] | Congenital Horner's (iris heterochromia) and physiological anisocoria (equal in light and dark) mimic acute lesions |
+| **UMN vs. LMN CN VII Palsy** *(Cranial Nerve)* | **UMN:** contralateral lower face droop, forehead wrinkled. **LMN:** ipsilateral complete upper + lower hemifacial weakness | Ask patient to raise eyebrows, tightly close eyes, smile, and show teeth | Bilateral cortical UMN innervation of upper facial nucleus spares forehead in hemispheric stroke; LMN lesion disrupts final common pathway (Bell's, Ramsay Hunt, CPA tumor, leprosy) | High bedside value separating stroke from peripheral facial palsy [@leblond_2020; @mcgee_2018] | Pontine nuclear/fascicular stroke mimics peripheral LMN palsy (look for ipsilateral CN VI palsy or contralateral hemiparesis) |
+| **Pronator Drift** *(Motor/Pyramidal)* | Subtle forearm pronation and downward drift of one outstretched arm with eyes closed | Arms extended at $90^\circ$, palms up, eyes closed for $10\text{ s}$ | Pyramidal UMN weakness affects supinators and extensors more than pronators/flexors (stroke, mass, SDH) | Strong predictor of contralateral cerebral structural lesion ($\text{LR}+ = 9.6$–$10.3$) [@mcgee_2018] | Upward/outward drift without pronation suggests proprioceptive (dorsal column) loss or cerebellar disease |
+| **Babinski Sign & Ankle Clonus** *(Reflex/Pyramidal)* | Dorsiflexion (extension) of great toe $\pm$ fanning of lesser toes; sustained rhythmic ankle beats ($\ge 4$) | Stroke lateral plantar border curving medially across metatarsal heads; briskly dorsiflex ankle | Loss of corticospinal UMN inhibition on spinal flexor withdrawal reflex arcs | High specificity for UMN tract lesion (Babinski $\text{LR}+ \approx 8.5$ for CNS structural lesion) [@mcgee_2018] | Low sensitivity ($\sim 35\%$–$50\%$); withdrawal from ticklishness or severe plantar neuropathy causes false results |
+| **Nuchal Rigidity, Kernig & Brudzinski** *(Meningeal)* | Resistance to passive neck flexion; hamstring pain on knee extension; reflex hip/knee flexion on neck flexion | Supine patient (C-spine cleared); passive flexion of neck or $90^\circ$ hip/knee extension | Stretching of inflamed pain-sensitive meninges and spinal nerve roots (bacterial/TB/cryptococcal meningitis, SAH) | High specificity when clearly positive (Kernig/Brudzinski $> 90\%$) [@thomas_2002; @akaishi_2019] | **Very low sensitivity** ($5\%$–$30\%$ for Kernig/Brudzinski; $30\%$–$50\%$ for nuchal rigidity); cervical spondylosis/Parkinsonism cause false positives |
+| **512 Hz Weber & Rinne Lateralization** *(ENT/Auditory)* | **Conductive:** Weber to *affected* ear, Rinne negative ($\text{BC} > \text{AC}$). **SNHL:** Weber to *unaffected* ear, Rinne positive ($\text{AC} > \text{BC}$) | Strike 512 Hz fork softly; place at mid-forehead (Weber) then mastoid vs. EAC (Rinne) | Loss of ambient noise masking amplifies BC on conductive side; cochlear/CN VIII loss reduces perception on affected side (OME/NPC, cerumen, otosclerosis vs. presbycusis, schwannoma) | Useful adjunct to classify **known** unilateral hearing loss [@mcgee_2018; @bagai_2006] | Poor screening tool for symmetric bilateral hearing loss; inconsistent striking force lowers reproducibility |
+| **Black Necrotic Nasal / Palatal Eschar** *(ENT/Tropical)* | Dry, dark-brown to jet-black insensate crust/ulcer over nasal turbinate, septum, or hard palate | Bright anterior rhinoscopy + intraoral palate inspection in febrile/painful DKA or immunocompromised host | Angioinvasive fungal thrombosis (Mucorales) causing ischemic mucosal and bony necrosis [@cornely_2019] | Near-pathognomonic bedside trigger for emergent antifungal + surgical debridement | **Late sign** — absence of black eschar does not exclude early mucormycosis (look for pale insensate mucosa) |
+| **Papilledema & Absent Venous Pulsations** *(Fundoscopy)* | Bilateral optic disc margin blurring, hyperemia, elevated cup, flame hemorrhages, absent spontaneous venous pulsations (SVP) | Direct ophthalmoscopy (see `fundoscopy.qmd`) | Transmission of elevated ICP along optic nerve sheath impeding axoplasmic flow (mass, CVST, IIH, TB/cryptococcal meningitis) | Presence of SVP argues strongly against markedly elevated ICP at that moment | Absent in hyperacute ICP rise (takes hours to days to develop); SVP is absent in $\sim 10\%$–$20\%$ of healthy adults |
+| **Fatigable Ptosis & Weak Single-Breath Count** *(Neuromuscular)* | Progressive eyelid droop during $30$–$60\text{ s}$ sustained upgaze; inability to count smoothly past $20$ in one exhalation | Sustained upgaze + 2-minute ice-pack test; ask patient to inhale deeply and count aloud $1, 2, 3\dots$ at $2/\text{s}$ | Autoantibody-mediated depletion of postsynaptic ACh receptors (MG) or acute demyelinating diaphragmatic weakness (GBS) [@gilhus_2016; @leonhard_2019] | Ice-pack test sensitivity $\sim 80\%$–$94\%$, specificity $\sim 90\%$–$97\%$ for ocular MG [@giannoccaro_2020]; single-breath count $< 20$ flags impending ventilatory failure | False negatives in non-ptotic MG; effort-dependent or confounded by severe COPD/heart failure |
+
+: Core Characteristic Abnormal Signs of the Head, ENT, and Neurological Examination [@bickley_2021; @mcgee_2018; @leblond_2020; @kattah_2009]. {#tbl-abnormal-signs .striped .hover tbl-colwidths="[16,18,16,20,15,15]"}
+
+### Classical, Historical & Forgotten Signs (*Forgotten Pearls*)
+
+::: {.callout-warning}
+## Clinical Safety Warning Regarding Classical & Historical Bedside Signs
+Classical and historical bedside maneuvers sharpen anatomical localization, but **MUST NEVER delay urgent neuroimaging, acute stroke reperfusion (IV thrombolysis / thrombectomy), empiric antimicrobials or antifungals (bacterial meningitis, mucormycosis), immediate high-dose steroids (giant cell arteritis), or emergent decompression (acute angle-closure glaucoma, brain herniation)**:
+
+- **NEVER repeatedly or forcefully pump a VP shunt reservoir** to test patency — doing so risks catheter obstruction or intraventricular bleeding.
+- **NEVER perform the oculocephalic ("doll's eyes") maneuver or passive neck flexion** until cervical spine fracture/instability has been definitively cleared.
+- **NEVER withhold lumbar puncture or head CT in immunocompromised, HIV-positive, elderly, or suspected TB/cryptococcal meningitis patients** merely because Kernig's, Brudzinski's, or nuchal rigidity signs are absent.
+:::
+
+| Classical / Forgotten Sign | Technique & Bedside Finding | Pathophysiological Basis & Etiology | Forgotten Pearl / Bedside Caveat |
+| :--- | :--- | :--- | :--- |
+| **Battle's Sign & Raccoon Eyes** | Delayed postauricular ecchymosis over the mastoid process (Battle's) or bilateral periorbital ecchymosis sparing tarsal plates (raccoon eyes) | Extravasation of blood along deep fascial planes from middle (petrous) or anterior cranial fossa **basilar skull fracture** [@leblond_2020] | Takes $12$–$48\text{ h}$ to appear; when present, **blind nasogastric tube insertion is strictly contraindicated** (risk of intracranial passage) |
+| **Halo (Double-Ring) Sign** | Drop bloody nasal or ear discharge onto white filter paper/gauze; a clear outer ring separates from a central red blood spot | Lower-viscosity **CSF** migrates faster by capillary action than blood (CSF rhinorrhea or otorrhea) | Helpful quick screen, but saline, mucus, or tears can produce false rings; confirm with **$\beta_2$-transferrin** assay |
+| **RAPD (Marcus Gunn Pupil)** | Paradoxical bilateral pupillary dilation when bright penlight swings from normal eye to affected eye | Asymmetric afferent optic nerve or extensive retinal injury (optic neuritis, AION, CRAO) [@mcgee_2018] | Can still be tested when one pupil is fixed/pharmacologically dilated by observing the *contralateral* reactive eye (**reverse RAPD**) |
+| **Argyll Robertson Pupil** | Small, bilateral, irregular pupils that **accommodate** (constrict on near gaze) but fail to react to light ("light–near dissociation") | Dorsal midbrain pretectal lesion sparing ventral Edinger–Westphal accommodation fibers; classically **tertiary neurosyphilis** (also DM, pinealoma) | Mnemonic: *"Prostitute's Pupil — accommodates, but does not react"* [@orient_2018]; always order syphilis serology (RPR/TPHA) |
+| **Jolt Accentuation of Headache** | Patient rotates head horizontally at $2$–$3$ turns/second; clear worsening of baseline headache is positive | Mechanical jarring stretches inflamed meninges in patients with fever and headache [@attia_1999] | Early small study reported $100\%$ sensitivity, but larger ED validation studies showed much lower sensitivity ($\sim 21\%$–$64\%$) [@nakao_2014] — cannot rule out meningitis alone |
+| **Pronator Drift & Finger-Tapping Slowing** | Subtle forearm pronation/downward drift with eyes closed; asymmetric slowing or loss of amplitude on rapid index-thumb tapping | Corticospinal (UMN) lesions impair fractionated distal hand dexterity and antigravity supinators earlier than gross MRC grip strength [@mcgee_2018] | Always check **finger-tapping speed** when MRC strength is 5/5 — it frequently unmasks mild lacunar or cortical strokes |
+| **Hoffmann's & Trömner's Signs** | Briskly flicking the distal phalanx of the middle finger (Hoffmann) or tapping its palmar tip (Trömner) provokes involuntary thumb/index flexion | Disinhibited cervical corticospinal reflex arc (cervical myelopathy, cerebral UMN lesion) | Bilateral mild Hoffmann's can occur in anxious healthy adults; **asymmetry** or accompaniment by hyperreflexia/gait ataxia makes it clinically meaningful |
+| **Myasthenic Ice-Pack Test & Cogan's Lid Twitch** | Applying a cold pack over a ptotic closed eyelid for $2\text{ min}$ yields $\ge 2\text{ mm}$ elevation; **Cogan's lid twitch** is a brief upward overshoot of the upper lid when shifting gaze from downgaze back to primary position | Cooling inhibits acetylcholinesterase at the NMJ, transiently boosting acetylcholine availability; Cogan's reflects rapid post-rest recovery followed by immediate fatigue [@giannoccaro_2020] | Rapid, zero-cost ward test for ocular MG before antibody or EMG results return; avoid ice directly on bare skin (wrap in glove/gauze) |
+| **Hitzelberger's Sign** | Hypesthesia/numbness of the posterosuperior external auditory canal wall tested gently with a cotton wisp | Compression of the **nervus intermedius** (sensory branch of CN VII) inside the internal acoustic meatus by a **vestibular schwannoma** (acoustic neuroma) | Valuable forgotten ENT-neuro clue in patients with unilateral progressive SNHL and tinnitus before MRI |
+| **Griesinger's Sign** | Localized erythema, pitting edema, and tenderness directly over the posterior mastoid process | Thrombosis of the **mastoid emissary vein** secondary to septic **sigmoid/lateral sinus thrombosis** (complication of acute/chronic otomastoiditis) | High-stakes otogenic emergency in tropical/resource-limited wards; demands urgent MRV/CTV and IV antibiotics |
+| **Chvostek's Sign** | Gentle tapping over the facial nerve trunk anterior to the tragus elicits ipsilateral twitching of the upper lip, cheek, or orbicularis oculi | Neuromuscular hyperexcitability from acute **hypocalcemia** (post-thyroidectomy, hypoparathyroidism, hypomagnesemia, severe alkalosis) | Present in up to $10\%$–$25\%$ of normocalcemic individuals and absent in $\sim 30\%$ of hypocalcemic patients; pair with **Trousseau's sign** (much more specific) [@mcgee_2018] |
+| **Bell's Phenomenon** | When attempting forced eye closure on the side of an LMN CN VII palsy, the globe visibly rolls upward and outward beneath the open lid | Normal protective oculomotor–facial synkinesis unmasked by orbicularis oculi paralysis [@leblond_2020] | Confirms an organic peripheral CN VII palsy (and intact CN III/upward gaze); alerts the clinician to prescribe nighttime eye ointment/taping to prevent corneal ulceration |
+| **Risus Sardonicus** | Fixed, involuntary grimacing smile with raised eyebrows, narrowed palpebral fissures, and tense masseters (trismus) | Tetanospasmin blocks inhibitory glycine/GABA interneurons in brainstem motor nuclei (**tetanus**) | Classic tropical ward diagnosis in unvaccinated patients with minor wounds; watch immediately for laryngospasm and autonomic storm |
+
+: Classical, Historical, and Forgotten Signs of the Head, ENT, and Neurological Examination (*Forgotten Pearls*) [@leblond_2020; @orient_2018; @mcgee_2018]. {#tbl-forgotten-head-neuro-signs .striped .hover tbl-colwidths="[18,26,28,28]"}
+
+::: {.callout-tip}
+## Forgotten Bedside Pearls Worth Keeping in Modern Practice
+1. **Check the *"reverse RAPD"* when one pupil is pharmacologically dilated or fixed by CN III palsy:** Shine the penlight alternately into each eye while watching *only the single reactive pupil* — if the reactive pupil dilates when light hits the fixed eye, an ipsilateral optic nerve lesion is present [@mcgee_2018].
+2. **Test emotional vs. volitional smile in subtle facial asymmetry:** Cortical UMN strokes impair voluntary smiling ("show your teeth") while often preserving spontaneous emotional laughter, whereas peripheral LMN CN VII lesions paralyze both [@mcgee_2018].
+3. **Never diagnose *"isolated Bell's palsy"* without looking inside the ear canal and testing hearing:** Missing conchal/EAC vesicles delays antiviral therapy for **Ramsay Hunt syndrome**, and missing unilateral OME or CN VI/VIII deficits misses **nasopharyngeal carcinoma** or a CPA mass [@leblond_2020; @chen_2019].
+4. **Always assess finger-tapping speed and pronator drift when limb power is 5/5:** Standard manual muscle testing misses mild cortical/lacunar strokes that are immediately revealed by asymmetric tapping slowness or forearm pronation [@mcgee_2018].
+5. **Inspect the hard palate and nasal septum in every DKA patient with headache or facial pain:** A pale insensate mucosa or black necrotic eschar is an immediate bedside trigger for life-saving **mucormycosis** therapy [@cornely_2019].
+:::
+
+### High-Yield Bedside Mnemonics & Visual Mnemonic Poster
+
+::: {.callout-tip}
+## Core Bedside Mnemonics (Pathophysiology-Anchored)
+- **HINTS Central Stroke Rule — `I-N-F-A-R-C-T` (3 dangerous findings in continuous AVS):** **IN** = *Impulse Normal* (intact peripheral VOR $\rightarrow$ central lesion); **FA** = *Fast-phase Alternating* (direction-changing gaze-evoked nystagmus); **RCT** = *Refixation on Cover Test* (vertical skew deviation). Any **one** finding = posterior-circulation stroke until proven otherwise [@kattah_2009].
+- **Rapid Stroke Recognition — `B-E-F-A-S-T`:** **B**alance (acute ataxia), **E**yes (diplopia/field cut), **F**ace droop, **A**rm drift, **S**peech slurring/aphasia, **T**ime to CT/reperfusion [@powers_2019].
+- **Neuromuscular Respiratory Failure — `20-30-40` Rule (plus `SBC < 20`):** Intubate early in GBS or MG crisis when **FVC $< 20\text{ mL/kg}$**, **NIF (MIP) worse than $-30\text{ cm H}_2\text{O}$**, **MEP $< 40\text{ cm H}_2\text{O}$**, or bedside **Single-Breath Count $< 20$** [@leonhard_2019].
+- **Acute Meningitis / Headache Triage — `S-N-O-O-P-4`:** **S**ystemic (fever, HIV, cancer, DKA), **N**eurologic deficit/confusion, **O**nset thunderclap, **O**lder ($> 50$ yrs $\rightarrow$ GCA/mass), **P4** (Pattern change, Positional, Papilledema, Progressive) [@do_2019].
+:::
+
+![Academic visual mnemonic poster summarizing the 5-step neuro-ENT bedside sweep, the HINTS INFARCT central stroke rule, and four core cranial nerve, pupillary, tuning fork, and motor localization rules.](images/visual_mnemonic_head_ent_neuro_signs.png){#fig-visual-mnemonic-head-ent-neuro width="98%" fig-alt="Visual mnemonic poster featuring the 5-Step Neuro-ENT Sweep, the red HINTS Central Stroke INFARCT panel, and four localization cheats covering CN VII, pupils, 512 Hz tuning fork Weber and Rinne rules, and UMN versus LMN motor findings."}
+
+::: {.callout-important}
+## Bedside Red Flags Requiring Immediate Escalation
+- **Acute focal neurological deficit or positive HINTS (`INFARCT`) in continuous vertigo:** Activate acute stroke protocol; urgent non-contrast head CT/CTA (and MRI-DWI if posterior stroke suspected).
+- **Fever + headache + altered mentation, petechiae, or CN VI palsy (even without nuchal rigidity):** Suspect acute bacterial, TB, or cryptococcal meningitis; do not delay empiric antimicrobials/steroids.
+- **Unilateral dilated fixed pupil, progressive stupor, or Cushing's triad (hypertension + bradycardia + irregular respirations):** Impending uncal/brainstem herniation — elevate head of bed $30^\circ$, protect airway, hyperosmolar therapy, emergent CT/neurosurgery.
+- **Acute red eye with mid-dilated fixed pupil, corneal haze, nausea/vomiting, and stony-hard globe:** Acute angle-closure glaucoma (AACG) — emergent IOP lowering and ophthalmology consult.
+- **Age $> 50$ years with new temporal headache, jaw claudication, thickened temporal artery, or acute visual blurring/diplopia:** Suspect giant cell arteritis — start high-dose corticosteroids **immediately** to prevent irreversible blindness.
+- **Diabetic/DKA or immunocompromised patient with facial pain, proptosis, ophthalmoplegia, or black nasal/palatal eschar:** Suspect rhino-orbital-cerebral mucormycosis — emergent liposomal amphotericin B and ENT debridement.
+- **Rapidly ascending areflexic weakness or fatigable bulbar weakness with single-breath count $< 20$:** Impending respiratory arrest in GBS or MG crisis — ICU admission and serial FVC/NIF monitoring.
+- **Adult with persistent unilateral otitis media with effusion, epistaxis, CN VI palsy, or firm Level II/V neck node:** High suspicion for nasopharyngeal carcinoma — urgent flexible nasopharyngoscopy and biopsy.
+:::
+
+---
+
+## 5. Extra-Cranial Correlation & Benign Complaints vs. Catastrophic Masqueraders
+
+### Extra-Cranial Physical Findings Guiding Head, ENT & Neurological Diagnosis
+
+| Extra-Cranial Bedside Finding | Associated Head, ENT or Neurological Pathology | Clinical Reasoning & Next Step |
+| :--- | :--- | :--- |
+| **Irregularly irregular pulse (AF) or carotid bruit** | Cardioembolic or atheroembolic ischemic stroke / TIA / amaurosis fugax | Obtain ECG, telemetry, carotid duplex/CTA, and echocardiogram [@sauve_1994; @powers_2019] |
+| **Fever + new regurgitant murmur + Osler nodes / Janeway lesions** | Infective endocarditis with septic cerebral emboli, mycotic aneurysm, brain abscess, or retinal Roth spots | Draw 3 sets of blood cultures before antibiotics; avoid routine thrombolysis in septic emboli; urgent TTE/TEE & brain MRI |
+| **Weight loss, chronic cough, night sweats, oral thrush, or low CD4 (HIV)** | **Tuberculous meningitis**, **cryptococcal meningitis**, cerebral toxoplasmosis, or CNS lymphoma | Screen HIV status, chest X-ray, serum/CSF CrAg, CSF GeneXpert MTB/RIF Ultra, and contrast brain MRI [@thwaites_2013; @who_crypto_2022] |
+| **Firm, painless, matted Level II or Level V cervical lymphadenopathy** | **Nasopharyngeal carcinoma (NPC)** (causing unilateral OME and CN VI palsy) or TB lymphadenitis | Perform flexible nasopharyngoscopy and biopsy (see `neck_exam.qmd`) [@chen_2019] |
+| **Loss of distal vibration/proprioception + beefy red glossitis + pallor** | **Vitamin B12 deficiency** (subacute combined degeneration of dorsal columns + lateral corticospinal tracts + cognitive decline) | Check CBC/MCV, serum B12, methylmalonic acid; look for mixed UMN (Babinski) + LMN (absent ankle jerk) signs |
+| **Hypopigmented anesthetic skin plaques + thickened ulnar/peroneal nerves** | **Hansen's disease (leprosy)** causing CN VII lagophthalmos, nasal septal collapse, and auricular nerve thickening | Perform slit-skin smear and ocular exposure check [@who_leprosy_2018] |
+| **Kussmaul respirations, fruity breath, dehydration, or severe hyperglycemia** | **Rhino-orbital-cerebral mucormycosis** (DKA), **malignant otitis externa** (DM), or pupil-sparing diabetic CN III palsy | Inspect nasal septum/hard palate and ear canal immediately; correct ketoacidosis aggressively [@cornely_2019] |
+| **Apical lung dullness / supraclavicular mass + smoking history** | **Pancoast tumor** causing preganglionic ipsilateral **Horner's syndrome** and C8–T1 brachial plexopathy | Order chest CT/MRI of thoracic inlet |
+
+: Extra-Cranial Physical Clues Linked to Head, ENT, and Neurological Disorders [@bickley_2021; @mcgee_2018; @harrison_2022]. {#tbl-extracranial-correlation .striped .hover tbl-colwidths="[28,34,38]"}
+
+### Separating Common Benign Head, ENT & Neurologic Complaints From Catastrophic & Systemic Masqueraders
+
+Most patients presenting to internal medicine clinics or EDs with headache, dizziness, ear fullness, red eye, or facial/limb complaints have benign, self-limited conditions. Safe bedside triage relies on pairing the **positive phenotype of benign disease** with an active sweep for **`S-N-O-O-P-4`** red flags and focal neuro-ENT signs [@do_2019; @edlow_2023].
+
+| Common Benign Condition | Characteristic Clinical Pattern | Expected Normal / Reassuring Bedside Findings | Practical Management Principle |
+| :--- | :--- | :--- | :--- |
+| **Tension-Type & Uncomplicated Migraine Headache** | Recurrent stereotypical bilateral pressing (tension) or unilateral throbbing headache with photophobia/aura (migraine); stable pattern over years | Afebrile, normal vitals, normal mental status, sharp optic discs, completely normal CN II–XII and focal motor/gait exam | Treat symptomatically and preventively; avoid routine neuroimaging when pattern is unchanged and `S-N-O-O-P-4` is negative [@do_2019] |
+| **BPPV (Benign Paroxysmal Positional Vertigo)** | Brief ($< 60\text{ s}$) spinning vertigo strictly triggered by rolling in bed or looking up; asymptomatic at rest | No spontaneous nystagmus; normal CN/gait; **Dix–Hallpike** triggers brief, delayed, fatigable upbeat-torsional nystagmus | Treat with canalith repositioning (**Epley maneuver**); do **not** apply HINTS to episodic BPPV [@bhattacharyya_2017] |
+| **Idiopathic Bell's Palsy** | Acute ($< 72\text{ h}$) unilateral LMN facial weakness (forehead + lower face) $\pm$ mild postauricular ache or hyperacusis | Normal otoscopy (no EAC vesicles, no OME), intact hearing and CN III–VI/VIII–XII, normal limb strength and coordination | Early oral corticosteroids within $72\text{ h}$ + aggressive corneal lubrication/taping [@baugh_2013] |
+| **Allergic Rhinitis & Uncomplicated Viral Rhinosinusitis** | Sneezing, watery rhinorrhea, bilateral congestion ($< 10\text{ days}$ viral or perennial/seasonal allergic); mild symmetric facial pressure | Pale boggy turbinates (allergic) or mild erythema without necrotic eschar, normal vision/EOM, no proptosis or focal neuropathy | Intranasal steroids/antihistamines or supportive care; avoid unnecessary antibiotics |
+| **Age-Related Presbycusis & Cerumen Impaction** | Gradual symmetric bilateral high-frequency hearing loss (consonants missed in noise) or muffled hearing after showering/cotton-swab use | Normal TM (presbycusis) or visible occlusive wax (cerumen); no unilateral OME, otalgia, or focal cranial neuropathy | Safe cerumen removal or formal audiometry; always investigate **asymmetric/unilateral** hearing loss [@bagai_2006] |
+| **Viral / Allergic Conjunctivitis** | Bilateral (or sequential) gritty/itchy red eyes with watery or mucoid discharge | Normal visual acuity, crisp clear cornea, normal equal reactive pupils, painless full EOM, diffuse conjunctival (not ciliary) injection | Supportive cool compresses, hygiene, or antihistamine drops; never prescribe topical steroids empirically |
+| **Benign Essential Tremor** | Symmetric bilateral postural/action hand tremor ($4$–$12\text{ Hz}$), often familial and alcohol-responsive | Normal tone (no cogwheel rigidity), normal bradykinesia testing, normal gait and cerebellar finger-to-nose accuracy | Differentiate from Parkinsonism and hyperthyroidism (see `movement_exam.qmd`) |
+
+: Common Benign Head, ENT, and Neurological Conditions in Internal Medicine Practice [@bickley_2021; @bhattacharyya_2017; @baugh_2013]. {#tbl-benign-head-neuro .striped .hover tbl-colwidths="[20,26,28,26]"}
+
+| Catastrophic / Systemic Masquerader | How It Mimics Benign Disease | Decisive Bedside Discriminator | Urgent Diagnostic / Therapeutic Step |
+| :--- | :--- | :--- | :--- |
+| **SAH & Cerebral Venous Sinus Thrombosis (CVST)** | Mimics severe migraine or sinus headache | **Thunderclap onset** (peak $< 1\text{ min}$), exertion trigger, neck stiffness, papilledema, seizure, or postpartum/hypercoagulable state | Emergent non-contrast head CT ($< 6\text{ h}$) $\pm$ LP for xanthochromia (SAH) or MRV/CTV (CVST) |
+| **Posterior-Circulation Ischemic Stroke** | Mimics vestibular neuritis ("labyrinthitis") or viral gastroenteritis | Continuous AVS with **HINTS central sign (`INFARCT`)**, inability to stand/walk unsupported, dysarthria, diplopia, or crossed sensory loss [@kattah_2009] | Acute stroke pathway, CT/CTA, and MRI-DWI (do not discharge based on normal early CT) |
+| **Bacterial, TB & Cryptococcal Meningitis** | Mimics viral URI, tension headache, or primary psychiatric delirium (especially TB/HIV) | Persistent fever, subacute worsening ($> 1$–$2\text{ wk}$), confusion (CAM+), **CN VI palsy**, papilledema, or immunosuppression | Empiric IV antimicrobials/dexamethasone (bacterial); CT $\rightarrow$ LP opening pressure, CrAg, GeneXpert MTB/RIF Ultra [@van_de_beek_2016; @who_crypto_2022] |
+| **Giant Cell Arteritis (GCA) & AACG** | GCA mimics tension headache/TMJ pain; AACG mimics migraine with nausea/vomiting | **GCA:** age $> 50$, jaw claudication, beaded/tender temporal artery, high ESR/CRP. **AACG:** mid-dilated fixed pupil, steamy cornea, hard globe | Immediate high-dose steroids (GCA) [@smetana_2002]; emergent IOP-lowering therapy + ophthalmology (AACG) |
+| **Mucormycosis, Malignant OE & NPC** | Mimic routine bacterial sinusitis, simple otitis externa, or allergic Eustachian dysfunction | **Mucor:** DKA + proptosis/ophthalmoplegia + black eschar. **Malignant OE:** DM + nocturnal otalgia + EAC granulation. **NPC:** adult unilateral OME + epistaxis + CN VI + neck node | Immediate IV liposomal amphotericin B + ENT debridement; antipseudomonals; urgent nasopharyngoscopy + biopsy [@cornely_2019; @chen_2019] |
+| **Myasthenia Gravis Crisis & GBS** | Mimic fatigue, anxiety, stroke, or nonspecific viral myalgia | **MG:** fatigable ptosis/diplopia, positive ice-pack test, normal DTRs. **GBS:** ascending flaccid weakness, **global areflexia**, single-breath count $< 20$ | ICU admission, serial FVC/NIF monitoring, early airway protection, IVIG/plasmapheresis [@leonhard_2019; @gilhus_2016] |
+| **Intracranial Mass, Brain Abscess & Chronic SDH** | Mimic tension headache, dementia, or benign aging | Progressive positional/morning headache, subtle **pronator drift**, visual field cut, papilledema, anticoagulant use, or HIV/cancer history | Urgent contrast head CT or brain MRI and neurosurgical evaluation |
+
+: Catastrophic and Systemic Masqueraders of Benign Head, ENT, and Neurological Complaints [@do_2019; @mcgee_2018; @harrison_2022]. {#tbl-catastrophic-head-neuro .striped .hover tbl-colwidths="[20,24,30,26]"}
+
+### Bedside Triage of Benign Complaints vs. Catastrophic Masqueraders
+
+```{mermaid}
+flowchart LR
+  A["Head, ENT, or Neuro Complaint<br/>Headache, dizziness, red eye,<br/>ear/nose, or weakness"] --> B{"Any S-N-O-O-P-4 Red Flag,<br/>Focal Deficit, HINTS+,<br/>or DKA/HIV Risk?"}
+  B -- "Yes" --> C["Catastrophic / Systemic Track<br/>Immediate CT/MRI, CTA, LP,<br/>steroids, antifungals, or ICU"]
+  B -- "No" --> D["Verify Benign Phenotype<br/>Normal CN II-XII, vision, pupils,<br/>otoscopy, gait & mentation"]
+  D --> E["Targeted Conservative Care<br/>Epley, analgesia, corneal care,<br/>strict return precautions"]
+```
+
+![Academic visual mnemonic poster contrasting common benign head, ENT, and neurological complaints against catastrophic and systemic masqueraders using the S-N-O-O-P-4 red flag triage filter.](images/visual_mnemonic_benign_vs_catastrophic_head_neuro.png){#fig-visual-mnemonic-benign-catastrophic-head width="98%" fig-alt="Visual mnemonic poster comparing six common benign head, ENT, and neurologic conditions on the left against six catastrophic and systemic masqueraders on the right, anchored by the S-N-O-O-P-4 red flag triage filter banner along the bottom."}
+
+---
+
+## 6. Evidence-Based Physical Diagnosis
+
+Bedside physical signs rarely act as binary "all-or-nothing" tests; instead, clinicians update pretest probability using likelihood ratios ($\text{LR}+$ and $\text{LR}-$) [@mcgee_2018].
+
+### McGee's Bedside Probability Rule
+
+| Likelihood Ratio ($\text{LR}+$) | Approximate Shift in Probability | Likelihood Ratio ($\text{LR}-$) | Approximate Shift in Probability |
+| :---: | :---: | :---: | :---: |
+| **$2$** | $+15\%$ | **$0.5$** | $-15\%$ |
+| **$5$** | $+30\%$ | **$0.2$** | $-30\%$ |
+| **$10$** | $+45\%$ | **$0.1$** | $-45\%$ |
+
+: McGee's Simplified Rule for Translating Likelihood Ratios Into Bedside Probability Shifts (accurate for baseline probabilities between $10\%$ and $90\%$) [@mcgee_2002; @mcgee_2018]. {#tbl-mcgee-rule .striped .hover tbl-colwidths="[22,28,22,28]"}
+
+### Diagnostic Accuracy of Key Head, ENT & Neurological Examination Findings
+
+| Clinical Target & Physical Finding | Sensitivity | Specificity | $\text{LR}+$ | $\text{LR}-$ | Bedside Takeaway |
+| :--- | :---: | :---: | :---: | :---: | :--- |
+| **Posterior Stroke in AVS (HINTS)** | | | | | |
+| HINTS central pattern (`INFARCT`, specialist exam) [@kattah_2009; @newman_toker_2013] | $96\%$–$100\%$ | $94\%$–$96\%$ | $16.0$–$25.0$ | $0.00$–$0.04$ | Outperforms early MRI-DWI ($< 48\text{ h}$, Sens $\sim 80\%$–$88\%$) when restricted strictly to continuous AVS |
+| **Acute Adult Meningitis** | | | | | |
+| Absence of all 3: fever, neck stiffness, AND AMS [@attia_1999] | $99\%$–$100\%$^a^ | Low | $1.1$ | $0.01$–$0.05$ | Absence of all three makes bacterial meningitis very unlikely in immunocompetent adults |
+| Nuchal rigidity [@thomas_2002; @mcgee_2018] | $30\%$–$46\%$ | $68\%$–$89\%$ | $1.5$–$3.2$ | $0.65$–$0.88$ | Useful when present, but misses over half of confirmed cases |
+| Kernig's sign [@thomas_2002; @akaishi_2019] | $5\%$–$14\%$ | $92\%$–$95\%$ | $1.0$–$2.7$ | $0.91$–$1.0$ | High specificity, extremely poor sensitivity — never use to rule out meningitis |
+| Brudzinski's sign [@thomas_2002; @akaishi_2019] | $5\%$–$11\%$ | $95\%$–$98\%$ | $1.0$–$3.5$ | $0.92$–$1.0$ | Same limitation as Kernig's; virtually useless for exclusion |
+| Jolt accentuation of headache [@attia_1999; @nakao_2014] | $21\%$–$97\%$^b^ | $54\%$–$82\%$ | $1.2$–$2.2$ | $0.05$–$0.96$ | Wide heterogeneity across ED cohorts; insufficient alone to exclude meningitis |
+| **Acute Stroke / Structural CNS Lesion** | | | | | |
+| Pronator drift (for contralateral cerebral lesion) [@mcgee_2018] | $44\%$–$71\%$ | $93\%$–$96\%$ | $9.6$–$10.3$ | $0.30$–$0.58$ | One of the highest-yield, fastest bedside screens for subtle pyramidal weakness |
+| Cincinnati Prehospital Stroke Scale (CPSS: $\ge 1$ of face, arm, speech) [@kothari_1999; @goldstein_2005] | $59\%$–$88\%$ | $79\%$–$89\%$ | $5.5$ | $0.30$ | Rapid ED/ward trigger for acute stroke imaging; misses isolated posterior-circulation strokes |
+| Babinski sign (for CNS structural / UMN lesion) [@mcgee_2018] | $35\%$–$50\%$ | $94\%$–$98\%$ | $8.5$ | $0.55$ | Strong rule-in sign for corticospinal tract lesion when clearly extensor |
+| **Giant Cell Arteritis (GCA, Age $> 50$ yrs)** | | | | | |
+| Jaw claudication [@smetana_2002; @van_der_geest_2020] | $34\%$–$40\%$ | $90\%$–$93\%$ | $4.2$–$4.9$ | $0.68$–$0.72$ | Strongest historical predictor of positive temporal artery biopsy |
+| Temporal artery beading / thickening [@smetana_2002; @van_der_geest_2020] | $16\%$–$32\%$ | $93\%$–$97\%$ | $4.3$–$4.7$ | $0.75$–$0.90$ | High positive LR; absence of any temporal artery sign only modestly lowers odds ($\text{LR}- = 0.53$) |
+| Diplopia [@smetana_2002] | $9\%$–$15\%$ | $96\%$ | $3.4$ | $0.95$ | Herald sign of impending permanent vision loss — initiate steroids immediately |
+| **Hearing Impairment** | | | | | |
+| Whispered voice test (at arm's length) [@bagai_2006; @mcgee_2018] | $80\%$–$96\%$ | $70\%$–$90\%$ | $6.0$ | $0.07$–$0.14$ | Best bedside primary screening maneuver for hearing impairment |
+| Rinne test (512 Hz, for conductive loss) [@bagai_2006; @mcgee_2018] | $43\%$–$91\%$ | $80\%$–$98\%$ | $2.7$–$16.8$ | $0.10$–$0.70$ | Wide operator variability; reserve for classifying unilateral hearing loss rather than primary screening |
+| **Delirium & Ocular Myasthenia Gravis** | | | | | |
+| Confusion Assessment Method (CAM) [@wong_2010] | $86\%$ | $93\%$ | $9.6$ | $0.16$ | Gold-standard bedside instrument for rapid ward/ED delirium detection |
+| Ice-pack test ($2\text{ min}$, $\ge 2\text{ mm}$ lid lift for ocular MG) [@giannoccaro_2020] | $86\%$–$94\%$ | $79\%$–$97\%$ | $4.5$–$24.0$ | $0.07$–$0.17$ | High bedside accuracy comparable to single-fiber EMG for ptotic myasthenia gravis |
+
+: Diagnostic Accuracy of Key Head, ENT, and Neurological Examination Findings [@mcgee_2018; @kattah_2009; @attia_1999; @thomas_2002; @smetana_2002; @bagai_2006; @wong_2010; @giannoccaro_2020]. {#tbl-ebpd-accuracy .striped .hover tbl-colwidths="[30,12,12,12,12,22]"}
+
+^a^ Sensitivity applies to having *at least one* of fever, neck stiffness, or altered mental status in immunocompetent adults; sensitivity is substantially lower in HIV, elderly, and tuberculous meningitis cohorts [@attia_1999; @thwaites_2013].
+^b^ Early Japanese cohort reported $97\%$–$100\%$ sensitivity, whereas subsequent multi-center ED validation cohorts found sensitivity as low as $21\%$–$64\%$ [@nakao_2014].
+
+### Diagnostic Limitations of the Bedside Examination
+- **Meningeal signs fail in vulnerable hosts:** Elderly, neutropenic, HIV-infected, and early TB/cryptococcal meningitis patients frequently lack fever or nuchal rigidity; diagnostic lumbar puncture (following CT when indicated) remains mandatory whenever clinical suspicion persists [@thomas_2002; @who_crypto_2022].
+- **Strict patient selection for HINTS:** Performing HINTS on non-AVS dizziness (orthostatic hypotension, BPPV, arrhythmia) produces dangerous false-positive "normal" head impulse findings and inappropriate stroke activations; conversely, non-specialist examiners should add gait assessment and full neurological exam or seek early neurology/MRI evaluation [@edlow_2023].
+- **Limits of undilated direct ophthalmoscopy:** Narrow pupils, cataracts, and bright ward rooms limit optic disc and retinal visualization; ocular POCUS or dilated fundoscopy (`fundoscopy.qmd`) should be leveraged when raised ICP or GCA vision loss is suspected.
+- **Clinical exam cannot distinguish ischemic from hemorrhagic stroke:** Even classic lacunar or MCA syndromes require emergent non-contrast head CT before any antithrombotic or thrombolytic intervention [@powers_2019].
+
+---
+
+## 7. Special Populations
+
+| Patient Population | Key Anatomical / Physiological Nuances | High-Yield Clinical Modifications & Traps |
+| :--- | :--- | :--- |
+| **HIV & Indonesian / Tropical Context** | Blunted inflammatory response suppresses fever and nuchal rigidity; endemic TB, cryptococcosis, malaria, dengue, leprosy, and EBV-associated NPC | Maintain a low threshold for CT/LP with opening pressure, **CSF CrAg**, and **GeneXpert MTB/RIF Ultra** in subacute headache or CN VI palsy [@thwaites_2013; @who_crypto_2022]. Check thick/thin malaria smears in febrile coma from endemic areas [@who_malaria_2023]. Always refer adult unilateral OME for nasopharyngoscopy (NPC) [@chen_2019] |
+| **Diabetes Mellitus & DKA** | Microvascular ischemia of cranial nerves, impaired neutrophil chemotaxis, and ketoacidotic iron availability promoting Mucorales angioinvasion | Examine the **nasal septum, turbinates, and hard palate** in every DKA patient with headache/facial pain (mucormycosis) [@cornely_2019]; inspect the EAC floor for granulation tissue in refractory otalgia (malignant OE); verify **pupil-sparing** vs. **pupil-involving** CN III palsy carefully |
+| **ICU, Comatose & Intubated Patients** | Endotracheal tube eliminates GCS verbal scoring; sedatives, paralytics, and metabolic encephalopathy confound motor responses | Use the **FOUR Score ($0$–$16$)** [@wijdicks_2005] and **CAM-ICU**; assess brainstem reflexes (pupillary, corneal, cough/gag; oculocephalic *only* after C-spine clearance); pause sedation for neurological wake-up windows; inspect lids for retained contact lenses, exposure keratopathy, or ocular prosthesis |
+| **Older Adults & Sensory Impairment** | Physiological mild presbycusis, diminished distal ankle reflexes and toe vibration sense, cervical spondylosis mimicking nuchal rigidity, and cerebral atrophy masking early mass effect | Screen actively for **hypoactive delirium** (CAM); palpate temporal arteries in every new headache $> 50$ years (GCA); keep a low CT threshold for **chronic subdural hematoma** after trivial falls; ensure hearing aids and glasses are worn before cognitive testing |
+| **Pregnancy & Postpartum** | Hypercoagulable state, hypertensive endothelial dysfunction, pituitary hyperplasia, and gestational fluid retention | Headache $> 20$ weeks or up to $6$ weeks postpartum mandates immediate BP and proteinuria/HELLP screening (**preeclampsia/eclampsia/PRES**); consider **cerebral venous sinus thrombosis (CVST)** and **pituitary apoplexy** (sudden headache + CN III palsy/bitemporal hemianopia); elevated risk of idiopathic Bell's palsy in third trimester |
+| **Anticoagulated / Coagulopathic Patients** | Warfarin, DOACs, dual antiplatelets, cirrhosis, or dengue thrombocytopenia markedly elevate intracranial and posterior nasal hemorrhage risk | Maintain a **very low threshold for immediate non-contrast head CT** after minor head trauma or new headache; handle posterior epistaxis with airway readiness, coagulation reversal if life-threatening, and cautious nasal packing [@tunkel_2020] |
+
+: Population-Specific Modifications and Diagnostic Pitfalls in Head, ENT, and Neurological Examination [@bickley_2021; @mcgee_2018; @harrison_2022]. {#tbl-special-populations .striped .hover tbl-colwidths="[20,34,46]"}
+
+---
+
+## 8. Clinical Pearls & Bedside Diagnostic Tools Integration
+
+::: {.callout-note}
+## High-Yield Ward & ED Clinical Pearls
+1. **HINTS is strictly for continuous Acute Vestibular Syndrome (AVS) with nystagmus:** Never apply HINTS to brief episodic positional dizziness (use Dix–Hallpike) or presyncope; in true AVS, **any single `INFARCT` finding** outperforms early MRI-DWI within the first $24$–$48\text{ h}$ [@kattah_2009; @edlow_2023].
+2. **A dilated, poorly reactive pupil in CN III palsy is a PCom aneurysm or uncal herniation until proven otherwise:** Order emergent CTA/MRA immediately — never attribute a pupil-involving CN III palsy to diabetes [@blumenfeld_2022].
+3. **Every adult in Indonesia with persistent unilateral otitis media with effusion (OME) needs nasopharyngoscopy:** Conductive hearing loss (Weber to affected ear, Rinne negative) with a dull/amber TM in an adult without acute URI is **nasopharyngeal carcinoma** obstructing the Eustachian tube until excluded [@chen_2019].
+4. **Absence of Kernig's, Brudzinski's, and nuchal rigidity never excludes TB or cryptococcal meningitis:** In subacute headache with fever, HIV, or CN VI palsy, proceed directly to neuroimaging and lumbar puncture with opening pressure [@thomas_2002; @who_crypto_2022].
+5. **Track bedside respiratory reserve before ABG fails in MG and GBS:** A **single-breath count $< 20$**, weak neck flexion, or a $2\text{-minute}$ positive **ice-pack test** should trigger immediate serial FVC/NIF monitoring and ICU disposition [@leonhard_2019; @giannoccaro_2020].
+:::
+
+### Integrating Physical Exam With Bedside Diagnostics & POCUS
+
+| Bedside Tool / POCUS Modality | Technique & Key Measurement | Primary Clinical Correlation | Diagnostic Performance & Caveats |
+| :--- | :--- | :--- | :--- |
+| **Ocular POCUS — Optic Nerve Sheath Diameter (ONSD) & Retina** | High-frequency linear probe gently over closed gel-covered eyelid (avoid pressure if globe rupture suspected); measure ONSD $3\text{ mm}$ posterior to retina | **ONSD $> 5.0$–$5.7\text{ mm}$** (bilateral) indicates raised ICP; also detects **retinal detachment** (hyperechoic undulating membrane tethered at optic disc) and vitreous hemorrhage | Pooled sensitivity $\sim 90\%$, specificity $\sim 85\%$ for raised ICP [@dubourg_2011]; rapid ICU tool when fundoscopy is blocked by miosis/cataract |
+| **Temporal Artery Color Duplex POCUS ("Halo Sign")** | High-frequency linear probe ($\ge 15\text{ MHz}$) scanning bilateral superficial temporal (common, frontal, parietal) and axillary arteries | Hypoechoic, **non-compressible circumferential arterial wall thickening ("halo sign")** confirming vasculitic edema in **giant cell arteritis** | Sensitivity $\sim 77\%$, specificity $\sim 96\%$ [@duftner_2018]; perform early as halo diminishes after $> 3$–$7\text{ days}$ of high-dose steroids |
+| **Ice-Pack Test & Bedside Respiratory Screen (SBC / FVC / NIF)** | Wrapped ice pack over ptotic lid for $2\text{ min}$ (measure palpebral fissure before/after); single-breath count aloud at $2/\text{s}$ + handheld spirometer FVC/NIF | Confirms ocular **myasthenia gravis** ($\ge 2\text{ mm}$ lift) and quantifies imminent ventilatory failure in **MG crisis** or **GBS** | Ice-pack Sens $\sim 86\%$–$94\%$, Spec $\sim 79\%$–$97\%$ [@giannoccaro_2020]; $\text{FVC} < 20\text{ mL/kg}$ or $\text{SBC} < 20$ mandates ICU readiness |
+| **Pneumatic Otoscopy & Frenzel/Paper Fixation Block** | Seal speculum in EAC and gently squeeze bulb to observe TM excursion; hold blank white paper close to eyes to suppress visual fixation | Pneumatic insufflation detects stiff/immobile TM in **OME (NPC)**; blocking visual fixation unmasks subtle peripheral vestibular nystagmus | Superior to static otoscopy for detecting middle-ear effusion |
+| **Flexible Nasopharyngoscopy** | Topical nasal anesthetic/decongestant followed by fiberoptic visualization of nasal septum, osteomeatal complex, and **fossa of Rosenmüller** | Gold-standard bedside ENT exam for **NPC**, early **mucormycosis** eschar/biopsy, and localizing **posterior epistaxis** | Essential whenever adult unilateral OME, recurrent unilateral epistaxis, or DKA facial pain is present [@chen_2019; @cornely_2019] |
+| **Lumbar Puncture Opening Pressure & Rapid CSF Diagnostics** | Lateral decubitus manometry (legs slightly extended) after excluding mass effect; send cell count, protein, glucose (paired serum), Gram stain, **CSF CrAg**, **GeneXpert MTB/RIF Ultra** | Opening pressure $> 25\text{ cm H}_2\text{O}$ (often $> 30$–$40$ in cryptococcal meningitis); lymphocytic hypoglycorrhachia (TB/fungal) vs. neutrophilic (bacterial) | Therapeutic CSF drainage lowers mortality in cryptococcal meningitis with severe raised ICP [@who_crypto_2022] |
+
+: Correlation Between Bedside Physical Findings and Point-of-Care Neuro-ENT Diagnostics [@dubourg_2011; @duftner_2018; @giannoccaro_2020; @who_crypto_2022]. {#tbl-bedside-pocus-integration .striped .hover tbl-colwidths="[22,26,28,24]"}
+
+### Action Matrix: From Bedside Finding $\rightarrow$ Initial Workup & Consultation
+
+| Bedside Finding | Immediate Bedside / Lab Step | Urgent Imaging / Specialist Consultation |
+| :--- | :--- | :--- |
+| **Acute focal deficit / `BEFAST` / HINTS `INFARCT`** | Fingerstick glucose, NIHSS, ECG, CBC/coags, exact last-known-well time | Emergent non-contrast head CT + CTA (MRI-DWI for posterior stroke); acute stroke team [@powers_2019] |
+| **Fever + headache + AMS or CN VI palsy** | Blood cultures, empiric IV antibiotics + dexamethasone (if bacterial suspected), serum CrAg/HIV, malaria smear if endemic | Head CT (if high-risk criteria) $\rightarrow$ LP with opening pressure, CSF CrAg, GeneXpert MTB/RIF Ultra [@van_de_beek_2016] |
+| **Blown fixed CN III pupil or Horner's + neck pain** | Document exact pupil diameters, visual acuity, and GCS/FOUR | Emergent CTA/MRA head and neck (PCom aneurysm vs. carotid dissection); neurosurgery/neurology |
+| **Age $> 50$ + jaw claudication / abnormal temporal artery** | Draw ESR, CRP, CBC; initiate **immediate systemic steroids** | Temporal artery duplex POCUS ("halo sign") + temporal artery biopsy within $1$–$2\text{ weeks}$; ophthalmology/rheumatology [@smetana_2002] |
+| **DKA/DM + facial pain, ophthalmoplegia, or black nasal eschar** | Venous blood gas, ketones, glucose, potassium; immediate **IV liposomal amphotericin B** | Emergent ENT endoscopy + KOH/histopathology, contrast CT/MRI sinuses–orbits–brain, surgical debridement [@cornely_2019] |
+| **Adult unilateral OME + conductive loss $\pm$ epistaxis / CN VI** | 512 Hz Weber/Rinne, complete CN and cervical Level II/V node exam | Urgent ENT **flexible nasopharyngoscopy + biopsy**, contrast MRI nasopharynx/skull base [@chen_2019] |
+| **Red eye + mid-dilated fixed pupil + hazy cornea** | Check visual acuity, confrontational fields, and tonometry (if available) | Emergent ophthalmology consult + immediate topical/systemic IOP-lowering therapy (AACG) |
+| **Ascending areflexia or fatigable ptosis + SBC $< 20$** | Ice-pack test (if ptosis), serial bedside FVC/NIF, electrolytes/CK, ABG if distressed | ICU transfer for elective airway monitoring; neurology consult for IVIG/plasmapheresis [@leonhard_2019; @gilhus_2016] |
+
+: Point-of-Care Action Matrix Translating Head, ENT, and Neurological Signs Into Urgent Diagnostics and Consultations. {#tbl-action-matrix .striped .hover tbl-colwidths="[28,34,38]"}
+
+---
+
+## 9. Syndromic Bedside Algorithms
+
+### Focused Syndromic Clinical Profiles
+
+::: {.panel-tabset}
+#### Headache & Meningeal
+- **SAH:** Thunderclap peak ($< 1\text{ min}$), occipital/global pain, vomiting, meningismus $\pm$ CN III palsy (PCom aneurysm) $\rightarrow$ CT $< 6\text{ h}$ $\pm$ LP.
+- **Bacterial Meningitis:** Acute ($< 48\text{ h}$) fever, severe headache, AMS, nuchal rigidity $\rightarrow$ blood cultures + immediate IV antibiotics/dexamethasone $\rightarrow$ CT/LP.
+- **TB / Cryptococcal Meningitis:** Subacute ($1$–$4$ weeks), low-grade fever, HIV/TB exposure, CN VI palsy, raised ICP, minimal neck stiffness $\rightarrow$ CT $\rightarrow$ LP opening pressure + CrAg + GeneXpert MTB/RIF Ultra.
+- **GCA:** Age $> 50$, new temporal headache, jaw claudication, thickened/tender temporal artery, high ESR/CRP $\rightarrow$ immediate steroids.
+- **CVST:** Progressive headache, papilledema, focal deficit/seizure in pregnancy/postpartum or thrombophilia $\rightarrow$ MRV/CTV.
+
+#### Vertigo & Dizziness
+- **Posterior-Circulation Stroke (AVS):** Continuous acute vertigo + spontaneous/gaze-evoked nystagmus + severe gait ataxia + **any 1 HINTS `INFARCT` sign** (or new unilateral hearing loss = HINTS+) $\rightarrow$ acute stroke protocol + MRI-DWI/MRA.
+- **Vestibular Neuritis (AVS):** Continuous acute vertigo + **abnormal HIT** (corrective saccade) + **unidirectional horizontal** nystagmus + **no vertical skew** + normal focal CN/limb exam and ability to walk cautiously $\rightarrow$ short-course steroids + vestibular rehab.
+- **BPPV (Episodic Triggered):** Brief ($< 60\text{ s}$) positional spinning, asymptomatic at rest, positive **Dix–Hallpike** $\rightarrow$ Epley maneuver.
+- **Orthostatic / Cardiac Presyncope:** Lightheadedness on standing without spinning or nystagmus $\rightarrow$ orthostatic vitals, ECG, volume/hemoglobin check.
+
+#### Pupils, Diplopia & Red Eye
+- **Compressive CN III (Aneurysm / Herniation):** Ptosis + down-and-out eye + **dilated fixed pupil** $\rightarrow$ emergent CTA/MRA.
+- **Microvascular Diabetic CN III:** Ptosis + down-and-out eye + **normal reactive pupil** in older DM/HTN host $\rightarrow$ vascular risk control + close monitoring (image if partial or unimproved).
+- **Horner's Syndrome:** Mild ptosis + miosis (worse in dark) + anhidrosis; if acute + neck/head pain $\rightarrow$ CTA/MRA for carotid dissection.
+- **AACG:** Severe monocular pain + headache/vomiting + **mid-dilated fixed pupil** + steamy cornea + hard globe $\rightarrow$ emergent IOP lowering + ophthalmology.
+- **Orbital Cellulitis / Mucormycosis:** Proptosis + **painful restricted EOM** + lid edema ($\pm$ black nasal eschar in DKA) $\rightarrow$ emergent orbital CT/MRI + IV antimicrobials/antifungals.
+
+#### Face, Ear & Nose
+- **Central UMN CN VII (Stroke):** Contralateral lower face droop with **preserved forehead wrinkling** $\pm$ pronator drift/aphasia $\rightarrow$ acute stroke protocol.
+- **Idiopathic Bell's Palsy:** Acute ipsilateral upper + lower facial paralysis with normal otoscopy and intact hearing/other CNs $\rightarrow$ oral steroids $< 72\text{ h}$ + eye protection.
+- **Ramsay Hunt Syndrome:** Ipsilateral LMN CN VII palsy + severe otalgia + **conchal/EAC vesicles** $\rightarrow$ antiviral + steroids.
+- **NPC:** Adult unilateral OME (Weber to affected ear, Rinne negative) + epistaxis + CN VI palsy + firm neck node $\rightarrow$ nasopharyngoscopy + biopsy.
+- **Mucormycosis / Malignant OE:** Diabetic/DKA host with black nasal/palatal eschar + ophthalmoplegia, or EAC granulation + nocturnal otalgia $\rightarrow$ emergent ENT + systemic amphotericin B / antipseudomonals.
+
+#### Weakness & Coma
+- **Acute Stroke:** Sudden unilateral UMN weakness (pronator drift, hyperreflexia/Babinski later), aphasia/neglect, or crossed brainstem signs $\rightarrow$ emergent CT/CTA.
+- **Guillain–Barré Syndrome (GBS):** Subacute ascending symmetric flaccid weakness + **global areflexia** + minimal sensory loss $\rightarrow$ ICU FVC/NIF monitoring + IVIG/plasmapheresis.
+- **Myasthenic Crisis:** Fluctuating fatigable ptosis/diplopia/bulbar weakness + preserved DTRs + **single-breath count $< 20$** $\rightarrow$ ICU airway protection + IVIG/plasmapheresis.
+- **Delirium / Metabolic Coma:** Acute fluctuating inattention (CAM+), asterixis/myoclonus, preserved pupillary reflexes, no focal asymmetry $\rightarrow$ glucose, electrolytes, ABG, sepsis/toxin workup.
+:::
+
+### Algorithm 1: Acute Headache & Suspected CNS Infection Triage (`S-N-O-O-P-4`)
+
+```{mermaid}
+flowchart LR
+  A["Acute / Subacute Headache<br/>Screen S-N-O-O-P-4 Red Flags"] --> B{"Thunderclap Onset,<br/>Focal Deficit, AMS,<br/>or Papilledema?"}
+  B -- "Yes" --> C["Emergent Head CT<br/>SAH / Mass / Bleed;<br/>add MRV if CVST"]
+  B -- "No" --> D{"Fever, HIV/TB Risk,<br/>or Age > 50 yrs<br/>(Jaw Claudication)?"}
+  D -- "Fever / HIV" --> E["Empiric Antimicrobials<br/>CT if High Risk -> LP<br/>(OP, CrAg, GeneXpert)"]
+  D -- "Age > 50 GCA" --> F["Draw ESR/CRP & Start<br/>Immediate Steroids;<br/>Temporal Artery POCUS/Biopsy"]
+  D -- "None" --> G["Primary Headache Care<br/>Tension / Migraine;<br/>Return Precautions"]
+```
+
+### Algorithm 2: Acute Dizziness / Vertigo Triage (HINTS vs. Dix–Hallpike)
+
+```{mermaid}
+flowchart LR
+  A["Acute Dizziness / Vertigo<br/>Timing & Triggers First"] --> B{"Continuous Vertigo<br/>with Spontaneous Nystagmus<br/>(True AVS)?"}
+  B -- "Yes (AVS)" --> C["Perform Bedside HINTS+<br/>Head Impulse, Nystagmus,<br/>Skew, Hearing & Gait"]
+  C --> D{"Any 1 INFARCT Sign,<br/>New Hearing Loss,<br/>or Unable to Walk?"}
+  D -- "Yes" --> E["Posterior Stroke Track<br/>Stroke Team, CT/CTA,<br/>MRI-DWI & Admission"]
+  D -- "No (All Peripheral)" --> F["Vestibular Neuritis<br/>Short Steroids, Antiemetic,<br/>Close Neurology Follow-Up"]
+  B -- "No (Brief Triggered)" --> G["Perform Dix-Hallpike<br/>If Upbeat-Torsional -> BPPV<br/>Treat with Epley Maneuver"]
+```
+
+### Algorithm 3: Anisocoria, Diplopia & Acute Red Eye Triage
+
+```{mermaid}
+flowchart LR
+  A["Anisocoria, Diplopia,<br/>or Acute Red Eye"] --> B{"Acute Red Eye + Pain,<br/>Vision Loss, or<br/>Proptosis/Painful EOM?"}
+  B -- "Yes" --> C["Emergent Eye Triage<br/>Fixed Mid-Dilated = AACG<br/>Proptosis/EOM = Orbital Cellulitis"]
+  B -- "No" --> D{"Ptosis + Down & Out<br/>(CN III) or Miosis +<br/>Ptosis (Horner)?"}
+  D -- "CN III + Dilated Pupil" --> E["Emergent CTA / MRA<br/>Rule Out PCom Aneurysm<br/>or Uncal Herniation"]
+  D -- "Acute Painful Horner" --> F["Emergent CTA / MRA Neck<br/>Rule Out Carotid Dissection<br/>or Apical Lung Mass"]
+  D -- "Pupil-Sparing CN III" --> G["Check DM / HTN / GCA<br/>Monitor Closely; Image if<br/>Partial or Young Patient"]
+```
+
+### Algorithm 4: Facial Weakness & Ear/Nose/NPC/Mucormycosis Evaluation
+
+```{mermaid}
+flowchart LR
+  A["Facial Weakness or<br/>High-Risk ENT Sign"] --> B{"Forehead Spared<br/>(Central UMN CN VII)?"}
+  B -- "Yes" --> C["Acute Stroke Protocol<br/>Check Pronator Drift, NIHSS,<br/>Emergent Head CT / CTA"]
+  B -- "No (LMN CN VII / ENT)" --> D{"Check Ear Canal, TM,<br/>Nose, Palate &<br/>Host Risk (DM/NPC)"}
+  D -- "EAC Vesicles" --> E["Ramsay Hunt Syndrome<br/>Oral Antiviral + Steroids<br/>+ Corneal Protection"]
+  D -- "DKA + Black Eschar /<br/>DM + EAC Granulation" --> F["Mucormycosis / Malignant OE<br/>Emergent ENT, CT/MRI,<br/>Amphotericin B / Antipseudomonal"]
+  D -- "Adult Unilateral OME /<br/>CN VI / Level V Node" --> G["Suspect NPC<br/>Urgent Nasopharyngoscopy<br/>+ Biopsy & Skull-Base MRI"]
+```
+
+### Algorithm 5: Acute Focal vs. Ascending Weakness Triage
+
+```{mermaid}
+flowchart LR
+  A["Acute Limb or<br/>Bulbar Weakness"] --> B{"Unilateral / Crossed<br/>Deficit or Sudden Onset<br/>(Stroke Pattern)?"}
+  B -- "Yes" --> C["Acute Stroke Pathway<br/>Glucose, NIHSS, Head CT/CTA,<br/>Reperfusion Assessment"]
+  B -- "No" --> D{"Ascending Areflexia (GBS)<br/>or Fatigable Ptosis (MG)<br/>or Spinal Sensory Level?"}
+  D -- "GBS / MG Crisis" --> E["Check Single-Breath Count<br/>If < 20 or FVC < 20 mL/kg -> ICU<br/>Early Intubation, IVIG / PLEX"]
+  D -- "Sensory Level /<br/>Bladder Dysfunction" --> F["Acute Myelopathy / Cord<br/>Emergent Spine MRI +<br/>Neurosurgery / Steroids"]
+```
+
+### Algorithm 6: Acute Altered Mental Status / Coma Workup
+
+```{mermaid}
+flowchart LR
+  A["Acute AMS or Coma<br/>ABC, Glucose, O2, Naloxone,<br/>GCS / FOUR Score"] --> B{"Focal Deficit, Blown Pupil,<br/>Papilledema, or<br/>Cushing Triad?"}
+  B -- "Yes" --> C["Raised ICP / Herniation<br/>HOB 30 deg, Airway, Osmotherapy,<br/>Emergent Head CT & Neurosurgery"]
+  B -- "No" --> D{"Febrile, Meningismus,<br/>or Tropical / HIV Risk?"}
+  D -- "Yes" --> E["CNS Infection Workup<br/>Empiric Antimicrobials, Malaria<br/>Smear, CT -> LP & CSF Panel"]
+  D -- "No" --> F["Metabolic / Toxic / Seizure<br/>CAM, ABG, Electrolytes, LFT/NH3,<br/>Drug Screen & EEG if NCSE"]
+```
+
+---
+
+## 10. Clinical Cases & Self-Assessment
+
+### Case 1: Acute Continuous Vertigo With a Normal Head CT
+A 62-year-old Indonesian man with hypertension and diabetes presents to the ED 4 hours after sudden onset of continuous room-spinning vertigo, persistent vomiting, and inability to sit or stand unsupported. Non-contrast head CT is read as normal. On bedside examination, he is alert with mild dysarthria, spontaneous horizontal nystagmus that beats left on left gaze and right on right gaze, a **normal horizontal head impulse test** bilaterally (no catch-up saccade), and a small **vertical ocular refixation** on alternating cover testing.
+
+::: {.callout-tip collapse="true"}
+## Discussion & Bedside Localization (Case 1)
+- **Most likely diagnosis:** **Acute posterior-circulation (cerebellar/brainstem) ischemic stroke**.
+- **Bedside reasoning:** The patient meets criteria for continuous **Acute Vestibular Syndrome (AVS)**, making the HINTS exam valid. He demonstrates **all three** dangerous central `INFARCT` signs: **I**mpulse **N**ormal, **F**ast-phase **A**lternating (direction-changing nystagmus), and **R**efixation on **C**over **T**est (vertical skew deviation), plus severe truncal ataxia.
+- **Critical pitfall:** Non-contrast head CT has very poor sensitivity ($< 20\%$–$40\%$) for early posterior-fossa ischemia, and even early MRI-DWI ($< 24$–$48\text{ h}$) misses $12\%$–$20\%$ of small brainstem strokes [@kattah_2009].
+- **Management:** Do **not** diagnose "vestibular neuritis" or discharge the patient; activate acute stroke care, obtain CTA/MRI-DWI, assess thrombolysis/thrombectomy eligibility, and monitor closely for cerebellar edema/brainstem compression.
+:::
+
+### Case 2: Subacute Headache and Double Vision in an HIV-Positive Adult
+A 34-year-old man with recently diagnosed HIV (CD4 $42\text{ cells/}\mu\text{L}$, not yet on ART) presents to an Indonesian referral hospital with a 3-week history of progressive holocranial headache, low-grade fever, and new horizontal diplopia worse when looking to the right. On examination, temperature is $37.8^\circ\text{C}$, GCS is 14 (mildly drowsy), nuchal rigidity is subtle, Kernig's and Brudzinski's signs are negative, right lateral eye abduction is impaired (**right CN VI palsy**), and bilateral optic disc margins are blurred.
+
+::: {.callout-tip collapse="true"}
+## Discussion & Bedside Localization (Case 2)
+- **Top differential diagnoses:** **Cryptococcal meningitis** and **tuberculous meningitis (TBM)** (the two leading causes of subacute lymphocytic meningitis with raised ICP in Indonesian HIV patients; cerebral toxoplasmosis should also be excluded on CT).
+- **Bedside reasoning:** CN VI has a long intracranial course over the petrous ridge, making unilateral or bilateral abducens palsy a classic **false localizing sign of elevated ICP** (corroborated by papilledema). Negative Kernig's and Brudzinski's signs carry near-zero negative predictive value ($\text{LR}- \approx 0.9$–$1.0$) and are frequently absent in advanced HIV [@thomas_2002; @who_crypto_2022].
+- **Immediate workup:** Urgent contrast head CT (to exclude focal toxoplasmosis/hydrocephalus before LP), followed by **lumbar puncture with manometry opening pressure**, serum and **CSF cryptococcal antigen (CrAg)**, India ink/fungal culture, and **CSF GeneXpert MTB/RIF Ultra**. Treat elevated ICP with therapeutic CSF drainage alongside targeted antifungal or anti-TB + steroid therapy.
+:::
+
+### Case 3: Unilateral Facial Pain and Ophthalmoplegia in Diabetic Ketoacidosis
+A 55-year-old woman with poorly controlled type 2 diabetes is admitted for diabetic ketoacidosis (blood glucose $480\text{ mg/dL}$, pH $7.18$, positive serum ketones). On hospital day 2, she develops severe right-sided retro-orbital pain, progressive periorbital edema, mild proptosis, fixed downward/lateral ocular immobility (complete ophthalmoplegia), and numbness over the right cheek. Anterior rhinoscopy reveals a dry, **black necrotic eschar** adherent to the right middle turbinate and anterior septum.
+
+::: {.callout-tip collapse="true"}
+## Discussion & Bedside Localization (Case 3)
+- **Diagnosis:** **Rhino-orbital-cerebral mucormycosis** (life-threatening angioinvasive fungal infection).
+- **Bedside reasoning:** Ketoacidosis impairs neutrophil function and releases free iron, enabling *Mucorales* fungi to invade nasal mucosa, sinuses, orbit (proptosis, CN III/IV/VI ophthalmoplegia, V1/V2 hypesthesia), and cavernous sinus. The **black necrotic eschar** represents ischemic fungal thrombosis [@cornely_2019].
+- **Immediate action:** Do **not** wait for fungal culture. Initiate **immediate IV liposomal amphotericin B**, request emergent ENT surgical debridement and biopsy (KOH mount showing broad, non-septate, right-angle branching hyphae), obtain contrast CT/MRI of sinuses, orbits, and brain, and reverse DKA aggressively.
+:::
+
+### Case 4: Persistent Right Ear Fullness and Neck Mass in a 48-Year-Old Man
+A 48-year-old Indonesian man presents with a 3-month history of right ear fullness, intermittent blood-tinged morning nasal sputum, and new horizontal diplopia over the past 2 weeks. Otoscopy reveals a dull, retracted amber right tympanic membrane with a fluid level; the left TM is normal. With a 512 Hz tuning fork, **Weber lateralizes to the right** and **Rinne is negative ($\text{BC} > \text{AC}$) on the right** and positive on the left. Cranial nerve testing reveals impaired right eye abduction (CN VI palsy), and neck palpation detects a $2.5\text{ cm}$ firm, painless right Level V posterior triangle lymph node.
+
+::: {.callout-tip collapse="true"}
+## Discussion & Bedside Localization (Case 4)
+- **Most likely diagnosis:** **Nasopharyngeal carcinoma (NPC)** with Eustachian tube obstruction, skull-base/cavernous sinus invasion, and cervical nodal metastasis.
+- **Bedside reasoning:** Weber lateralizing to the right + right Rinne negative confirms **right conductive hearing loss** due to unilateral otitis media with effusion (OME) caused by a mass in the fossa of Rosenmüller blocking the Eustachian tube [@chen_2019]. Concurrent epistaxis, CN VI palsy, and a firm Level V cervical node constitute the classic Indonesian internal medicine/ENT triad for advanced NPC.
+- **Immediate action:** Urgent ENT referral for **flexible nasopharyngoscopy and nasopharyngeal biopsy**, accompanied by contrast MRI of the nasopharynx, skull base, and neck for staging.
+:::
+
+### Case 5: Sudden Severe Ptosis and a Dilated Fixed Pupil
+A 51-year-old woman presents with a sudden, severe right retro-orbital headache and drooping of her right upper eyelid. Examination reveals complete right ptosis; lifting the lid exposes the right eye resting **"down and out"** with severely impaired adduction, elevation, and depression. The right pupil measures $6\text{ mm}$ and is non-reactive to direct or consensual light, whereas the left pupil is $3\text{ mm}$ and briskly reactive.
+
+::: {.callout-tip collapse="true"}
+## Discussion & Bedside Localization (Case 5)
+- **Most likely diagnosis:** **Compressive right oculomotor nerve (CN III) palsy**, most emergently from an expanding **posterior communicating artery (PCom) aneurysm** (or impending uncal herniation if mentation deteriorates).
+- **Bedside reasoning:** Pupillomotor parasympathetic fibers travel superficially along the superomedial surface of CN III; external compression causes early mydriasis and loss of light reactivity, whereas diabetic microvascular ischemia affects the central nerve core and classically spares the pupil [@mcgee_2018; @blumenfeld_2022].
+- **Immediate action:** Treat as a neurovascular emergency — obtain **emergent non-contrast head CT and CTA (or MRA)** of the circle of Willis and contact neurosurgery/interventional neuroradiology immediately.
+:::
+
+### Case 6: New Temporal Headache, Jaw Pain, and Transient Visual Blurring
+A 68-year-old woman presents with 3 weeks of new right-sided temporal headache, fatigue, pain in her jaw muscles while chewing tough food, and two brief episodes of monocular right visual darkening yesterday. Her right superficial temporal artery is thickened, tender, and slightly beaded with diminished pulsation; visual acuity is 20/40 OD and 20/20 OS with a subtle right RAPD. Both pupils are equal and round with clear corneas and normal ocular tension.
+
+::: {.callout-tip collapse="true"}
+## Discussion & Bedside Localization (Case 6)
+- **Most likely diagnosis:** **Giant cell arteritis (GCA)** with impending anterior ischemic optic neuropathy (AION).
+- **Bedside reasoning:** Age $> 50$ years, **jaw claudication ($\text{LR}+ = 4.2$)**, **temporal artery beading/thickening ($\text{LR}+ = 4.3$–$4.7$)**, and monocular visual symptoms/RAPD dramatically raise post-test probability of GCA [@smetana_2002; @van_der_geest_2020]. Clear cornea, normal pupil reactivity, and normal globe tension differentiate this from acute angle-closure glaucoma (AACG).
+- **Immediate action:** Draw ESR and CRP immediately, then start **high-dose IV methylprednisolone** ($500$–$1000\text{ mg/day}$ for 3 days given visual symptoms) **immediately** — never delay steroids while awaiting temporal artery duplex POCUS ("halo sign") or temporal artery biopsy.
+:::
+
+### Case 7: Rapidly Ascending Weakness and Breathlessness After Diarrhea
+A 29-year-old man presents 10 days after an episode of watery diarrhea with 3 days of progressive tingling in his feet and worsening leg weakness. Today he cannot stand and notes mild difficulty swallowing. On examination, he is afebrile and alert, with mild bilateral facial weakness, symmetric limb strength MRC 2/5 in the legs and 3/5 in the arms, **absent deep tendon reflexes ($0/4$) globally**, flexor plantar responses, and no truncal sensory level. His respiratory rate is $24/\text{min}$, and his **single-breath count is 14**.
+
+::: {.callout-tip collapse="true"}
+## Discussion & Bedside Localization (Case 7)
+- **Most likely diagnosis:** **Guillain–Barré syndrome (GBS / acute inflammatory demyelinating polyradiculoneuropathy)** with impending neuromuscular respiratory failure.
+- **Bedside reasoning:** Post-infectious symmetric ascending flaccid weakness with **global areflexia** and bilateral facial diplegia localizes to peripheral nerve roots (LMN); absence of a sensory level argues against acute spinal cord compression, and absent DTRs plus non-fluctuating ascending course distinguish GBS from myasthenia gravis (where DTRs are preserved and ptosis responds to the ice-pack test) [@leonhard_2019; @gilhus_2016].
+- **Immediate action:** A **single-breath count $< 20$** signals severe diaphragmatic weakness. Admit immediately to the **ICU**, monitor serial bedside **FVC and NIF** (intubate electively if $\text{FVC} < 20\text{ mL/kg}$ or $\text{NIF}$ worse than $-30\text{ cm H}_2\text{O}$), monitor for autonomic arrhythmias, and initiate **IVIG or plasmapheresis** promptly (confirming albuminocytologic dissociation on LP when safe).
+:::
+
+### 10-Domain Head, ENT & Neurological Physical Examination OSCE Checklist
+
+| # | OSCE Domain | Mandatory Bedside Actions & Verbalization | Critical Pass / Safety Criterion |
+| :---: | :--- | :--- | :--- |
+| 1 | **Preparation & Safety** | Hand hygiene, patient ID, consent, confirm glasses/hearing aids worn, assemble penlight, otoscope, 512/128 Hz forks, reflex hammer | Verify airway/vitals and cervical spine clearance before any passive neck maneuver |
+| 2 | **Mentation, Consciousness & Speech** | Score GCS ($3$–$15$) or FOUR Score ($0$–$16$ in intubated/ICU patients), apply CAM delirium algorithm, screen speech fluency, comprehension, repetition, and naming | Differentiates acute delirium (inattention + fluctuating course) and aphasia from dysarthria or dementia |
+| 3 | **Head, Face & Temporal Arteries** | Inspect facial symmetry and systemic phenotypes, part hair to inspect scalp/shunt scars, palpate bilateral superficial temporal arteries (age $> 50$ yrs) and frontal/maxillary sinuses | Never misses a thickened, beaded, tender, or pulseless temporal artery in an older adult with new headache (GCA) |
+| 4 | **Eyes, Pupils & Visual Fields** | Measure monocular visual acuity (corrected/pinhole), 4-quadrant confrontation fields, red eye triage, dim vs. bright pupil sizes, direct/consensual + swinging flashlight (RAPD), H-pattern EOM, red reflex/optic disc screen | Immediately recognizes blown fixed CN III pupil (aneurysm/herniation), RAPD, or mid-dilated fixed pupil + hazy cornea (AACG) |
+| 5 | **Ear, Otoscopy & Hearing** | Inspect auricle/mastoid, pull adult pinna upward and backward while bracing hand against cheek, identify TM landmarks (malleus, umbo, cone of light), perform whispered voice test, use 512 Hz Weber/Rinne for unilateral loss | Identifies conchal/EAC vesicles (Ramsay Hunt), EAC floor granulation (malignant OE), or adult unilateral OME (NPC) |
+| 6 | **Nose, Sinuses & Cranial Nerves I–XII** | Perform bright anterior rhinoscopy (septum, turbinates, bleeding, black eschar), sweep CN I–XII systematically including upper + lower face (CN VII), palate elevation (CN IX/X), SCM/trapezius (CN XI), and tongue bulk/protrusion (CN XII) | Separates forehead-sparing central UMN vs. total hemifacial LMN CN VII palsy; inspects septum/palate for black eschar in DKA |
+| 7 | **Targeted Vestibular Exam (HINTS / Dix–Hallpike)** | Restrict HINTS (Head Impulse, Nystagmus, Test of Skew) strictly to continuous AVS with spontaneous nystagmus; reserve Dix–Hallpike for brief triggered positional vertigo | Correctly flags any single `INFARCT` finding, new unilateral hearing loss, or severe truncal ataxia as posterior-circulation stroke |
+| 8 | **Motor, Tone, Reflexes & Sensory** | Assess pronator drift ($10\text{ s}$, eyes closed), muscle tone, proximal/distal MRC ($0$–$5$) power, finger-tapping speed, DTRs ($0$–$4+$), Babinski/Hoffmann/clonus, pinprick, and 128 Hz vibration/proprioception | Distinguishes UMN vs. LMN vs. NMJ localization; checks single-breath count ($< 20$) and 2-min ice-pack test when GBS/MG is suspected |
+| 9 | **Cerebellum, Gait & Meningeal Signs** | Test finger-to-nose, rapid alternating movements, heel-to-shin, Romberg test, casual and tandem gait, plus passive neck flexion (after C-spine clearance) | Recognizes that absent Kernig's, Brudzinski's, or nuchal rigidity never excludes bacterial, tuberculous, or cryptococcal meningitis |
+| 10 | **Devices, Synthesis & Escalation** | Inspect VP shunt track, EVD tragus zeroing, nasal packing complications, or ICU contact lenses; synthesize anatomical localization, `S-N-O-O-P-4` red flags, and immediate CT/CTA/LP/ENT plan | Never forcefully pumps a VP shunt reservoir; escalates acute stroke, herniation, GCA, mucormycosis, or neuromuscular respiratory crisis immediately |
+
+: Ten-Domain OSCE Assessment Checklist for the Internal Medicine Head, ENT, and Neurological Physical Examination. {#tbl-osce-head-ent-neuro .striped .hover tbl-colwidths="[5,20,40,35]"}
+
