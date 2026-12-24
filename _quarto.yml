@@ -15,7 +15,7 @@ book:
   chapters:
     - index.qmd
     - intro.qmd
-    - part: Physical_examination.qmd
+    - part: Physical_examination
       chapters:
         - head_ENT_neurology_exam.qmd
         - mouth_exam.qmd
@@ -30,13 +30,16 @@ book:
         - back_exam.qmd
         - skin_exam.qmd
         - movement_exam.qmd
-    - part: supporting_exam.qmd
+    - part: supporting_exam
       chapters:
         - brain_imaging.qmd
         - fundoscopy.qmd
         - neck_USG.qmd
         - thoracic_imaging.qmd
         - thoracic_usg.qmd
+        - bronchoscopy.qmd
+        - thoracoscopy.qmd
+        - respirometry.qmd
         - electrocardiography.qmd
         - echocardiography.qmd
         - coronary_angiography.qmd
@@ -56,7 +59,7 @@ book:
         - BMD_exam.qmd
         - BIA_exam.qmd
         - handgrip_exam.qmd
-    - part: internal_medicine.qmd
+    - part: internal_medicine
       chapters: 
         - critical_care.qmd
         - hematology_oncology.qmd
@@ -70,7 +73,7 @@ book:
         - endocrine_metabolism.qmd
         - psychosomatic.qmd
         - geriatry.qmd
-    - part: others.qmd
+    - part: others
       chapters:
         - clinical_nutrition.qmd
         - surgery.qmd
@@ -91,15 +94,15 @@ book:
         - disaster.qmd
     - pharmacology.qmd
     - medical_procedure.qmd
-    - part: bioinformatics.qmd
+    - part: bioinformatics
       chapters: 
         - genomic_medicine.qmd
         - linux_programming.qmd
-    - part: statistics.qmd
+    - part: statistics
       chapters: 
         - basic_r.qmd
         - tidyverse_ggplot.qmd
-    - part: mkdu.qmd
+    - part: mkdu
       chapters: 
         - biomol.qmd
         - metpen.qmd
@@ -151,5 +154,5 @@ format:
     number-sections: true
     colorlinks: true
 
-editor: visual
+editor: source
 

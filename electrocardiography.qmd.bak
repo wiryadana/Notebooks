@@ -1,0 +1,902 @@
+# Electrocardiography {#sec-electrocardiography}
+
+::: {.callout-note title="Four Bedside Questions Before Every 12-Lead ECG"}
+1. **Is this a time-critical emergency?** Screen immediately for acute coronary occlusion (STEMI or OMI equivalents), unstable bradyarrhythmia/high-grade AV block, malignant tachyarrhythmia (VT, pre-excited AF, Torsades de Pointes), or lethal hyperkalemia before reading fine details.
+2. **Is the acquisition technically valid?** Verify calibration (`25 mm/s`, `10 mm/mV`), diagnostic bandpass filtering (`0.05--150 Hz` rather than monitor mode `0.5--40 Hz`), limb/precordial lead placement, and absence of lead reversal or tremor artifact.
+3. **What is the clinical pretest probability and baseline?** Interpret every waveform alongside chest pain phenotype, hemodynamics, electrolytes, medications, tropical/systemic comorbidities, and **prior ECGs** (old vs. new changes).
+4. **Do we need additional leads or serial tracings?** Add right-sided leads ($V_{3R}$--$V_{4R}$) for inferior MI, posterior leads ($V_7$--$V_9$) for anterior ST depression, Lewis lead for hidden P/flutter waves, high precordial leads for suspected Brugada, and repeat ECGs every 15--30 minutes if ischemic symptoms persist.
+:::
+
+The 12-lead surface electrocardiogram (ECG) is the fastest, lowest-cost, and highest-yield first-line cardiovascular diagnostic tool in internal medicine, emergency care, and cardiology. It provides an immediate bedside snapshot of myocardial depolarization, repolarization, conduction integrity, chamber remodeling, and systemic metabolic or toxicologic stress [@kligfield_2007; @goldberger_2018]. However, a single normal ECG never excludes acute coronary syndrome (ACS), pulmonary embolism (PE), or severe hyperkalemia; diagnostic accuracy depends on serial acquisition, probabilistic reasoning, and targeted integration with echocardiography (`echocardiography.qmd`), thoracic and cardiac imaging (`thoracic_imaging.qmd`), coronary angiography (`coronary_angiography.qmd`), and definitive cardiovascular management (`cardiology.qmd`).
+
+---
+
+## 1. Electrocardiography Foundations, Machine Operation, and Lead Acquisition {#sec-ecg-foundations}
+
+### Electrophysiologic Basis and Waveform Correlation
+
+Each surface lead records the instantaneous electrical potential difference projected onto a specific spatial vector axis. Depolarization moving **toward** the positive pole generates an upward (positive) deflection; depolarization moving **away** produces a downward (negative) deflection; perpendicular propagation yields an isoelectric or biphasic complex [@kligfield_2007; @surawicz_2008].
+
+| ECG Component | Electrophysiologic Event | Action Potential Correlate | Normal Morphology & Clinical Note |
+| :--- | :--- | :--- | :--- |
+| **P wave** | Right-to-left atrial depolarization | Atrial phase 0 | Upright in I, II, aVF; inverted in aVR; biphasic in $V_1$. |
+| **PR segment / interval** | AV nodal & His--Purkinje conduction delay | AV nodal slow conduction | Isoelectric baseline reference for ST measurement; depressed in pericarditis. |
+| **QRS complex** | Septal (left-to-right), then simultaneous LV/RV depolarization | Ventricular phase 0 | Narrow ($<$ 120 ms) if His--Purkinje intact; amplitude reflects mass and conductivity. |
+| **J point & ST segment** | End of depolarization; early ventricular plateau | Ventricular phase 2 | Isoelectric relative to PR/TP segment; ischemic injury currents shift ST voltage. |
+| **T wave** | Ventricular repolarization (epicardium to endocardium) | Ventricular phase 3 | Asymmetric (gradual upslope, steeper downslope); concordant with QRS axis. |
+| **U wave** | Late repolarization (Purkinje fibers / M-cells) | Late phase 3 / afterdepolarization | Small, same polarity as T ($V_2$--$V_3$); prominent in hypokalemia and bradycardia. |
+
+: Correlation between surface ECG waveforms, cardiac electrophysiology, and ventricular action potential phases. {#tbl-ecg-waveforms .striped .hover tbl-colwidths="[16,28,22,34]"}
+
+![Standard sinus rhythm P-QRS-T-U waveform nomenclature, segments, and intervals. Source: Anthony Atkielski via Wikimedia Commons (CC BY-SA 3.0).](images/ecg/sinus_rhythm_labels.png){#fig-sinus-waveforms width="80%"}
+
+### Practical ECG Machine Operation for Clinicians and Residents
+
+Technicians or nurses frequently acquire ward ECGs, but the ordering clinician is responsible for verifying machine settings before acting on ST-segment or voltage abnormalities [@kligfield_2007; @wagner_2021].
+
+| Parameter | Standard Setting | Alternative Setting & Clinical Indication | Critical Pitfall if Overlooked |
+| :--- | :--- | :--- | :--- |
+| **Paper Speed** | **25 mm/s** (1 mm = 40 ms; 5 mm = 200 ms) | **50 mm/s** (1 mm = 20 ms): unmask hidden P/flutter waves in rapid tachycardia; clarify subtle delta waves or QTc. **12.5 mm/s**: prolonged rhythm review. | Reading 50 mm/s as standard falsely diagnoses bradycardia, wide QRS, and prolonged QT; reading 12.5 mm/s falsely diagnoses tachycardia. |
+| **Voltage Gain (Calibration)** | **10 mm/mV** (calibration pulse: 10 mm tall $\times$ 5 mm wide) | **5 mm/mV** (half-standard): extreme LVH/HCM with overlapping complexes. **20 mm/mV** (double-standard): low-voltage tracing or subtle P-wave search. | Half-standard mimics low QRS voltage (pericardial effusion); double-standard falsely triggers LVH or STEMI voltage criteria. |
+| **Bandpass Filter** | **Diagnostic mode: 0.05--150 Hz**^a^ | **Monitor mode: 0.5--40 Hz**: used on telemetry/defibrillators to suppress respiratory drift and muscle noise. | Monitor-mode high-pass filtering ($\ge$ 0.5 Hz) distorts the J point and causes **artifactual ST elevation or depression**; low-pass $<$ 40 Hz blunts R waves and hides pacemaker spikes. |
+| **AC Notch Filter** | **50 Hz** (Indonesia/Europe) or **60 Hz** (North America) | Narrow-band elimination of alternating-current powerline interference. | Mismatched notch frequency leaves a thick, fuzzy baseline; switch device to battery power and unplug nearby infusion pumps/fans. |
+
+: Essential ECG machine settings, clinical adjustments, and interpretation pitfalls. {#tbl-ecg-machine .striped .hover tbl-colwidths="[18,22,30,30]"}
+
+^a^ Per AHA/ACCF/HRS standards, modern zero-phase (linear-phase) digital filters may use a high-pass cutoff up to 0.67 Hz without ST distortion; pediatric ECGs require a low-pass cutoff $\ge$ 250 Hz [@kligfield_2007].
+
+::: {.callout-warning title="Never Diagnose STEMI from Telemetry Monitor Mode Alone"}
+Bedside cardiac monitors and defibrillator strips typically default to **monitor-mode filtering (0.5--40 Hz)**. This filter introduces phase distortion across the J point and can manufacture 1--3 mm of spurious ST elevation or depression. Always confirm acute ischemic shifts on a diagnostic-mode 12-lead ECG (`0.05--150 Hz`) printed on the header [@kligfield_2007; @surawicz_2008].
+:::
+
+### Standard 12-Lead Placement and Specialized Supplementary Leads
+
+Standard 12-lead acquisition uses **10 electrodes** (4 limb: RA, LA, LL, and RL ground; 6 precordial: $V_1$--$V_6$) to derive 3 bipolar limb leads (I, II, III), 3 augmented limb leads (aVR, aVL, aVF), and 6 precordial leads [@kligfield_2007]. Limb electrodes should be placed on the distal limbs (wrists/ankles) with the patient supine; torso placement (Mason--Likar modification) alters frontal axis and can mask inferior Q waves or create pseudo-inferior Q waves.
+
+- **$V_1$:** 4th intercostal space (ICS), right sternal border.
+- **$V_2$:** 4th ICS, left sternal border.
+- **$V_3$:** Midway between $V_2$ and $V_4$.
+- **$V_4$:** 5th ICS, left midclavicular line.
+- **$V_5$:** Horizontal plane of $V_4$ at the left anterior axillary line.
+- **$V_6$:** Horizontal plane of $V_4$ at the left midaxillary line.
+
+::: {layout-ncol=2}
+![Hexaxial frontal limb lead reference system (I, II, III, aVR, aVL, aVF). Source: Npatchett via Wikimedia Commons (CC BY-SA 4.0).](images/ecg/limb_leads_hexaxial.png){#fig-limb-leads}
+
+![Standard horizontal precordial lead placement ($V_1$--$V_6$). Source: Npatchett via Wikimedia Commons (CC BY-SA 4.0).](images/ecg/precordial_leads.png){#fig-precordial-leads}
+:::
+
+| Supplementary Lead Set | Electrode Placement | Primary Clinical Indication | Positive Diagnostic Threshold |
+| :--- | :--- | :--- | :--- |
+| **Right-Sided Leads ($V_{3R}$--$V_{4R}$)** | Mirror of $V_3$--$V_4$ on right hemithorax ($V_{4R}$: 5th ICS right midclavicular line). | Every **inferior STEMI/OMI** to detect right ventricular MI (RVMI; preload-dependent, avoid nitrates). | STE $\ge$ 0.5 mm (0.05 mV) in $V_{4R}$ (transient; often resolves within 10 hours). |
+| **Posterior Leads ($V_7$--$V_9$)** | Horizontal plane of $V_4$--$V_6$: $V_7$ posterior axillary line, $V_8$ midscapular line, $V_9$ left paraspinal border. | Anterior ST depression ($V_1$--$V_3$) or suspected **isolated posterior (LCx/RCA) OMI**. | STE $\ge$ 0.5 mm (0.05 mV) in $\ge$ 2 contiguous leads ($\ge$ 1.0 mm in men $<$ 40 yr) [@thygesen_2018]. |
+| **Lewis Lead (S5-Lead)** | RA on manubrium, LA on 5th ICS right sternal border, LL on right lower costal margin; read **Lead I**. | Magnify atrial activity to distinguish **VT vs. SVT** (AV dissociation) or unmask flutter waves in narrow/wide tachycardia. | Clear discrete P waves or sawtooth F waves in Lead I at 20 mm/mV gain. |
+| **High Precordial Leads** | Move $V_1$--$V_2$ upward to **2nd and 3rd ICS** (right/left parasternal borders). | Suspected **Brugada syndrome** (unexplained syncope, nocturnal agonal breathing, febrile Brugada unmasking). | Spontaneous **Type 1 coved STE $\ge$ 2 mm** with negative T wave in $\ge$ 1 right precordial lead [@zeppenfeld_2022]. |
+
+: High-yield supplementary ECG lead configurations for acute care and ward practice. {#tbl-extra-leads .striped .hover tbl-colwidths="[20,30,26,24]"}
+
+### Detecting Lead Reversal and Technical Artifacts
+
+Misplaced electrodes and physiologic/environmental noise account for a substantial proportion of misdiagnosed ischemia and arrhythmias [@harrigan_2012; @goldberger_2018].
+
+| Error / Artifact | Electrocardiographic Signature | Key Mimic to Differentiate | Immediate Bedside Action |
+| :--- | :--- | :--- | :--- |
+| **LA--RA Reversal** (most common) | Inverted P, QRS, and T in **Lead I**; upright P/QRS in **aVR**; II and III swapped; **normal precordial R-wave progression ($V_1$--$V_6$)**. | **Dextrocardia** (which shows *reverse* precordial R-wave progression: tall R in $V_1$ decreasing toward $V_6$). | Check arm clips, repeat ECG; never treat as lateral ischemia or RAD. |
+| **RA--LL Reversal** | Inverted P, QRS, and T in **I, II, III, and aVF**; upright complexes in aVR. | Inferior MI with extreme axis deviation. | Re-verify right wrist and left ankle electrodes. |
+| **LA--LL Reversal** | Subtle: Lead III inverted, I and II swapped, aVL and aVF swapped; P wave in Lead I taller than Lead II. | Normal variant or subtle inferior changes (often missed unless prior ECG compared). | Compare P-wave amplitude (normally $P_{II} > P_I$) and prior tracings. |
+| **RL (Ground) Involved** (e.g., RA--RL or LA--RL) | **Flatline (near-zero voltage)** in Lead II (RA--RL) or Lead III (LA--RL); Einthoven's law breaks down. | Lead disconnection or extreme low voltage. | Inspect leg electrodes immediately; swapping both legs (LL--RL) produces no visible change. |
+| **Precordial Lead Swap** | Abrupt reversal of R-wave amplitude progression (e.g., R in $V_2 > V_3 < V_4$) or discordant T-wave flip in one lead. | Anterior MI, septal scar, or Wellens syndrome. | Re-check $V_1$--$V_6$ anatomical landmarks; watch for high placement of $V_1$--$V_2$ (produces negative P in $V_1$--$V_2$ and $rSr'$). |
+| **Parkinson / Shivering Tremor** | Regular 4--6 Hz baseline oscillations in limb leads mimicking **atrial flutter** or **polymorphic VT**; native QRS marches cleanly through the artifact! | Atrial flutter, coarse AF, or ventricular tachycardia. | Examine the **spared lead** (often precordial or opposite limb), check pulse, place limb leads more proximally on torso, warm the patient. |
+| **50/60 Hz AC Interference** | Uniform, dense, fuzzy baseline thickening at exact mains frequency. | Fine atrial fibrillation. | Switch ECG machine to battery, align lead cables parallel to body, unplug bed/infusion pump/fan, check skin-electrode contact. |
+| **Baseline Wander** | Slow sinusoidal undulating baseline ($<$ 0.5 Hz) from respiration, diaphoresis, or loose adhesive. | Artifactual ST elevation/depression. | Prep skin with alcohol/gauze, dry diaphoretic chest, replace dried electrodes, ask patient to breathe gently. |
+
+: Practical recognition and troubleshooting of ECG lead reversals and artifacts. {#tbl-lead-errors .striped .hover tbl-colwidths="[20,32,24,24]"}
+
+---
+
+## 2. Systematic 12-Lead Interpretation Protocol, Reporting Templates, and Video Guides {#sec-ecg-systematic}
+
+### Systematic Reading Workflow
+
+A disciplined, repeatable sequence prevents **premature closure** (stopping after finding the first obvious abnormality, such as sinus tachycardia, and missing a subtle posterior OMI or prolonged QTc) [@goldberger_2018; @wagner_2021].
+
+```{mermaid}
+%%| label: fig-systematic-ecg
+%%| fig-cap: "Three-stage systematic 12-lead ECG interpretation workflow."
+flowchart LR
+  S1["1. Quality & Global<br/>Calibration 25mm/s, 10mm/mV<br/>Filter 0.05-150 Hz<br/>Lead reversal check"]
+  S2["2. Rate, Rhythm & Axis<br/>Atrial vs. Ventricular rate<br/>Regularity & P-QRS link<br/>Frontal QRS axis"]
+  S3["3. Intervals & Chambers<br/>PR, QRS, QTc<br/>P-wave (LAE/RAE)<br/>QRS voltage (LVH/RVH)"]
+  S4["4. Depolarization<br/>Q waves & R progression<br/>BBB / Fascicular block<br/>Delta / Epsilon / J waves"]
+  S5["5. Repolarization<br/>ST elevation/depression<br/>T-wave morphology<br/>U waves & Reciprocal leads"]
+  S6["6. Clinical Integration<br/>Compare prior ECG<br/>Correlate symptoms & labs<br/>Serial ECG in 15-30 min"]
+
+  S1 --> S2 --> S3
+  S3 --> S4 --> S5 --> S6
+```
+
+### Step-by-Step Bedside Reading Checklist
+
+1. **Calibration & Technical Quality:** Confirm patient identity, timestamp, `25 mm/s`, `10 mm/mV`, diagnostic filter (`0.05--150 Hz`), positive P/QRS in Lead I and negative in aVR.
+2. **Rate (Atrial and Ventricular):**
+   - *Regular rhythm:* $\text{HR} = 300 / (\text{number of large boxes between R waves})$ or $1500 / (\text{number of small boxes})$.
+   - *Irregular rhythm:* Count QRS complexes across the standard 10-second rhythm strip (50 large boxes) and multiply by 6.
+3. **Rhythm & AV Relationship:** Assess regularity, discrete P waves (upright in I, II, aVF; inverted in aVR for sinus origin), 1:1 P-to-QRS coupling, and AV dissociation.
+4. **Frontal Plane Axis:** Quadrant screen using **Lead I and aVF** (confirm LAD vs. normal with **Lead II**: if I is positive and aVF is negative, check Lead II --- positive II = physiologic leftward axis $0^\circ$ to $-30^\circ$; negative II = true LAD beyond $-30^\circ$).
+5. **Intervals (PR, QRS, QTc):** Measure manually in the lead with the longest clear interval (typically Lead II or $V_5$ for QT, using the **tangent method** to exclude discrete U waves) [@rautaharju_2009].
+6. **P-Wave & Chamber Voltage:** Screen for LAE (*P mitrale*), RAE (*P pulmonale*), LVH, RVH, and low QRS voltage (limb leads all $<$ 5 mm or precordial leads all $<$ 10 mm).
+7. **QRS Morphology & Precordial Transition:** Identify pathologic Q waves ($\ge$ 40 ms wide or $\ge$ 25% of subsequent R wave in $\ge$ 2 contiguous leads), normal R-wave transition ($R \ge S$ at $V_3$--$V_4$), bundle branch blocks, or pre-excitation.
+8. **ST-Segment, T-Wave, and U-Wave Analysis:** Measure ST deviation at the **J point** relative to the PR/TP baseline; systematically look for **reciprocal changes** (e.g., aVL depression in inferior OMI).
+9. **Clinical Correlation & Comparison with Prior ECGs:** Always conclude with an integrated clinical impression and explicit comparison to the most recent prior tracing [@goldberger_2018].
+
+![Normal adult 12-lead ECG demonstrating sinus rhythm, normal frontal axis, normal intervals, progressive precordial R-wave transition ($V_1$--$V_6$), and isoelectric ST segments. Source: MoodyGroove via Wikimedia Commons (CC BY-SA 3.0).](images/ecg/normal_12lead_ecg.jpg){#fig-normal-12lead width="95%"}
+
+### Normal Adult Reference Ranges and QTc Correction Rules
+
+| Parameter | Normal Adult Range | Abnormality Thresholds | Clinical Measurement & Correction Pearls |
+| :--- | :--- | :--- | :--- |
+| **Heart Rate** | 60--100 bpm | Bradycardia $<$ 60 bpm; Tachycardia $>$ 100 bpm | Resting HR 45--59 bpm can be physiologic in well-conditioned athletes or during sleep. |
+| **P Wave** | Duration $<$ 120 ms; Amp $\le$ 2.5 mm (II) | LAE: $\ge$ 120 ms or PTFV1 $\ge$ 0.04 mm$\cdot$s; RAE: $\ge$ 2.5 mm (II) | Inverted P in I + upright in aVR = LA--RA reversal, dextrocardia, or ectopic left atrial rhythm. |
+| **PR Interval** | 120--200 ms | Short $<$ 120 ms (WPW, LGL, junctional); Prolonged $>$ 200 ms (1st-degree AVB) | Measure from onset of P wave to onset of QRS complex; should be constant in normal sinus rhythm. |
+| **QRS Duration** | 80--110 ms ($<$ 120 ms) | Incomplete BBB: 110--119 ms; Complete BBB / WCT: $\ge$ 120 ms | Prolonged QRS widens QT mechanically; apply Bogossian correction before diagnosing true LQTS. |
+| **Frontal QRS Axis** | $-30^\circ$ to $+90^\circ$ | LAD: $-30^\circ$ to $-90^\circ$; RAD: $+90^\circ$ to $+180^\circ$; Extreme: $-90^\circ$ to $\pm 180^\circ$ | Extreme ("Northwest") axis strongly favors VT in wide-complex tachycardia or severe RVH/lead swap. |
+| **QTc Interval** | Men $<$ 450 ms; Women $<$ 460 ms | Borderline: 450--470 ms; High TdP risk: **$\ge$ 500 ms** (or $\Delta\text{QTc} \ge$ 60 ms); Short: $\le$ 340 ms | **Bazett** ($\text{QT}/\sqrt{\text{RR}}$) overestimates at HR $>$ 100 and underestimates at HR $<$ 60. Prefer **Fridericia** ($\text{QT}/\text{RR}^{1/3}$) or **Hodges** ($\text{QT} + 1.75[\text{HR}-60]$) at extreme rates [@rautaharju_2009]. |
+| **QTc in Wide QRS / LBBB** | Use modified QT ($QT_m$) | **Bogossian formula:** $QT_m = QT - 0.485 \times QRS$ (bedside: $QT - 0.5 \times QRS$) | Apply Fridericia/Bazett to $QT_m$ (or use **JTc** = $\text{QTc} - \text{QRS}$, normal $<$ 360 ms) to avoid false-positive LQTS in LBBB or RV pacing [@bogossian_2014]. |
+
+: Adult normal ECG intervals, frontal axis boundaries, and QTc correction rules. {#tbl-normal-values .striped .hover tbl-colwidths="[18,20,28,34]"}
+
+### Standardized Clinical Reporting Templates and Video Guides
+
+::: {.panel-tabset}
+
+#### Normal 12-Lead ECG
+```text
+CALIBRATION: 25 mm/s, 10 mm/mV, diagnostic filter (0.05-150 Hz); adequate quality.
+RATE & RHYTHM: Normal sinus rhythm at 72 bpm (1:1 AV conduction).
+AXIS: Normal frontal QRS axis (+45 deg).
+INTERVALS: PR 160 ms, QRS 88 ms, QT/QTc (Fridericia) 390/415 ms.
+WAVEFORMS: Normal P waves; normal QRS voltages and precordial R-wave progression (transition at V3-V4); no pathologic Q waves; isoelectric ST segments; upright T waves in I, II, aVF, V2-V6; no prominent U waves.
+COMPARISON: No prior ECG available.
+IMPRESSION: Normal 12-lead electrocardiogram.
+```
+
+#### Acute STEMI / OMI Report
+```text
+CALIBRATION: 25 mm/s, 10 mm/mV, diagnostic filter; sinus tachycardia.
+RATE & RHYTHM: Sinus tachycardia at 106 bpm, regular.
+AXIS: Left axis deviation (-45 deg; meets LAFB criteria).
+INTERVALS: PR 168 ms, QRS 104 ms, QTc (Fridericia) 442 ms.
+WAVEFORMS: Convex ST-segment elevation 3-4 mm in V1-V4, I, and aVL with hyperacute T waves and reciprocal ST depression 2 mm in II, III, and aVF. No prior Q waves.
+COMPARISON: New acute changes compared to baseline ECG dated [DD/MM/YYYY].
+IMPRESSION: Acute anterolateral ST-elevation myocardial infarction (proximal LAD occlusion MI pattern). Emergent reperfusion pathway activated; correlate clinically and refer to cardiology/cath lab.
+```
+
+#### Atrial Fibrillation with RVR
+```text
+CALIBRATION: 25 mm/s, 10 mm/mV, diagnostic filter.
+RATE & RHYTHM: Irregularly irregular narrow-complex tachycardia at ~136 bpm; absent discrete P waves with coarse fibrillatory (f) waves best seen in V1.
+AXIS: Right axis deviation (+105 deg).
+INTERVALS: PR N/A, QRS 92 ms, QTc (Fridericia, avg RR) 430 ms.
+WAVEFORMS: Prominent R wave in V1 (8 mm) with right precordial T-wave inversions (V1-V3) suggesting RV hypertrophy/pressure overload; mild nonspecific downsloping ST depression in V5-V6 (rate-related vs. digoxin effect).
+COMPARISON: New atrial fibrillation compared to prior sinus ECG with P mitrale [DD/MM/YYYY].
+IMPRESSION: Atrial fibrillation with rapid ventricular response (RVR) and RVH features (clinically correlates with rheumatic mitral stenosis). Assess hemodynamic stability, anticoagulation eligibility, and rate/rhythm strategy.
+```
+
+#### Pacemaker ECG Report
+```text
+CALIBRATION: 25 mm/s, 10 mm/mV, diagnostic filter.
+RATE & RHYTHM: Atrial-sensed, ventricular-paced (AS-VP) rhythm at 70 bpm (consistent with DDD pacing mode).
+AXIS: Left axis deviation (-50 deg; typical for RV apical pacing).
+INTERVALS: Paced AV delay 180 ms, paced QRS 164 ms, modified QTc (Bogossian) 438 ms.
+WAVEFORMS: Native sinus P waves followed by bipolar ventricular pacing spikes with 100% ventricular capture; LBBB-like paced QRS morphology (deep S in V1, broad R in I/aVL) with appropriate discordant ST-T segments; Smith-Modified Sgarbossa criteria negative.
+COMPARISON: Unchanged from post-implant ECG dated [DD/MM/YYYY].
+IMPRESSION: Appropriately sensing and capturing dual-chamber pacemaker (AS-VP); no acute ischemic discordance or device malfunction identified.
+```
+
+#### Video Demonstrations
+**1. Systematic Approach to 12-Lead ECG Interpretation (Strong Medicine)**
+
+{{< video https://www.youtube.com/watch?v=ENyBhCJ2llY title="Intro to EKG Interpretation - A Systematic Approach (Strong Medicine)" >}}
+
+*Key Teaching Points:*
+- Reinforces checking technical standardization first and separating rhythm diagnosis from morphologic/ischemic analysis.
+- Demonstrates rapid estimation of frontal axis and systematic sweeping across contiguous anatomical territories.
+
+**2. Bedside OSCE Guide: Reading a 12-Lead ECG (Geeky Medics)**
+
+{{< video https://www.youtube.com/watch?v=4mYB_ooOgMY title="How to Read an ECG - OSCE Guide (Geeky Medics)" >}}
+
+*Key Teaching Points:*
+- Clear visual walkthrough of rate calculation (regular vs. irregular rhythms), axis quadrants, PR/QRS/QT measurement, and concise ward presentation.
+
+**3. Clinical Medicine ECG Interpretation & STEMI Localization (Ninja Nerd)**
+
+{{< video https://www.youtube.com/watch?v=lSxD3Vxd2jA title="ECG Interpretation - Clinical Medicine (Ninja Nerd)" >}}
+
+*Key Teaching Points:*
+- Integrates electrophysiologic vectors with bedside arrhythmia triage (narrow vs. wide) and anatomical localization of myocardial infarction.
+
+**4. Acute Care Dilemma: Differentiating BER, STEMI, and Pericarditis (Dr. Amal Mattu / Hippo EM)**
+
+{{< video https://www.youtube.com/watch?v=wu6IGHVDVYQ title="ECG Dilemma: BER, STEMI, or Pericarditis? (Amal Mattu)" >}}
+
+*Key Teaching Points:*
+- Highlights the practical bedside role of reciprocal ST depression, serial ECG evolution, and the $V_6$ ST/T ratio in avoiding dangerous false-negative STEMI discharges.
+
+:::
+
+---
+
+## 3. Chamber Enlargement, Intraventricular Conduction Delays, and Axis Deviations {#sec-chambers-conduction}
+
+### Atrial Abnormalities and Ventricular Hypertrophy
+
+The ECG detects chamber remodeling indirectly via voltage and conduction delay; sensitivity is limited (especially in obesity, COPD, or infiltrative disease), so confirm structural hypertrophy with echocardiography (`echocardiography.qmd`) [@hancock_2009; @goldberger_2018]. In Indonesia and Southeast Asia, the classic combination of **LAE (*P mitrale*) + RVH + right axis deviation** (or AF with RAD/RVH) strongly points to **rheumatic mitral stenosis** with secondary pulmonary hypertension.
+
+| Chamber Abnormality | Diagnostic ECG Criteria | Secondary Features & Key Clinical Correlates |
+| :--- | :--- | :--- |
+| **Left Atrial Enlargement (LAE / *P mitrale*)** | **Lead II:** P duration $\ge$ 120 ms, notched ("M-shaped") with interpeak $\ge$ 40 ms. **Lead $V_1$:** Negative terminal P deflection $\ge$ 1 mm deep $\times$ $\ge$ 40 ms wide (PTFV1 $\ge$ 0.04 mm$\cdot$s). | Rheumatic **mitral stenosis** (classic Indonesian ward finding), systemic hypertension, aortic stenosis, dilated cardiomyopathy. |
+| **Right Atrial Enlargement (RAE / *P pulmonale*)** | **Leads II, III, aVF:** Tall, peaked P wave $\ge$ 2.5 mm (0.25 mV). **Lead $V_1$:** Initial positive component $>$ 1.5 mm. | **COPD / cor pulmonale**, pulmonary hypertension, severe tricuspid regurgitation, congenital heart disease (ASD, Ebstein anomaly). |
+| **Left Ventricular Hypertrophy (LVH)** | **Sokolow--Lyon:** $S_{V1} + R_{V5\text{ or }V6} \ge 35$ mm (or $R_{aVL} \ge 11$ mm).<br>**Cornell Voltage:** $R_{aVL} + S_{V3} > 28$ mm (men), $> 20$ mm (women).<br>**Cornell Product:** $(R_{aVL} + S_{V3}[+6\text{ mm women}]) \times \text{QRS} \ge 2440\text{ mm}\cdot\text{ms}$.<br>**Peguero--Lo Presti:** Deepest $S$ in any lead ($S_D$) $+ S_{V4} \ge 28$ mm (men), $\ge 23$ mm (women).<br>**Romhilt--Estes:** Point score ($\ge$ 5 definite; 4 probable).^a^ | **LV strain pattern:** Asymmetric downsloping ST depression + T-wave inversion in I, aVL, $V_5$--$V_6$ (indicates higher cardiovascular risk and chronic pressure overload: HTN, AS, HCM). Do not rely on voltage alone in young thin adults/athletes. |
+| **Right Ventricular Hypertrophy (RVH)** | **RAD $\ge +110^\circ$**, **dominant R in $V_1$** ($R/S > 1$ or $R_{V1} \ge 7$ mm), **$R_{V1} + S_{V5\text{ or }V6} > 10.5$ mm**, persistent deep S in $V_5$--$V_6$, R-peak time in $V_1 > 35$ ms. | Right precordial strain ($V_1$--$V_3$ TWI/STD), RAE, or $S_1S_2S_3$ pattern. Causes: rheumatic mitral stenosis, severe COPD, PAH, Eisenmenger/ToF. Rule out **posterior MI** and **RBBB** before diagnosing RVH! |
+| **Biventricular Hypertrophy** | LVH voltage criteria **plus** RAD ($> +90^\circ$) or RAE; or tall biphasic $RS$ complexes $>$ 50 mm in mid-precordial leads $V_2$--$V_4$ (**Katz--Wachtel phenomenon**). | Severe dilated cardiomyopathy, multivalvular rheumatic heart disease, large VSD. |
+
+: Electrocardiographic criteria for atrial abnormalities and ventricular hypertrophy. {#tbl-chambers .striped .hover tbl-colwidths="[20,44,36]"}
+
+^a^ **Romhilt--Estes Point Score (max 13 pts):** Limb R/S $\ge$ 20 mm or $S_{V1/V2} \ge$ 30 mm or $R_{V5/V6} \ge$ 30 mm (3 pts); LV strain without digoxin (3 pts; with digoxin = 1 pt); LAE in $V_1$ (3 pts); LAD $\ge -30^\circ$ (2 pts); QRS $\ge$ 90 ms (1 pt); intrinsicoid deflection in $V_5/V_6 \ge$ 50 ms (1 pt) [@hancock_2009; @wagner_2021].
+
+### Intraventricular Conduction Delays: Fascicular and Bundle Branch Blocks
+
+Normal ventricular activation depolarizes the left-to-right interventricular septum first (producing small septal q waves in I, aVL, $V_5$--$V_6$ and small r in $V_1$), followed by rapid simultaneous activation of both ventricles via the right bundle branch (RBB) and the left anterior and posterior fascicles (LAF, LPF) [@surawicz_2009].
+
+| Conduction Disorder | Core Diagnostic Criteria | Axis & Repolarization Rule | Clinical Significance |
+| :--- | :--- | :--- | :--- |
+| **Complete RBBB** | QRS $\ge$ 120 ms; $rsr'$, $rsR'$, or $rSR'$ ("rabbit ears", usually $R' > r$) in $V_1$--$V_2$; broad slurred S wave ($>$ 40 ms or wider than R) in I and $V_6$. | Axis usually normal (if deviated, search for concomitant fascicular block). Secondary TWI/STD in $V_1$--$V_3$ (discordant to $R'$). | Can be benign, or reflect RV strain (PE, cor pulmonale, ASD, myocarditis) or **proximal LAD MI** (high mortality when acute!). Does *not* mask inferior/anterior STEMI. |
+| **Complete LBBB (Standard)** | QRS $\ge$ 120 ms; broad notched/slurred R in I, aVL, $V_5$, $V_6$; absent septal q waves in I, $V_5$, $V_6$; deep QS or rS in $V_1$--$V_2$; R-peak time $>$ 60 ms in $V_5$--$V_6$. | Normal or LAD. **Rule of Appropriate Discordance:** ST-T vector is opposite to terminal QRS deflection. | Almost always indicates underlying structural heart disease (ischemic, hypertensive, DCM, calcific AS). Use **Smith-Modified Sgarbossa** for acute OMI. |
+| **Strict LBBB (Strauss Criteria)** | **QRS $\ge$ 140 ms (men) or $\ge$ 130 ms (women)**, QS or rS in $V_1$--$V_2$, plus mid-QRS notching/slurring in $\ge$ 2 contiguous leads ($V_1, V_2, V_5, V_6, \text{I}, \text{aVL}$) [@strauss_2011]. | Identifies true complete left bundle conduction block rather than LVH + IVCD. | Strongest electrocardiographic predictor of **super-response to CRT** in HFrEF (`cardiology.qmd`). |
+| **Left Anterior Fascicular Block (LAFB)** | **LAD $-45^\circ$ to $-90^\circ$**; $qR$ in I and aVL; $rS$ in II, III, aVF (deep $S_{III} > S_{II}$); QRS $<$ 120 ms (unless combined with RBBB); R-peak time in aVL $\ge$ 45 ms. | Isolated LAFB is common; exclude inferior MI and LVH as mimics of LAD. | LAF has single blood supply (LAD septal perforators); frequent in ischemic heart disease and hypertensive remodeling. |
+| **Left Posterior Fascicular Block (LPFB)** | **RAD $+90^\circ$ to $+180^\circ$**; $rS$ in I and aVL; $qR$ in II, III, aVF; QRS $<$ 120 ms. **Diagnosis of exclusion** (must exclude RVH, COPD, lateral MI, vertical heart). | Rare in isolation because LPF is thick and has dual blood supply (LAD + PDA). | New LPFB implies extensive conduction disease or multivessel ischemia; high progression risk when paired with RBBB. |
+| **Bifascicular & Trifascicular Block** | **Bifascicular:** RBBB + LAFB (most common) or RBBB + LPFB. **Trifascicular (incomplete):** Bifascicular block + 1st-degree AVB (or alternating BBB). | True complete trifascicular block = **3rd-degree (complete) AV block** with ventricular escape. | Asymptomatic bifascicular block rarely needs pacing; **syncope + bifascicular block** or **alternating BBB** warrants urgent EP/pacing evaluation (`cardiology.qmd`). |
+| **Nonspecific IVCD** | QRS $\ge$ 110--120 ms failing to meet specific RBBB or LBBB morphology criteria. | Variable axis and repolarization. | Associated with diffuse myocardial fibrosis, cardiomyopathy, hyperkalemia, or Na-channel blocker toxicity. |
+
+: Diagnostic criteria and clinical relevance of bundle branch blocks and fascicular blocks. {#tbl-conduction-blocks .striped .hover tbl-colwidths="[18,34,24,24]"}
+
+::: {.callout-tip title="Mnemonics & Visual Mnemonics: Axis, Bundle Blocks, and ST-T Patterns"}
+- **Axis Quick-Check --- "LEFT is Leaving, RIGHT is Reaching":** Compare Lead I (top) and Lead aVF (bottom).
+  - *Visual Mnemonic:* Picture two thumbs on Lead I and aVF. **Both thumbs UP** = Normal axis. **Thumbs pointing AWAY (Leaving)** (I up, aVF down) = **LEFT** axis deviation (confirm Lead II is negative). **Thumbs pointing TOGETHER (Reaching)** (I down, aVF up) = **RIGHT** axis deviation.
+- **Bundle Branch Morphology --- "WiLLiaM MaRRoW":**
+  - **W** in $V_1$ (deep QS/rS) + **M** in $V_6$ (notched R) = **L**BBB (**W**i**LL**ia**M**).
+  - **M** in $V_1$ ($rSR'$ rabbit ears) + **W** in $V_6$ (broad slurred S) = **R**BBB (**M**a**RR**o**W**).
+  - *Visual Mnemonic:* Imagine a car's **Turn Signal Lever** on the steering wheel --- look at the terminal QRS deflection in $V_1$: pulling the lever **UP** ($R'$ in $V_1$) signals a **Right** turn (**RBBB**); pushing the lever **DOWN** (deep S in $V_1$) signals a **Left** turn (**LBBB**).
+- **ST Depression Differential --- "H.I.D.E.":** **H**ypertrophy (LVH/RVH strain), **I**schemia (subendocardial or reciprocal posterior OMI), **D**igoxin effect, **E**lectrolytes (hypokalemia).
+:::
+
+---
+
+## 4. Myocardial Ischemia, OMI Paradigm, and STEMI Equivalents {#sec-omi-stemi}
+
+### Beyond STEMI/NSTEMI: The Occlusion MI (OMI) Paradigm
+
+Traditional guidelines divide acute MI into **STEMI** (urgent reperfusion) and **NSTEMI** (delayed invasive strategy) using rigid millimeter ST-elevation cutoffs at the J point [@thygesen_2018; @byrne_2023]:
+
+- **Leads $V_2$--$V_3$:** $\ge$ 2.5 mm (0.25 mV) in men $<$ 40 yr; $\ge$ 2.0 mm (0.20 mV) in men $\ge$ 40 yr; $\ge$ 1.5 mm (0.15 mV) in women (all ages).
+- **All other standard leads:** $\ge$ 1.0 mm (0.10 mV) in $\ge$ 2 contiguous leads.
+- **Supplementary leads ($V_{3R}$--$V_{4R}$, $V_7$--$V_9$):** $\ge$ 0.5 mm (0.05 mV) ($\ge$ 1.0 mm in men $<$ 40 yr for $V_7$--$V_9$).
+
+However, approximately **25--30% of NSTEMI patients have acute total or near-total epicardial coronary occlusion** (especially of the **left circumflex artery [LCx]**, obtuse marginal, or diagonal branches) at delayed angiography and suffer higher mortality when reperfusion is delayed [@pendell_meyers_2021; @rao_2025]. The **OMI (Occlusion MI) vs. NOMI (Non-Occlusion MI)** paradigm reframes bedside ECG interpretation around detecting *acute coronary occlusion* via morphology, reciprocal changes, and STEMI equivalents rather than millimeter height alone [@smith_2012; @pendell_meyers_2021].
+
+![Acute STEMI/OMI 12-lead ECG (12 Lead EKG ST Elevation tracing color coded.jpg). Source: Displaced via Wikimedia Commons (Public domain).](images/ecg/stemi_anterior_ecg.jpg){#fig-anterior-stemi width="95%"}
+
+### Coronary Territory Localization and Culprit Vessel Clues
+
+| Anatomical Territory | Primary STE Leads | Reciprocal STD Leads | Likely Culprit Vessel & High-Yield Angiographic Clues |
+| :--- | :--- | :--- | :--- |
+| **Proximal LAD (Anteroseptal/Extensive)** | $V_1$--$V_4$ ($\pm$ I, aVL, aVR) | II, III, aVF | **Proximal LAD** (proximal to 1st septal/diagonal): STE in aVR + $V_1 > 2.5$ mm, new RBBB/LAFB, or STD in II, III, aVF [@wagner_2009]. |
+| **Mid-to-Distal LAD (Anterior/Apical)** | $V_2$--$V_6$ (no STE in $V_1$/aVL) | Minimal or absent (sometimes aVR) | **Mid/distal LAD**; wrap-around LAD produces concomitant inferior STE (II, III, aVF) + anterior STE without inferior STD. |
+| **High Lateral** | I, aVL ($\pm V_2$) | III, aVF (often deeper than STE in aVL!) | **First diagonal ($D_1$)** or obtuse marginal ($OM_1$). Classic **South African Flag sign** (STE I, aVL, $V_2$; STD III). |
+| **Inferior (RCA vs. LCx)** | II, III, aVF | I, aVL (nearly universal in true inferior OMI) | **RCA (~80%):** STE III $>$ II, STD I/aVL, STE $V_{4R}$ (RVMI), AV block.<br>**LCx (~20%):** STE II $\ge$ III, isoelectric/elevated I/aVL, concomitant $V_5$--$V_6$ STE or $V_1$--$V_3$ STD (posterior OMI). |
+| **Posterior (Inferobasal)** | $V_7$--$V_9$ ($\ge$ 0.5 mm) | Horizontal STD $V_1$--$V_3$ + tall R + upright T | **LCx** (isolated posterior) or **dominant RCA** (inferoposterior). Frequently mislabeled "anterior NSTEMI." |
+| **Left Main / Severe 3-Vessel / Proximal LAD** | aVR ($\ge$ 1 mm) + $V_1$ (aVR $>$ $V_1$) | Diffuse STD $\ge$ 1 mm in $\ge$ 6--8 leads (I, II, $V_4$--$V_6$) | **Diffuse subendocardial ischemia** (LM stenosis, 3VD, or severe demand ischemia such as shock/anemia/aortic stenosis). Not always acute total occlusion; evaluate urgently for angiography (`coronary_angiography.qmd`). |
+
+: Coronary artery localization, reciprocal changes, and culprit-vessel differentiation on 12-lead ECG. {#tbl-territory-omi .striped .hover tbl-colwidths="[18,20,22,40]"}
+
+### STEMI Equivalents and High-Risk "Do-Not-Miss" OMI Patterns
+
+| Pattern | Classic ECG Signature | Pathophysiology & Clinical Action |
+| :--- | :--- | :--- |
+| **Hyperacute T Waves** | Broad-based, symmetric, bulky T waves disproportionately tall relative to QRS amplitude (earliest minutes of occlusion, before STE). | Earliest sign of acute transmural ischemia. Obtain **serial ECGs every 10--15 min**; differentiate from hyperkalemia (narrow, sharp, tented T waves with normal QT). |
+| **Wellens Syndrome (Type A & B)** | **Pain-free** patient after recent angina with preserved precordial R waves and QTc $>$ 425 ms: **Type A (~25%):** biphasic T waves (positive-then-negative) in $V_2$--$V_3$. **Type B (~75%):** deep, symmetric T-wave inversions in $V_2$--$V_4$. | Spontaneous reperfusion of critical **proximal LAD stenosis** (75% progress to anterior MI within days if medically managed). **NEVER perform stress testing**; arrange urgent coronary angiography (`coronary_angiography.qmd`). |
+| **de Winter T-Wave Pattern** | **1--3 mm upsloping ST depression at the J point** in $V_1$--$V_6$ continuing into tall, symmetric, peaked T waves + subtle 0.5--1 mm STE in aVR (seen in ~2% of acute LAD occlusions) [@de_winter_2008]. | True **proximal LAD OMI equivalent**; remains static or evolves into anterior STEMI. Treat identically to anterior STEMI (emergent reperfusion). |
+| **Posterior OMI** | Horizontal/downsloping STD $\ge$ 0.5--1 mm maximal in **$V_1$--$V_4$** (often $V_1$--$V_3$), tall/broad R waves, upright terminal T waves; confirmed by $\ge$ 0.5 mm STE in **$V_7$--$V_9$**. | Transmural infarction of posterior/lateral wall (LCx or RCA). Emergent reperfusion indicated; do not wait for troponin rise. |
+| **Aslanger Pattern** | Isolated STE in **Lead III only** + STD in $V_4$--$V_6$ (with positive/terminally positive T) + ST in $V_1 > V_2$ [@aslanger_2020]. | Acute **inferior OMI superimposed on multivessel disease** (cancels STE in II and aVF); high mortality, requires urgent cath lab activation. |
+| **South African Flag Sign** | STE in **I, aVL, and $V_2$** with prominent reciprocal STD in **III** (forming a diagonal pattern on standard 4$\times$3 layout). | Acute **high lateral (first diagonal, $D_1$) OMI**; subtle STE in aVL is often missed unless Lead III reciprocal STD is recognized. |
+| **Smith-Modified Sgarbossa Criteria (LBBB / RV Paced)** | Positive if **any 1 of 3**: (1) **Concordant STE $\ge$ 1 mm** in $\ge$ 1 lead; (2) **Concordant STD $\ge$ 1 mm** in $\ge$ 1 lead of $V_1$--$V_3$; (3) **Excessively discordant STE $\ge$ 1 mm** with **ST/S ratio $\le -0.25$** (STE $\ge$ 25% of preceding S depth) [@smith_2012; @meyers_2015]. | Replaces the low-sensitivity original Sgarbossa Rule 3 ($\ge$ 5 mm fixed cutoff) with proportionality; vastly improves OMI detection in **LBBB and ventricular-paced rhythms**. |
+
+: High-risk STEMI equivalents and acute coronary occlusion (OMI) ECG patterns requiring urgent cardiology evaluation. {#tbl-stemi-equivalents .striped .hover tbl-colwidths="[20,42,38]"}
+
+### Non-Ischemic Differential Diagnosis of ST-Segment Elevation
+
+| Condition | Distribution & ST Morphology | Discriminating Clues vs. Acute OMI |
+| :--- | :--- | :--- |
+| **Benign Early Repolarization (BER)** | Concave STE maximal in $V_2$--$V_5$ with **J-point notching/slurring ("fish-hook" in $V_4$)** and prominent upright T waves. | Young healthy adults/athletes; **no reciprocal STD**; static on serial ECGs; Smith 4-variable formula separates subtle LAD OMI from BER. |
+| **Acute Pericarditis** | Diffuse concave STE (I, II, III, aVF, $V_2$--$V_6$) with **PR depression** (reciprocal PR elevation + STD in aVR); **Spodick sign** (downsloping TP segment). | **No reciprocal STD** (except aVR/$V_1$); STE in Lead II $>$ Lead III; **ST/T height ratio in $V_6 > 0.25$** favors pericarditis over BER [@spodick_1976]. |
+| **LV Aneurysm (Old MI)** | Persistent convex/coved STE in anterior leads ($V_1$--$V_4$) with **deep QS waves** and shallow T-wave inversions. | Unchanged vs. old ECG; **T-wave amplitude / QRS amplitude ratio in $V_1$--$V_4 \le 0.36$** favors chronic LV aneurysm over acute anterior STEMI [@smith_2005]. |
+| **LVH with Strain** | Discordant concave STE in $V_1$--$V_3$ (opposite deep S waves) + asymmetric STD/TWI in I, aVL, $V_5$--$V_6$. | Prominent LVH voltage criteria; static on serial tracings; proportional discordance (ST/S $<$ 20%). |
+| **Brugada Pattern (Type 1)** | Coved STE $\ge$ 2 mm descending directly into an inverted T wave in **$V_1$--$V_2$** (pseudo-RBBB). | Absent reciprocal STD in inferior leads; unmasked by **fever**, sodium-channel blockers, or high precordial leads. |
+| **Severe Hyperkalemia** | Pseudo-STEMI coved STE in $V_1$--$V_2$ (dialyzable Brugada phenocopy) or tall tented T waves. | Flattened/absent P waves, widened QRS, history of CKD/missed dialysis; resolves rapidly with IV calcium and K-lowering therapy. |
+| **Takotsubo Cardiomyopathy** | Anterior/apical STE ($V_2$--$V_6$) evolving into diffuse deep giant T-wave inversions and marked **QTc prolongation**. | Post-emotional/physical stress (often postmenopausal women); **cannot be reliably distinguished from LAD OMI by ECG alone** --- requires emergent angiography (`coronary_angiography.qmd`). |
+
+: Non-ischemic causes of ST-segment elevation and bedside discriminators from acute OMI. {#tbl-ste-mimics .striped .hover tbl-colwidths="[20,38,42]"}
+
+::: {.callout-important title="Critical 'Do-Not-Miss' ECG Red Flags"}
+- **Isolated aVL ST depression** is frequently the earliest reciprocal warning sign of an **acute inferior OMI** before II/III/aVF reach 1 mm.
+- **Pain-free Wellens T waves ($V_2$--$V_4$)** signal a ticking time bomb in the proximal LAD: **never send to exercise stress testing** (risk of massive anterior MI or VF arrest).
+- **Shark Fin / Triangular QRS-ST-T morphology** (giant fused R-ST-T wave) signals massive transmural ischemia (often LM/proximal LAD) with extreme risk of cardiogenic shock and VF; distinguish carefully from hyperkalemic sine wave.
+- **Any new RBBB in acute chest pain** is a high-mortality marker of proximal LAD occlusion (septal perforators supply the RBB) and warrants emergent reperfusion consideration [@byrne_2023].
+:::
+
+---
+
+## 5. Bradyarrhythmias, AV Blocks, and Narrow/Wide Complex Tachyarrhythmias {#sec-arrhythmias}
+
+### Bradyarrhythmias and Atrioventricular (AV) Conduction Blocks
+
+Evaluate every bradyarrhythmia by pairing **anatomical level of block** (nodal vs. infranodal) with **reversible causes** (beta-blockers, non-DHP CCBs, digoxin, hyperkalemia, inferior MI, hypothermia, hypothyroidism, dengue/diphtheria myocarditis, organophosphate poisoning) [@glikson_2021].
+
+| Disorder | Key Electrocardiographic Features | Anatomical Level & Prognosis | Bedside Management Implications |
+| :--- | :--- | :--- | :--- |
+| **Sinus Node Dysfunction (SND)** | Sinus bradycardia ($<$ 50--60 bpm), sinus pause/arrest ($>$ 3 s), SA exit block (dropped P-QRS), or **tachy--brady syndrome** (AF terminating with long pause). | SA node / perinodal atrium; often degenerative fibrosis, drugs, or OSA. | Treat reversible causes; permanent pacing indicated only for **symptom--rhythm correlation** (`cardiology.qmd`). |
+| **1st-Degree AV Block** | Constant **PR $>$ 200 ms**; every P wave conducts (1:1). | Usually AV node (suprahisian); benign unless PR $>$ 300 ms (pseudo-pacemaker syndrome). | Observe; review AV nodal blockers; monitor for progression in acute myocarditis/endocarditis (aortic root abscess!). |
+| **2nd-Degree AVB: Mobitz I (Wenckebach)** | Progressive **PR prolongation** until a single P wave fails to conduct; **R--R intervals shorten** before the pause; pause $<$ 2$\times$ preceding R--R; **grouped beating**; usually narrow QRS. | **AV node** (vagal tone, inferior MI, digoxin/BB/CCB); typically benign and responsive to **atropine**. | Monitor; hold offending drugs; atropine if symptomatic; rarely requires permanent pacemaker. |
+| **2nd-Degree AVB: Mobitz II** | **Constant PR interval** across all conducted beats with sudden, intermittent non-conducted P waves; usually **wide QRS** (underlying BBB). | **Infranodal (His--Purkinje)**; high risk of sudden progression to complete heart block / asystole. | **Atropine is usually ineffective and may paradoxically worsen block** by speeding the sinus rate! Prepare **transcutaneous/transvenous pacing** + permanent pacemaker. |
+| **2:1 AV Block** | Every second P wave conducts (cannot assess progressive PR lengthening). | Differentiate nodal (narrow QRS, long PR, improves with exercise/atropine) vs. infranodal (wide QRS, normal PR, worsens with exercise). | Treat as **high-risk infranodal** until proven nodal if QRS is wide or patient is symptomatic. |
+| **High-Grade AV Block** | $\ge$ 2 consecutive non-conducted P waves (e.g., 3:1, 4:1) with some preserved AV conduction. | Usually infranodal; unstable. | Urgent pacing standby and permanent pacemaker evaluation. |
+| **3rd-Degree (Complete) AV Block** | **Complete AV dissociation:** regular atrial rate (P--P) faster than regular ventricular escape (R--R) with **zero P-to-QRS relationship**. | **Junctional escape:** narrow QRS, 40--60 bpm (more stable). **Ventricular escape:** wide QRS, 20--40 bpm (unstable, syncope/Stokes--Adams). | Immediate hemodynamic stabilization (transcutaneous pacing / epinephrine or dopamine infusion); rule out hyperkalemia, inferior MI, Lyme/diphtheria/dengue myocarditis. |
+
+: Classification, localization, and clinical urgency of bradyarrhythmias and AV blocks. {#tbl-brady-avb .striped .hover tbl-colwidths="[20,34,22,24]"}
+
+### Narrow-Complex Tachycardia (NCT: QRS $<$ 120 ms)
+
+Apply the **RACE** bedside framework --- **R**ates (atrial vs. ventricular), **A**trial activity (discrete P, sawtooth F, or chaotic f waves), and **CE** (CadEnce: regular vs. irregular) --- combined with the **RP vs. PR interval** [@brugada_2020; @goldberger_2018]:
+
+| Regularity & RP Profile | Rhythm | Key ECG Features | Acute Diagnostic / Therapeutic Pearls |
+| :--- | :--- | :--- | :--- |
+| **Regular, Long RP ($RP > PR$)** | **Sinus Tachycardia** | Upright P in I, II, aVF; gradual onset/offset; rate rarely $>$ 150 bpm in elderly. | **Treat the underlying driver** (sepsis, hypovolemia, PE, thyrotoxicosis, anemia, pain) --- do not blindly give beta-blockers. |
+| **Regular, Short RP ($RP < PR$, typically $<$ 70--90 ms)** | **Typical AVNRT** (slow--fast) | Most common PSVT; sudden onset/offset (150--220 bpm); retrograde P buried in QRS or seen as **pseudo-$r'$ in $V_1$** / **pseudo-$S$ in II, III, aVF**. | Modified Valsalva maneuver first; **IV adenosine** (6 mg $\rightarrow$ 12 mg rapid flush) terminates reentry cleanly. |
+| **Regular, Short RP ($RP > 70$--90 ms)** | **Orthodromic AVRT (WPW)** | Antegrade down AV node (narrow QRS), retrograde up accessory pathway; retrograde P visible in ST segment; ST depression common. | Adenosine terminates safely in *regular narrow* orthodromic AVRT; always inspect post-conversion sinus ECG for **delta wave + short PR**. |
+| **Regular, Long or Variable RP** | **Focal Atrial Tachycardia (AT)** | Ectopic P morphology differs from sinus; isoelectric baseline between P waves; warm-up/cool-down. **PAT with 2:1 block** = classic **digoxin toxicity**. | Adenosine rarely terminates AT permanently (transiently increases AV block to expose P waves). |
+| **Regular (or Grouped Beating)** | **Atrial Flutter (AFL)** | Atrial rate ~300 bpm (classic **2:1 block $\rightarrow$ ventricular rate ~150 bpm**); continuous negative **sawtooth F waves** in II, III, aVF without isoelectric line. | Suspect 2:1 AFL in **any regular NCT at 140--160 bpm**; use **Lewis lead**, vagal maneuvers, or adenosine to unmask flutter waves. Anticoagulate identically to AF! |
+| **Irregularly Irregular** | **Atrial Fibrillation (AF)** | Absent discrete P waves; chaotic baseline fibrillatory (*f*) waves; irregularly irregular R--R intervals. | Extremely common in **rheumatic mitral stenosis**, HTN, hyperthyroidism, sepsis. Beware **regularized slow AF** (= complete AV block / digoxin toxicity). |
+| **Irregularly Irregular** | **Multifocal Atrial Tachycardia (MAT)** | Rate $>$ 100 bpm with **$\ge$ 3 distinct P-wave morphologies** in the same lead and variable PR/R--R intervals. | Hallmark of decompensated **COPD / hypoxia / hypomagnesemia**; treat hypoxia/electrolytes ($\text{MgSO}_4$), avoid DC cardioversion (ineffective). |
+
+: Differential diagnosis of narrow-complex tachycardias by regularity and RP/PR relationship. {#tbl-nct .striped .hover tbl-colwidths="[18,20,34,28]"}
+
+### Wide-Complex Tachycardia (WCT: QRS $\ge$ 120 ms)
+
+::: {.callout-important title="The Golden Rule of Wide-Complex Tachycardia"}
+In adult medicine, **$>$ 80% of all regular WCTs are Ventricular Tachycardia (VT)** --- rising to **$>$ 90--95%** in patients with prior MI, heart failure, or structural heart disease [@zeppenfeld_2022; @goldberger_2018]. **Default to treating any undifferentiated regular WCT as VT until proven otherwise.** Hemodynamic stability does **NOT** exclude VT, and giving AV nodal blockers (verapamil, diltiazem, beta-blockers) for misdiagnosed VT or pre-excited AF can precipitate fatal ventricular fibrillation and cardiovascular collapse.
+:::
+
+#### Differentiating Monomorphic VT vs. SVT with Aberrancy
+
+Never rely on a single sign; integrate clinical pretest probability (prior MI/HF), AV dissociation, and validated ECG algorithms [@brugada_1991; @vereckei_2008; @pava_2010; @moccetti_2022]:
+
+| Algorithm / Approach | Stepwise Criteria Favoring Ventricular Tachycardia (VT) | Bedside Strength & Practical Caveat |
+| :--- | :--- | :--- |
+| **Classic Bedside Clues** | **AV dissociation** (independent P waves marching through QRS), **capture beats** (narrow sinus beat), **fusion beats** (hybrid QRS), **extreme ("Northwest") axis**, or **precordial concordance** (all positive or all negative $V_1$--$V_6$). | Nearly **100% specific** for VT when present, but visible in only 20--50% of tracings. |
+| **Brugada Algorithm (4 Steps)** | (1) Absence of any $RS$ complex in $V_1$--$V_6$ $\rightarrow$ **VT**.<br>(2) Longest $R$-to-$S$ nadir interval $>$ 100 ms in any precordial lead $\rightarrow$ **VT**.<br>(3) AV dissociation $\rightarrow$ **VT**.<br>(4) Classic VT morphology in both $V_1$--$V_2$ and $V_6$ (e.g., RBBB-like with taller left rabbit ear in $V_1$ and $R/S < 1$ in $V_6$; LBBB-like with broad $R > 30$ ms or $R$-to-$S$ nadir $> 60$ ms in $V_1$--$V_2$ and $qR$ in $V_6$) $\rightarrow$ **VT** [@brugada_1991]. | Highest historical validation; Step 4 morphology rules are difficult to memorize accurately during emergencies. |
+| **Vereckei (Single-Lead aVR) Algorithm** | Inspect **Lead aVR only**:<br>(1) Presence of an initial dominant **R wave** $\rightarrow$ **VT**.<br>(2) Width of initial $r$ or $q$ wave **$>$ 40 ms** $\rightarrow$ **VT**.<br>(3) Notching on the initial downstroke of a predominantly negative QRS $\rightarrow$ **VT**.<br>(4) Voltage excursion velocity ratio **$v_i/v_t \le 1$** (initial 40 ms slower than terminal 40 ms) $\rightarrow$ **VT** [@vereckei_2008]. | Faster than Brugada; focuses on a single lead (aVR) reflecting upward/rightward ventricular depolarization. |
+| **R-Wave Peak Time (Pava / Lead II)** | Measure onset of QRS to peak of first positive or negative wave in **Lead II**: **RWPT $\ge$ 50 ms** $\rightarrow$ **VT** [@pava_2010]. | Rapid single-step rule reflecting slow initial muscle-to-muscle activation in VT vs. rapid His--Purkinje activation in SVT. |
+| **Basel Algorithm (2022)** | **$\ge$ 2 of 3 criteria = VT**:<br>(1) Clinical high-risk structural heart disease (prior MI, HF, or ICD/CRT).<br>(2) Lead II time to first peak **$>$ 40 ms**.<br>(3) Lead aVR time to first peak **$>$ 40 ms** [@moccetti_2022]. | Designed for emergency physicians; combines clinical pretest risk with rapid two-lead measurement (comparable accuracy to Brugada/Vereckei in ~30 seconds). |
+
+: Comparison of validated electrocardiographic algorithms for differentiating monomorphic VT from SVT with aberrancy. {#tbl-wct-algorithms .striped .hover tbl-colwidths="[22,48,30]"}
+
+#### High-Risk Irregular Wide-Complex Tachycardias
+
+1. **Polymorphic VT (PMVT) vs. Torsades de Pointes (TdP):**
+   - **TdP** is a specific subtype of PMVT twisting around the isoelectric baseline in the setting of **baseline QTc prolongation** ($\ge$ 500 ms, congenital LQTS, hypokalemia/hypomagnesemia, macrolides/fluoroquinolones, antipsychotics, organophosphates). Acute therapy: **IV magnesium sulfate 2 g** (even if serum $\text{Mg}^{2+}$ is normal), correct $\text{K}^+$ to $>$ 4.0--4.5 mEq/L, overdrive pacing or isoproterenol (for pause-dependent acquired TdP), and unsynchronized defibrillation if pulseless/unstable [@zeppenfeld_2022].
+   - **Ischemic PMVT** (normal baseline QTc): most commonly driven by **acute myocardial ischemia/OMI**; treat with defibrillation, amiodarone/beta-blockade, and emergent revascularization.
+2. **Pre-Excited Atrial Fibrillation (AF with WPW --- "FBI Tachycardia"):**
+   - **F**ast (rates frequently **200--300 bpm**), **B**road (bizarre, beat-to-beat varying QRS widths as impulses fuse across the accessory pathway and AV node), and **I**rregularly irregular.
+   - **Lethal Medication Pitfall:** **NEVER administer AV nodal blockers (adenosine, beta-blockers, verapamil, diltiazem, digoxin, or routine IV amiodarone)** --- blocking the AV node channels all atrial impulses down the non-decremental accessory pathway and triggers **ventricular fibrillation**! Treat with **immediate synchronized DC cardioversion** (or **IV procainamide** / ibutilide if rock-solid stable) [@brugada_2020].
+
+---
+
+## 6. Inherited Channelopathies, Electrolytes, Drugs, and Tropical / Systemic ECG Patterns {#sec-systemic-tropical}
+
+### Inherited Channelopathies and Arrhythmogenic Cardiomyopathies
+
+| Disorder | Characteristic ECG Pattern | Clinical Trigger & Sudden Cardiac Death (SCD) Risk |
+| :--- | :--- | :--- |
+| **Brugada Syndrome** | **Type 1 (diagnostic):** Coved STE $\ge$ 2 mm in $\ge$ 1 right precordial lead ($V_1$--$V_2$, standard or high 2nd/3rd ICS) descending into an inverted T wave.<br>**Type 2 (nondiagnostic):** Saddleback STE ($\ge$ 2 mm J-point, $\ge$ 1 mm trough) with upright/biphasic T wave. | Autosomal dominant $SCN5A$ (~20--30%). Nocturnal VF/agonal respiration (endemic in Southeast Asia: *SUDS / Lai Tai / Bangungut*). **Fever aggressively unmasks Type 1** --- treat fevers promptly with antipyretics; avoid Class IC/TCAs (`brugadadrugs.org`). Distinguish from **Brugada phenocopy** (hyperkalemia, ischemia, PE) [@zeppenfeld_2022]. |
+| **Long QT Syndrome (LQTS)** | QTc $\ge$ 480 ms (or $\ge$ 460 ms with unexplained syncope); genotype clues: **LQT1** (broad-based T), **LQT2** (low-amplitude notched/bifid T), **LQT3** (long flat ST + late-onset peaked T). | Triggers: swimming/exertion (LQT1), sudden auditory startle/postpartum (LQT2), sleep/rest (LQT3). Exclude acquired drug/electrolyte causes first. |
+| **Short QT Syndrome (SQTS)** | QTc $\le$ 340 ms (or $\le$ 360 ms with pathogenic mutation/family SCD) + tall, narrow, symmetric peaked T waves; minimal ST segment. | Risk of paroxysmal AF and VF arrest in young structurally normal hearts. |
+| **ARVC / ACM (2020 Padua Criteria)** | **RV phenotype:** TWI in $V_1$--$V_3$ (post-pubertal, absent RBBB), **epsilon wave** (reproducible low-amplitude notch between end of QRS and onset of T in $V_1$--$V_3$), **terminal activation delay (TAD) $>$ 55 ms** in $V_1$--$V_3$, LBBB-morphology VT.<br>**LV phenotype:** Low limb-lead QRS ($<$ 5 mm) correlating with LV scar on CMR + inferolateral TWI ($V_4$--$V_6$) [@corrado_2020]. | Fibrofatty replacement of myocardium; exercise-induced VT/SCD in young adults and athletes. Confirm with echocardiography (`echocardiography.qmd`) and cardiac MRI (`thoracic_imaging.qmd`). |
+| **Hypertrophic Cardiomyopathy (HCM)** | Marked LVH voltage + deep, narrow **"dagger-like" Q waves** (inferior/lateral leads, reflecting septal hypertrophy). **Apical HCM (Yamaguchi):** giant symmetric negative T waves ($>$ 10 mm) in $V_3$--$V_6$. | Asymmetric septal/apical hypertrophy; evaluate syncope and family history of SCD (`cardiology.qmd`). |
+| **CPVT** | Normal resting ECG (mild sinus bradycardia); exercise or catecholamine stress induces **bidirectional VT** (alternating beat-to-beat QRS axis) or polymorphic VT. | $RYR2$ / $CASQ2$ mutations; adrenergic syncope in children/young adults misdiagnosed as epilepsy. |
+
+: Electrocardiographic hallmarks of inherited arrhythmia syndromes and cardiomyopathies. {#tbl-channelopathies .striped .hover tbl-colwidths="[18,46,36]"}
+
+### Electrolyte and Metabolic Derangements
+
+In Indonesian internal medicine wards, **hyperkalemia in stage 5 CKD/missed hemodialysis** and **severe hypokalemia in thyrotoxic periodic paralysis (TPP)** or **acute infectious diarrhea/cholera-like gastroenteritis** are daily emergencies [@kung_2006; @montague_2008].
+
+| Electrolyte Disturbance | Classic ECG Progression & Signature | Critical Clinical Caveats & Ward Pearls |
+| :--- | :--- | :--- |
+| **Hyperkalemia** | **5.5--6.5 mEq/L:** Tall, narrow, symmetrically **peaked ("tented") T waves** (best in $V_2$--$V_4$), shortened QT.<br>**6.5--7.5 mEq/L:** PR prolongation, flattened/disappearing P waves ("sinoventricular rhythm"), QRS widening.<br>**$>$ 7.5--8.0 mEq/L:** Severe QRS widening, **sine-wave pattern**, VF, or asystole. | **Progression is unpredictable; a completely normal ECG NEVER rules out lethal hyperkalemia!** Any ECG change (especially QRS widening, loss of P waves, or bradycardia) demands immediate **IV calcium gluconate/chloride** for membrane stabilization. Remember the **CKD triad:** LVH + peaked T (hyperkalemia) + prolonged ST/QT (hypocalcemia) [@goldberger_2018]. |
+| **Hypokalemia** | Flattened/inverted T waves $\rightarrow$ **ST-segment depression** $\rightarrow$ **prominent U waves** ($V_2$--$V_3$, often $>$ T height) $\rightarrow$ **apparent QT (true QU) prolongation** $\rightarrow$ ventricular ectopy / TdP. | Classic in **thyrotoxic periodic paralysis (TPP)** (young Asian men with acute flaccid quadriparesis after heavy carbohydrate meal: sinus tachycardia + $K^+ < 2.5$ + prominent U waves + 1st-degree AVB) [@kung_2006] and severe secretory diarrhea. Always co-replete **magnesium**! |
+| **Hypocalcemia** | **Prolonged QTc due to stretching of the flat ST segment** (T wave remains narrow and normal morphology). | Seen in CKD, post-thyroidectomy hypoparathyroidism, massive transfusion (citrate), acute pancreatitis; rarely causes isolated TdP compared to hypokalemia. |
+| **Hypercalcemia** | **Shortened QTc** (near-absent ST segment; T wave takes off directly from J point); occasional **Osborn-like J waves** in severe hypercalcemia ($>$ 14--15 mg/dL). | Malignancy (multiple myeloma, lung/breast cancer) or primary hyperparathyroidism. |
+| **Hypomagnesemia** | Nonspecific; mimics hypokalemia (QTc prolongation, U waves) and powerfully predisposes to **Torsades de Pointes** and **refractory hypokalemia**. | Alcohol use disorder, PPIs, loop diuretics, chronic diarrhea, malnutrition. |
+
+: Electrocardiographic manifestations and clinical caveats of major electrolyte abnormalities. {#tbl-electrolytes .striped .hover tbl-colwidths="[18,44,38]"}
+
+### Pharmacology and Clinical Toxicology on ECG
+
+| Agent / Toxidrome | Classic ECG Findings | Pathophysiology & Emergency Antidote / Action |
+| :--- | :--- | :--- |
+| **Digoxin Effect** (therapeutic) | Downsloping **"scooped" ST depression** ("Salvador Dalí mustache" / reverse checkmark) in lateral leads, flattened/biphasic T waves, **shortened QT**, mild PR prolongation. | Reflects therapeutic $\text{Na}^+/\text{K}^+$-ATPase binding --- **NOT toxicity by itself**. |
+| **Digoxin Toxicity** | **Increased automaticity + AV block:** **Paroxysmal atrial tachycardia (PAT) with 2:1 AV block**, **bidirectional VT** (nearly pathognomonic), **regularized AF** (AF + complete AV block + junctional escape), frequent PVCs/bigeminy, or high-grade AV block. | Precipitated by **hypokalemia**, **hypomagnesemia**, and **AKI/CKD**; acute overdose causes **hyperkalemia** (marker of severe lethality). Treat with digoxin-specific Fab fragments, correct $\text{K}^+/\text{Mg}^{2+}$, avoid DC cardioversion unless unstable VF/VT. |
+| **Tricyclic Antidepressants (TCA) & $\text{Na}^+$-Channel Blockers** | Sinus tachycardia + **QRS $>$ 100 ms** (seizure risk) / **$>$ 160 ms** (VT/VF risk) + **terminal R wave in aVR $>$ 3 mm** + **$R/S$ ratio in aVR $>$ 0.7** + right axis shift of terminal 40 ms + QTc prolongation [@harrigan_2006]. | Fast $\text{Na}^+$-channel blockade (amitriptyline, diphenhydramine, chloroquine, cocaine, flecainide). Give **IV sodium bicarbonate** boluses (1--2 mEq/kg, target pH 7.50--7.55) when QRS $>$ 100 ms. |
+| **Beta-Blocker / Non-DHP CCB Overdose** | Severe sinus bradycardia, junctional escape, PR prolongation, 2nd/3rd-degree AV block; **propranolol** also blocks $\text{Na}^+$ channels (QRS widening); **sotalol** markedly prolongs QTc. | High-dose insulin euglycemia (HIE), IV calcium (especially CCB), atropine/glucagon, vasopressors, lipid emulsion if refractory. |
+| **Organophosphate / Carbamate & Herbicide Poisoning** | **Sinus bradycardia** and AV blocks (muscarinic crisis); **marked QTc prolongation** (occurs in 30--60% of severe organophosphate cases), ST-T ischemia, and **Torsades de Pointes** (often delayed 24--72 hours). | Common rural/agricultural toxicological emergency in Indonesia. Administer aggressive **atropine** (titrate to clear bronchorrhea, not solely HR) + oxime, monitor continuous telemetry for **delayed QTc prolongation/TdP**, and avoid QT-prolonging sedatives. |
+
+: Drug effects and critical toxicological ECG signatures in internal medicine and emergency practice. {#tbl-toxicology .striped .hover tbl-colwidths="[20,42,38]"}
+
+### Indonesian / Tropical and Systemic Internal Medicine ECG Patterns
+
+| Condition | Characteristic ECG Features | Regional / Clinical Relevance & Diagnostic Pitfalls |
+| :--- | :--- | :--- |
+| **Tuberculous Pericarditis & Effusion / Tamponade** | **Acute pericarditis:** diffuse concave STE, PR depression, **Spodick sign**. **Large effusion/tamponade:** sinus tachycardia + **low QRS voltage** ($<$ 5 mm limb / $<$ 10 mm precordial) + **electrical alternans** (beat-to-beat swinging QRS amplitude). | TB is a leading etiology of exudative pericardial effusion and constrictive pericarditis in Indonesia. Electrical alternans is highly specific for large effusion/tamponade (`echocardiography.qmd`) [@roy_2007]. |
+| **Dengue Myocarditis** | **Relative sinus bradycardia** (common during defervescence/recovery), 1st-degree or Mobitz I/complete AV block, diffuse nonspecific ST-T inversions, occasionally **pseudo-STEMI** focal STE or ventricular ectopy [@who_dengue_2009]. | Check baseline ECG in hospitalized severe dengue with persistent shock, chest discomfort, or inappropriate bradycardia/tachycardia; avoid unnecessary fibrinolysis in dengue pseudo-STEMI with thrombocytopenia! |
+| **Diphtheritic Myocarditis** | Rapidly progressive **conduction system destruction**: ST-T flattening $\rightarrow$ 1st-degree AVB $\rightarrow$ **new bundle branch/fascicular block** $\rightarrow$ **complete AV block** and malignant VT (typically week 1--3 of illness) [@who_diphtheria_2024]. | Endemic sporadic outbreaks persist in Indonesia. Daily serial ECGs are mandatory in confirmed diphtheria; new BBB or AV block predicts high mortality and requires early temporary pacing readiness. |
+| **Acute Pulmonary Embolism (PE)** | **Sinus tachycardia** (most frequent); **T-wave inversions in $V_1$--$V_4$ + inferior leads (II, III, aVF)** (highest specificity for severe RV strain); **$S_1Q_3T_3$** (McGinn--White sign: insensitive ~15--25%); new incomplete/complete RBBB; QR in $V_1$; new AF [@konstantinides_2019]. | Simultaneous anterior ($V_1$--$V_4$) + inferior TWI strongly favors acute PE over ACS. Integrate Wells/Geneva score and CTPA (`thoracic_imaging.qmd`). |
+| **Systemic Hypothermia ($<$ 32--35 $^\circ$C)** | Sinus bradycardia, PR/QRS/QT prolongation, shivering baseline artifact, and prominent **Osborn (J) waves** (positive dome-shaped deflection at the J point in inferior/lateral leads, height proportional to cold severity). | Risk of refractory VF below 28--30 $^\circ$C; J waves also occur in severe hypercalcemia, SAH, and Brugada/early repolarization syndromes. |
+| **Acute Stroke / Subarachnoid Hemorrhage (SAH)** | **"Cerebral T waves":** giant, wide, deeply inverted T waves across precordial leads with **dramatic QTc prolongation** ($>$ 500--600 ms) and prominent U waves; neurogenic stunned myocardium may mimic STEMI. | Mediated by massive catecholamine surge (insular cortex injury). Always verify neurologic status before giving antiplatelets/anticoagulants for bizarre precordial TWI! |
+| **Severe COPD / Emphysema** | **RAE (*P pulmonale*)**, vertical/rightward P-wave axis ($> +60^\circ$), **Lead I sign** (isoelectric/near-flat P, QRS, T in Lead I), low limb-lead voltage, poor precordial R progression (clockwise rotation), **$S_1S_2S_3$**, and **MAT**. | Hyperinflated lungs insulate myocardium and rotate heart vertically/clockwise; can mimic prior anterior MI (poor R progression in $V_1$--$V_4$). |
+
+: Tropical, infectious, and systemic internal medicine ECG patterns with emphasis on Indonesian clinical practice. {#tbl-tropical-systemic .striped .hover tbl-colwidths="[20,42,38]"}
+
+---
+
+## 7. Comprehensive Assessment of Cardiac Medical Devices on ECG {#sec-cardiac-devices}
+
+### NBG Pacemaker Nomenclature and Normal Paced Morphology
+
+The revised **NASPE/BPEG Generic (NBG)** code standardizes pacing modes [@bernstein_2002; @glikson_2021]:
+
+| Position | Function | Codes & Clinical Meaning |
+| :--- | :--- | :--- |
+| **I** | **Chamber(s) Paced** | **O** = None; **A** = Atrium; **V** = Ventricle; **D** = Dual (A + V). |
+| **II** | **Chamber(s) Sensed** | **O** = None; **A** = Atrium; **V** = Ventricle; **D** = Dual (A + V). |
+| **III** | **Response to Sensing** | **O** = None (asynchronous); **I** = Inhibited; **T** = Triggered; **D** = Dual (atrial sensing inhibits A-pace & triggers V-pace; ventricular sensing inhibits V-pace). |
+| **IV** | **Rate Modulation** | **O** = None; **R** = Rate-responsive (accelerometer/minute-ventilation sensor increases rate with exertion). |
+| **V** | **Multisite Pacing** | **O** = None; **A** = Biatrial; **V** = Biventricular (CRT); **D** = Dual. |
+
+: NASPE/BPEG Generic (NBG) five-letter pacemaker code. {#tbl-nbg-code .striped .hover tbl-colwidths="[12,24,64]"}
+
+- **Unipolar vs. Bipolar Pacing Spikes:** Unipolar leads (tip-to-can circuit) produce **large, easily visible pacing spikes** (higher risk of pectoral myopotential oversensing). Modern **bipolar leads** (tip-to-ring) produce **tiny, subtle spikes** (often $<$ 1--2 mm, easily hidden if the ECG low-pass filter is set too low!).
+- **Normal Modes on Surface ECG:**
+  - **AAI:** Atrial spike followed by paced P wave and conducted native narrow QRS.
+  - **VVI:** Ventricular spike followed by wide **LBBB-like QRS** (from RV apical pacing, with LAD) and appropriately discordant ST-T; common in permanent AF with slow ventricular response.
+  - **DDD:** Displays four normal states depending on intrinsic activity: *AS-VS* (native), *AP-VS* (atrial paced, intact AV conduction), *AS-VP* (AV block with atrial tracking), and *AP-VP* (AV sequential pacing).
+  - **Biventricular Pacing (CRT):** Simultaneous LV (coronary sinus/lateral wall) + RV pacing **narrows the QRS** compared to RV pacing alone and produces a **dominant positive R wave in $V_1$** and **negative QS/Q wave in Lead I and aVL** (depolarization moving from LV lateral wall rightward/anteriorly). *Loss of the R wave in $V_1$ in a known CRT patient signals loss of LV capture!*
+  - **Conduction System Pacing (His-Bundle / Left Bundle Branch Area Pacing --- LBBAP):** Produces a relatively narrow QRS ($<$ 120--130 ms) with an incomplete RBBB-like $qR/rSR'$ in $V_1$ (LBBAP) and short $V_6$ R-wave peak time ($<$ 75--80 ms).
+
+### Pacemaker Malfunction, Pseudomalfunction, and Magnet Response
+
+| Device Phenomenon | ECG Appearance | Major Causes | Bedside Troubleshooting & Action |
+| :--- | :--- | :--- | :--- |
+| **Failure to Pace (Output Failure)** | **Missing pacing spikes** when intrinsic rate drops below lower rate limit (pauses/asystole). | **Oversensing** (most common: pectoral myopotentials, T-wave oversensing, EMI/electrocautery), lead fracture, loose set-screw, battery depletion. | Apply **magnet**! If pacing resumes at magnet rate $\rightarrow$ confirms **oversensing** (not dead battery/fractured lead). Check chest radiograph (`thoracic_imaging.qmd`). |
+| **Failure to Capture (Exit Block)** | **Pacing spike present** at appropriate interval, **NOT followed by a P wave or QRS** (outside physiologic refractory period). | Lead dislodgement (early post-implant), myocardial ischemia/infarction, **hyperkalemia**, fibrosis/exit block, low output setting, perforation, battery end-of-life. | Check serum $\text{K}^+$, ischemia, and CXR for lead position; place transcutaneous pacing pads if pacemaker-dependent; urgent device interrogation to raise output. |
+| **Failure to Sense (Undersensing)** | **Inappropriate pacing spikes firing regardless of native P/QRS** (too early; risk of **spike-on-T / R-on-T** triggering VF!). | Lead dislodgement, myocardial ischemia/fibrosis reducing local electrogram voltage, hyperkalemia, sensitivity programmed too high (insensitive), magnet inadvertently present. | Urgent interrogation to increase sensitivity (lower mV threshold); monitor on defibrillator pads; treat ischemia/electrolytes. |
+| **Pacemaker-Mediated Tachycardia (PMT)** | Regular, **ventricular-paced tachycardia** at or just below the **maximum tracking rate** (typically 120--160 bpm) in a DDD device. | Endless-loop reentry: a PVC conducts retrogradely up the AV node $\rightarrow$ retrograde P falls *after* PVARP $\rightarrow$ atrial lead senses it $\rightarrow$ triggers V-pace $\rightarrow$ cycle repeats. | **Apply magnet** (switches to DOO, disables atrial sensing, immediately breaks loop!). If unavailable, adenosine or vagal maneuvers can block retrograde VA conduction. |
+| **Sensor-Driven Tachycardia** | Rapid atrial/ventricular pacing triggered by rate-responsive (`R`) sensor without true physical exertion. | Mechanical vibration (ambulance transport, tremor, ventilator, electrocautery) or hyperventilation (minute-ventilation sensor). | Usually self-limiting; magnet switches to fixed asynchronous rate; reprogram sensor threshold. |
+| **Fusion & Pseudofusion Beats (Normal)** | **Fusion:** Hybrid QRS morphology narrower than pure paced beat (simultaneous native + paced activation). **Pseudofusion:** Pacing spike falls inside the onset of a native QRS without altering its shape. | Normal physiologic timing overlap; **NOT a malfunction**! | Reassure and document; avoid misdiagnosing as undersensing or failure to capture. |
+| **Magnet Application Response** | **Pacemaker:** Switches immediately to **asynchronous pacing (DOO / VOO / AOO)** at a manufacturer-specific **magnet rate** (e.g., 85--100 bpm full battery; slower = ERI/battery depletion).<br>**ICD:** **Disables tachyarrhythmia detection/shocks ONLY** --- does **NOT** alter bradycardia pacing mode! | Magnet tests **capture and battery life** (not sensing) in pacemakers, terminates PMT/oversensing, and halts **inappropriate ICD shocks** (e.g., AF with RVR or lead fracture noise). | Keep continuous defibrillator monitoring whenever a magnet is taped over an ICD; remove magnet immediately if true VT/VF develops [@goldberger_2018; @glikson_2021]. |
+
+: Systematic evaluation of pacemaker/ICD malfunction, normal pseudomalfunction, and bedside magnet response. {#tbl-device-malfunction .striped .hover tbl-colwidths="[19,29,26,26]"}
+
+### Acute Ischemia in Ventricular-Paced Rhythms and Other Cardiac Devices
+
+- **Acute OMI in RV-Paced Rhythm:** RV pacing creates a secondary LBBB-like depolarization pattern with appropriate ST-T discordance. Apply the **Smith-Modified Sgarbossa Criteria** (concordant STE $\ge$ 1 mm, concordant STD $\ge$ 1 mm in $V_1$--$V_3$, or discordant STE $\ge$ 1 mm with **ST/S $\le -0.25$**), which retains high specificity (~90--99%) and markedly superior sensitivity (~80%) compared to the original Sgarbossa score in ventricular-paced rhythms [@dodd_2021].
+- **Leadless Pacemakers (e.g., Micra, Aveir):** Implanted directly inside the RV septum/apex (no subcutaneous pocket or transvenous leads on CXR); surface ECG shows standard **VVI/VDD RV-paced morphology** with tiny bipolar spikes.
+- **ICD Therapies on Telemetry:** **Antitachycardia pacing (ATP)** appears as a rapid burst of 6--10 ventricular pacing spikes faster than the VT cycle length terminating VT painlessly; **ICD shock** shows a large high-voltage discharge artifact followed by a brief post-shock pacing period or sinus recovery.
+- **LVAD & Neuromodulator Artifacts:** Continuous-flow **Left Ventricular Assist Devices (LVADs)** characteristically produce **low limb-lead QRS voltage** plus high-frequency, rhythmic **electromagnetic baseline flutter/buzzing** (matching pump speed, e.g., 40--150 Hz) that can trigger false VF alarms on telemetry. Deep brain stimulators (DBS), spinal cord stimulators, and gastric pacemakers generate regular high-frequency micro-spikes mimicking atrial pacing or flutter.
+
+---
+
+## 8. Classic, Historical, and Rarely Taught ECG Signs + Dual-Coding Mnemonics {#sec-classic-signs}
+
+Recognizing classic eponyms sharpens pattern recognition on ward rounds and frequently separates top performers on Internal Medicine (PAPDI/ABIM) and Cardiology board exams.
+
+| Classic ECG Sign | Electrocardiographic Definition | Clinical Significance & Pathophysiology |
+| :--- | :--- | :--- |
+| **Spodick's Sign** | Downsloping **TP segment** (best seen in Leads II and $V_4$--$V_6$) preceding the P wave [@spodick_1976]. | Present in ~30--80% of **acute pericarditis**; strong clue distinguishing pericarditis from acute STEMI and BER. |
+| **Cabrera's Sign** | Prominent **$\ge$ 40 ms notching on the ascending limb of the S wave** in Leads $V_3$--$V_4$ in the presence of **LBBB** (or RV pacing). | Specific (~87--95%), low-sensitivity (~27%) marker of **prior anteroseptal MI** hidden within LBBB. |
+| **Chapman's Sign** | Prominent **$\ge$ 50 ms notching on the ascending limb of the R wave** in Leads I, aVL, or $V_6$ in the presence of **LBBB**. | Specific (~90%), low-sensitivity indicator of **prior anterior/lateral MI** in LBBB. |
+| **Ashman Phenomenon** | Aberrant wide-complex beat (usually **RBBB morphology**) terminating a **short R--R interval** that immediately follows a **long R--R interval** (most classic in **atrial fibrillation**). | Physiologic rate-dependent refractoriness (longer preceding cycle prolongs His--Purkinje refractory period; RBB has a longer refractory period than LBB). Prevents misdiagnosis as PVCs or VT! |
+| **Katz--Wachtel Phenomenon** | Large, equiphasic **$RS$ complexes ($>$ 50 mm combined amplitude)** in mid-precordial leads ($V_2$--$V_4$). | Classic sign of **biventricular hypertrophy**, historically linked to large **ventricular septal defect (VSD)** in pediatric/ACHD patients. |
+| **Crochetage Sign** | Distinct **"M-shaped" notch near the apex of the R wave** in inferior leads (II, III, aVF) alongside incomplete RBBB. | High specificity (~92% when present in all 3 inferior leads) for **ostium secundum ASD**; correlates with shunt size and resolves after closure. |
+| **Shark Fin Sign (Lambda Wave)** | Giant, triangular, monophasic **fusion of QRS complex, ST segment, and T wave** ($\ge$ 10 mm amplitude). | Massive transmural ischemia (**proximal LAD / LM occlusion**) or severe Takotsubo; carries extreme risk of **cardiogenic shock and VF**. |
+| **Osborn Wave (J Wave / Camel-Hump Sign)** | Positive dome-shaped deflection immediately at the **J point** (maximal in inferior and lateral precordial leads). | Classic marker of **hypothermia ($<$ 32 $^\circ$C)**; also seen in severe hypercalcemia, SAH, and malignant early repolarization. |
+| **Chatterjee Phenomenon (T-Wave Memory)** | Deep, symmetric **T-wave inversions** persisting for days to weeks after normalization of an abnormal ventricular activation sequence (post-RV pacing, intermittent LBBB, WPW ablation, or sustained VT). | Benign electrical remodeling mimicking **Wellens syndrome**! Clue: memory T waves track the **prior abnormal QRS axis** (upright T in I/aVL + deep TWI in inferior/precordial leads after RV apical pacing). |
+| **Bouveret's Sign / Tachycardia** | Historical eponym for paroxysmal supraventricular tachycardia (**AVNRT/AVRT**) characterized by abrupt "on-off" regular narrow tachycardia responsive to vagal maneuvers. | Reminds clinicians to ask explicitly about sudden onset/termination (like a light switch) vs. gradual sinus acceleration. |
+| **Lewis Lead Finding** | Enhanced atrial P/F-wave deflection recorded in Lead I using modified right-sternal RA/LA placement (Sir Thomas Lewis, 1913). | Low-cost bedside maneuver to expose **AV dissociation in WCT** or hidden flutter waves without invasive esophageal leads. |
+| **S1Q3T3 (McGinn--White Sign)** | Deep S wave in Lead I, pathologic Q wave in Lead III, and inverted T wave in Lead III (acute cor pulmonale). | Classic board sign for **acute PE**; **poor sensitivity (~15--25%)** and moderate specificity --- absence never rules out PE! |
+
+: High-yield classic, historical, and rarely taught ECG signs for bedside mastery and board examinations. {#tbl-classic-signs .striped .hover tbl-colwidths="[20,38,42]"}
+
+::: {.callout-tip title="Master Ward Mnemonics & Visual Mnemonics (Dual Coding)"}
+- **Narrow-Complex Tachycardia --- "RACE":** **R**ates (A vs. V), **A**trial activity (P, F, or f), **CE** (CadEnce: regular vs. irregular).
+- **Pre-Excited AF (WPW) --- "FBI":** **F**ast (200--300 bpm), **B**road (variable QRS widths), **I**rregularly irregular. *Visual Mnemonic:* Imagine **FBI agents bursting through a shortcut door (accessory pathway)** --- locking the front door (AV node with adenosine/verapamil/amiodarone) forces every armed agent through the shortcut into chaos (**VF**)!
+- **Pathologic Q-Wave Mimics --- "I.N.C.H.E.S.":** **I**nfarction/Infection (myocarditis), **N**ormal septal Q, **C**onduction (LBBB, WPW), **H**ypertrophy (LVH, HCM dagger Q), **E**lectrolytes ($\uparrow K^+$), **S**arcoid/Infiltration.
+- **Hyperkalemia Cascade --- "T-P-QRS-Sine":** **T**all tented T $\rightarrow$ **P**R stretches & **P** disappears $\rightarrow$ **QRS** widens $\rightarrow$ **Sine** wave. *Visual Mnemonic:* Picture someone **pinching the top of the T wave and pulling upward** while simultaneously pulling the ends of the tracing apart horizontally --- the T shoots up like a tent while the P flattens and the QRS stretches flat into a sine wave.
+- **Mobitz I vs. Mobitz II --- "Longer, Longer, Drop = Wenckebach":** *Visual Mnemonic:* **Mobitz I** is a polite warning (gradually arriving later until missing a beat); **Mobitz II** is a sudden trapdoor opening without warning (fixed PR, sudden drop $\rightarrow$ call pacing!).
+:::
+
+---
+
+## 9. Evidence-Based Diagnostic Performance, Pitfalls, Special Populations, and Syndromic Algorithms {#sec-ebm-algorithms}
+
+### Evidence-Based Diagnostic Accuracy of Key ECG Findings
+
+| ECG Test / Criterion | Target Condition | Sensitivity | Specificity | LR+ | LR- | Clinical Takeaway |
+| :--- | :--- | :--- | :--- | :--- | :--- | :--- |
+| **Initial 12-Lead ECG (Classic STEMI Criteria)** | Acute Coronary Occlusion (OMI) | ~44--55% | ~94--98% | 7.5--20 | 0.45--0.58 | High rule-in value, but **nearly half of acute occlusions miss rigid STEMI cutoffs**; rely on OMI patterns & serial ECGs [@pendell_meyers_2021; @fanaroff_2015]. |
+| **Expert OMI Criteria (STEMI + Equivalents)** | Acute Coronary Occlusion (OMI) | ~80--86% | ~92--95% | 10--16 | 0.15--0.22 | Doubles sensitivity for acute occlusion without sacrificing high specificity [@pendell_meyers_2021]. |
+| **Original Sgarbossa Score ($\ge$ 3 pts)** | Acute MI in LBBB | ~20--36% | ~96--98% | 7.9--15 | 0.65--0.82 | Highly specific rule-in tool, but far too insensitive to rule out OMI [@smith_2012]. |
+| **Smith-Modified Sgarbossa ($\text{ST/S} \le -0.25$)** | Acute OMI in LBBB / RV-Paced | ~80--84% | ~90--99% | 10--35 | 0.16--0.22 | Superior bedside rule-in and substantially stronger rule-out performance in both LBBB and RV pacing [@smith_2012; @dodd_2021]. |
+| **Brugada / Vereckei (aVR) Algorithms** | VT vs. SVT-Aberrancy (WCT) | ~85--96%^a^ | ~60--85%^a^ | 2.5--6.0 | 0.08--0.20 | External real-world validation shows lower specificity (~60--75%) than original derivations; always treat ambiguous WCT as **VT** [@brugada_1991; @vereckei_2008]. |
+| **Sokolow--Lyon / Cornell Voltage** | Echocardiographic LVH | ~20--45% | ~85--95% | 2.5--5.0 | 0.60--0.85 | Specific when present (especially Cornell product + strain), but **normal voltage does not exclude LVH** [@hancock_2009]. |
+| **Any Typical ECG Change (Peaked T / Wide QRS)** | Severe Hyperkalemia ($K^+ \ge$ 6.5 mEq/L) | ~55--62% | ~85--90% | 4.0--6.0 | 0.42--0.52 | **Never rely on a normal ECG to exclude severe hyperkalemia** in CKD/AKI [@montague_2008]. |
+| **$S_1Q_3T_3$ / Anterior TWI ($V_1$--$V_4$)** | Acute Pulmonary Embolism | ~15--25% ($S_1Q_3T_3$); ~40--50% (TWI) | ~85--95% | 2.5--5.0 | 0.60--0.85 | Useful prognostic markers of RV strain once PE is suspected; low sensitivity prohibits using ECG to rule out PE [@konstantinides_2019]. |
+
+: Evidence-based diagnostic performance of major electrocardiographic criteria (approximate pooled/validation ranges). {#tbl-ebm-ecg .striped .hover tbl-colwidths="[22,18,12,12,10,10,16]"}
+
+^a^ Original derivation cohorts reported sensitivity/specificity $>$ 95%; subsequent independent emergency medicine validations demonstrate sensitivity ~85--92% and specificity ~60--80% [@moccetti_2022].
+
+### Special Populations and Clinical Pitfalls
+
+| Population | Expected / Physiologic ECG Variants | Abnormal Red Flags Requiring Workup |
+| :--- | :--- | :--- |
+| **Trained Athletes (International / Seattle Criteria, 2017)** | Sinus bradycardia ($\ge$ 30 bpm), sinus arrhythmia, 1st-degree AVB, Mobitz I, incomplete RBBB, **isolated LVH/RVH voltage**, early repolarization; in Black/Afro-Caribbean athletes: convex STE + TWI in $V_1$--$V_4$ [@sharma_2017]. | Lateral/inferolateral TWI ($V_5$--$V_6$, I, aVL), ST depression, pathologic Q waves ($Q/R \ge 0.25$ or $\ge$ 40 ms), complete LBBB, QRS $\ge$ 140 ms, epsilon wave, Type 1 Brugada, QTc $\ge$ 470 ms (men) / $\ge$ 480 ms (women), $\ge$ 2 PVCs/10 s. |
+| **Pregnancy** | Sinus rate increase (+10--20 bpm), mild **leftward axis shift** ($15^\circ$--$20^\circ$ from diaphragmatic elevation), small Q wave and inverted T in Lead III / aVF, mild nonspecific ST-T flattening. | True pathologic LAD ($< -30^\circ$), diffuse TWI/STE (suspect **SCAD** --- spontaneous coronary artery dissection or peripartum cardiomyopathy!), new RBBB/RV strain (PE). |
+| **Pediatric & Adult Congenital Heart Disease (ACHD)** | Infants/children: faster HR, physiologic **RAD** and RV dominance ($R > S$ in $V_1$), **juvenile T-wave inversion in $V_1$--$V_3$** (normal until age $<$ 16 yr). | **Repaired Tetralogy of Fallot (ToF):** RBBB is expected, but **QRS $>$ 180 ms** (or rapid annual QRS widening) is a major risk marker for **VT and SCD** [@baumgartner_2021]. Ebstein anomaly: Himalayan P waves + WPW/RBBB. |
+| **Older Adults (Geriatrics)** | Mild PR prolongation (200--220 ms), mild leftward axis shift, increased prevalence of LAFB, RBBB, PACs/PVCs, and asymptomatic AF. | Never dismiss new LBBB, bifascicular block with syncope, or subtle painless ischemia (atypical/dyspneic OMI presentations are frequent). |
+| **Dextrocardia (*Situs Inversus*)** | Inverted P, QRS, T in Lead I; upright P/QRS in aVR; **reverse precordial R-wave progression** (tall R in $V_1$ shrinking to tiny rS in $V_6$). | Differentiate from **LA--RA lead reversal** (normal $V_1$--$V_6$ progression). To evaluate ischemia in true dextrocardia, mirror **both limb leads (swap LA/RA)** AND **right-sided precordial leads ($V_{1R}$--$V_{6R}$)**. |
+
+: Physiologic ECG variants and high-risk red flags across special clinical populations. {#tbl-special-pops .striped .hover tbl-colwidths="[22,39,39]"}
+
+### Syndromic Bedside Algorithms
+
+#### Algorithm 1: Acute Chest Pain & OMI / STEMI-Equivalent Triage
+
+```{mermaid}
+%%| label: fig-alg-omi
+%%| fig-cap: "Acute chest pain ECG triage using the OMI and STEMI-equivalent paradigm."
+flowchart LR
+  A["Acute Chest Pain<br/>12-Lead ECG <= 10 min<br/>Diagnostic filter 0.05-150 Hz"]
+  B["STEMI or OMI Equivalent?<br/>de Winter, Posterior, Wellens,<br/>Aslanger, S. African Flag"]
+  C["LBBB or RV-Paced?<br/>Check Smith-Modified<br/>Sgarbossa (ST/S <= -0.25)"]
+  D["Emergent Reperfusion<br/>Cath Lab / Fibrinolysis<br/>Add V3R-V4R if Inferior"]
+  E["Non-Diagnostic Initial ECG<br/>Add V7-V9 if V1-V3 STD<br/>Serial ECG q15-30 min + hs-cTn"]
+  F["Dynamic Shift or<br/>Refractory Ischemia?<br/>Urgent Invasive Strategy"]
+
+  A --> B
+  A --> C
+  B -- "Yes" --> D
+  C -- "Positive" --> D
+  B -- "No" --> E
+  C -- "Negative" --> E
+  E --> F
+```
+
+#### Algorithm 2: Narrow-Complex Tachycardia (NCT) Triage
+
+```{mermaid}
+%%| label: fig-alg-nct
+%%| fig-cap: "Bedside differentiation and acute management of narrow-complex tachycardia (QRS < 120 ms)."
+flowchart LR
+  N1["Narrow Tachycardia<br/>QRS < 120 ms, HR > 100<br/>Check Stability First"]
+  N2["Unstable?<br/>Hypotension, Shock,<br/>AMS, Ischemia, Edema"]
+  N3["Synchronized DC<br/>Cardioversion<br/>(50-100 J biphasic)"]
+  N4["Stable: Regular?"]
+  N5["Regular NCT<br/>Rate ~150 -> Check AFL<br/>Short RP -> AVNRT/AVRT<br/>Long RP -> Sinus / AT"]
+  N6["Irregular NCT<br/>No P -> AF<br/>Sawtooth -> Variable AFL<br/>3+ P shapes -> MAT"]
+  N7["Modified Valsalva<br/>-> IV Adenosine (6/12 mg)<br/>(Skip if Sinus Tach)"]
+  N8["Rate/Rhythm Control<br/>Assess Stroke Risk (CHA2DS2-VA)<br/>Treat Hypoxia/Mg if MAT"]
+
+  N1 --> N2
+  N2 -- "Yes" --> N3
+  N2 -- "No" --> N4
+  N4 -- "Yes" --> N5 --> N7
+  N4 -- "No" --> N6 --> N8
+```
+
+#### Algorithm 3: Wide-Complex Tachycardia (WCT) Differentiation
+
+```{mermaid}
+%%| label: fig-alg-wct
+%%| fig-cap: "Safety-first bedside algorithm for wide-complex tachycardia (QRS >= 120 ms)."
+flowchart LR
+  W1["Wide Tachycardia<br/>QRS >= 120 ms<br/>Default Assumption: VT"]
+  W2["Hemodynamically<br/>Unstable?"]
+  W3["Immediate Cardioversion<br/>(Defibrillate if Pulseless<br/>or Polymorphic VT)"]
+  W4["Regular vs. Irregular?"]
+  W5["Regular WCT<br/>Apply Basel / Brugada /<br/>Vereckei aVR / RWPT >= 50ms"]
+  W6["Irregular WCT<br/>FBI (AF + WPW) vs.<br/>TdP (Long QTc) vs. PMVT"]
+  W7["VT (or Undifferentiated)<br/>IV Procainamide / Amiodarone<br/>NEVER Verapamil/Diltiazem"]
+  W8["AF+WPW: Cardioversion / Procainamide<br/>(NO AV Nodal Blockers!)<br/>TdP: IV MgSO4 2 g + K+"]
+
+  W1 --> W2
+  W2 -- "Yes" --> W3
+  W2 -- "No" --> W4
+  W4 -- "Regular" --> W5 --> W7
+  W4 -- "Irregular" --> W6 --> W8
+```
+
+#### Algorithm 4: Bradycardia and AV Block Triage
+
+```{mermaid}
+%%| label: fig-alg-brady
+%%| fig-cap: "Emergency triage of symptomatic bradycardia and atrioventricular block."
+flowchart LR
+  B1["Bradycardia / AV Block<br/>Assess Perfusion &<br/>12-Lead ECG Level of Block"]
+  B2["Reversible Causes?<br/>Hyperkalemia, BB/CCB/Digoxin,<br/>Inferior MI, OP Poisoning,<br/>Dengue/Diphtheria"]
+  B3["Symptomatic / Unstable?<br/>Hypotension, Syncope,<br/>Ischemia, Heart Failure"]
+  B4["Treat Cause & Observe<br/>Check Mobitz II / 3rd AVB<br/>for Pacemaker Need"]
+  B5["Nodal (Sinus / Mobitz I)<br/>IV Atropine 1 mg q3-5m<br/>(Max 3 mg)"]
+  B6["Infranodal (Mobitz II /<br/>Wide 3rd AVB) or Refractory<br/>Transcutaneous Pacing /<br/>Epinephrine / Dopamine"]
+
+  B1 --> B2 --> B3
+  B3 -- "No" --> B4
+  B3 -- "Yes (Nodal)" --> B5
+  B3 -- "Yes (Infranodal)" --> B6
+  B5 -- "No Response" --> B6
+```
+
+#### Algorithm 5: Pacemaker Malfunction and Magnet Troubleshooting
+
+```{mermaid}
+%%| label: fig-alg-pacer
+%%| fig-cap: "Bedside troubleshooting of pacemaker and ICD abnormalities using ECG and magnet response."
+flowchart LR
+  P1["Suspected Device Issue<br/>Identify Pacemaker vs. ICD<br/>Check Pulse & 12-Lead ECG"]
+  P2["No Spikes<br/>(Failure to Pace)<br/>Apply Magnet"]
+  P3["Spikes Without QRS<br/>(Failure to Capture)"]
+  P4["Inappropriate Spikes<br/>or Paced Tach (PMT)"]
+  P5["Pacing Resumes -> Oversensing<br/>No Pacing -> Battery/Fracture<br/>(Backup Transcutaneous Pace)"]
+  P6["Check K+, Ischemia, CXR<br/>Transcutaneous Backup<br/>Interrogate & Raise Output"]
+  P7["PMT -> Magnet Breaks Loop<br/>Undersensing -> Interrogate<br/>Inappropriate ICD Shock -> Magnet"]
+
+  P1 --> P2 --> P5
+  P1 --> P3 --> P6
+  P1 --> P4 --> P7
+```
+
+---
+
+## 10. Clinical Cases, 10-Domain Checklist, Board-Style MCQs, and Study References {#sec-cases-mcqs}
+
+### Clinical Ward and Emergency Cases
+
+::: {.callout-note title="Case 1: Chest Pain With 'Normal ST Elevation' (STEMI Equivalent)"}
+A 54-year-old man with hypertension and smoking presents to the ED with 45 minutes of crushing substernal chest pain and diaphoresis. BP 132/84 mmHg, HR 88 bpm. His diagnostic 12-lead ECG shows sinus rhythm, **2 mm upsloping ST-segment depression at the J point in $V_2$--$V_5$ transitioning directly into tall, broad, symmetric peaked T waves**, and 0.8 mm ST elevation in aVR. The automated computer readout prints: *"Nonspecific ST-T abnormality; consider NSTEMI."*
+
+::: {.callout-tip title="Answer & Clinical Reasoning" collapse="true"}
+- **Diagnosis:** **de Winter T-wave pattern** --- an acute **proximal LAD occlusion MI (OMI) equivalent** [@de_winter_2008].
+- **Key Pitfall:** Relying on the automated printout or waiting 1--3 hours for troponin trends leads to massive anterior myocardial necrosis.
+- **Immediate Action:** Activate the **emergent reperfusion pathway** (primary PCI or fibrinolysis per local transfer window) identically to anterior STEMI (`coronary_angiography.qmd`, `cardiology.qmd`). Obtain serial ECGs every 10--15 minutes; some de Winter tracings evolve into classic anterior STE en route to the cath lab.
+:::
+:::
+
+::: {.callout-note title="Case 2: Palpitations in a Young Adult (WCT Medication Safety Red Flag)"}
+A 27-year-old man arrives at the ED with sudden palpitations and lightheadedness. BP 104/68 mmHg, HR varies between **210 and 260 bpm**. The 12-lead ECG reveals an **irregularly irregular wide-complex tachycardia** with beat-to-beat variation in QRS width (130--180 ms) and morphology. A junior resident prepares IV diltiazem and IV adenosine to "slow down the AF with aberrancy."
+
+::: {.callout-tip title="Answer & Clinical Reasoning" collapse="true"}
+- **Diagnosis:** **Pre-excited Atrial Fibrillation (AF with Wolff--Parkinson--White syndrome)** --- classic **"FBI" tachycardia** (Fast, Broad, Irregular).
+- **Critical Safety Intervention:** **STOP IV diltiazem and adenosine immediately!** All AV nodal blockers (adenosine, beta-blockers, verapamil, diltiazem, digoxin, and routine IV amiodarone) block the normal AV node and funnel chaotic 300--400 bpm atrial impulses down the accessory pathway, triggering lethal **ventricular fibrillation** [@brugada_2020].
+- **Correct Management:** Perform immediate **synchronized DC cardioversion** (with procedural sedation if stable enough, or immediately if deteriorating). If strictly hemodynamically stable and pharmacologic therapy is chosen, use **IV procainamide** (slows accessory pathway conduction). Refer for electrophysiology study and catheter ablation.
+:::
+:::
+
+::: {.callout-note title="Case 3: Missed Hemodialysis With Bradycardia and Wide QRS (Electrolyte Emergency)"}
+A 61-year-old woman with stage 5 CKD on maintenance hemodialysis (missed her last two sessions) presents with profound generalized weakness. BP 86/50 mmHg, HR 38 bpm. ECG shows **absent P waves**, a **regular wide QRS (190 ms)** merging seamlessly into tall peaked T waves resembling an early sine wave. Point-of-care potassium is pending.
+
+::: {.callout-tip title="Answer & Clinical Reasoning" collapse="true"}
+- **Diagnosis:** **Life-threatening Hyperkalemia** with sinoventricular conduction and impending sine-wave arrest.
+- **Immediate Action:** Do **NOT** wait for the laboratory potassium value or waste time giving atropine alone. Immediately administer **IV calcium gluconate 10% (10--30 mL over 2--3 min)** or **IV calcium chloride** via central line to stabilize the cardiac membrane (QRS should narrow within 1--3 minutes; repeat if QRS remains wide), followed simultaneously by rapid K-shifting (**IV regular insulin 10 U + dextrose**, nebulized albuterol, IV sodium bicarbonate if acidotic) and **emergent hemodialysis**.
+:::
+:::
+
+::: {.callout-note title="Case 4: Dual-Chamber Pacemaker and Recurrent Syncope"}
+A 74-year-old man with a dual-chamber (DDD) pacemaker implanted 3 weeks ago for complete AV block presents with presyncope. His 12-lead ECG shows native sinus P waves at 78 bpm followed by regular ventricular pacing spikes at 60 bpm; however, **half of the ventricular pacing spikes are NOT followed by a QRS complex**, leaving an underlying junctional escape rhythm at 38 bpm.
+
+::: {.callout-tip title="Answer & Clinical Reasoning" collapse="true"}
+- **Diagnosis:** **Intermittent Ventricular Failure to Capture** (most likely acute **RV lead dislodgement** or micro-perforation given the 3-week post-implant timing; also check hyperkalemia and acute ischemia).
+- **Immediate Action:** Place **transcutaneous pacing pads** at the bedside (backup pacing), check serum electrolytes and troponin, obtain an urgent **PA/lateral chest radiograph** (`thoracic_imaging.qmd`) to assess lead tip position, and consult cardiology/electrophysiology for urgent device interrogation and likely lead revision.
+:::
+:::
+
+::: {.callout-note title="Case 5: Febrile Syncope vs. Technical Lead Error"}
+A 36-year-old Indonesian man presents after a witnessed nocturnal syncopal episode during high fever ($39.4^\circ\text{C}$) from acute dengue fever. Standard 12-lead ECG shows sinus tachycardia at 112 bpm, normal Lead I, and a **1.5 mm saddleback ST elevation in $V_2$** (Type 2 Brugada pattern). The resident moves $V_1$ and $V_2$ upward to the **2nd intercostal space**, unmasking a **3 mm coved ST elevation descending into a deep symmetric negative T wave in $V_1$--$V_2$**.
+
+::: {.callout-tip title="Answer & Clinical Reasoning" collapse="true"}
+- **Diagnosis:** **Fever-Unmasked Type 1 Brugada Syndrome** (high-risk arrhythmic syncope) [@zeppenfeld_2022].
+- **Key Teaching Points:** Placing $V_1$--$V_2$ in the 2nd--3rd ICS increases sensitivity for RV outflow tract channelopathy without creating false lead-reversal patterns. Fever impairs mutant $SCN5A$ sodium channel kinetics and precipitates polymorphic VT/VF.
+- **Immediate Action:** Aggressive **antipyretic therapy (paracetamol/acetaminophen)** and active cooling, continuous telemetry monitoring, check electrolytes ($\text{K}^+$, $\text{Mg}^{2+}$), strictly avoid Brugada-provoking drugs (`brugadadrugs.org`), and arrange urgent electrophysiology consultation for **ICD evaluation** (Class I indication in spontaneous/febrile Type 1 Brugada with arrhythmic syncope).
+:::
+:::
+
+### 10-Domain Bedside 12-Lead ECG Interpretation Checklist
+
+| Domain | Verification Target | High-Yield Red Flag |
+| :--- | :--- | :--- |
+| **1. Patient & Technical Settings** | Name, timestamp, `25 mm/s`, `10 mm/mV`, filter `0.05--150 Hz`. | Monitor-mode filter (`0.5--40 Hz`) creating pseudo-STE; half-standard gain hiding LVH. |
+| **2. Lead Placement & Artifact** | Upright P/QRS in I, inverted in aVR; smooth baseline. | LA--RA reversal vs. dextrocardia; Parkinson tremor mimicking AFL/VT. |
+| **3. Heart Rate** | Both atrial (P--P) and ventricular (R--R) rates. | Rate ~150 bpm = hidden 2:1 atrial flutter; ventricular rate $<$ 40 bpm = unstable escape. |
+| **4. Rhythm & AV Coupling** | Regularity, P morphology, 1:1 conduction, RP vs. PR. | AV dissociation (VT or 3rd-degree AVB); irregular broad FBI tachycardia (AF+WPW). |
+| **5. Frontal QRS Axis** | Lead I + aVF quadrant (+ Lead II for true LAD). | Extreme ("Northwest") axis in WCT (VT); acute RAD in dyspnea (PE/RV strain). |
+| **6. Intervals (PR, QRS, QTc)** | PR 120--200 ms, QRS $<$ 120 ms, QTc Fridericia/Bogossian. | Short PR + delta wave (WPW); QTc $\ge$ 500 ms (TdP risk); QRS $>$ 100 ms in overdose (TCA). |
+| **7. Atrial & Ventricular Size** | LAE (*P mitrale*), RAE (*P pulmonale*), LVH, RVH, low voltage. | LAE + RVH (rheumatic mitral stenosis); low voltage + alternans (TB tamponade). |
+| **8. QRS & Conduction** | Pathologic Q waves, R progression, BBB, fascicular blocks, J/epsilon waves. | New RBBB in chest pain (proximal LAD); Strauss LBBB; Cabrera/Chapman notches. |
+| **9. ST-T-U Repolarization** | J-point STE/STD, reciprocal leads, T morphology, U waves. | Reciprocal aVL STD, de Winter, Wellens, Posterior OMI, Modified Sgarbossa, peaked T. |
+| **10. Prior ECG & Clinical Synthesis** | Compare old tracing; plan extra leads ($V_{4R}$, $V_7$--$V_9$, Lewis) or serial ECG. | Never discharge ongoing ischemic chest pain on a single normal ECG; repeat q15--30 min. |
+
+: 10-domain systematic bedside 12-lead ECG interpretation checklist. {#tbl-10-domain-checklist .striped .hover tbl-colwidths="[22,38,40]"}
+
+### Board-Style Single Best Answer (SBA) Questions
+
+::: {.callout-note title="Question 1 (ACS / OMI Paradigm)"}
+A 62-year-old man with chronic LBBB (QRS 152 ms) presents with 30 minutes of severe retrosternal chest pain and diaphoresis. On his diagnostic 12-lead ECG, Lead $V_3$ shows a 20 mm deep S wave with **6 mm of discordant ST-segment elevation** at the J point. Leads I, aVL, $V_5$, and $V_6$ show no concordant ST elevation, and $V_1$--$V_3$ show no concordant ST depression. Which of the following is the most accurate interpretation?
+
+A. Negative for acute MI because ST elevation in LBBB is expected to be discordant.
+B. Positive for acute OMI by Smith-Modified Sgarbossa criteria (ST/S ratio $= -0.30$).
+C. Indeterminate; serial high-sensitivity troponin at 0 and 3 hours is required before angiography.
+D. Suggestive of chronic left ventricular aneurysm rather than acute occlusion.
+E. Positive only if the patient also has Cabrera's sign in $V_3$--$V_4$.
+
+::: {.callout-tip title="Answer & Rationale" collapse="true"}
+**Correct Answer: B.**
+
+- **Rationale:** In LBBB (and RV-paced rhythms), discordant ST elevation is physiologic only when proportional to the preceding S wave ($<$ 25%). Here, $\text{ST/S ratio} = +6\text{ mm} / -20\text{ mm} = -0.30$, which meets the **Smith-Modified Sgarbossa Rule 3 ($\le -0.25$)** [@smith_2012]. This has high specificity (~90--99%) and ~80% sensitivity for acute coronary occlusion (OMI) and mandates immediate reperfusion activation.
+- **Why distractors are wrong:** (A) ignores excessive discordance; (C) delays time-critical myocardial salvage; (D) chronic LV aneurysm does not explain acute ischemic pain with excessive ST/S discordance; (E) Cabrera's sign indicates *old* MI in LBBB, not acute OMI.
+:::
+:::
+
+::: {.callout-note title="Question 2 (STEMI Equivalents)"}
+A 58-year-old woman presents 2 hours after a 25-minute episode of exertional chest tightness that has completely resolved at rest. She is currently pain-free with normal vitals. Her 12-lead ECG shows sinus rhythm at 68 bpm, normal R-wave progression, QTc 465 ms, and **deep, symmetric T-wave inversions in $V_2$--$V_4$**. High-sensitivity troponin I is mildly elevated. What is the most appropriate next step?
+
+A. Arrange an outpatient exercise treadmill stress test within 48 hours.
+B. Administer IV fibrinolysis immediately.
+C. Admit for anti-ischemic therapy and urgent coronary angiography; strictly avoid stress testing.
+D. Diagnose benign juvenile T-wave inversion and discharge with NSAIDs.
+E. Obtain a CT pulmonary angiogram as the primary diagnostic test.
+
+::: {.callout-tip title="Answer & Rationale" collapse="true"}
+**Correct Answer: C.**
+
+- **Rationale:** Pain-free presentation after recent angina + preserved precordial R waves + deep symmetric T-wave inversions in $V_2$--$V_4$ + prolonged QTc ($>$ 425 ms) defines **Wellens Syndrome Type B**, indicating critical **proximal LAD stenosis** following transient spontaneous reperfusion. Urgent coronary angiography is required.
+- **Why distractors are wrong:** (A) Stress testing is **strictly contraindicated** because provoking demand ischemia in critical proximal LAD stenosis can precipitate massive anterior STEMI or VF arrest; (B) fibrinolysis is not indicated in spontaneously reperfused non-ST-elevation Wellens; (D) juvenile TWI occurs in individuals $<$ 16 yr with normal QTc; (E) PE typically produces sinus tachycardia and simultaneous anterior + inferior TWI.
+:::
+:::
+
+::: {.callout-note title="Question 3 (Technical Artifacts & Lead Reversal)"}
+A routine preoperative 12-lead ECG in an asymptomatic 49-year-old man shows an **inverted P wave, negative QRS, and inverted T wave in Lead I**, an **upright P and QRS in aVR**, and completely normal progressive increase in R-wave amplitude from $V_1$ through $V_6$. What is the most likely explanation?
+
+A. Dextrocardia with *situs inversus totalis*.
+B. Left-arm and right-arm (LA--RA) limb electrode reversal.
+C. Right-arm and right-leg (RA--RL) electrode reversal.
+D. Acute high-lateral myocardial infarction with right axis deviation.
+E. Severe right ventricular hypertrophy from undiagnosed pulmonary hypertension.
+
+::: {.callout-tip title="Answer & Rationale" collapse="true"}
+**Correct Answer: B.**
+
+- **Rationale:** **LA--RA reversal** flips Lead I ($-I$), swaps Leads II/III and aVR/aVL, but leaves the precordial leads ($V_1$--$V_6$) completely unaffected.
+- **Why distractors are wrong:** (A) Dextrocardia reverses *both* Lead I and precordial R-wave progression (tall R in $V_1$ diminishing toward $V_6$); (C) RA--RL swap produces a near-flatline Lead II; (D, E) neither inverts the sinus P wave in Lead I while making aVR completely upright.
+:::
+:::
+
+::: {.callout-note title="Question 4 (Wide-Complex Tachycardia)"}
+A 66-year-old man with a history of anterior MI 4 years ago presents with palpitations. BP is 118/74 mmHg, HR is 168 bpm. His 12-lead ECG shows a regular wide-complex tachycardia (QRS 160 ms) with a **dominant initial R wave in Lead aVR** and an **R-wave peak time (RWPT) in Lead II of 65 ms**. Which diagnosis and initial treatment are most appropriate?
+
+A. SVT with aberrant conduction; give IV verapamil 5 mg.
+B. Ventricular tachycardia; administer IV procainamide or amiodarone (or synchronized cardioversion).
+C. Sinus tachycardia with pre-existing LBBB; administer IV fluid bolus.
+D. Pre-excited atrial fibrillation; administer IV digoxin.
+E. Atrial flutter with 2:1 conduction; perform carotid sinus massage only.
+
+::: {.callout-tip title="Answer & Rationale" collapse="true"}
+**Correct Answer: B.**
+
+- **Rationale:** Prior MI confers $>$ 90% pretest probability of VT; both **Vereckei Step 1** (dominant initial R in aVR) [@vereckei_2008] and **Pava Lead II RWPT $\ge$ 50 ms** [@pava_2010] independently confirm **monomorphic VT** (and Basel criteria $\ge$ 2/3 are positive). Stable monomorphic VT is managed with **IV procainamide** (preferred in non-severe HF), **IV amiodarone**, or **synchronized DC cardioversion**.
+- **Why distractors are wrong:** (A) Verapamil in VT causes severe hypotension and VF arrest; (C) lacks sinus P waves and meets VT morphology criteria; (D) regular rhythm excludes AF; (E) flutter at 2:1 rarely reaches 168 bpm with dominant R in aVR and RWPT 65 ms.
+:::
+:::
+
+::: {.callout-note title="Question 5 (Bradyarrhythmias & AV Block)"}
+A 71-year-old man presents after an episode of sudden syncope. ECG shows regular P waves at 84 bpm, a **constant PR interval of 170 ms** on conducted beats, a QRS width of 144 ms (RBBB morphology), and sudden intermittent non-conducted P waves occurring every 3rd or 4th beat without prior PR lengthening. Which statement regarding acute management is correct?
+
+A. IV atropine is first-line definitive therapy because this block is located within the AV node.
+B. This represents Mobitz Type I (Wenckebach) block and requires only outpatient Holter monitoring.
+C. This represents infranodal Mobitz Type II block; prepare transcutaneous pacing because atropine may worsen the block.
+D. Immediate DC cardioversion is indicated.
+E. Digoxin should be initiated to regularize ventricular conduction.
+
+::: {.callout-tip title="Answer & Rationale" collapse="true"}
+**Correct Answer: C.**
+
+- **Rationale:** Constant PR intervals with sudden dropped QRS complexes and wide baseline QRS define **Mobitz Type II second-degree AV block**, which localizes to the **infranodal His--Purkinje system** and carries high risk of sudden complete heart block/asystole. **Atropine** speeds SA nodal firing without improving infranodal conduction, which can paradoxically **worsen the conduction ratio** (e.g., from 3:2 to 3:1). Apply transcutaneous pacing pads immediately and arrange permanent pacemaker implantation [@glikson_2021].
+- **Why distractors are wrong:** (A, B) describe AV nodal Mobitz I; (D) cardioversion is for tachyarrhythmias; (E) digoxin worsens AV conduction block.
+:::
+:::
+
+::: {.callout-note title="Question 6 (Toxicology & Tropical Medicine)"}
+A 38-year-old farmer from rural Bali is brought to the ED 4 hours after intentional ingestion of an **organophosphate insecticide**. After aggressive IV atropinization resolves his bronchorrhea and bradycardia, his telemetry monitor at hour 18 shows frequent PVCs and a **QTc (Fridericia) of 560 ms**. Which arrhythmia is he at highest immediate risk for, and what is the priority preventive measure?
+
+A. Typical AVNRT; administer IV adenosine.
+B. Torsades de Pointes; optimize serum $\text{K}^+$ ($>$ 4.0--4.5 mEq/L) and $\text{Mg}^{2+}$, keep IV $\text{MgSO}_4$ ready, and avoid QT-prolonging drugs.
+C. Atrial flutter; initiate oral flecainide.
+D. Complete heart block from Na-channel blockade; administer IV sodium bicarbonate.
+E. Brugada Type 1 VF; administer IV calcium gluconate.
+
+::: {.callout-tip title="Answer & Rationale" collapse="true"}
+**Correct Answer: B.**
+
+- **Rationale:** Organophosphate poisoning frequently causes **delayed marked QTc prolongation** (24--72 hours post-exposure), predisposing to **Torsades de Pointes (TdP)**. Aggressive electrolyte repletion ($\text{K}^+ > 4.0$--4.5 mEq/L, $\text{Mg}^{2+} > 2.0$ mg/dL), avoiding QT-prolonging drugs (e.g., haloperidol, ondansetron, fluoroquinolones), and immediate IV $\text{MgSO}_4$ 2 g for runs of TdP are life-saving.
+- **Why distractors are wrong:** (A, C) Flecainide worsens conduction/arrhythmias; (D) organophosphates are not Na-channel blockers (unlike TCAs); (E) calcium gluconate treats hyperkalemia, not TdP.
+:::
+:::
+
+::: {.callout-note title="Question 7 (Cardiac Devices & Magnet Response)"}
+A 68-year-old man with ischemic cardiomyopathy and a dual-chamber **ICD** receives **four painful shocks within 15 minutes** while awake and hemodynamically stable (BP 126/78 mmHg). Telemetry reveals **atrial fibrillation with rapid ventricular response at 185 bpm** triggering inappropriate shocks. You place a clinical donut magnet directly over the ICD generator. What is the expected effect?
+
+A. The ICD switches immediately to asynchronous DOO pacing at 85 bpm while shock therapy remains active.
+B. Anti-tachycardia pacing (ATP) and shock therapies are temporarily suspended; bradycardia pacing mode is unchanged.
+C. The ICD permanently deactivates and requires generator replacement.
+D. Both pacing and defibrillation functions are completely turned off.
+E. The ICD delivers one final synchronized cardioversion shock to restore sinus rhythm.
+
+::: {.callout-tip title="Answer & Rationale" collapse="true"}
+**Correct Answer: B.**
+
+- **Rationale:** Placing a magnet over an **ICD** temporarily **suspends tachyarrhythmia detection and shock/ATP delivery** for as long as the magnet remains over the header, without altering the underlying bradycardia pacing mode [@glikson_2021]. This is the fastest bedside rescue for **inappropriate ICD shocks** (AF with RVR or lead-noise oversensing). Continuous external defibrillator monitoring is mandatory while the magnet is in place.
+- **Why distractors are wrong:** (A) Asynchronous DOO pacing is the response of a *pacemaker*, not an ICD; (C, D, E) are physiologically inaccurate.
+:::
+:::
+
+::: {.callout-note title="Question 8 (Electrolytes & Tropical Endocrinology)"}
+A 29-year-old Indonesian man awakens at 4:00 AM unable to move his legs or arms after eating a large late-night rice meal. He reports 3 months of weight loss and heat intolerance. Exam shows flaccid quadriparesis with diminished reflexes and mild thyromegaly. His 12-lead ECG reveals **sinus tachycardia at 116 bpm, PR interval 220 ms, diffuse ST depression, flattened T waves, and giant U waves in $V_2$--$V_4$**. Which laboratory abnormality and critical management pitfall apply?
+
+A. Severe hyperkalemia; give immediate IV calcium gluconate and insulin-dextrose.
+B. Severe hypokalemia (thyrotoxic periodic paralysis); replete $\text{K}^+$ cautiously with close monitoring to avoid **rebound hyperkalemia**, and give non-selective beta-blocker (propranolol).
+C. Severe hypocalcemia; give IV calcium chloride infusion.
+D. Digoxin toxicity; administer digoxin-specific Fab fragments.
+E. Acute anterior STEMI; activate primary PCI immediately.
+
+::: {.callout-tip title="Answer & Rationale" collapse="true"}
+**Correct Answer: B.**
+
+- **Rationale:** **Thyrotoxic periodic paralysis (TPP)** predominantly affects young Asian men and is triggered by high-carbohydrate meals (insulin + thyroid hormone hyperactivate skeletal muscle $\text{Na}^+/\text{K}^+$-ATPase, driving intracellular $\text{K}^+$ shift) [@kung_2006]. The classic ECG shows **sinus tachycardia + 1st-degree AVB + ST depression + giant U waves**. Because total body potassium is *normal*, overly aggressive KCl infusion risks severe **rebound hyperkalemia** once potassium shifts back extracellularly; combine **cautious KCl repletion** with **propranolol** (blocks $\beta_2$-mediated intracellular shift).
+- **Why distractors are wrong:** (A) Insulin-dextrose would lethally worsen hypokalemia; (C) hypocalcemia prolongs the flat ST segment without giant U waves; (D, E) do not match the clinical-ECG syndrome.
+:::
+:::
+
+### Recommended Textbooks, Guidelines, and Board Question Banks
+
+| Resource Category | Reference / Platform | High-Yield Focus for IM & Cardiology Residents |
+| :--- | :--- | :--- |
+| **Guidelines & Scientific Statements** | **AHA/ACCF/HRS ECG Standardization Parts I--VI** [@kligfield_2007; @hancock_2009; @rautaharju_2009; @surawicz_2009; @wagner_2009] | Definitive criteria for filtering, intervals, LVH, BBB, QT measurement, and acute ischemia. |
+| **Guidelines & Scientific Statements** | **Fourth Universal Definition of MI (2018)** [@thygesen_2018]; **2023 ESC ACS** [@byrne_2023]; **2025 ACC/AHA ACS** [@rao_2025] | Contemporary ST-elevation thresholds, posterior/RVMI leads, and reperfusion timing. |
+| **Guidelines & Scientific Statements** | **ESC Arrhythmia & Pacing Guidelines** [@brugada_2020; @glikson_2021; @zeppenfeld_2022] | Evidence-based management of SVT, VA/SCD, channelopathies, and pacemakers/CRT. |
+| **Core Textbooks** | **Chou's Electrocardiography in Clinical Practice** [@surawicz_2008]; **Marriott's Practical Electrocardiography** [@wagner_2021]; **Goldberger's Clinical Electrocardiography** [@goldberger_2018] | Comprehensive electrophysiologic reference (Chou), practical morphology (Marriott), and systematic bedside synthesis (Goldberger). |
+| **OMI & Emergency ECG** | **Dr. Smith's ECG Blog** (`hqmeded-ecg.blogspot.com`); **LITFL ECG Library** (`litfl.com`); **ECG Weekly** (Amal Mattu) | Unrivaled real-world pattern recognition for subtle OMI, Modified Sgarbossa, WCT, and STEMI mimics. |
+| **Board Question Banks** | **O'Keefe's Complete Guide to ECGs**; **MKSAP / UWorld IM**; **ECGWave / Wave-Maven** (`ecg.bidmc.harvard.edu`) | Timed board-format 12-lead coding drills aligned with ABIM/PAPDI and cardiology fellowship exams. |
+
+: Curated study resources, clinical guidelines, and ECG question banks. {#tbl-study-refs .striped .hover tbl-colwidths="[22,38,40]"}
+
+::: {.callout-tip title="Retention Strategy: Dual Coding & Spaced Repetition"}
+ECG mastery is a visual-motor recognition skill that decays rapidly with passive reading. Pair each diagnostic threshold above with a **concrete visual tracing** (*Dual Coding*) and convert your daily ward misses (e.g., subtle reciprocal aVL depression, de Winter T waves, CRT loss of $V_1$ R wave) into **image-occlusion Anki flashcards** scheduled with **FSRS (Free Spaced Repetition Scheduler)**. Reviewing 5--10 real 12-lead tracings daily with active clinical commitment (*"Reperfusion now vs. Serial ECG?"*) outperforms marathon textbook sessions before board exams.
+:::
