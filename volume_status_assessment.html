@@ -494,7 +494,7 @@ window.Quarto = {
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
   <a href="./thoracic_usg.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text"><span class="chapter-number">19</span>&nbsp; <span class="chapter-title">Thoracic Ultrasound</span></span></a>
+ <span class="menu-text"><span class="chapter-number">19</span>&nbsp; <span class="chapter-title">Thoracic &amp; Lung Ultrasonography</span></span></a>
   </div>
 </li>
           <li class="sidebar-item">
@@ -989,6 +989,7 @@ window.Quarto = {
   <li><a href="#blood-chemistry-hemoconcentration-and-perfusion-indices" id="toc-blood-chemistry-hemoconcentration-and-perfusion-indices" class="nav-link" data-scroll-target="#blood-chemistry-hemoconcentration-and-perfusion-indices"><span class="header-section-number">42.4.1</span> 4.1 Blood Chemistry, Hemoconcentration, and Perfusion Indices</a></li>
   <li><a href="#urinary-indices-and-diuretic-response-metrics" id="toc-urinary-indices-and-diuretic-response-metrics" class="nav-link" data-scroll-target="#urinary-indices-and-diuretic-response-metrics"><span class="header-section-number">42.4.2</span> 4.2 Urinary Indices and Diuretic Response Metrics</a></li>
   <li><a href="#cardiac-and-vascular-congestion-biomarkers" id="toc-cardiac-and-vascular-congestion-biomarkers" class="nav-link" data-scroll-target="#cardiac-and-vascular-congestion-biomarkers"><span class="header-section-number">42.4.3</span> 4.3 Cardiac and Vascular Congestion Biomarkers</a></li>
+  <li><a href="#pocket-bedside-volume-natriuretic-and-osmolarity-formulas" id="toc-pocket-bedside-volume-natriuretic-and-osmolarity-formulas" class="nav-link" data-scroll-target="#pocket-bedside-volume-natriuretic-and-osmolarity-formulas"><span class="header-section-number">42.4.4</span> 4.4 Pocket Bedside Volume, Natriuretic, and Osmolarity Formulas</a></li>
   </ul></li>
   <li><a href="#sec-volume-scores" id="toc-sec-volume-scores" class="nav-link" data-scroll-target="#sec-volume-scores"><span class="header-section-number">42.5</span> 5. Integrated Clinical &amp; Multimodal Scoring Systems (Acute &amp; Chronic)</a>
   <ul class="collapse">
@@ -1000,6 +1001,7 @@ window.Quarto = {
   <li><a href="#differentiating-true-hypovolemia-distributive-vasoplegia-and-third-spacing" id="toc-differentiating-true-hypovolemia-distributive-vasoplegia-and-third-spacing" class="nav-link" data-scroll-target="#differentiating-true-hypovolemia-distributive-vasoplegia-and-third-spacing"><span class="header-section-number">42.6.1</span> 6.1 Differentiating True Hypovolemia, Distributive Vasoplegia, and Third-Spacing</a></li>
   <li><a href="#the-paradigm-shift-fluid-responsiveness-neq-fluid-requirement" id="toc-the-paradigm-shift-fluid-responsiveness-neq-fluid-requirement" class="nav-link" data-scroll-target="#the-paradigm-shift-fluid-responsiveness-neq-fluid-requirement"><span class="header-section-number">42.6.2</span> 6.2 The Paradigm Shift: Fluid Responsiveness <span class="math inline">\(\neq\)</span> Fluid Requirement</a></li>
   <li><a href="#tropical-indonesian-clinical-nuances-in-acute-volume-assessment" id="toc-tropical-indonesian-clinical-nuances-in-acute-volume-assessment" class="nav-link" data-scroll-target="#tropical-indonesian-clinical-nuances-in-acute-volume-assessment"><span class="header-section-number">42.6.3</span> 6.3 Tropical &amp; Indonesian Clinical Nuances in Acute Volume Assessment</a></li>
+  <li><a href="#non-sepsis-acute-resuscitation-scenarios-geriatric-dehydration" id="toc-non-sepsis-acute-resuscitation-scenarios-geriatric-dehydration" class="nav-link" data-scroll-target="#non-sepsis-acute-resuscitation-scenarios-geriatric-dehydration"><span class="header-section-number">42.6.4</span> 6.4 Non-Sepsis Acute Resuscitation Scenarios &amp; Geriatric Dehydration</a></li>
   </ul></li>
   <li><a href="#sec-volume-chronic" id="toc-sec-volume-chronic" class="nav-link" data-scroll-target="#sec-volume-chronic"><span class="header-section-number">42.7</span> 7. Chronic Volume Overload and Complex Edematous States</a>
   <ul class="collapse">
@@ -1096,7 +1098,7 @@ window.Quarto = {
 <li><strong>Transcellular Fluid (~1–2%):</strong> Pleural, peritoneal, pericardial, cerebrospinal, and gastrointestinal secretions—negligible in health, but massive in third-spacing states (ascites, dengue serositis, pancreatitis).</li>
 </ul></li>
 </ul>
-<div class="cell">
+<div class="cell" data-original.code="[&quot;op <- par(no.readonly = TRUE)&quot;,&quot;on.exit(par(op))&quot;,&quot;par(mfrow = c(1, 2), mar = c(4.2, 4.2, 3.2, 1.2), bg = &quot;white&quot;, col.axis = &quot;#222222&quot;, col.lab = &quot;#222222&quot;)&quot;,&quot;&quot;,&quot;# --- Panel A: Body Fluid Compartments (Stacked Horizontal Architecture) ---&quot;,&quot;plot(0, 0, type = &quot;n&quot;, xlim = c(0, 100), ylim = c(0.4, 3.8),&quot;,&quot;     xlab = &quot;Percentage of Lean Body Weight (%)&quot;, ylab = &quot;&quot;, yaxt = &quot;n&quot;,&quot;,&quot;     main = &quot;A. Normal Fluid Compartments (70-kg Adult)&quot;, cex.main = 1.05, bty = &quot;l&quot;)&quot;,&quot;&quot;,&quot;# Row 3: Total Body Mass&quot;,&quot;rect(0, 2.9, 60, 3.55, col = &quot;#2b6cb0&quot;, border = &quot;white&quot;, lwd = 1.5)&quot;,&quot;rect(60, 2.9, 100, 3.55, col = &quot;#cbd5e0&quot;, border = &quot;white&quot;, lwd = 1.5)&quot;,&quot;text(30, 3.22, &quot;TBW: 60% (~42 L)&quot;, col = &quot;white&quot;, font = 2, cex = 0.85)&quot;,&quot;text(80, 3.22, &quot;Solids: 40%&quot;, col = &quot;#1a202c&quot;, font = 2, cex = 0.82)&quot;,&quot;&quot;,&quot;# Row 2: ICF vs ECF&quot;,&quot;rect(0, 1.85, 40, 2.5, col = &quot;#3182ce&quot;, border = &quot;white&quot;, lwd = 1.5)&quot;,&quot;rect(40, 1.85, 60, 2.5, col = &quot;#ed8936&quot;, border = &quot;white&quot;, lwd = 1.5)&quot;,&quot;text(20, 2.17, &quot;ICF: 40%\n(~28 L)&quot;, col = &quot;white&quot;, font = 2, cex = 0.80)&quot;,&quot;text(50, 2.17, &quot;ECF: 20%\n(~14 L)&quot;, col = &quot;white&quot;, font = 2, cex = 0.78)&quot;,&quot;&quot;,&quot;# Row 1: ECF Subcompartments&quot;,&quot;rect(40, 0.8, 55, 1.45, col = &quot;#f6ad55&quot;, border = &quot;white&quot;, lwd = 1.5)&quot;,&quot;rect(55, 0.8, 60, 1.45, col = &quot;#c53030&quot;, border = &quot;white&quot;, lwd = 1.5)&quot;,&quot;text(47.5, 1.12, &quot;Interstitial\n15% (~10.5 L)&quot;, col = &quot;#1a202c&quot;, font = 2, cex = 0.72)&quot;,&quot;arrows(71, 1.12, 60.5, 1.12, length = 0.08, col = &quot;#c53030&quot;, lwd = 1.4)&quot;,&quot;text(72, 1.12, &quot;Plasma 5%\n(~3.5 L)&quot;, adj = 0, col = &quot;#9b2c2c&quot;, font = 2, cex = 0.76)&quot;,&quot;&quot;,&quot;# Connector guides&quot;,&quot;segments(c(0, 60), 2.9, c(0, 60), 2.5, lty = 3, col = &quot;#718096&quot;)&quot;,&quot;segments(c(40, 60), 1.85, c(40, 60), 1.45, lty = 3, col = &quot;#718096&quot;)&quot;,&quot;axis(2, at = c(1.12, 2.17, 3.22), labels = c(&quot;ECF Split&quot;, &quot;ICF/ECF&quot;, &quot;Total&quot;), las = 1, tick = FALSE, cex.axis = 0.85)&quot;,&quot;&quot;,&quot;# --- Panel B: TBW vs EABV Paradox ---&quot;,&quot;states <- c(&quot;Normal&quot;, &quot;Acute\nHemorrhage&quot;, &quot;Congestive\nADHF&quot;, &quot;Cirrhosis /\nHRS-AKI&quot;)&quot;,&quot;mat <- rbind(&quot;,&quot;  TBW  = c(100,  75, 135, 140),&quot;,&quot;  EABV = c(100,  65,  70,  60)&quot;,&quot;)&quot;,&quot;bp <- barplot(mat, beside = TRUE, names.arg = states, ylim = c(0, 165),&quot;,&quot;              col = c(&quot;#2b6cb0&quot;, &quot;#c53030&quot;), border = NA, las = 1,&quot;,&quot;              ylab = &quot;Relative Volume (% of Normal)&quot;,&quot;,&quot;              main = &quot;B. TBW vs. EABV Clinical Paradox&quot;, cex.main = 1.05, cex.names = 0.80)&quot;,&quot;abline(h = 100, lty = 2, col = &quot;#718096&quot;)&quot;,&quot;legend(&quot;topleft&quot;, legend = c(&quot;Total Body Water (TBW)&quot;, &quot;Effective Arterial Blood Volume (EABV)&quot;),&quot;,&quot;       fill = c(&quot;#2b6cb0&quot;, &quot;#c53030&quot;), bty = &quot;n&quot;, cex = 0.78)&quot;]">
 <div class="cell-output-display">
 <div id="fig-fluid-compartments" class="quarto-float quarto-figure quarto-figure-center anchored">
 <figure class="quarto-float quarto-float-fig figure">
@@ -1577,6 +1579,61 @@ Table&nbsp;42.5: Extended anesthesiology and intensive care dynamic hemodynamic 
 </div>
 </div>
 </section>
+<section id="resource-limited-alternative-bedside-dynamic-surrogates" class="level4" data-number="42.2.3.2">
+<h4 data-number="42.2.3.2" class="anchored" data-anchor-id="resource-limited-alternative-bedside-dynamic-surrogates"><span class="header-section-number">42.2.3.2</span> Resource-Limited &amp; Alternative Bedside Dynamic Surrogates</h4>
+<p>When invasive arterial lines, calibrated cardiac output monitors, or apical 5-chamber acoustic windows (LVOT-VTI) are unavailable—a frequent reality in Indonesian EDs, wards, and COPD/post-laparotomy ICUs—validated low-cost or alternative-window dynamic surrogates preserve diagnostic accuracy during a Passive Leg Raise (PLR):</p>
+<div id="tbl-lowcost-dynamic" class="striped hover quarto-float quarto-figure quarto-figure-center anchored" data-tbl-colwidths="[22,26,18,34]">
+<figure class="quarto-float quarto-float-tbl figure">
+<figcaption class="quarto-float-caption-top quarto-float-caption quarto-float-tbl" id="tbl-lowcost-dynamic-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+Table&nbsp;42.6: Low-cost and alternative-window dynamic surrogates for fluid responsiveness during Passive Leg Raising (PLR).
+</figcaption>
+<div aria-describedby="tbl-lowcost-dynamic-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<table class="table-striped table-hover caption-top table">
+<colgroup>
+<col style="width: 22%">
+<col style="width: 26%">
+<col style="width: 18%">
+<col style="width: 34%">
+</colgroup>
+<thead>
+<tr class="header">
+<th style="text-align: left;">Dynamic Surrogate</th>
+<th style="text-align: left;">Bedside Acquisition</th>
+<th style="text-align: left;">Positive Cutoff</th>
+<th style="text-align: left;">Diagnostic Accuracy &amp; Practical Caveats</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: left;"><strong>Pulse-Oximeter Perfusion Index (<span class="math inline">\(\Delta\text{PI}\)</span>-PLR)</strong> <span class="citation" data-cites="beurton_2019">(<a href="#ref-beurton_2019" role="doc-biblioref">Beurton et al. 2019</a>)</span></td>
+<td style="text-align: left;">Read continuous <strong>PI</strong> (AC/DC ratio) on a standard pulse oximeter before and 60 s after PLR</td>
+<td style="text-align: left;"><strong><span class="math inline">\(\Delta\text{PI} &gt; +9\%\)</span></strong></td>
+<td style="text-align: left;"><strong>Sens 91%, Spec 79%, AUROC 0.89</strong> for <span class="math inline">\(\Delta\text{CO} &gt; 10\%\)</span> (least significant change 1.2%). Zero extra cost; unreliable in severe vasoconstriction, hypothermia, or motion artifact.</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;"><strong>Capillary Refill Time Response (<span class="math inline">\(\Delta\text{CRT}\)</span>-PLR)</strong> <span class="citation" data-cites="jacquet_lagreze_2019">(<a href="#ref-jacquet_lagreze_2019" role="doc-biblioref">Jacquet-Lagrèze et al. 2019</a>)</span></td>
+<td style="text-align: left;">Standardized glass-slide CRT before and at 60 s of PLR</td>
+<td style="text-align: left;"><strong>CRT shortening <span class="math inline">\(\ge 27\%\)</span></strong></td>
+<td style="text-align: left;"><strong>Sens 87%, Spec 100%, AUROC 0.94</strong> for predicting peripheral perfusion improvement after 500 mL fluid bolus. Directly links macro-preload to microcirculation.</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;"><strong>Common Carotid Artery Doppler (<span class="math inline">\(\Delta\text{CF-VTI}\)</span> / <span class="math inline">\(\Delta\text{CBF}\)</span> / cCFT)</strong> <span class="citation" data-cites="kearney_2022">(<a href="#ref-kearney_2022" role="doc-biblioref">Kearney et al. 2022</a>)</span></td>
+<td style="text-align: left;">Linear probe over common carotid artery before and during PLR</td>
+<td style="text-align: left;"><strong><span class="math inline">\(\Delta\text{CBF} \ge 20\%\)</span></strong> or <strong><span class="math inline">\(\Delta\text{CF-VTI} \ge 11\%\)</span></strong></td>
+<td style="text-align: left;">Carotid blood flow <span class="math inline">\(\ge 20\%\)</span> yields <strong>Sens 94%, Spec 86%</strong> (CF-VTI <span class="math inline">\(\ge 11\%\)</span> AUROC 0.87). Avoid in significant carotid stenosis or arrhythmias without multi-beat averaging.</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;"><strong>Subcostal RVOT-VTI (<span class="math inline">\(\Delta\text{RVOT-VTI}\)</span>-PLR)</strong></td>
+<td style="text-align: left;">Phased-array subcostal short-axis view above pulmonary valve before and at 60 s of PLR</td>
+<td style="text-align: left;"><strong><span class="math inline">\(\Delta\text{RVOT-VTI} \ge 15\%\)</span></strong></td>
+<td style="text-align: left;">Rescue echo window when hyperinflated lungs (COPD/PEEP), obesity, or chest dressings prevent apical 5-chamber LVOT-VTI acquisition.</td>
+</tr>
+</tbody>
+</table>
+</div>
+</figure>
+</div>
+</section>
 </section>
 <section id="standardized-wardicu-reporting-templates-video-guides" class="level3" data-number="42.2.4">
 <h3 data-number="42.2.4" class="anchored" data-anchor-id="standardized-wardicu-reporting-templates-video-guides"><span class="header-section-number">42.2.4</span> 2.4 Standardized Ward/ICU Reporting Templates &amp; Video Guides</h3>
@@ -1682,7 +1739,7 @@ Figure&nbsp;42.9: Subcostal Doppler ultrasound of the inferior vena cava (IVC) u
 <div id="tbl-vexus-criteria" class="striped hover quarto-float quarto-figure quarto-figure-center anchored" data-tbl-colwidths="[18,20,18,20,24]">
 <figure class="quarto-float quarto-float-tbl figure">
 <figcaption class="quarto-float-caption-top quarto-float-caption quarto-float-tbl" id="tbl-vexus-criteria-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
-Table&nbsp;42.6: Stepwise Venous Excess Ultrasound (VExUS) Doppler waveform interpretation and organ-specific pitfalls <span class="citation" data-cites="beaubien_souligny_2020 koratala_2024">(<a href="#ref-beaubien_souligny_2020" role="doc-biblioref">Beaubien-Souligny et al. 2020</a>; <a href="#ref-koratala_2024" role="doc-biblioref">Koratala et al. 2024</a>)</span>.
+Table&nbsp;42.7: Stepwise Venous Excess Ultrasound (VExUS) Doppler waveform interpretation and organ-specific pitfalls <span class="citation" data-cites="beaubien_souligny_2020 koratala_2024">(<a href="#ref-beaubien_souligny_2020" role="doc-biblioref">Beaubien-Souligny et al. 2020</a>; <a href="#ref-koratala_2024" role="doc-biblioref">Koratala et al. 2024</a>)</span>.
 </figcaption>
 <div aria-describedby="tbl-vexus-criteria-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
 <table class="table-striped table-hover caption-top table">
@@ -1785,8 +1842,66 @@ Figure&nbsp;42.13: Stepwise Venous Excess Ultrasound (VExUS) grading system inte
 </figure>
 </div>
 </section>
-<section id="lung-ultrasound-lus-and-focused-cardiac-ultrasound-focus" class="level4" data-number="42.3.1.3">
-<h4 data-number="42.3.1.3" class="anchored" data-anchor-id="lung-ultrasound-lus-and-focused-cardiac-ultrasound-focus"><span class="header-section-number">42.3.1.3</span> Lung Ultrasound (LUS) and Focused Cardiac Ultrasound (FoCUS)</h4>
+<section id="quantitative-venous-stasis-indices-common-femoral-vein-quick-vexus-and-reproducibility" class="level4" data-number="42.3.1.3">
+<h4 data-number="42.3.1.3" class="anchored" data-anchor-id="quantitative-venous-stasis-indices-common-femoral-vein-quick-vexus-and-reproducibility"><span class="header-section-number">42.3.1.3</span> Quantitative Venous Stasis Indices, Common Femoral Vein (“Quick VExUS”), and Reproducibility</h4>
+<p>Standard ordinal VExUS grading (Grades 0–3) can miss partial decongestion responses and faces technical barriers in obese, post-laparotomy, or tachycardic patients. Four refinements improve bedside precision <span class="citation" data-cites="koratala_2024">(<a href="#ref-koratala_2024" role="doc-biblioref">Koratala et al. 2024</a>)</span>:</p>
+<div id="tbl-vexus-quantitative" class="striped hover quarto-float quarto-figure quarto-figure-center anchored" data-tbl-colwidths="[21,26,27,26]">
+<figure class="quarto-float quarto-float-tbl figure">
+<figcaption class="quarto-float-caption-top quarto-float-caption quarto-float-tbl" id="tbl-vexus-quantitative-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+Table&nbsp;42.8: Quantitative venous congestion indices, Common Femoral Vein Doppler, and serial multi-organ POCUS tracking.
+</figcaption>
+<div aria-describedby="tbl-vexus-quantitative-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<table class="table-striped table-hover caption-top table">
+<colgroup>
+<col style="width: 21%">
+<col style="width: 26%">
+<col style="width: 27%">
+<col style="width: 26%">
+</colgroup>
+<thead>
+<tr class="header">
+<th style="text-align: left;">Parameter / Adjunct</th>
+<th style="text-align: left;">Formula or Bedside Definition</th>
+<th style="text-align: left;">Clinical Threshold &amp; Advantage</th>
+<th style="text-align: left;">Key Technical / Interpretive Pitfall</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: left;"><strong>Renal Venous Stasis Index (RVSI)</strong> <span class="citation" data-cites="iida_2016">(<a href="#ref-iida_2016" role="doc-biblioref">Iida et al. 2016</a>)</span></td>
+<td style="text-align: left;"><span class="math inline">\(\text{RVSI} = \dfrac{\text{Duration of absent venous flow}}{\text{Total cardiac cycle duration}}\)</span></td>
+<td style="text-align: left;">Continuous scale (<span class="math inline">\(0\)</span> to <span class="math inline">\(1\)</span>); <strong><span class="math inline">\(\text{RVSI} &gt; 0.50\)</span></strong> tracks severe renal congestion and captures gradual diuretic response before categorical VExUS grade shifts</td>
+<td style="text-align: left;">Lowest individual inter-rater reliability among VExUS vessels (<span class="math inline">\(\kappa \approx 0.32\)</span>, ICC <span class="math inline">\(0.48\)</span>) due to small interlobar vessel caliber and respiratory motion.</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;"><strong>Hepatic Venous Stasis Index (HVSI)</strong></td>
+<td style="text-align: left;"><span class="math inline">\(\text{HVSI} = \dfrac{\text{HV stasis/reversal time}}{\text{Total HV cardiac cycle time}}\)</span></td>
+<td style="text-align: left;">Quantifies duration of hepatic venous stasis/reversal; correlates with RAP, BNP, and cardiac events</td>
+<td style="text-align: left;">Distorted by severe tricuspid regurgitation (systolic reversal independent of volume) and cirrhosis (blunted phasicity).</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;"><strong>Common Femoral Vein (CFV) Doppler (“Quick VExUS”)</strong></td>
+<td style="text-align: left;">Linear probe over inguinal CFV at end-expiration (avoid excess probe compression)</td>
+<td style="text-align: left;">Normal: continuous respirophasic flow. <strong>Cardiophasic pulsatility</strong> or <strong>retrograde velocity <span class="math inline">\(&gt; 10\)</span> cm/s</strong> predicts <strong><span class="math inline">\(\text{CVP} &gt; 12\)</span> mmHg</strong> (Sens 80.5%, Spec 71.2%)</td>
+<td style="text-align: left;">Rapid 30-second alternative when abdominal dressings, bowel gas, or tense ascites block hepatic/renal views; invalid in proximal DVT, severe venous insufficiency, or pelvic mass.</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;"><strong>Serial <span class="math inline">\(\Delta\text{VExPLUs}\)</span> / VExLUS Trajectory</strong></td>
+<td style="text-align: left;">Paired longitudinal tracking of <strong>VExUS grade + LUS B-lines</strong> (admission vs.&nbsp;48–72 h / pre-discharge)</td>
+<td style="text-align: left;">Tracks both right-sided visceral and left-sided pulmonary decongestion dynamically; residual ultrasound congestion persists in ~40% of clinically “dry” discharges</td>
+<td style="text-align: left;">Single static scan at admission is less actionable than serial trajectory after diuretics or ultrafiltration.</td>
+</tr>
+</tbody>
+</table>
+</div>
+</figure>
+</div>
+<ul>
+<li><strong>Operator Reproducibility &amp; Breath-Hold Artifact:</strong> Multicenter validation shows substantial inter-rater reliability for overall VExUS grade (<span class="math inline">\(\kappa = 0.71\)</span>, ICC <span class="math inline">\(0.83\)</span>), which <strong>improves markedly when simultaneous 3-lead ECG tracing is displayed</strong> (<span class="math inline">\(\kappa = 0.75\)</span>, ICC <span class="math inline">\(0.86\)</span> with ECG vs.&nbsp;<span class="math inline">\(\kappa = 0.42\)</span>, ICC <span class="math inline">\(0.59\)</span> without ECG). <strong>Critical bedside pitfall:</strong> Instructing a patient to take a deep breath and hold it frequently triggers an inadvertent <strong>Valsalva maneuver</strong>, transiently raising intrathoracic/intra-abdominal pressure and creating <strong>false-positive hepatic/portal pulsatility</strong>—always acquire waveforms during quiet end-expiration <span class="citation" data-cites="koratala_2024">(<a href="#ref-koratala_2024" role="doc-biblioref">Koratala et al. 2024</a>)</span>.</li>
+</ul>
+</section>
+<section id="lung-ultrasound-lus-and-focused-cardiac-ultrasound-focus" class="level4" data-number="42.3.1.4">
+<h4 data-number="42.3.1.4" class="anchored" data-anchor-id="lung-ultrasound-lus-and-focused-cardiac-ultrasound-focus"><span class="header-section-number">42.3.1.4</span> Lung Ultrasound (LUS) and Focused Cardiac Ultrasound (FoCUS)</h4>
 <ul>
 <li><strong>Lung Ultrasound (LUS):</strong> Evaluates extravascular lung water (EVLW) via vertical hyperechoic <strong>B-lines</strong> (detailed scanning in <code>thoracic_usg.qmd</code>). An 8-zone protocol (rapid ED/ICU) or 28-zone quantitative B-line count (HF/dialysis trials) defines pulmonary congestion when <strong><span class="math inline">\(\ge 3\)</span> B-lines per intercostal space appear in <span class="math inline">\(\ge 2\)</span> bilateral zones</strong> <span class="citation" data-cites="lichtenstein_2008 maw_2019 zoccali_2021">(<a href="#ref-lichtenstein_2008" role="doc-biblioref">Lichtenstein and Mezière 2008</a>; <a href="#ref-maw_2019" role="doc-biblioref">Maw et al. 2019</a>; <a href="#ref-zoccali_2021" role="doc-biblioref">Zoccali et al. 2021</a>)</span>.
 <ul>
@@ -1823,6 +1938,55 @@ Figure&nbsp;42.15: Lung point-of-care ultrasound showing multiple confluent vert
 </figure>
 </div>
 </section>
+<section id="rightleft-ventricular-filling-pressure-discordance-mismatch-matrix" class="level4" data-number="42.3.1.5">
+<h4 data-number="42.3.1.5" class="anchored" data-anchor-id="rightleft-ventricular-filling-pressure-discordance-mismatch-matrix"><span class="header-section-number">42.3.1.5</span> Right–Left Ventricular Filling Pressure Discordance (“Mismatch Matrix”)</h4>
+<p>Bedside JVP, IVC, and VExUS primarily interrogate <strong>right-sided filling pressure (RAP)</strong>, whereas orthopnea and lung ultrasound B-lines reflect <strong>left-sided filling pressure (PCWP)</strong>. While RAP and PCWP move concordantly in ~75% of heart failure patients, <strong>21–25% exhibit discordant filling pressures</strong>—a pattern that <strong>physical examination alone cannot reliably distinguish</strong> and that carries worse renal and survival outcomes <span class="citation" data-cites="campbell_2011 grodin_2015">(<a href="#ref-campbell_2011" role="doc-biblioref">Campbell et al. 2011</a>; <a href="#ref-grodin_2015" role="doc-biblioref">Grodin et al. 2015</a>)</span>:</p>
+<div id="tbl-rl-discordance" class="striped hover quarto-float quarto-figure quarto-figure-center anchored" data-tbl-colwidths="[22,22,22,34]">
+<figure class="quarto-float quarto-float-tbl figure">
+<figcaption class="quarto-float-caption-top quarto-float-caption quarto-float-tbl" id="tbl-rl-discordance-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+Table&nbsp;42.9: Right-versus-left ventricular filling pressure discordance patterns demonstrating why multi-organ POCUS must pair LUS (left) with IVC/VExUS (right) <span class="citation" data-cites="campbell_2011 grodin_2015">(<a href="#ref-campbell_2011" role="doc-biblioref">Campbell et al. 2011</a>; <a href="#ref-grodin_2015" role="doc-biblioref">Grodin et al. 2015</a>)</span>.
+</figcaption>
+<div aria-describedby="tbl-rl-discordance-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<table class="table-striped table-hover caption-top table">
+<colgroup>
+<col style="width: 22%">
+<col style="width: 22%">
+<col style="width: 22%">
+<col style="width: 34%">
+</colgroup>
+<thead>
+<tr class="header">
+<th style="text-align: left;">Filling Pressure Phenotype</th>
+<th style="text-align: left;">Right Side (RAP / JVP / VExUS)</th>
+<th style="text-align: left;">Left Side (PCWP / LUS B-Lines / <span class="math inline">\(E/e'\)</span>)</th>
+<th style="text-align: left;">Clinical Prototype &amp; Management Trap</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: left;"><strong>Concordant High (~55–60%)</strong></td>
+<td style="text-align: left;">Elevated (high JVP, VExUS 2–3)</td>
+<td style="text-align: left;">Elevated (bilateral B-lines, <span class="math inline">\(E/e' &gt; 14\)</span>)</td>
+<td style="text-align: left;">Classic biventricular ADHF; decongest aggressively while monitoring perfusion.</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;"><strong>Discordant Left-Predominant (“Compensated RV”, ~10–15%)</strong></td>
+<td style="text-align: left;">Normal / Low (flat JVP, IVC <span class="math inline">\(&lt; 2.0\)</span> cm)</td>
+<td style="text-align: left;"><strong>Markedly Elevated</strong> (diffuse B-lines, flash edema)</td>
+<td style="text-align: left;">Acute ischemic LV failure, severe aortic/mitral regurgitation, hypertensive flash pulmonary edema. <strong>Trap:</strong> Normal JVP/IVC falsely reassures the clinician while the lungs flood; rely on <strong>LUS + FoCUS</strong>.</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;"><strong>Discordant Right-Predominant (“Right–Left Equalizer”, ~10–15%)</strong></td>
+<td style="text-align: left;"><strong>Markedly Elevated</strong> (JVP high, VExUS 2–3, ascites)</td>
+<td style="text-align: left;">Normal / Low (A-profile LUS)</td>
+<td style="text-align: left;">Pulmonary hypertension, severe TR, RV infarction, constrictive pericarditis. <strong>Trap:</strong> Disproportionately high RAP/PCWP ratio predicts <strong>congestive AKI and high mortality</strong> <span class="citation" data-cites="grodin_2015">(<a href="#ref-grodin_2015" role="doc-biblioref">Grodin et al. 2015</a>)</span>; aggressive blind diuresis can collapse LV preload—consider early RHC if refractory.</td>
+</tr>
+</tbody>
+</table>
+</div>
+</figure>
+</div>
+</section>
 </section>
 <section id="chest-radiography-cxr-and-objective-chronic-volume-devices" class="level3" data-number="42.3.2">
 <h3 data-number="42.3.2" class="anchored" data-anchor-id="chest-radiography-cxr-and-objective-chronic-volume-devices"><span class="header-section-number">42.3.2</span> 3.2 Chest Radiography (CXR) and Objective Chronic Volume Devices</h3>
@@ -1855,6 +2019,9 @@ Figure&nbsp;42.17: Chest radiography landmarks for vascular pedicle width (VPW) 
 </div>
 <p><img src="images/volume/cxr_kerley_b.jpg" id="fig-kerley-b" class="img-fluid" style="width:64.0%" alt="Close-up chest radiograph demonstrating horizontal peripheral Kerley B lines reflecting interlobular septal thickening in hydrostatic pulmonary congestion. Source: Wikimedia Commons, Kerley b lines (CC BY-SA 3.0)."> * <strong>Bioelectrical Impedance Analysis / Spectroscopy (BIA / BCM) &amp; BIVA:</strong> Non-invasively quantifies tissue hydration and body composition (<code>BIA_exam.qmd</code>): * <strong>Body Composition Monitor (BCM / Multi-Frequency BIS):</strong> Quantifies <strong>Overhydration (OH)</strong> in liters (normal <span class="math inline">\(-1.1\)</span> to <span class="math inline">\(+1.1\)</span> L; <strong>OH <span class="math inline">\(&gt; +2.5\)</span> L</strong> or <strong>OH/ECW <span class="math inline">\(&gt; 15\%\)</span></strong> defines severe hypervolemia predicting mortality in HD patients) and <strong>ECW/TBW ratio</strong> (normal <span class="math inline">\(\approx\)</span> 0.36–0.39; <span class="math inline">\(&gt; 0.40\)</span> indicates fluid excess or sarcopenia). * <strong>Bioelectrical Impedance Vector Analysis (BIVA):</strong> Plots height-normalized resistance (<span class="math inline">\(R/H\)</span>) and reactance (<span class="math inline">\(Xc/H\)</span>) at 50 kHz on an <span class="math inline">\(RXc\)</span> tolerance-ellipse graph <span class="citation" data-cites="piccoli_1994">(<a href="#ref-piccoli_1994" role="doc-biblioref">Piccoli et al. 1994</a>)</span>. Shortened vector length indicates fluid overload; narrow phase angle indicates malnutrition/cell-mass loss. In acute dyspnea, shortened resistance (<span class="math inline">\(Ra \le 39\,\Omega\)</span>) differentiates AHF with AUC 0.76 (sensitivity 67%, specificity 76%). <em>Limitations:</em> Affected by extreme BMI, metallic implants/pacemakers, and ascites/pleural fluid sequestration (less sensitive to trunk fluid than limb fluid).</p>
 <p><img src="images/volume/biva_rxc_graph.jpg" id="fig-biva-rxc" class="img-fluid" style="width:72.0%" alt="Bioelectrical impedance vector analysis (BIVA) RXc tolerance-ellipse framework illustrating shifts in hydration status (vector length) and body cell mass (phase angle). Source: Jones et al.&nbsp;(2015), Critical Care (PMC4531396, CC BY 4.0)."> * <strong>Relative Blood Volume Monitoring (RBV / Crit-Line) in Hemodialysis:</strong> Optically tracks real-time hematocrit shifts during ultrafiltration to estimate plasma refill rate. A flat RBV slope (<span class="math inline">\(&lt; 5\%\)</span> decrease) suggests substantial interstitial fluid excess; a steep drop (<span class="math inline">\(&gt; 10\text{--}12\%\)</span>) flags impending intradialytic hypotension (IDH), though RBV-guided UF alone has mixed RCT outcomes and works best alongside LUS/BIA <span class="citation" data-cites="flythe_2020">(<a href="#ref-flythe_2020" role="doc-biblioref">Flythe et al. 2020</a>)</span>. * <strong>Reference Intravascular Standard (BVA-100):</strong> Radioisotope indicator dilution (<span class="math inline">\(^{131}\text{I}\)</span>-labeled human serum albumin) directly measures total blood volume, plasma volume, and RBC mass. Rarely available at bedside, but pivotal in research showing that ~34% of admitted ADHF patients are intravascularly normo- or hypovolemic despite tissue edema <span class="citation" data-cites="boorsma_2020">(<a href="#ref-boorsma_2020" role="doc-biblioref">Boorsma et al. 2020</a>)</span>.</p>
+<ul>
+<li><strong>Calf Bioimpedance Spectroscopy (cBIS) &amp; Pre-Test BIA Standardization:</strong> Because limbs generate <span class="math inline">\(&gt; 90\%\)</span> of whole-body electrical resistance despite holding only ~30% of body water (whereas the trunk holds ~70% of volume with only ~10% of resistance), <strong>whole-body BIA underestimates truncal fluid</strong> (ascites, pleural effusions). <strong>Calf BIS (cBIS)</strong> monitors continuous intradialytic calf extracellular resistance (<span class="math inline">\(R_0/R_t\)</span>): flattening of the curve over 20 minutes signals completion of interstitial calf fluid removal and objective attainment of dry weight. <strong>Standardization caveat:</strong> Ingesting isotonic or hypotonic fluids <strong>within 1–2 hours prior to BIA</strong> alters ionic conductivity and distorts ECW, TBW, and fat-mass estimates; standardize measurements post-voiding, supine for 5–10 minutes, and fasting from recent large fluid loads (<code>BIA_exam.qmd</code>).</li>
+</ul>
 <hr>
 </section>
 </section>
@@ -1865,7 +2032,7 @@ Figure&nbsp;42.17: Chest radiography landmarks for vascular pedicle width (VPW) 
 <div id="tbl-lab-perfusion" class="striped hover quarto-float quarto-figure quarto-figure-center anchored" data-tbl-colwidths="[18,22,25,35]">
 <figure class="quarto-float quarto-float-tbl figure">
 <figcaption class="quarto-float-caption-top quarto-float-caption quarto-float-tbl" id="tbl-lab-perfusion-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
-Table&nbsp;42.7: Blood chemistry, hemoconcentration, and microcirculatory perfusion markers in volume status evaluation.
+Table&nbsp;42.10: Blood chemistry, hemoconcentration, and microcirculatory perfusion markers in volume status evaluation.
 </figcaption>
 <div aria-describedby="tbl-lab-perfusion-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
 <table class="table-striped table-hover caption-top table">
@@ -1954,7 +2121,7 @@ Table&nbsp;42.7: Blood chemistry, hemoconcentration, and microcirculatory perfus
 <div id="tbl-biomarkers-congestion" class="striped hover quarto-float quarto-figure quarto-figure-center anchored" data-tbl-colwidths="[14,22,28,36]">
 <figure class="quarto-float quarto-float-tbl figure">
 <figcaption class="quarto-float-caption-top quarto-float-caption quarto-float-tbl" id="tbl-biomarkers-congestion-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
-Table&nbsp;42.8: Established and emerging cardiac and vascular congestion biomarkers, validated thresholds, and major confounders.
+Table&nbsp;42.11: Established and emerging cardiac and vascular congestion biomarkers, validated thresholds, and major confounders.
 </figcaption>
 <div aria-describedby="tbl-biomarkers-congestion-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
 <table class="table-striped table-hover caption-top table">
@@ -2002,6 +2169,80 @@ Table&nbsp;42.8: Established and emerging cardiac and vascular congestion biomar
 </div>
 </figure>
 </div>
+</section>
+<section id="pocket-bedside-volume-natriuretic-and-osmolarity-formulas" class="level3" data-number="42.4.4">
+<h3 data-number="42.4.4" class="anchored" data-anchor-id="pocket-bedside-volume-natriuretic-and-osmolarity-formulas"><span class="header-section-number">42.4.4</span> 4.4 Pocket Bedside Volume, Natriuretic, and Osmolarity Formulas</h3>
+<p>When advanced monitors are unavailable, seven validated bedside equations turn routine vitals, CBC, chemistry, and spot urine assays into quantitative hemodynamic tools:</p>
+<div id="tbl-pocket-formulas" class="striped hover quarto-float quarto-figure quarto-figure-center anchored" data-tbl-colwidths="[18,30,20,32]">
+<figure class="quarto-float quarto-float-tbl figure">
+<figcaption class="quarto-float-caption-top quarto-float-caption quarto-float-tbl" id="tbl-pocket-formulas-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+Table&nbsp;42.12: Pocket bedside quantitative formulas for cardiac output screening, plasma volume kinetics, tubular reserve, diuretic response, and osmolar dehydration.
+</figcaption>
+<div aria-describedby="tbl-pocket-formulas-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<table class="table-striped table-hover caption-top table">
+<colgroup>
+<col style="width: 18%">
+<col style="width: 30%">
+<col style="width: 20%">
+<col style="width: 32%">
+</colgroup>
+<thead>
+<tr class="header">
+<th style="text-align: left;">Formula / Test</th>
+<th style="text-align: left;">Equation / Protocol</th>
+<th style="text-align: left;">Actionable Threshold</th>
+<th style="text-align: left;">Clinical Application &amp; Core Caveat</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: left;"><strong>Proportional Pulse Pressure (PPP)</strong> <span class="citation" data-cites="stevenson_1989">(<a href="#ref-stevenson_1989" role="doc-biblioref">Stevenson and Perloff 1989</a>)</span></td>
+<td style="text-align: left;"><span class="math inline">\(\text{PPP} = \dfrac{\text{SBP} - \text{DBP}}{\text{SBP}} \times 100\%\)</span></td>
+<td style="text-align: left;"><strong><span class="math inline">\(\text{PPP} \le 25\%\)</span></strong></td>
+<td style="text-align: left;"><strong>Sens 91%, Spec 83%</strong> for low cardiac index (<span class="math inline">\(\text{CI} \le 2.2\text{ L/min/m}^2\)</span>); objective bedside separator of <strong>Cold</strong> vs.&nbsp;<strong>Warm</strong> ADHF profiles. Less specific in severe aortic stenosis or rigid arteries.</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;"><strong>Strauss Plasma Volume Change (<span class="math inline">\(\Delta\text{ePVS}\)</span>)</strong> <span class="citation" data-cites="testani_2010">(<a href="#ref-testani_2010" role="doc-biblioref">Testani et al. 2010</a>)</span></td>
+<td style="text-align: left;"><span class="math inline">\(\Delta\text{ePVS} (\%) = 100 \times \dfrac{\text{Hb}_1}{\text{Hb}_2} \times \dfrac{1 - \text{Hct}_1}{1 - \text{Hct}_2} - 100\)</span></td>
+<td style="text-align: left;"><strong>Negative <span class="math inline">\(\Delta\text{ePVS}\)</span></strong> = hemoconcentration (intravascular contraction)</td>
+<td style="text-align: left;">Only serial Hb/Hct equation validated against radioisotope dilution; tracks effective decongestion in ADHF (invalidated by acute bleeding or RBC transfusion).</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;"><strong>Duarte Instantaneous ePVS</strong> <span class="citation" data-cites="duarte_2015">(<a href="#ref-duarte_2015" role="doc-biblioref">Duarte et al. 2015</a>)</span></td>
+<td style="text-align: left;"><span class="math inline">\(\text{ePVS (mL/g)} = \dfrac{100 \times (1 - \text{Hct})}{\text{Hb}}\)</span><sup>a</sup></td>
+<td style="text-align: left;"><strong><span class="math inline">\(&gt; 5.5\text{ mL/g}\)</span></strong> signals expanded plasma volume</td>
+<td style="text-align: left;">Rapid single-draw prognostic congestion estimate in chronic/acute HF; confounded by severe anemia or polycythemia.</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;"><strong>Furosemide Stress Test (FST)</strong> <span class="citation" data-cites="chawla_2013">(<a href="#ref-chawla_2013" role="doc-biblioref">Chawla et al. 2013</a>)</span></td>
+<td style="text-align: left;"><strong>1.0 mg/kg IV</strong> (loop-naive) or <strong>1.5 mg/kg IV</strong> (prior loop exposure) in euvolemic early AKI (Stage 1–2)</td>
+<td style="text-align: left;"><strong>2-hour UOP <span class="math inline">\(&lt; 200\)</span> mL</strong></td>
+<td style="text-align: left;">Predicts progression to <strong>KDIGO Stage 3 AKI / RRT</strong> (<strong>AUROC 0.87</strong>, Sens 87%, Spec 84%). Must confirm adequate intravascular volume <em>before</em> FST; replace urine losses mL-for-mL if not volume overloaded.</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;"><strong>Diuretic Efficiency &amp; NRPE</strong> <span class="citation" data-cites="mullens_2019">(<a href="#ref-mullens_2019" role="doc-biblioref">Mullens et al. 2019</a>)</span></td>
+<td style="text-align: left;"><strong>DE:</strong> <span class="math inline">\(\Delta\text{Weight (kg)}\)</span> or UOP per 40 mg IV furosemide.<br><strong>NRPE:</strong> predicts 6 h total <span class="math inline">\(\text{Na}^+\)</span> output from 2 h spot <span class="math inline">\(\text{U}_{\text{Na}}\)</span> + <span class="math inline">\(\text{U}_{\text{Cr}}\)</span></td>
+<td style="text-align: left;">Low DE or predicted 6 h <span class="math inline">\(\text{U}_{\text{Na}} &lt; 50\text{--}70\)</span> mmol</td>
+<td style="text-align: left;">Identifies early diuretic resistance without timed 6-hour urine collections; triggers immediate loop doubling or sequential nephron blockade.</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;"><strong>Khajuria–Krahn Osmolarity (ESPEN Geriatrics)</strong> <span class="citation" data-cites="hooper_2015 volkert_2019">(<a href="#ref-hooper_2015" role="doc-biblioref">Hooper et al. 2015</a>; <a href="#ref-volkert_2019" role="doc-biblioref">Volkert et al. 2019</a>)</span></td>
+<td style="text-align: left;"><span class="math inline">\(\text{Osm (mOsm/L)} = 1.86(\text{Na}^+ + \text{K}^+) + 1.15(\text{Gluc}) + \text{Urea} + 14\)</span><sup>b</sup></td>
+<td style="text-align: left;"><strong><span class="math inline">\(&gt; 295\)</span>:</strong> impending dehydration (Sens 85%)<br><strong><span class="math inline">\(&gt; 300\)</span>:</strong> current dehydration</td>
+<td style="text-align: left;"><strong>ESPEN gold-standard screening equation</strong> for older adults (<span class="math inline">\(\ge 65\)</span> y); outperforms physical signs and urine specific gravity across diabetic and CKD elders.</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;"><strong>Free Water Deficit (FWD) &amp; Corrected <span class="math inline">\(\text{Na}^+\)</span></strong> <span class="citation" data-cites="harrison_2022">(<a href="#ref-harrison_2022" role="doc-biblioref">Loscalzo et al. 2022</a>)</span></td>
+<td style="text-align: left;"><span class="math inline">\(\text{FWD (L)} = \text{TBW} \times \left(\dfrac{\text{Na}^+}{140} - 1\right)\)</span><br><span class="math inline">\(\text{Na}_{\text{corr}} = \text{Na}_{\text{meas}} + 1.6 \times \dfrac{\text{Gluc}_{\text{mg/dL}} - 100}{100}\)</span><sup>c</sup></td>
+<td style="text-align: left;">Cap chronic <span class="math inline">\(\text{Na}^+\)</span> correction at <strong><span class="math inline">\(\le 8\text{--}10\)</span> mEq/L per 24 h</strong></td>
+<td style="text-align: left;">Essential in hypernatremic water-loss dehydration and DKA/HHS; FWD estimates only <em>existing</em> deficit and excludes ongoing insensible/renal losses.</td>
+</tr>
+</tbody>
+</table>
+</div>
+</figure>
+</div>
+<p><sup>a</sup> Enter Hct as a decimal (e.g., 0.36) and Hb in g/dL. <sup>b</sup> All variables in <strong>mmol/L</strong> (<span class="math inline">\(\text{Glucose}_{\text{mmol/L}} = \text{mg/dL} \div 18\)</span>; <span class="math inline">\(\text{Urea}_{\text{mmol/L}} = \text{BUN}_{\text{mg/dL}} \div 2.8\)</span>). <sup>c</sup> Use a correction factor of <strong>2.4</strong> (instead of 1.6) when serum glucose exceeds <strong>400 mg/dL</strong>; TBW factor = 0.6 (young men), 0.5 (young women / older men), 0.45 (older women).</p>
 <hr>
 </section>
 </section>
@@ -2013,7 +2254,7 @@ Table&nbsp;42.8: Established and emerging cardiac and vascular congestion biomar
 <div id="tbl-scores-acute" class="striped hover quarto-float quarto-figure quarto-figure-center anchored" data-tbl-colwidths="[18,24,16,22,20]">
 <figure class="quarto-float quarto-float-tbl figure">
 <figcaption class="quarto-float-caption-top quarto-float-caption quarto-float-tbl" id="tbl-scores-acute-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
-Table&nbsp;42.9: Validated volume and hypoperfusion scoring systems for acute shock, trauma, ICU stewardship, and tropical dehydration.
+Table&nbsp;42.13: Validated volume and hypoperfusion scoring systems for acute shock, trauma, ICU stewardship, and tropical dehydration.
 </figcaption>
 <div aria-describedby="tbl-scores-acute-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
 <table class="table-striped table-hover caption-top table">
@@ -2080,7 +2321,7 @@ Table&nbsp;42.9: Validated volume and hypoperfusion scoring systems for acute sh
 <div id="tbl-who-dehydration" class="striped hover quarto-float quarto-figure quarto-figure-center anchored" data-tbl-colwidths="[20,25,27,28]">
 <figure class="quarto-float quarto-float-tbl figure">
 <figcaption class="quarto-float-caption-top quarto-float-caption quarto-float-tbl" id="tbl-who-dehydration-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
-Table&nbsp;42.10: WHO clinical dehydration matrix and fluid resuscitation plans for acute diarrheal illness <span class="citation" data-cites="who_diarrhoea_2005">(<a href="#ref-who_diarrhoea_2005" role="doc-biblioref">World Health Organization 2005</a>)</span>.
+Table&nbsp;42.14: WHO clinical dehydration matrix and fluid resuscitation plans for acute diarrheal illness <span class="citation" data-cites="who_diarrhoea_2005">(<a href="#ref-who_diarrhoea_2005" role="doc-biblioref">World Health Organization 2005</a>)</span>.
 </figcaption>
 <div aria-describedby="tbl-who-dehydration-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
 <table class="table-striped table-hover caption-top table">
@@ -2145,7 +2386,7 @@ Table&nbsp;42.10: WHO clinical dehydration matrix and fluid resuscitation plans 
 <div id="tbl-scores-chronic" class="striped hover quarto-float quarto-figure quarto-figure-center anchored" data-tbl-colwidths="[18,24,15,23,20]">
 <figure class="quarto-float quarto-float-tbl figure">
 <figcaption class="quarto-float-caption-top quarto-float-caption quarto-float-tbl" id="tbl-scores-chronic-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
-Table&nbsp;42.11: Integrated clinical, ultrasound, and multidisciplinary scoring frameworks for heart failure, chronic kidney disease, and cirrhosis.
+Table&nbsp;42.15: Integrated clinical, ultrasound, and multidisciplinary scoring frameworks for heart failure, chronic kidney disease, and cirrhosis.
 </figcaption>
 <div aria-describedby="tbl-scores-chronic-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
 <table class="table-striped table-hover caption-top table">
@@ -2167,7 +2408,7 @@ Table&nbsp;42.11: Integrated clinical, ultrasound, and multidisciplinary scoring
 </thead>
 <tbody>
 <tr class="odd">
-<td style="text-align: left;"><strong>Nohria–Stevenson $2 $2 Profile</strong> <span class="citation" data-cites="nohria_2003">(<a href="#ref-nohria_2003" role="doc-biblioref">Nohria et al. 2003</a>)</span></td>
+<td style="text-align: left;"><strong>Nohria–Stevenson 2x2 Profile</strong> <span class="citation" data-cites="nohria_2003">(<a href="#ref-nohria_2003" role="doc-biblioref">Nohria et al. 2003</a>)</span></td>
 <td style="text-align: left;">Congestion at rest (<strong>Wet</strong> vs.&nbsp;<strong>Dry</strong>: orthopnea, JVP, edema, ascites) + Perfusion (<strong>Cold</strong> vs.&nbsp;<strong>Warm</strong>: narrow PP, cool limbs, altered mentation)</td>
 <td style="text-align: left;">4 quadrants: Warm–Dry, Warm–Wet, Cold–Dry, Cold–Wet</td>
 <td style="text-align: left;"><strong>Warm–Wet:</strong> diuretics/vasodilators.<br><strong>Cold–Wet:</strong> inotropes/vasopressors + cautious diuresis (worst prognosis).<br><strong>Cold–Dry:</strong> careful fluid challenge.</td>
@@ -2213,7 +2454,7 @@ Table&nbsp;42.11: Integrated clinical, ultrasound, and multidisciplinary scoring
 </div>
 </figure>
 </div>
-<div class="cell">
+<div class="cell" data-original.code="[&quot;op <- par(no.readonly = TRUE)&quot;,&quot;on.exit(par(op))&quot;,&quot;par(mfrow = c(1, 2), mar = c(3.2, 3.6, 3.0, 1.2), bg = &quot;white&quot;)&quot;,&quot;&quot;,&quot;# --- Panel A: Nohria-Stevenson 2x2 Quadrant ---&quot;,&quot;plot(0, 0, type = &quot;n&quot;, xlim = c(0, 2), ylim = c(0, 2), xaxt = &quot;n&quot;, yaxt = &quot;n&quot;,&quot;,&quot;     xlab = &quot;&quot;, ylab = &quot;&quot;, main = &quot;A. Nohria--Stevenson 2x2 ADHF Profiles&quot;, cex.main = 1.02, bty = &quot;n&quot;)&quot;,&quot;&quot;,&quot;# Quadrant fills&quot;,&quot;rect(0, 1, 1, 2, col = &quot;#e6fffa&quot;, border = &quot;#2c7a7b&quot;, lwd = 1.5) # Warm-Dry&quot;,&quot;rect(1, 1, 2, 2, col = &quot;#fefcbf&quot;, border = &quot;#b7791f&quot;, lwd = 1.5) # Warm-Wet&quot;,&quot;rect(0, 0, 1, 1, col = &quot;#ebf8ff&quot;, border = &quot;#2b6cb0&quot;, lwd = 1.5) # Cold-Dry&quot;,&quot;rect(1, 0, 2, 1, col = &quot;#fed7d7&quot;, border = &quot;#c53030&quot;, lwd = 1.5) # Cold-Wet&quot;,&quot;&quot;,&quot;text(0.5, 1.72, &quot;WARM &amp; DRY&quot;, font = 2, cex = 0.92, col = &quot;#234e52&quot;)&quot;,&quot;text(0.5, 1.38, &quot;Compensated\nOptimize GDMT\n(Lowest risk)&quot;, cex = 0.76, col = &quot;#1a202c&quot;)&quot;,&quot;&quot;,&quot;text(1.5, 1.72, &quot;WARM &amp; WET&quot;, font = 2, cex = 0.92, col = &quot;#744210&quot;)&quot;,&quot;text(1.5, 1.38, &quot;Most common ADHF\nIV Loop Diuretics\n+/- Vasodilators&quot;, cex = 0.76, col = &quot;#1a202c&quot;)&quot;,&quot;&quot;,&quot;text(0.5, 0.72, &quot;COLD &amp; DRY&quot;, font = 2, cex = 0.92, col = &quot;#2a4365&quot;)&quot;,&quot;text(0.5, 0.38, &quot;Low output, low preload\nCautious fluid challenge\n+/- Inotrope&quot;, cex = 0.76, col = &quot;#1a202c&quot;)&quot;,&quot;&quot;,&quot;text(1.5, 0.72, &quot;COLD &amp; WET&quot;, font = 2, cex = 0.92, col = &quot;#742a2a&quot;)&quot;,&quot;text(1.5, 0.38, &quot;Highest mortality\nInotrope / Vasopressor\n+ Gentle decongestion&quot;, cex = 0.76, col = &quot;#1a202c&quot;)&quot;,&quot;&quot;,&quot;axis(3, at = c(0.5, 1.5), labels = c(&quot;DRY (No Congestion)&quot;, &quot;WET (Congested)&quot;), tick = FALSE, line = -0.7, cex.axis = 0.80, font = 2)&quot;,&quot;axis(2, at = c(0.5, 1.5), labels = c(&quot;COLD\n(Hypoperfused)&quot;, &quot;WARM\n(Well Perfused)&quot;), tick = FALSE, las = 1, cex.axis = 0.78, font = 2)&quot;,&quot;&quot;,&quot;# --- Panel B: Ait-Oufella Skin Mottling Score (0-5) Zones ---&quot;,&quot;plot(0, 0, type = &quot;n&quot;, xlim = c(-3.2, 3.2), ylim = c(-3.0, 3.6), xaxt = &quot;n&quot;, yaxt = &quot;n&quot;,&quot;,&quot;     xlab = &quot;&quot;, ylab = &quot;&quot;, main = &quot;B. Skin Mottling Score (0--5) Over Knee&quot;, cex.main = 1.02, bty = &quot;n&quot;)&quot;,&quot;&quot;,&quot;# Leg silhouette&quot;,&quot;polygon(c(-1.9, -1.6, -1.35, -1.1, 1.1, 1.35, 1.6, 1.9),&quot;,&quot;        c(3.3, 1.2, 0.0, -2.7, -2.7, 0.0, 1.2, 3.3),&quot;,&quot;        col = &quot;#f7fafc&quot;, border = &quot;#a0aec0&quot;, lwd = 1.6)&quot;,&quot;&quot;,&quot;# Concentric anatomical zones (5 -> 1)&quot;,&quot;th <- seq(0, 2 * pi, length.out = 200)&quot;,&quot;# Zone 5 (groin/upper thigh)&quot;,&quot;rect(-1.82, 2.35, 1.82, 3.25, col = rgb(155/255, 44/255, 44/255, 0.25), border = &quot;#9b2c2c&quot;, lty = 2)&quot;,&quot;# Zone 4 (below groin fold)&quot;,&quot;rect(-1.68, 1.35, 1.68, 2.35, col = rgb(197/255, 48/255, 48/255, 0.22), border = &quot;#c53030&quot;, lty = 2)&quot;,&quot;# Zone 3 (mid-thigh to mid-calf)&quot;,&quot;polygon(1.38 * cos(th), 1.65 * sin(th) - 0.15, col = rgb(221/255, 107/255, 32/255, 0.24), border = &quot;#dd6b20&quot;, lty = 2)&quot;,&quot;# Zone 2 (superior edge of patella)&quot;,&quot;polygon(0.95 * cos(th), 0.95 * sin(th) - 0.10, col = rgb(236/255, 201/255, 75/255, 0.35), border = &quot;#b7791f&quot;, lwd = 1.2)&quot;,&quot;# Zone 1 (coin-size center of knee)&quot;,&quot;polygon(0.45 * cos(th), 0.45 * sin(th) - 0.10, col = rgb(197/255, 48/255, 48/255, 0.55), border = &quot;#742a2a&quot;, lwd = 1.5)&quot;,&quot;&quot;,&quot;text(0, -0.10, &quot;1&quot;, font = 2, cex = 0.85, col = &quot;white&quot;)&quot;,&quot;text(0, 0.62, &quot;2&quot;, font = 2, cex = 0.82, col = &quot;#744210&quot;)&quot;,&quot;text(0, 1.20, &quot;3&quot;, font = 2, cex = 0.82, col = &quot;#9c4221&quot;)&quot;,&quot;text(0, 1.85, &quot;4&quot;, font = 2, cex = 0.82, col = &quot;#9b2c2c&quot;)&quot;,&quot;text(0, 2.80, &quot;5 (Beyond groin)&quot;, font = 2, cex = 0.78, col = &quot;#742a2a&quot;)&quot;,&quot;&quot;,&quot;text(0, -2.25, &quot;Score 0 = No mottling\nScore 4--5 = >70% 14-day mortality&quot;, cex = 0.74, font = 2, col = &quot;#2d3748&quot;)&quot;]">
 <div class="cell-output-display">
 <div id="fig-nohria-mottling" class="quarto-float quarto-figure quarto-figure-center anchored">
 <figure class="quarto-float quarto-float-fig figure">
@@ -2237,7 +2478,7 @@ Figure&nbsp;42.18: Bedside clinical phenotyping visuals: (A) Nohria–Stevenson 
 <div id="tbl-acute-phenotypes" class="striped hover quarto-float quarto-figure quarto-figure-center anchored" data-tbl-colwidths="[19,23,18,16,24]">
 <figure class="quarto-float quarto-float-tbl figure">
 <figcaption class="quarto-float-caption-top quarto-float-caption quarto-float-tbl" id="tbl-acute-phenotypes-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
-Table&nbsp;42.12: Pathophysiological differentiation of acute volume depletion phenotypes and resuscitation implications.
+Table&nbsp;42.16: Pathophysiological differentiation of acute volume depletion phenotypes and resuscitation implications.
 </figcaption>
 <div aria-describedby="tbl-acute-phenotypes-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
 <table class="table-striped table-hover caption-top table">
@@ -2309,6 +2550,64 @@ Table&nbsp;42.12: Pathophysiological differentiation of acute volume depletion p
 </ul></li>
 </ul>
 <p><img src="images/volume/dengue_gb_edema.jpg" id="fig-dengue-pocus" class="img-fluid" style="width:70.0%" alt="Bedside abdominal ultrasound in severe dengue showing marked gallbladder wall thickening (> 3 mm) with layered striated/reticular edema (“honeycomb” appearance) signaling acute capillary plasma leakage. Source: The Ultrasound Journal (PMC8948308, CC BY 4.0)."> * <strong>Two Fatal Dengue Volume Traps:</strong> 1. <em>Occult GI Hemorrhage:</em> Persistent tachycardia, narrow PP, and rising lactate accompanied by a <strong>sudden drop in Hct</strong> indicates internal bleeding—switch immediately from crystalloids to <strong>packed red blood cells / whole blood</strong>. 2. <em>Recovery-Phase Fluid Overload (Days 6–8):</em> When endothelial permeability closes abruptly, massive extravasated plasma reabsorbs into the intravascular space. Continuing IV fluids causes <strong>iatrogenic flash pulmonary edema</strong> (watch for falling Hct with rising BP, wide pulse pressure, bradycardia, and new LUS B-lines; stop IV fluids and give judicious IV furosemide if symptomatic) <span class="citation" data-cites="who_dengue_2009">(<a href="#ref-who_dengue_2009" role="doc-biblioref">World Health Organization 2009</a>)</span>. * <strong>Severe Secretory Diarrhea / Cholera:</strong> Stool volumes can exceed 10–20 mL/kg/h, causing rapid isotonic dehydration, severe hypokalemia, and normal-anion-gap metabolic acidosis. Assess via <strong>WHO Plan A/B/C</strong>, urine output, and venous bicarbonate; replace losses rapidly with <strong>Ringer’s Lactate</strong> (preferred over 0.9% NaCl to avoid worsening hyperchloremic acidosis) plus early potassium supplementation once urine flow is established <span class="citation" data-cites="who_diarrhoea_2005">(<a href="#ref-who_diarrhoea_2005" role="doc-biblioref">World Health Organization 2005</a>)</span>. * <strong>Tropical Septic Shock (Leptospirosis / Melioidosis / Severe Malaria):</strong> <em>Leptospira</em> (Weil’s disease with pulmonary hemorrhage and non-oliguric hypokalemic AKI), <em>Burkholderia pseudomallei</em> (melioidosis with severe pneumonia/septic shock), and <em>Plasmodium falciparum</em> (severe malaria with microvascular sequestration) exhibit extreme <strong>capillary leak and low fluid tolerance</strong>. Aggressive liberal fluid boluses rapidly trigger fatal non-cardiogenic pulmonary edema; use <strong>conservative, POCUS- and CRT-guided resuscitation</strong> with early norepinephrine <span class="citation" data-cites="hernandez_2019 evans_2021">(<a href="#ref-hernandez_2019" role="doc-biblioref">Hernández et al. 2019</a>; <a href="#ref-evans_2021" role="doc-biblioref">Evans et al. 2021</a>)</span>.</p>
+</section>
+<section id="non-sepsis-acute-resuscitation-scenarios-geriatric-dehydration" class="level3" data-number="42.6.4">
+<h3 data-number="42.6.4" class="anchored" data-anchor-id="non-sepsis-acute-resuscitation-scenarios-geriatric-dehydration"><span class="header-section-number">42.6.4</span> 6.4 Non-Sepsis Acute Resuscitation Scenarios &amp; Geriatric Dehydration</h3>
+<p>Beyond sepsis and dengue, four high-frequency internal medicine scenarios carry distinct volume-assessment rules where legacy “aggressive fluid” habits cause preventable harm:</p>
+<div id="tbl-acute-nonsepsis" class="striped hover quarto-float quarto-figure quarto-figure-center anchored" data-tbl-colwidths="[20,24,28,28]">
+<figure class="quarto-float quarto-float-tbl figure">
+<figcaption class="quarto-float-caption-top quarto-float-caption quarto-float-tbl" id="tbl-acute-nonsepsis-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+Table&nbsp;42.17: Evidence-based acute volume resuscitation standards in non-sepsis emergencies and geriatric low-intake dehydration.
+</figcaption>
+<div aria-describedby="tbl-acute-nonsepsis-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<table class="table-striped table-hover caption-top table">
+<colgroup>
+<col style="width: 20%">
+<col style="width: 24%">
+<col style="width: 28%">
+<col style="width: 28%">
+</colgroup>
+<thead>
+<tr class="header">
+<th style="text-align: left;">Clinical Syndrome</th>
+<th style="text-align: left;">Typical Volume Deficit / Physiology</th>
+<th style="text-align: left;">Evidence-Based Resuscitation &amp; Monitoring Standard</th>
+<th style="text-align: left;">High-Yield Pitfall to Avoid</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: left;"><strong>Acute Pancreatitis (WATERFALL RCT)</strong> <span class="citation" data-cites="de_madaria_2022">(<a href="#ref-de_madaria_2022" role="doc-biblioref"><span class="nocase">de-Madaria et al.</span> 2022</a>)</span></td>
+<td style="text-align: left;">Splanchnic capillary leak &amp; retroperitoneal third-spacing</td>
+<td style="text-align: left;"><strong>Moderate Lactated Ringer’s:</strong> <strong>1.5 mL/kg/h</strong> (give <strong>10 mL/kg bolus</strong> <em>only</em> if clinically hypovolemic); reassess hematocrit, BUN, creatinine, and LUS at 12, 24, 48 h</td>
+<td style="text-align: left;">Legacy aggressive protocols (20 mL/kg bolus + 3 mL/kg/h) <strong>tripled fluid overload (20.5% vs.&nbsp;6.3%)</strong> without reducing severe pancreatitis or necrosis <span class="citation" data-cites="de_madaria_2022">(<a href="#ref-de_madaria_2022" role="doc-biblioref"><span class="nocase">de-Madaria et al.</span> 2022</a>)</span>.</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;"><strong>DKA &amp; HHS</strong> <span class="citation" data-cites="umpierrez_2024">(<a href="#ref-umpierrez_2024" role="doc-biblioref">Umpierrez et al. 2024</a>)</span></td>
+<td style="text-align: left;">Osmotic diuresis causing massive ECF + free-water loss (<strong>DKA ~6 L</strong>; <strong>HHS ~9–10 L</strong>)</td>
+<td style="text-align: left;">Initial isotonic crystalloid (15–20 mL/kg in hour 1, then 250–500 mL/h guided by <strong>corrected <span class="math inline">\(\text{Na}^+\)</span></strong> and hemodynamics); switch to 0.45% NaCl if corrected <span class="math inline">\(\text{Na}^+\)</span> is normal/high</td>
+<td style="text-align: left;">In patients with <strong>coexisting HF or CKD/ESKD</strong>, blind DKA fluid protocols trigger flash pulmonary edema; titrate strictly with <strong>LUS B-lines + IVC/VExUS</strong>.</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;"><strong>Major Burns (<span class="math inline">\(\ge 20\%\)</span> TBSA)</strong></td>
+<td style="text-align: left;">Profound glycocalyx injury and burn-wound edema peaking at 12–24 h</td>
+<td style="text-align: left;"><strong>Modified Brooke (2 mL/kg/%TBSA)</strong> or <strong>Parkland (4 mL/kg/%TBSA)</strong> of Ringer’s Lactate (half in first 8 h from <em>time of burn</em>)—used strictly as a <strong>starting rate</strong>, then titrated hourly to <strong>UOP 0.5 mL/kg/h</strong></td>
+<td style="text-align: left;">Chasing formula targets despite brisk UOP causes <strong>“fluid creep”</strong>, pulmonary edema, and <strong>abdominal compartment syndrome (ACS)</strong> (monitor bladder IAP).</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;"><strong>Geriatric Low-Intake Dehydration (<span class="math inline">\(\ge 65\)</span> y)</strong> <span class="citation" data-cites="fortes_2015 volkert_2019">(<a href="#ref-fortes_2015" role="doc-biblioref">Fortes et al. 2015</a>; <a href="#ref-volkert_2019" role="doc-biblioref">Volkert et al. 2019</a>)</span></td>
+<td style="text-align: left;"><strong>Water-loss</strong> (hyperosmolar, plasma Osm <span class="math inline">\(&gt; 295\text{--}300\)</span> mOsm/kg) vs.&nbsp;<strong>water-and-solute loss</strong> (BUN/Cr <span class="math inline">\(&gt; 20\)</span>)</td>
+<td style="text-align: left;">Screen with <strong>ESPEN Khajuria–Krahn calculated osmolarity (<span class="math inline">\(&gt; 295\)</span> mOsm/L)</strong> <span class="citation" data-cites="hooper_2015">(<a href="#ref-hooper_2015" role="doc-biblioref">Hooper et al. 2015</a>)</span>; <strong>saliva osmolality</strong> (AUROC 0.76) detects both dehydration types when available <span class="citation" data-cites="fortes_2015">(<a href="#ref-fortes_2015" role="doc-biblioref">Fortes et al. 2015</a>)</span></td>
+<td style="text-align: left;"><strong>Urine color, urine specific gravity, and skin turgor FAIL in older adults (AUROC 0.49–0.57)</strong> due to age-related decline in renal concentrating capacity (mean dehydrated USG ~1.017) <span class="citation" data-cites="fortes_2015">(<a href="#ref-fortes_2015" role="doc-biblioref">Fortes et al. 2015</a>)</span>. Note also that a <strong>12-hour fast</strong> concentrates urine without reducing true plasma volume.</td>
+</tr>
+</tbody>
+</table>
+</div>
+</figure>
+</div>
+<ul>
+<li><strong>Dynamic Monitoring in Elderly Septic Shock (<span class="math inline">\(\ge 65\)</span> Years):</strong> Despite age-related arterial stiffening (reduced elastin, increased collagen), controlled-ventilation <strong>PPV (optimal cutoff 13.5%, Sens 81.8%, Spec 87.0%)</strong> and <strong>SVV (cutoff 11.5%, Sens 81.8%, Spec 87.0%)</strong> retain strong accuracy for fluid responsiveness in older ICU patients, and <strong><span class="math inline">\(E_{a,\text{dyn}}\)</span></strong> remains valid for predicting MAP response <span class="citation" data-cites="monge_garcia_2014">(<a href="#ref-monge_garcia_2014" role="doc-biblioref">Monge García et al. 2011</a>)</span>. Because older myocardium has lower diastolic compliance, enforce stricter LUS/VExUS fluid-tolerance checks after every 250–500 mL bolus.</li>
+</ul>
 <hr>
 </section>
 </section>
@@ -2336,18 +2635,73 @@ Table&nbsp;42.12: Pathophysiological differentiation of acute volume depletion p
 <li><strong>Sequential Nephron Blockade:</strong> Add <strong>IV acetazolamide 500 mg once daily</strong> (proximal tubule <span class="math inline">\(\text{Na}^+\)</span> blockade; ADVOR trial increased successful decongestion by 46% within 3 days) <span class="citation" data-cites="mullens_2022">(<a href="#ref-mullens_2022" role="doc-biblioref">Mullens et al. 2022</a>)</span> OR <strong>thiazide/thiazide-like diuretic</strong> (hydrochlorothiazide 25–50 mg or metolazone 2.5–5 mg PO 30 min pre-loop; monitor <span class="math inline">\(\text{K}^+\)</span> and <span class="math inline">\(\text{Na}^+\)</span> closely) + early <strong>SGLT2 inhibitor</strong> <span class="citation" data-cites="mcdonagh_2023">(<a href="#ref-mcdonagh_2023" role="doc-biblioref">McDonagh et al. 2023</a>)</span>.</li>
 </ol></li>
 </ul>
+<section id="structured-adhf-pre-discharge-safe-to-discharge-multimodal-checklist" class="level4" data-number="42.7.1.1">
+<h4 data-number="42.7.1.1" class="anchored" data-anchor-id="structured-adhf-pre-discharge-safe-to-discharge-multimodal-checklist"><span class="header-section-number">42.7.1.1</span> Structured ADHF Pre-Discharge “Safe-to-Discharge” Multimodal Checklist</h4>
+<p>Roughly 35–40% of ADHF patients discharged as clinically “dry” retain subclinical pulmonary or visceral congestion—the single strongest driver of 30-day readmission <span class="citation" data-cites="mullens_2019">(<a href="#ref-mullens_2019" role="doc-biblioref">Mullens et al. 2019</a>)</span>. Aim to satisfy <strong>all five domains</strong> prior to discharge:</p>
+<div id="tbl-adhf-discharge" class="striped hover quarto-float quarto-figure quarto-figure-center anchored" data-tbl-colwidths="[22,42,36]">
+<figure class="quarto-float quarto-float-tbl figure">
+<figcaption class="quarto-float-caption-top quarto-float-caption quarto-float-tbl" id="tbl-adhf-discharge-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+Table&nbsp;42.18: Multimodal pre-discharge readiness checklist to prevent residual congestion and early ADHF rehospitalization.
+</figcaption>
+<div aria-describedby="tbl-adhf-discharge-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<table class="table-striped table-hover caption-top table">
+<colgroup>
+<col style="width: 22%">
+<col style="width: 42%">
+<col style="width: 36%">
+</colgroup>
+<thead>
+<tr class="header">
+<th style="text-align: left;">Discharge Domain</th>
+<th style="text-align: left;">Target “Safe-to-Discharge” Criterion</th>
+<th style="text-align: left;">Action If Unmet</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: left;"><strong>1. Clinical Score</strong></td>
+<td style="text-align: left;"><strong>EVEREST Score <span class="math inline">\(&lt; 2\)</span></strong>; JVP <span class="math inline">\(&lt; 8\)</span> cm <span class="math inline">\(\text{H}_2\text{O}\)</span>; absent orthopnea/bendopnea <span class="citation" data-cites="ambrosy_2013">(<a href="#ref-ambrosy_2013" role="doc-biblioref">Ambrosy et al. 2013</a>)</span></td>
+<td style="text-align: left;">Continue IV/combination diuresis for 24–48 h.</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;"><strong>2. Multi-Organ POCUS</strong></td>
+<td style="text-align: left;"><strong>LUS:</strong> <span class="math inline">\(&lt; 15\)</span> B-lines (28-zone) or <span class="math inline">\(&lt; 2\)</span> positive zones; <strong>VExUS Grade 0–1</strong> (or DUCS <span class="math inline">\(&lt; 2\)</span>) <span class="citation" data-cites="beaubien_souligny_2020">(<a href="#ref-beaubien_souligny_2020" role="doc-biblioref">Beaubien-Souligny et al. 2020</a>)</span></td>
+<td style="text-align: left;">Do <em>not</em> discharge on unchanged regimen; intensify natriuresis or arrange 72 h POCUS clinic follow-up.</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;"><strong>3. Biomarkers &amp; Hemoconcentration</strong></td>
+<td style="text-align: left;"><strong>NT-proBNP drop <span class="math inline">\(\ge 30\%\)</span></strong> from admission; falling <strong>CA-125</strong> trend; <strong>negative Strauss <span class="math inline">\(\Delta\text{ePVS}\)</span></strong> (late hemoconcentration) <span class="citation" data-cites="testani_2010 mcdonagh_2021">(<a href="#ref-testani_2010" role="doc-biblioref">Testani et al. 2010</a>; <a href="#ref-mcdonagh_2021" role="doc-biblioref">McDonagh et al. 2021</a>)</span></td>
+<td style="text-align: left;">Re-evaluate occult right-sided or serosal congestion (ascites/pleural effusion).</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;"><strong>4. Oral Diuretic Transition</strong></td>
+<td style="text-align: left;"><strong><span class="math inline">\(\ge 24\)</span> hours stable weight and net-even/negative balance</strong> on the intended home <strong>oral</strong> loop diuretic dose + GDMT (including SGLT2i) <span class="citation" data-cites="mcdonagh_2023">(<a href="#ref-mcdonagh_2023" role="doc-biblioref">McDonagh et al. 2023</a>)</span></td>
+<td style="text-align: left;">Avoid discharging directly from IV furosemide without verifying oral bioavailability.</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;"><strong>5. Renal &amp; Electrolyte Safety</strong></td>
+<td style="text-align: left;">Stable Cr (accept benign pseudo-WRF if decongested), <span class="math inline">\(\text{K}^+\)</span> 4.0–5.0 mEq/L, <span class="math inline">\(\text{Mg}^{2+} \ge 2.0\)</span> mg/dL, SBP safe for GDMT</td>
+<td style="text-align: left;">Replete electrolytes and schedule 7-day outpatient metabolic panel.</td>
+</tr>
+</tbody>
+</table>
+</div>
+</figure>
+</div>
+</section>
 </section>
 <section id="ckd-stage-5-hemodialysis-multimodal-dry-weight-assessment" class="level3" data-number="42.7.2">
 <h3 data-number="42.7.2" class="anchored" data-anchor-id="ckd-stage-5-hemodialysis-multimodal-dry-weight-assessment"><span class="header-section-number">42.7.2</span> 7.2 CKD Stage 5 &amp; Hemodialysis: Multimodal Dry Weight Assessment</h3>
 <p><strong>Dry weight</strong> is the lowest tolerated post-dialysis body weight achieved via gradual adjustment at which the patient maintains minimal signs/symptoms of either hypovolemia or hypervolemia <span class="citation" data-cites="flythe_2020">(<a href="#ref-flythe_2020" role="doc-biblioref">Flythe et al. 2020</a>)</span>.</p>
 <ul>
-<li><strong>The Dual Danger:</strong>
+<li><p><strong>The Dual Danger:</strong></p>
 <ul>
 <li><em>Chronic Hidden Hypervolemia:</em> Up to 40–60% of asymptomatic HD patients without pedal edema or crackles harbor significant pulmonary congestion on LUS (<strong>LUST study</strong>: auscultation missed ~50% of moderate-to-severe lung congestion) <span class="citation" data-cites="torino_2016">(<a href="#ref-torino_2016" role="doc-biblioref">Torino et al. 2016</a>)</span>. Chronic overhydration drives uncontrolled hypertension, LV hypertrophy, and sudden cardiac death.</li>
 <li><em>Over-Ultrafiltration &amp; Intradialytic Hypotension (IDH):</em> Excessively rapid UF rates (<strong>UFR <span class="math inline">\(&gt; 13\)</span> mL/kg/h</strong>) or probing below true dry weight causes IDH (SBP drop <span class="math inline">\(\ge 20\)</span> mmHg or nadir <span class="math inline">\(&lt; 90\)</span> mmHg with symptoms), <strong>recurrent myocardial stunning</strong>, gut ischemia, vascular access thrombosis, and accelerated loss of residual kidney function <span class="citation" data-cites="flythe_2020">(<a href="#ref-flythe_2020" role="doc-biblioref">Flythe et al. 2020</a>)</span>.</li>
 </ul></li>
-<li><strong>Intradialytic Hypertension Paradox:</strong> A rise in SBP <span class="math inline">\(&gt; 10\)</span> mmHg from pre- to post-HD frequently reflects <strong>chronic extracellular volume overload</strong> (not hypovolemia) with sympathetically/endothelin-mediated vasoconstriction; verify with <strong>LUS B-lines and BIA/BCM OH</strong> before cautiously lowering dry weight <span class="citation" data-cites="flythe_2020">(<a href="#ref-flythe_2020" role="doc-biblioref">Flythe et al. 2020</a>)</span>.</li>
-<li><strong>Integrated HD Dry-Weight Protocol:</strong> Combine (1) interdialytic weight gain (target IDWG <span class="math inline">\(&lt; 3\text{--}4\%\)</span> body weight), (2) pre- and post-HD BP trends, (3) <strong>LUS B-lines</strong> (28-zone target <span class="math inline">\(\le 15\)</span> B-lines post-HD) <span class="citation" data-cites="zoccali_2021">(<a href="#ref-zoccali_2021" role="doc-biblioref">Zoccali et al. 2021</a>)</span>, and (4) <strong>BIA/BCM Overhydration</strong> (target post-HD OH <span class="math inline">\(-1.0\)</span> to <span class="math inline">\(+1.0\)</span> L) while capping UFR <span class="math inline">\(\le 10\text{--}13\)</span> mL/kg/h.</li>
+<li><p><strong>Intradialytic Hypertension Paradox:</strong> A rise in SBP <span class="math inline">\(&gt; 10\)</span> mmHg from pre- to post-HD frequently reflects <strong>chronic extracellular volume overload</strong> (not hypovolemia) with sympathetically/endothelin-mediated vasoconstriction; verify with <strong>LUS B-lines and BIA/BCM OH</strong> before cautiously lowering dry weight <span class="citation" data-cites="flythe_2020">(<a href="#ref-flythe_2020" role="doc-biblioref">Flythe et al. 2020</a>)</span>.</p></li>
+<li><p><strong>Integrated HD Dry-Weight Protocol:</strong> Combine (1) interdialytic weight gain (target IDWG <span class="math inline">\(&lt; 3\text{--}4\%\)</span> body weight), (2) pre- and post-HD BP trends, (3) <strong>LUS B-lines</strong> (28-zone target <span class="math inline">\(\le 15\)</span> B-lines post-HD) <span class="citation" data-cites="zoccali_2021">(<a href="#ref-zoccali_2021" role="doc-biblioref">Zoccali et al. 2021</a>)</span>, and (4) <strong>BIA/BCM Overhydration</strong> (target post-HD OH <span class="math inline">\(-1.0\)</span> to <span class="math inline">\(+1.0\)</span> L) while capping UFR <span class="math inline">\(\le 10\text{--}13\)</span> mL/kg/h.</p></li>
+<li><p><strong>Peritoneal Dialysis (CAPD / APD) Nuances:</strong> Unlike hemodialysis patients, peritoneal dialysis patients <strong>do not experience intradialytic hypotension (IDH) or cramping</strong> to signal over-ultrafiltration; consequently, <strong>silent chronic hypervolemia</strong> is highly prevalent and often masked by normal physical exams. Evaluate PD volume status by integrating: (1) <strong>Peritoneal Equilibration Test (PET)</strong> membrane transport status (high transporters rapidly lose glucose osmotic gradient and require <strong>icodextrin</strong> for long dwells), (2) residual urine output preservation, (3) <strong>LUS B-lines</strong>, and (4) <strong>BIA/BCM Overhydration</strong>—always performing BIA with an <strong>empty peritoneal cavity</strong> (or subtracting known dwell volume) to avoid dialysate-induced truncal conductivity bias <span class="citation" data-cites="flythe_2020">(<a href="#ref-flythe_2020" role="doc-biblioref">Flythe et al. 2020</a>)</span>.</p></li>
 </ul>
 </section>
 <section id="decompensated-cirrhosis-ascites-and-hepatorenal-syndrome-hrs-aki" class="level3" data-number="42.7.3">
@@ -2373,7 +2727,7 @@ Table&nbsp;42.12: Pathophysiological differentiation of acute volume depletion p
 <div id="tbl-nephrotic-phenotypes" class="striped hover quarto-float quarto-figure quarto-figure-center anchored" data-tbl-colwidths="[20,40,40]">
 <figure class="quarto-float quarto-float-tbl figure">
 <figcaption class="quarto-float-caption-top quarto-float-caption quarto-float-tbl" id="tbl-nephrotic-phenotypes-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
-Table&nbsp;42.13: Differentiating underfill versus overfill mechanisms of edema in nephrotic syndrome to tailor diuretic and albumin strategy.
+Table&nbsp;42.19: Differentiating underfill versus overfill mechanisms of edema in nephrotic syndrome to tailor diuretic and albumin strategy.
 </figcaption>
 <div aria-describedby="tbl-nephrotic-phenotypes-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
 <table class="table-striped table-hover caption-top table">
@@ -2437,7 +2791,7 @@ Table&nbsp;42.13: Differentiating underfill versus overfill mechanisms of edema 
 <div id="tbl-classic-signs" class="striped hover quarto-float quarto-figure quarto-figure-center anchored" data-tbl-colwidths="[18,24,22,36]">
 <figure class="quarto-float quarto-float-tbl figure">
 <figcaption class="quarto-float-caption-top quarto-float-caption quarto-float-tbl" id="tbl-classic-signs-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
-Table&nbsp;42.14: Classic and historical physical, radiographic, and sonographic signs of volume status and cardiac filling pressures.
+Table&nbsp;42.20: Classic and historical physical, radiographic, and sonographic signs of volume status and cardiac filling pressures.
 </figcaption>
 <div aria-describedby="tbl-classic-signs-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
 <table class="table-striped table-hover caption-top table">
@@ -2527,7 +2881,7 @@ Table&nbsp;42.14: Classic and historical physical, radiographic, and sonographic
 <div id="tbl-hemodynamic-devices" class="striped hover quarto-float quarto-figure quarto-figure-center anchored" data-tbl-colwidths="[18,22,22,38]">
 <figure class="quarto-float quarto-float-tbl figure">
 <figcaption class="quarto-float-caption-top quarto-float-caption quarto-float-tbl" id="tbl-hemodynamic-devices-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
-Table&nbsp;42.15: Critical appraisal of invasive and non-invasive hemodynamic devices used in acute ICU and chronic dialysis volume management.
+Table&nbsp;42.21: Critical appraisal of invasive and non-invasive hemodynamic devices used in acute ICU and chronic dialysis volume management.
 </figcaption>
 <div aria-describedby="tbl-hemodynamic-devices-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
 <table class="table-striped table-hover caption-top table">
@@ -2581,7 +2935,7 @@ Table&nbsp;42.15: Critical appraisal of invasive and non-invasive hemodynamic de
 </div>
 </figure>
 </div>
-<div class="cell">
+<div class="cell" data-original.code="[&quot;op <- par(no.readonly = TRUE)&quot;,&quot;on.exit(par(op))&quot;,&quot;par(mfrow = c(2, 1), mar = c(2.4, 4.5, 2.2, 1.2), oma = c(1.6, 0, 0, 0), bg = &quot;white&quot;)&quot;,&quot;&quot;,&quot;t <- seq(0, 10, by = 0.01)&quot;,&quot;&quot;,&quot;# Top Panel: Controlled Positive-Pressure Ventilation&quot;,&quot;paw <- rep(6, length(t))&quot;,&quot;for (b_start in c(1.0, 6.0)) {&quot;,&quot;  insp <- (t >= b_start) &amp; (t < b_start + 1.4)&quot;,&quot;  exp_decay <- (t >= b_start + 1.4) &amp; (t < b_start + 2.4)&quot;,&quot;  paw[insp] <- 6 + 18 * ((t[insp] - b_start) / 1.4)^0.85&quot;,&quot;  paw[exp_decay] <- 6 + 18 * exp(-3.5 * (t[exp_decay] - (b_start + 1.4)))&quot;,&quot;}&quot;,&quot;&quot;,&quot;plot(t, paw, type = &quot;l&quot;, lwd = 2.2, col = &quot;#2b6cb0&quot;, ylim = c(0, 29),&quot;,&quot;     xlab = &quot;&quot;, ylab = &quot;Airway Pressure\n(cmH2O)&quot;, xaxt = &quot;n&quot;, bty = &quot;l&quot;,&quot;,&quot;     main = &quot;A. Controlled Positive-Pressure Ventilation Cycle (Sinus Rhythm, Vt >= 8 mL/kg)&quot;,&quot;,&quot;     cex.main = 0.98)&quot;,&quot;polygon(c(t, rev(t)), c(paw, rep(6, length(t))), col = rgb(43/255, 108/255, 176/255, 0.14), border = NA)&quot;,&quot;abline(h = 6, lty = 3, col = &quot;#718096&quot;)&quot;,&quot;text(1.7, 26.5, &quot;Inspiration (+ITP)&quot;, col = &quot;#2b6cb0&quot;, font = 2, cex = 0.80)&quot;,&quot;text(6.7, 26.5, &quot;Inspiration (+ITP)&quot;, col = &quot;#2b6cb0&quot;, font = 2, cex = 0.80)&quot;,&quot;text(4.2, 10.5, &quot;Expiration&quot;, col = &quot;#4a5568&quot;, cex = 0.78)&quot;,&quot;&quot;,&quot;# Bottom Panel: Arterial Line Waveform with Marked PPV&quot;,&quot;hr_period <- 0.75&quot;,&quot;pp_env <- 42 + 7 * sin(2 * pi * (t - 0.65) / 5.0) - 5 * cos(2 * pi * (t - 0.65) / 5.0)&quot;,&quot;dbp_env <- 60 + 2.5 * sin(2 * pi * (t - 0.65) / 5.0)&quot;,&quot;&quot;,&quot;art <- numeric(length(t))&quot;,&quot;for (i in seq_along(t)) {&quot;,&quot;  ph <- (t[i] %% hr_period) / hr_period&quot;,&quot;  wave <- if (ph < 0.18) {&quot;,&quot;    sin(pi * ph / 0.36)^1.3&quot;,&quot;  } else if (ph < 0.36) {&quot;,&quot;    1 - 0.45 * ((ph - 0.18) / 0.18)&quot;,&quot;  } else if (ph < 0.44) {&quot;,&quot;    0.55 + 0.08 * sin(pi * (ph - 0.36) / 0.08)&quot;,&quot;  } else {&quot;,&quot;    0.55 * exp(-2.8 * (ph - 0.44))&quot;,&quot;  }&quot;,&quot;  art[i] <- dbp_env[i] + pp_env[i] * wave&quot;,&quot;}&quot;,&quot;&quot;,&quot;par(mar = c(3.2, 4.5, 2.2, 1.2))&quot;,&quot;plot(t, art, type = &quot;l&quot;, lwd = 2.0, col = &quot;#c53030&quot;, ylim = c(48, 126),&quot;,&quot;     xlab = &quot;Time (seconds)&quot;, ylab = &quot;Arterial Pressure\n(mmHg)&quot;, bty = &quot;l&quot;,&quot;,&quot;     main = &quot;B. Arterial Line Pulse Pressure Variation (Fluid-Responsive Pattern: PPV > 13%)&quot;,&quot;,&quot;     cex.main = 0.98)&quot;,&quot;&quot;,&quot;arrows(2.38, 63, 2.38, 113, code = 3, length = 0.07, lwd = 1.8, col = &quot;#1a202c&quot;)&quot;,&quot;text(2.50, 119, &quot;PPmax (~50 mmHg)&quot;, adj = 0, font = 2, cex = 0.78, col = &quot;#1a202c&quot;)&quot;,&quot;&quot;,&quot;arrows(4.62, 58, 4.62, 92, code = 3, length = 0.07, lwd = 1.8, col = &quot;#9b2c2c&quot;)&quot;,&quot;text(4.74, 98, &quot;PPmin (~34 mmHg)&quot;, adj = 0, font = 2, cex = 0.78, col = &quot;#9b2c2c&quot;)&quot;,&quot;&quot;,&quot;rect(6.35, 112, 9.95, 125, col = rgb(1, 1, 1, 0.9), border = &quot;#cbd5e0&quot;)&quot;,&quot;text(8.15, 118.5, &quot;PPV = (PPmax - PPmin) / PPmean x 100%&quot;, cex = 0.74, font = 2, col = &quot;#2d3748&quot;)&quot;]">
 <div class="cell-output-display">
 <div id="fig-arterial-ppv" class="quarto-float quarto-figure quarto-figure-center anchored">
 <figure class="quarto-float quarto-float-fig figure">
@@ -2595,6 +2949,61 @@ Figure&nbsp;42.19: Simulated arterial line pressure waveform under controlled po
 </div>
 </div>
 </div>
+<section id="remote-wearable-and-implantable-congestion-monitors-frontiers-in-chronic-hf" class="level4" data-number="42.8.2.1">
+<h4 data-number="42.8.2.1" class="anchored" data-anchor-id="remote-wearable-and-implantable-congestion-monitors-frontiers-in-chronic-hf"><span class="header-section-number">42.8.2.1</span> Remote, Wearable, and Implantable Congestion Monitors (Frontiers in Chronic HF)</h4>
+<p>Because subclinical <strong>hemodynamic congestion</strong> (rising pulmonary artery and left atrial pressures) precedes overt weight gain and dyspnea by <strong>2–3 weeks</strong>, outpatient remote monitoring technologies bridge the gap between clinic visits:</p>
+<div id="tbl-remote-congestion" class="striped hover quarto-float quarto-figure quarto-figure-center anchored" data-tbl-colwidths="[22,25,29,24]">
+<figure class="quarto-float quarto-float-tbl figure">
+<figcaption class="quarto-float-caption-top quarto-float-caption quarto-float-tbl" id="tbl-remote-congestion-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+Table&nbsp;42.22: Contemporary implantable, CIED-integrated, and wearable remote congestion monitoring platforms.
+</figcaption>
+<div aria-describedby="tbl-remote-congestion-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<table class="table-striped table-hover caption-top table">
+<colgroup>
+<col style="width: 22%">
+<col style="width: 25%">
+<col style="width: 28%">
+<col style="width: 24%">
+</colgroup>
+<thead>
+<tr class="header">
+<th style="text-align: left;">Technology / Platform</th>
+<th style="text-align: left;">Measured Signal &amp; Cutoffs</th>
+<th style="text-align: left;">Clinical Evidence &amp; Role</th>
+<th style="text-align: left;">Practical Limitations</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: left;"><strong>CardioMEMS (Implantable PA Sensor)</strong> <span class="citation" data-cites="abraham_2011">(<a href="#ref-abraham_2011" role="doc-biblioref">Abraham et al. 2011</a>)</span></td>
+<td style="text-align: left;">Wireless pulmonary artery diastolic/mean pressure transmitted daily from home</td>
+<td style="text-align: left;"><strong>CHAMPION</strong> &amp; <strong>GUIDE-HF</strong> trials showed significant reductions in HF hospitalizations across HFrEF and HFpEF by triggering preemptive diuretic/vasodilator titration</td>
+<td style="text-align: left;">Invasive right-heart catheter implantation, high cost, limited availability in Southeast Asia.</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;"><strong>ReDS Vest (Remote Dielectric Sensing)</strong> <span class="citation" data-cites="amir_2017">(<a href="#ref-amir_2017" role="doc-biblioref">Amir et al. 2017</a>)</span></td>
+<td style="text-align: left;">Non-invasive radar-derived dielectric coefficient quantifying % lung fluid (<strong>normal: 20–35%</strong>)</td>
+<td style="text-align: left;">Correlates with CT lung fluid and PCWP; <strong>SMILE RCT</strong> showed 48% per-protocol reduction in HF readmissions when guiding pre-discharge/clinic decongestion</td>
+<td style="text-align: left;">Sensitive to chest wall habitus/morbid obesity, pleural effusions, and pneumonia (non-cardiogenic fluid).</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;"><strong>CIED Multisensor (HeartLogic / OptiVol)</strong> <span class="citation" data-cites="boehmer_2017">(<a href="#ref-boehmer_2017" role="doc-biblioref">Boehmer et al. 2017</a>)</span></td>
+<td style="text-align: left;">Integrated ICD/CRT-D sensors: <strong>S3 heart sound</strong>, intrathoracic impedance, respiratory rate, night HR, activity</td>
+<td style="text-align: left;"><strong>MultiSENSE</strong> study detected impending HF decompensation with <strong>70% sensitivity</strong> and a median <strong>34-day lead time</strong> before hospitalization</td>
+<td style="text-align: left;">Restricted to patients already meeting ICD/CRT-D indications; isolated impedance alerts (OptiVol alone) have high false-positive rates.</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;"><strong>Non-Invasive Wearable CPM Patches (CONGEST-HF)</strong></td>
+<td style="text-align: left;">External chest patch capturing S3 acoustic energy, thoracic impedance, tidal volume, and single-lead ECG</td>
+<td style="text-align: left;">Emerging implant-free monitoring across HFrEF, HFpEF, and hemodialysis cohorts; correlates longitudinally with LUS B-lines and UF volume</td>
+<td style="text-align: left;">Awaiting large outcome-powered RCTs; dependent on patient adherence and skin-electrode contact.</td>
+</tr>
+</tbody>
+</table>
+</div>
+</figure>
+</div>
+</section>
 </section>
 <section id="master-ward-mnemonics-visual-mnemonics" class="level3" data-number="42.8.3">
 <h3 data-number="42.8.3" class="anchored" data-anchor-id="master-ward-mnemonics-visual-mnemonics"><span class="header-section-number">42.8.3</span> 8.3 Master Ward Mnemonics &amp; Visual Mnemonics</h3>
@@ -2644,7 +3053,7 @@ Figure&nbsp;42.19: Simulated arterial line pressure waveform under controlled po
 <div id="tbl-diagnostic-accuracy" class="striped hover quarto-float quarto-figure quarto-figure-center anchored" data-tbl-colwidths="[22,18,7,8,8,7,30]">
 <figure class="quarto-float quarto-float-tbl figure">
 <figcaption class="quarto-float-caption-top quarto-float-caption quarto-float-tbl" id="tbl-diagnostic-accuracy-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
-Table&nbsp;42.16: Evidence-based diagnostic performance of physical signs, POCUS, hemodynamic maneuvers, and biomarkers in volume status assessment.
+Table&nbsp;42.23: Evidence-based diagnostic performance of physical signs, POCUS, hemodynamic maneuvers, and biomarkers in volume status assessment.
 </figcaption>
 <div aria-describedby="tbl-diagnostic-accuracy-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
 <table class="table-striped table-hover caption-top table">
@@ -2816,7 +3225,7 @@ Table&nbsp;42.16: Evidence-based diagnostic performance of physical signs, POCUS
 <div id="tbl-special-populations" class="striped hover quarto-float quarto-figure quarto-figure-center anchored" data-tbl-colwidths="[22,38,40]">
 <figure class="quarto-float quarto-float-tbl figure">
 <figcaption class="quarto-float-caption-top quarto-float-caption quarto-float-tbl" id="tbl-special-populations-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
-Table&nbsp;42.17: Special clinical populations causing predictable distortions in volume assessment and required bedside adaptations.
+Table&nbsp;42.24: Special clinical populations causing predictable distortions in volume assessment and required bedside adaptations.
 </figcaption>
 <div aria-describedby="tbl-special-populations-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
 <table class="table-striped table-hover caption-top table">
@@ -3106,7 +3515,7 @@ Table&nbsp;42.17: Special clinical populations causing predictable distortions i
 <div id="tbl-10-domain-checklist" class="striped hover quarto-float quarto-figure quarto-figure-center anchored" data-tbl-colwidths="[18,44,38]">
 <figure class="quarto-float quarto-float-tbl figure">
 <figcaption class="quarto-float-caption-top quarto-float-caption quarto-float-tbl" id="tbl-10-domain-checklist-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
-Table&nbsp;42.18: 10-domain ward and ICU checklist for multimodal acute and chronic volume status assessment.
+Table&nbsp;42.25: 10-domain ward and ICU checklist for multimodal acute and chronic volume status assessment.
 </figcaption>
 <div aria-describedby="tbl-10-domain-checklist-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
 <table class="table-striped table-hover caption-top table">
@@ -3449,7 +3858,7 @@ Lethargy, inability to drink, sunken eyes, and hypovolemic shock fulfill <strong
 <div id="tbl-study-references" class="striped hover quarto-float quarto-figure quarto-figure-center anchored" data-tbl-colwidths="[22,40,38]">
 <figure class="quarto-float quarto-float-tbl figure">
 <figcaption class="quarto-float-caption-top quarto-float-caption quarto-float-tbl" id="tbl-study-references-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
-Table&nbsp;42.19: Curated textbooks, international guidelines, and POCUS references for resident mastery and board review.
+Table&nbsp;42.26: Curated textbooks, international guidelines, and POCUS references for resident mastery and board review.
 </figcaption>
 <div aria-describedby="tbl-study-references-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
 <table class="table-striped table-hover caption-top table">
@@ -3506,12 +3915,15 @@ Table&nbsp;42.19: Curated textbooks, international guidelines, and POCUS referen
 </div>
 </div>
 <div class="callout-body-container callout-body">
-<p>Pair <strong>bedside mental imagery</strong> (the <em>ROSE vase</em>, <em>VExUS dam</em>, and <em>Thermostat + Rain Gauge</em> 2$$2 visual mnemonics) with active <strong>spaced-repetition flashcards</strong> focusing on numerical thresholds (PLR <span class="math inline">\(\ge\)</span> 10–15%, PPV <span class="math inline">\(\ge\)</span> 12–13%, PVPI <span class="math inline">\(\ge\)</span> 50%, 2 h spot <span class="math inline">\(\text{U}_{\text{Na}} &lt; 50\text{--}70\)</span> mEq/L, dengue Hct <span class="math inline">\(\ge\)</span> 20% / PP <span class="math inline">\(\le\)</span> 20 mmHg, %FO <span class="math inline">\(\ge\)</span> 10%) and <strong>exception traps</strong> (AF invalidating PPV, ARNI raising BNP, severe TR distorting hepatic VExUS, tense ascites compressing IVC, and falling Hct + persistent shock signaling GI bleed in dengue). Re-test yourself on 2 cases per week during ward rounds while scanning IVC, LUS, and portal vein Doppler live at the bedside.</p>
+<p>Pair <strong>bedside mental imagery</strong> (the <em>ROSE vase</em>, <em>VExUS dam</em>, and <em>Thermostat + Rain Gauge</em> 2x2 visual mnemonics) with active <strong>spaced-repetition flashcards</strong> focusing on numerical thresholds (PLR <span class="math inline">\(\ge\)</span> 10–15%, PPV <span class="math inline">\(\ge\)</span> 12–13%, PVPI <span class="math inline">\(\ge\)</span> 50%, 2 h spot <span class="math inline">\(\text{U}_{\text{Na}} &lt; 50\text{--}70\)</span> mEq/L, dengue Hct <span class="math inline">\(\ge\)</span> 20% / PP <span class="math inline">\(\le\)</span> 20 mmHg, %FO <span class="math inline">\(\ge\)</span> 10%) and <strong>exception traps</strong> (AF invalidating PPV, ARNI raising BNP, severe TR distorting hepatic VExUS, tense ascites compressing IVC, and falling Hct + persistent shock signaling GI bleed in dengue). Re-test yourself on 2 cases per week during ward rounds while scanning IVC, LUS, and portal vein Doppler live at the bedside.</p>
 </div>
 </div>
 
 
 <div id="refs" class="references csl-bib-body hanging-indent" role="list">
+<div id="ref-abraham_2011" class="csl-entry" role="listitem">
+Abraham, William T., Philip B. Adamson, Robert C. Bourge, et al. 2011. <span>“Wireless Pulmonary Artery Haemodynamic Monitoring in Chronic Heart Failure: A Randomised Controlled Trial.”</span> <em>The Lancet</em> 377 (9766): 658–66. <a href="https://doi.org/10.1016/S0140-6736(11)60101-3">https://doi.org/10.1016/S0140-6736(11)60101-3</a>.
+</div>
 <div id="ref-ait_oufella_2011" class="csl-entry" role="listitem">
 Ait-Oufella, Hafid, Sébastien Lemoinne, Pierre-Yves Boelle, et al. 2011. <span>“Mottling Score Predicts Survival in Septic Shock.”</span> <em>Intensive Care Medicine</em> 37 (5): 801–7. <a href="https://doi.org/10.1007/s00134-011-2163-y">https://doi.org/10.1007/s00134-011-2163-y</a>.
 </div>
@@ -3520,6 +3932,9 @@ Ambrosy, Andrew P., Peter S. Pang, Sadiya Khan, et al. 2013. <span>“Clinical C
 </div>
 <div id="ref-atls_2018" class="csl-entry" role="listitem">
 American College of Surgeons Committee on Trauma. 2018. <em>Advanced Trauma Life Support (<span>ATLS</span>) Student Course Manual</em>. 10th ed. American College of Surgeons.
+</div>
+<div id="ref-amir_2017" class="csl-entry" role="listitem">
+Amir, Offer, Tuvia Ben-Gal, Jean Marc Weinstein, et al. 2017. <span>“Evaluation of Remote Dielectric Sensing (<span>ReDS</span>) Technology-Guided Therapy for Decreasing Heart Failure Re-Hospitalizations.”</span> <em>International Journal of Cardiology</em> 240: 279–84. <a href="https://doi.org/10.1016/j.ijcard.2017.02.120">https://doi.org/10.1016/j.ijcard.2017.02.120</a>.
 </div>
 <div id="ref-andrews_2017" class="csl-entry" role="listitem">
 Andrews, Ben, Matthew W. Semler, Levy Muchemwa, et al. 2017. <span>“Effect of an Early Resuscitation Protocol on in-Hospital Mortality Among Adults with Sepsis and Hypotension: A Randomized Clinical Trial.”</span> <em>JAMA</em> 318 (13): 1233–40. <a href="https://doi.org/10.1001/jama.2017.10913">https://doi.org/10.1001/jama.2017.10913</a>.
@@ -3533,6 +3948,12 @@ Beaubien-Souligny, William, Philippe Rola, Korbin Haycock, et al. 2020. <span>�
 <div id="ref-bentzer_2016" class="csl-entry" role="listitem">
 Bentzer, Peter, Donald E. Griesdale, John Boyd, Kelly MacLean, Demetrios Sirounis, and Najib T. Ayas. 2016. <span>“Will This Hemodynamically Unstable Patient Respond to a Bolus of Intravenous Fluids?”</span> <em>JAMA</em> 316 (12): 1298–309. <a href="https://doi.org/10.1001/jama.2016.12310">https://doi.org/10.1001/jama.2016.12310</a>.
 </div>
+<div id="ref-beurton_2019" class="csl-entry" role="listitem">
+Beurton, Alexandra, Jean-Louis Teboul, Francesco Gavelli, et al. 2019. <span>“The Effects of Passive Leg Raising May Be Detected by the Plethysmographic Perfusion Index in Critically Ill Patients.”</span> <em>Critical Care</em> 23 (1): 19. <a href="https://doi.org/10.1186/s13054-019-2306-z">https://doi.org/10.1186/s13054-019-2306-z</a>.
+</div>
+<div id="ref-boehmer_2017" class="csl-entry" role="listitem">
+Boehmer, John P., Ramesh Hariharan, Fausto G. Devecchi, et al. 2017. <span>“A Multisensor Algorithm Predicts Heart Failure Events in Patients with Implanted Devices: Results from the <span>MultiSENSE</span> Study.”</span> <em>JACC: Heart Failure</em> 5 (3): 216–25. <a href="https://doi.org/10.1016/j.jchf.2016.12.011">https://doi.org/10.1016/j.jchf.2016.12.011</a>.
+</div>
 <div id="ref-boorsma_2020" class="csl-entry" role="listitem">
 Boorsma, Eva M., Jozine M. Ter Maaten, Kevin Damman, et al. 2020. <span>“Congestion in Heart Failure: A Contemporary Look at Physiology, Diagnosis and Treatment.”</span> <em>Nature Reviews Cardiology</em> 17 (10): 641–55. <a href="https://doi.org/10.1038/s41569-020-0379-7">https://doi.org/10.1038/s41569-020-0379-7</a>.
 </div>
@@ -3542,14 +3963,26 @@ Bouchard, Josée, Sharon B. Soroko, Glenn M. Chertow, et al. 2009. <span>“Flui
 <div id="ref-butman_1993" class="csl-entry" role="listitem">
 Butman, Samuel M., Gordon A. Ewy, James R. Standen, Karl B. Kern, and Elisabeth Hahn. 1993. <span>“Bedside Cardiovascular Examination in Patients with Severe Chronic Heart Failure: Importance of Rest or Inducible Jugular Venous Distension.”</span> <em>Journal of the American College of Cardiology</em> 22 (4): 968–74. <a href="https://doi.org/10.1016/0735-1097(93)90405-P">https://doi.org/10.1016/0735-1097(93)90405-P</a>.
 </div>
+<div id="ref-campbell_2011" class="csl-entry" role="listitem">
+Campbell, Patricia, Mark H. Drazner, M. Kato, et al. 2011. <span>“Mismatch of Right- and Left-Sided Filling Pressures in Chronic Heart Failure.”</span> <em>Journal of Cardiac Failure</em> 17 (7): 561–68. <a href="https://doi.org/10.1016/j.cardfail.2011.02.013">https://doi.org/10.1016/j.cardfail.2011.02.013</a>.
+</div>
 <div id="ref-cannesson_2011" class="csl-entry" role="listitem">
 Cannesson, Maxime, Yannick Le Manach, Christoph K. Hofer, et al. 2011. <span>“Assessing the Diagnostic Accuracy of Pulse Pressure Variations for the Prediction of Fluid Responsiveness: A "Gray Zone" Approach.”</span> <em>Anesthesiology</em> 115 (2): 231–41. <a href="https://doi.org/10.1097/ALN.0b013e318225b80a">https://doi.org/10.1097/ALN.0b013e318225b80a</a>.
 </div>
 <div id="ref-carvounis_2002" class="csl-entry" role="listitem">
 Carvounis, Christos P., Sabiha Nisar, and Samira Guro-Razuman. 2002. <span>“Significance of the Fractional Excretion of Urea in the Differential Diagnosis of Acute Renal Failure.”</span> <em>Kidney International</em> 62 (6): 2223–29. <a href="https://doi.org/10.1046/j.1523-1755.2002.00683.x">https://doi.org/10.1046/j.1523-1755.2002.00683.x</a>.
 </div>
+<div id="ref-chawla_2013" class="csl-entry" role="listitem">
+Chawla, Lakhmir S., Danielle L. Davison, Ermira Brasha-Mitchell, et al. 2013. <span>“Development and Standardization of a Furosemide Stress Test to Predict the Severity of Acute Kidney Injury.”</span> <em>Critical Care</em> 17 (5): R207. <a href="https://doi.org/10.1186/cc13015">https://doi.org/10.1186/cc13015</a>.
+</div>
+<div id="ref-de_madaria_2022" class="csl-entry" role="listitem">
+<span class="nocase">de-Madaria, Enrique, James L. Buxbaum, Patrick Maisonneuve, et al.</span> 2022. <span>“Aggressive or Moderate Fluid Resuscitation in Acute Pancreatitis.”</span> <em>New England Journal of Medicine</em> 387 (11): 989–1000. <a href="https://doi.org/10.1056/NEJMoa2202884">https://doi.org/10.1056/NEJMoa2202884</a>.
+</div>
 <div id="ref-douglas_2020_fresh" class="csl-entry" role="listitem">
 Douglas, Ivor S., Philip M. Alapat, Keith A. Corl, et al. 2020. <span>“Fluid Response Evaluation in Sepsis Hypotension and Shock: A Randomized Clinical Trial.”</span> <em>Chest</em> 158 (4): 1431–45. <a href="https://doi.org/10.1016/j.chest.2020.04.025">https://doi.org/10.1016/j.chest.2020.04.025</a>.
+</div>
+<div id="ref-duarte_2015" class="csl-entry" role="listitem">
+Duarte, Kevin, Jean-Marie Monnez, Eliane Albuisson, Bertram Pitt, Faiez Zannad, and Patrick Rossignol. 2015. <span>“Prognostic Value of Estimated Plasma Volume in Heart Failure.”</span> <em>JACC: Heart Failure</em> 3 (11): 886–93. <a href="https://doi.org/10.1016/j.jchf.2015.06.014">https://doi.org/10.1016/j.jchf.2015.06.014</a>.
 </div>
 <div id="ref-ely_2001" class="csl-entry" role="listitem">
 Ely, E. Wesley, A. C. Smith, C. Chiles, et al. 2001. <span>“Radiologic Determination of Intravascular Volume Status Using Portable, Digital Chest Radiography: A Prospective Investigation in 100 Patients.”</span> <em>Critical Care Medicine</em> 29 (8): 1502–12. <a href="https://doi.org/10.1097/00003246-200108000-00002">https://doi.org/10.1097/00003246-200108000-00002</a>.
@@ -3569,14 +4002,29 @@ Felker, G. Michael, Kerry L. Lee, David A. Bull, et al. 2011. <span>“Diuretic 
 <div id="ref-flythe_2020" class="csl-entry" role="listitem">
 Flythe, Jennifer E., Tara I. Chang, Martin P. Gallagher, et al. 2020. <span>“Blood Pressure and Volume Management in Dialysis: Conclusions from a Kidney Disease: Improving Global Outcomes (<span>KDIGO</span>) Controversies Conference.”</span> <em>Kidney International</em> 97 (5): 861–76. <a href="https://doi.org/10.1016/j.kint.2020.01.046">https://doi.org/10.1016/j.kint.2020.01.046</a>.
 </div>
+<div id="ref-fortes_2015" class="csl-entry" role="listitem">
+Fortes, Matthew B., Julian A. Owen, Philippa Raymond-Barker, et al. 2015. <span>“Is This Elderly Patient Dehydrated? Diagnostic Accuracy of Hydration Assessment Using Physical Signs, Urine, and Saliva Markers.”</span> <em>Journal of the American Medical Directors Association</em> 16 (3): 221–28. <a href="https://doi.org/10.1016/j.jamda.2014.09.012">https://doi.org/10.1016/j.jamda.2014.09.012</a>.
+</div>
 <div id="ref-gavelli_2020" class="csl-entry" role="listitem">
 Gavelli, Francesco, Rui Shi, Jean-Louis Teboul, et al. 2020. <span>“The End-Expiratory Occlusion Test for Detecting Preload Responsiveness: A Systematic Review and Meta-Analysis.”</span> <em>Annals of Intensive Care</em> 10 (1): 65. <a href="https://doi.org/10.1186/s13613-020-00682-8">https://doi.org/10.1186/s13613-020-00682-8</a>.
+</div>
+<div id="ref-grodin_2015" class="csl-entry" role="listitem">
+Grodin, Justin L., Mark H. Drazner, Matthias Dupont, et al. 2015. <span>“A Disproportionate Elevation in Right Ventricular Filling Pressure, in Relation to Left Ventricular Filling Pressure, Is Associated with Renal Impairment and Increased Mortality in Advanced Decompensated Heart Failure.”</span> <em>American Heart Journal</em> 169 (6): 806–12. <a href="https://doi.org/10.1016/j.ahj.2015.02.017">https://doi.org/10.1016/j.ahj.2015.02.017</a>.
 </div>
 <div id="ref-henry_1978" class="csl-entry" role="listitem">
 Henry, J. A., and P. Altmann. 1978. <span>“Assessment of Hypoproteinaemic Oedema: A Simple Physical Sign.”</span> <em>British Medical Journal</em> 1 (6117): 890–91. <a href="https://doi.org/10.1136/bmj.1.6117.890">https://doi.org/10.1136/bmj.1.6117.890</a>.
 </div>
 <div id="ref-hernandez_2019" class="csl-entry" role="listitem">
 Hernández, Glenn, Gustavo A. Ospina-Tascón, Lucas Petri Damiani, et al. 2019. <span>“Effect of a Resuscitation Strategy Targeting Peripheral Perfusion Status Vs Serum Lactate Levels on 28-Day Mortality Among Patients with Septic Shock: The <span>ANDROMEDA-SHOCK</span> Randomized Clinical Trial.”</span> <em>JAMA</em> 321 (7): 654–64. <a href="https://doi.org/10.1001/jama.2019.0071">https://doi.org/10.1001/jama.2019.0071</a>.
+</div>
+<div id="ref-hooper_2015" class="csl-entry" role="listitem">
+Hooper, Lee, Asmaa Abdelhamid, Adam Ali, et al. 2015. <span>“Diagnostic Accuracy of Calculated Serum Osmolarity to Predict Dehydration in Older People: Adding Value to Pathology Laboratory Reports.”</span> <em>BMJ Open</em> 5 (10): e008846. <a href="https://doi.org/10.1136/bmjopen-2015-008846">https://doi.org/10.1136/bmjopen-2015-008846</a>.
+</div>
+<div id="ref-iida_2016" class="csl-entry" role="listitem">
+Iida, Noriko, Yoshihiro Seo, Seika Sai, et al. 2016. <span>“Clinical Implications of Intrarenal Hemodynamic Evaluation by <span>Doppler</span> Ultrasonography in Heart Failure.”</span> <em>JACC: Heart Failure</em> 4 (8): 674–82. <a href="https://doi.org/10.1016/j.jchf.2016.03.016">https://doi.org/10.1016/j.jchf.2016.03.016</a>.
+</div>
+<div id="ref-jacquet_lagreze_2019" class="csl-entry" role="listitem">
+Jacquet-Lagrèze, Matthias, Nourredine Bouhamri, Philippe Portran, et al. 2019. <span>“Capillary Refill Time Variation Induced by Passive Leg Raising Predicts Capillary Refill Time Response to Volume Expansion.”</span> <em>Critical Care</em> 23 (1): 281. <a href="https://doi.org/10.1186/s13054-019-2560-0">https://doi.org/10.1186/s13054-019-2560-0</a>.
 </div>
 <div id="ref-januzzi_2006" class="csl-entry" role="listitem">
 Januzzi, James L., Roland van Kimmenade, John Lainchbury, et al. 2006. <span>“<span class="nocase">NT-proBNP</span> Testing for Diagnosis and Short-Term Prognosis in Acute Destabilized Heart Failure: An International Pooled Analysis of 1256 Patients: The International Collaborative of <span class="nocase">NT-proBNP</span> Study.”</span> <em>European Heart Journal</em> 27 (3): 330–37. <a href="https://doi.org/10.1093/eurheartj/ehi631">https://doi.org/10.1093/eurheartj/ehi631</a>.
@@ -3683,6 +4131,9 @@ Soler, Martín, Gema Miñana, Enrique Santas, et al. 2020. <span>“<span>CA125<
 <div id="ref-spasovski_2014" class="csl-entry" role="listitem">
 Spasovski, Goce, Raymond Vanholder, Bruno Allolio, et al. 2014. <span>“Clinical Practice Guideline on Diagnosis and Treatment of Hyponatraemia.”</span> <em>European Journal of Endocrinology</em> 170 (3): G1–47. <a href="https://doi.org/10.1530/EJE-13-1020">https://doi.org/10.1530/EJE-13-1020</a>.
 </div>
+<div id="ref-stevenson_1989" class="csl-entry" role="listitem">
+Stevenson, Lynne W., and Joseph K. Perloff. 1989. <span>“The Limited Reliability of Physical Signs for Estimating Hemodynamics in Chronic Heart Failure.”</span> <em>JAMA</em> 261 (6): 884–88. <a href="https://doi.org/10.1001/jama.1989.03420060100040">https://doi.org/10.1001/jama.1989.03420060100040</a>.
+</div>
 <div id="ref-testani_2010" class="csl-entry" role="listitem">
 Testani, Jeffrey M., Jennifer Chen, Brian D. McCauley, Stephen E. Kimmel, and Richard P. Shannon. 2010. <span>“Potential Effects of Aggressive Decongestion During the Treatment of Decompensated Heart Failure on Renal Function and Survival.”</span> <em>Circulation</em> 122 (3): 265–72. <a href="https://doi.org/10.1161/CIRCULATIONAHA.109.933275">https://doi.org/10.1161/CIRCULATIONAHA.109.933275</a>.
 </div>
@@ -3695,8 +4146,14 @@ Thibodeau, Jennifer T., Aslan T. Turer, Sarah K. Gualano, et al. 2014. <span>“
 <div id="ref-torino_2016" class="csl-entry" role="listitem">
 Torino, Claudia, Luna Gargani, Rosa Sicari, et al. 2016. <span>“The Agreement Between Auscultation and Lung Ultrasound in Hemodialysis Patients: The <span>LUST</span> Study.”</span> <em>Clinical Journal of the American Society of Nephrology</em> 11 (11): 2005–11. <a href="https://doi.org/10.2215/CJN.03890416">https://doi.org/10.2215/CJN.03890416</a>.
 </div>
+<div id="ref-umpierrez_2024" class="csl-entry" role="listitem">
+Umpierrez, Guillermo E., Georgia M. Davis, Nuha A. ElSayed, et al. 2024. <span>“Hyperglycemic Crises in Adults with Diabetes: A Consensus Report.”</span> <em>Diabetes Care</em> 47 (8): 1257–75. <a href="https://doi.org/10.2337/dci24-0032">https://doi.org/10.2337/dci24-0032</a>.
+</div>
 <div id="ref-via_2016" class="csl-entry" role="listitem">
 Via, Gabriele, Guido Tavazzi, and Susanna Price. 2016. <span>“Ten Situations Where Inferior Vena Cava Ultrasound May Fail to Accurately Predict Fluid Responsiveness: A Physiologically Based Point of View.”</span> <em>Intensive Care Medicine</em> 42 (7): 1164–67. <a href="https://doi.org/10.1007/s00134-016-4357-9">https://doi.org/10.1007/s00134-016-4357-9</a>.
+</div>
+<div id="ref-volkert_2019" class="csl-entry" role="listitem">
+Volkert, Dorothee, Anne Marie Beck, Tommy Cederholm, et al. 2019. <span>“<span>ESPEN</span> Guideline on Clinical Nutrition and Hydration in Geriatrics.”</span> <em>Clinical Nutrition</em> 38 (1): 10–47. <a href="https://doi.org/10.1016/j.clnu.2018.05.024">https://doi.org/10.1016/j.clnu.2018.05.024</a>.
 </div>
 <div id="ref-wang_2005" class="csl-entry" role="listitem">
 Wang, Charlie S., J. Mark FitzGerald, Michael Schulzer, Edwin Mak, and Najib T. Ayas. 2005. <span>“Does This Dyspneic Patient in the Emergency Department Have Congestive Heart Failure?”</span> <em>JAMA</em> 294 (15): 1944–56. <a href="https://doi.org/10.1001/jama.294.15.1944">https://doi.org/10.1001/jama.294.15.1944</a>.

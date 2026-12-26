@@ -182,13 +182,13 @@
  
 
 
-\usepackage{booktabs}
-\usepackage{caption}
-\usepackage{longtable}
-\usepackage{colortbl}
-\usepackage{array}
-\usepackage{anyfontsize}
-\usepackage{multirow}
+\csname @ifpackageloaded\endcsname{booktabs}{}{\usepackage{booktabs}}
+\csname @ifpackageloaded\endcsname{caption}{}{\usepackage{caption}}
+\csname @ifpackageloaded\endcsname{longtable}{}{\usepackage{longtable}}
+\csname @ifpackageloaded\endcsname{colortbl}{}{\usepackage{colortbl}}
+\csname @ifpackageloaded\endcsname{array}{}{\usepackage{array}}
+\csname @ifpackageloaded\endcsname{anyfontsize}{}{\usepackage{anyfontsize}}
+\csname @ifpackageloaded\endcsname{multirow}{}{\usepackage{multirow}}
 \usepackage{makeidx}
 \makeindex
 \KOMAoption{captions}{tableheading}
@@ -46090,11 +46090,2780 @@ revisit missed board questions in spaced intervals.
 
 \end{tcolorbox}
 
-\chapter{Thoracic Ultrasound}\label{thoracic-ultrasound}
+\chapter{Thoracic \& Lung Ultrasonography}\label{sec-thoracic-usg}
 
-This is a book created from markdown and executable code.
+\begin{tcolorbox}[enhanced jigsaw, arc=.35mm, bottomrule=.15mm, bottomtitle=1mm, breakable, colback=white, colbacktitle=quarto-callout-note-color!10!white, colframe=quarto-callout-note-color-frame, coltitle=black, left=2mm, leftrule=.75mm, opacityback=0, opacitybacktitle=0.6, rightrule=.15mm, title=\textcolor{quarto-callout-note-color}{\faInfo}\hspace{0.5em}{Four Core Clinical Questions Before Placing the Probe on the Chest Wall}, titlerule=0mm, toprule=.15mm, toptitle=1mm]
 
-See Knuth (1984) for additional discussion of literate programming.
+\begin{enumerate}
+\def\labelenumi{\arabic{enumi}.}
+\tightlist
+\item
+  \textbf{What is the immediate clinical question?} Distinguish rapid
+  syndromic triage (acute dyspnea, shock, post-procedure hypoxia) from
+  procedural guidance (thoracentesis, chest tube) or ICU ventilator
+  management (PEEP recruitment, weaning readiness).
+\item
+  \textbf{Does the suspected pathology reach the pleural surface?} Lung
+  ultrasound (LUS) is an \emph{artifact-based surface modality}: lesions
+  separated from the visceral pleura by even a thin rim of aerated lung
+  generate normal A-lines and remain sonographically invisible (e.g.,
+  central hilar masses, deep parahilar pneumonia, or non-infarcting
+  central pulmonary embolism).
+\item
+  \textbf{Which transducer and preset fit the depth and target?} Use a
+  \textbf{high-frequency linear probe} for pleural line detail,
+  pneumothorax, and chest wall/diaphragm thickness; switch to a
+  \textbf{low-frequency curvilinear or phased-array probe} for
+  effusions, consolidations, diaphragmatic excursion, and integrated
+  cardiac windows---always disabling cosmetic filters (\emph{compound
+  imaging, tissue harmonics, speckle reduction}).
+\item
+  \textbf{How do findings integrate with clinical context and sibling
+  bedside exams?} Always interpret thoracic sonography alongside
+  cardiopulmonary physical examination (\emph{Thoracic Exam}), cardiac
+  filling/function (\emph{Echocardiography}), venous congestion
+  (\emph{Volume Status Assessment}), and definitive cross-sectional
+  radiology (\emph{Thoracic Imaging}).
+\end{enumerate}
+
+\end{tcolorbox}
+
+\begin{center}\rule{0.5\linewidth}{0.5pt}\end{center}
+
+\section{Acoustic Physics, Knobology, Transducer Selection, and Scanning
+Zones}\label{sec-lus-physics-zones}
+
+\subsection{Why Lung Ultrasound Relies on
+Artifacts}\label{why-lung-ultrasound-relies-on-artifacts}
+
+Conventional ultrasound creates anatomical B-mode images by transmitting
+acoustic waves through homogeneous soft tissues or fluid. In a normally
+aerated lung, however, the acoustic impedance mismatch between chest
+wall soft tissue (\(Z \approx 1.63\text{ MRayl}\)) and alveolar air
+(\(Z \approx 0.0004\text{ MRayl}\)) exceeds 99.9\%, causing near-total
+reflection of ultrasound energy at the parietal--visceral pleural
+interface (Volpicelli et al. 2012; Gargani and Volpicelli 2014).
+Consequently, normally aerated lung parenchyma cannot be visualized
+anatomically; instead, the clinician interprets \textbf{predictable
+reverberation artifacts} governed by the local \textbf{air-to-fluid
+ratio} just beneath the visceral pleura (Lichtenstein 2015).
+
+As alveolar aeration progressively decreases---from normal aeration to
+interstitial edema, alveolar flooding, and complete airlessness---the
+sonographic spectrum shifts along a continuum from \textbf{pure
+horizontal artifacts (A-lines)} \(\rightarrow\) \textbf{discrete
+vertical artifacts (B-lines)} \(\rightarrow\) \textbf{coalescent B-lines
+(``white lung'')} \(\rightarrow\) \textbf{true anatomical tissue-like
+imaging (consolidation)} (Gargani and Volpicelli 2014; Laursen et al.
+2021).
+
+\begin{longtable}[]{@{}
+  >{\raggedright\arraybackslash}p{(\linewidth - 8\tabcolsep) * \real{0.1800}}
+  >{\raggedright\arraybackslash}p{(\linewidth - 8\tabcolsep) * \real{0.1400}}
+  >{\raggedright\arraybackslash}p{(\linewidth - 8\tabcolsep) * \real{0.2400}}
+  >{\raggedright\arraybackslash}p{(\linewidth - 8\tabcolsep) * \real{0.2200}}
+  >{\raggedright\arraybackslash}p{(\linewidth - 8\tabcolsep) * \real{0.2200}}@{}}
+\caption{Acoustic Spectrum of Lung Ultrasound Across the Air-to-Fluid
+Continuum.}\label{tbl-lus-physics}\tabularnewline
+\toprule\noalign{}
+\begin{minipage}[b]{\linewidth}\raggedright
+Air-to-Fluid State
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+Approximate Subpleural Aeration
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+Acoustic Mechanism
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+Dominant Sonographic Pattern
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+Clinical Correlates
+\end{minipage} \\
+\midrule\noalign{}
+\endfirsthead
+\toprule\noalign{}
+\begin{minipage}[b]{\linewidth}\raggedright
+Air-to-Fluid State
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+Approximate Subpleural Aeration
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+Acoustic Mechanism
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+Dominant Sonographic Pattern
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+Clinical Correlates
+\end{minipage} \\
+\midrule\noalign{}
+\endhead
+\bottomrule\noalign{}
+\endlastfoot
+\textbf{Pure air / normal lung} & \textasciitilde95--98\% air & Complete
+reflection at pleural line; repetitive echo bouncing between probe and
+pleura & Smooth pleural line + lung sliding + horizontal
+\textbf{A-lines} & Normal lung, COPD/asthma, uncomplicated PE,
+pneumothorax (if sliding absent) \\
+\textbf{Mild--moderate interstitial syndrome} & \textasciitilde70--85\%
+air & Fluid/fibrosis thickens interlobular septa, forming subpleural
+acoustic traps and resonance & \textbf{\(\ge\) 3 discrete B-lines} per
+intercostal space (ICS) & Early cardiogenic pulmonary edema, mild ARDS,
+early ILD, focal interstitial pneumonia \\
+\textbf{Severe alveolar--interstitial syndrome} &
+\textasciitilde40--60\% air & Extensive alveolar flooding creates
+tightly packed acoustic channels & \textbf{Coalescent B-lines} (``white
+lung'') obliterating A-lines & Severe acute pulmonary edema,
+moderate-to-severe ARDS, viral pneumonitis \\
+\textbf{Complete airlessness (de-aeration)} & \(<\) 10\% air &
+Ultrasound wave transmits directly into solid/fluid-filled parenchyma &
+\textbf{Tissue-like sign} (hepatization) \(\pm\) air/fluid bronchograms
+& Lobar pneumonia, obstructive/compressive atelectasis, pulmonary
+infarction, peripheral tumor \\
+\textbf{Free pleural fluid} & 0\% air (anechoic/complex window) & Fluid
+provides an ideal acoustic window between parietal and visceral pleura &
+\textbf{Quad sign}, \textbf{sinusoid sign}, \textbf{thoracic spine sign}
+& Transudate, TB/parapneumonic exudate, empyema, hemothorax, Dengue
+plasma leakage \\
+\end{longtable}
+
+\begin{tcolorbox}[enhanced jigsaw, arc=.35mm, bottomrule=.15mm, bottomtitle=1mm, breakable, colback=white, colbacktitle=quarto-callout-important-color!10!white, colframe=quarto-callout-important-color-frame, coltitle=black, left=2mm, leftrule=.75mm, opacityback=0, opacitybacktitle=0.6, rightrule=.15mm, title=\textcolor{quarto-callout-important-color}{\faExclamation}\hspace{0.5em}{The ``Pleural-Contact Law'' (Fundamental Limitation of LUS)}, titlerule=0mm, toprule=.15mm, toptitle=1mm]
+
+Ultrasound cannot penetrate normal aerated alveoli. A central
+endobronchial tumor, a small parahilar pneumonia, or a central pulmonary
+embolus without subpleural infarction will yield a completely normal
+A-line profile if normal aerated lung lies between the lesion and the
+pleura (Volpicelli et al. 2012; Laursen et al. 2021). Roughly 98.5\% of
+acute life-threatening ICU parenchymal/pleural disorders abut the
+pleural surface, making LUS highly sensitive in critical care---but a
+normal LUS never excludes central mediastinal, hilar, or airway
+pathology (refer to \emph{Thoracic Imaging} and \emph{Bronchoscopy}).
+
+\end{tcolorbox}
+
+\subsection{Transducer Selection and Essential Lung
+Knobology}\label{transducer-selection-and-essential-lung-knobology}
+
+No single probe is optimal for every thoracic question. Mastery requires
+matching frequency and footprint to the target structure while switching
+off software filters engineered for abdominal or cardiac imaging
+(Laursen et al. 2021; Soni et al. 2019).
+
+\begin{longtable}[]{@{}
+  >{\raggedright\arraybackslash}p{(\linewidth - 8\tabcolsep) * \real{0.1600}}
+  >{\raggedright\arraybackslash}p{(\linewidth - 8\tabcolsep) * \real{0.1600}}
+  >{\raggedright\arraybackslash}p{(\linewidth - 8\tabcolsep) * \real{0.2400}}
+  >{\raggedright\arraybackslash}p{(\linewidth - 8\tabcolsep) * \real{0.2200}}
+  >{\raggedright\arraybackslash}p{(\linewidth - 8\tabcolsep) * \real{0.2200}}@{}}
+\caption{Transducer Selection Matrix for Thoracic, Pleural, and
+Diaphragmatic Ultrasound.}\label{tbl-lus-probes}\tabularnewline
+\toprule\noalign{}
+\begin{minipage}[b]{\linewidth}\raggedright
+Transducer
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+Frequency \& Footprint
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+Primary Thoracic Indications
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+Key Advantages
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+Key Limitations
+\end{minipage} \\
+\midrule\noalign{}
+\endfirsthead
+\toprule\noalign{}
+\begin{minipage}[b]{\linewidth}\raggedright
+Transducer
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+Frequency \& Footprint
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+Primary Thoracic Indications
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+Key Advantages
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+Key Limitations
+\end{minipage} \\
+\midrule\noalign{}
+\endhead
+\bottomrule\noalign{}
+\endlastfoot
+\textbf{Linear array} & 7--12 MHz; wide, flat footprint & Pleural line
+morphology, pneumothorax (sliding/lung point), diaphragm thickness
+(ZOA), rib/sternal fractures, chest wall abscess & Highest axial
+resolution for superficial structures (\(<\) 6 cm) and pleural
+irregularities & Poor penetration (\(>\) 8 cm); unreliable for deep
+effusions, obese chests, or diaphragmatic excursion \\
+\textbf{Curvilinear (convex)} & 2--5 MHz; wide curved footprint &
+Pleural effusion quantification, thoracentesis guidance,
+consolidation/air bronchograms, diaphragmatic excursion, 12-zone LUS
+Score & Excellent depth penetration (10--20 cm) with broad view of
+multiple ICS and costophrenic recess & Wide footprint creates prominent
+rib shadows in narrow intercostal spaces \\
+\textbf{Phased-array (sector)} & 1--5 MHz; small square footprint &
+Narrow ICS, posterior PLAPS scanning, rapid cardiopulmonary integration
+(LUS + FoCUS + IVC) & Fits easily between ribs; seamless transition to
+focused cardiac ultrasound & Lower near-field resolution; may slightly
+overestimate coalescent B-lines at far-field divergence \\
+\textbf{Microconvex} & 5 MHz; small curved footprint & Classic
+Lichtenstein BLUE/FALLS whole-body critical care protocol & Combines
+small footprint with balanced superficial-to-deep resolution & Less
+commonly stocked on standard internal medicine ward carts \\
+\end{longtable}
+
+\textbf{Mandatory Lung Knobology Checklist (Before Interpreting
+Artifacts):}
+
+\begin{enumerate}
+\def\labelenumi{\arabic{enumi}.}
+\tightlist
+\item
+  \textbf{Select a dedicated ``Lung'' preset} (or manually customize):
+  \textbf{Turn OFF} spatial compound imaging, tissue harmonic imaging
+  (THI), speckle reduction, and multi-beam auto-optimization. These
+  filters are designed to erase artifacts and will artificially suppress
+  B-lines and blur pleural sliding (Laursen et al. 2021).
+\item
+  \textbf{Depth setting:} Set depth to \textbf{6--8 cm} on a linear
+  probe (pleural line at upper one-third of screen) and \textbf{12--18
+  cm} on curvilinear/phased-array probes (at least twice the
+  skin-to-pleura distance to display A-line repetitions and verify
+  B-lines reaching the bottom edge) (Volpicelli et al. 2012).
+\item
+  \textbf{Focal zone:} Position the \textbf{single focal zone directly
+  at the pleural line} to maximize lateral resolution of sliding,
+  subpleural consolidations, and B-line origins.
+\item
+  \textbf{Probe orientation:} Hold the probe \textbf{perpendicular to
+  the ribs} in a longitudinal (sagittal) plane with the
+  \textbf{orientation marker pointing cephalad (toward the patient's
+  head)}---rib shadows frame the left (cranial) and right (caudal)
+  margins of the screen. Rotate transversely (parallel to the ICS) only
+  when needing to inspect a wide uninterrupted pleural segment or map an
+  intercostal artery.
+\item
+  \textbf{Gain \& Time-Gain Compensation (TGC):} Keep overall gain
+  slightly lower than abdominal presets so anechoic pleural fluid
+  remains cleanly black without spurious internal echoes mimicking
+  exudative debris (Roberts et al. 2023).
+\end{enumerate}
+
+\subsection{Standardized Thoracic Scanning
+Zones}\label{standardized-thoracic-scanning-zones}
+
+Standardized anatomical zoning enables reproducible serial tracking
+across shifts and aligns bedside findings with validated clinical
+protocols (Lichtenstein and Mezière 2008; Volpicelli et al. 2012;
+Soummer et al. 2012; Picano et al. 2006).
+
+\begin{itemize}
+\tightlist
+\item
+  \textbf{BLUE Points (6-Point Protocol --- Acute Respiratory Failure):}
+  Defined using the clinician's two hands placed side-by-side over the
+  anterior hemithorax (upper hand just below the clavicle, thumbs
+  excluded): \textbf{Upper BLUE point} (middle of upper hand,
+  \textasciitilde ICS 2 midclavicular line), \textbf{Lower BLUE point}
+  (middle of lower palm, \textasciitilde ICS 4--5 anterior axillary
+  line), and \textbf{PLAPS point} (Posterolateral Alveolar and/or
+  Pleural Syndrome point, horizontal continuation from the Lower BLUE
+  point to the posterior axillary line, as posterior as supine
+  positioning permits) (Lichtenstein and Mezière 2008; Lichtenstein
+  2015).
+\item
+  \textbf{8-Zone Protocol (ED / General Medicine Ward):} Divides each
+  hemithorax into 4 quadrants bounded by the \textbf{anterior axillary
+  line (AAL)} and \textbf{posterior axillary line (PAL)}, and
+  horizontally at the level of the nipple/ICS 4: Anterior-Superior
+  (R1/L1), Anterior-Inferior (R2/L2), Lateral-Superior (R3/L3), and
+  Lateral-Inferior (R4/L4) (Volpicelli et al. 2012).
+\item
+  \textbf{12-Zone Protocol (ICU / ARDS / Weaning LUS Score):} Adds 2
+  posterior zones per hemithorax (Posterior-Superior and
+  Posterior-Inferior, between PAL and paravertebral line) to the 8-zone
+  map, yielding \textbf{6 zones per hemithorax (12 total)} for
+  quantitative aeration scoring (0--36) (Soummer et al. 2012; Bouhemad
+  et al. 2011).
+\item
+  \textbf{28-Zone Protocol (Cardiology / Hemodialysis Dry-Weight
+  Monitoring):} Scans parasternal, midclavicular, anterior axillary, and
+  midaxillary lines across ICS 2--5 on the right (16 sites) and ICS 2--4
+  on the left (12 sites) to sum total B-lines; detailed congestion
+  grading and dialysis titration are cross-referenced in \emph{Volume
+  Status Assessment} (Picano et al. 2006; Torino et al. 2016; Zoccali et
+  al. 2021).
+\end{itemize}
+
+\begin{figure}
+
+\centering{
+
+\pandocbounded{\includegraphics[keepaspectratio]{thoracic_usg_files/figure-pdf/fig-lus-zones-1.pdf}}
+
+}
+
+\caption{\label{fig-lus-zones}Standardized Thoracic Ultrasound Scanning
+Schemes: (A) Anterior/Lateral 8-Zone and BLUE Points, (B) Posterior
+Zones Completing the 12-Zone ICU LUS Score, and (C) Right-Sided Lateral
+View Showing Anatomical Boundary Lines (AAL, PAL, and PLAPS).}
+
+\end{figure}%
+
+\begin{center}\rule{0.5\linewidth}{0.5pt}\end{center}
+
+\section{Systematic Scanning Technique, Normal Anatomy, Reporting
+Templates, and Video Guides}\label{sec-lus-technique}
+
+\subsection{Systematic Bedside Scanning
+Workflow}\label{systematic-bedside-scanning-workflow}
+
+A disciplined, repeatable scanning sequence prevents ``satisfaction of
+search'' (such as stopping after spotting a pleural effusion while
+missing a contralateral pneumothorax or apical pneumonia). In unstable
+patients, begin anteriorly at the least dependent zones (where air
+rises) before sweeping laterally and posteriorly to the costophrenic
+recesses (where fluid and consolidations settle) (Lichtenstein 2015).
+
+\begin{figure}
+
+\centering{
+
+\includegraphics[width=12.56in,height=1.73in]{thoracic_usg_files/figure-latex/mermaid-figure-1.png}
+
+}
+
+\caption{\label{fig-lus-workflow}Systematic Four-Step Bedside Thoracic
+\& Lung Ultrasound Acquisition Workflow.}
+
+\end{figure}%
+
+\subsection{Normal Thoracic Sonographic
+Anatomy}\label{normal-thoracic-sonographic-anatomy}
+
+Recognizing normal thoracic landmarks is the prerequisite for every
+pathological sign:
+
+\begin{itemize}
+\tightlist
+\item
+  \textbf{Bat Sign (Rib--Pleura--Rib Anchor):} With the probe oriented
+  longitudinally across two adjacent ribs, the superior and inferior
+  ribs produce curved hyperechoic cortices with dark posterior acoustic
+  shadows (``bat wings''). Approximately \textbf{0.5 cm deep to the rib
+  periosteum} lies a crisp, smooth, horizontal hyperechoic line
+  representing the apposed parietal and visceral pleura (``bat body'')
+  (Lichtenstein 2015). Always locate the bat sign first to avoid
+  mistaking subcutaneous fascia or pectoral muscle planes for the
+  pleural line.
+\item
+  \textbf{Lung Sliding \& Seashore Sign:} During respiration, visceral
+  pleura glides against parietal pleura, producing a shimmering
+  ``marching ants'' motion along the pleural line in B-mode. Placing an
+  \textbf{M-mode} cursor perpendicular through the intercostal space
+  yields the \textbf{seashore sign}: motionless chest wall layers above
+  the pleural line draw parallel horizontal lines (``waves/sky''), while
+  moving lung artifacts below the pleural line generate a uniform
+  granular speckle (``sandy beach'') (Lichtenstein and Mezière 2008;
+  Volpicelli et al. 2012).
+\item
+  \textbf{A-Lines:} Equidistant, horizontal hyperechoic lines parallel
+  to the pleural line at exact integer multiples of the skin-to-pleura
+  distance (\(1\times\), \(2\times\), \(3\times\)). They represent
+  acoustic reverberation between the probe face and an air-filled
+  interface (either normal aerated lung or free pleural air in
+  pneumothorax) (Gargani and Volpicelli 2014).
+\item
+  \textbf{Z-Lines (Benign B-Line Mimics):} Short, poorly defined
+  vertical comet-tail artifacts originating at the pleural line that
+  \textbf{fade within 2--4 cm}, \textbf{do not erase A-lines}, and
+  \textbf{do not move synchronously with lung sliding}. Z-lines are
+  found in up to 80\% of healthy individuals and carry no pathological
+  significance (Volpicelli et al. 2012).
+\item
+  \textbf{Curtain Sign:} At the lateral/posterior costophrenic recess,
+  aerated lung descends over the liver (right) or spleen (left) during
+  inspiration like a descending theatrical curtain, transiently
+  obscuring the abdominal organs and diaphragm.
+\item
+  \textbf{Mirror-Image Artifact:} Over a normal aerated lung base, the
+  highly reflective curved diaphragm acts as an acoustic mirror,
+  projecting a duplicate ghost image of hepatic or splenic parenchyma
+  \emph{above} the diaphragm. \textbf{Presence of a mirror-image
+  artifact confirms aerated lung above the diaphragm and rules out a
+  significant dependent pleural effusion at that window} (Soni et al.
+  2019).
+\end{itemize}
+
+\begin{figure}
+
+\centering{
+
+\includegraphics[width=0.92\linewidth,height=\textheight,keepaspectratio]{images/thoracic_usg/normal_a_vs_b_lines.jpg}
+
+}
+
+\caption{\label{fig-lus-normal-ab}Normal lung ultrasound anatomy
+demonstrating the pleural line, equidistant horizontal A-lines (left),
+and vertical B-lines arising from the pleural line in interstitial
+syndrome (right).}
+
+\end{figure}%
+
+\subsection{Structured Clinical Reporting Templates and Video
+Demonstrations}\label{structured-clinical-reporting-templates-and-video-demonstrations}
+
+\subsubsection{Acute Dyspnea / BLUE Exam}
+
+\begin{Shaded}
+\begin{Highlighting}[]
+\NormalTok{EXAMINATION: Point{-}of{-}Care Lung Ultrasound (BLUE / 8{-}Zone Protocol)}
+\NormalTok{INDICATION: Acute dyspnea / hypoxemia}
+\NormalTok{TRANSDUCER \& PRESET: Linear (anterior pleura) + Curvilinear (lateral/PLAPS); Lung preset}
+
+\NormalTok{FINDINGS:}
+\NormalTok{{-} Anterior Zones (R1{-}R2, L1{-}L2):}
+\NormalTok{  * Lung sliding: [Present bilaterally / Absent on R / Absent on L]}
+\NormalTok{  * Pleural line: [Thin, smooth, regular / Thickened, fragmented]}
+\NormalTok{  * Predominant artifact: [A{-}lines / \textgreater{}=3 discrete B{-}lines / Coalescent B{-}lines]}
+\NormalTok{{-} Lateral \& PLAPS Zones (R3{-}R4, L3{-}L4, PLAPS):}
+\NormalTok{  * Consolidation: [None / Subpleural shred sign / Tissue{-}like hepatization; Air bronchograms: dynamic vs. static]}
+\NormalTok{  * Pleural effusion: [None / Small / Moderate / Large; Anechoic vs. complex septated]}
+\NormalTok{{-} BLUE Profile: [A / A\textquotesingle{} / B / B\textquotesingle{} / A/B / C] +/{-} [PLAPS] +/{-} [2{-}Point DVT: Neg/Pos]}
+
+\NormalTok{IMPRESSION \& ACTION:}
+\NormalTok{{-} [e.g., B{-}profile with smooth pleura and bilateral simple effusions {-}\textgreater{} supports acute cardiogenic pulmonary edema; correlate with FoCUS/IVC and initiate IV loop diuretic / NIV.]}
+\end{Highlighting}
+\end{Shaded}
+
+\subsubsection{Pleural Effusion \& Pre-Thoracentesis}
+
+\begin{Shaded}
+\begin{Highlighting}[]
+\NormalTok{EXAMINATION: Thoracic Ultrasound for Pleural Effusion \& Procedural Mapping}
+\NormalTok{POSITION: [Seated upright leaning forward / Supine HOB 30 deg]}
+\NormalTok{TRANSDUCER: Curvilinear (2{-}5 MHz) + Linear Doppler (intercostal vessel check)}
+
+\NormalTok{FINDINGS:}
+\NormalTok{{-} Hemithorax: [Right / Left / Bilateral]}
+\NormalTok{{-} Echogenicity \& Complexity (Yang Classification):}
+\NormalTok{  [Anechoic / Complex non{-}septated (swirling/plankton) / Complex septated (fibrin/honeycomb) / Homogeneously echogenic]}
+\NormalTok{{-} Estimated Volume: Max interpleural separation [\_\_] mm (Balik supine est: [\_\_] mL); spans [\_\_] ICS}
+\NormalTok{{-} Visceral Pleura / Underlying Lung: [Compressive atelectasis with normal re{-}expansion motion / Thickened visceral pleura with impaired M{-}mode motion {-}\textgreater{} suspect non{-}expandable lung]}
+\NormalTok{{-} Procedural Safety Mapping:}
+\NormalTok{  * Safe entry site marked at [\_\_] ICS along [posterior axillary / mid{-}scapular] line}
+\NormalTok{  * Depth from skin to parietal pleura: [\_\_] cm; fluid pocket depth: [\_\_] cm (\textgreater{}=1.5{-}2.0 cm throughout respiration)}
+\NormalTok{  * Diaphragm \& liver/spleen clearly identified inferior to entry site throughout full expiration}
+\NormalTok{  * Color Doppler over target ICS: [No aberrant/tortuous intercostal artery at puncture trajectory]}
+\NormalTok{{-} Post{-}Procedure Check: [Lung sliding present at entry site; no new A\textquotesingle{}{-}profile/lung point]}
+\end{Highlighting}
+\end{Shaded}
+
+\subsubsection{ICU ARDS / 12-Zone LUS Score}
+
+\begin{Shaded}
+\begin{Highlighting}[]
+\NormalTok{EXAMINATION: Quantitative 12{-}Zone Lung Ultrasound Aeration Score}
+\NormalTok{VENTILATOR SETTINGS: Mode [\_\_], Vt [\_\_] mL/kg PBW, PEEP [\_\_] cmH2O, FiO2 [\_\_]\%, PaO2/FiO2 [\_\_]}
+
+\NormalTok{REGIONAL SCORING (0 = A{-}lines/\textless{}=2 B; 1 = \textgreater{}=3 spaced B; 2 = coalescent B; 3 = consolidation \textgreater{}2 cm):}
+\NormalTok{{-} Right: R1 (Ant{-}Sup)=[\_] | R2 (Ant{-}Inf)=[\_] | R3 (Lat{-}Sup)=[\_] | R4 (Lat{-}Inf)=[\_] | R5 (Post{-}Sup)=[\_] | R6 (Post{-}Inf)=[\_]}
+\NormalTok{{-} Left:  L1 (Ant{-}Sup)=[\_] | L2 (Ant{-}Inf)=[\_] | L3 (Lat{-}Sup)=[\_] | L4 (Lat{-}Inf)=[\_] | L5 (Post{-}Sup)=[\_] | L6 (Post{-}Inf)=[\_]}
+\NormalTok{{-} TOTAL LUS SCORE: [\_\_] / 36  (Prior score: [\_\_] / 36; Delta: [\_\_])}
+
+\NormalTok{PLEURAL \& CONSOLIDATION NOTES:}
+\NormalTok{{-} Spared areas: [Present / Absent]; Pleural line: [Fragmented / Smooth]}
+\NormalTok{{-} Posterior consolidations: [Dynamic air bronchograms vs. Static/atelectatic]}
+\NormalTok{{-} Recruitment response (if PEEP/prone trial performed): [Re{-}aeration score change]}
+\end{Highlighting}
+\end{Shaded}
+
+\subsubsection{Diaphragm Weaning Assessment}
+
+\begin{Shaded}
+\begin{Highlighting}[]
+\NormalTok{EXAMINATION: Diaphragmatic Ultrasound During Spontaneous Breathing Trial (SBT)}
+\NormalTok{SBT SETTINGS: [T{-}piece / PSV \_\_ cmH2O + PEEP \_\_ cmH2O]; Time into SBT: [\_\_] min; RR: [\_\_] /min}
+
+\NormalTok{MEASUREMENTS (Right Hemidiaphragm; Left if indicated):}
+\NormalTok{{-} Diaphragmatic Excursion (DE, Subcostal Curvilinear M{-}mode): [\_\_] cm (Target \textgreater{}= 1.1{-}1.4 cm)}
+\NormalTok{{-} Diaphragmatic RSBI (D{-}RSBI = RR / DE in mm): [\_\_] breaths/min/mm (Failure risk \textgreater{} 1.3)}
+\NormalTok{{-} Zone of Apposition (ZOA, ICS 8{-}10 AAL{-}MAL, Linear):}
+\NormalTok{  * End{-}expiratory thickness (T\_ee): [\_\_] mm (Atrophy if \textless{} 1.5{-}1.7 mm)}
+\NormalTok{  * End{-}inspiratory thickness (T\_ei): [\_\_] mm}
+\NormalTok{  * Diaphragm Thickening Fraction (DTF = (T\_ei {-} T\_ee) / T\_ee x 100): [\_\_]\% (Target \textgreater{}= 30{-}36\%; Dysfunction \textless{} 20\%)}
+\NormalTok{{-} Paradoxical motion on quiet breath/sniff: [Absent / Present]}
+
+\NormalTok{WEANING INTEGRATION:}
+\NormalTok{{-} 12{-}Zone LUS Score at end{-}SBT: [\_\_] / 36 (Low risk \textless{} 13; High distress risk \textgreater{} 17)}
+\NormalTok{{-} Impression: [Favorable diaphragmatic \& aeration profile for extubation / High risk of weaning failure]}
+\end{Highlighting}
+\end{Shaded}
+
+\subsubsection{Video Demonstrations}
+
+\textbf{1. The 10 Core Signs of Lung Ultrasound \& BLUE Protocol
+(MedCram)}
+
+\url{https://www.youtube.com/watch?v=_Q0cTG3ZlHk}
+
+\begin{itemize}
+\tightlist
+\item
+  \emph{Key Teaching Points:} Visualizes all 10 Lichtenstein signs (bat,
+  seashore, A-lines, quad, sinusoid, shred, tissue-like, lung rockets,
+  stratosphere/barcode, lung point) and shows how rapid
+  anterior-to-PLAPS pattern recognition achieves \(>\) 90\% diagnostic
+  accuracy in acute respiratory failure.
+\end{itemize}
+
+\textbf{2. Bedside Scanning Technique: Pneumothorax, Effusion, and
+A/B-Lines (Stanford Medicine 25)}
+
+\url{https://www.youtube.com/watch?v=8V649L5Q368}
+
+\begin{itemize}
+\tightlist
+\item
+  \emph{Key Teaching Points:} Split-screen probe-handling demonstration
+  emphasizing perpendicular rib alignment, subtle hand-tilting at the
+  costophrenic recess, and distinguishing simple effusions from
+  pulmonary edema.
+\end{itemize}
+
+\textbf{3. Differentiating Consolidation: Atelectasis vs.~Pneumonia
+(WesternSono)}
+
+\url{https://www.youtube.com/watch?v=l-BX3wVhDIg}
+
+\begin{itemize}
+\tightlist
+\item
+  \emph{Key Teaching Points:} Demonstrates real-time centrifugal motion
+  of \textbf{dynamic air bronchograms} (ruling in pneumonia) versus
+  static air bronchograms and disproportionate effusion-to-consolidation
+  ratios (favoring compressive atelectasis).
+\end{itemize}
+
+\textbf{4. Pleural Effusion \& The Thoracic Spine Sign (NephroPOCUS)}
+
+\url{https://www.youtube.com/watch?v=NMeXq1bjWHs}
+
+\begin{itemize}
+\tightlist
+\item
+  \emph{Key Teaching Points:} Explains why acoustic transmission through
+  pleural fluid makes vertebral bodies visible above the diaphragm
+  (\textbf{spine sign}), contrasting it with the normal mirror-image
+  artifact.
+\end{itemize}
+
+\textbf{5. Diaphragm Ultrasound: End-Expiratory Thickness \& Thickening
+Fraction (PRACTICAL Platform RCT)}
+
+\url{https://www.youtube.com/watch?v=gWr1Aiec7oI}
+
+\begin{itemize}
+\tightlist
+\item
+  \emph{Key Teaching Points:} Standardized linear-probe placement at the
+  Zone of Apposition (ICS 8--10) showing the three-layer anatomy
+  (pleura, hypoechoic muscle, peritoneum) and precise inner-to-inner
+  caliper placement for \(T_{\text{ee}}\), \(T_{\text{ei}}\), and DTF
+  calculation.
+\end{itemize}
+
+\begin{center}\rule{0.5\linewidth}{0.5pt}\end{center}
+
+\section{The 10 Core Sonographic Signs and Quantitative LUS Scoring
+Systems}\label{sec-lus-signs-scoring}
+
+\subsection{The 10 Fundamental Signs of Lung Ultrasound (LUCI /
+Lichtenstein
+Framework)}\label{the-10-fundamental-signs-of-lung-ultrasound-luci-lichtenstein-framework}
+
+Daniel Lichtenstein synthesized critical care lung ultrasound into
+\textbf{10 standardized signs} plus two consolidation-differentiating
+adjuncts (\emph{lung pulse} and \emph{dynamic air bronchogram})
+(Lichtenstein 2015). Mastering these 12 visual signatures unlocks nearly
+all acute thoracic pathology.
+
+\begin{longtable}[]{@{}
+  >{\raggedright\arraybackslash}p{(\linewidth - 8\tabcolsep) * \real{0.0500}}
+  >{\raggedright\arraybackslash}p{(\linewidth - 8\tabcolsep) * \real{0.1900}}
+  >{\raggedright\arraybackslash}p{(\linewidth - 8\tabcolsep) * \real{0.2500}}
+  >{\raggedright\arraybackslash}p{(\linewidth - 8\tabcolsep) * \real{0.2500}}
+  >{\raggedright\arraybackslash}p{(\linewidth - 8\tabcolsep) * \real{0.2600}}@{}}
+\caption{The 10 Core Lichtenstein Signs and Two
+Consolidation-Differentiating
+Adjuncts.}\label{tbl-lus-10-signs}\tabularnewline
+\toprule\noalign{}
+\begin{minipage}[b]{\linewidth}\raggedright
+\#
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+Sonographic Sign
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+Mode \& Appearance
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+Pathophysiological Meaning
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+Primary Clinical Application
+\end{minipage} \\
+\midrule\noalign{}
+\endfirsthead
+\toprule\noalign{}
+\begin{minipage}[b]{\linewidth}\raggedright
+\#
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+Sonographic Sign
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+Mode \& Appearance
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+Pathophysiological Meaning
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+Primary Clinical Application
+\end{minipage} \\
+\midrule\noalign{}
+\endhead
+\bottomrule\noalign{}
+\endlastfoot
+1 & \textbf{Bat sign} & B-mode: 2 rib shadows flanking a bright pleural
+line 0.5 cm deeper & Anatomical landmark of parietal--visceral pleural
+interface & Mandatory starting landmark in every longitudinal LUS
+view \\
+2 & \textbf{Lung sliding / Seashore sign} & B-mode: shimmering pleural
+line; M-mode: straight lines above, sandy grain below & Visceral pleura
+actively gliding against parietal pleura during ventilation &
+\textbf{100\% rules out pneumothorax} at the probe site \\
+3 & \textbf{A-lines} & B-mode: equidistant horizontal reverberations
+parallel to pleura & Air immediately beneath parietal pleura & Normal
+aerated lung (with sliding), COPD/asthma, PE, or pneumothorax (without
+sliding) \\
+4 & \textbf{B-lines / Lung rockets} & B-mode: discrete laser-like
+vertical beams from pleura to screen bottom, erasing A-lines, moving
+with sliding & Subpleural interstitial thickening (fluid, inflammation,
+or fibrosis) & \textbf{\(\ge\) 3 B-lines/ICS} defines interstitial
+syndrome (pulmonary edema, ARDS, ILD, viral pneumonia) \\
+5 & \textbf{Stratosphere (Barcode) sign} & M-mode: uniform parallel
+horizontal lines both above and below pleural line & Complete absence of
+pleural motion at the scanned interspace & \textbf{Suggests}
+pneumothorax (sensitive, NOT specific---must rule out apnea, mainstem
+intubation, pleurodesis, bullae) \\
+6 & \textbf{Lung point} & B-mode/M-mode: alternating seashore and
+barcode pattern synchronized with respiration & Exact physical boundary
+where collapsed lung intermittently re-contacts chest wall &
+\textbf{\textasciitilde100\% specific} confirmation of pneumothorax
+(absent in complete lung collapse) \\
+7 & \textbf{Quad sign} & B-mode: dark fluid space bounded by parietal
+pleura, two rib shadows, and visceral pleura (lung line) & Free or
+loculated pleural fluid separating the two pleural layers & Confirms
+pleural effusion regardless of volume or internal echogenicity \\
+8 & \textbf{Sinusoid sign} & M-mode: sinusoidal undulating movement of
+visceral pleura toward parietal pleura on inspiration & Low-viscosity,
+mobile pleural fluid allowing lung expansion & Confirms free-flowing
+effusion; absence suggests high viscosity (empyema/clot) or trapped
+lung \\
+9 & \textbf{Shred (Fractal) sign} & B-mode: irregular, jagged,
+hyperechoic deep boundary between consolidated and aerated lung &
+Non-translobar (subpleural) alveolar consolidation & Bacterial/viral
+pneumonia, small infarcts, ARDS subpleural consolidations \\
+10 & \textbf{Tissue-like sign (Hepatization)} & B-mode: homogeneous gray
+parenchymal echotexture resembling liver above diaphragm & Translobar
+complete alveolar de-aeration & Lobar pneumonia, massive
+obstructive/compressive atelectasis, large peripheral mass \\
+11 & \textbf{Lung pulse}\textsuperscript{a} & B-mode/M-mode: rhythmic
+vertical vibration of pleural line synchronous with cardiac pulse (no
+sliding) & Cardiac pulsations transmitted through non-ventilated,
+apposed lung & Confirms pleural apposition (\textbf{excludes
+pneumothorax}); early sign of complete atelectasis or mainstem
+intubation \\
+12 & \textbf{Dynamic vs.~Static air bronchogram}\textsuperscript{a} &
+B-mode: bright punctate/branching air specs inside hepatized lung moving
+\(>\) 1 mm on inspiration (dynamic) vs.~fixed (static) & Patent bronchi
+with inspiratory airflow (dynamic) vs.~obstructed/resorbed airway
+(static) & \textbf{Dynamic:} rules in pneumonia (Spec
+\textasciitilde94\%); \textbf{Static:} favors obstructive/resorptive
+atelectasis \\
+\end{longtable}
+
+\textsuperscript{a} Adjunct signs extending the 10-sign LUCI core to
+distinguish pneumonia from complete atelectasis (Lichtenstein et al.
+2003; Lichtenstein et al. 2009).
+
+\begin{figure}
+
+\centering{
+
+\includegraphics[width=0.9\linewidth,height=\textheight,keepaspectratio]{images/thoracic_usg/m_mode_seashore_barcode.png}
+
+}
+
+\caption{\label{fig-lus-seashore-barcode}Sonographic demonstration of
+(A) normal seashore sign vs.~stratosphere/barcode sign in M-mode and (B)
+dynamic vs.~static air bronchograms within alveolar consolidation.}
+
+\end{figure}%
+
+\subsection{Quantitative Lung Ultrasound Scoring
+Systems}\label{quantitative-lung-ultrasound-scoring-systems}
+
+\subsubsection{1. The 12-Zone Lung Ultrasound Aeration Score (LUS Score:
+0--36)}\label{the-12-zone-lung-ultrasound-aeration-score-lus-score-036}
+
+Each of the 12 standardized thoracic zones (6 per hemithorax: anterior,
+lateral, posterior \(\times\) superior and inferior) is scored from
+\textbf{0 to 3} based on the \textbf{worst pattern} observed in that
+region, yielding a total score from \textbf{0 (normal aeration)} to
+\textbf{36 (complete bilateral de-aeration)} (Soummer et al. 2012;
+Bouhemad et al. 2011).
+
+\begin{longtable}[]{@{}
+  >{\raggedright\arraybackslash}p{(\linewidth - 6\tabcolsep) * \real{0.0800}}
+  >{\raggedright\arraybackslash}p{(\linewidth - 6\tabcolsep) * \real{0.2000}}
+  >{\raggedright\arraybackslash}p{(\linewidth - 6\tabcolsep) * \real{0.3800}}
+  >{\raggedright\arraybackslash}p{(\linewidth - 6\tabcolsep) * \real{0.3400}}@{}}
+\caption{The 12-Zone Quantitative Lung Ultrasound Aeration Score (Total
+Range: 0--36).}\label{tbl-lus-aeration-score}\tabularnewline
+\toprule\noalign{}
+\begin{minipage}[b]{\linewidth}\raggedright
+Score
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+Aeration Status
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+Sonographic Criteria (Worst Pattern in Zone)
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+Quantitative / Clinical Notes
+\end{minipage} \\
+\midrule\noalign{}
+\endfirsthead
+\toprule\noalign{}
+\begin{minipage}[b]{\linewidth}\raggedright
+Score
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+Aeration Status
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+Sonographic Criteria (Worst Pattern in Zone)
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+Quantitative / Clinical Notes
+\end{minipage} \\
+\midrule\noalign{}
+\endhead
+\bottomrule\noalign{}
+\endlastfoot
+\textbf{0} & Normal aeration & A-lines with lung sliding (or \(\le\) 2
+isolated B-lines) & Preserved alveolar gas volume \\
+\textbf{1} & Moderate loss of aeration & \(\ge\) 3 well-spaced B-lines
+occupying \(\le\) 50\% of the pleural line & Interstitial edema or early
+focal pneumonitis \\
+\textbf{2} & Severe loss of aeration & Coalescent B-lines (``white
+lung'') or B-lines occupying \(>\) 50\% of the pleural line & Alveolar
+flooding; correlates strongly with CT ground-glass/EVLW \\
+\textbf{3} & Complete loss of aeration & Tissue-like consolidation
+(depth \(>\) 2--2.5 cm in adults) \(\pm\) air bronchograms & Complete
+alveolar collapse/exudate; evaluate recruitment potential \\
+\end{longtable}
+
+\textbf{Validated ICU Clinical Thresholds for the 12-Zone LUS Score:}
+
+\begin{itemize}
+\tightlist
+\item
+  \textbf{PEEP Recruitment \& Prone Positioning:} A decrease in regional
+  score (e.g., 3 \(\rightarrow\) 1 or 2 \(\rightarrow\) 0) defines a
+  \textbf{LUS Re-aeration Score}; a re-aeration score \(\ge +8\)
+  correlates with \(>\) 600 mL of PEEP-induced lung recruitment on CT
+  (note: LUS cannot directly detect alveolar overdistension) (Bouhemad
+  et al. 2011).
+\item
+  \textbf{Weaning \& Post-Extubation Distress Prediction:} Measured at
+  the end of a successful spontaneous breathing trial (SBT), a 12-zone
+  LUS Score \textbf{\(< 13\)} predicts successful extubation, whereas a
+  score \textbf{\(> 17\)} strongly predicts post-extubation respiratory
+  distress (intermediate gray zone \textbf{13--17} warrants combining
+  with diaphragmatic ultrasound and echocardiography) (Soummer et al.
+  2012).
+\item
+  \textbf{Inaccessible Zones:} If dressings, chest tubes, or
+  subcutaneous emphysema block 1--2 zones, avoid blindly extrapolating
+  in heterogeneous ARDS; document missing zones explicitly.
+\end{itemize}
+
+\subsubsection{2. Rapid B-Line Congestion Scores (8-Zone and
+28-Zone)}\label{rapid-b-line-congestion-scores-8-zone-and-28-zone}
+
+For acute heart failure and chronic hemodialysis volume tracking, an
+\textbf{8-zone scan} defines diffuse interstitial syndrome as
+\textbf{\(\ge 2\) positive zones (\(\ge 3\) B-lines/ICS) bilaterally}
+(Volpicelli et al. 2012; Maw et al. 2019). The \textbf{28-zone B-line
+sum} stratifies pulmonary congestion severity as none/mild (\(< 15\)),
+moderate (15--30), or severe (\(> 30\) B-lines) and tracks
+ultrafiltration response in dialysis patients (see \emph{Volume Status
+Assessment} for full cardiopulmonary congestion workflows) (Picano et
+al. 2006; Zoccali et al. 2021).
+
+\subsubsection{3. Quantitative Pleural Effusion Volume
+Estimation}\label{quantitative-pleural-effusion-volume-estimation}
+
+\begin{longtable}[]{@{}
+  >{\raggedright\arraybackslash}p{(\linewidth - 8\tabcolsep) * \real{0.1800}}
+  >{\raggedright\arraybackslash}p{(\linewidth - 8\tabcolsep) * \real{0.1600}}
+  >{\raggedright\arraybackslash}p{(\linewidth - 8\tabcolsep) * \real{0.2800}}
+  >{\raggedright\arraybackslash}p{(\linewidth - 8\tabcolsep) * \real{0.1800}}
+  >{\raggedright\arraybackslash}p{(\linewidth - 8\tabcolsep) * \real{0.2000}}@{}}
+\caption{Bedside Sonographic Estimation of Pleural Effusion
+Volume.}\label{tbl-effusion-formulas}\tabularnewline
+\toprule\noalign{}
+\begin{minipage}[b]{\linewidth}\raggedright
+Method
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+Patient Position
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+Measurement Landmarks
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+Formula / Categorization
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+Best Clinical Use \& Caveats
+\end{minipage} \\
+\midrule\noalign{}
+\endfirsthead
+\toprule\noalign{}
+\begin{minipage}[b]{\linewidth}\raggedright
+Method
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+Patient Position
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+Measurement Landmarks
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+Formula / Categorization
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+Best Clinical Use \& Caveats
+\end{minipage} \\
+\midrule\noalign{}
+\endhead
+\bottomrule\noalign{}
+\endlastfoot
+\textbf{Balik formula} (Balik et al. 2006) & Supine (15 deg trunk
+elevation) & Maximum perpendicular interpleural distance
+(\(\text{Sep}\), in mm) between parietal and visceral pleura at lung
+base (posterior axillary line, end-expiration) &
+\(V\text{ (mL)} = 20 \times \text{Sep (mm)}\) & \textbf{Best validated
+in supine ICU patients} for moderate-to-large effusions (mean prediction
+error \(\pm\) 158 mL) \\
+\textbf{Goecke formula (Goecke 2)} & Seated upright & Craniocaudal
+effusion height (\(H\), cm) + subpulmonic lung base-to-diaphragm dome
+height (\(C\), cm) & \(V\text{ (mL)} = 70 \times (H + C)\) & Highest
+correlation in upright ward patients; overestimates in markedly large
+hemithoraces \\
+\textbf{Intercostal Space (ICS) Semi-Quantitative Rule} & Seated upright
+& Number of contiguous ICS spanned by fluid posteriorly & 1 ICS:
+\textasciitilde100--250 mL; 2--3 ICS: \textasciitilde300--700 mL;
+\(\ge\) 4 ICS: \(>\) 1,000 mL & Rapid bedside triage; always verify
+pocket depth \(\ge\) 15--20 mm before thoracentesis \\
+\end{longtable}
+
+\begin{center}\rule{0.5\linewidth}{0.5pt}\end{center}
+
+\section{Interstitial Syndrome: Cardiogenic Pulmonary Edema vs.~ARDS,
+ILD, and Viral/Tropical Pneumonia}\label{sec-lus-interstitial}
+
+\subsection{Pathophysiological Distinction: Hydrostatic
+vs.~Permeability/Fibrotic
+B-Lines}\label{pathophysiological-distinction-hydrostatic-vs.-permeabilityfibrotic-b-lines}
+
+Multiple B-lines (\(\ge 3\) per longitudinal interspace) indicate
+increased extravascular lung density---never an etiology in isolation.
+Because \textbf{hydrostatic edema} floods interlobular septa uniformly
+under elevated left atrial pressure while \textbf{permeability edema
+(ARDS), viral pneumonitis, and fibrotic ILD} injure the
+alveolar--capillary membrane heterogeneously, careful inspection of the
+\textbf{pleural line}, \textbf{spatial symmetry}, and \textbf{ancillary
+cardiac/pleural signs} reliably separates the two syndromes at the
+bedside (Copetti et al. 2008; Volpicelli et al. 2012).
+
+\begin{longtable}[]{@{}
+  >{\raggedright\arraybackslash}p{(\linewidth - 6\tabcolsep) * \real{0.1800}}
+  >{\raggedright\arraybackslash}p{(\linewidth - 6\tabcolsep) * \real{0.2700}}
+  >{\raggedright\arraybackslash}p{(\linewidth - 6\tabcolsep) * \real{0.2800}}
+  >{\raggedright\arraybackslash}p{(\linewidth - 6\tabcolsep) * \real{0.2700}}@{}}
+\caption{Bedside Sonographic Differentiation of Diffuse Interstitial
+Syndromes.}\label{tbl-interstitial-ddx}\tabularnewline
+\toprule\noalign{}
+\begin{minipage}[b]{\linewidth}\raggedright
+Sonographic Feature
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+Cardiogenic Pulmonary Edema (Hydrostatic)
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+ARDS / Non-Cardiogenic Edema / Viral Pneumonia
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+Chronic Interstitial Lung Disease (ILD / Fibrosis)
+\end{minipage} \\
+\midrule\noalign{}
+\endfirsthead
+\toprule\noalign{}
+\begin{minipage}[b]{\linewidth}\raggedright
+Sonographic Feature
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+Cardiogenic Pulmonary Edema (Hydrostatic)
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+ARDS / Non-Cardiogenic Edema / Viral Pneumonia
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+Chronic Interstitial Lung Disease (ILD / Fibrosis)
+\end{minipage} \\
+\midrule\noalign{}
+\endhead
+\bottomrule\noalign{}
+\endlastfoot
+\textbf{Spatial distribution} & \textbf{Bilateral, symmetric,
+homogeneous}; gravity-dependent (basal \(>\) apical gradient) &
+\textbf{Bilateral, patchy, non-homogeneous}; classic \textbf{``spared
+areas''} (normal A-line islands adjacent to dense B-lines) & Bilateral,
+predominantly \textbf{posterior-basal} (UIP/IPF, SSc-ILD); diffuse in
+advanced disease \\
+\textbf{Pleural line morphology} & \textbf{Thin (\(<\) 0.5 mm), smooth,
+regular}, continuous & \textbf{Thickened, irregular, fragmented}
+(``moth-eaten'' pleura) & \textbf{Irregular, thickened, coarse/nodular};
+subpleural micro-defects \\
+\textbf{Lung sliding} & \textbf{Preserved} (normal seashore) &
+\textbf{Reduced or abolished} in severely injured zones (B'-profile) &
+Preserved or mildly reduced in stiff fibrotic bases \\
+\textbf{Subpleural consolidations} & \textbf{Absent} (unless concurrent
+infection) & \textbf{Common} (multiple small \(<\) 1--2 cm subpleural
+consolidations + larger posterior hepatization) & Small subpleural
+nodules/micro-consolidations possible; rare large lobar hepatization \\
+\textbf{Pleural effusion} & Frequent; bilateral (often R \(>\) L),
+\textbf{anechoic/simple} & Small or absent early; if large/complex,
+suspect parapneumonic process & Typically \textbf{absent} (unless
+concurrent heart failure or serositis in SLE/RA) \\
+\textbf{Response to diuresis / HD} & \textbf{Rapid clearance} of B-lines
+within hours of diuresis/ultrafiltration & \textbf{Minimal/slow change}
+with diuretics alone; responds to PEEP/prone/source control &
+\textbf{Static / chronic} across serial exams (does not clear with
+diuresis) \\
+\textbf{Integrated FoCUS / IVC} & Elevated \(E/e'\),
+dilated/non-collapsing IVC, LV/valvular dysfunction & Often hyperdynamic
+LV, normal/low filling pressures, \(\pm\) acute cor pulmonale (RV
+strain) & Normal LV filling; chronic pulmonary hypertension (TR velocity
+\(\uparrow\)) in late disease \\
+\end{longtable}
+
+\subsection{High-Yield Tropical and Internal Medicine Clinical
+Nuances}\label{high-yield-tropical-and-internal-medicine-clinical-nuances}
+
+\begin{itemize}
+\tightlist
+\item
+  \textbf{Rheumatic Heart Disease (RHD) \& Acute Flash Pulmonary Edema:}
+  In Indonesian internal medicine wards, severe \textbf{rheumatic mitral
+  stenosis} frequently presents with abrupt dyspnea triggered by
+  new-onset atrial fibrillation or pregnancy. LUS demonstrates florid,
+  symmetric, confluent B-lines with a crisp, smooth pleural
+  line---prompting immediate paired FoCUS (identifying ``hockey-stick''
+  anterior mitral leaflet doming and giant left atrium; see
+  \emph{Echocardiography}) and rate-control/diuretic therapy rather than
+  inappropriate fluid boluses.
+\item
+  \textbf{Severe Malaria, Leptospirosis, and Melioidosis-Associated
+  ARDS:} Tropical infections cause explosive non-cardiogenic capillary
+  leak and diffuse alveolar hemorrhage (especially severe
+  \emph{Leptospira} pulmonary hemorrhage syndrome and \emph{Plasmodium
+  falciparum} ARDS) (World Health Organization 2023; Wiersinga et al.
+  2018). LUS reveals patchy bilateral coalescent B-lines,
+  \textbf{fragmented pleural lines}, \textbf{spared areas}, and
+  posterior-basal subpleural consolidations---crucially paired with a
+  collapsible or normal IVC and hyperdynamic LV on FoCUS, warning the
+  clinician to \textbf{halt further fluid resuscitation} and escalate
+  respiratory support early.
+\item
+  \textbf{Outpatient Screening for Connective Tissue Disease--ILD
+  (CTD-ILD):} In systemic sclerosis (SSc), rheumatoid arthritis (RA), or
+  antisynthetase syndrome clinics, posterior-basal B-lines with
+  irregular pleural thickening serve as a radiation-free screening tool
+  to trigger formal high-resolution CT (HRCT; see \emph{Thoracic
+  Imaging} and \emph{Respirology}) (Raghu et al. 2022; Laursen et al.
+  2021).
+\end{itemize}
+
+\begin{center}\rule{0.5\linewidth}{0.5pt}\end{center}
+
+\section{Alveolar Consolidation, Pneumonia, Atelectasis, Pulmonary
+Infarction, and Subpleural Masses}\label{sec-lus-consolidation}
+
+When alveolar gas is completely replaced by exudate, blood, cellular
+debris, or collapsed tissue---and the lesion reaches the visceral
+pleura---ultrasound transmits directly into the lung, producing a
+\textbf{shred sign} (non-translobar) or \textbf{tissue-like
+hepatization} (translobar) (Lichtenstein 2015). Because consolidation is
+morphologically shared by infection, collapse, infarction, and
+malignancy, \textbf{dynamic internal signs} are essential to distinguish
+them.
+
+\subsection{Differentiating Pneumonia from
+Atelectasis}\label{differentiating-pneumonia-from-atelectasis}
+
+\begin{longtable}[]{@{}
+  >{\raggedright\arraybackslash}p{(\linewidth - 6\tabcolsep) * \real{0.1800}}
+  >{\raggedright\arraybackslash}p{(\linewidth - 6\tabcolsep) * \real{0.2800}}
+  >{\raggedright\arraybackslash}p{(\linewidth - 6\tabcolsep) * \real{0.2700}}
+  >{\raggedright\arraybackslash}p{(\linewidth - 6\tabcolsep) * \real{0.2700}}@{}}
+\caption{Sonographic Differentiation of Alveolar Consolidation:
+Pneumonia vs.~Obstructive and Compressive
+Atelectasis.}\label{tbl-consolidation-ddx}\tabularnewline
+\toprule\noalign{}
+\begin{minipage}[b]{\linewidth}\raggedright
+Feature
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+Bacterial / Community-Acquired Pneumonia
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+Obstructive (Resorptive) Atelectasis
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+Compressive (Passive) Atelectasis
+\end{minipage} \\
+\midrule\noalign{}
+\endfirsthead
+\toprule\noalign{}
+\begin{minipage}[b]{\linewidth}\raggedright
+Feature
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+Bacterial / Community-Acquired Pneumonia
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+Obstructive (Resorptive) Atelectasis
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+Compressive (Passive) Atelectasis
+\end{minipage} \\
+\midrule\noalign{}
+\endhead
+\bottomrule\noalign{}
+\endlastfoot
+\textbf{Deep margin} & \textbf{Shred (fractal) sign} (jagged border) or
+lobar hepatization & Tissue-like sign with sharp anatomical boundaries &
+Wedge/tongue-shaped collapsed lung floating inside a large effusion
+(``jellyfish sign'') \\
+\textbf{Air bronchograms} & \textbf{Dynamic air bronchograms} (\(>\) 1
+mm centrifugal inspiratory movement; Spec \textasciitilde94\%)
+(Lichtenstein et al. 2009) & \textbf{Static air bronchograms} (no
+respiratory motion) or complete absence of air & Usually absent or
+minimal static punctate air \\
+\textbf{Fluid bronchograms} & Occasional (mucus-filled anechoic
+branching tubules without Doppler flow) & Common in proximal bronchial
+obstruction (tumor, mucus plug, foreign body) & Rare \\
+\textbf{Lung sliding / Lung pulse} & Reduced or preserved sliding &
+\textbf{Abolished sliding + prominent Lung Pulse} (Lichtenstein et al.
+2003) & Lung floats freely inside pleural fluid; re-expands on
+inspiration \\
+\textbf{Color Doppler vascularity} & Preserved, tree-like arborescent
+pulmonary vasculature & Preserved, crowded regular vessels & Preserved
+vessels \\
+\textbf{Volume / Effusion ratio} & Normal or expanded lobar volume;
+effusion typically smaller than consolidation & Volume loss (elevated
+ipsilateral hemidiaphragm) & \textbf{Large pleural effusion}
+disproportionate to collapsed lung tip \\
+\end{longtable}
+
+\begin{figure}
+
+\centering{
+
+\includegraphics[width=0.85\linewidth,height=\textheight,keepaspectratio]{images/thoracic_usg/pneumonia_air_bronchograms.jpg}
+
+}
+
+\caption{\label{fig-lus-consolidation}Alveolar consolidation on lung
+ultrasound showing tissue-like parenchymal hepatization with branching
+hyperechoic air bronchograms (arrows) characteristic of pneumonia.}
+
+\end{figure}%
+
+\subsection{Necrotizing Pneumonia, Lung Abscess, and Tropical Cavitary
+Infections}\label{necrotizing-pneumonia-lung-abscess-and-tropical-cavitary-infections}
+
+In Southeast Asia and Indonesia, severe community-acquired pneumonia
+caused by \textbf{\emph{Burkholderia pseudomallei} (melioidosis)},
+hypervirulent \textbf{\emph{Klebsiella pneumoniae}},
+\textbf{\emph{Staphylococcus aureus}}, and \textbf{peripheral cavitary
+tuberculosis} frequently progresses to parenchymal necrosis and abscess
+formation (Wiersinga et al. 2018).
+
+\begin{itemize}
+\tightlist
+\item
+  \textbf{Sonographic Appearance of Lung Abscess:} A well-demarcated,
+  round-to-oval \textbf{hypoechoic or anechoic cavity} embedded within
+  hepatized lung, surrounded by a thick, irregular echogenic wall.
+  Internal mobile debris or a bright gas--fluid interface
+  (\emph{air-fluid level} generating reverberation artifacts at the
+  non-dependent roof) may be seen.
+\item
+  \textbf{Critical Procedural Distinction (Abscess vs.~Loculated
+  Empyema):} A peripheral lung abscess forms an \textbf{acute angle}
+  with the chest wall, interrupts the normal pleural line/lung
+  parenchyma abruptly, and contains internal vascularity in its
+  surrounding consolidated wall---\textbf{do not blindly insert a
+  standard chest tube into a parenchymal lung abscess} without CT
+  delineation, as inadvertent transgression of lung parenchyma risks
+  bronchopleural fistula and massive hemoptysis.
+\end{itemize}
+
+\subsection{Pulmonary Embolism and Triple-Organ Bedside
+POCUS}\label{pulmonary-embolism-and-triple-organ-bedside-pocus}
+
+Because pulmonary infarction occurs peripherally in the subpleural zone,
+LUS alone detects small infarcts with moderate sensitivity
+(\textasciitilde74\%--87\%) but high specificity when paired with
+cardiac and venous exams (Squizzato et al. 2013; Nazerian et al. 2014).
+
+\begin{itemize}
+\tightlist
+\item
+  \textbf{Pulmonary Infarction Signature:} Typically \textbf{\(\ge 2\)
+  small (0.5--3.0 cm), hypoechoic, sharply demarcated wedge-shaped or
+  rounded subpleural consolidations} located predominantly in the
+  \textbf{posterior-basal} zones, often accompanied by a thin localized
+  pleural effusion and \textbf{absent internal color Doppler flow}
+  (``vascular sign'' cutoff at the apex of the wedge).
+\item
+  \textbf{Triple POCUS Strategy (Lung + Heart + Lower Extremity Veins):}
+  In a patient with acute dyspnea, clear anterior \textbf{A-profile}
+  (ruling out pulmonary edema/pneumonia), \textbf{RV dilation/McConnell
+  sign/D-shaped LV} on FoCUS (see \emph{Echocardiography}), and a
+  non-compressible common femoral or popliteal vein on \textbf{2-point
+  DVT compression ultrasound} achieves \textbf{90\% sensitivity and
+  86\%--99\% specificity} for acute PE (Lichtenstein and Mezière 2008;
+  Nazerian et al. 2014; Konstantinides et al. 2019).
+\end{itemize}
+
+\subsection{Peripheral Lung Malignancy and Chest Wall
+Invasion}\label{peripheral-lung-malignancy-and-chest-wall-invasion}
+
+\begin{itemize}
+\tightlist
+\item
+  \textbf{Peripheral Tumors:} Appear as homogeneous or heterogeneous
+  hypoechoic/isoechoic solid tissue masses abutting the pleura with
+  \textbf{sharp margins}, \textbf{absent air bronchograms}, and
+  irregular chaotic neovascularity on color Doppler.
+\item
+  \textbf{Assessing Chest Wall Invasion:} \textbf{Loss of lung sliding
+  directly over the tumor} (while adjacent normal lung slides freely)
+  indicates visceral--parietal pleural tethering and chest wall
+  invasion---a finding with higher real-time dynamic sensitivity than
+  static CT for pleural invasion (Laursen et al. 2021). Look
+  additionally for rib cortical destruction and
+  \textbf{pleural/diaphragmatic nodularity} (\(> 10\) mm parietal
+  pleural thickening or discrete nodules on the diaphragm strongly
+  predict \textbf{malignant pleural effusion}; see \emph{Thoracoscopy}).
+\end{itemize}
+
+\begin{center}\rule{0.5\linewidth}{0.5pt}\end{center}
+
+\section{Pleural Effusion, Empyema, Pneumothorax, and Ultrasound-Guided
+Thoracentesis Safety}\label{sec-lus-pleura-ptx}
+
+\subsection{Pleural Effusion Characterization (Yang Classification) and
+Tropical
+Pearls}\label{pleural-effusion-characterization-yang-classification-and-tropical-pearls}
+
+Thoracic ultrasound detects as little as \textbf{5--20 mL} of pleural
+fluid (far superior to upright CXR, which requires 150--200 mL, or
+supine CXR, which misses effusions \(<\) 500 mL) (Roberts et al. 2023;
+Wong et al. 2009). Always classify pleural fluid morphology
+systematically (Yang et al. 1992):
+
+\begin{longtable}[]{@{}
+  >{\raggedright\arraybackslash}p{(\linewidth - 6\tabcolsep) * \real{0.1800}}
+  >{\raggedright\arraybackslash}p{(\linewidth - 6\tabcolsep) * \real{0.2600}}
+  >{\raggedright\arraybackslash}p{(\linewidth - 6\tabcolsep) * \real{0.2600}}
+  >{\raggedright\arraybackslash}p{(\linewidth - 6\tabcolsep) * \real{0.3000}}@{}}
+\caption{Sonographic Morphological Classification of Pleural Effusions
+(Yang System) With Tropical
+Context.}\label{tbl-pleural-yang}\tabularnewline
+\toprule\noalign{}
+\begin{minipage}[b]{\linewidth}\raggedright
+Sonographic Pattern
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+Visual Characteristics
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+Etiologic Implications
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+Tropical / Indonesian Clinical Nuance
+\end{minipage} \\
+\midrule\noalign{}
+\endfirsthead
+\toprule\noalign{}
+\begin{minipage}[b]{\linewidth}\raggedright
+Sonographic Pattern
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+Visual Characteristics
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+Etiologic Implications
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+Tropical / Indonesian Clinical Nuance
+\end{minipage} \\
+\midrule\noalign{}
+\endhead
+\bottomrule\noalign{}
+\endlastfoot
+\textbf{Anechoic (Simple)} & Completely black fluid space; smooth
+pleura; positive sinusoid sign & Can be \textbf{transudate OR early
+exudate} (never assume anechoic = transudate without Light's criteria!)
+& \textbf{Dengue plasma leakage} (often right-sided or bilateral
+anechoic effusion + gallbladder wall thickening/ascites) (World Health
+Organization 2009; Venkata Sai et al. 2005); CHF/RHD; nephrotic
+syndrome; early TB \\
+\textbf{Complex non-septated} & Floating echogenic punctate particles
+(\textbf{plankton / swirling sign}) without fixed strands &
+\textbf{Always exudative} (inflammatory cells, protein, blood, chyle) &
+\textbf{Tuberculous pleuritis}, malignant pleural effusion,
+parapneumonic effusion, early \textbf{hemothorax} (look for
+\textbf{hematocrit sign}: gravity layering of dependent echogenic red
+cells under anechoic serum) \\
+\textbf{Complex septated} & Linear hyperechoic \textbf{fibrin strands}
+crisscrossing fluid; \textbf{honeycomb / latticework} loculations &
+\textbf{Exudative, complicated}; high risk of incomplete drainage with
+simple needle aspiration & \textbf{Hallmark of Tuberculous Pleural
+Effusion} (high sensitivity/specificity in lymphocyte-rich exudates)
+(Chen et al. 2006) and fibrinopurulent \textbf{bacterial/TB empyema} \\
+\textbf{Homogeneously echogenic} & Uniformly gray, densely echoic
+collection mimicking solid organ & Dense \textbf{pus (empyema)}, clotted
+\textbf{hemothorax}, or chylothorax & Distinguish from liver/spleen or
+hepatized lung by checking for \textbf{swirling on cough/probe
+ballottement}, absent air bronchograms, and absent internal Doppler
+vessels \\
+\end{longtable}
+
+\begin{tcolorbox}[enhanced jigsaw, arc=.35mm, bottomrule=.15mm, bottomtitle=1mm, breakable, colback=white, colbacktitle=quarto-callout-warning-color!10!white, colframe=quarto-callout-warning-color-frame, coltitle=black, left=2mm, leftrule=.75mm, opacityback=0, opacitybacktitle=0.6, rightrule=.15mm, title=\textcolor{quarto-callout-warning-color}{\faExclamationTriangle}\hspace{0.5em}{Clinical Pitfall: Anechoic Does NOT Equal Transudate!}, titlerule=0mm, toprule=.15mm, toptitle=1mm]
+
+While \textbf{complex (septated, swirling, or echogenic) pleural fluid
+is virtually 100\% exudative}, up to \textbf{30\%--40\% of
+exudates}---including early tuberculous effusions, early parapneumonic
+effusions, and malignant effusions---appear \textbf{completely anechoic}
+on ultrasound (Yang et al. 1992; Roberts et al. 2023). Whenever
+diagnostic uncertainty exists, perform ultrasound-guided diagnostic
+thoracentesis and apply Light's criteria (plus ADA/GeneXpert MTB/RIF
+when TB is suspected).
+
+\end{tcolorbox}
+
+\begin{figure}
+
+\centering{
+
+\includegraphics[width=0.82\linewidth,height=\textheight,keepaspectratio]{images/thoracic_usg/pleural_effusion_septated.jpg}
+
+}
+
+\caption{\label{fig-lus-effusion}Thoracic ultrasound of a complex
+septated pleural effusion showing dense hyperechoic fibrin strands and
+loculations typical of tuberculous pleuritis or fibrinopurulent
+empyema.}
+
+\end{figure}%
+
+\subsection{Predicting Non-Expandable (Trapped) Lung Before
+Drainage}\label{predicting-non-expandable-trapped-lung-before-drainage}
+
+In chronic \textbf{tuberculous fibrothorax}, advanced empyema, or
+malignant pleural disease, a thick fibrous peel encases the visceral
+pleura, preventing re-expansion after fluid removal and risking severe
+chest pain, hydropneumothorax \emph{ex vacuo}, or re-expansion pulmonary
+edema. Pre-drainage sonographic red flags for \textbf{non-expandable
+lung} include (Salamonsen et al. 2014; Roberts et al. 2023):
+
+\begin{enumerate}
+\def\labelenumi{\arabic{enumi}.}
+\tightlist
+\item
+  \textbf{Thickened, rigid visceral pleura} (\(> 2\)--3 mm) enveloping a
+  rounded, compressed lung lobe.
+\item
+  \textbf{Reduced or absent M-mode displacement} of the collapsed
+  atelectatic lung during cardiac systole/respiration (impaired
+  transmitted cardiac impulse / reduced M-mode lung excursion).
+\item
+  \textbf{Absence of the sinusoid sign} despite seemingly fluid-filled
+  space.
+\end{enumerate}
+
+\subsection{Stepwise Pneumothorax Rule-Out and
+Rule-In}\label{stepwise-pneumothorax-rule-out-and-rule-in}
+
+Ultrasound outperforms supine chest radiography dramatically for
+pneumothorax detection (pooled sensitivity \textasciitilde79\%--88\%
+vs.~40\%--52\% for CXR; specificity 98\%--99\%) (Alrajab et al. 2013).
+In supine patients, free intrapleural air collects anteriorly at the
+\textbf{least dependent chest (ICS 2--4 midclavicular to parasternal
+line)}; in upright patients, scan the \textbf{apices}.
+
+\begin{enumerate}
+\def\labelenumi{\arabic{enumi}.}
+\tightlist
+\item
+  \textbf{Step 1 --- Rule-Out (100\% NPV at the scanned site):} Look for
+  \textbf{ANY} of three signs confirming visceral--parietal pleural
+  contact: \textbf{(a) Lung sliding}, \textbf{(b) B-lines}, or
+  \textbf{(c) Lung pulse}. Presence of even a single B-line or subtle
+  lung pulse \textbf{completely excludes pneumothorax at that
+  interspace} (Lichtenstein and Mezière 2008; Volpicelli et al. 2012).
+\item
+  \textbf{Step 2 --- Suspicion (A'-Profile):} \textbf{Absent lung
+  sliding + A-lines (no B-lines, no lung pulse)} + M-mode
+  \textbf{Stratosphere (Barcode) sign} makes pneumothorax
+  \emph{suspected}, NOT yet proven. \textbf{Critical false-positive
+  mimics} that also abolish sliding include: \textbf{right mainstem
+  bronchus intubation} (check left lung for \emph{lung pulse}!),
+  \textbf{apnea/cardiac arrest}, \textbf{giant COPD bullae},
+  \textbf{prior pleurodesis or TB fibrothorax}, and \textbf{severe
+  ARDS/stiff lung}.
+\item
+  \textbf{Step 3 --- Definitive Rule-In (\textasciitilde100\%
+  Specificity):} Slide the probe laterally and posteriorly along the
+  intercostal spaces toward the mid-/posterior axillary line to locate
+  the \textbf{Lung Point}---the dynamic transition point where sliding
+  lung (seashore) intermittently replaces static air (barcode) with each
+  inspiration (Lichtenstein et al. 2000).
+
+  \begin{itemize}
+  \tightlist
+  \item
+    \emph{Crucial Caveat:} In a \textbf{massive / tension pneumothorax}
+    with 100\% lung collapse, the lung never touches the chest wall, so
+    \textbf{no lung point will be found}. Never delay needle
+    decompression in a hypotensive, hypoxic patient with absent
+    unilateral sliding and A-lines just to hunt for a lung point!
+  \end{itemize}
+\end{enumerate}
+
+\subsection{Safe Ultrasound-Guided Thoracentesis Protocol (BTS 2023
+Standard)}\label{safe-ultrasound-guided-thoracentesis-protocol-bts-2023-standard}
+
+Routine bedside ultrasound guidance reduces iatrogenic pneumothorax by
+\textbf{\textasciitilde60\%--70\%} (from \textasciitilde8\%--9\% blind
+to \textasciitilde1\%--2\% guided) and virtually eliminates solid-organ
+laceration (Gordon et al. 2010; Roberts et al. 2023). Refer to
+\emph{Medical Procedures} for full sterile kit assembly and fluid
+biochemistry tubes; adhere strictly to the following \textbf{sonographic
+safety protocol}:
+
+\begin{enumerate}
+\def\labelenumi{\arabic{enumi}.}
+\tightlist
+\item
+  \textbf{Positioning \& Site Selection:} Seat the patient upright
+  leaning forward on a padded bedside table (or supine with ipsilateral
+  arm raised for ICU patients within the \textbf{triangle of safety}:
+  anterior border of latissimus dorsi, lateral border of pectoralis
+  major, and a horizontal line superior to the nipple/ICS 5). For
+  free-flowing effusions in upright patients, the posterior axillary to
+  mid-scapular line 1--2 ICS below the upper fluid meniscus (and at
+  least 1--2 ICS \emph{above} the diaphragm) is preferred.
+\item
+  \textbf{Minimum Safe Fluid Pocket:} Confirm a clear fluid depth of
+  \textbf{\(\ge\) 15--20 mm} separating parietal pleura from underlying
+  lung across the entire respiratory cycle (including end-expiration),
+  ideally spanning \(\ge 2\)--3 contiguous ICS (Roberts et al. 2023).
+\item
+  \textbf{Mandatory Organ Clearance:} Explicitly visualize and trace the
+  \textbf{diaphragm}, \textbf{liver} (right), \textbf{spleen} (left),
+  and \textbf{heart} (left anterior) throughout maximal expiration
+  before choosing the puncture site.
+\item
+  \textbf{Intercostal Artery Doppler Screening:} Although the
+  neurovascular bundle traditionally runs in the subcostal groove
+  beneath the superior rib, \textbf{intercostal arteries become
+  increasingly tortuous and descend into the middle of the intercostal
+  space in elderly patients and posteriorly near the spine} (Salamonsen
+  et al. 2013). Switch to a \textbf{linear probe with Color Doppler}
+  directly over the planned puncture trajectory (entering immediately
+  above the \emph{superior border of the inferior rib}) to exclude an
+  aberrant exposed intercostal artery.
+\item
+  \textbf{Direct Guidance vs.~``X-Marks-the-Spot'':} Use
+  \textbf{real-time in-plane ultrasound guidance} for small (\(<\) 25
+  mm), loculated, or ventilated-patient effusions. If using the
+  \textbf{site-marking technique} for a large free-flowing effusion,
+  \textbf{mark the exact probe angle and perform the puncture
+  immediately without changing the patient's posture, arm position, or
+  bed tilt}---even slight slouching shifts the diaphragm cephalad by
+  1--2 interspaces (Roberts et al. 2023).
+\item
+  \textbf{Post-Procedure Verification:} Document preserved \textbf{lung
+  sliding} at the puncture site and anterior apex afterward. In
+  asymptomatic patients without air aspiration or multiple passes,
+  preserved post-procedure lung sliding renders routine
+  post-thoracentesis CXR unnecessary (Roberts et al. 2023).
+\end{enumerate}
+
+\begin{center}\rule{0.5\linewidth}{0.5pt}\end{center}
+
+\section{Diaphragmatic and Chest Wall
+Ultrasonography}\label{sec-lus-diaphragm}
+
+\subsection{Diaphragmatic Ultrasound for ICU Weaning and Neuromuscular
+Disease}\label{diaphragmatic-ultrasound-for-icu-weaning-and-neuromuscular-disease}
+
+Diaphragmatic dysfunction affects 30\%--60\% of mechanically ventilated
+ICU patients (via ventilator-induced diaphragmatic dysfunction
+{[}VIDD{]}, sepsis, and ICU-acquired weakness) and is a major hidden
+cause of failed extubation, alongside neuromuscular crises such as
+\textbf{Guillain--Barré syndrome (GBS)}, \textbf{myasthenia gravis}, and
+phrenic nerve injury (Goligher et al. 2015; Zambon et al. 2017;
+Llamas-Álvarez et al. 2017; Kress and Hall 2014). Two complementary
+bedside techniques evaluate diaphragmatic mechanics:
+
+\subsubsection{1. Diaphragmatic Excursion (DE) --- Anterior Subcostal
+Window}\label{diaphragmatic-excursion-de-anterior-subcostal-window}
+
+\begin{itemize}
+\tightlist
+\item
+  \textbf{Technique:} Place a \textbf{curvilinear (2--5 MHz) or
+  phased-array probe} below the right costal margin between the
+  midclavicular and anterior axillary lines, angling cranially,
+  medially, and dorsally using the \textbf{liver as an acoustic window}
+  (the left subcostal splenic window is more technically challenging due
+  to gastric gas). Identify the bright curved hyperechoic diaphragmatic
+  dome moving \emph{toward} the probe (caudally) during inspiration.
+\item
+  \textbf{Measurement:} Align the \textbf{M-mode cursor as perpendicular
+  as possible} (angle \(< 20^\circ\)) to the posterior third of the
+  hemidiaphragm. Measure the vertical amplitude between end-expiration
+  and peak inspiration across 3 calm breaths during an unassisted SBT
+  (note: positive pressure ventilation passively pushes the diaphragm
+  downward, so DE is only valid during \textbf{spontaneous unassisted
+  breathing / T-piece / minimal PSV}!) (Zambon et al. 2017).
+\item
+  \textbf{Thresholds:}
+
+  \begin{itemize}
+  \tightlist
+  \item
+    Normal quiet tidal breathing: \textbf{1.0--2.0 cm} (deep voluntary
+    inspiration: \textbf{3.0--7.0 cm}).
+  \item
+    \textbf{Weaning success cutoff:} \textbf{DE \(\ge\) 1.1--1.4 cm}
+    (Kim et al. 2011; Llamas-Álvarez et al. 2017).
+  \item
+    \textbf{Diaphragmatic dysfunction:} \textbf{DE \(<\) 1.0--1.1 cm}.
+  \item
+    \textbf{Phrenic nerve paralysis:} \textbf{Paradoxical cranial
+    (upward) movement} (deflection \emph{away} from the probe) during
+    quiet inspiration and accentuated during a rapid voluntary
+    \textbf{sniff maneuver} (\emph{sniff test}).
+  \end{itemize}
+\item
+  \textbf{Diaphragmatic Rapid Shallow Breathing Index (D-RSBI):} Defined
+  as
+  \(\text{D-RSBI} = \text{Respiratory Rate (breaths/min)} / \text{DE (mm)}\).
+  A \textbf{D-RSBI \(>\) 1.3 breaths/min/mm} predicts weaning failure
+  with higher accuracy than conventional tidal-volume RSBI (\(f/V_T\))
+  (Spadaro et al. 2016).
+\end{itemize}
+
+\subsubsection{2. Diaphragm Thickening Fraction (DTF) --- Zone of
+Apposition
+(ZOA)}\label{diaphragm-thickening-fraction-dtf-zone-of-apposition-zoa}
+
+\begin{itemize}
+\tightlist
+\item
+  \textbf{Technique:} Place a \textbf{high-frequency linear probe (7--12
+  MHz)} perpendicularly in the \textbf{Zone of Apposition (ZOA)} at
+  \textbf{ICS 8--10 between the anterior and midaxillary lines}. At
+  1.5--3.0 cm depth, identify the diaphragm as a distinct three-layer
+  structure: two parallel bright echogenic membranes (\textbf{pleura}
+  superficially, \textbf{peritoneum} deeply) sandwiching a darker
+  hypoechoic muscular layer.
+\item
+  \textbf{Formula:} Measure the muscular thickness (inner-to-inner edge
+  of pleura and peritoneum) at end-expiration (\(T_{\text{ee}}\)) and
+  peak inspiration (\(T_{\text{ei}}\)):
+\end{itemize}
+
+\[\text{DTF (\%)} = \frac{T_{\text{ei}} - T_{\text{ee}}}{T_{\text{ee}}} \times 100\]
+
+\begin{itemize}
+\tightlist
+\item
+  \textbf{Thresholds:}
+
+  \begin{itemize}
+  \tightlist
+  \item
+    Normal baseline \(T_{\text{ee}}\): \textbf{1.7--2.5 mm}
+    (diaphragmatic atrophy suspected if \(T_{\text{ee}} < 1.5\)--1.7 mm
+    or serial decline \(> 10\%\) over first 72 hours of mechanical
+    ventilation) (Goligher et al. 2015).
+  \item
+    Normal active thickening: \textbf{DTF \(>\) 20\%}.
+  \item
+    \textbf{Weaning success cutoff:} \textbf{DTF \(\ge\) 30\%--36\%}
+    (sensitivity \textasciitilde85\%--88\%, specificity
+    \textasciitilde71\%--85\%) (DiNino et al. 2014; Llamas-Álvarez et
+    al. 2017).
+  \item
+    \textbf{Diaphragmatic paralysis / weaning failure:} \textbf{DTF
+    \(<\) 20\%} (unlike DE, DTF directly reflects active inspiratory
+    muscle effort even during pressure-support ventilation).
+  \end{itemize}
+\end{itemize}
+
+\begin{figure}
+
+\centering{
+
+\pandocbounded{\includegraphics[keepaspectratio]{thoracic_usg_files/figure-pdf/fig-diaphragm-metrics-1.pdf}}
+
+}
+
+\caption{\label{fig-diaphragm-metrics}Schematic M-Mode Diaphragmatic
+Excursion (DE) Patterns (Left) and Zone of Apposition (ZOA) Diaphragm
+Thickening Fraction (DTF) Measurement (Right) for Ventilator Weaning
+Assessment.}
+
+\end{figure}%
+
+\subsection{Chest Wall Ultrasonography (Rib/Sternal Fractures,
+Abscesses, and Subcutaneous
+Emphysema)}\label{chest-wall-ultrasonography-ribsternal-fractures-abscesses-and-subcutaneous-emphysema}
+
+\begin{itemize}
+\tightlist
+\item
+  \textbf{Occult Rib \& Sternal Fractures:} Using a
+  \textbf{high-frequency linear probe} aligned \emph{parallel} to the
+  painful rib axis, point-of-care ultrasound detects cortical
+  step-off/discontinuity, posterior acoustic shadowing interruption, and
+  subperiosteal hematoma with substantially \textbf{higher sensitivity
+  than standard chest radiography} (\textasciitilde80\%--90\%
+  vs.~\textasciitilde40\%--50\%) (Laursen et al. 2021). Always scan
+  immediately beneath the fracture for localized hemothorax or
+  pneumothorax.
+\item
+  \textbf{Chest Wall Abscess \& Empyema Necessitans:} Appears as a
+  fluctuant, hypoechoic subcutaneous/intercostal fluid collection
+  showing \textbf{positive swirl sign on gentle compression} and
+  surrounding hyperemia on Doppler. Trace the deep tract to confirm
+  whether it communicates with an intrathoracic empyema (\emph{empyema
+  necessitans}, classic for neglected TB or actinomycosis).
+\item
+  \textbf{Subcutaneous Emphysema (E-Lines Pitfall):} Trapped air bubbles
+  within subcutaneous tissue create bright, disorganized vertical
+  reverberation streaks called \textbf{E-lines} that originate
+  \emph{superficial} to the ribs and \textbf{completely obliterate the
+  bat sign, pleural line, and all deeper lung imaging}. Never
+  misinterpret E-lines as B-lines (see
+  Table~\ref{tbl-classic-pitfalls}).
+\end{itemize}
+
+\begin{center}\rule{0.5\linewidth}{0.5pt}\end{center}
+
+\section{Integrated Protocols (BLUE, FALLS, RUSH-Lung), Classic Signs,
+Pitfalls, and Dual-Coding Mnemonics}\label{sec-lus-protocols-mnemonics}
+
+\subsection{Integrated Bedside
+Protocols}\label{integrated-bedside-protocols}
+
+\subsubsection{1. The BLUE Protocol (Bedside Lung Ultrasound in
+Emergency --- Acute Respiratory
+Failure)}\label{the-blue-protocol-bedside-lung-ultrasound-in-emergency-acute-respiratory-failure}
+
+Performed in \(<\) 3 minutes at the Upper BLUE, Lower BLUE, and PLAPS
+points (plus 2-point DVT scan when indicated), the BLUE protocol
+classifies acute respiratory failure into 6 major etiologies with
+\textbf{90.5\% overall diagnostic accuracy} (Lichtenstein and Mezière
+2008; Lichtenstein 2015):
+
+\begin{longtable}[]{@{}
+  >{\raggedright\arraybackslash}p{(\linewidth - 8\tabcolsep) * \real{0.1800}}
+  >{\raggedright\arraybackslash}p{(\linewidth - 8\tabcolsep) * \real{0.1400}}
+  >{\raggedright\arraybackslash}p{(\linewidth - 8\tabcolsep) * \real{0.2400}}
+  >{\raggedright\arraybackslash}p{(\linewidth - 8\tabcolsep) * \real{0.2000}}
+  >{\raggedright\arraybackslash}p{(\linewidth - 8\tabcolsep) * \real{0.2400}}@{}}
+\caption{Summary of the Lichtenstein BLUE Protocol Profiles for Acute
+Respiratory Failure.}\label{tbl-blue-profiles}\tabularnewline
+\toprule\noalign{}
+\begin{minipage}[b]{\linewidth}\raggedright
+BLUE Profile
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+Anterior Lung Sliding
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+Anterior Artifacts / Consolidation
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+Adjunct Exam (DVT / PLAPS)
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+Primary Diagnosis (BLUE Accuracy)
+\end{minipage} \\
+\midrule\noalign{}
+\endfirsthead
+\toprule\noalign{}
+\begin{minipage}[b]{\linewidth}\raggedright
+BLUE Profile
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+Anterior Lung Sliding
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+Anterior Artifacts / Consolidation
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+Adjunct Exam (DVT / PLAPS)
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+Primary Diagnosis (BLUE Accuracy)
+\end{minipage} \\
+\midrule\noalign{}
+\endhead
+\bottomrule\noalign{}
+\endlastfoot
+\textbf{B-profile} & Present & Diffuse bilateral anterior
+\textbf{B-lines} (\(\ge 3\)/ICS) & Not required & \textbf{Acute
+Cardiogenic Pulmonary Edema} (Sens 97\%, Spec 95\%) \\
+\textbf{A-profile + DVT} & Present & Bilateral anterior \textbf{A-lines}
+& \textbf{Venous thrombosis present} & \textbf{Pulmonary Embolism} (Sens
+81\%, Spec 99\%) \\
+\textbf{Nude / Normal Profile} & Present & Bilateral anterior
+\textbf{A-lines} & DVT absent + \textbf{PLAPS absent} & \textbf{COPD
+Exacerbation or Asthma} (Sens 89\%, Spec 97\%) \\
+\textbf{A-profile + PLAPS} & Present & Bilateral anterior
+\textbf{A-lines} & DVT absent + \textbf{PLAPS present} &
+\textbf{Pneumonia} (posterior consolidation/effusion) \\
+\textbf{B', A/B, or C-profile} & Absent (B') or Present (A/B, C) &
+\textbf{B':} bilateral B-lines + no sliding; \textbf{A/B:} asymmetric B
+vs.~A; \textbf{C:} anterior consolidation & Optional PLAPS &
+\textbf{Pneumonia} (combined pneumonia profiles: Sens 89\%, Spec
+94\%) \\
+\textbf{A'-profile + Lung Point} & \textbf{Absent} & Unilateral anterior
+\textbf{A-lines} & \textbf{Lung point present} & \textbf{Pneumothorax}
+(Sens 81\%, Spec 100\%) \\
+\end{longtable}
+
+\subsubsection{2. The FALLS Protocol (Fluid Administration Limited by
+Lung Sonography --- Undifferentiated
+Shock)}\label{the-falls-protocol-fluid-administration-limited-by-lung-sonography-undifferentiated-shock}
+
+Adapted from BLUE for acute circulatory failure (integrating with
+\emph{Echocardiography} and \emph{Volume Status Assessment}), FALLS
+sequentially excludes shock etiologies in physiological order
+(Lichtenstein 2015):
+
+\begin{enumerate}
+\def\labelenumi{\arabic{enumi}.}
+\tightlist
+\item
+  \textbf{Rule out Obstructive Shock:} Exclude pericardial tamponade
+  (FoCUS), massive PE (RV strain / A-profile + DVT), and tension
+  pneumothorax (A'-profile).
+\item
+  \textbf{Rule out Cardiogenic Shock:} Assess anterior lungs for
+  \textbf{B-profile} (pulmonary edema indicates elevated left-sided
+  filling pressure \(\rightarrow\) stop fluids, initiate
+  inotropes/vasopressors).
+\item
+  \textbf{Fluid Challenge in A-Profile (Hypovolemic vs.~Distributive
+  Shock):} If anterior \textbf{A-lines} persist (corresponding to
+  pulmonary artery occlusion pressure {[}PAOP{]} \(<\) 18 mmHg),
+  administer carefully titrated fluid boluses while serially re-scanning
+  anterior lung zones.
+
+  \begin{itemize}
+  \tightlist
+  \item
+    If shock resolves while A-lines remain \(\rightarrow\)
+    \textbf{Hypovolemic shock}.
+  \item
+    If \textbf{A-lines transform into B-lines} (the
+    \textbf{FALLS-endpoint}, signaling PAOP \(\approx 18\) mmHg and
+    interstitial fluid intolerance) \emph{without} hemodynamic
+    resolution \(\rightarrow\) \textbf{Distributive (typically septic)
+    shock}: stop fluids immediately and prioritize vasopressors!
+  \end{itemize}
+\end{enumerate}
+
+\subsubsection{3. RUSH-Lung and Thoracic Device
+Verification}\label{rush-lung-and-thoracic-device-verification}
+
+Within the \textbf{RUSH (Rapid Ultrasound in SHock)} exam (``Pump, Tank,
+Pipes''), thoracic ultrasound evaluates the \textbf{``Tank'' fullness
+and leaks} (pleural effusion/hemothorax, pneumothorax, pulmonary edema)
+(Perera et al. 2010). Additionally, LUS provides rapid radiation-free
+\textbf{thoracic device confirmation}:
+
+\begin{itemize}
+\tightlist
+\item
+  \textbf{Endotracheal Tube (ETT) Confirmation:} Immediate
+  post-intubation tracheal linear scan detects esophageal intubation
+  (``double-tract sign''), followed by bilateral anterior LUS:
+  \textbf{bilateral lung sliding} confirms tracheal ventilation, whereas
+  \textbf{right lung sliding + left absent sliding with left lung pulse}
+  diagnoses \textbf{right mainstem bronchus intubation} (pull ETT back
+  2--3 cm and watch left lung sliding instantaneously return!).
+\item
+  \textbf{Chest Tube Function:} Confirm re-expansion of lung sliding
+  anteriorly after pneumothorax drainage or reduction of interpleural
+  fluid depth after effusion drainage (note: air/fluid inside a
+  malpositioned subcutaneous tube creates artifacts without clearing the
+  pleural space).
+\end{itemize}
+
+\subsection{Classic Signs and High-Stakes Diagnostic
+Pitfalls}\label{classic-signs-and-high-stakes-diagnostic-pitfalls}
+
+\begin{longtable}[]{@{}
+  >{\raggedright\arraybackslash}p{(\linewidth - 4\tabcolsep) * \real{0.2000}}
+  >{\raggedright\arraybackslash}p{(\linewidth - 4\tabcolsep) * \real{0.3400}}
+  >{\raggedright\arraybackslash}p{(\linewidth - 4\tabcolsep) * \real{0.4600}}@{}}
+\caption{Twelve Classic Thoracic Ultrasound Signs and Critical Bedside
+Pitfalls.}\label{tbl-classic-pitfalls}\tabularnewline
+\toprule\noalign{}
+\begin{minipage}[b]{\linewidth}\raggedright
+Sign / Artifact
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+Defining Sonographic Feature
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+True Meaning vs.~Classic Diagnostic Pitfall
+\end{minipage} \\
+\midrule\noalign{}
+\endfirsthead
+\toprule\noalign{}
+\begin{minipage}[b]{\linewidth}\raggedright
+Sign / Artifact
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+Defining Sonographic Feature
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+True Meaning vs.~Classic Diagnostic Pitfall
+\end{minipage} \\
+\midrule\noalign{}
+\endhead
+\bottomrule\noalign{}
+\endlastfoot
+\textbf{Bat sign} & Two rib shadows + deep bright pleural line & Always
+anchor here; mistaking superficial fascia for pleura causes
+false-positive ``absent sliding'' \\
+\textbf{Seashore vs.~Barcode} & M-mode sandy grain vs.~uniform parallel
+lines & Barcode means \emph{no sliding}, NOT automatically
+pneumothorax---check for lung pulse, apnea, bullae, pleurodesis \\
+\textbf{Lung point} & Alternating sliding/non-sliding junction &
+\textasciitilde100\% specific for pneumothorax, \textbf{but absent in
+complete/tension collapse}; heart-lung border (``heart point'') can
+mimic it on the left! \\
+\textbf{Lung pulse} & Cardiac-synchronous vertical pleural tremor &
+\textbf{Excludes pneumothorax}; signals non-ventilated apposed lung
+(mainstem intubation, complete atelectasis, apnea) \\
+\textbf{Curtain sign} & Aerated lung descending over liver/spleen &
+Normal lateral costophrenic recess; obliteration signals effusion or
+basal consolidation \\
+\textbf{Thoracic spine sign} & Vertebral bodies clearly visible
+\emph{above} diaphragm & Normally spine stops at diaphragm due to air;
+visibility above diaphragm confirms \textbf{pleural fluid or dense
+consolidation} \\
+\textbf{Quad \& Sinusoid signs} & Rectangular fluid box + undulating
+lung line & Confirms mobile pleural effusion; absent sinusoid warns of
+thick empyema or trapped lung \\
+\textbf{Shred (Fractal) sign} & Irregular, serrated deep consolidation
+border & Non-translobar consolidation (pneumonia/infarct); differentiate
+from sharp margin of simple effusion \\
+\textbf{Mirror-image artifact} & Ghost liver/spleen projected above
+diaphragm & \textbf{Normal aerated lung base}; novice pitfall is
+misdiagnosing mirror-liver as right lower lobe hepatization! \\
+\textbf{Z-lines vs.~B-lines} & Short (\(<\) 4 cm), fade quickly, don't
+erase A-lines & \textbf{Benign normal variant} (Z-lines); true B-lines
+reach screen bottom, erase A-lines, and move with sliding \\
+\textbf{E-lines} & Bright vertical rays starting \emph{above} rib
+shadows & \textbf{Subcutaneous emphysema}---blocks all lung views; never
+mistake E-lines for pulmonary edema B-lines! \\
+\textbf{Double lung point} & Sharp transition between upper A-lines and
+lower coalescent B-lines & Classic in neonatal transient tachypnea
+(TTN), but in adults may reflect localized dependent edema or focal
+contusion \\
+\end{longtable}
+
+\subsection{Master Ward Mnemonics \& Visual
+Mnemonics}\label{master-ward-mnemonics-visual-mnemonics}
+
+\begin{tcolorbox}[enhanced jigsaw, arc=.35mm, bottomrule=.15mm, bottomtitle=1mm, breakable, colback=white, colbacktitle=quarto-callout-tip-color!10!white, colframe=quarto-callout-tip-color-frame, coltitle=black, left=2mm, leftrule=.75mm, opacityback=0, opacitybacktitle=0.6, rightrule=.15mm, title=\textcolor{quarto-callout-tip-color}{\faLightbulb}\hspace{0.5em}{Dual-Coding Mnemonics for Bedside Thoracic Ultrasound}, titlerule=0mm, toprule=.15mm, toptitle=1mm]
+
+\begin{enumerate}
+\def\labelenumi{\arabic{enumi}.}
+\tightlist
+\item
+  \textbf{A-B-C-P of Lung Ultrasound (4 Core Patterns):}
+
+  \begin{itemize}
+  \tightlist
+  \item
+    \textbf{A} = \textbf{A}ir (normal lung, COPD, PE, or PTX if no
+    sliding)
+  \item
+    \textbf{B} = \textbf{B}oggy interstitium (edema, ARDS, ILD, viral
+    pneumonia)
+  \item
+    \textbf{C} = \textbf{C}onsolidation (pneumonia, atelectasis,
+    infarct, tumor)
+  \item
+    \textbf{P} = \textbf{P}leural fluid (effusion, empyema, hemothorax)
+  \item
+    \emph{Visual Mnemonic:} Imagine a glass of water filling from top to
+    bottom---\textbf{A}ir at the top (horizontal water surface =
+    A-lines), \textbf{B}ubbles/rain streaming down (vertical B-lines),
+    \textbf{C}lumped sediment (hepatized consolidation), and a
+    \textbf{P}ool of dark liquid at the base (effusion).
+  \end{itemize}
+\item
+  \textbf{B-LINE Criteria (5 Strict Rules to Reject Z-Lines and
+  E-Lines):}
+
+  \begin{itemize}
+  \tightlist
+  \item
+    \textbf{B}egins strictly at the pleural line (not subcutaneous
+    tissue = E-line)
+  \item
+    \textbf{L}aser-like, well-defined hyperechoic vertical beam
+  \item
+    \textbf{I}ndefinite depth (extends all the way to the bottom edge
+    without fading)
+  \item
+    \textbf{N}ullifies (erases) horizontal A-lines
+  \item
+    \textbf{E}xcursion synchronized with lung sliding
+  \end{itemize}
+\item
+  \textbf{S-L-I-D-E (5 Non-Pneumothorax Causes of Absent Lung Sliding):}
+
+  \begin{itemize}
+  \tightlist
+  \item
+    \textbf{S}tem intubation (right mainstem bronchus \(\rightarrow\)
+    left lung silent with \emph{lung pulse})
+  \item
+    \textbf{L}ung collapse (complete obstructive atelectasis)
+  \item
+    \textbf{I}mmobile breath (apnea, severe shallow breathing, cardiac
+    arrest)
+  \item
+    \textbf{D}estroyed parenchyma (giant COPD bullae)
+  \item
+    \textbf{E}ncased pleura (prior pleurodesis, TB fibrothorax, severe
+    ARDS)
+  \end{itemize}
+\item
+  \textbf{4 Ps of Pleural Fluid Complexity (Yang Spectrum):}
+
+  \begin{itemize}
+  \tightlist
+  \item
+    \textbf{P}ure black (anechoic---transudate OR early exudate)
+  \item
+    \textbf{P}lankton swirling (complex non-septated exudate /
+    hemothorax)
+  \item
+    \textbf{P}artitions / webs (complex septated---TB pleuritis /
+    empyema)
+  \item
+    \textbf{P}us / packed echoes (homogeneously echogenic---empyema /
+    clotted hemothorax)
+  \end{itemize}
+\item
+  \textbf{ZOA-30 / DE-1.1 (Diaphragm Weaning Cutoff Anchor):}
+
+  \begin{itemize}
+  \tightlist
+  \item
+    \textbf{ZOA} (Zone of Apposition, linear probe) \(\rightarrow\)
+    \textbf{DTF \(\ge\) 30\%} clears the hurdle (\(< 20\%\) fails).
+  \item
+    \textbf{Subcostal DE} (curvilinear probe) \(\rightarrow\) \textbf{DE
+    \(\ge\) 1.1--1.4 cm} clears the hurdle (\(< 1.1\) cm fails).
+  \item
+    \emph{Visual Mnemonic:} Picture a weightlifter's bicep flexing at
+    the ribcage (\textbf{ZOA} thickens by \textbf{+30\%}) while pulling
+    a piston downward by \textbf{more than 1.1 cm} (\textbf{DE}).
+  \end{itemize}
+\end{enumerate}
+
+\end{tcolorbox}
+
+\begin{center}\rule{0.5\linewidth}{0.5pt}\end{center}
+
+\section{Evidence-Based Diagnostic Performance, Special Populations, and
+5 Syndromic Algorithms}\label{sec-lus-evidence-algorithms}
+
+\subsection{Diagnostic Accuracy of Thoracic Ultrasound vs.~Chest
+Radiography}\label{diagnostic-accuracy-of-thoracic-ultrasound-vs.-chest-radiography}
+
+\begin{longtable}[]{@{}
+  >{\raggedright\arraybackslash}p{(\linewidth - 8\tabcolsep) * \real{0.1800}}
+  >{\raggedright\arraybackslash}p{(\linewidth - 8\tabcolsep) * \real{0.2400}}
+  >{\raggedright\arraybackslash}p{(\linewidth - 8\tabcolsep) * \real{0.1800}}
+  >{\raggedright\arraybackslash}p{(\linewidth - 8\tabcolsep) * \real{0.1600}}
+  >{\raggedright\arraybackslash}p{(\linewidth - 8\tabcolsep) * \real{0.2400}}@{}}
+\caption{Evidence-Based Diagnostic Accuracy of Point-of-Care Thoracic
+Ultrasound Compared With Chest
+Radiography.}\label{tbl-lus-evidence}\tabularnewline
+\toprule\noalign{}
+\begin{minipage}[b]{\linewidth}\raggedright
+Clinical Condition
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+LUS Diagnostic Criteria
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+LUS Sensitivity / Specificity
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+LUS \(\text{LR}+\) / \(\text{LR}-\)
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+CXR Comparison \& Key Evidence
+\end{minipage} \\
+\midrule\noalign{}
+\endfirsthead
+\toprule\noalign{}
+\begin{minipage}[b]{\linewidth}\raggedright
+Clinical Condition
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+LUS Diagnostic Criteria
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+LUS Sensitivity / Specificity
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+LUS \(\text{LR}+\) / \(\text{LR}-\)
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+CXR Comparison \& Key Evidence
+\end{minipage} \\
+\midrule\noalign{}
+\endhead
+\bottomrule\noalign{}
+\endlastfoot
+\textbf{Pneumothorax} (Alrajab et al. 2013) & Absent sliding + A-lines
+\(\pm\) lung point & \textbf{79\%--88\%} / \textbf{98\%--99\%} &
+\textbf{\textasciitilde45--80} / \textbf{0.12--0.21} & Supine CXR Sens
+only \textbf{40\%--52\%}; LUS far superior for occult anterior PTX \\
+\textbf{Acute Cardiogenic Pulmonary Edema (ADHF)} (Maw et al. 2019; The
+Rational Clinical Examination Group 2026) & Bilateral diffuse B-lines
+(\(\ge 2\) positive zones/side) & \textbf{88\%--97\%} /
+\textbf{90\%--95\%} & \textbf{\textasciitilde8.8--19} /
+\textbf{0.03--0.13} & CXR Sens \textbf{73\%} / Spec \textbf{90\%}; LUS
+faster and superior to auscultation \& CXR \\
+\textbf{Pleural Effusion} (Roberts et al. 2023; Wong et al. 2009) & Quad
++ sinusoid + thoracic spine sign & \textbf{93\%--94\%} /
+\textbf{96\%--98\%} & \textbf{\textasciitilde23--47} /
+\textbf{0.06--0.07} & Upright CXR Sens \textasciitilde70\%; supine CXR
+Sens \textbf{\textasciitilde39\%--50\%}; LUS detects \(\ge 20\) mL \\
+\textbf{Adult Pneumonia (CAP / ICU)} (Chavez et al. 2014; Orso et al.
+2018; Self et al. 2013) & Consolidation (shred/hepatization) + dynamic
+air bronchograms / focal B-lines & \textbf{85\%--94\%} /
+\textbf{80\%--96\%} & \textbf{\textasciitilde4.3--16} /
+\textbf{0.06--0.18} & CXR Sens \textbf{\textasciitilde43\%--69\%} vs.~CT
+gold standard; LUS misses deep central non-pleural lesions \\
+\textbf{Pulmonary Embolism (Lung Alone vs.~Triple POCUS)} (Squizzato et
+al. 2013; Nazerian et al. 2014) & \(\ge 2\) subpleural wedge infarcts
+(lung alone) vs.~Lung + FoCUS + DVT & Lung: \textbf{74\%--87\%} /
+\textbf{81\%--95\%}; Triple: \textbf{90\%} / \textbf{86\%} & Triple:
+\textbf{\textasciitilde6.4} / \textbf{0.12} & Negative Triple POCUS +
+low Wells/D-dimer safely reduces unnecessary CTPA \\
+\textbf{Weaning Success Prediction} (Llamas-Álvarez et al. 2017; Soummer
+et al. 2012) & DTF \(\ge\) 30\%--36\%, DE \(\ge\) 1.1--1.4 cm, LUS Score
+\(<\) 13 & DTF: \textbf{\textasciitilde85\%} /
+\textbf{\textasciitilde75\%}; DE: \textbf{\textasciitilde75\%} /
+\textbf{\textasciitilde75\%} & Combined LUS + DTF outperforms isolated
+RSBI & Integrates lung aeration loss with respiratory pump reserve \\
+\end{longtable}
+
+\subsection{Special Populations and Technical
+Adjustments}\label{special-populations-and-technical-adjustments}
+
+\begin{longtable}[]{@{}
+  >{\raggedright\arraybackslash}p{(\linewidth - 4\tabcolsep) * \real{0.2000}}
+  >{\raggedright\arraybackslash}p{(\linewidth - 4\tabcolsep) * \real{0.3800}}
+  >{\raggedright\arraybackslash}p{(\linewidth - 4\tabcolsep) * \real{0.4200}}@{}}
+\caption{Special Patient Populations, Sonographic Pitfalls, and
+Technical Adaptations.}\label{tbl-lus-special-pop}\tabularnewline
+\toprule\noalign{}
+\begin{minipage}[b]{\linewidth}\raggedright
+Population / Clinical Scenario
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+Sonographic Challenge / Pitfall
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+Practical Bedside Adaptation
+\end{minipage} \\
+\midrule\noalign{}
+\endfirsthead
+\toprule\noalign{}
+\begin{minipage}[b]{\linewidth}\raggedright
+Population / Clinical Scenario
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+Sonographic Challenge / Pitfall
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+Practical Bedside Adaptation
+\end{minipage} \\
+\midrule\noalign{}
+\endhead
+\bottomrule\noalign{}
+\endlastfoot
+\textbf{Morbid obesity} & Thick chest wall (\(>\) 5--7 cm) attenuates
+high-frequency waves; pleural line sits deep & Switch early to
+\textbf{curvilinear probe} (2--5 MHz); increase depth to 18--20 cm;
+lower frequency; scan axillary/lateral windows where adiposity is
+thinner \\
+\textbf{Severe COPD / Giant bullae} & Hyperinflated bullae abolish
+pleural sliding, creating a \textbf{false-positive pneumothorax} &
+Search diligently for a true \textbf{lung point} and subtle \textbf{lung
+pulse}; correlate with stable hemodynamics and prior CT/CXR before
+needle decompression \\
+\textbf{Post-pleurodesis / TB fibrothorax} & Chronic visceral--parietal
+adhesions cause permanent \textbf{absent lung sliding} and thickened
+pleura & Document baseline absent sliding in the chart; rely on CT
+rather than M-mode barcode sign if recurrent pneumothorax is
+suspected \\
+\textbf{Subcutaneous emphysema} & Superficial air produces
+\textbf{E-lines} obscuring ribs, pleura, and lung & Apply firm graded
+probe pressure to displace soft-tissue air transiently, or scan an
+unaffected remote window; CT required for deep parenchymal evaluation \\
+\textbf{Pregnancy} (Committee on Obstetric Practice 2017) & Elevated
+diaphragm compresses lung bases; ionizing radiation should be minimized
+& \textbf{First-line bedside modality} for dyspnea, pneumonia,
+preeclampsia pulmonary edema, and PE triage (Triple POCUS before
+CTPA) \\
+\textbf{High-PEEP mechanical ventilation} & High PEEP reduces visible
+diaphragmatic excursion and mimics hyperinflation; PEEP cannot be
+titrated for overdistension by LUS alone & Measure \textbf{DTF}
+(reflects active contraction) rather than passive DE during assisted
+modes; combine LUS re-aeration score with driving pressure
+(\(\Delta P\)) and plateau pressure \\
+\end{longtable}
+
+\subsection{Five Syndromic Clinical
+Algorithms}\label{five-syndromic-clinical-algorithms}
+
+\subsubsection{Algorithm 1: Acute Dyspnea \& Respiratory Failure Triage
+(BLUE-Inspired)}\label{algorithm-1-acute-dyspnea-respiratory-failure-triage-blue-inspired}
+
+\begin{figure}
+
+\centering{
+
+\includegraphics[width=19.14in,height=6.25in]{thoracic_usg_files/figure-latex/mermaid-figure-6.png}
+
+}
+
+\caption{\label{fig-alg-dyspnea}Bedside Syndromic Triage of Acute
+Dyspnea and Respiratory Failure Using Lung Ultrasound (BLUE-Inspired
+Protocol).}
+
+\end{figure}%
+
+\subsubsection{Algorithm 2: Suspected Pneumothorax Stepwise Rule-Out \&
+Rule-In}\label{algorithm-2-suspected-pneumothorax-stepwise-rule-out-rule-in}
+
+\begin{figure}
+
+\centering{
+
+\includegraphics[width=19.94in,height=5.46in]{thoracic_usg_files/figure-latex/mermaid-figure-5.png}
+
+}
+
+\caption{\label{fig-alg-ptx}Stepwise Pneumothorax Evaluation
+Highlighting 100\% Rule-Out Signs and False-Positive Pitfalls.}
+
+\end{figure}%
+
+\subsubsection{Algorithm 3: Pleural Effusion Characterization \& Safe
+Thoracentesis
+Triage}\label{algorithm-3-pleural-effusion-characterization-safe-thoracentesis-triage}
+
+\begin{figure}
+
+\centering{
+
+\includegraphics[width=17.23in,height=5.4in]{thoracic_usg_files/figure-latex/mermaid-figure-4.png}
+
+}
+
+\caption{\label{fig-alg-effusion}Pleural Effusion Characterization and
+Safe Ultrasound-Guided Thoracentesis Triage Incorporating TB and
+Tropical Etiologies.}
+
+\end{figure}%
+
+\subsubsection{Algorithm 4: Acute Fever \& Hypoxemia Differential
+Diagnosis}\label{algorithm-4-acute-fever-hypoxemia-differential-diagnosis}
+
+\begin{figure}
+
+\centering{
+
+\includegraphics[width=15.9in,height=8.3in]{thoracic_usg_files/figure-latex/mermaid-figure-3.png}
+
+}
+
+\caption{\label{fig-alg-fever}Bedside Thoracic Ultrasound Algorithm for
+Acute Fever and Hypoxemia Differentiating Pneumonia, Atelectasis, Edema,
+and PE.}
+
+\end{figure}%
+
+\subsubsection{Algorithm 5: Mechanical Ventilation Weaning Readiness
+(LUS Score +
+Diaphragm)}\label{algorithm-5-mechanical-ventilation-weaning-readiness-lus-score-diaphragm}
+
+\begin{figure}
+
+\centering{
+
+\includegraphics[width=15.46in,height=5.13in]{thoracic_usg_files/figure-latex/mermaid-figure-2.png}
+
+}
+
+\caption{\label{fig-alg-weaning}Integrated Ultrasound Weaning Readiness
+Assessment Combining 12-Zone LUS Aeration Score With Diaphragmatic
+Mechanics During an SBT.}
+
+\end{figure}%
+
+\begin{center}\rule{0.5\linewidth}{0.5pt}\end{center}
+
+\section{Clinical Cases, 10-Domain Checklist, Board-Style MCQs, and
+Study References}\label{sec-lus-cases-mcqs}
+
+\subsection{Five Bedside Clinical
+Cases}\label{five-bedside-clinical-cases}
+
+\subsubsection{Case 1: Sudden Hypoxemia After Right Internal Jugular
+Central Line
+Insertion}\label{case-1-sudden-hypoxemia-after-right-internal-jugular-central-line-insertion}
+
+A 64-year-old man with severe COPD and septic shock undergoes right
+internal jugular CVC placement in the ICU. Ten minutes later, his
+\(\text{SpO}_2\) drops from 96\% to 84\%, blood pressure falls to 88/54
+mmHg, and breath sounds are diminished bilaterally. Bedside linear
+ultrasound at the right 2nd ICS midclavicular line shows A-lines, absent
+lung sliding, absent lung pulse, and a \textbf{stratosphere (barcode)
+sign} on M-mode. The left anterior chest shows normal lung sliding and
+A-lines. Sweeping the probe laterally toward the right midaxillary line
+reveals a sharp boundary where granular seashore motion alternates
+rhythmically with barcode lines.
+
+\begin{tcolorbox}[enhanced jigsaw, arc=.35mm, bottomrule=.15mm, bottomtitle=1mm, breakable, colback=white, colbacktitle=quarto-callout-note-color!10!white, colframe=quarto-callout-note-color-frame, coltitle=black, left=2mm, leftrule=.75mm, opacityback=0, opacitybacktitle=0.6, rightrule=.15mm, title=\textcolor{quarto-callout-note-color}{\faInfo}\hspace{0.5em}{Case 1 Analysis \& Bedside Decision}, titlerule=0mm, toprule=.15mm, toptitle=1mm]
+
+\begin{itemize}
+\tightlist
+\item
+  \textbf{Diagnosis:} \textbf{Right-sided iatrogenic pneumothorax}
+  (evolving toward hemodynamic compromise).
+\item
+  \textbf{Key Sonographic Reasoning:} Because this patient has severe
+  COPD, absent right anterior sliding alone could theoretically
+  represent a giant bulla (a classic \textbf{S-L-I-D-E} pitfall).
+  However, identification of a \textbf{lung point} at the right
+  midaxillary line confirms pneumothorax with
+  \textbf{\textasciitilde100\% specificity} (Lichtenstein et al. 2000).
+  Moreover, its lateral position (midaxillary line) indicates a
+  moderate-to-large anterior air collection.
+\item
+  \textbf{Immediate Action:} Administer 100\% \(\text{O}_2\), notify the
+  team for urgent right tube thoracostomy (or immediate needle
+  decompression if blood pressure deteriorates further), and do
+  \textbf{not} wait for a portable CXR. Re-verify reappearance of right
+  anterior lung sliding post-drainage.
+\end{itemize}
+
+\end{tcolorbox}
+
+\subsubsection{Case 2: Subacute Fever, Weight Loss, and Stony Dullness
+in a Young Indonesian
+Adult}\label{case-2-subacute-fever-weight-loss-and-stony-dullness-in-a-young-indonesian-adult}
+
+A 28-year-old male construction worker from Denpasar presents with 3
+weeks of productive cough, night sweats, low-grade fever, and
+right-sided pleuritic dyspnea. Upright curvilinear thoracic ultrasound
+of the right posterior hemithorax shows a large pleural fluid collection
+spanning 5 intercostal spaces with a positive \textbf{thoracic spine
+sign}, an intricate \textbf{honeycomb network of hyperechoic fibrin
+septations}, swirling internal debris, and a \textbf{3.5 mm thickened
+parietal pleura}. The compressed right lower lobe shows sluggish M-mode
+movement without a clear sinusoid sign.
+
+\begin{tcolorbox}[enhanced jigsaw, arc=.35mm, bottomrule=.15mm, bottomtitle=1mm, breakable, colback=white, colbacktitle=quarto-callout-note-color!10!white, colframe=quarto-callout-note-color-frame, coltitle=black, left=2mm, leftrule=.75mm, opacityback=0, opacitybacktitle=0.6, rightrule=.15mm, title=\textcolor{quarto-callout-note-color}{\faInfo}\hspace{0.5em}{Case 2 Analysis \& Bedside Decision}, titlerule=0mm, toprule=.15mm, toptitle=1mm]
+
+\begin{itemize}
+\tightlist
+\item
+  \textbf{Diagnosis:} \textbf{Complicated exudative pleural effusion ---
+  high pretest probability for Tuberculous Pleuritis / Fibrinopurulent
+  Empyema}, with warning signs of potential \textbf{non-expandable
+  (trapped) lung}.
+\item
+  \textbf{Key Sonographic Reasoning:} Complex septated (``honeycomb'')
+  architecture virtually guarantees an exudate and is strongly
+  predictive of tuberculous pleurisy in TB-endemic regions (Chen et al.
+  2006; Yang et al. 1992). Thickened visceral/parietal pleura with
+  dampened lung movement warns against aggressive high-suction
+  large-volume drainage.
+\item
+  \textbf{Immediate Action:} Use real-time ultrasound guidance to target
+  the largest accessible dependent locule (pocket \(\ge\) 20 mm, Color
+  Doppler intercostal vessel check) for diagnostic thoracentesis
+  (Light's criteria, cell differential, \textbf{ADA}, AFB/GeneXpert
+  MTB/RIF, bacterial Gram/culture). Because of extensive septations, if
+  fluid is frank pus or \(\text{pH} < 7.20\) / glucose \(< 40\) mg/dL,
+  arrange early image-guided small-bore chest tube drainage (plus
+  intrapleural fibrinolytic/surgical evaluation per BTS 2023) (Roberts
+  et al. 2023).
+\end{itemize}
+
+\end{tcolorbox}
+
+\subsubsection{Case 3: Acute Hypoxemic Respiratory Failure in a Diabetic
+Rice
+Farmer}\label{case-3-acute-hypoxemic-respiratory-failure-in-a-diabetic-rice-farmer}
+
+A 52-year-old diabetic farmer from rural Bali is admitted during the
+rainy season with 5 days of high fever, productive rust-colored sputum,
+and severe hypoxemia (\(\text{PaO}_2/\text{FiO}_2 = 130\) mmHg). Bedside
+12-zone LUS reveals bilateral \textbf{patchy coalescent B-lines}
+interspersed with normal \textbf{spared areas}, a \textbf{thickened and
+fragmented pleural line}, and a 5 cm tissue-like consolidation in the
+right posterior-inferior zone (R6) containing bright branching
+\textbf{dynamic air bronchograms} (\(> 1\) mm inspiratory movement)
+alongside a 2.5 cm hypoechoic thick-walled cavity. Focused cardiac
+ultrasound shows a hyperdynamic LV and a collapsible IVC (\(<\) 1.2 cm).
+
+\begin{tcolorbox}[enhanced jigsaw, arc=.35mm, bottomrule=.15mm, bottomtitle=1mm, breakable, colback=white, colbacktitle=quarto-callout-note-color!10!white, colframe=quarto-callout-note-color-frame, coltitle=black, left=2mm, leftrule=.75mm, opacityback=0, opacitybacktitle=0.6, rightrule=.15mm, title=\textcolor{quarto-callout-note-color}{\faInfo}\hspace{0.5em}{Case 3 Analysis \& Bedside Decision}, titlerule=0mm, toprule=.15mm, toptitle=1mm]
+
+\begin{itemize}
+\tightlist
+\item
+  \textbf{Diagnosis:} \textbf{Severe necrotizing pneumonia with early
+  ARDS} (high suspicion for \textbf{\emph{Burkholderia pseudomallei}
+  {[}melioidosis{]}}, hypervirulent \emph{Klebsiella}, or
+  \emph{Staphylococcus aureus} given diabetes and rural rainy-season
+  exposure) (Wiersinga et al. 2018).
+\item
+  \textbf{Key Sonographic Reasoning:} Patchy B-lines with \textbf{spared
+  areas}, \textbf{fragmented pleura}, and hyperdynamic LV/collapsible
+  IVC cleanly distinguish \textbf{permeability edema (ARDS)} from
+  cardiogenic pulmonary edema (Copetti et al. 2008). \textbf{Dynamic air
+  bronchograms} confirm infectious pneumonia rather than obstructive
+  atelectasis (\textasciitilde94\% specificity) (Lichtenstein et al.
+  2009), while the thick-walled cavity flags parenchymal
+  necrosis/abscess.
+\item
+  \textbf{Immediate Action:} Initiate empiric melioidosis-active IV
+  antibiotics (e.g., meropenem or ceftazidime) after blood/sputum
+  cultures, apply lung-protective ventilation (low \(V_T\) 6 mL/kg PBW),
+  avoid blind needle puncture of the intraparenchymal abscess, and use
+  serial 12-zone LUS Scores to track aeration and fluid tolerance.
+\end{itemize}
+
+\end{tcolorbox}
+
+\subsubsection{Case 4: Repeated Ventilator Weaning Failure in the
+ICU}\label{case-4-repeated-ventilator-weaning-failure-in-the-icu}
+
+A 69-year-old woman ventilated for 10 days for urosepsis passes her
+oxygenation criteria (\(\text{FiO}_2\) 35\%, PEEP 5
+\(\text{cmH}_2\text{O}\)) and begins a 30-minute T-piece SBT. At minute
+20, her respiratory rate rises to 34 breaths/min with mild diaphoresis.
+Bedside thoracic ultrasound demonstrates a \textbf{12-zone LUS Score of
+19/36} (coalescent B-lines across lateral/posterior bases and small
+bilateral effusions). Subcostal M-mode shows right \textbf{diaphragmatic
+excursion (DE) of 0.8 cm} (\(\text{D-RSBI} = 34 / 8 = 4.25\)
+breaths/min/mm), and linear ZOA imaging yields \(T_{\text{ee}} = 1.4\)
+mm and \(T_{\text{ei}} = 1.6\) mm (\textbf{DTF = 14.3\%}).
+
+\begin{tcolorbox}[enhanced jigsaw, arc=.35mm, bottomrule=.15mm, bottomtitle=1mm, breakable, colback=white, colbacktitle=quarto-callout-note-color!10!white, colframe=quarto-callout-note-color-frame, coltitle=black, left=2mm, leftrule=.75mm, opacityback=0, opacitybacktitle=0.6, rightrule=.15mm, title=\textcolor{quarto-callout-note-color}{\faInfo}\hspace{0.5em}{Case 4 Analysis \& Bedside Decision}, titlerule=0mm, toprule=.15mm, toptitle=1mm]
+
+\begin{itemize}
+\tightlist
+\item
+  \textbf{Diagnosis:} \textbf{High risk of weaning/extubation failure}
+  driven by \textbf{dual pathology}: persistent extravascular lung
+  water/de-aeration (\textbf{LUS Score 19 \(> 17\)}) AND \textbf{severe
+  ICU-acquired diaphragmatic dysfunction/atrophy} (\textbf{DTF 14.3\%
+  \(< 20\%\)}, \textbf{DE 0.8 cm \(< 1.1\) cm},
+  \textbf{\(T_{\text{ee}} < 1.5\) mm}, \textbf{D-RSBI 4.25 \(> 1.3\)})
+  (Soummer et al. 2012; DiNino et al. 2014; Spadaro et al. 2016).
+\item
+  \textbf{Immediate Action:} Abort the SBT and rest the patient on
+  synchronized partial-support ventilation (avoiding over-sedation and
+  excessive assist that worsen VIDD). Initiate negative fluid balance
+  (diuresis guided by \emph{Volume Status Assessment} / VExUS), correct
+  hypophosphatemia/hypokalemia/hypomagnesemia, check
+  thyroid/neuromuscular status, and re-test SBT once LUS Score improves
+  (\(<\) 13--15) and DTF rises toward \(\ge 30\%\).
+\end{itemize}
+
+\end{tcolorbox}
+
+\subsubsection{Case 5: Critical-Phase Dengue vs.~Acute Pulmonary
+Embolism
+Pitfall}\label{case-5-critical-phase-dengue-vs.-acute-pulmonary-embolism-pitfall}
+
+\textbf{Part A:} A 24-year-old woman on Day 5 of confirmed Dengue fever
+develops rising hematocrit (48\% from 38\%), platelets
+\(28{,}000/\mu\text{L}\), and mild tachypnea (\(\text{SpO}_2\) 95\%).
+Curvilinear LUS reveals a moderate \textbf{right-sided anechoic pleural
+effusion} (Balik separation 25 mm \(\approx\) 500 mL), normal anterior
+\textbf{A-lines} bilaterally, and marked gallbladder wall edema on
+subcostal sweep.\\
+\textbf{Part B:} Meanwhile, in the next bed, a 58-year-old postoperative
+orthopedic patient develops sudden hypoxia (\(\text{SpO}_2\) 86\%) and
+tachycardia (124 bpm). Anterior LUS shows clear bilateral
+\textbf{A-lines with normal lung sliding} and no PLAPS, while 2-point
+leg compression ultrasound reveals a \textbf{non-compressible right
+popliteal vein}.
+
+\begin{tcolorbox}[enhanced jigsaw, arc=.35mm, bottomrule=.15mm, bottomtitle=1mm, breakable, colback=white, colbacktitle=quarto-callout-note-color!10!white, colframe=quarto-callout-note-color-frame, coltitle=black, left=2mm, leftrule=.75mm, opacityback=0, opacitybacktitle=0.6, rightrule=.15mm, title=\textcolor{quarto-callout-note-color}{\faInfo}\hspace{0.5em}{Case 5 Analysis \& Bedside Decision}, titlerule=0mm, toprule=.15mm, toptitle=1mm]
+
+\begin{itemize}
+\tightlist
+\item
+  \textbf{Part A (Dengue Plasma Leakage):} Ultrasound detects
+  third-space plasma leakage earlier than CXR (World Health Organization
+  2009; Venkata Sai et al. 2005). Crucially, \textbf{normal anterior
+  A-lines} confirm the lungs have not yet developed hydrostatic fluid
+  overload, while the anechoic effusion reflects capillary
+  leak---\textbf{do NOT perform thoracentesis} (high bleeding risk with
+  severe thrombocytopenia and self-resolving during convalescence unless
+  causing severe mechanical compromise). Use serial anterior LUS
+  \textbf{B-line surveillance} as an early warning brake against
+  iatrogenic fluid overload during crystalloid resuscitation!
+\item
+  \textbf{Part B (Acute Pulmonary Embolism):} A clear \textbf{A-profile
+  + positive DVT} satisfies the BLUE protocol PE signature (\textbf{99\%
+  specificity}) (Lichtenstein and Mezière 2008; Nazerian et al. 2014).
+  Immediately assess RV strain via FoCUS, initiate therapeutic
+  anticoagulation (if no contraindication), and confirm with CTPA as
+  clinical stability permits.
+\end{itemize}
+
+\end{tcolorbox}
+
+\begin{center}\rule{0.5\linewidth}{0.5pt}\end{center}
+
+\subsection{10-Domain Thoracic \& Lung Ultrasound Competency
+Checklist}\label{domain-thoracic-lung-ultrasound-competency-checklist}
+
+\begin{longtable}[]{@{}
+  >{\raggedright\arraybackslash}p{(\linewidth - 4\tabcolsep) * \real{0.0600}}
+  >{\raggedright\arraybackslash}p{(\linewidth - 4\tabcolsep) * \real{0.2600}}
+  >{\raggedright\arraybackslash}p{(\linewidth - 4\tabcolsep) * \real{0.6800}}@{}}
+\caption{10-Domain Thoracic, Pleural, and Diaphragmatic Ultrasound
+Competency Checklist.}\label{tbl-lus-checklist}\tabularnewline
+\toprule\noalign{}
+\begin{minipage}[b]{\linewidth}\raggedright
+\#
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+Competency Domain
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+Observable Mastery Standard
+\end{minipage} \\
+\midrule\noalign{}
+\endfirsthead
+\toprule\noalign{}
+\begin{minipage}[b]{\linewidth}\raggedright
+\#
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+Competency Domain
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+Observable Mastery Standard
+\end{minipage} \\
+\midrule\noalign{}
+\endhead
+\bottomrule\noalign{}
+\endlastfoot
+1 & \textbf{Knobology \& Setup} & Selects correct transducer, activates
+lung preset (harmonics/compounding OFF), sets depth \(\ge 2\times\)
+pleural depth, places focal zone at pleura, marker cephalad \\
+2 & \textbf{Anatomical Anchoring} & Consistently identifies the
+\textbf{bat sign} before interpreting sliding or artifacts; never
+confuses superficial fascia with pleura \\
+3 & \textbf{Pneumothorax Evaluation} & Accurately identifies lung
+sliding/seashore, lung pulse, B-lines (100\% rule-out), barcode sign,
+and lung point while screening for S-L-I-D-E mimics \\
+4 & \textbf{Interstitial Syndrome} & Distinguishes true B-lines from
+Z-lines and E-lines; differentiates cardiogenic edema (smooth,
+symmetric) from ARDS/ILD (fragmented, spared areas) \\
+5 & \textbf{Consolidation Analysis} & Identifies shred and tissue-like
+signs; accurately separates \textbf{dynamic} (pneumonia) from
+\textbf{static} (atelectasis) air bronchograms and detects cavitary
+abscesses \\
+6 & \textbf{Pleural Effusion Mapping} & Identifies quad, sinusoid, and
+thoracic spine signs; classifies fluid via Yang system; estimates volume
+via Balik/ICS methods; screens for trapped lung \\
+7 & \textbf{Procedural Safety} & Verifies \(\ge\) 15--20 mm fluid
+pocket, clears diaphragm/liver/spleen in full expiration, performs Color
+Doppler intercostal artery check, confirms post-tap lung sliding \\
+8 & \textbf{Quantitative LUS Scoring} & Accurately performs and sums the
+\textbf{12-zone LUS Aeration Score (0--36)} to guide PEEP recruitment
+and weaning decisions \\
+9 & \textbf{Diaphragmatic Ultrasound} & Measures subcostal M-mode
+\textbf{DE} (and D-RSBI) plus linear ZOA \textbf{DTF} accurately to
+assess weaning readiness and neuromuscular weakness \\
+10 & \textbf{Multiorgan Integration} & Synthesizes LUS findings
+seamlessly with FoCUS, IVC/VExUS, 2-point DVT compression, and clinical
+pretest probability without over-calling central disease \\
+\end{longtable}
+
+\begin{center}\rule{0.5\linewidth}{0.5pt}\end{center}
+
+\subsection{Board-Style Multiple-Choice Questions (ABIM / PAPDI / ICU
+Standard)}\label{board-style-multiple-choice-questions-abim-papdi-icu-standard}
+
+\subsubsection{Question 1 (Acoustic Physics \&
+Knobology)}\label{question-1-acoustic-physics-knobology}
+
+A resident performs lung ultrasound on a patient with suspected acute
+pulmonary edema using an abdominal preset with spatial compound imaging
+and tissue harmonic imaging enabled. The pleural line appears crisp, but
+almost no vertical B-lines are visible despite severe bilateral crackles
+and hypoxia. Which machine adjustment is most likely to unmask the true
+pathology?
+
+A. Increase overall depth to 24 cm and move the focal zone to the far
+field\\
+B. Switch to a dedicated lung preset turning OFF tissue harmonics,
+compound imaging, and speckle reduction\\
+C. Switch to Color Doppler mode over the anterior intercostal spaces\\
+D. Rotate the probe transversely and maximize time-gain compensation in
+the far field
+
+\begin{tcolorbox}[enhanced jigsaw, arc=.35mm, bottomrule=.15mm, bottomtitle=1mm, breakable, colback=white, colbacktitle=quarto-callout-tip-color!10!white, colframe=quarto-callout-tip-color-frame, coltitle=black, left=2mm, leftrule=.75mm, opacityback=0, opacitybacktitle=0.6, rightrule=.15mm, title=\textcolor{quarto-callout-tip-color}{\faLightbulb}\hspace{0.5em}{Answer \& Rationale (Question 1)}, titlerule=0mm, toprule=.15mm, toptitle=1mm]
+
+\textbf{Correct Answer: B.}\\
+B-lines are vertical reverberation artifacts generated by subpleural
+acoustic traps. Cosmetic image-smoothing algorithms (spatial
+compounding, tissue harmonics, and speckle reduction) are specifically
+engineered to erase artifacts and will artificially suppress B-lines
+(Laursen et al. 2021). Setting the focal zone at the pleural line (not
+the far field, eliminating A) and disabling post-processing filters
+immediately restores B-line sensitivity.
+
+\end{tcolorbox}
+
+\subsubsection{Question 2 (Pneumothorax
+Pitfalls)}\label{question-2-pneumothorax-pitfalls}
+
+An intubated trauma patient has acute desaturation immediately after
+emergent endotracheal intubation. Anterior ultrasound of the
+\textbf{left} hemithorax demonstrates A-lines, \textbf{absent lung
+sliding}, an M-mode barcode pattern, \textbf{no lung point}, and a
+rhythmic vertical pleural vibration synchronized with the patient's ECG
+tracing (\textbf{lung pulse}). The right hemithorax shows vigorous lung
+sliding. What is the most appropriate immediate management?
+
+A. Perform immediate left anterior 2nd ICS needle decompression\\
+B. Withdraw the endotracheal tube 2--3 cm and re-evaluate left lung
+sliding\\
+C. Insert a left 28-Fr chest tube in the triangle of safety\\
+D. Administer IV furosemide for unilateral pulmonary edema
+
+\begin{tcolorbox}[enhanced jigsaw, arc=.35mm, bottomrule=.15mm, bottomtitle=1mm, breakable, colback=white, colbacktitle=quarto-callout-tip-color!10!white, colframe=quarto-callout-tip-color-frame, coltitle=black, left=2mm, leftrule=.75mm, opacityback=0, opacitybacktitle=0.6, rightrule=.15mm, title=\textcolor{quarto-callout-tip-color}{\faLightbulb}\hspace{0.5em}{Answer \& Rationale (Question 2)}, titlerule=0mm, toprule=.15mm, toptitle=1mm]
+
+\textbf{Correct Answer: B.}\\
+The presence of a \textbf{lung pulse} proves that the visceral and
+parietal pleura are still in direct physical contact, which
+\textbf{100\% rules out pneumothorax} at that interspace (Lichtenstein
+et al. 2003). Immediately post-intubation, absent left lung sliding with
+a preserved left lung pulse and normal right sliding is the classic
+signature of \textbf{right mainstem bronchus intubation} (S-L-I-D-E
+pitfall). Withdrawing the ETT 2--3 cm restores left ventilation
+immediately, avoiding dangerous unnecessary needle decompression (A, C).
+
+\end{tcolorbox}
+
+\subsubsection{Question 3 (Cardiogenic Edema
+vs.~ARDS)}\label{question-3-cardiogenic-edema-vs.-ards}
+
+A 46-year-old man with severe leptospirosis develops acute hypoxemic
+respiratory failure. Which constellation of bedside lung ultrasound
+findings most strongly favors \textbf{non-cardiogenic ARDS} over
+\textbf{acute cardiogenic pulmonary edema}?
+
+A. Bilateral symmetric B-lines with basal predominance, thin smooth
+pleural line, and bilateral anechoic effusions\\
+B. Patchy bilateral B-lines with distinct spared areas, thickened
+fragmented pleural line, and small subpleural consolidations\\
+C. Bilateral anterior A-lines with preserved lung sliding and absent
+PLAPS\\
+D. Equidistant horizontal reverberation lines below a regular pleural
+line with seashore sign
+
+\begin{tcolorbox}[enhanced jigsaw, arc=.35mm, bottomrule=.15mm, bottomtitle=1mm, breakable, colback=white, colbacktitle=quarto-callout-tip-color!10!white, colframe=quarto-callout-tip-color-frame, coltitle=black, left=2mm, leftrule=.75mm, opacityback=0, opacitybacktitle=0.6, rightrule=.15mm, title=\textcolor{quarto-callout-tip-color}{\faLightbulb}\hspace{0.5em}{Answer \& Rationale (Question 3)}, titlerule=0mm, toprule=.15mm, toptitle=1mm]
+
+\textbf{Correct Answer: B.}\\
+While both cardiogenic pulmonary edema and ARDS produce diffuse
+bilateral B-lines, \textbf{non-homogeneous patchy distribution with
+spared areas, pleural line thickening/fragmentation, reduced sliding,
+and subpleural consolidations} distinguish ARDS/permeability edema from
+hydrostatic cardiogenic edema (A) (Copetti et al. 2008; Volpicelli et
+al. 2012). Options C and D describe normally aerated lung profiles.
+
+\end{tcolorbox}
+
+\subsubsection{Question 4 (Pneumonia
+vs.~Atelectasis)}\label{question-4-pneumonia-vs.-atelectasis}
+
+A mechanically ventilated patient with persistent fever has complete
+white-out of the left lower hemithorax on portable CXR.
+Posterior-lateral curvilinear ultrasound shows a large tissue-like
+hepatized lower lobe containing branching hyperechoic linear foci that
+move \(> 1\) mm centrifugally with every ventilator inspiration. What
+does this sign indicate?
+
+A. Complete obstructive atelectasis from a central mucus plug\\
+B. Passive compressive atelectasis from a massive pleural effusion\\
+C. Alveolar pneumonia with patent conducting airways\\
+D. Peripheral squamous cell carcinoma invading the visceral pleura
+
+\begin{tcolorbox}[enhanced jigsaw, arc=.35mm, bottomrule=.15mm, bottomtitle=1mm, breakable, colback=white, colbacktitle=quarto-callout-tip-color!10!white, colframe=quarto-callout-tip-color-frame, coltitle=black, left=2mm, leftrule=.75mm, opacityback=0, opacitybacktitle=0.6, rightrule=.15mm, title=\textcolor{quarto-callout-tip-color}{\faLightbulb}\hspace{0.5em}{Answer \& Rationale (Question 4)}, titlerule=0mm, toprule=.15mm, toptitle=1mm]
+
+\textbf{Correct Answer: C.}\\
+\textbf{Dynamic air bronchograms} (\(> 1\) mm inspiratory movement of
+hyperechoic air within consolidated lung) demonstrate patent bronchi
+communicating with the consolidated segment and confer
+\textbf{\textasciitilde94\% specificity for pneumonia}, effectively
+ruling out complete resorptive/obstructive atelectasis (which displays
+\emph{static} air bronchograms or absent air with a lung pulse; A)
+(Lichtenstein et al. 2009). Tumors (D) typically lack air bronchograms.
+
+\end{tcolorbox}
+
+\subsubsection{Question 5 (Pleural Effusion Morphology \&
+Quantification)}\label{question-5-pleural-effusion-morphology-quantification}
+
+A supine ICU patient with decompensated cirrhosis has a right-sided
+anechoic pleural effusion measuring a maximal interpleural separation of
+\textbf{35 mm} at end-expiration at the posterior axillary line. Which
+statement is most accurate?
+
+A. Estimated volume is \textasciitilde700 mL by the Balik formula, and
+the anechoic appearance rules out spontaneous bacterial empyema\\
+B. Estimated volume is \textasciitilde700 mL by the Balik formula, but
+anechoic appearance does NOT exclude an exudate or infection\\
+C. Estimated volume is \textasciitilde350 mL by the Balik formula, and
+thoracentesis is unsafe because the pocket is too shallow\\
+D. Estimated volume is \textasciitilde1,400 mL by the Balik formula, and
+presence of a mirror-image artifact confirms the effusion
+
+\begin{tcolorbox}[enhanced jigsaw, arc=.35mm, bottomrule=.15mm, bottomtitle=1mm, breakable, colback=white, colbacktitle=quarto-callout-tip-color!10!white, colframe=quarto-callout-tip-color-frame, coltitle=black, left=2mm, leftrule=.75mm, opacityback=0, opacitybacktitle=0.6, rightrule=.15mm, title=\textcolor{quarto-callout-tip-color}{\faLightbulb}\hspace{0.5em}{Answer \& Rationale (Question 5)}, titlerule=0mm, toprule=.15mm, toptitle=1mm]
+
+\textbf{Correct Answer: B.}\\
+Using the supine \textbf{Balik formula}
+(\(V\text{ [mL]} = 20 \times \text{Sep [mm]}\)), \(20 \times 35 = 700\)
+mL (Balik et al. 2006). Crucially, while complex/septated effusions are
+always exudative, \textbf{anechoic effusions can still be exudates or
+infected (including spontaneous bacterial empyema or early TB)} (Yang et
+al. 1992; Roberts et al. 2023). A mirror-image artifact (D) indicates
+aerated lung above the diaphragm, not effusion.
+
+\end{tcolorbox}
+
+\subsubsection{Question 6 (Thoracentesis Safety --- BTS
+2023)}\label{question-6-thoracentesis-safety-bts-2023}
+
+An 81-year-old woman with a moderate right pleural effusion is scheduled
+for diagnostic thoracentesis. The resident marks an entry site at the
+right 8th ICS mid-scapular line with the patient leaning forward, then
+asks the patient to lie back while preparing the sterile tray for 15
+minutes before returning her upright. Which additional precaution is
+most critical to prevent major hemorrhage or organ injury?
+
+A. Enter immediately beneath the inferior border of the upper rib to
+avoid the lower rib periosteum\\
+B. Re-scan immediately before puncture in the exact final position and
+screen the target ICS with linear Color Doppler for an aberrant
+intercostal artery\\
+C. Advance the needle during maximal expiration to push the diaphragm
+downward\\
+D. Obtain a routine post-procedure upright CXR even if the procedure was
+uncomplicated and lung sliding is preserved
+
+\begin{tcolorbox}[enhanced jigsaw, arc=.35mm, bottomrule=.15mm, bottomtitle=1mm, breakable, colback=white, colbacktitle=quarto-callout-tip-color!10!white, colframe=quarto-callout-tip-color-frame, coltitle=black, left=2mm, leftrule=.75mm, opacityback=0, opacitybacktitle=0.6, rightrule=.15mm, title=\textcolor{quarto-callout-tip-color}{\faLightbulb}\hspace{0.5em}{Answer \& Rationale (Question 6)}, titlerule=0mm, toprule=.15mm, toptitle=1mm]
+
+\textbf{Correct Answer: B.}\\
+Any posture shift after site-marking alters diaphragm and fluid
+geometry; the operator must \textbf{re-verify the fluid pocket
+(\(\ge 15\)--20 mm) and diaphragm clearance immediately before puncture}
+(Roberts et al. 2023). In elderly patients and posterior interspaces,
+\textbf{tortuous intercostal arteries} frequently dip into the middle of
+the intercostal space---linear \textbf{Color Doppler screening} prevents
+life-threatening hemothorax (Salamonsen et al. 2013). Always enter
+\emph{superior} to the lower rib (not beneath the upper rib, A);
+expiration moves the diaphragm \emph{upward} (C); and routine CXR is
+unnecessary if asymptomatic with preserved lung sliding (D).
+
+\end{tcolorbox}
+
+\subsubsection{Question 7 (Diaphragmatic Ultrasound \&
+Weaning)}\label{question-7-diaphragmatic-ultrasound-weaning}
+
+During a 30-minute T-piece SBT, a 60-year-old man has a respiratory rate
+of 22 breaths/min, a 12-zone LUS Score of 9/36, right subcostal
+diaphragmatic excursion (DE) of \textbf{1.6 cm}, and linear ZOA
+thickness measuring \(T_{\text{ee}} = 2.0\) mm and
+\(T_{\text{ei}} = 2.8\) mm. What is his Diaphragm Thickening Fraction
+(DTF) and predicted weaning outcome?
+
+A. DTF = 28.6\%; high risk of weaning failure\\
+B. DTF = 40.0\%; favorable profile predicting weaning success\\
+C. DTF = 71.4\%; paradoxical diaphragmatic paralysis\\
+D. DTF = 20.0\%; indeterminate gray zone requiring tracheostomy
+
+\begin{tcolorbox}[enhanced jigsaw, arc=.35mm, bottomrule=.15mm, bottomtitle=1mm, breakable, colback=white, colbacktitle=quarto-callout-tip-color!10!white, colframe=quarto-callout-tip-color-frame, coltitle=black, left=2mm, leftrule=.75mm, opacityback=0, opacitybacktitle=0.6, rightrule=.15mm, title=\textcolor{quarto-callout-tip-color}{\faLightbulb}\hspace{0.5em}{Answer \& Rationale (Question 7)}, titlerule=0mm, toprule=.15mm, toptitle=1mm]
+
+\textbf{Correct Answer: B.}\\
+\(\text{DTF} = [(T_{\text{ei}} - T_{\text{ee}}) / T_{\text{ee}}] \times 100\% = [(2.8 - 2.0) / 2.0] \times 100\% = 40.0\%\).
+Combined with a low 12-zone LUS Score (\(9 < 13\)), DE \(\ge 1.1\)--1.4
+cm (1.6 cm), and D-RSBI \(= 22 / 16 = 1.38\) (borderline, offset by
+strong DTF 40\% and good aeration), his overall profile strongly favors
+\textbf{successful extubation} (DiNino et al. 2014; Soummer et al. 2012;
+Llamas-Álvarez et al. 2017).
+
+\end{tcolorbox}
+
+\subsubsection{Question 8 (Artifact Pitfall: E-Lines vs.~B-Lines
+vs.~Z-Lines)}\label{question-8-artifact-pitfall-e-lines-vs.-b-lines-vs.-z-lines}
+
+A patient with blunt chest trauma and palpable neck crepitus undergoes
+rapid anterior lung ultrasound. The screen shows multiple intense,
+disorganized bright vertical streaks starting 1 cm beneath the skin that
+completely obscure the ribs and pleural line. What is the correct
+interpretation?
+
+A. Coalescent B-lines (``white lung'') from severe pulmonary contusion\\
+B. Benign Z-lines requiring no clinical intervention\\
+C. E-lines caused by subcutaneous emphysema, rendering the lung surface
+unevaluable at that site\\
+D. Multiple dynamic air bronchograms from post-traumatic aspiration
+pneumonia
+
+\begin{tcolorbox}[enhanced jigsaw, arc=.35mm, bottomrule=.15mm, bottomtitle=1mm, breakable, colback=white, colbacktitle=quarto-callout-tip-color!10!white, colframe=quarto-callout-tip-color-frame, coltitle=black, left=2mm, leftrule=.75mm, opacityback=0, opacitybacktitle=0.6, rightrule=.15mm, title=\textcolor{quarto-callout-tip-color}{\faLightbulb}\hspace{0.5em}{Answer \& Rationale (Question 8)}, titlerule=0mm, toprule=.15mm, toptitle=1mm]
+
+\textbf{Correct Answer: C.}\\
+\textbf{E-lines} arise from subcutaneous air bubbles \emph{superficial}
+to the ribs and obliterate the bat sign and pleural line completely.
+True B-lines and Z-lines must originate strictly \emph{from} a clearly
+visualized pleural line beneath the ribs (Volpicelli et al. 2012).
+Because ultrasound cannot penetrate subcutaneous air, underlying
+pneumothorax or contusion cannot be excluded by LUS at that
+window---proceed to clinical correlation and CT if needed.
+
+\end{tcolorbox}
+
+\subsubsection{Question 9 (The Pleural-Contact
+Law)}\label{question-9-the-pleural-contact-law}
+
+A 62-year-old heavy smoker presents with hemoptysis and weight loss. A
+comprehensive 12-zone lung ultrasound shows thin smooth pleural lines,
+normal bilateral lung sliding, ubiquitous A-lines, and no pleural
+effusion or consolidation. Which statement best reflects the diagnostic
+certainty of this exam?
+
+A. Central bronchogenic carcinoma is ruled out with \(>\) 95\% negative
+predictive value\\
+B. A normal LUS rules out peripheral pleural effusion and pneumothorax,
+but cannot exclude a central hilar mass or endobronchial lesion\\
+C. Normal A-lines confirm COPD and exclude pulmonary embolism\\
+D. Absence of B-lines eliminates the need for chest CT or bronchoscopy
+
+\begin{tcolorbox}[enhanced jigsaw, arc=.35mm, bottomrule=.15mm, bottomtitle=1mm, breakable, colback=white, colbacktitle=quarto-callout-tip-color!10!white, colframe=quarto-callout-tip-color-frame, coltitle=black, left=2mm, leftrule=.75mm, opacityback=0, opacitybacktitle=0.6, rightrule=.15mm, title=\textcolor{quarto-callout-tip-color}{\faLightbulb}\hspace{0.5em}{Answer \& Rationale (Question 9)}, titlerule=0mm, toprule=.15mm, toptitle=1mm]
+
+\textbf{Correct Answer: B.}\\
+By the \textbf{Pleural-Contact Law}, any lesion surrounded by normal
+aerated lung parenchyma reflects ultrasound waves at the pleural line
+and appears as completely normal A-lines (Volpicelli et al. 2012;
+Laursen et al. 2021). In a smoker with hemoptysis, normal LUS does
+\emph{not} exclude central lung cancer, hilar lymphadenopathy, or
+central PE without infarction---proceed to contrast-enhanced chest CT
+and bronchoscopy (see \emph{Thoracic Imaging} and \emph{Bronchoscopy}).
+
+\end{tcolorbox}
+
+\begin{center}\rule{0.5\linewidth}{0.5pt}\end{center}
+
+\subsection{Core Study References, Guidelines, and POCUS
+Resources}\label{core-study-references-guidelines-and-pocus-resources}
+
+\begin{longtable}[]{@{}
+  >{\raggedright\arraybackslash}p{(\linewidth - 4\tabcolsep) * \real{0.2200}}
+  >{\raggedright\arraybackslash}p{(\linewidth - 4\tabcolsep) * \real{0.3600}}
+  >{\raggedright\arraybackslash}p{(\linewidth - 4\tabcolsep) * \real{0.4200}}@{}}
+\caption{Curated Textbooks, International Guidelines, and POCUS Learning
+Resources for Thoracic \& Lung
+Ultrasound.}\label{tbl-lus-resources}\tabularnewline
+\toprule\noalign{}
+\begin{minipage}[b]{\linewidth}\raggedright
+Category
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+Key Reference / Resource
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+Core High-Yield Contribution
+\end{minipage} \\
+\midrule\noalign{}
+\endfirsthead
+\toprule\noalign{}
+\begin{minipage}[b]{\linewidth}\raggedright
+Category
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+Key Reference / Resource
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+Core High-Yield Contribution
+\end{minipage} \\
+\midrule\noalign{}
+\endhead
+\bottomrule\noalign{}
+\endlastfoot
+\textbf{Foundational Protocols} & Lichtenstein \& Mezière (\emph{Chest}
+2008; \emph{Chest} 2015) (Lichtenstein and Mezière 2008; Lichtenstein
+2015) & 10 core LUCI signs, BLUE protocol (acute respiratory failure),
+FALLS protocol (shock) \\
+\textbf{International Consensus} & Volpicelli et al.~(\emph{Intensive
+Care Med} 2012) (Volpicelli et al. 2012); Laursen et al.~(\emph{ERS
+Statement, Eur Respir J} 2021) (Laursen et al. 2021) & Standardized
+definitions of B-lines, 8-zone scanning, thoracic ultrasound training,
+and pleural/parenchymal standards \\
+\textbf{Pleural Disease \& Safety} & Roberts et al.~(\emph{BTS Pleural
+Disease Guideline, Thorax} 2023) (Roberts et al. 2023); Gordon et
+al.~(\emph{Arch Intern Med} 2010) (Gordon et al. 2010) & Mandatory US
+guidance for pleural procedures, non-expandable lung assessment,
+post-tap CXR stewardship \\
+\textbf{Meta-Analyses (ED / ICU)} & Alrajab (\emph{Crit Care} 2013)
+(Alrajab et al. 2013); Maw (\emph{JAMA Netw Open} 2019) (Maw et al.
+2019); Chavez (\emph{Respir Res} 2014) (Chavez et al. 2014); Nazerian
+(\emph{Chest} 2014) (Nazerian et al. 2014) & Pooled
+sensitivity/specificity vs.~CXR for pneumothorax, ADHF, pneumonia, and
+Triple POCUS for PE \\
+\textbf{Aeration \& Diaphragm} & Soummer (\emph{Crit Care Med} 2012)
+(Soummer et al. 2012); Bouhemad (\emph{AJRCCM} 2011) (Bouhemad et al.
+2011); Goligher (\emph{ICM} 2015) (Goligher et al. 2015); Llamas-Álvarez
+(\emph{Chest} 2017) (Llamas-Álvarez et al. 2017) & 12-zone LUS Score
+(0--36), PEEP recruitment, ZOA diaphragm thickness/DTF, and weaning
+failure thresholds \\
+\textbf{Textbooks \& FOAMed} & Soni, Arntfield \& Kory
+(\emph{Point-of-Care Ultrasound}, 2e) (Soni et al. 2019); Marino's
+\emph{The ICU Book} (Marino 2014); POCUS 101; WesternSono; NephroPOCUS &
+Practical knobology, clip libraries, and bedside internal medicine/ICU
+troubleshooting \\
+\end{longtable}
+
+\begin{tcolorbox}[enhanced jigsaw, arc=.35mm, bottomrule=.15mm, bottomtitle=1mm, breakable, colback=white, colbacktitle=quarto-callout-tip-color!10!white, colframe=quarto-callout-tip-color-frame, coltitle=black, left=2mm, leftrule=.75mm, opacityback=0, opacitybacktitle=0.6, rightrule=.15mm, title=\textcolor{quarto-callout-tip-color}{\faLightbulb}\hspace{0.5em}{Dual-Coding \& Spaced Repetition Study Strategy for POCUS Mastery}, titlerule=0mm, toprule=.15mm, toptitle=1mm]
+
+Static reading alone cannot build probe-to-screen spatial reflexes. Pair
+\textbf{Dual Coding} with \textbf{Spaced Repetition} over a 4-week
+ward/ICU rotation:
+
+\begin{enumerate}
+\def\labelenumi{\arabic{enumi}.}
+\tightlist
+\item
+  \textbf{Image-to-Loop Pairing (Days 1--7):} Create Anki
+  image-occlusion cards pairing \textbf{1 still schematic} (e.g.,
+  Figure~\ref{fig-lus-zones} or Figure~\ref{fig-diaphragm-metrics}) with
+  \textbf{1 short dynamic clip} (normal sliding vs.~lung pulse vs.~lung
+  point; dynamic vs.~static air bronchogram). Always force yourself to
+  name the \textbf{bat sign} and \textbf{artifact physics} before
+  flipping the card.
+\item
+  \textbf{Deliberate 25-Scan Portfolio (Weeks 2--3):} Log at least 25
+  supervised bedside scans across normal lungs, ADHF, pleural effusions
+  (measuring Balik separation + Color Doppler ICS screening), and ICU
+  consolidations---blindly recording your impression \emph{before}
+  checking the official CXR or CT report.
+\item
+  \textbf{10-Second ICU Weaning Drill (Week 4 \& Ongoing):} During every
+  ICU SBT round, calculate a rapid \textbf{12-zone LUS Score + ZOA DTF}
+  and compare your prediction against the 48-hour post-extubation
+  outcome to calibrate bedside intuition.
+\end{enumerate}
+
+\end{tcolorbox}
 
 \chapter{Bronchoscopy}\label{bronchoscopy}
 
@@ -51345,6 +54114,77 @@ raised ICP. \\
 
 \end{tcolorbox}
 
+\subsubsection{Resource-Limited \& Alternative Bedside Dynamic
+Surrogates}\label{resource-limited-alternative-bedside-dynamic-surrogates}
+
+When invasive arterial lines, calibrated cardiac output monitors, or
+apical 5-chamber acoustic windows (LVOT-VTI) are unavailable---a
+frequent reality in Indonesian EDs, wards, and COPD/post-laparotomy
+ICUs---validated low-cost or alternative-window dynamic surrogates
+preserve diagnostic accuracy during a Passive Leg Raise (PLR):
+
+\begin{longtable}[]{@{}
+  >{\raggedright\arraybackslash}p{(\linewidth - 6\tabcolsep) * \real{0.2200}}
+  >{\raggedright\arraybackslash}p{(\linewidth - 6\tabcolsep) * \real{0.2600}}
+  >{\raggedright\arraybackslash}p{(\linewidth - 6\tabcolsep) * \real{0.1800}}
+  >{\raggedright\arraybackslash}p{(\linewidth - 6\tabcolsep) * \real{0.3400}}@{}}
+\caption{Low-cost and alternative-window dynamic surrogates for fluid
+responsiveness during Passive Leg Raising
+(PLR).}\label{tbl-lowcost-dynamic}\tabularnewline
+\toprule\noalign{}
+\begin{minipage}[b]{\linewidth}\raggedright
+Dynamic Surrogate
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+Bedside Acquisition
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+Positive Cutoff
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+Diagnostic Accuracy \& Practical Caveats
+\end{minipage} \\
+\midrule\noalign{}
+\endfirsthead
+\toprule\noalign{}
+\begin{minipage}[b]{\linewidth}\raggedright
+Dynamic Surrogate
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+Bedside Acquisition
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+Positive Cutoff
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+Diagnostic Accuracy \& Practical Caveats
+\end{minipage} \\
+\midrule\noalign{}
+\endhead
+\bottomrule\noalign{}
+\endlastfoot
+\textbf{Pulse-Oximeter Perfusion Index (\(\Delta\text{PI}\)-PLR)}
+(Beurton et al. 2019) & Read continuous \textbf{PI} (AC/DC ratio) on a
+standard pulse oximeter before and 60 s after PLR &
+\textbf{\(\Delta\text{PI} > +9\%\)} & \textbf{Sens 91\%, Spec 79\%,
+AUROC 0.89} for \(\Delta\text{CO} > 10\%\) (least significant change
+1.2\%). Zero extra cost; unreliable in severe vasoconstriction,
+hypothermia, or motion artifact. \\
+\textbf{Capillary Refill Time Response (\(\Delta\text{CRT}\)-PLR)}
+(Jacquet-Lagrèze et al. 2019) & Standardized glass-slide CRT before and
+at 60 s of PLR & \textbf{CRT shortening \(\ge 27\%\)} & \textbf{Sens
+87\%, Spec 100\%, AUROC 0.94} for predicting peripheral perfusion
+improvement after 500 mL fluid bolus. Directly links macro-preload to
+microcirculation. \\
+\textbf{Common Carotid Artery Doppler (\(\Delta\text{CF-VTI}\) /
+\(\Delta\text{CBF}\) / cCFT)} (Kearney et al. 2022) & Linear probe over
+common carotid artery before and during PLR &
+\textbf{\(\Delta\text{CBF} \ge 20\%\)} or
+\textbf{\(\Delta\text{CF-VTI} \ge 11\%\)} & Carotid blood flow
+\(\ge 20\%\) yields \textbf{Sens 94\%, Spec 86\%} (CF-VTI \(\ge 11\%\)
+AUROC 0.87). Avoid in significant carotid stenosis or arrhythmias
+without multi-beat averaging. \\
+\textbf{Subcostal RVOT-VTI (\(\Delta\text{RVOT-VTI}\)-PLR)} &
+Phased-array subcostal short-axis view above pulmonary valve before and
+at 60 s of PLR & \textbf{\(\Delta\text{RVOT-VTI} \ge 15\%\)} & Rescue
+echo window when hyperinflated lungs (COPD/PEEP), obesity, or chest
+dressings prevent apical 5-chamber LVOT-VTI acquisition. \\
+\end{longtable}
+
 \subsection{2.4 Standardized Ward/ICU Reporting Templates \& Video
 Guides}\label{standardized-wardicu-reporting-templates-video-guides}
 
@@ -51759,6 +54599,95 @@ hepatic, portal, and intrarenal venous Doppler abnormalities (Grades
 
 \end{figure}%
 
+\subsubsection{Quantitative Venous Stasis Indices, Common Femoral Vein
+(``Quick VExUS''), and
+Reproducibility}\label{quantitative-venous-stasis-indices-common-femoral-vein-quick-vexus-and-reproducibility}
+
+Standard ordinal VExUS grading (Grades 0--3) can miss partial
+decongestion responses and faces technical barriers in obese,
+post-laparotomy, or tachycardic patients. Four refinements improve
+bedside precision (Koratala et al. 2024):
+
+\begin{longtable}[]{@{}
+  >{\raggedright\arraybackslash}p{(\linewidth - 6\tabcolsep) * \real{0.2100}}
+  >{\raggedright\arraybackslash}p{(\linewidth - 6\tabcolsep) * \real{0.2600}}
+  >{\raggedright\arraybackslash}p{(\linewidth - 6\tabcolsep) * \real{0.2700}}
+  >{\raggedright\arraybackslash}p{(\linewidth - 6\tabcolsep) * \real{0.2600}}@{}}
+\caption{Quantitative venous congestion indices, Common Femoral Vein
+Doppler, and serial multi-organ POCUS
+tracking.}\label{tbl-vexus-quantitative}\tabularnewline
+\toprule\noalign{}
+\begin{minipage}[b]{\linewidth}\raggedright
+Parameter / Adjunct
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+Formula or Bedside Definition
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+Clinical Threshold \& Advantage
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+Key Technical / Interpretive Pitfall
+\end{minipage} \\
+\midrule\noalign{}
+\endfirsthead
+\toprule\noalign{}
+\begin{minipage}[b]{\linewidth}\raggedright
+Parameter / Adjunct
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+Formula or Bedside Definition
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+Clinical Threshold \& Advantage
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+Key Technical / Interpretive Pitfall
+\end{minipage} \\
+\midrule\noalign{}
+\endhead
+\bottomrule\noalign{}
+\endlastfoot
+\textbf{Renal Venous Stasis Index (RVSI)} (Iida et al. 2016) &
+\(\text{RVSI} = \dfrac{\text{Duration of absent venous flow}}{\text{Total cardiac cycle duration}}\)
+& Continuous scale (\(0\) to \(1\)); \textbf{\(\text{RVSI} > 0.50\)}
+tracks severe renal congestion and captures gradual diuretic response
+before categorical VExUS grade shifts & Lowest individual inter-rater
+reliability among VExUS vessels (\(\kappa \approx 0.32\), ICC \(0.48\))
+due to small interlobar vessel caliber and respiratory motion. \\
+\textbf{Hepatic Venous Stasis Index (HVSI)} &
+\(\text{HVSI} = \dfrac{\text{HV stasis/reversal time}}{\text{Total HV cardiac cycle time}}\)
+& Quantifies duration of hepatic venous stasis/reversal; correlates with
+RAP, BNP, and cardiac events & Distorted by severe tricuspid
+regurgitation (systolic reversal independent of volume) and cirrhosis
+(blunted phasicity). \\
+\textbf{Common Femoral Vein (CFV) Doppler (``Quick VExUS'')} & Linear
+probe over inguinal CFV at end-expiration (avoid excess probe
+compression) & Normal: continuous respirophasic flow.
+\textbf{Cardiophasic pulsatility} or \textbf{retrograde velocity
+\(> 10\) cm/s} predicts \textbf{\(\text{CVP} > 12\) mmHg} (Sens 80.5\%,
+Spec 71.2\%) & Rapid 30-second alternative when abdominal dressings,
+bowel gas, or tense ascites block hepatic/renal views; invalid in
+proximal DVT, severe venous insufficiency, or pelvic mass. \\
+\textbf{Serial \(\Delta\text{VExPLUs}\) / VExLUS Trajectory} & Paired
+longitudinal tracking of \textbf{VExUS grade + LUS B-lines} (admission
+vs.~48--72 h / pre-discharge) & Tracks both right-sided visceral and
+left-sided pulmonary decongestion dynamically; residual ultrasound
+congestion persists in \textasciitilde40\% of clinically ``dry''
+discharges & Single static scan at admission is less actionable than
+serial trajectory after diuretics or ultrafiltration. \\
+\end{longtable}
+
+\begin{itemize}
+\tightlist
+\item
+  \textbf{Operator Reproducibility \& Breath-Hold Artifact:} Multicenter
+  validation shows substantial inter-rater reliability for overall VExUS
+  grade (\(\kappa = 0.71\), ICC \(0.83\)), which \textbf{improves
+  markedly when simultaneous 3-lead ECG tracing is displayed}
+  (\(\kappa = 0.75\), ICC \(0.86\) with ECG vs.~\(\kappa = 0.42\), ICC
+  \(0.59\) without ECG). \textbf{Critical bedside pitfall:} Instructing
+  a patient to take a deep breath and hold it frequently triggers an
+  inadvertent \textbf{Valsalva maneuver}, transiently raising
+  intrathoracic/intra-abdominal pressure and creating
+  \textbf{false-positive hepatic/portal pulsatility}---always acquire
+  waveforms during quiet end-expiration (Koratala et al. 2024).
+\end{itemize}
+
 \subsubsection{Lung Ultrasound (LUS) and Focused Cardiac Ultrasound
 (FoCUS)}\label{lung-ultrasound-lus-and-focused-cardiac-ultrasound-focus}
 
@@ -51852,6 +54781,73 @@ BY-SA; see local attribution manifest).}
 
 \end{figure}%
 
+\subsubsection{Right--Left Ventricular Filling Pressure Discordance
+(``Mismatch
+Matrix'')}\label{rightleft-ventricular-filling-pressure-discordance-mismatch-matrix}
+
+Bedside JVP, IVC, and VExUS primarily interrogate \textbf{right-sided
+filling pressure (RAP)}, whereas orthopnea and lung ultrasound B-lines
+reflect \textbf{left-sided filling pressure (PCWP)}. While RAP and PCWP
+move concordantly in \textasciitilde75\% of heart failure patients,
+\textbf{21--25\% exhibit discordant filling pressures}---a pattern that
+\textbf{physical examination alone cannot reliably distinguish} and that
+carries worse renal and survival outcomes (Campbell et al. 2011; Grodin
+et al. 2015):
+
+\begin{longtable}[]{@{}
+  >{\raggedright\arraybackslash}p{(\linewidth - 6\tabcolsep) * \real{0.2200}}
+  >{\raggedright\arraybackslash}p{(\linewidth - 6\tabcolsep) * \real{0.2200}}
+  >{\raggedright\arraybackslash}p{(\linewidth - 6\tabcolsep) * \real{0.2200}}
+  >{\raggedright\arraybackslash}p{(\linewidth - 6\tabcolsep) * \real{0.3400}}@{}}
+\caption{Right-versus-left ventricular filling pressure discordance
+patterns demonstrating why multi-organ POCUS must pair LUS (left) with
+IVC/VExUS (right) (Campbell et al. 2011; Grodin et al.
+2015).}\label{tbl-rl-discordance}\tabularnewline
+\toprule\noalign{}
+\begin{minipage}[b]{\linewidth}\raggedright
+Filling Pressure Phenotype
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+Right Side (RAP / JVP / VExUS)
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+Left Side (PCWP / LUS B-Lines / \(E/e'\))
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+Clinical Prototype \& Management Trap
+\end{minipage} \\
+\midrule\noalign{}
+\endfirsthead
+\toprule\noalign{}
+\begin{minipage}[b]{\linewidth}\raggedright
+Filling Pressure Phenotype
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+Right Side (RAP / JVP / VExUS)
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+Left Side (PCWP / LUS B-Lines / \(E/e'\))
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+Clinical Prototype \& Management Trap
+\end{minipage} \\
+\midrule\noalign{}
+\endhead
+\bottomrule\noalign{}
+\endlastfoot
+\textbf{Concordant High (\textasciitilde55--60\%)} & Elevated (high JVP,
+VExUS 2--3) & Elevated (bilateral B-lines, \(E/e' > 14\)) & Classic
+biventricular ADHF; decongest aggressively while monitoring
+perfusion. \\
+\textbf{Discordant Left-Predominant (``Compensated RV'',
+\textasciitilde10--15\%)} & Normal / Low (flat JVP, IVC \(< 2.0\) cm) &
+\textbf{Markedly Elevated} (diffuse B-lines, flash edema) & Acute
+ischemic LV failure, severe aortic/mitral regurgitation, hypertensive
+flash pulmonary edema. \textbf{Trap:} Normal JVP/IVC falsely reassures
+the clinician while the lungs flood; rely on \textbf{LUS + FoCUS}. \\
+\textbf{Discordant Right-Predominant (``Right--Left Equalizer'',
+\textasciitilde10--15\%)} & \textbf{Markedly Elevated} (JVP high, VExUS
+2--3, ascites) & Normal / Low (A-profile LUS) & Pulmonary hypertension,
+severe TR, RV infarction, constrictive pericarditis. \textbf{Trap:}
+Disproportionately high RAP/PCWP ratio predicts \textbf{congestive AKI
+and high mortality} (Grodin et al. 2015); aggressive blind diuresis can
+collapse LV preload---consider early RHC if refractory. \\
+\end{longtable}
+
 \subsection{3.2 Chest Radiography (CXR) and Objective Chronic Volume
 Devices}\label{chest-radiography-cxr-and-objective-chronic-volume-devices}
 
@@ -51944,6 +54940,26 @@ blood volume, plasma volume, and RBC mass. Rarely available at bedside,
 but pivotal in research showing that \textasciitilde34\% of admitted
 ADHF patients are intravascularly normo- or hypovolemic despite tissue
 edema (Boorsma et al. 2020).
+
+\begin{itemize}
+\tightlist
+\item
+  \textbf{Calf Bioimpedance Spectroscopy (cBIS) \& Pre-Test BIA
+  Standardization:} Because limbs generate \(> 90\%\) of whole-body
+  electrical resistance despite holding only \textasciitilde30\% of body
+  water (whereas the trunk holds \textasciitilde70\% of volume with only
+  \textasciitilde10\% of resistance), \textbf{whole-body BIA
+  underestimates truncal fluid} (ascites, pleural effusions).
+  \textbf{Calf BIS (cBIS)} monitors continuous intradialytic calf
+  extracellular resistance (\(R_0/R_t\)): flattening of the curve over
+  20 minutes signals completion of interstitial calf fluid removal and
+  objective attainment of dry weight. \textbf{Standardization caveat:}
+  Ingesting isotonic or hypotonic fluids \textbf{within 1--2 hours prior
+  to BIA} alters ionic conductivity and distorts ECW, TBW, and fat-mass
+  estimates; standardize measurements post-voiding, supine for 5--10
+  minutes, and fasting from recent large fluid loads
+  (\texttt{BIA\_exam.qmd}).
+\end{itemize}
 
 \begin{center}\rule{0.5\linewidth}{0.5pt}\end{center}
 
@@ -52181,6 +55197,105 @@ endothelial barrier stress & Elevated pre-discharge bio-ADM
 discharge bio-ADM strongly predicts 90-day HF rehospitalization and
 mortality (limited routine availability in Indonesia). \\
 \end{longtable}
+
+\subsection{4.4 Pocket Bedside Volume, Natriuretic, and Osmolarity
+Formulas}\label{pocket-bedside-volume-natriuretic-and-osmolarity-formulas}
+
+When advanced monitors are unavailable, seven validated bedside
+equations turn routine vitals, CBC, chemistry, and spot urine assays
+into quantitative hemodynamic tools:
+
+\begin{longtable}[]{@{}
+  >{\raggedright\arraybackslash}p{(\linewidth - 6\tabcolsep) * \real{0.1800}}
+  >{\raggedright\arraybackslash}p{(\linewidth - 6\tabcolsep) * \real{0.3000}}
+  >{\raggedright\arraybackslash}p{(\linewidth - 6\tabcolsep) * \real{0.2000}}
+  >{\raggedright\arraybackslash}p{(\linewidth - 6\tabcolsep) * \real{0.3200}}@{}}
+\caption{Pocket bedside quantitative formulas for cardiac output
+screening, plasma volume kinetics, tubular reserve, diuretic response,
+and osmolar dehydration.}\label{tbl-pocket-formulas}\tabularnewline
+\toprule\noalign{}
+\begin{minipage}[b]{\linewidth}\raggedright
+Formula / Test
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+Equation / Protocol
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+Actionable Threshold
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+Clinical Application \& Core Caveat
+\end{minipage} \\
+\midrule\noalign{}
+\endfirsthead
+\toprule\noalign{}
+\begin{minipage}[b]{\linewidth}\raggedright
+Formula / Test
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+Equation / Protocol
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+Actionable Threshold
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+Clinical Application \& Core Caveat
+\end{minipage} \\
+\midrule\noalign{}
+\endhead
+\bottomrule\noalign{}
+\endlastfoot
+\textbf{Proportional Pulse Pressure (PPP)} (Stevenson and Perloff 1989)
+&
+\(\text{PPP} = \dfrac{\text{SBP} - \text{DBP}}{\text{SBP}} \times 100\%\)
+& \textbf{\(\text{PPP} \le 25\%\)} & \textbf{Sens 91\%, Spec 83\%} for
+low cardiac index (\(\text{CI} \le 2.2\text{ L/min/m}^2\)); objective
+bedside separator of \textbf{Cold} vs.~\textbf{Warm} ADHF profiles. Less
+specific in severe aortic stenosis or rigid arteries. \\
+\textbf{Strauss Plasma Volume Change (\(\Delta\text{ePVS}\))} (Testani
+et al. 2010) &
+\(\Delta\text{ePVS} (\%) = 100 \times \dfrac{\text{Hb}_1}{\text{Hb}_2} \times \dfrac{1 - \text{Hct}_1}{1 - \text{Hct}_2} - 100\)
+& \textbf{Negative \(\Delta\text{ePVS}\)} = hemoconcentration
+(intravascular contraction) & Only serial Hb/Hct equation validated
+against radioisotope dilution; tracks effective decongestion in ADHF
+(invalidated by acute bleeding or RBC transfusion). \\
+\textbf{Duarte Instantaneous ePVS} (Duarte et al. 2015) &
+\(\text{ePVS (mL/g)} = \dfrac{100 \times (1 - \text{Hct})}{\text{Hb}}\)\textsuperscript{a}
+& \textbf{\(> 5.5\text{ mL/g}\)} signals expanded plasma volume & Rapid
+single-draw prognostic congestion estimate in chronic/acute HF;
+confounded by severe anemia or polycythemia. \\
+\textbf{Furosemide Stress Test (FST)} (Chawla et al. 2013) & \textbf{1.0
+mg/kg IV} (loop-naive) or \textbf{1.5 mg/kg IV} (prior loop exposure) in
+euvolemic early AKI (Stage 1--2) & \textbf{2-hour UOP \(< 200\) mL} &
+Predicts progression to \textbf{KDIGO Stage 3 AKI / RRT} (\textbf{AUROC
+0.87}, Sens 87\%, Spec 84\%). Must confirm adequate intravascular volume
+\emph{before} FST; replace urine losses mL-for-mL if not volume
+overloaded. \\
+\textbf{Diuretic Efficiency \& NRPE} (Mullens et al. 2019) &
+\textbf{DE:} \(\Delta\text{Weight (kg)}\) or UOP per 40 mg IV
+furosemide.\textbf{NRPE:} predicts 6 h total \(\text{Na}^+\) output from
+2 h spot \(\text{U}_{\text{Na}}\) + \(\text{U}_{\text{Cr}}\) & Low DE or
+predicted 6 h \(\text{U}_{\text{Na}} < 50\text{--}70\) mmol & Identifies
+early diuretic resistance without timed 6-hour urine collections;
+triggers immediate loop doubling or sequential nephron blockade. \\
+\textbf{Khajuria--Krahn Osmolarity (ESPEN Geriatrics)} (Hooper et al.
+2015; Volkert et al. 2019) &
+\(\text{Osm (mOsm/L)} = 1.86(\text{Na}^+ + \text{K}^+) + 1.15(\text{Gluc}) + \text{Urea} + 14\)\textsuperscript{b}
+& \textbf{\(> 295\):} impending dehydration (Sens
+85\%)\textbf{\(> 300\):} current dehydration & \textbf{ESPEN
+gold-standard screening equation} for older adults (\(\ge 65\) y);
+outperforms physical signs and urine specific gravity across diabetic
+and CKD elders. \\
+\textbf{Free Water Deficit (FWD) \& Corrected \(\text{Na}^+\)} (Loscalzo
+et al. 2022) &
+\(\text{FWD (L)} = \text{TBW} \times \left(\dfrac{\text{Na}^+}{140} - 1\right)\)\(\text{Na}_{\text{corr}} = \text{Na}_{\text{meas}} + 1.6 \times \dfrac{\text{Gluc}_{\text{mg/dL}} - 100}{100}\)\textsuperscript{c}
+& Cap chronic \(\text{Na}^+\) correction at \textbf{\(\le 8\text{--}10\)
+mEq/L per 24 h} & Essential in hypernatremic water-loss dehydration and
+DKA/HHS; FWD estimates only \emph{existing} deficit and excludes ongoing
+insensible/renal losses. \\
+\end{longtable}
+
+\textsuperscript{a} Enter Hct as a decimal (e.g., 0.36) and Hb in g/dL.
+\textsuperscript{b} All variables in \textbf{mmol/L}
+(\(\text{Glucose}_{\text{mmol/L}} = \text{mg/dL} \div 18\);
+\(\text{Urea}_{\text{mmol/L}} = \text{BUN}_{\text{mg/dL}} \div 2.8\)).
+\textsuperscript{c} Use a correction factor of \textbf{2.4} (instead of
+1.6) when serum glucose exceeds \textbf{400 mg/dL}; TBW factor = 0.6
+(young men), 0.5 (young women / older men), 0.45 (older women).
 
 \begin{center}\rule{0.5\linewidth}{0.5pt}\end{center}
 
@@ -52629,6 +55744,100 @@ liberal fluid boluses rapidly trigger fatal non-cardiogenic pulmonary
 edema; use \textbf{conservative, POCUS- and CRT-guided resuscitation}
 with early norepinephrine (Hernández et al. 2019; Evans et al. 2021).
 
+\subsection{6.4 Non-Sepsis Acute Resuscitation Scenarios \& Geriatric
+Dehydration}\label{non-sepsis-acute-resuscitation-scenarios-geriatric-dehydration}
+
+Beyond sepsis and dengue, four high-frequency internal medicine
+scenarios carry distinct volume-assessment rules where legacy
+``aggressive fluid'' habits cause preventable harm:
+
+\begin{longtable}[]{@{}
+  >{\raggedright\arraybackslash}p{(\linewidth - 6\tabcolsep) * \real{0.2000}}
+  >{\raggedright\arraybackslash}p{(\linewidth - 6\tabcolsep) * \real{0.2400}}
+  >{\raggedright\arraybackslash}p{(\linewidth - 6\tabcolsep) * \real{0.2800}}
+  >{\raggedright\arraybackslash}p{(\linewidth - 6\tabcolsep) * \real{0.2800}}@{}}
+\caption{Evidence-based acute volume resuscitation standards in
+non-sepsis emergencies and geriatric low-intake
+dehydration.}\label{tbl-acute-nonsepsis}\tabularnewline
+\toprule\noalign{}
+\begin{minipage}[b]{\linewidth}\raggedright
+Clinical Syndrome
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+Typical Volume Deficit / Physiology
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+Evidence-Based Resuscitation \& Monitoring Standard
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+High-Yield Pitfall to Avoid
+\end{minipage} \\
+\midrule\noalign{}
+\endfirsthead
+\toprule\noalign{}
+\begin{minipage}[b]{\linewidth}\raggedright
+Clinical Syndrome
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+Typical Volume Deficit / Physiology
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+Evidence-Based Resuscitation \& Monitoring Standard
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+High-Yield Pitfall to Avoid
+\end{minipage} \\
+\midrule\noalign{}
+\endhead
+\bottomrule\noalign{}
+\endlastfoot
+\textbf{Acute Pancreatitis (WATERFALL RCT)} ({de-Madaria et al.} 2022) &
+Splanchnic capillary leak \& retroperitoneal third-spacing &
+\textbf{Moderate Lactated Ringer's:} \textbf{1.5 mL/kg/h} (give
+\textbf{10 mL/kg bolus} \emph{only} if clinically hypovolemic); reassess
+hematocrit, BUN, creatinine, and LUS at 12, 24, 48 h & Legacy aggressive
+protocols (20 mL/kg bolus + 3 mL/kg/h) \textbf{tripled fluid overload
+(20.5\% vs.~6.3\%)} without reducing severe pancreatitis or necrosis
+({de-Madaria et al.} 2022). \\
+\textbf{DKA \& HHS} (Umpierrez et al. 2024) & Osmotic diuresis causing
+massive ECF + free-water loss (\textbf{DKA \textasciitilde6 L};
+\textbf{HHS \textasciitilde9--10 L}) & Initial isotonic crystalloid
+(15--20 mL/kg in hour 1, then 250--500 mL/h guided by \textbf{corrected
+\(\text{Na}^+\)} and hemodynamics); switch to 0.45\% NaCl if corrected
+\(\text{Na}^+\) is normal/high & In patients with \textbf{coexisting HF
+or CKD/ESKD}, blind DKA fluid protocols trigger flash pulmonary edema;
+titrate strictly with \textbf{LUS B-lines + IVC/VExUS}. \\
+\textbf{Major Burns (\(\ge 20\%\) TBSA)} & Profound glycocalyx injury
+and burn-wound edema peaking at 12--24 h & \textbf{Modified Brooke (2
+mL/kg/\%TBSA)} or \textbf{Parkland (4 mL/kg/\%TBSA)} of Ringer's Lactate
+(half in first 8 h from \emph{time of burn})---used strictly as a
+\textbf{starting rate}, then titrated hourly to \textbf{UOP 0.5 mL/kg/h}
+& Chasing formula targets despite brisk UOP causes \textbf{``fluid
+creep''}, pulmonary edema, and \textbf{abdominal compartment syndrome
+(ACS)} (monitor bladder IAP). \\
+\textbf{Geriatric Low-Intake Dehydration (\(\ge 65\) y)} (Fortes et al.
+2015; Volkert et al. 2019) & \textbf{Water-loss} (hyperosmolar, plasma
+Osm \(> 295\text{--}300\) mOsm/kg) vs.~\textbf{water-and-solute loss}
+(BUN/Cr \(> 20\)) & Screen with \textbf{ESPEN Khajuria--Krahn calculated
+osmolarity (\(> 295\) mOsm/L)} (Hooper et al. 2015); \textbf{saliva
+osmolality} (AUROC 0.76) detects both dehydration types when available
+(Fortes et al. 2015) & \textbf{Urine color, urine specific gravity, and
+skin turgor FAIL in older adults (AUROC 0.49--0.57)} due to age-related
+decline in renal concentrating capacity (mean dehydrated USG
+\textasciitilde1.017) (Fortes et al. 2015). Note also that a
+\textbf{12-hour fast} concentrates urine without reducing true plasma
+volume. \\
+\end{longtable}
+
+\begin{itemize}
+\tightlist
+\item
+  \textbf{Dynamic Monitoring in Elderly Septic Shock (\(\ge 65\)
+  Years):} Despite age-related arterial stiffening (reduced elastin,
+  increased collagen), controlled-ventilation \textbf{PPV (optimal
+  cutoff 13.5\%, Sens 81.8\%, Spec 87.0\%)} and \textbf{SVV (cutoff
+  11.5\%, Sens 81.8\%, Spec 87.0\%)} retain strong accuracy for fluid
+  responsiveness in older ICU patients, and
+  \textbf{\(E_{a,\text{dyn}}\)} remains valid for predicting MAP
+  response (Monge García et al. 2011). Because older myocardium has
+  lower diastolic compliance, enforce stricter LUS/VExUS fluid-tolerance
+  checks after every 250--500 mL bolus.
+\end{itemize}
+
 \begin{center}\rule{0.5\linewidth}{0.5pt}\end{center}
 
 \section{7. Chronic Volume Overload and Complex Edematous
@@ -52717,6 +55926,68 @@ and secondary tricuspid regurgitation)}.
   \end{enumerate}
 \end{itemize}
 
+\subsubsection{Structured ADHF Pre-Discharge ``Safe-to-Discharge''
+Multimodal
+Checklist}\label{structured-adhf-pre-discharge-safe-to-discharge-multimodal-checklist}
+
+Roughly 35--40\% of ADHF patients discharged as clinically ``dry''
+retain subclinical pulmonary or visceral congestion---the single
+strongest driver of 30-day readmission (Mullens et al. 2019). Aim to
+satisfy \textbf{all five domains} prior to discharge:
+
+\begin{longtable}[]{@{}
+  >{\raggedright\arraybackslash}p{(\linewidth - 4\tabcolsep) * \real{0.2200}}
+  >{\raggedright\arraybackslash}p{(\linewidth - 4\tabcolsep) * \real{0.4200}}
+  >{\raggedright\arraybackslash}p{(\linewidth - 4\tabcolsep) * \real{0.3600}}@{}}
+\caption{Multimodal pre-discharge readiness checklist to prevent
+residual congestion and early ADHF
+rehospitalization.}\label{tbl-adhf-discharge}\tabularnewline
+\toprule\noalign{}
+\begin{minipage}[b]{\linewidth}\raggedright
+Discharge Domain
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+Target ``Safe-to-Discharge'' Criterion
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+Action If Unmet
+\end{minipage} \\
+\midrule\noalign{}
+\endfirsthead
+\toprule\noalign{}
+\begin{minipage}[b]{\linewidth}\raggedright
+Discharge Domain
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+Target ``Safe-to-Discharge'' Criterion
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+Action If Unmet
+\end{minipage} \\
+\midrule\noalign{}
+\endhead
+\bottomrule\noalign{}
+\endlastfoot
+\textbf{1. Clinical Score} & \textbf{EVEREST Score \(< 2\)}; JVP \(< 8\)
+cm \(\text{H}_2\text{O}\); absent orthopnea/bendopnea (Ambrosy et al.
+2013) & Continue IV/combination diuresis for 24--48 h. \\
+\textbf{2. Multi-Organ POCUS} & \textbf{LUS:} \(< 15\) B-lines (28-zone)
+or \(< 2\) positive zones; \textbf{VExUS Grade 0--1} (or DUCS \(< 2\))
+(Beaubien-Souligny et al. 2020) & Do \emph{not} discharge on unchanged
+regimen; intensify natriuresis or arrange 72 h POCUS clinic
+follow-up. \\
+\textbf{3. Biomarkers \& Hemoconcentration} & \textbf{NT-proBNP drop
+\(\ge 30\%\)} from admission; falling \textbf{CA-125} trend;
+\textbf{negative Strauss \(\Delta\text{ePVS}\)} (late hemoconcentration)
+(Testani et al. 2010; McDonagh et al. 2021) & Re-evaluate occult
+right-sided or serosal congestion (ascites/pleural effusion). \\
+\textbf{4. Oral Diuretic Transition} & \textbf{\(\ge 24\) hours stable
+weight and net-even/negative balance} on the intended home \textbf{oral}
+loop diuretic dose + GDMT (including SGLT2i) (McDonagh et al. 2023) &
+Avoid discharging directly from IV furosemide without verifying oral
+bioavailability. \\
+\textbf{5. Renal \& Electrolyte Safety} & Stable Cr (accept benign
+pseudo-WRF if decongested), \(\text{K}^+\) 4.0--5.0 mEq/L,
+\(\text{Mg}^{2+} \ge 2.0\) mg/dL, SBP safe for GDMT & Replete
+electrolytes and schedule 7-day outpatient metabolic panel. \\
+\end{longtable}
+
 \subsection{7.2 CKD Stage 5 \& Hemodialysis: Multimodal Dry Weight
 Assessment}\label{ckd-stage-5-hemodialysis-multimodal-dry-weight-assessment}
 
@@ -52726,7 +55997,6 @@ signs/symptoms of either hypovolemia or hypervolemia (Flythe et al.
 2020).
 
 \begin{itemize}
-\tightlist
 \item
   \textbf{The Dual Danger:}
 
@@ -52761,6 +56031,20 @@ signs/symptoms of either hypovolemia or hypervolemia (Flythe et al.
   \(\le 15\) B-lines post-HD) (Zoccali et al. 2021), and (4)
   \textbf{BIA/BCM Overhydration} (target post-HD OH \(-1.0\) to \(+1.0\)
   L) while capping UFR \(\le 10\text{--}13\) mL/kg/h.
+\item
+  \textbf{Peritoneal Dialysis (CAPD / APD) Nuances:} Unlike hemodialysis
+  patients, peritoneal dialysis patients \textbf{do not experience
+  intradialytic hypotension (IDH) or cramping} to signal
+  over-ultrafiltration; consequently, \textbf{silent chronic
+  hypervolemia} is highly prevalent and often masked by normal physical
+  exams. Evaluate PD volume status by integrating: (1)
+  \textbf{Peritoneal Equilibration Test (PET)} membrane transport status
+  (high transporters rapidly lose glucose osmotic gradient and require
+  \textbf{icodextrin} for long dwells), (2) residual urine output
+  preservation, (3) \textbf{LUS B-lines}, and (4) \textbf{BIA/BCM
+  Overhydration}---always performing BIA with an \textbf{empty
+  peritoneal cavity} (or subtracting known dwell volume) to avoid
+  dialysate-induced truncal conductivity bias (Flythe et al. 2020).
 \end{itemize}
 
 \subsection{7.3 Decompensated Cirrhosis, Ascites, and Hepatorenal
@@ -53102,8 +56386,81 @@ pulse pressure when the heart operates on the steep Frank--Starling limb
 
 \end{figure}%
 
+\subsubsection{Remote, Wearable, and Implantable Congestion Monitors
+(Frontiers in Chronic
+HF)}\label{remote-wearable-and-implantable-congestion-monitors-frontiers-in-chronic-hf}
+
+Because subclinical \textbf{hemodynamic congestion} (rising pulmonary
+artery and left atrial pressures) precedes overt weight gain and dyspnea
+by \textbf{2--3 weeks}, outpatient remote monitoring technologies bridge
+the gap between clinic visits:
+
+\begin{longtable}[]{@{}
+  >{\raggedright\arraybackslash}p{(\linewidth - 6\tabcolsep) * \real{0.2200}}
+  >{\raggedright\arraybackslash}p{(\linewidth - 6\tabcolsep) * \real{0.2500}}
+  >{\raggedright\arraybackslash}p{(\linewidth - 6\tabcolsep) * \real{0.2900}}
+  >{\raggedright\arraybackslash}p{(\linewidth - 6\tabcolsep) * \real{0.2400}}@{}}
+\caption{Contemporary implantable, CIED-integrated, and wearable remote
+congestion monitoring
+platforms.}\label{tbl-remote-congestion}\tabularnewline
+\toprule\noalign{}
+\begin{minipage}[b]{\linewidth}\raggedright
+Technology / Platform
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+Measured Signal \& Cutoffs
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+Clinical Evidence \& Role
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+Practical Limitations
+\end{minipage} \\
+\midrule\noalign{}
+\endfirsthead
+\toprule\noalign{}
+\begin{minipage}[b]{\linewidth}\raggedright
+Technology / Platform
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+Measured Signal \& Cutoffs
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+Clinical Evidence \& Role
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+Practical Limitations
+\end{minipage} \\
+\midrule\noalign{}
+\endhead
+\bottomrule\noalign{}
+\endlastfoot
+\textbf{CardioMEMS (Implantable PA Sensor)} (Abraham et al. 2011) &
+Wireless pulmonary artery diastolic/mean pressure transmitted daily from
+home & \textbf{CHAMPION} \& \textbf{GUIDE-HF} trials showed significant
+reductions in HF hospitalizations across HFrEF and HFpEF by triggering
+preemptive diuretic/vasodilator titration & Invasive right-heart
+catheter implantation, high cost, limited availability in Southeast
+Asia. \\
+\textbf{ReDS Vest (Remote Dielectric Sensing)} (Amir et al. 2017) &
+Non-invasive radar-derived dielectric coefficient quantifying \% lung
+fluid (\textbf{normal: 20--35\%}) & Correlates with CT lung fluid and
+PCWP; \textbf{SMILE RCT} showed 48\% per-protocol reduction in HF
+readmissions when guiding pre-discharge/clinic decongestion & Sensitive
+to chest wall habitus/morbid obesity, pleural effusions, and pneumonia
+(non-cardiogenic fluid). \\
+\textbf{CIED Multisensor (HeartLogic / OptiVol)} (Boehmer et al. 2017) &
+Integrated ICD/CRT-D sensors: \textbf{S3 heart sound}, intrathoracic
+impedance, respiratory rate, night HR, activity & \textbf{MultiSENSE}
+study detected impending HF decompensation with \textbf{70\%
+sensitivity} and a median \textbf{34-day lead time} before
+hospitalization & Restricted to patients already meeting ICD/CRT-D
+indications; isolated impedance alerts (OptiVol alone) have high
+false-positive rates. \\
+\textbf{Non-Invasive Wearable CPM Patches (CONGEST-HF)} & External chest
+patch capturing S3 acoustic energy, thoracic impedance, tidal volume,
+and single-lead ECG & Emerging implant-free monitoring across HFrEF,
+HFpEF, and hemodialysis cohorts; correlates longitudinally with LUS
+B-lines and UF volume & Awaiting large outcome-powered RCTs; dependent
+on patient adherence and skin-electrode contact. \\
+\end{longtable}
+
 \subsection{8.3 Master Ward Mnemonics \& Visual
-Mnemonics}\label{master-ward-mnemonics-visual-mnemonics}
+Mnemonics}\label{master-ward-mnemonics-visual-mnemonics-1}
 
 \begin{tcolorbox}[enhanced jigsaw, arc=.35mm, bottomrule=.15mm, bottomtitle=1mm, breakable, colback=white, colbacktitle=quarto-callout-tip-color!10!white, colframe=quarto-callout-tip-color-frame, coltitle=black, left=2mm, leftrule=.75mm, opacityback=0, opacitybacktitle=0.6, rightrule=.15mm, title=\textcolor{quarto-callout-tip-color}{\faLightbulb}\hspace{0.5em}{Dual-Coding Mnemonics \& Visual Mnemonics for Rapid Bedside Recall}, titlerule=0mm, toprule=.15mm, toptitle=1mm]
 
@@ -54172,8 +57529,8 @@ phase fluid titration. \\
 \begin{tcolorbox}[enhanced jigsaw, arc=.35mm, bottomrule=.15mm, bottomtitle=1mm, breakable, colback=white, colbacktitle=quarto-callout-tip-color!10!white, colframe=quarto-callout-tip-color-frame, coltitle=black, left=2mm, leftrule=.75mm, opacityback=0, opacitybacktitle=0.6, rightrule=.15mm, title=\textcolor{quarto-callout-tip-color}{\faLightbulb}\hspace{0.5em}{High-Yield Study Strategy (Dual Coding + Spaced Repetition)}, titlerule=0mm, toprule=.15mm, toptitle=1mm]
 
 Pair \textbf{bedside mental imagery} (the \emph{ROSE vase}, \emph{VExUS
-dam}, and \emph{Thermostat + Rain Gauge} 2\$\times\$2 visual mnemonics)
-with active \textbf{spaced-repetition flashcards} focusing on numerical
+dam}, and \emph{Thermostat + Rain Gauge} 2x2 visual mnemonics) with
+active \textbf{spaced-repetition flashcards} focusing on numerical
 thresholds (PLR \(\ge\) 10--15\%, PPV \(\ge\) 12--13\%, PVPI \(\ge\)
 50\%, 2 h spot \(\text{U}_{\text{Na}} < 50\text{--}70\) mEq/L, dengue
 Hct \(\ge\) 20\% / PP \(\le\) 20 mmHg, \%FO \(\ge\) 10\%) and
@@ -59964,6 +63321,12 @@ Abbasi, Naheed R., Helen M. Shaw, Darrell S. Rigel, et al. 2004.
 Criteria.''} \emph{JAMA} 292 (22): 2771--76.
 \url{https://doi.org/10.1001/jama.292.22.2771}.
 
+\bibitem[\citeproctext]{ref-abraham_2011}
+Abraham, William T., Philip B. Adamson, Robert C. Bourge, et al. 2011.
+{``Wireless Pulmonary Artery Haemodynamic Monitoring in Chronic Heart
+Failure: A Randomised Controlled Trial.''} \emph{The Lancet} 377 (9766):
+658--66. \url{https://doi.org/10.1016/S0140-6736(11)60101-3}.
+
 \bibitem[\citeproctext]{ref-acr_contrast_2024}
 ACR Committee on Drugs and Contrast Media. 2024. \emph{ACR Manual on
 Contrast Media}. American College of Radiology.
@@ -60043,6 +63406,13 @@ American College of Surgeons Committee on Trauma. 2018. \emph{Advanced
 Trauma Life Support ({ATLS}) Student Course Manual}. 10th ed. American
 College of Surgeons.
 
+\bibitem[\citeproctext]{ref-amir_2017}
+Amir, Offer, Tuvia Ben-Gal, Jean Marc Weinstein, et al. 2017.
+{``Evaluation of Remote Dielectric Sensing ({ReDS}) Technology-Guided
+Therapy for Decreasing Heart Failure Re-Hospitalizations.''}
+\emph{International Journal of Cardiology} 240: 279--84.
+\url{https://doi.org/10.1016/j.ijcard.2017.02.120}.
+
 \bibitem[\citeproctext]{ref-amsel_1983}
 Amsel, Richard, Patricia A. Totten, Carol A. Spiegel, Kirk C. S. Chen,
 David Eschenbach, and King K. Holmes. 1983. {``Nonspecific Vaginitis:
@@ -60112,6 +63482,12 @@ Attia, John, Rose Hatala, Deborah J. Cook, and Jeffrey G. Wong. 1999.
 Bagai, Akshay, Paaladinesh Thavendiranathan, and Allan S. Detsky. 2006.
 {``Does This Patient Have Hearing Impairment?''} \emph{JAMA} 295 (4):
 416--28. \url{https://doi.org/10.1001/jama.295.4.416}.
+
+\bibitem[\citeproctext]{ref-balik_2006}
+Balik, Martin, Pavel Plasil, Petr Waldauf, et al. 2006. {``Ultrasound
+Estimation of Volume of Pleural Fluid in Mechanically Ventilated
+Patients.''} \emph{Intensive Care Medicine} 32 (2): 318--21.
+\url{https://doi.org/10.1007/s00134-005-0024-2}.
 
 \bibitem[\citeproctext]{ref-bankier_2024}
 Bankier, Alexander A., Heber MacMahon, Thomas Colby, et al. 2024.
@@ -60216,6 +63592,13 @@ Adaptive-Rate, and Multisite Pacing.''} \emph{Pacing and Clinical
 Electrophysiology} 25 (2): 260--64.
 \url{https://doi.org/10.1046/j.1460-9592.2002.00260.x}.
 
+\bibitem[\citeproctext]{ref-beurton_2019}
+Beurton, Alexandra, Jean-Louis Teboul, Francesco Gavelli, et al. 2019.
+{``The Effects of Passive Leg Raising May Be Detected by the
+Plethysmographic Perfusion Index in Critically Ill Patients.''}
+\emph{Critical Care} 23 (1): 19.
+\url{https://doi.org/10.1186/s13054-019-2306-z}.
+
 \bibitem[\citeproctext]{ref-bhasin_2018}
 Bhasin, Shalender, Juan P. Brito, Glenn R. Cunningham, et al. 2018.
 {``Testosterone Therapy in Men with Hypogonadism: An Endocrine Society
@@ -60294,6 +63677,13 @@ Value in the Diagnosis and Prognosis of Obscure Malignant and
 Inflammatory Disease Within the Abdomen.''} \emph{Albany Medical Annals}
 30: 361--66.
 
+\bibitem[\citeproctext]{ref-boehmer_2017}
+Boehmer, John P., Ramesh Hariharan, Fausto G. Devecchi, et al. 2017.
+{``A Multisensor Algorithm Predicts Heart Failure Events in Patients
+with Implanted Devices: Results from the {MultiSENSE} Study.''}
+\emph{JACC: Heart Failure} 5 (3): 216--25.
+\url{https://doi.org/10.1016/j.jchf.2016.12.011}.
+
 \bibitem[\citeproctext]{ref-bogossian_2014}
 Bogossian, Harilaos, Gerrit Frommeyer, Ilias Ninios, et al. 2014. {``New
 Formula for Evaluation of the {QT} Interval in Patients with Left Bundle
@@ -60324,6 +63714,13 @@ Bouchard, Josée, Sharon B. Soroko, Glenn M. Chertow, et al. 2009.
 Critically Ill Patients with Acute Kidney Injury.''} \emph{Kidney
 International} 76 (4): 422--27.
 \url{https://doi.org/10.1038/ki.2009.159}.
+
+\bibitem[\citeproctext]{ref-bouhemad_2011}
+Bouhemad, Belaid, Hélène Brisson, Morgan Le-Guen, Charlotte Arbelot, Qin
+Lu, and Jean-Jacques Rouby. 2011. {``Bedside Ultrasound Assessment of
+Positive End-Expiratory Pressure-Induced Lung Recruitment.''}
+\emph{American Journal of Respiratory and Critical Care Medicine} 183
+(3): 341--47. \url{https://doi.org/10.1164/rccm.201003-0369OC}.
 
 \bibitem[\citeproctext]{ref-boyer_2005}
 Boyer, Edward W., and Michael Shannon. 2005. {``The Serotonin
@@ -60453,6 +63850,25 @@ Syndrome: A Meta-Analysis of Ultrasonographic Measurements.''}
 \emph{Archives of Physical Medicine and Rehabilitation} 99 (4): 743--57.
 \url{https://doi.org/10.1016/j.apmr.2017.08.467}.
 
+\bibitem[\citeproctext]{ref-chavez_2014}
+Chavez, Miguel A., Nauman Shams, Laura E. Ellington, et al. 2014.
+{``Lung Ultrasound for the Diagnosis of Pneumonia in Adults: A
+Systematic Review and Meta-Analysis.''} \emph{Respiratory Research} 15
+(1): 50. \url{https://doi.org/10.1186/1465-9921-15-50}.
+
+\bibitem[\citeproctext]{ref-chawla_2013}
+Chawla, Lakhmir S., Danielle L. Davison, Ermira Brasha-Mitchell, et al.
+2013. {``Development and Standardization of a Furosemide Stress Test to
+Predict the Severity of Acute Kidney Injury.''} \emph{Critical Care} 17
+(5): R207. \url{https://doi.org/10.1186/cc13015}.
+
+\bibitem[\citeproctext]{ref-chen_2006_tb}
+Chen, Hung-Jen, Wu-Huei Hsu, Chih-Yen Tu, et al. 2006. {``Sonographic
+Septation in Lymphocyte-Rich Exudative Pleural Effusions: A Useful
+Diagnostic Predictor for Tuberculosis.''} \emph{Journal of Ultrasound in
+Medicine} 25 (7): 857--63.
+\url{https://doi.org/10.7863/jum.2006.25.7.857}.
+
 \bibitem[\citeproctext]{ref-chen_2019}
 Chen, Yu-Pei, Anthony T. C. Chan, Quynh-Thu Le, Pierre Blanchard, Ying
 Sun, and Jun Ma. 2019. {``Nasopharyngeal Carcinoma.''} \emph{The Lancet}
@@ -60560,6 +63976,12 @@ al. 2008. {``A Clinical Prediction Score for Upper Extremity Deep Venous
 Thrombosis.''} \emph{Thrombosis and Haemostasis} 99 (1): 202--7.
 \url{https://doi.org/10.1160/TH07-08-0485}.
 
+\bibitem[\citeproctext]{ref-copetti_2008}
+Copetti, Roberto, Gino Soldati, and Paolo Copetti. 2008. {``Chest
+Sonography: A Useful Tool to Differentiate Acute Cardiogenic Pulmonary
+Edema from Acute Respiratory Distress Syndrome.''} \emph{Cardiovascular
+Ultrasound} 6: 16. \url{https://doi.org/10.1186/1476-7120-6-16}.
+
 \bibitem[\citeproctext]{ref-cornely_2019}
 Cornely, Oliver A., Ana Alastruey-Izquierdo, Dorothee Arenz, et al.
 2019. {``Global Guideline for the Diagnosis and Management of
@@ -60658,6 +64080,12 @@ Delgado, Victoria, Nina Ajmone Marsan, Suzanne de Waha, et al. 2023.
 \emph{European Heart Journal} 44 (39): 3948--4042.
 \url{https://doi.org/10.1093/eurheartj/ehad193}.
 
+\bibitem[\citeproctext]{ref-de_madaria_2022}
+{de-Madaria, Enrique, James L. Buxbaum, Patrick Maisonneuve, et al.}
+2022. {``Aggressive or Moderate Fluid Resuscitation in Acute
+Pancreatitis.''} \emph{New England Journal of Medicine} 387 (11):
+989--1000. \url{https://doi.org/10.1056/NEJMoa2202884}.
+
 \bibitem[\citeproctext]{ref-deyo_1992}
 Deyo, Richard A., James Rainville, and Daniel L. Kent. 1992. {``What Can
 the History and Physical Examination Tell Us about Low Back Pain?''}
@@ -60668,6 +64096,12 @@ the History and Physical Examination Tell Us about Low Back Pain?''}
 Diaz, K. C., and Stephen W. Leslie. 2024. {``Penile Fracture.''} In
 \emph{StatPearls}. StatPearls Publishing.
 \url{https://www.ncbi.nlm.nih.gov/books/NBK551660/}.
+
+\bibitem[\citeproctext]{ref-dinino_2014}
+DiNino, Ernest, Eric J. Gartman, Jigme M. Sethi, and F. Dennis McCool.
+2014. {``Diaphragm Ultrasound as a Predictor of Successful Extubation
+from Mechanical Ventilation.''} \emph{Thorax} 69 (5): 423--27.
+\url{https://doi.org/10.1136/thoraxjnl-2013-204111}.
 
 \bibitem[\citeproctext]{ref-do_2019}
 Do, Thien Phu, Arndt Remmers, Henrik Winther Schytz, et al. 2019. {``Red
@@ -60698,6 +64132,12 @@ Back Pain: Systematic Review.''} \emph{BMJ} 347: f7095.
 Dresner, Martin L. 1973. {``Torsed Appendage: Diagnosis and
 Management---Blue Dot Sign.''} \emph{Urology} 1 (1): 63--66.
 \url{https://doi.org/10.1016/0090-4295(73)90116-7}.
+
+\bibitem[\citeproctext]{ref-duarte_2015}
+Duarte, Kevin, Jean-Marie Monnez, Eliane Albuisson, Bertram Pitt, Faiez
+Zannad, and Patrick Rossignol. 2015. {``Prognostic Value of Estimated
+Plasma Volume in Heart Failure.''} \emph{JACC: Heart Failure} 3 (11):
+886--93. \url{https://doi.org/10.1016/j.jchf.2015.06.014}.
 
 \bibitem[\citeproctext]{ref-dubin_1970}
 Dubin, Lawrence, and Richard D. Amelar. 1970. {``Varicocele Size and
@@ -60879,6 +64319,13 @@ Kidney Disease: Improving Global Outcomes ({KDIGO}) Controversies
 Conference.''} \emph{Kidney International} 97 (5): 861--76.
 \url{https://doi.org/10.1016/j.kint.2020.01.046}.
 
+\bibitem[\citeproctext]{ref-fortes_2015}
+Fortes, Matthew B., Julian A. Owen, Philippa Raymond-Barker, et al.
+2015. {``Is This Elderly Patient Dehydrated? Diagnostic Accuracy of
+Hydration Assessment Using Physical Signs, Urine, and Saliva Markers.''}
+\emph{Journal of the American Medical Directors Association} 16 (3):
+221--28. \url{https://doi.org/10.1016/j.jamda.2014.09.012}.
+
 \bibitem[\citeproctext]{ref-fox_1966}
 Fox, John A. 1966. {``A Diagnostic Sign of Extraperitoneal
 Haemorrhage.''} \emph{British Journal of Surgery} 53 (3): 193--95.
@@ -60904,6 +64351,11 @@ Family Physician} 95 (8): 501--6.
 Garg, Ravindra Kumar, and Dilip Singh Somvanshi. 2011. {``Spinal
 Tuberculosis: A Review.''} \emph{The Journal of Spinal Cord Medicine} 34
 (5): 440--54. \url{https://doi.org/10.1179/2045772311Y.0000000023}.
+
+\bibitem[\citeproctext]{ref-gargani_2014}
+Gargani, Luna, and Giovanni Volpicelli. 2014. {``How {I} Do It: Lung
+Ultrasound.''} \emph{Cardiovascular Ultrasound} 12: 25.
+\url{https://doi.org/10.1186/1476-7120-12-25}.
 
 \bibitem[\citeproctext]{ref-garrison_2020}
 Garrison, Scott R., Christina S. Korownyk, Michael R. Kolber, et al.
@@ -60975,6 +64427,13 @@ Goldstein, Larry B., and David L. Simel. 2005. {``Is This Patient Having
 a Stroke?''} \emph{JAMA} 293 (19): 2391--402.
 \url{https://doi.org/10.1001/jama.293.19.2391}.
 
+\bibitem[\citeproctext]{ref-goligher_2015}
+Goligher, Ewan C., Franco Laghi, Michael E. Detsky, et al. 2015.
+{``Measuring Diaphragm Thickness with Ultrasound in Mechanically
+Ventilated Patients: Feasibility, Reproducibility and Validity.''}
+\emph{Intensive Care Medicine} 41 (4): 642--49.
+\url{https://doi.org/10.1007/s00134-015-3687-3}.
+
 \bibitem[\citeproctext]{ref-goodacre_2005}
 Goodacre, Steve, Alex J. Sutton, and Fiona C. Sampson. 2005.
 {``Meta-Analysis: The Value of Clinical Assessment in the Diagnosis of
@@ -60984,6 +64443,12 @@ Deep Venous Thrombosis.''} \emph{Annals of Internal Medicine} 143 (2):
 \bibitem[\citeproctext]{ref-goodsall_1900}
 Goodsall, David Henry, and William Ernest Miles. 1900. \emph{Diseases of
 the Anus and Rectum}. Longmans, Green,; Co.
+
+\bibitem[\citeproctext]{ref-gordon_2010}
+Gordon, Craig E., David Feller-Kopman, Ethan M. Balk, and Gerald W.
+Smetana. 2010. {``Pneumothorax Following Thoracentesis: A Systematic
+Review and Meta-Analysis.''} \emph{Archives of Internal Medicine} 170
+(4): 332--39. \url{https://doi.org/10.1001/archinternmed.2009.548}.
 
 \bibitem[\citeproctext]{ref-gornik_2024}
 Gornik, Heather L., Herbert D. Aronow, Philip P. Goodney, et al. 2024.
@@ -61029,6 +64494,14 @@ Duckling' Sign: Identification of the Common Characteristics of Nevi in
 an Individual as a Basis for Melanoma Screening.''} \emph{Archives of
 Dermatology} 134 (1): 103--4.
 \url{https://doi.org/10.1001/archderm.134.1.103-a}.
+
+\bibitem[\citeproctext]{ref-grodin_2015}
+Grodin, Justin L., Mark H. Drazner, Matthias Dupont, et al. 2015. {``A
+Disproportionate Elevation in Right Ventricular Filling Pressure, in
+Relation to Left Ventricular Filling Pressure, Is Associated with Renal
+Impairment and Increased Mortality in Advanced Decompensated Heart
+Failure.''} \emph{American Heart Journal} 169 (6): 806--12.
+\url{https://doi.org/10.1016/j.ahj.2015.02.017}.
 
 \bibitem[\citeproctext]{ref-gulati_2021}
 Gulati, Martha, Phillip D. Levy, Debabrata Mukherjee, et al. 2021.
@@ -61154,6 +64627,12 @@ Straus. 2008. {``What Type of Urinary Incontinence Does This Woman
 Have?''} \emph{JAMA} 299 (12): 1446--56.
 \url{https://doi.org/10.1001/jama.299.12.1446}.
 
+\bibitem[\citeproctext]{ref-hooper_2015}
+Hooper, Lee, Asmaa Abdelhamid, Adam Ali, et al. 2015. {``Diagnostic
+Accuracy of Calculated Serum Osmolarity to Predict Dehydration in Older
+People: Adding Value to Pathology Laboratory Reports.''} \emph{BMJ Open}
+5 (10): e008846. \url{https://doi.org/10.1136/bmjopen-2015-008846}.
+
 \bibitem[\citeproctext]{ref-hooton_2010}
 Hooton, Thomas M., Suzanne F. Bradley, Diana D. Cardenas, et al. 2010.
 {``Diagnosis, Prevention, and Treatment of Catheter-Associated Urinary
@@ -61182,6 +64661,12 @@ IARC Working Group on the Evaluation of Cancer-Preventive Interventions.
 Prevention. International Agency for Research on Cancer.
 \url{https://www.ncbi.nlm.nih.gov/books/NBK611818/}.
 
+\bibitem[\citeproctext]{ref-iida_2016}
+Iida, Noriko, Yoshihiro Seo, Seika Sai, et al. 2016. {``Clinical
+Implications of Intrarenal Hemodynamic Evaluation by {Doppler}
+Ultrasonography in Heart Failure.''} \emph{JACC: Heart Failure} 4 (8):
+674--82. \url{https://doi.org/10.1016/j.jchf.2016.03.016}.
+
 \bibitem[\citeproctext]{ref-indra_2004}
 Indra, R., S. S. Patil, R. Joshi, M. Pai, and S. P. Kalantri. 2004.
 {``Accuracy of Physical Examination in the Diagnosis of Hypothyroidism:
@@ -61194,6 +64679,13 @@ Balkin, Alan P. Siegal, and Ralph I. Horwitz. 1990. {``Clarifying
 Confusion: The Confusion Assessment Method. A New Method for Detection
 of Delirium.''} \emph{Annals of Internal Medicine} 113 (12): 941--48.
 \url{https://doi.org/10.7326/0003-4819-113-12-941}.
+
+\bibitem[\citeproctext]{ref-jacquet_lagreze_2019}
+Jacquet-Lagrèze, Matthias, Nourredine Bouhamri, Philippe Portran, et al.
+2019. {``Capillary Refill Time Variation Induced by Passive Leg Raising
+Predicts Capillary Refill Time Response to Volume Expansion.''}
+\emph{Critical Care} 23 (1): 281.
+\url{https://doi.org/10.1186/s13054-019-2560-0}.
 
 \bibitem[\citeproctext]{ref-januzzi_2006}
 Januzzi, James L., Roland van Kimmenade, John Lainchbury, et al. 2006.
@@ -61333,6 +64825,13 @@ Kiel, John, and Kimberly Kaiser. 2023. {``Tarsal Tunnel Syndrome.''} In
 \emph{StatPearls}. StatPearls Publishing.
 \url{https://www.ncbi.nlm.nih.gov/books/NBK513273/}.
 
+\bibitem[\citeproctext]{ref-kim_2011}
+Kim, Won Young, Hee Jung Suh, Sang-Bum Hong, Younsuck Koh, and Chae-Man
+Lim. 2011. {``Diaphragm Dysfunction Assessed by Ultrasonography:
+Influence on Weaning from Mechanical Ventilation.''} \emph{Critical Care
+Medicine} 39 (12): 2627--30.
+\url{https://doi.org/10.1097/CCM.0b013e3182266408}.
+
 \bibitem[\citeproctext]{ref-kirtschig_2016}
 Kirtschig, Gudula. 2016. {``Lichen Sclerosus---Presentation, Diagnosis
 and Management.''} \emph{Deutsches {Ä}rzteblatt International} 113 (19):
@@ -61427,6 +64926,12 @@ Laslett, Mark, Charles N. Aprill, Barry McDonald, and Sharon B. Young.
 Provocation Tests and Composites of Tests.''} \emph{Manual Therapy} 10
 (3): 207--18. \url{https://doi.org/10.1016/j.math.2005.01.003}.
 
+\bibitem[\citeproctext]{ref-laursen_2021}
+Laursen, Christian B., Amelia Clive, Rob Hallifax, et al. 2021.
+{``European Respiratory Society Statement on Thoracic Ultrasound.''}
+\emph{European Respiratory Journal} 57 (3): 2001519.
+\url{https://doi.org/10.1183/13993003.01519-2020}.
+
 \bibitem[\citeproctext]{ref-lavy_2022}
 Lavy, Chris, Paul Marks, Katerina Dangas, and Nick Todd. 2022. {``Cauda
 Equina Syndrome---a Practical Guide to Definition and Classification.''}
@@ -61493,11 +64998,35 @@ Peritonitis Guideline Recommendations: 2022 Update on Prevention and
 Treatment.''} \emph{Peritoneal Dialysis International} 42 (2): 110--53.
 \url{https://doi.org/10.1177/08968608221080586}.
 
+\bibitem[\citeproctext]{ref-lichtenstein_2015}
+Lichtenstein, Daniel A. 2015. {``{BLUE}-Protocol and {FALLS}-Protocol:
+Two Applications of Lung Ultrasound in the Critically Ill.''}
+\emph{Chest} 147 (6): 1659--70.
+\url{https://doi.org/10.1378/chest.14-1313}.
+
+\bibitem[\citeproctext]{ref-lichtenstein_2003_pulse}
+Lichtenstein, Daniel A., Nathalie Lascols, Sébastien Prin, and Gilbert
+Mezière. 2003. {``The "Lung Pulse": An Early Ultrasound Sign of Complete
+Atelectasis.''} \emph{Intensive Care Medicine} 29 (12): 2187--92.
+\url{https://doi.org/10.1007/s00134-003-1930-9}.
+
 \bibitem[\citeproctext]{ref-lichtenstein_2008}
 Lichtenstein, Daniel A., and Gilbert A. Mezière. 2008. {``Relevance of
 Lung Ultrasound in the Diagnosis of Acute Respiratory Failure: The
 {BLUE} Protocol.''} \emph{Chest} 134 (1): 117--25.
 \url{https://doi.org/10.1378/chest.07-2800}.
+
+\bibitem[\citeproctext]{ref-lichtenstein_2000_point}
+Lichtenstein, Daniel, Gilbert Mezière, Philippe Biderman, and Agnès
+Gepner. 2000. {``The "Lung Point": An Ultrasound Sign Specific to
+Pneumothorax.''} \emph{Intensive Care Medicine} 26 (10): 1434--40.
+\url{https://doi.org/10.1007/s001340000627}.
+
+\bibitem[\citeproctext]{ref-lichtenstein_2009_air}
+Lichtenstein, Daniel, Gilbert Mezière, and Julien Seitz. 2009. {``The
+Dynamic Air Bronchogram: A Lung Ultrasound Sign of Alveolar
+Consolidation Ruling Out Atelectasis.''} \emph{Chest} 135 (6): 1421--25.
+\url{https://doi.org/10.1378/chest.08-2281}.
 
 \bibitem[\citeproctext]{ref-lindsay_1967}
 Lindsay, Philip G. 1967. {``The Half-and-Half Nail.''} \emph{Archives of
@@ -61510,6 +65039,12 @@ Is a Valuable Bedside Tool for Detecting Dyssynergic Defecation: A
 Diagnostic Study and a Meta-Analysis.''} \emph{Canadian Journal of
 Gastroenterology and Hepatology} 2021: 5685610.
 \url{https://doi.org/10.1155/2021/5685610}.
+
+\bibitem[\citeproctext]{ref-llamas_alvarez_2017}
+Llamas-Álvarez, Ana M., Eva M. Tenza-Lozano, and Jaime Latour-Pérez.
+2017. {``Diaphragm and Lung Ultrasound to Predict Weaning Outcome:
+Systematic Review and Meta-Analysis.''} \emph{Chest} 152 (6): 1140--50.
+\url{https://doi.org/10.1016/j.chest.2017.08.028}.
 
 \bibitem[\citeproctext]{ref-lok_2020}
 Lok, Charmaine E., Thomas S. Huber, Timmy Lee, et al. 2020. {``{KDOQI}
@@ -61843,6 +65378,12 @@ Meningitis in Adults.''} \emph{The American Journal of Emergency
 Medicine} 32 (1): 24--28.
 \url{https://doi.org/10.1016/j.ajem.2013.09.012}.
 
+\bibitem[\citeproctext]{ref-nazerian_2014}
+Nazerian, Peiman, Simone Vanni, Giovanni Volpicelli, et al. 2014.
+{``Accuracy of Point-of-Care Multiorgan Ultrasonography for the
+Diagnosis of Pulmonary Embolism.''} \emph{Chest} 145 (5): 950--57.
+\url{https://doi.org/10.1378/chest.13-1087}.
+
 \bibitem[\citeproctext]{ref-nelson_2003}
 Nelson, Caleb P., John F. Williams, and David A. Bloom. 2003. {``The
 Cremasteric Reflex: A Useful but Imperfect Sign in Testicular
@@ -61901,6 +65442,13 @@ Digital Rectal Examination Scoring System (DRESS).''} \emph{Diseases of
 the Colon \& Rectum} 53 (12): 1656--60.
 \url{https://doi.org/10.1007/DCR.0b013e3181f23c85}.
 
+\bibitem[\citeproctext]{ref-orso_2018}
+Orso, Daniele, Nicola Guglielmo, and Roberto Copetti. 2018. {``Lung
+Ultrasound in Diagnosing Pneumonia in the Emergency Department: A
+Systematic Review and Meta-Analysis.''} \emph{European Journal of
+Emergency Medicine} 25 (5): 312--21.
+\url{https://doi.org/10.1097/MEJ.0000000000000517}.
+
 \bibitem[\citeproctext]{ref-padilla_2000}
 Padilla, Luis A., David M. Radosevich, and Magdy P. Milad. 2000.
 {``Accuracy of the Pelvic Examination in Detecting Adnexal Masses.''}
@@ -61928,6 +65476,19 @@ Cardiovascular Imaging} 12 (9): 1835--48.
 Pemberton, Hugh S. 1946. {``Sign of Submerged Goitre.''} \emph{The
 Lancet} 248 (6423): 509.
 \url{https://doi.org/10.1016/S0140-6736(46)91790-4}.
+
+\bibitem[\citeproctext]{ref-perera_2010}
+Perera, Philips, Thomas Mailhot, David Riley, and Diku Mandavia. 2010.
+{``The {RUSH} Exam: Rapid Ultrasound in {SH}ock in the Evaluation of the
+Critically Ill.''} \emph{Emergency Medicine Clinics of North America} 28
+(1): 29--56. \url{https://doi.org/10.1016/j.emc.2009.09.010}.
+
+\bibitem[\citeproctext]{ref-picano_2006}
+Picano, Eugenio, Francesca Frassi, Eustachio Agricola, Suzana Gligorova,
+Luna Gargani, and Gaetano Mottola. 2006. {``Ultrasound Lung Comets: A
+Clinically Useful Sign of Extravascular Lung Water.''} \emph{Journal of
+the American Society of Echocardiography} 19 (3): 356--63.
+\url{https://doi.org/10.1016/j.echo.2005.05.019}.
 
 \bibitem[\citeproctext]{ref-piccoli_1994}
 Piccoli, Antonio, Barbara Rossi, Luana Pillon, and Giuseppe Bucciante.
@@ -62116,6 +65677,20 @@ Validation and Final Selection.''} \emph{Annals of the Rheumatic
 Diseases} 68 (6): 777--83.
 \url{https://doi.org/10.1136/ard.2009.108233}.
 
+\bibitem[\citeproctext]{ref-salamonsen_2014}
+Salamonsen, Matthew R., Andrew K. C. Lo, Arnold C. T. Ng, Farzad
+Bashirzadeh, William Y. S. Wang, and David I. K. Fielding. 2014.
+{``Novel Use of Pleural Ultrasound Can Identify Malignant Entrapped Lung
+Prior to Effusion Drainage.''} \emph{Chest} 146 (5): 1286--93.
+\url{https://doi.org/10.1378/chest.13-2876}.
+
+\bibitem[\citeproctext]{ref-salamonsen_2013}
+Salamonsen, Matthew, Karen Dobeli, David McGrath, et al. 2013.
+{``Physician-Performed Ultrasound Can Accurately Screen for a Vulnerable
+Intercostal Artery Prior to Chest Drainage Procedures.''}
+\emph{Respirology} 18 (6): 942--47.
+\url{https://doi.org/10.1111/resp.12088}.
+
 \bibitem[\citeproctext]{ref-salonia_2025}
 Salonia, Andrea, Carlo Bettocchi, Paolo Capogrosso, et al. 2025.
 {``European Association of Urology Guidelines on Sexual and Reproductive
@@ -62300,6 +65875,24 @@ Adjunct to Recent Clinically Based Nodal Classifications.''}
 \emph{Archives of Otolaryngology--Head \& Neck Surgery} 125 (4):
 388--96. \url{https://doi.org/10.1001/archotol.125.4.388}.
 
+\bibitem[\citeproctext]{ref-soni_2019}
+Soni, Nilam J., Robert Arntfield, and Pierre Kory. 2019.
+\emph{Point-of-Care Ultrasound}. 2nd ed. Elsevier.
+
+\bibitem[\citeproctext]{ref-soummer_2012}
+Soummer, Alexis, Sébastien Perbet, Hélène Brisson, et al. 2012.
+{``Ultrasound Assessment of Lung Aeration Loss During a Successful
+Weaning Trial Predicts Postextubation Distress.''} \emph{Critical Care
+Medicine} 40 (7): 2064--72.
+\url{https://doi.org/10.1097/CCM.0b013e31824e68ae}.
+
+\bibitem[\citeproctext]{ref-spadaro_2016}
+Spadaro, Savino, Salvatore Grasso, Tommaso Mauri, et al. 2016. {``Can
+Diaphragmatic Ultrasonography Performed During the {T}-Tube Trial
+Predict Weaning Failure? The Role of Diaphragmatic Rapid Shallow
+Breathing Index.''} \emph{Critical Care} 20 (1): 305.
+\url{https://doi.org/10.1186/s13054-016-1479-y}.
+
 \bibitem[\citeproctext]{ref-sparks_2010}
 Sparks, Daniel, David Chase, Bradley Heaton, Linda Coughlin, and Jitesh
 Metha. 2010. {``Rectal Trauma and Associated Hemorrhage with the Use of
@@ -62318,6 +65911,12 @@ Spodick, David H. 1976. {``Differential Characteristics of the
 Electrocardiogram in Early Repolarization and Acute Pericarditis.''}
 \emph{New England Journal of Medicine} 295 (10): 523--26.
 \url{https://doi.org/10.1056/NEJM197609022951002}.
+
+\bibitem[\citeproctext]{ref-squizzato_2013}
+Squizzato, Alessandro, Elena Rancan, Francesco Dentali, et al. 2013.
+{``Diagnostic Accuracy of Lung Ultrasound for Pulmonary Embolism: A
+Systematic Review and Meta-Analysis.''} \emph{Journal of Thrombosis and
+Haemostasis} 11 (7): 1269--78. \url{https://doi.org/10.1111/jth.12232}.
 
 \bibitem[\citeproctext]{ref-srinivas_2023}
 Srinivas, Sujatha, and Stephen W. Leslie. 2023. {``Torsion of the
@@ -62347,6 +65946,12 @@ Stevens, Dennis L., Alan L. Bisno, Henry F. Chambers, et al. 2014.
 Tissue Infections: 2014 Update by the Infectious Diseases Society of
 America.''} \emph{Clinical Infectious Diseases} 59 (2): e10--52.
 \url{https://doi.org/10.1093/cid/ciu296}.
+
+\bibitem[\citeproctext]{ref-stevenson_1989}
+Stevenson, Lynne W., and Joseph K. Perloff. 1989. {``The Limited
+Reliability of Physical Signs for Estimating Hemodynamics in Chronic
+Heart Failure.''} \emph{JAMA} 261 (6): 884--88.
+\url{https://doi.org/10.1001/jama.1989.03420060100040}.
 
 \bibitem[\citeproctext]{ref-straus_2000}
 Straus, Sharon E., Finlay A. McAlister, David L. Sackett, and Jonathan
@@ -62499,6 +66104,12 @@ Udell, Jacob A., Charlie S. Wang, Jill Tinmouth, et al. 2012. {``Does
 This Patient with Liver Disease Have Cirrhosis?''} \emph{JAMA} 307 (8):
 832--42. \url{https://doi.org/10.1001/jama.2012.186}.
 
+\bibitem[\citeproctext]{ref-umpierrez_2024}
+Umpierrez, Guillermo E., Georgia M. Davis, Nuha A. ElSayed, et al. 2024.
+{``Hyperglycemic Crises in Adults with Diabetes: A Consensus Report.''}
+\emph{Diabetes Care} 47 (8): 1257--75.
+\url{https://doi.org/10.2337/dci24-0032}.
+
 \bibitem[\citeproctext]{ref-uzun_2006}
 Uzun, Soner, and Murat Durdu. 2006. {``The Specificity and Sensitivity
 of {Nikolskiy} Sign in the Diagnosis of Pemphigus.''} \emph{Journal of
@@ -62510,6 +66121,11 @@ Vahanian, Alec, Friedhelm Beyersdorf, Fabien Praz, et al. 2022. {``2021
 {ESC/EACTS} Guidelines for the Management of Valvular Heart Disease.''}
 \emph{European Heart Journal} 43 (7): 561--632.
 \url{https://doi.org/10.1093/eurheartj/ehab395}.
+
+\bibitem[\citeproctext]{ref-venkata_sai_2005}
+Venkata Sai, P. M., Bhawna Dev, and Ramesh Krishnan. 2005. {``Role of
+Ultrasound in Dengue Fever.''} \emph{The British Journal of Radiology}
+78 (929): 416--18. \url{https://doi.org/10.1259/bjr/54704044}.
 
 \bibitem[\citeproctext]{ref-vereckei_2008}
 Vereckei, András, Gábor Duray, Gábor Szénási, Gregory T. Altemose, and
@@ -62551,6 +66167,18 @@ B. Hall, and John P. Kress. 2006. {``Usefulness of the External Jugular
 Vein Examination in Detecting Abnormal Central Venous Pressure in
 Critically Ill Patients.''} \emph{Archives of Internal Medicine} 166
 (19): 2132--37. \url{https://doi.org/10.1001/archinte.166.19.2132}.
+
+\bibitem[\citeproctext]{ref-volkert_2019}
+Volkert, Dorothee, Anne Marie Beck, Tommy Cederholm, et al. 2019.
+{``{ESPEN} Guideline on Clinical Nutrition and Hydration in
+Geriatrics.''} \emph{Clinical Nutrition} 38 (1): 10--47.
+\url{https://doi.org/10.1016/j.clnu.2018.05.024}.
+
+\bibitem[\citeproctext]{ref-volpicelli_2012}
+Volpicelli, Giovanni, Mahmoud Elbarbary, Michael Blaivas, et al. 2012.
+{``International Evidence-Based Recommendations for Point-of-Care Lung
+Ultrasound.''} \emph{Intensive Care Medicine} 38 (4): 577--91.
+\url{https://doi.org/10.1007/s00134-012-2513-4}.
 
 \bibitem[\citeproctext]{ref-vrints_2024}
 Vrints, Christiaan, Felicita Andreotti, Konstantinos C. Koskinas, et al.
@@ -62649,6 +66277,11 @@ Wells, Philip S., David R. Anderson, Marc Rodger, et al. 2003.
 {``Evaluation of {D}-Dimer in the Diagnosis of Suspected Deep-Vein
 Thrombosis.''} \emph{New England Journal of Medicine} 349 (13):
 1227--35. \url{https://doi.org/10.1056/NEJMoa023153}.
+
+\bibitem[\citeproctext]{ref-wiersinga_2018}
+Wiersinga, W. Joost, Harjeet S. Virk, Alfredo G. Torres, et al. 2018.
+{``Melioidosis.''} \emph{Nature Reviews Disease Primers} 4: 17107.
+\url{https://doi.org/10.1038/nrdp.2017.107}.
 
 \bibitem[\citeproctext]{ref-wigley_2016}
 Wigley, Fredrick M., and Nicholas A. Flavahan. 2016. {``Raynaud's
@@ -62767,10 +66400,24 @@ Neuro-Osteoarthropathy in Persons with Diabetes Mellitus ({IWGDF}
 2023).''} \emph{Diabetes/Metabolism Research and Reviews} 40 (3): e3646.
 \url{https://doi.org/10.1002/dmrr.3646}.
 
+\bibitem[\citeproctext]{ref-yang_1992}
+Yang, Pan-Chyr, Kwen-Tay Luh, Dun-Bing Chang, Huey-Dong Wu, Chong-Jen
+Yu, and Sow-Hsong Kuo. 1992. {``Value of Sonography in Determining the
+Nature of Pleural Effusion: Analysis of 320 Cases.''} \emph{American
+Journal of Roentgenology} 159 (1): 29--33.
+\url{https://doi.org/10.2214/ajr.159.1.1609716}.
+
 \bibitem[\citeproctext]{ref-yen_2020}
 Yen, Lam Minh, and C. Louise Thwaites. 2019. {``Tetanus.''} \emph{The
 Lancet} 393 (10181): 1657--68.
 \url{https://doi.org/10.1016/S0140-6736(18)33131-3}.
+
+\bibitem[\citeproctext]{ref-zambon_2017}
+Zambon, Massimo, Massimiliano Greco, Speranza Bocchino, Luca Cabrini,
+Paolo F. Beccaria, and Alberto Zangrillo. 2017. {``Assessment of
+Diaphragmatic Dysfunction in the Critically Ill Patient with Ultrasound:
+A Systematic Review.''} \emph{Intensive Care Medicine} 43 (1): 29--38.
+\url{https://doi.org/10.1007/s00134-016-4524-z}.
 
 \bibitem[\citeproctext]{ref-zeppenfeld_2022}
 Zeppenfeld, Katja, Jacob Tfelt-Hansen, Marta de Riva, et al. 2022.
