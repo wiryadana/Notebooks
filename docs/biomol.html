@@ -1,0 +1,1749 @@
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml" lang="en" xml:lang="en"><head>
+
+<meta charset="utf-8">
+<meta name="generator" content="quarto-1.9.38">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+
+
+<title>78&nbsp; Biologi Molekular – The Wiryadana's Notebook</title>
+<style>
+/* Default styles provided by pandoc.
+** See https://pandoc.org/MANUAL.html#variables-for-html for config info.
+*/
+code{white-space: pre-wrap;}
+span.smallcaps{font-variant: small-caps;}
+div.columns{display: flex; gap: min(4vw, 1.5em);}
+div.column{flex: auto; overflow-x: auto;}
+div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
+ul.task-list{list-style: none;}
+ul.task-list li input[type="checkbox"] {
+  width: 0.8em;
+  margin: 0 0.8em 0.2em -1em; /* quarto-specific, see https://github.com/quarto-dev/quarto-cli/issues/4556 */ 
+  vertical-align: middle;
+}
+</style>
+
+
+<script src="site_libs/quarto-nav/quarto-nav.js"></script>
+<script src="site_libs/quarto-nav/headroom.min.js"></script>
+<script src="site_libs/clipboard/clipboard.min.js"></script>
+<script src="site_libs/quarto-search/autocomplete.umd.js"></script>
+<script src="site_libs/quarto-search/fuse.min.js"></script>
+<script src="site_libs/quarto-search/quarto-search.js"></script>
+<meta name="quarto:offset" content="./">
+<link href="./metpen.html" rel="next">
+<link href="./tidyverse_ggplot.html" rel="prev">
+<script src="site_libs/quarto-html/quarto.js" type="module"></script>
+<script src="site_libs/quarto-html/tabsets/tabsets.js" type="module"></script>
+<script src="site_libs/quarto-html/popper.min.js"></script>
+<script src="site_libs/quarto-html/tippy.umd.min.js"></script>
+<script src="site_libs/quarto-html/anchor.min.js"></script>
+<link href="site_libs/quarto-html/tippy.css" rel="stylesheet">
+<link href="site_libs/quarto-html/quarto-syntax-highlighting-15634bcf2e68342d4ad2dfa704d543f6.css" rel="stylesheet" class="quarto-color-scheme" id="quarto-text-highlighting-styles">
+<link href="site_libs/quarto-html/quarto-syntax-highlighting-dark-0a6b7249c26820e032cb0bd839ff02b1.css" rel="stylesheet" class="quarto-color-scheme quarto-color-alternate" id="quarto-text-highlighting-styles">
+<link href="site_libs/quarto-html/quarto-syntax-highlighting-15634bcf2e68342d4ad2dfa704d543f6.css" rel="stylesheet" class="quarto-color-scheme-extra" id="quarto-text-highlighting-styles">
+<script src="site_libs/bootstrap/bootstrap.min.js"></script>
+<link href="site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
+<link href="site_libs/bootstrap/bootstrap-e2ef2a414d176e2a59a38d0e6f4b33df.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme" id="quarto-bootstrap" data-mode="light">
+<link href="site_libs/bootstrap/bootstrap-dark-ca0b4324751258cbd6e78ba1d30b895c.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme quarto-color-alternate" id="quarto-bootstrap" data-mode="dark">
+<link href="site_libs/bootstrap/bootstrap-e2ef2a414d176e2a59a38d0e6f4b33df.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme-extra" id="quarto-bootstrap" data-mode="light">
+<script id="quarto-search-options" type="application/json">{
+  "location": "sidebar",
+  "copy-button": false,
+  "collapse-after": 3,
+  "panel-placement": "start",
+  "type": "textbox",
+  "limit": 50,
+  "keyboard-shortcut": [
+    "f",
+    "/",
+    "s"
+  ],
+  "show-item-context": false,
+  "language": {
+    "search-no-results-text": "No results",
+    "search-matching-documents-text": "matching documents",
+    "search-copy-link-title": "Copy link to search",
+    "search-hide-matches-text": "Hide additional matches",
+    "search-more-match-text": "more match in this document",
+    "search-more-matches-text": "more matches in this document",
+    "search-clear-button-title": "Clear",
+    "search-text-placeholder": "",
+    "search-detached-cancel-button-title": "Cancel",
+    "search-submit-button-title": "Submit",
+    "search-label": "Search"
+  }
+}</script>
+<link href="site_libs/htmltools-fill-0.5.9/fill.css" rel="stylesheet">
+
+<script src="site_libs/htmlwidgets-1.6.4/htmlwidgets.js"></script>
+
+<script src="site_libs/viz-1.8.2/viz.js"></script>
+
+<link href="site_libs/DiagrammeR-styles-0.2/styles.css" rel="stylesheet">
+
+<script src="site_libs/grViz-binding-1.0.12/grViz.js"></script>
+
+<meta name="referrer" content="strict-origin-when-cross-origin">
+
+
+<link rel="stylesheet" href="styles.css">
+</head>
+
+<body class="nav-sidebar docked quarto-light"><script id="quarto-html-before-body" type="application/javascript">
+    const toggleBodyColorMode = (bsSheetEl) => {
+      const mode = bsSheetEl.getAttribute("data-mode");
+      const bodyEl = window.document.querySelector("body");
+      if (mode === "dark") {
+        bodyEl.classList.add("quarto-dark");
+        bodyEl.classList.remove("quarto-light");
+      } else {
+        bodyEl.classList.add("quarto-light");
+        bodyEl.classList.remove("quarto-dark");
+      }
+    }
+    const toggleBodyColorPrimary = () => {
+      const bsSheetEl = window.document.querySelector("link#quarto-bootstrap:not([rel=disabled-stylesheet])");
+      if (bsSheetEl) {
+        toggleBodyColorMode(bsSheetEl);
+      }
+    }
+    const setColorSchemeToggle = (alternate) => {
+      const toggles = window.document.querySelectorAll('.quarto-color-scheme-toggle');
+      for (let i=0; i < toggles.length; i++) {
+        const toggle = toggles[i];
+        if (toggle) {
+          if (alternate) {
+            toggle.classList.add("alternate");
+          } else {
+            toggle.classList.remove("alternate");
+          }
+        }
+      }
+    };
+    const toggleColorMode = (alternate) => {
+      // Switch the stylesheets
+      const primaryStylesheets = window.document.querySelectorAll('link.quarto-color-scheme:not(.quarto-color-alternate)');
+      const alternateStylesheets = window.document.querySelectorAll('link.quarto-color-scheme.quarto-color-alternate');
+      manageTransitions('#quarto-margin-sidebar .nav-link', false);
+      if (alternate) {
+        // note: dark is layered on light, we don't disable primary!
+        enableStylesheet(alternateStylesheets);
+        for (const sheetNode of alternateStylesheets) {
+          if (sheetNode.id === "quarto-bootstrap") {
+            toggleBodyColorMode(sheetNode);
+          }
+        }
+      } else {
+        disableStylesheet(alternateStylesheets);
+        enableStylesheet(primaryStylesheets)
+        toggleBodyColorPrimary();
+      }
+      manageTransitions('#quarto-margin-sidebar .nav-link', true);
+      // Switch the toggles
+      setColorSchemeToggle(alternate)
+      // Hack to workaround the fact that safari doesn't
+      // properly recolor the scrollbar when toggling (#1455)
+      if (navigator.userAgent.indexOf('Safari') > 0 && navigator.userAgent.indexOf('Chrome') == -1) {
+        manageTransitions("body", false);
+        window.scrollTo(0, 1);
+        setTimeout(() => {
+          window.scrollTo(0, 0);
+          manageTransitions("body", true);
+        }, 40);
+      }
+    }
+    const disableStylesheet = (stylesheets) => {
+      for (let i=0; i < stylesheets.length; i++) {
+        const stylesheet = stylesheets[i];
+        stylesheet.rel = 'disabled-stylesheet';
+      }
+    }
+    const enableStylesheet = (stylesheets) => {
+      for (let i=0; i < stylesheets.length; i++) {
+        const stylesheet = stylesheets[i];
+        if(stylesheet.rel !== 'stylesheet') { // for Chrome, which will still FOUC without this check
+          stylesheet.rel = 'stylesheet';
+        }
+      }
+    }
+    const manageTransitions = (selector, allowTransitions) => {
+      const els = window.document.querySelectorAll(selector);
+      for (let i=0; i < els.length; i++) {
+        const el = els[i];
+        if (allowTransitions) {
+          el.classList.remove('notransition');
+        } else {
+          el.classList.add('notransition');
+        }
+      }
+    }
+    const isFileUrl = () => {
+      return window.location.protocol === 'file:';
+    }
+    const hasAlternateSentinel = () => {
+      let styleSentinel = getColorSchemeSentinel();
+      if (styleSentinel !== null) {
+        return styleSentinel === "alternate";
+      } else {
+        return false;
+      }
+    }
+    const setStyleSentinel = (alternate) => {
+      const value = alternate ? "alternate" : "default";
+      if (!isFileUrl()) {
+        window.localStorage.setItem("quarto-color-scheme", value);
+      } else {
+        localAlternateSentinel = value;
+      }
+    }
+    const getColorSchemeSentinel = () => {
+      if (!isFileUrl()) {
+        const storageValue = window.localStorage.getItem("quarto-color-scheme");
+        return storageValue != null ? storageValue : localAlternateSentinel;
+      } else {
+        return localAlternateSentinel;
+      }
+    }
+    const toggleGiscusIfUsed = (isAlternate, darkModeDefault) => {
+      const baseTheme = document.querySelector('#giscus-base-theme')?.value ?? 'light';
+      const alternateTheme = document.querySelector('#giscus-alt-theme')?.value ?? 'dark';
+      let newTheme = '';
+      if(authorPrefersDark) {
+        newTheme = isAlternate ? baseTheme : alternateTheme;
+      } else {
+        newTheme = isAlternate ? alternateTheme : baseTheme;
+      }
+      const changeGiscusTheme = () => {
+        // From: https://github.com/giscus/giscus/issues/336
+        const sendMessage = (message) => {
+          const iframe = document.querySelector('iframe.giscus-frame');
+          if (!iframe) return;
+          iframe.contentWindow.postMessage({ giscus: message }, 'https://giscus.app');
+        }
+        sendMessage({
+          setConfig: {
+            theme: newTheme
+          }
+        });
+      }
+      const isGiscussLoaded = window.document.querySelector('iframe.giscus-frame') !== null;
+      if (isGiscussLoaded) {
+        changeGiscusTheme();
+      }
+    };
+    const authorPrefersDark = false;
+    const darkModeDefault = authorPrefersDark;
+      document.querySelector('link#quarto-text-highlighting-styles.quarto-color-scheme-extra').rel = 'disabled-stylesheet';
+      document.querySelector('link#quarto-bootstrap.quarto-color-scheme-extra').rel = 'disabled-stylesheet';
+    let localAlternateSentinel = darkModeDefault ? 'alternate' : 'default';
+    // Dark / light mode switch
+    window.quartoToggleColorScheme = () => {
+      // Read the current dark / light value
+      let toAlternate = !hasAlternateSentinel();
+      toggleColorMode(toAlternate);
+      setStyleSentinel(toAlternate);
+      toggleGiscusIfUsed(toAlternate, darkModeDefault);
+      window.dispatchEvent(new Event('resize'));
+    };
+    // Switch to dark mode if need be
+    if (hasAlternateSentinel()) {
+      toggleColorMode(true);
+    } else {
+      toggleColorMode(false);
+    }
+  </script>
+
+<div id="quarto-search-results"></div>
+  <header id="quarto-header" class="headroom fixed-top">
+  <nav class="quarto-secondary-nav">
+    <div class="container-fluid d-flex">
+      <button type="button" class="quarto-btn-toggle btn" data-bs-toggle="collapse" role="button" data-bs-target=".quarto-sidebar-collapse-item" aria-controls="quarto-sidebar" aria-expanded="false" aria-label="Toggle sidebar navigation" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">
+        <i class="bi bi-layout-text-sidebar-reverse"></i>
+      </button>
+        <nav class="quarto-page-breadcrumbs" aria-label="breadcrumb"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="./biomol.html">mkdu</a></li><li class="breadcrumb-item"><a href="./biomol.html"><span class="chapter-number">78</span>&nbsp; <span class="chapter-title">Biologi Molekular</span></a></li></ol></nav>
+        <a class="flex-grow-1" role="navigation" data-bs-toggle="collapse" data-bs-target=".quarto-sidebar-collapse-item" aria-controls="quarto-sidebar" aria-expanded="false" aria-label="Toggle sidebar navigation" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">      
+        </a>
+      <button type="button" class="btn quarto-search-button" aria-label="Search" onclick="window.quartoOpenSearch();">
+        <i class="bi bi-search"></i>
+      </button>
+    </div>
+  </nav>
+</header>
+<!-- content -->
+<div id="quarto-content" class="quarto-container page-columns page-rows-contents page-layout-article">
+<!-- sidebar -->
+  <nav id="quarto-sidebar" class="sidebar collapse collapse-horizontal quarto-sidebar-collapse-item sidebar-navigation docked overflow-auto">
+    <div class="pt-lg-2 mt-2 text-left sidebar-header">
+    <div class="sidebar-title mb-0 py-0">
+      <a href="./">The Wiryadana’s Notebook</a> 
+        <div class="sidebar-tools-main tools-wide">
+    <a href="https://github.com/wiryadana/the_wiryadana_notebooks" title="Source Code" class="quarto-navigation-tool px-1" aria-label="Source Code"><i class="bi bi-github"></i></a>
+    <a href="./The-Wiryadana-s-Notebook.pdf" title="Download PDF" class="quarto-navigation-tool px-1" aria-label="Download PDF"><i class="bi bi-file-pdf"></i></a>
+    <div class="dropdown">
+      <a href="" title="Share" id="quarto-navigation-tool-dropdown-0" class="quarto-navigation-tool dropdown-toggle px-1" data-bs-toggle="dropdown" aria-expanded="false" role="link" aria-label="Share"><i class="bi bi-share"></i></a>
+      <ul class="dropdown-menu" aria-labelledby="quarto-navigation-tool-dropdown-0">
+          <li>
+            <a class="dropdown-item sidebar-tools-main-item" href="https://twitter.com/intent/tweet?url=|url|">
+              <i class="bi bi-twitter pe-1"></i>
+            Twitter
+            </a>
+          </li>
+          <li>
+            <a class="dropdown-item sidebar-tools-main-item" href="https://www.linkedin.com/sharing/share-offsite/?url=|url|">
+              <i class="bi bi-linkedin pe-1"></i>
+            LinkedIn
+            </a>
+          </li>
+          <li>
+            <a class="dropdown-item sidebar-tools-main-item" href="https://www.facebook.com/sharer/sharer.php?u=|url|">
+              <i class="bi bi-facebook pe-1"></i>
+            Facebook
+            </a>
+          </li>
+      </ul>
+    </div>
+  <a href="" class="quarto-color-scheme-toggle quarto-navigation-tool  px-1" onclick="window.quartoToggleColorScheme(); return false;" title="Toggle dark mode"><i class="bi"></i></a>
+</div>
+    </div>
+      </div>
+        <div class="mt-2 flex-shrink-0 align-items-center">
+        <div class="sidebar-search">
+        <div id="quarto-search" class="" title="Search"></div>
+        </div>
+        </div>
+    <div class="sidebar-menu-container"> 
+    <ul class="list-unstyled mt-1">
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./index.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Preface</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./intro.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">1</span>&nbsp; <span class="chapter-title">Introduction</span></span></a>
+  </div>
+</li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <a class="sidebar-item-text sidebar-link text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-1" role="navigation" aria-expanded="true">
+ <span class="menu-text">Physical_examination</span></a>
+          <a class="sidebar-item-toggle text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-1" role="navigation" aria-expanded="true" aria-label="Toggle section">
+            <i class="bi bi-chevron-right ms-2"></i>
+          </a> 
+      </div>
+      <ul id="quarto-sidebar-section-1" class="collapse list-unstyled sidebar-section depth1 show">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./head_ENT_neurology_exam.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">2</span>&nbsp; <span class="chapter-title">Head, ENT &amp; Neurological Physical Examination</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./mouth_exam.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">3</span>&nbsp; <span class="chapter-title">Mouth, Oral Cavity &amp; Oropharyngeal Physical Examination</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./neck_exam.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">4</span>&nbsp; <span class="chapter-title">Neck Physical Examination</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./thoracic_exam.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">5</span>&nbsp; <span class="chapter-title">Thoracic Physical Examination</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./abdominal_exam.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">6</span>&nbsp; <span class="chapter-title">Abdominal Physical Examination</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./pelvis_gynecology_exam.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">7</span>&nbsp; <span class="chapter-title">Female Pelvic, Gynecologic &amp; Bedside Obstetric Physical Examination</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./male_genital_exam.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">8</span>&nbsp; <span class="chapter-title">Male Genital &amp; Urological Physical Examination</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./anorectal_exam.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">9</span>&nbsp; <span class="chapter-title">Anorectal Physical Examination</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./upper_extremity_exam.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">10</span>&nbsp; <span class="chapter-title">Upper Extremity Physical Examination</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./lower_extremity_exam.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">11</span>&nbsp; <span class="chapter-title">Lower Extremity Physical Examination</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./back_exam.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">12</span>&nbsp; <span class="chapter-title">Back, Spine &amp; Flank Physical Examination</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./skin_exam.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">13</span>&nbsp; <span class="chapter-title">Skin, Hair, Nails &amp; Mucocutaneous Physical Examination</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./movement_exam.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">14</span>&nbsp; <span class="chapter-title">Gait, Posture, Motor System &amp; Movement Disorders Physical Examination</span></span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <a class="sidebar-item-text sidebar-link text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-2" role="navigation" aria-expanded="true">
+ <span class="menu-text">supporting_exam</span></a>
+          <a class="sidebar-item-toggle text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-2" role="navigation" aria-expanded="true" aria-label="Toggle section">
+            <i class="bi bi-chevron-right ms-2"></i>
+          </a> 
+      </div>
+      <ul id="quarto-sidebar-section-2" class="collapse list-unstyled sidebar-section depth1 show">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./brain_imaging.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">15</span>&nbsp; <span class="chapter-title">Brain Imaging</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./fundoscopy.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">16</span>&nbsp; <span class="chapter-title">Fundoscopy Examination</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./neck_USG.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">17</span>&nbsp; <span class="chapter-title">Neck USG</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./thoracic_imaging.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">18</span>&nbsp; <span class="chapter-title">Thoracic and Cardiac Imaging</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./thoracic_usg.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">19</span>&nbsp; <span class="chapter-title">Thoracic &amp; Lung Ultrasonography</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./bronchoscopy.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">20</span>&nbsp; <span class="chapter-title">Bronchoscopy</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./thoracoscopy.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">21</span>&nbsp; <span class="chapter-title">Thoracoscopy</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./respirometry.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">22</span>&nbsp; <span class="chapter-title">Respirometry</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./electrocardiography.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">23</span>&nbsp; <span class="chapter-title">Electrocardiography</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./echocardiography.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">24</span>&nbsp; <span class="chapter-title">Echocardiography</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./coronary_angiography.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">25</span>&nbsp; <span class="chapter-title">Coronary Angiography</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./abdominal_imaging.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">26</span>&nbsp; <span class="chapter-title">Abdominal Imaging</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./abdominal_usg.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">27</span>&nbsp; <span class="chapter-title">Abdominal USG</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./uppergi_endoscopy.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">28</span>&nbsp; <span class="chapter-title">Upper Gastrointestinal Endoscopy</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./lowergi_endoscopy.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">29</span>&nbsp; <span class="chapter-title">Lower Gastrointestinal Endoscopy</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./eus.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">30</span>&nbsp; <span class="chapter-title">Endoscopic Ultrasound</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./ercp.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">31</span>&nbsp; <span class="chapter-title">Endoscopy Retrograde Cholangiopancreatography</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./pelvic_imaging.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">32</span>&nbsp; <span class="chapter-title">Pelvic Imaging</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./gynecologic_usg.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">33</span>&nbsp; <span class="chapter-title">Gynecology USG</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./obstetric_usg.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">34</span>&nbsp; <span class="chapter-title">Obstetric USG</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./peripheral_vascular_imaging.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">35</span>&nbsp; <span class="chapter-title">Peripheral Vascular Imaging</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./peripheral_vascular_usg.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">36</span>&nbsp; <span class="chapter-title">Peripheral Vascular USG</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./handheld_dopler_ABI.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">37</span>&nbsp; <span class="chapter-title">Handheld Doppler &amp; Ankle-brachial Index Examination</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./Musculoskeletal_usg.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">38</span>&nbsp; <span class="chapter-title">Musculoskeletal USG</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./BMD_exam.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">39</span>&nbsp; <span class="chapter-title">Bone Mineral Density Examination</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./BIA_exam.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">40</span>&nbsp; <span class="chapter-title">Body Impedance Analysis Examination</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./handgrip_exam.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">41</span>&nbsp; <span class="chapter-title">Handgrip Examination</span></span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <a class="sidebar-item-text sidebar-link text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-3" role="navigation" aria-expanded="true">
+ <span class="menu-text">Special Measure</span></a>
+          <a class="sidebar-item-toggle text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-3" role="navigation" aria-expanded="true" aria-label="Toggle section">
+            <i class="bi bi-chevron-right ms-2"></i>
+          </a> 
+      </div>
+      <ul id="quarto-sidebar-section-3" class="collapse list-unstyled sidebar-section depth1 show">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./volume_status_assessment.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">42</span>&nbsp; <span class="chapter-title">Volume Status Assessment</span></span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <a class="sidebar-item-text sidebar-link text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-4" role="navigation" aria-expanded="true">
+ <span class="menu-text">internal_medicine</span></a>
+          <a class="sidebar-item-toggle text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-4" role="navigation" aria-expanded="true" aria-label="Toggle section">
+            <i class="bi bi-chevron-right ms-2"></i>
+          </a> 
+      </div>
+      <ul id="quarto-sidebar-section-4" class="collapse list-unstyled sidebar-section depth1 show">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./critical_care.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">43</span>&nbsp; <span class="chapter-title">Emergency &amp; Intensive Care Medicine</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./hematology_oncology.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">44</span>&nbsp; <span class="chapter-title">Hematology &amp; Medical Oncology</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./allergy_imunology.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">45</span>&nbsp; <span class="chapter-title">Allergy &amp; Immunology</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./rheumatology.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">46</span>&nbsp; <span class="chapter-title">Rheumatology</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./infectious_disease.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">47</span>&nbsp; <span class="chapter-title">Infectious Disease</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./cardiology.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">48</span>&nbsp; <span class="chapter-title">Cardiology &amp; Vascular Medicine</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./respirology.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">49</span>&nbsp; <span class="chapter-title">Respiratory Medicine</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./nefrology.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">50</span>&nbsp; <span class="chapter-title">Nefrology &amp; urology</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./gastroenterology_hepatology.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">51</span>&nbsp; <span class="chapter-title">Gastroenterology &amp; Hepatology</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./endocrine_metabolism.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">52</span>&nbsp; <span class="chapter-title">Endocrine &amp; Metabolism</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./psychosomatic.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">53</span>&nbsp; <span class="chapter-title">Psychosomatic Medicine</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./geriatry.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">54</span>&nbsp; <span class="chapter-title">Geriatry</span></span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <a class="sidebar-item-text sidebar-link text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-5" role="navigation" aria-expanded="true">
+ <span class="menu-text">others</span></a>
+          <a class="sidebar-item-toggle text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-5" role="navigation" aria-expanded="true" aria-label="Toggle section">
+            <i class="bi bi-chevron-right ms-2"></i>
+          </a> 
+      </div>
+      <ul id="quarto-sidebar-section-5" class="collapse list-unstyled sidebar-section depth1 show">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./clinical_nutrition.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">55</span>&nbsp; <span class="chapter-title">Clinical Nutrition</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./surgery.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">56</span>&nbsp; <span class="chapter-title">Surgery</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./neurology.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">57</span>&nbsp; <span class="chapter-title">neurology</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./anesthesiology.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">58</span>&nbsp; <span class="chapter-title">Perioperative Consultation &amp; Anesthesia</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./obgyn.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">59</span>&nbsp; <span class="chapter-title">Obstetric &amp; Gynecology</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./dermatology.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">60</span>&nbsp; <span class="chapter-title">Dermato-venereology</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./poison_drugs.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">61</span>&nbsp; <span class="chapter-title">Poison, Envenomation and Drug Overdose</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./enviromental.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">62</span>&nbsp; <span class="chapter-title">Disease due to Enviromental Exposure</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./travel_medicine.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">63</span>&nbsp; <span class="chapter-title">Travel Medicine</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./radiology.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">64</span>&nbsp; <span class="chapter-title">Radiology</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./anatomical_pathology.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">65</span>&nbsp; <span class="chapter-title">Anatomical Pathology</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./clinical_pathology.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">66</span>&nbsp; <span class="chapter-title">Clinical Pathology</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./clinical_microbiology.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">67</span>&nbsp; <span class="chapter-title">Clinical Microbiology</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./ent.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">68</span>&nbsp; <span class="chapter-title">Ear, Nose &amp; Throat</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./ophtalmology.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">69</span>&nbsp; <span class="chapter-title">Ophtalmology</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./rehabilitation.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">70</span>&nbsp; <span class="chapter-title">Rehabilitation &amp; Physical Medicine</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./disaster.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">71</span>&nbsp; <span class="chapter-title">Disaster Medicine, Wilderness medicine, Transport Medicine</span></span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./pharmacology.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">72</span>&nbsp; <span class="chapter-title">Pharmacology</span></span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./medical_procedure.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">73</span>&nbsp; <span class="chapter-title">Common Medical Procedures for Internist</span></span></a>
+  </div>
+</li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <a class="sidebar-item-text sidebar-link text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-6" role="navigation" aria-expanded="true">
+ <span class="menu-text">bioinformatics</span></a>
+          <a class="sidebar-item-toggle text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-6" role="navigation" aria-expanded="true" aria-label="Toggle section">
+            <i class="bi bi-chevron-right ms-2"></i>
+          </a> 
+      </div>
+      <ul id="quarto-sidebar-section-6" class="collapse list-unstyled sidebar-section depth1 show">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./genomic_medicine.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">74</span>&nbsp; <span class="chapter-title">Genomic Medicine</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./linux_programming.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">75</span>&nbsp; <span class="chapter-title">Linux &amp; Bioinformatic Programs</span></span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <a class="sidebar-item-text sidebar-link text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-7" role="navigation" aria-expanded="true">
+ <span class="menu-text">statistics</span></a>
+          <a class="sidebar-item-toggle text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-7" role="navigation" aria-expanded="true" aria-label="Toggle section">
+            <i class="bi bi-chevron-right ms-2"></i>
+          </a> 
+      </div>
+      <ul id="quarto-sidebar-section-7" class="collapse list-unstyled sidebar-section depth1 show">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./basic_r.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">76</span>&nbsp; <span class="chapter-title">Basic R and Base Plot</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./tidyverse_ggplot.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">77</span>&nbsp; <span class="chapter-title">Tidyverse &amp; ggplot2</span></span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <a class="sidebar-item-text sidebar-link text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-8" role="navigation" aria-expanded="true">
+ <span class="menu-text">mkdu</span></a>
+          <a class="sidebar-item-toggle text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-8" role="navigation" aria-expanded="true" aria-label="Toggle section">
+            <i class="bi bi-chevron-right ms-2"></i>
+          </a> 
+      </div>
+      <ul id="quarto-sidebar-section-8" class="collapse list-unstyled sidebar-section depth1 show">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./biomol.html" class="sidebar-item-text sidebar-link active">
+ <span class="menu-text"><span class="chapter-number">78</span>&nbsp; <span class="chapter-title">Biologi Molekular</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./metpen.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">79</span>&nbsp; <span class="chapter-title">Metodologi Penelitian</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./filsum.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">80</span>&nbsp; <span class="chapter-title">Filsafat Ilmu</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./statistik.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">81</span>&nbsp; <span class="chapter-title">Statistik Kedokteran Dasar</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./ebm.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">82</span>&nbsp; <span class="chapter-title">Evidence-based Medicine</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./tugasmkdu.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">83</span>&nbsp; <span class="chapter-title">Tugas MKDU</span></span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./references.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">References</span></a>
+  </div>
+</li>
+    </ul>
+    </div>
+</nav>
+<div id="quarto-sidebar-glass" class="quarto-sidebar-collapse-item" data-bs-toggle="collapse" data-bs-target=".quarto-sidebar-collapse-item"></div>
+<!-- margin-sidebar -->
+    <div id="quarto-margin-sidebar" class="sidebar margin-sidebar">
+        <nav id="TOC" role="doc-toc" class="toc-active">
+    <h2 id="toc-title">Daftar Isi Bab</h2>
+   
+  <ul>
+  <li><a href="#cell-structure-organel" id="toc-cell-structure-organel" class="nav-link active" data-scroll-target="#cell-structure-organel"><span class="header-section-number">78.1</span> Cell Structure &amp; Organel</a>
+  <ul class="collapse">
+  <li><a href="#organel-sel" id="toc-organel-sel" class="nav-link" data-scroll-target="#organel-sel"><span class="header-section-number">78.1.1</span> Organel Sel</a></li>
+  </ul></li>
+  <li><a href="#genome-organization" id="toc-genome-organization" class="nav-link" data-scroll-target="#genome-organization"><span class="header-section-number">78.2</span> Genome Organization</a>
+  <ul class="collapse">
+  <li><a href="#protein-coding-genes" id="toc-protein-coding-genes" class="nav-link" data-scroll-target="#protein-coding-genes"><span class="header-section-number">78.2.1</span> Protein coding genes</a></li>
+  <li><a href="#codon" id="toc-codon" class="nav-link" data-scroll-target="#codon"><span class="header-section-number">78.2.2</span> Codon</a></li>
+  </ul></li>
+  <li><a href="#dna-rna-structure" id="toc-dna-rna-structure" class="nav-link" data-scroll-target="#dna-rna-structure"><span class="header-section-number">78.3</span> DNA &amp; RNA Structure</a></li>
+  <li><a href="#signal-transduction" id="toc-signal-transduction" class="nav-link" data-scroll-target="#signal-transduction"><span class="header-section-number">78.4</span> Signal Transduction</a></li>
+  <li><a href="#cell-cycle" id="toc-cell-cycle" class="nav-link" data-scroll-target="#cell-cycle"><span class="header-section-number">78.5</span> Cell Cycle</a>
+  <ul class="collapse">
+  <li><a href="#g1" id="toc-g1" class="nav-link" data-scroll-target="#g1"><span class="header-section-number">78.5.1</span> G1</a></li>
+  <li><a href="#s" id="toc-s" class="nav-link" data-scroll-target="#s"><span class="header-section-number">78.5.2</span> S</a></li>
+  <li><a href="#g2" id="toc-g2" class="nav-link" data-scroll-target="#g2"><span class="header-section-number">78.5.3</span> G2</a></li>
+  <li><a href="#m" id="toc-m" class="nav-link" data-scroll-target="#m"><span class="header-section-number">78.5.4</span> M</a></li>
+  </ul></li>
+  <li><a href="#mutastion-free-radical-antioksidan" id="toc-mutastion-free-radical-antioksidan" class="nav-link" data-scroll-target="#mutastion-free-radical-antioksidan"><span class="header-section-number">78.6</span> Mutastion &amp; Free Radical &amp; Antioksidan</a>
+  <ul class="collapse">
+  <li><a href="#substitusi-biasanya-terjadi-1-basa-saja-sehingga-sering-juga-disebut-point-mutation." id="toc-substitusi-biasanya-terjadi-1-basa-saja-sehingga-sering-juga-disebut-point-mutation." class="nav-link" data-scroll-target="#substitusi-biasanya-terjadi-1-basa-saja-sehingga-sering-juga-disebut-point-mutation."><span class="header-section-number">78.6.1</span> SUbstitusi biasanya terjadi 1 basa saja, sehingga sering juga disebut point mutation.</a></li>
+  <li><a href="#delesi-dan-insersi" id="toc-delesi-dan-insersi" class="nav-link" data-scroll-target="#delesi-dan-insersi"><span class="header-section-number">78.6.2</span> Delesi dan Insersi</a></li>
+  <li><a href="#section" id="toc-section" class="nav-link" data-scroll-target="#section"><span class="header-section-number">78.6.3</span> </a></li>
+  <li><a href="#molecular-effect-of-mutation" id="toc-molecular-effect-of-mutation" class="nav-link" data-scroll-target="#molecular-effect-of-mutation"><span class="header-section-number">78.6.4</span> Molecular effect of Mutation</a></li>
+  <li><a href="#clinical-effect-of-mutation" id="toc-clinical-effect-of-mutation" class="nav-link" data-scroll-target="#clinical-effect-of-mutation"><span class="header-section-number">78.6.5</span> Clinical Effect of Mutation</a></li>
+  <li><a href="#dna-repair" id="toc-dna-repair" class="nav-link" data-scroll-target="#dna-repair"><span class="header-section-number">78.6.6</span> DNA Repair</a></li>
+  <li><a href="#free-radical" id="toc-free-radical" class="nav-link" data-scroll-target="#free-radical"><span class="header-section-number">78.6.7</span> Free Radical</a></li>
+  </ul></li>
+  <li><a href="#dna-replication" id="toc-dna-replication" class="nav-link" data-scroll-target="#dna-replication"><span class="header-section-number">78.7</span> DNA Replication</a></li>
+  <li><a href="#mutation-dna-repair" id="toc-mutation-dna-repair" class="nav-link" data-scroll-target="#mutation-dna-repair"><span class="header-section-number">78.8</span> Mutation &amp; DNA Repair</a></li>
+  <li><a href="#gene-expression" id="toc-gene-expression" class="nav-link" data-scroll-target="#gene-expression"><span class="header-section-number">78.9</span> Gene Expression</a>
+  <ul class="collapse">
+  <li><a href="#transkripsi" id="toc-transkripsi" class="nav-link" data-scroll-target="#transkripsi"><span class="header-section-number">78.9.1</span> Transkripsi</a></li>
+  <li><a href="#translasi" id="toc-translasi" class="nav-link" data-scroll-target="#translasi"><span class="header-section-number">78.9.2</span> Translasi</a></li>
+  <li><a href="#regulasi-transkripsi" id="toc-regulasi-transkripsi" class="nav-link" data-scroll-target="#regulasi-transkripsi"><span class="header-section-number">78.9.3</span> Regulasi Transkripsi</a></li>
+  </ul></li>
+  <li><a href="#control-of-gene-expression" id="toc-control-of-gene-expression" class="nav-link" data-scroll-target="#control-of-gene-expression"><span class="header-section-number">78.10</span> Control of Gene Expression</a></li>
+  <li><a href="#genetic-variation" id="toc-genetic-variation" class="nav-link" data-scroll-target="#genetic-variation"><span class="header-section-number">78.11</span> Genetic Variation</a></li>
+  <li><a href="#genotyping" id="toc-genotyping" class="nav-link" data-scroll-target="#genotyping"><span class="header-section-number">78.12</span> Genotyping</a>
+  <ul class="collapse">
+  <li><a href="#polimorfisme-vs-mutasi" id="toc-polimorfisme-vs-mutasi" class="nav-link" data-scroll-target="#polimorfisme-vs-mutasi"><span class="header-section-number">78.12.1</span> Polimorfisme vs Mutasi</a></li>
+  </ul></li>
+  <li><a href="#stem-cell" id="toc-stem-cell" class="nav-link" data-scroll-target="#stem-cell"><span class="header-section-number">78.13</span> Stem Cell</a></li>
+  <li><a href="#molecular-biology-technique" id="toc-molecular-biology-technique" class="nav-link" data-scroll-target="#molecular-biology-technique"><span class="header-section-number">78.14</span> Molecular Biology Technique</a></li>
+  <li><a href="#aplication-of-molecular-biology-in-medicine" id="toc-aplication-of-molecular-biology-in-medicine" class="nav-link" data-scroll-target="#aplication-of-molecular-biology-in-medicine"><span class="header-section-number">78.15</span> Aplication of Molecular Biology in Medicine</a></li>
+  </ul>
+</nav>
+    </div>
+<!-- main -->
+<main class="content" id="quarto-document-content">
+
+
+<header id="title-block-header" class="quarto-title-block default"><nav class="quarto-page-breadcrumbs quarto-title-breadcrumbs d-none d-lg-block" aria-label="breadcrumb"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="./biomol.html">mkdu</a></li><li class="breadcrumb-item"><a href="./biomol.html"><span class="chapter-number">78</span>&nbsp; <span class="chapter-title">Biologi Molekular</span></a></li></ol></nav>
+<div class="quarto-title">
+<h1 class="title"><span class="chapter-number">78</span>&nbsp; <span class="chapter-title">Biologi Molekular</span></h1>
+</div>
+
+
+
+<div class="quarto-title-meta">
+
+    
+  
+    
+  </div>
+  
+
+
+</header>
+
+
+<section id="cell-structure-organel" class="level2" data-number="78.1">
+<h2 data-number="78.1" class="anchored" data-anchor-id="cell-structure-organel"><span class="header-section-number">78.1</span> Cell Structure &amp; Organel</h2>
+<p>Tujuan: memahami teknik teknik biologi molekuler untuk kepentingan klinis.</p>
+<p>Sel: bagian terkecil fungsional penyusun organisme</p>
+<p><strong>Prokaryotic</strong> - ukuran diameter 0.2 - 2.0 mikrometer - no nuclear membrane - DNA sirkuler - etc</p>
+<p><strong>Eukaryotic</strong> - ukuran diameter 10 - 100 mikrometer - ada nuclear membrane - DNA dalam kromosom - etc</p>
+<section id="organel-sel" class="level3" data-number="78.1.1">
+<h3 data-number="78.1.1" class="anchored" data-anchor-id="organel-sel"><span class="header-section-number">78.1.1</span> Organel Sel</h3>
+<ol type="1">
+<li>Inti Sel</li>
+</ol>
+<p>terdapat kromosom, mengandung DNA, protein histone dan non histone.</p>
+<p>Central Dogma: DNA ditrankripsi menjadi mRNA DNA direplikasi menjadi kopi DNA lain</p>
+<p>mRNA akan di translasi menjadi Protein,</p>
+<p>Jenis RNA: mRNA, tRNA, rRNA, miRNA, siRNA</p>
+<ol start="2" type="1">
+<li>Membran sel</li>
+</ol>
+<p>Terdiri dari Fosfolipid bilayer, protein integral &amp; perifer,</p>
+<ol start="3" type="1">
+<li><p>Sitoplasma</p></li>
+<li><p>Ribosom subunit kecil dan besar bersatu menjadi kompleks. Ribosom bisa menmpel pada RE kasar.</p></li>
+<li><p>retikulum endoplasma</p></li>
+<li><p>mitokondria</p></li>
+<li><p>Badan Golgi</p></li>
+<li><p>Lisosom</p></li>
+<li><p>Peroksisom</p></li>
+</ol>
+</section>
+</section>
+<section id="genome-organization" class="level2" data-number="78.2">
+<h2 data-number="78.2" class="anchored" data-anchor-id="genome-organization"><span class="header-section-number">78.2</span> Genome Organization</h2>
+<p>Genome =&gt; chromosome =&gt; Chromatin =&gt; Gene</p>
+<p><strong>Gen vs DNA</strong></p>
+<ul>
+<li>Gen = unit fungsional dan struktural hereditas</li>
+<li>DNA = Struktur template RNA</li>
+</ul>
+<p>Ukuran panjang DNA nukleus =&gt; 3200 million base pair ukuran panjang DNA mitokondria =&gt; 16.6 kilo base pair</p>
+<div class="cell fig-cap-location-bottom" data-layout-align="center">
+<div id="fig-genomes" class="cell-output-display quarto-float quarto-figure quarto-figure-center anchored">
+<figure class="quarto-float quarto-float-fig figure">
+<div aria-describedby="fig-genomes-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<div class="grViz html-widget html-fill-item" id="htmlwidget-030b1e5d482e0c7e684f" style="width:100%;height:812px;"></div>
+<script type="application/json" data-for="htmlwidget-030b1e5d482e0c7e684f">{"x":{"diagram":"digraph {\n  \ngraph[layout = dot, rankdir = TB, fontsize = 10]\n\nnode[shape = rectangle]\n\na [label = \"Human Genomes\"]\nb [label = \"Nuclear Genomes\"]\nc [label = \"Mitochondria Genomes\"]\nd [label = \"Genes and gene related DNA\"]\ne [label = \"Extragenic DNA\"]\nf [label = \"2 rRNA\"]\ng [label = \"22 tRNA\"]\nh [label = \"13 Polypeptide encoding genes\"]\ni [label = \"Coding and Regulatory DNA\"]\nj [label = \"Non-coding DNA\"]\nk [label = \"Unique Low copy number DNA\"]\nl [label = \"Repetitive DNA\"]\nm [label = \"Pseudogene\"]\nn [label = \"Gene fragments\"]\no [label = \"Introns, untranslated sequences\"]\np [label = \"Interspersed repeats\"]\nq [label = \"tandem repeats\"]\n\na -> {b c}\nb -> {d e}\nd -> {i j}\nj -> {m n o}\nc -> {f g h}\ne -> {k l}\nl -> {p q}\n\n\n\n}","config":{"engine":"dot","options":null}},"evals":[],"jsHooks":[]}</script>
+</div>
+<figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-fig" id="fig-genomes-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+Figure&nbsp;78.1: Human Genomes
+</figcaption>
+</figure>
+</div>
+</div>
+<p>pol 1 mRNA pol 2 lain lain pol 3 rRna</p>
+<section id="protein-coding-genes" class="level3" data-number="78.2.1">
+<h3 data-number="78.2.1" class="anchored" data-anchor-id="protein-coding-genes"><span class="header-section-number">78.2.1</span> Protein coding genes</h3>
+<ul>
+<li>Genes memiliki exon dan intron, ukuran bervariasi</li>
+<li>ada genes yang tidak memilili intron =&gt; gene coding histone</li>
+<li>gene yang berukuran besar, pengkode dystropin, 99% menganding intron</li>
+<li>Gen yang sering di transkripsi biasanya memiliki intron yang pendek</li>
+</ul>
+<p><strong>RNA Coding Sequence</strong> DNA =&gt;&gt; Enhancer – Promoter ————————————————————— terminator</p>
+<p>transkripsi</p>
+<p>pre-RNA =&gt;&gt; 5’cap – leader – exon-intron-exon-intron-exon-intron-exon-intron—trailer— poly A tail 3’ cap dan poly A tail ditambah post transkripsi</p>
+<p>mature mRNA 5’cap – leader – exon—trailer— poly A tail 3’</p>
+<p>translasi di sitoplasma</p>
+<p>mRNA =&gt; monosistronik = 1 untai RNA menyandi 1 gen =&gt; manusia, polisistronik di prokaryotic</p>
+</section>
+<section id="codon" class="level3" data-number="78.2.2">
+<h3 data-number="78.2.2" class="anchored" data-anchor-id="codon"><span class="header-section-number">78.2.2</span> Codon</h3>
+<p>1 kodon terdiri dari 3 basa. terdapat 64 kodon, termasuk 3 stop kodon Lihat tabel kodon</p>
+</section>
+</section>
+<section id="dna-rna-structure" class="level2" data-number="78.3">
+<h2 data-number="78.3" class="anchored" data-anchor-id="dna-rna-structure"><span class="header-section-number">78.3</span> DNA &amp; RNA Structure</h2>
+<p>Central dogma………</p>
+</section>
+<section id="signal-transduction" class="level2" data-number="78.4">
+<h2 data-number="78.4" class="anchored" data-anchor-id="signal-transduction"><span class="header-section-number">78.4</span> Signal Transduction</h2>
+<p>Komponen membran Sel:</p>
+<ul>
+<li>Phospolipid bilayer bersifat amphiphatic yaitu ada sisi hidrofobik dan sisi hidrofilik. Komponen terdiri dari
+<ul>
+<li>Phospate Head</li>
+<li>Glycerol Backbone</li>
+<li>Fatty Acid Tails</li>
+</ul></li>
+<li>Protein:
+<ul>
+<li>Integral protein, melewati 2 lapir membran</li>
+<li>Peripheral protein, menempel hanya pada 1 lapis membran</li>
+</ul></li>
+</ul>
+<p>Sifat fosfolipid semipermeable, yakni permeable terhadap zat selektif. - Small non polar, mudah melewati membran (Co2, O2) - Small polar, bisa melewati membran tapi lambat (ethanol) - Large Non-polar - Large Polar - Charged</p>
+<p>Komponen sel signalling</p>
+<ol type="1">
+<li><p>Signal</p></li>
+<li><p>Reseptor Sensing the signal. Terjadi perubahan struktur reseptor saat berinteraksi dgn signal</p>
+<ul>
+<li>2 tipe reseptor
+<ul>
+<li><p>Intraseluler/cytosolic receptor eg. steorid hormone</p></li>
+<li><p>ekstraseluler/transmembrance/cell surface membrane receptor eg. polypetide hormone (insulin, glukagon).</p>
+<p>Tipe transmemberane reseptor:</p>
+<ul>
+<li>Ion channel linked receptor</li>
+<li>G Protein Linked Receptor, aktivasi protein meningkatkan konsentrasi second messenger, terjadi proses amplifikasi signal.</li>
+<li>Enzyme Linked Receptor, signal mengaktivasi aktivitas enzim yang juga menjadi reseptor. contoh : tyrosine kinase, phospolipase C memotong PIP2 menjadi IP3 dan DAG</li>
+</ul></li>
+</ul></li>
+</ul></li>
+</ol>
+<p>to continued…..</p>
+</section>
+<section id="cell-cycle" class="level2" data-number="78.5">
+<h2 data-number="78.5" class="anchored" data-anchor-id="cell-cycle"><span class="header-section-number">78.5</span> Cell Cycle</h2>
+<p>Siklus sel terdiri dari 2 tahap besar yaitu replikasi DNA dan segregasi sel. Siklus sell terdiri dari 4 fase: G1, S, G2 dan M. Proses siklus sel bukan hanya pembelahan, tetapi juga terkait dengan pertumbuhan sel dan proses lainnya.</p>
+<p>Proses melibatkan poerubahan chromatin dari closed conformation (heterochromatin) yang sulit mengalami transkripsi (represed) menjadi Euchromatin (open chromatin) atau mudah transkripsi (activation)</p>
+<p>Terdapat beberapa checkpoint siklus sel. checkpoints ukuran sel (protein dll, massa ribosomal), DNA damage. DNA damage bisa akibat:</p>
+<ul>
+<li>faktor intrinsik</li>
+<li>faktor extrinsik</li>
+<li>Kontrol dari protein: p53 chk1</li>
+</ul>
+<p>Faktor lain berpengaruh terhadap siklus sel - mutasi faktor checkpoint - epigenetic - aktivitas histon - smallDNA atau smallRNA, panjang 10-25 nucleotida, berfungsi mengenali transkrip untuk memotong mRNA yang sesuai.</p>
+<div class="cell">
+<div class="cell-output-display">
+<div class="grViz html-widget html-fill-item" id="htmlwidget-1e0c762cbb176f08ca49" style="width:100%;height:464px;"></div>
+<script type="application/json" data-for="htmlwidget-1e0c762cbb176f08ca49">{"x":{"diagram":"\n                  digraph cellcycles{\n                  graph[rankdir=TB, font=10]\n                  \n                  node[shape=rectangle]\n                  \n                  a\n                  b\n                  c\n                  d\n                  e\n                  \n                  f\n                  g\n                  h\n                  \n                  i\n                  j\n                  k\n                  l\n                  \n                  {a b c d e} -> f\n                  \n                  \n                  }\n                  \n                  ","config":{"engine":"dot","options":null}},"evals":[],"jsHooks":[]}</script>
+</div>
+</div>
+<section id="g1" class="level3" data-number="78.5.1">
+<h3 data-number="78.5.1" class="anchored" data-anchor-id="g1"><span class="header-section-number">78.5.1</span> G1</h3>
+<p>Fase Gap 1, menentukan apakah pasien akan masuk ke tahap pembelahan. Jika ada kondisi yang tidak optimal, maka sel tidak akan masuk ke pembelahan. Durasi paling panjang ada pada G1 (12-15 hrs)</p>
+<p>Ada peran dari fosforilasi protein retinoblastoma (RB) oleh protein CDKs (cyclin dependent kinases.</p>
+<p>Cyclin berikatan dengan CDKS, mengaktifkan CDK, CDK lalu melakukan fosforilasi enzim enzim terkait. CDK adalah kelompok serine/theronine protein kinases.</p>
+<p>CDK 4/6 dan cyclin D dari unphosphorylated pRB menjadi hypofosforilasi pRb, oleh CDK4/6-cyclinD CDK 2 - cyclin E (post Repclication point)</p>
+<p>Perain penting protein p53 dan Mdm2 pada G1. P53 penting juga pada fase G2 jika ada yang terlewat pada fase G1. p53 berfungsi posttranslational medification, termasuk fosforilasi.</p>
+</section>
+<section id="s" class="level3" data-number="78.5.2">
+<h3 data-number="78.5.2" class="anchored" data-anchor-id="s"><span class="header-section-number">78.5.2</span> S</h3>
+<p>durasi 6-8 jam</p>
+<p>CDK 2 dan cyclin A dari hypo menjadi hyperforilasi pRb, oleh CDK2-cyclinA</p>
+</section>
+<section id="g2" class="level3" data-number="78.5.3">
+<h3 data-number="78.5.3" class="anchored" data-anchor-id="g2"><span class="header-section-number">78.5.3</span> G2</h3>
+<p>Durasi 3-5 jam</p>
+<p>CDC2 - cyclin A hyperforilasi pRb</p>
+</section>
+<section id="m" class="level3" data-number="78.5.4">
+<h3 data-number="78.5.4" class="anchored" data-anchor-id="m"><span class="header-section-number">78.5.4</span> M</h3>
+<p>Durasi 1 jam CDC2 - cyclin B hyperforilasi pRb</p>
+<p>post M, defosforilasi pRB</p>
+</section>
+</section>
+<section id="mutastion-free-radical-antioksidan" class="level2" data-number="78.6">
+<h2 data-number="78.6" class="anchored" data-anchor-id="mutastion-free-radical-antioksidan"><span class="header-section-number">78.6</span> Mutastion &amp; Free Radical &amp; Antioksidan</h2>
+<p>Mutasi basa: substitusi, delesi, insensi.</p>
+<section id="substitusi-biasanya-terjadi-1-basa-saja-sehingga-sering-juga-disebut-point-mutation." class="level3" data-number="78.6.1">
+<h3 data-number="78.6.1" class="anchored" data-anchor-id="substitusi-biasanya-terjadi-1-basa-saja-sehingga-sering-juga-disebut-point-mutation."><span class="header-section-number">78.6.1</span> SUbstitusi biasanya terjadi 1 basa saja, sehingga sering juga disebut point mutation.</h3>
+<p>Substitusi bisa transversi menjadi transisi. Transisi: purin &gt; purin Transversi: purin &gt; pirimidin atau sebaliknya.</p>
+<p>Hasil preotein: Silent mutation: asam amino sama Missense mutation: berubah kode asam amino Nonsense mutation: berubah menjadi stop kodon stop codon mutation: merubah stop kodon menjadi kodon asam amino.</p>
+</section>
+<section id="delesi-dan-insersi" class="level3" data-number="78.6.2">
+<h3 data-number="78.6.2" class="anchored" data-anchor-id="delesi-dan-insersi"><span class="header-section-number">78.6.2</span> Delesi dan Insersi</h3>
+<p>Delesi dan insersi mengubah reading frame, sehingga disebut dengan frameshift mutation.</p>
+</section>
+<section id="section" class="level3" data-number="78.6.3">
+<h3 data-number="78.6.3" class="anchored" data-anchor-id="section"><span class="header-section-number">78.6.3</span> </h3>
+</section>
+<section id="molecular-effect-of-mutation" class="level3" data-number="78.6.4">
+<h3 data-number="78.6.4" class="anchored" data-anchor-id="molecular-effect-of-mutation"><span class="header-section-number">78.6.4</span> Molecular effect of Mutation</h3>
+<p>Within coding region - Silent (biasanya mutatasi pada basa ketiga di kodon, sering tidak mengganti asam amino) - Missense - Non-sense (premature stop codon) - Frameshift</p>
+<p>Within non-coding region - SPlicing mutation - Regulatory Sequence mutation</p>
+</section>
+<section id="clinical-effect-of-mutation" class="level3" data-number="78.6.5">
+<h3 data-number="78.6.5" class="anchored" data-anchor-id="clinical-effect-of-mutation"><span class="header-section-number">78.6.5</span> Clinical Effect of Mutation</h3>
+<ul>
+<li>Acceptable</li>
+<li>Partially acceptable</li>
+<li>Unacceptable (fatal/letal)</li>
+</ul>
+<p>bisa menumbulkan kanker, inborn error metabolism.</p>
+<p>Kanker muncul: - altered protein</p>
+</section>
+<section id="dna-repair" class="level3" data-number="78.6.6">
+<h3 data-number="78.6.6" class="anchored" data-anchor-id="dna-repair"><span class="header-section-number">78.6.6</span> DNA Repair</h3>
+<section id="spontaneous-mutation" class="level4" data-number="78.6.6.1">
+<h4 data-number="78.6.6.1" class="anchored" data-anchor-id="spontaneous-mutation"><span class="header-section-number">78.6.6.1</span> SPontaneous Mutation</h4>
+<ul>
+<li>Mismatch Repair DNA kita secara natural ada metilasi, jika belum termetilasi setelah replikasi maka akan di excisi oleh endonuclease.</li>
+</ul>
+</section>
+<section id="metagen" class="level4" data-number="78.6.6.2">
+<h4 data-number="78.6.6.2" class="anchored" data-anchor-id="metagen"><span class="header-section-number">78.6.6.2</span> Metagen</h4>
+<ul>
+<li>Photoreactivation Timin Dimer, dipotong pada dimernya lalu dilakukan excision repair.</li>
+</ul>
+<p>Tipe Repair - Base excision repor - Nucleotide excision repair.</p>
+</section>
+</section>
+<section id="free-radical" class="level3" data-number="78.6.7">
+<h3 data-number="78.6.7" class="anchored" data-anchor-id="free-radical"><span class="header-section-number">78.6.7</span> Free Radical</h3>
+<p>Molekul yang memiliki elektron yang tidak berpasangan di orbit terluarnya. Radikal bebas tidak stabil, sehingga mencuri elektron dari molekul lain, dan mencipkan radikal bebas lain.</p>
+<p>Oksidant: elektron acceptor, Fe3+ + e =&gt; Fe2+</p>
+<p>Sifat: 1. Highly reactive, 2. Unstable 3. Very short half-life 4. Generate new radicals by chain reaction 5. Cause damage to biomolecules, cells</p>
+<section id="reactive-oxygen-species-ros" class="level4" data-number="78.6.7.1">
+<h4 data-number="78.6.7.1" class="anchored" data-anchor-id="reactive-oxygen-species-ros"><span class="header-section-number">78.6.7.1</span> Reactive Oxygen Species (ROS)</h4>
+<ul>
+<li>H2O2</li>
+</ul>
+<p>ada juga Reactive nitrogen species</p>
+<p>Sulit diperiksa secara langsung. Pemeriksaan secara tidak langsung dengan pemeriksaan produk dari hasil paparan radikal bebas.</p>
+<p>Sumber radikal bebas: - Mitokondria pada proses pembentukan ATP,</p>
+</section>
+<section id="sumber-radikal-bebas" class="level4" data-number="78.6.7.2">
+<h4 data-number="78.6.7.2" class="anchored" data-anchor-id="sumber-radikal-bebas"><span class="header-section-number">78.6.7.2</span> Sumber Radikal Bebas</h4>
+<ul>
+<li>Endogen</li>
+<li>EKsogen</li>
+</ul>
+</section>
+</section>
+</section>
+<section id="dna-replication" class="level2" data-number="78.7">
+<h2 data-number="78.7" class="anchored" data-anchor-id="dna-replication"><span class="header-section-number">78.7</span> DNA Replication</h2>
+<p>Replikasi DNA terjadi pada fase S pada siklus sel bertujuan membuat copy DNA untuk diwarikan ke sel keturunanya.</p>
+</section>
+<section id="mutation-dna-repair" class="level2" data-number="78.8">
+<h2 data-number="78.8" class="anchored" data-anchor-id="mutation-dna-repair"><span class="header-section-number">78.8</span> Mutation &amp; DNA Repair</h2>
+</section>
+<section id="gene-expression" class="level2" data-number="78.9">
+<h2 data-number="78.9" class="anchored" data-anchor-id="gene-expression"><span class="header-section-number">78.9</span> Gene Expression</h2>
+<p>Jumlah gene sel manusia ada sekitar 20 rb - 30 rb. Setiap sel somatik sama jumlahnya, yang berbeda adalah aktivasinya pada masing-masing tipe sel.</p>
+<p>Proses transkripsi: ada inisiasi, elongasi dan terminasi. Proses translasi: iniasi, elongasi, terminasi</p>
+<section id="transkripsi" class="level3" data-number="78.9.1">
+<h3 data-number="78.9.1" class="anchored" data-anchor-id="transkripsi"><span class="header-section-number">78.9.1</span> Transkripsi</h3>
+<section id="inisiasi" class="level4" data-number="78.9.1.1">
+<h4 data-number="78.9.1.1" class="anchored" data-anchor-id="inisiasi"><span class="header-section-number">78.9.1.1</span> Inisiasi</h4>
+<p>RNA Pol 1, RNA pol 2, RNA pol 3.</p>
+<p>Promoter mengenali sekuens DNA spesifik yang disebut responsive element dalam proses inisiasi transkripsi. Ada komples TATAA Box. Kompleks promotor menarik aparatus faktor faktor yang membentu proses transkripsi. Selain promotor adalah enhancer. Enhancer terletak lebih jauh dari gene terkait, baik upstream atau downstream yang membentuk sebuah DNA loop berikatan dengan kompleks inisiasi.</p>
+</section>
+<section id="elongasi" class="level4" data-number="78.9.1.2">
+<h4 data-number="78.9.1.2" class="anchored" data-anchor-id="elongasi"><span class="header-section-number">78.9.1.2</span> Elongasi</h4>
+</section>
+<section id="terminasi" class="level4" data-number="78.9.1.3">
+<h4 data-number="78.9.1.3" class="anchored" data-anchor-id="terminasi"><span class="header-section-number">78.9.1.3</span> Terminasi</h4>
+<p>Terminasi terjadi karena pemotongan strand RNA pada sekuens tertentu. RNA kemudian ditambah poly A tail untuk meningkatkan stabilitas. Makin panjang Poly A tail, makin stabil.</p>
+</section>
+<section id="post-transcriptional-step-in-gene-expression." class="level4" data-number="78.9.1.4">
+<h4 data-number="78.9.1.4" class="anchored" data-anchor-id="post-transcriptional-step-in-gene-expression."><span class="header-section-number">78.9.1.4</span> Post transcriptional Step in Gene Expression.</h4>
+<ol type="1">
+<li>mature RNA megalami splicing</li>
+<li>Penambahan 5’ end cap, menjadi 7 mentilguanosin cap</li>
+<li>Penambahan 3’ poli adenin tail</li>
+</ol>
+<p>Terjadi regulasi paska transkripsi melibatkan small/micro RNA.</p>
+</section>
+</section>
+<section id="translasi" class="level3" data-number="78.9.2">
+<h3 data-number="78.9.2" class="anchored" data-anchor-id="translasi"><span class="header-section-number">78.9.2</span> Translasi</h3>
+</section>
+<section id="regulasi-transkripsi" class="level3" data-number="78.9.3">
+<h3 data-number="78.9.3" class="anchored" data-anchor-id="regulasi-transkripsi"><span class="header-section-number">78.9.3</span> Regulasi Transkripsi</h3>
+<p>Regulasi mRNA tergantung 1. kestabilan mRNA 2. pasangan mirna (RNAi) 3. keadaan sel 4. Metilasi DNA (pada sitosin)</p>
+<p>Transcription control of genes transcriptional regulation occurs at two interconnected levels - Histon complex - <strong>histon COde</strong> -</p>
+</section>
+</section>
+<section id="control-of-gene-expression" class="level2" data-number="78.10">
+<h2 data-number="78.10" class="anchored" data-anchor-id="control-of-gene-expression"><span class="header-section-number">78.10</span> Control of Gene Expression</h2>
+</section>
+<section id="genetic-variation" class="level2" data-number="78.11">
+<h2 data-number="78.11" class="anchored" data-anchor-id="genetic-variation"><span class="header-section-number">78.11</span> Genetic Variation</h2>
+<p>Microevolution is a change in allele frequencies in a population over generations. Three mechanism:</p>
+<ul>
+<li>Natural Selection</li>
+<li>Genetic Drift</li>
+<li>Gene flow</li>
+</ul>
+<p>only natural selection causes adaptive evolution. Hardy - Winberg Equilibrium: genetic variation will remain constant from one generation to the next in the absence of disturbing factors.</p>
+</section>
+<section id="genotyping" class="level2" data-number="78.12">
+<h2 data-number="78.12" class="anchored" data-anchor-id="genotyping"><span class="header-section-number">78.12</span> Genotyping</h2>
+<p>Process determining the genetic constitution of an individual and comparing to the other individual or reference sequence. Perbedaan interspesies &lt;1%.</p>
+<p>Genotyping pada manusia untuk mengetahui susceptibilitas atas penyakit dan response terhadap pengobatan.</p>
+<section id="polimorfisme-vs-mutasi" class="level3" data-number="78.12.1">
+<h3 data-number="78.12.1" class="anchored" data-anchor-id="polimorfisme-vs-mutasi"><span class="header-section-number">78.12.1</span> Polimorfisme vs Mutasi</h3>
+<p>Perubahan basa DNA, mutasi perubahan sekuens dari normal. Polimorfisme adalah perubahan basa yang merupakan variasi normal. Cut-off point antara mutasi dan polimorfisme adalah 1%, artinya variasi alele setidaknya memiliki frekuensi minimal 1% di populasi.</p>
+<p>Polimorfisme bisa berupa silent point mutation.</p>
+<section id="snp" class="level4" data-number="78.12.1.1">
+<h4 data-number="78.12.1.1" class="anchored" data-anchor-id="snp"><span class="header-section-number">78.12.1.1</span> SNP</h4>
+<p>Variation when a single nucleotide in genome is altered. SNP do not always affect the way protein functions.</p>
+<ul>
+<li>Linked SNP/Indicative SNP : do not reside within genes, do not affect protein function, but correspond to certain characteristics</li>
+<li>Causative SNP: affect the way protein functions, whether:
+<ul>
+<li>Coding SNP: located in coding region, changes the amino acid sequence</li>
+<li>Non-coding SNP: within gene regulatory sequences: change timing and expression of gene.</li>
+</ul></li>
+</ul>
+</section>
+</section>
+</section>
+<section id="stem-cell" class="level2" data-number="78.13">
+<h2 data-number="78.13" class="anchored" data-anchor-id="stem-cell"><span class="header-section-number">78.13</span> Stem Cell</h2>
+<p>Sel yang belum terspesialisasi.</p>
+<ul>
+<li>Ebroyonic Stem Cells ( inner cells mass)</li>
+</ul>
+</section>
+<section id="molecular-biology-technique" class="level2" data-number="78.14">
+<h2 data-number="78.14" class="anchored" data-anchor-id="molecular-biology-technique"><span class="header-section-number">78.14</span> Molecular Biology Technique</h2>
+<p>DNA universal</p>
+</section>
+<section id="aplication-of-molecular-biology-in-medicine" class="level2" data-number="78.15">
+<h2 data-number="78.15" class="anchored" data-anchor-id="aplication-of-molecular-biology-in-medicine"><span class="header-section-number">78.15</span> Aplication of Molecular Biology in Medicine</h2>
+
+
+</section>
+
+</main> <!-- /main -->
+<script id="quarto-html-after-body" type="application/javascript">
+  window.document.addEventListener("DOMContentLoaded", function (event) {
+    // Ensure there is a toggle, if there isn't float one in the top right
+    if (window.document.querySelector('.quarto-color-scheme-toggle') === null) {
+      const a = window.document.createElement('a');
+      a.classList.add('top-right');
+      a.classList.add('quarto-color-scheme-toggle');
+      a.href = "";
+      a.onclick = function() { try { window.quartoToggleColorScheme(); } catch {} return false; };
+      const i = window.document.createElement("i");
+      i.classList.add('bi');
+      a.appendChild(i);
+      window.document.body.appendChild(a);
+    }
+    setColorSchemeToggle(hasAlternateSentinel())
+    const icon = "";
+    const anchorJS = new window.AnchorJS();
+    anchorJS.options = {
+      placement: 'right',
+      icon: icon
+    };
+    anchorJS.add('.anchored');
+    const isCodeAnnotation = (el) => {
+      for (const clz of el.classList) {
+        if (clz.startsWith('code-annotation-')) {                     
+          return true;
+        }
+      }
+      return false;
+    }
+    const onCopySuccess = function(e) {
+      // button target
+      const button = e.trigger;
+      // don't keep focus
+      button.blur();
+      // flash "checked"
+      button.classList.add('code-copy-button-checked');
+      var currentTitle = button.getAttribute("title");
+      button.setAttribute("title", "Copied!");
+      let tooltip;
+      if (window.bootstrap) {
+        button.setAttribute("data-bs-toggle", "tooltip");
+        button.setAttribute("data-bs-placement", "left");
+        button.setAttribute("data-bs-title", "Copied!");
+        tooltip = new bootstrap.Tooltip(button, 
+          { trigger: "manual", 
+            customClass: "code-copy-button-tooltip",
+            offset: [0, -8]});
+        tooltip.show();    
+      }
+      setTimeout(function() {
+        if (tooltip) {
+          tooltip.hide();
+          button.removeAttribute("data-bs-title");
+          button.removeAttribute("data-bs-toggle");
+          button.removeAttribute("data-bs-placement");
+        }
+        button.setAttribute("title", currentTitle);
+        button.classList.remove('code-copy-button-checked');
+      }, 1000);
+      // clear code selection
+      e.clearSelection();
+    }
+    const getTextToCopy = function(trigger) {
+      const outerScaffold = trigger.parentElement.cloneNode(true);
+      const codeEl = outerScaffold.querySelector('code');
+      for (const childEl of codeEl.children) {
+        if (isCodeAnnotation(childEl)) {
+          childEl.remove();
+        }
+      }
+      return codeEl.innerText;
+    }
+    const clipboard = new window.ClipboardJS('.code-copy-button:not([data-in-quarto-modal])', {
+      text: getTextToCopy
+    });
+    clipboard.on('success', onCopySuccess);
+    if (window.document.getElementById('quarto-embedded-source-code-modal')) {
+      const clipboardModal = new window.ClipboardJS('.code-copy-button[data-in-quarto-modal]', {
+        text: getTextToCopy,
+        container: window.document.getElementById('quarto-embedded-source-code-modal')
+      });
+      clipboardModal.on('success', onCopySuccess);
+    }
+      var localhostRegex = new RegExp(/^(?:http|https):\/\/localhost\:?[0-9]*\//);
+      var mailtoRegex = new RegExp(/^mailto:/);
+        var filterRegex = new RegExp('/' + window.location.host + '/');
+      var isInternal = (href) => {
+          return filterRegex.test(href) || localhostRegex.test(href) || mailtoRegex.test(href);
+      }
+      // Inspect non-navigation links and adorn them if external
+     var links = window.document.querySelectorAll('a[href]:not(.nav-link):not(.navbar-brand):not(.toc-action):not(.sidebar-link):not(.sidebar-item-toggle):not(.pagination-link):not(.no-external):not([aria-hidden]):not(.dropdown-item):not(.quarto-navigation-tool):not(.about-link)');
+      for (var i=0; i<links.length; i++) {
+        const link = links[i];
+        if (!isInternal(link.href)) {
+          // undo the damage that might have been done by quarto-nav.js in the case of
+          // links that we want to consider external
+          if (link.dataset.originalHref !== undefined) {
+            link.href = link.dataset.originalHref;
+          }
+        }
+      }
+    function tippyHover(el, contentFn, onTriggerFn, onUntriggerFn) {
+      const config = {
+        allowHTML: true,
+        maxWidth: 500,
+        delay: 100,
+        arrow: false,
+        appendTo: function(el) {
+            return el.parentElement;
+        },
+        interactive: true,
+        interactiveBorder: 10,
+        theme: 'quarto',
+        placement: 'bottom-start',
+      };
+      if (contentFn) {
+        config.content = contentFn;
+      }
+      if (onTriggerFn) {
+        config.onTrigger = onTriggerFn;
+      }
+      if (onUntriggerFn) {
+        config.onUntrigger = onUntriggerFn;
+      }
+      window.tippy(el, config); 
+    }
+    const noterefs = window.document.querySelectorAll('a[role="doc-noteref"]');
+    for (var i=0; i<noterefs.length; i++) {
+      const ref = noterefs[i];
+      tippyHover(ref, function() {
+        // use id or data attribute instead here
+        let href = ref.getAttribute('data-footnote-href') || ref.getAttribute('href');
+        try { href = new URL(href).hash; } catch {}
+        const id = href.replace(/^#\/?/, "");
+        const note = window.document.getElementById(id);
+        if (note) {
+          return note.innerHTML;
+        } else {
+          return "";
+        }
+      });
+    }
+    const xrefs = window.document.querySelectorAll('a.quarto-xref');
+    const processXRef = (id, note) => {
+      // Strip column container classes
+      const stripColumnClz = (el) => {
+        el.classList.remove("page-full", "page-columns");
+        if (el.children) {
+          for (const child of el.children) {
+            stripColumnClz(child);
+          }
+        }
+      }
+      stripColumnClz(note)
+      if (id === null || id.startsWith('sec-')) {
+        // Special case sections, only their first couple elements
+        const container = document.createElement("div");
+        if (note.children && note.children.length > 2) {
+          container.appendChild(note.children[0].cloneNode(true));
+          for (let i = 1; i < note.children.length; i++) {
+            const child = note.children[i];
+            if (child.tagName === "P" && child.innerText === "") {
+              continue;
+            } else {
+              container.appendChild(child.cloneNode(true));
+              break;
+            }
+          }
+          if (window.Quarto?.typesetMath) {
+            window.Quarto.typesetMath(container);
+          }
+          return container.innerHTML
+        } else {
+          if (window.Quarto?.typesetMath) {
+            window.Quarto.typesetMath(note);
+          }
+          return note.innerHTML;
+        }
+      } else {
+        // Remove any anchor links if they are present
+        const anchorLink = note.querySelector('a.anchorjs-link');
+        if (anchorLink) {
+          anchorLink.remove();
+        }
+        if (window.Quarto?.typesetMath) {
+          window.Quarto.typesetMath(note);
+        }
+        if (note.classList.contains("callout")) {
+          return note.outerHTML;
+        } else {
+          return note.innerHTML;
+        }
+      }
+    }
+    for (var i=0; i<xrefs.length; i++) {
+      const xref = xrefs[i];
+      tippyHover(xref, undefined, function(instance) {
+        instance.disable();
+        let url = xref.getAttribute('href');
+        let hash = undefined; 
+        if (url.startsWith('#')) {
+          hash = url;
+        } else {
+          try { hash = new URL(url).hash; } catch {}
+        }
+        if (hash) {
+          const id = hash.replace(/^#\/?/, "");
+          const note = window.document.getElementById(id);
+          if (note !== null) {
+            try {
+              const html = processXRef(id, note.cloneNode(true));
+              instance.setContent(html);
+            } finally {
+              instance.enable();
+              instance.show();
+            }
+          } else {
+            // See if we can fetch this
+            fetch(url.split('#')[0])
+            .then(res => res.text())
+            .then(html => {
+              const parser = new DOMParser();
+              const htmlDoc = parser.parseFromString(html, "text/html");
+              const note = htmlDoc.getElementById(id);
+              if (note !== null) {
+                const html = processXRef(id, note);
+                instance.setContent(html);
+              } 
+            }).finally(() => {
+              instance.enable();
+              instance.show();
+            });
+          }
+        } else {
+          // See if we can fetch a full url (with no hash to target)
+          // This is a special case and we should probably do some content thinning / targeting
+          fetch(url)
+          .then(res => res.text())
+          .then(html => {
+            const parser = new DOMParser();
+            const htmlDoc = parser.parseFromString(html, "text/html");
+            const note = htmlDoc.querySelector('main.content');
+            if (note !== null) {
+              // This should only happen for chapter cross references
+              // (since there is no id in the URL)
+              // remove the first header
+              if (note.children.length > 0 && note.children[0].tagName === "HEADER") {
+                note.children[0].remove();
+              }
+              const html = processXRef(null, note);
+              instance.setContent(html);
+            } 
+          }).finally(() => {
+            instance.enable();
+            instance.show();
+          });
+        }
+      }, function(instance) {
+      });
+    }
+        let selectedAnnoteEl;
+        const selectorForAnnotation = ( cell, annotation) => {
+          let cellAttr = 'data-code-cell="' + cell + '"';
+          let lineAttr = 'data-code-annotation="' +  annotation + '"';
+          const selector = 'span[' + cellAttr + '][' + lineAttr + ']';
+          return selector;
+        }
+        const selectCodeLines = (annoteEl) => {
+          const doc = window.document;
+          const targetCell = annoteEl.getAttribute("data-target-cell");
+          const targetAnnotation = annoteEl.getAttribute("data-target-annotation");
+          const annoteSpan = window.document.querySelector(selectorForAnnotation(targetCell, targetAnnotation));
+          const lines = annoteSpan.getAttribute("data-code-lines").split(",");
+          const lineIds = lines.map((line) => {
+            return targetCell + "-" + line;
+          })
+          let top = null;
+          let height = null;
+          let parent = null;
+          if (lineIds.length > 0) {
+              //compute the position of the single el (top and bottom and make a div)
+              const el = window.document.getElementById(lineIds[0]);
+              top = el.offsetTop;
+              height = el.offsetHeight;
+              parent = el.parentElement.parentElement;
+            if (lineIds.length > 1) {
+              const lastEl = window.document.getElementById(lineIds[lineIds.length - 1]);
+              const bottom = lastEl.offsetTop + lastEl.offsetHeight;
+              height = bottom - top;
+            }
+            if (top !== null && height !== null && parent !== null) {
+              // cook up a div (if necessary) and position it 
+              let div = window.document.getElementById("code-annotation-line-highlight");
+              if (div === null) {
+                div = window.document.createElement("div");
+                div.setAttribute("id", "code-annotation-line-highlight");
+                div.style.position = 'absolute';
+                parent.appendChild(div);
+              }
+              div.style.top = top - 2 + "px";
+              div.style.height = height + 4 + "px";
+              div.style.left = 0;
+              let gutterDiv = window.document.getElementById("code-annotation-line-highlight-gutter");
+              if (gutterDiv === null) {
+                gutterDiv = window.document.createElement("div");
+                gutterDiv.setAttribute("id", "code-annotation-line-highlight-gutter");
+                gutterDiv.style.position = 'absolute';
+                const codeCell = window.document.getElementById(targetCell);
+                const gutter = codeCell.querySelector('.code-annotation-gutter');
+                gutter.appendChild(gutterDiv);
+              }
+              gutterDiv.style.top = top - 2 + "px";
+              gutterDiv.style.height = height + 4 + "px";
+            }
+            selectedAnnoteEl = annoteEl;
+          }
+        };
+        const unselectCodeLines = () => {
+          const elementsIds = ["code-annotation-line-highlight", "code-annotation-line-highlight-gutter"];
+          elementsIds.forEach((elId) => {
+            const div = window.document.getElementById(elId);
+            if (div) {
+              div.remove();
+            }
+          });
+          selectedAnnoteEl = undefined;
+        };
+          // Handle positioning of the toggle
+      window.addEventListener(
+        "resize",
+        throttle(() => {
+          elRect = undefined;
+          if (selectedAnnoteEl) {
+            selectCodeLines(selectedAnnoteEl);
+          }
+        }, 10)
+      );
+      function throttle(fn, ms) {
+      let throttle = false;
+      let timer;
+        return (...args) => {
+          if(!throttle) { // first call gets through
+              fn.apply(this, args);
+              throttle = true;
+          } else { // all the others get throttled
+              if(timer) clearTimeout(timer); // cancel #2
+              timer = setTimeout(() => {
+                fn.apply(this, args);
+                timer = throttle = false;
+              }, ms);
+          }
+        };
+      }
+        // Attach click handler to the DT
+        const annoteDls = window.document.querySelectorAll('dt[data-target-cell]');
+        for (const annoteDlNode of annoteDls) {
+          annoteDlNode.addEventListener('click', (event) => {
+            const clickedEl = event.target;
+            if (clickedEl !== selectedAnnoteEl) {
+              unselectCodeLines();
+              const activeEl = window.document.querySelector('dt[data-target-cell].code-annotation-active');
+              if (activeEl) {
+                activeEl.classList.remove('code-annotation-active');
+              }
+              selectCodeLines(clickedEl);
+              clickedEl.classList.add('code-annotation-active');
+            } else {
+              // Unselect the line
+              unselectCodeLines();
+              clickedEl.classList.remove('code-annotation-active');
+            }
+          });
+        }
+    const findCites = (el) => {
+      const parentEl = el.parentElement;
+      if (parentEl) {
+        const cites = parentEl.dataset.cites;
+        if (cites) {
+          return {
+            el,
+            cites: cites.split(' ')
+          };
+        } else {
+          return findCites(el.parentElement)
+        }
+      } else {
+        return undefined;
+      }
+    };
+    var bibliorefs = window.document.querySelectorAll('a[role="doc-biblioref"]');
+    for (var i=0; i<bibliorefs.length; i++) {
+      const ref = bibliorefs[i];
+      const citeInfo = findCites(ref);
+      if (citeInfo) {
+        tippyHover(citeInfo.el, function() {
+          var popup = window.document.createElement('div');
+          citeInfo.cites.forEach(function(cite) {
+            var citeDiv = window.document.createElement('div');
+            citeDiv.classList.add('hanging-indent');
+            citeDiv.classList.add('csl-entry');
+            var biblioDiv = window.document.getElementById('ref-' + cite);
+            if (biblioDiv) {
+              citeDiv.innerHTML = biblioDiv.innerHTML;
+            }
+            popup.appendChild(citeDiv);
+          });
+          return popup.innerHTML;
+        });
+      }
+    }
+  });
+  </script>
+<nav class="page-navigation">
+  <div class="nav-page nav-page-previous">
+      <a href="./tidyverse_ggplot.html" class="pagination-link" aria-label="Tidyverse &amp; ggplot2">
+        <i class="bi bi-arrow-left-short"></i> <span class="nav-page-text"><span class="chapter-number">77</span>&nbsp; <span class="chapter-title">Tidyverse &amp; ggplot2</span></span>
+      </a>          
+  </div>
+  <div class="nav-page nav-page-next">
+      <a href="./metpen.html" class="pagination-link" aria-label="Metodologi Penelitian">
+        <span class="nav-page-text"><span class="chapter-number">79</span>&nbsp; <span class="chapter-title">Metodologi Penelitian</span></span> <i class="bi bi-arrow-right-short"></i>
+      </a>
+  </div>
+</nav>
+</div> <!-- /content -->
+
+
+
+
+</body></html>

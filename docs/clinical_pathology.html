@@ -1,0 +1,1932 @@
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml" lang="en" xml:lang="en"><head>
+
+<meta charset="utf-8">
+<meta name="generator" content="quarto-1.9.38">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+
+
+<title>66&nbsp; Clinical Pathology – The Wiryadana's Notebook</title>
+<style>
+/* Default styles provided by pandoc.
+** See https://pandoc.org/MANUAL.html#variables-for-html for config info.
+*/
+code{white-space: pre-wrap;}
+span.smallcaps{font-variant: small-caps;}
+div.columns{display: flex; gap: min(4vw, 1.5em);}
+div.column{flex: auto; overflow-x: auto;}
+div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
+ul.task-list{list-style: none;}
+ul.task-list li input[type="checkbox"] {
+  width: 0.8em;
+  margin: 0 0.8em 0.2em -1em; /* quarto-specific, see https://github.com/quarto-dev/quarto-cli/issues/4556 */ 
+  vertical-align: middle;
+}
+/* CSS for citations */
+div.csl-bib-body { }
+div.csl-entry {
+  clear: both;
+}
+.hanging-indent div.csl-entry {
+  margin-left:2em;
+  text-indent:-2em;
+}
+div.csl-left-margin {
+  min-width:2em;
+  float:left;
+}
+div.csl-right-inline {
+  margin-left:2em;
+  padding-left:1em;
+}
+div.csl-indent {
+  margin-left: 2em;
+}</style>
+
+
+<script src="site_libs/quarto-nav/quarto-nav.js"></script>
+<script src="site_libs/quarto-nav/headroom.min.js"></script>
+<script src="site_libs/clipboard/clipboard.min.js"></script>
+<script src="site_libs/quarto-search/autocomplete.umd.js"></script>
+<script src="site_libs/quarto-search/fuse.min.js"></script>
+<script src="site_libs/quarto-search/quarto-search.js"></script>
+<meta name="quarto:offset" content="./">
+<link href="./clinical_microbiology.html" rel="next">
+<link href="./anatomical_pathology.html" rel="prev">
+<script src="site_libs/quarto-html/quarto.js" type="module"></script>
+<script src="site_libs/quarto-html/tabsets/tabsets.js" type="module"></script>
+<script src="site_libs/quarto-html/popper.min.js"></script>
+<script src="site_libs/quarto-html/tippy.umd.min.js"></script>
+<script src="site_libs/quarto-html/anchor.min.js"></script>
+<link href="site_libs/quarto-html/tippy.css" rel="stylesheet">
+<link href="site_libs/quarto-html/quarto-syntax-highlighting-15634bcf2e68342d4ad2dfa704d543f6.css" rel="stylesheet" class="quarto-color-scheme" id="quarto-text-highlighting-styles">
+<link href="site_libs/quarto-html/quarto-syntax-highlighting-dark-0a6b7249c26820e032cb0bd839ff02b1.css" rel="stylesheet" class="quarto-color-scheme quarto-color-alternate" id="quarto-text-highlighting-styles">
+<link href="site_libs/quarto-html/quarto-syntax-highlighting-15634bcf2e68342d4ad2dfa704d543f6.css" rel="stylesheet" class="quarto-color-scheme-extra" id="quarto-text-highlighting-styles">
+<script src="site_libs/bootstrap/bootstrap.min.js"></script>
+<link href="site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
+<link href="site_libs/bootstrap/bootstrap-e2ef2a414d176e2a59a38d0e6f4b33df.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme" id="quarto-bootstrap" data-mode="light">
+<link href="site_libs/bootstrap/bootstrap-dark-ca0b4324751258cbd6e78ba1d30b895c.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme quarto-color-alternate" id="quarto-bootstrap" data-mode="dark">
+<link href="site_libs/bootstrap/bootstrap-e2ef2a414d176e2a59a38d0e6f4b33df.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme-extra" id="quarto-bootstrap" data-mode="light">
+<script id="quarto-search-options" type="application/json">{
+  "location": "sidebar",
+  "copy-button": false,
+  "collapse-after": 3,
+  "panel-placement": "start",
+  "type": "textbox",
+  "limit": 50,
+  "keyboard-shortcut": [
+    "f",
+    "/",
+    "s"
+  ],
+  "show-item-context": false,
+  "language": {
+    "search-no-results-text": "No results",
+    "search-matching-documents-text": "matching documents",
+    "search-copy-link-title": "Copy link to search",
+    "search-hide-matches-text": "Hide additional matches",
+    "search-more-match-text": "more match in this document",
+    "search-more-matches-text": "more matches in this document",
+    "search-clear-button-title": "Clear",
+    "search-text-placeholder": "",
+    "search-detached-cancel-button-title": "Cancel",
+    "search-submit-button-title": "Submit",
+    "search-label": "Search"
+  }
+}</script>
+<meta name="referrer" content="strict-origin-when-cross-origin">
+
+  <script src="https://cdnjs.cloudflare.com/polyfill/v3/polyfill.min.js?features=es6"></script>
+  <script defer="" src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml-full.js" type="text/javascript"></script>
+
+<script type="text/javascript">
+const typesetMath = (el) => {
+  if (window.MathJax) {
+    // MathJax Typeset
+    window.MathJax.typeset([el]);
+  } else if (window.katex) {
+    // KaTeX Render
+    var mathElements = el.getElementsByClassName("math");
+    var macros = [];
+    for (var i = 0; i < mathElements.length; i++) {
+      var texText = mathElements[i].firstChild;
+      if (mathElements[i].tagName == "SPAN" && texText && texText.data) {
+        window.katex.render(texText.data, mathElements[i], {
+          displayMode: mathElements[i].classList.contains('display'),
+          throwOnError: false,
+          macros: macros,
+          fleqn: false
+        });
+      }
+    }
+  }
+}
+window.Quarto = {
+  typesetMath
+};
+</script>
+
+<link rel="stylesheet" href="styles.css">
+</head>
+
+<body class="nav-sidebar docked quarto-light"><script id="quarto-html-before-body" type="application/javascript">
+    const toggleBodyColorMode = (bsSheetEl) => {
+      const mode = bsSheetEl.getAttribute("data-mode");
+      const bodyEl = window.document.querySelector("body");
+      if (mode === "dark") {
+        bodyEl.classList.add("quarto-dark");
+        bodyEl.classList.remove("quarto-light");
+      } else {
+        bodyEl.classList.add("quarto-light");
+        bodyEl.classList.remove("quarto-dark");
+      }
+    }
+    const toggleBodyColorPrimary = () => {
+      const bsSheetEl = window.document.querySelector("link#quarto-bootstrap:not([rel=disabled-stylesheet])");
+      if (bsSheetEl) {
+        toggleBodyColorMode(bsSheetEl);
+      }
+    }
+    const setColorSchemeToggle = (alternate) => {
+      const toggles = window.document.querySelectorAll('.quarto-color-scheme-toggle');
+      for (let i=0; i < toggles.length; i++) {
+        const toggle = toggles[i];
+        if (toggle) {
+          if (alternate) {
+            toggle.classList.add("alternate");
+          } else {
+            toggle.classList.remove("alternate");
+          }
+        }
+      }
+    };
+    const toggleColorMode = (alternate) => {
+      // Switch the stylesheets
+      const primaryStylesheets = window.document.querySelectorAll('link.quarto-color-scheme:not(.quarto-color-alternate)');
+      const alternateStylesheets = window.document.querySelectorAll('link.quarto-color-scheme.quarto-color-alternate');
+      manageTransitions('#quarto-margin-sidebar .nav-link', false);
+      if (alternate) {
+        // note: dark is layered on light, we don't disable primary!
+        enableStylesheet(alternateStylesheets);
+        for (const sheetNode of alternateStylesheets) {
+          if (sheetNode.id === "quarto-bootstrap") {
+            toggleBodyColorMode(sheetNode);
+          }
+        }
+      } else {
+        disableStylesheet(alternateStylesheets);
+        enableStylesheet(primaryStylesheets)
+        toggleBodyColorPrimary();
+      }
+      manageTransitions('#quarto-margin-sidebar .nav-link', true);
+      // Switch the toggles
+      setColorSchemeToggle(alternate)
+      // Hack to workaround the fact that safari doesn't
+      // properly recolor the scrollbar when toggling (#1455)
+      if (navigator.userAgent.indexOf('Safari') > 0 && navigator.userAgent.indexOf('Chrome') == -1) {
+        manageTransitions("body", false);
+        window.scrollTo(0, 1);
+        setTimeout(() => {
+          window.scrollTo(0, 0);
+          manageTransitions("body", true);
+        }, 40);
+      }
+    }
+    const disableStylesheet = (stylesheets) => {
+      for (let i=0; i < stylesheets.length; i++) {
+        const stylesheet = stylesheets[i];
+        stylesheet.rel = 'disabled-stylesheet';
+      }
+    }
+    const enableStylesheet = (stylesheets) => {
+      for (let i=0; i < stylesheets.length; i++) {
+        const stylesheet = stylesheets[i];
+        if(stylesheet.rel !== 'stylesheet') { // for Chrome, which will still FOUC without this check
+          stylesheet.rel = 'stylesheet';
+        }
+      }
+    }
+    const manageTransitions = (selector, allowTransitions) => {
+      const els = window.document.querySelectorAll(selector);
+      for (let i=0; i < els.length; i++) {
+        const el = els[i];
+        if (allowTransitions) {
+          el.classList.remove('notransition');
+        } else {
+          el.classList.add('notransition');
+        }
+      }
+    }
+    const isFileUrl = () => {
+      return window.location.protocol === 'file:';
+    }
+    const hasAlternateSentinel = () => {
+      let styleSentinel = getColorSchemeSentinel();
+      if (styleSentinel !== null) {
+        return styleSentinel === "alternate";
+      } else {
+        return false;
+      }
+    }
+    const setStyleSentinel = (alternate) => {
+      const value = alternate ? "alternate" : "default";
+      if (!isFileUrl()) {
+        window.localStorage.setItem("quarto-color-scheme", value);
+      } else {
+        localAlternateSentinel = value;
+      }
+    }
+    const getColorSchemeSentinel = () => {
+      if (!isFileUrl()) {
+        const storageValue = window.localStorage.getItem("quarto-color-scheme");
+        return storageValue != null ? storageValue : localAlternateSentinel;
+      } else {
+        return localAlternateSentinel;
+      }
+    }
+    const toggleGiscusIfUsed = (isAlternate, darkModeDefault) => {
+      const baseTheme = document.querySelector('#giscus-base-theme')?.value ?? 'light';
+      const alternateTheme = document.querySelector('#giscus-alt-theme')?.value ?? 'dark';
+      let newTheme = '';
+      if(authorPrefersDark) {
+        newTheme = isAlternate ? baseTheme : alternateTheme;
+      } else {
+        newTheme = isAlternate ? alternateTheme : baseTheme;
+      }
+      const changeGiscusTheme = () => {
+        // From: https://github.com/giscus/giscus/issues/336
+        const sendMessage = (message) => {
+          const iframe = document.querySelector('iframe.giscus-frame');
+          if (!iframe) return;
+          iframe.contentWindow.postMessage({ giscus: message }, 'https://giscus.app');
+        }
+        sendMessage({
+          setConfig: {
+            theme: newTheme
+          }
+        });
+      }
+      const isGiscussLoaded = window.document.querySelector('iframe.giscus-frame') !== null;
+      if (isGiscussLoaded) {
+        changeGiscusTheme();
+      }
+    };
+    const authorPrefersDark = false;
+    const darkModeDefault = authorPrefersDark;
+      document.querySelector('link#quarto-text-highlighting-styles.quarto-color-scheme-extra').rel = 'disabled-stylesheet';
+      document.querySelector('link#quarto-bootstrap.quarto-color-scheme-extra').rel = 'disabled-stylesheet';
+    let localAlternateSentinel = darkModeDefault ? 'alternate' : 'default';
+    // Dark / light mode switch
+    window.quartoToggleColorScheme = () => {
+      // Read the current dark / light value
+      let toAlternate = !hasAlternateSentinel();
+      toggleColorMode(toAlternate);
+      setStyleSentinel(toAlternate);
+      toggleGiscusIfUsed(toAlternate, darkModeDefault);
+      window.dispatchEvent(new Event('resize'));
+    };
+    // Switch to dark mode if need be
+    if (hasAlternateSentinel()) {
+      toggleColorMode(true);
+    } else {
+      toggleColorMode(false);
+    }
+  </script>
+
+<div id="quarto-search-results"></div>
+  <header id="quarto-header" class="headroom fixed-top">
+  <nav class="quarto-secondary-nav">
+    <div class="container-fluid d-flex">
+      <button type="button" class="quarto-btn-toggle btn" data-bs-toggle="collapse" role="button" data-bs-target=".quarto-sidebar-collapse-item" aria-controls="quarto-sidebar" aria-expanded="false" aria-label="Toggle sidebar navigation" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">
+        <i class="bi bi-layout-text-sidebar-reverse"></i>
+      </button>
+        <nav class="quarto-page-breadcrumbs" aria-label="breadcrumb"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="./clinical_nutrition.html">others</a></li><li class="breadcrumb-item"><a href="./clinical_pathology.html"><span class="chapter-number">66</span>&nbsp; <span class="chapter-title">Clinical Pathology</span></a></li></ol></nav>
+        <a class="flex-grow-1" role="navigation" data-bs-toggle="collapse" data-bs-target=".quarto-sidebar-collapse-item" aria-controls="quarto-sidebar" aria-expanded="false" aria-label="Toggle sidebar navigation" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">      
+        </a>
+      <button type="button" class="btn quarto-search-button" aria-label="Search" onclick="window.quartoOpenSearch();">
+        <i class="bi bi-search"></i>
+      </button>
+    </div>
+  </nav>
+</header>
+<!-- content -->
+<div id="quarto-content" class="quarto-container page-columns page-rows-contents page-layout-article">
+<!-- sidebar -->
+  <nav id="quarto-sidebar" class="sidebar collapse collapse-horizontal quarto-sidebar-collapse-item sidebar-navigation docked overflow-auto">
+    <div class="pt-lg-2 mt-2 text-left sidebar-header">
+    <div class="sidebar-title mb-0 py-0">
+      <a href="./">The Wiryadana’s Notebook</a> 
+        <div class="sidebar-tools-main tools-wide">
+    <a href="https://github.com/wiryadana/the_wiryadana_notebooks" title="Source Code" class="quarto-navigation-tool px-1" aria-label="Source Code"><i class="bi bi-github"></i></a>
+    <a href="./The-Wiryadana-s-Notebook.pdf" title="Download PDF" class="quarto-navigation-tool px-1" aria-label="Download PDF"><i class="bi bi-file-pdf"></i></a>
+    <div class="dropdown">
+      <a href="" title="Share" id="quarto-navigation-tool-dropdown-0" class="quarto-navigation-tool dropdown-toggle px-1" data-bs-toggle="dropdown" aria-expanded="false" role="link" aria-label="Share"><i class="bi bi-share"></i></a>
+      <ul class="dropdown-menu" aria-labelledby="quarto-navigation-tool-dropdown-0">
+          <li>
+            <a class="dropdown-item sidebar-tools-main-item" href="https://twitter.com/intent/tweet?url=|url|">
+              <i class="bi bi-twitter pe-1"></i>
+            Twitter
+            </a>
+          </li>
+          <li>
+            <a class="dropdown-item sidebar-tools-main-item" href="https://www.linkedin.com/sharing/share-offsite/?url=|url|">
+              <i class="bi bi-linkedin pe-1"></i>
+            LinkedIn
+            </a>
+          </li>
+          <li>
+            <a class="dropdown-item sidebar-tools-main-item" href="https://www.facebook.com/sharer/sharer.php?u=|url|">
+              <i class="bi bi-facebook pe-1"></i>
+            Facebook
+            </a>
+          </li>
+      </ul>
+    </div>
+  <a href="" class="quarto-color-scheme-toggle quarto-navigation-tool  px-1" onclick="window.quartoToggleColorScheme(); return false;" title="Toggle dark mode"><i class="bi"></i></a>
+</div>
+    </div>
+      </div>
+        <div class="mt-2 flex-shrink-0 align-items-center">
+        <div class="sidebar-search">
+        <div id="quarto-search" class="" title="Search"></div>
+        </div>
+        </div>
+    <div class="sidebar-menu-container"> 
+    <ul class="list-unstyled mt-1">
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./index.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Preface</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./intro.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">1</span>&nbsp; <span class="chapter-title">Introduction</span></span></a>
+  </div>
+</li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <a class="sidebar-item-text sidebar-link text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-1" role="navigation" aria-expanded="true">
+ <span class="menu-text">Physical_examination</span></a>
+          <a class="sidebar-item-toggle text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-1" role="navigation" aria-expanded="true" aria-label="Toggle section">
+            <i class="bi bi-chevron-right ms-2"></i>
+          </a> 
+      </div>
+      <ul id="quarto-sidebar-section-1" class="collapse list-unstyled sidebar-section depth1 show">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./head_ENT_neurology_exam.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">2</span>&nbsp; <span class="chapter-title">Head, ENT &amp; Neurological Physical Examination</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./mouth_exam.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">3</span>&nbsp; <span class="chapter-title">Mouth, Oral Cavity &amp; Oropharyngeal Physical Examination</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./neck_exam.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">4</span>&nbsp; <span class="chapter-title">Neck Physical Examination</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./thoracic_exam.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">5</span>&nbsp; <span class="chapter-title">Thoracic Physical Examination</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./abdominal_exam.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">6</span>&nbsp; <span class="chapter-title">Abdominal Physical Examination</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./pelvis_gynecology_exam.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">7</span>&nbsp; <span class="chapter-title">Female Pelvic, Gynecologic &amp; Bedside Obstetric Physical Examination</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./male_genital_exam.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">8</span>&nbsp; <span class="chapter-title">Male Genital &amp; Urological Physical Examination</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./anorectal_exam.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">9</span>&nbsp; <span class="chapter-title">Anorectal Physical Examination</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./upper_extremity_exam.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">10</span>&nbsp; <span class="chapter-title">Upper Extremity Physical Examination</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./lower_extremity_exam.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">11</span>&nbsp; <span class="chapter-title">Lower Extremity Physical Examination</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./back_exam.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">12</span>&nbsp; <span class="chapter-title">Back, Spine &amp; Flank Physical Examination</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./skin_exam.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">13</span>&nbsp; <span class="chapter-title">Skin, Hair, Nails &amp; Mucocutaneous Physical Examination</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./movement_exam.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">14</span>&nbsp; <span class="chapter-title">Gait, Posture, Motor System &amp; Movement Disorders Physical Examination</span></span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <a class="sidebar-item-text sidebar-link text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-2" role="navigation" aria-expanded="true">
+ <span class="menu-text">supporting_exam</span></a>
+          <a class="sidebar-item-toggle text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-2" role="navigation" aria-expanded="true" aria-label="Toggle section">
+            <i class="bi bi-chevron-right ms-2"></i>
+          </a> 
+      </div>
+      <ul id="quarto-sidebar-section-2" class="collapse list-unstyled sidebar-section depth1 show">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./brain_imaging.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">15</span>&nbsp; <span class="chapter-title">Brain Imaging</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./fundoscopy.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">16</span>&nbsp; <span class="chapter-title">Fundoscopy Examination</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./neck_USG.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">17</span>&nbsp; <span class="chapter-title">Neck USG</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./thoracic_imaging.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">18</span>&nbsp; <span class="chapter-title">Thoracic and Cardiac Imaging</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./thoracic_usg.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">19</span>&nbsp; <span class="chapter-title">Thoracic &amp; Lung Ultrasonography</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./bronchoscopy.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">20</span>&nbsp; <span class="chapter-title">Bronchoscopy</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./thoracoscopy.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">21</span>&nbsp; <span class="chapter-title">Thoracoscopy</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./respirometry.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">22</span>&nbsp; <span class="chapter-title">Respirometry</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./electrocardiography.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">23</span>&nbsp; <span class="chapter-title">Electrocardiography</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./echocardiography.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">24</span>&nbsp; <span class="chapter-title">Echocardiography</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./coronary_angiography.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">25</span>&nbsp; <span class="chapter-title">Coronary Angiography</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./abdominal_imaging.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">26</span>&nbsp; <span class="chapter-title">Abdominal Imaging</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./abdominal_usg.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">27</span>&nbsp; <span class="chapter-title">Abdominal USG</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./uppergi_endoscopy.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">28</span>&nbsp; <span class="chapter-title">Upper Gastrointestinal Endoscopy</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./lowergi_endoscopy.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">29</span>&nbsp; <span class="chapter-title">Lower Gastrointestinal Endoscopy</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./eus.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">30</span>&nbsp; <span class="chapter-title">Endoscopic Ultrasound</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./ercp.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">31</span>&nbsp; <span class="chapter-title">Endoscopy Retrograde Cholangiopancreatography</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./pelvic_imaging.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">32</span>&nbsp; <span class="chapter-title">Pelvic Imaging</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./gynecologic_usg.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">33</span>&nbsp; <span class="chapter-title">Gynecology USG</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./obstetric_usg.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">34</span>&nbsp; <span class="chapter-title">Obstetric USG</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./peripheral_vascular_imaging.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">35</span>&nbsp; <span class="chapter-title">Peripheral Vascular Imaging</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./peripheral_vascular_usg.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">36</span>&nbsp; <span class="chapter-title">Peripheral Vascular USG</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./handheld_dopler_ABI.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">37</span>&nbsp; <span class="chapter-title">Handheld Doppler &amp; Ankle-brachial Index Examination</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./Musculoskeletal_usg.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">38</span>&nbsp; <span class="chapter-title">Musculoskeletal USG</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./BMD_exam.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">39</span>&nbsp; <span class="chapter-title">Bone Mineral Density Examination</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./BIA_exam.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">40</span>&nbsp; <span class="chapter-title">Body Impedance Analysis Examination</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./handgrip_exam.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">41</span>&nbsp; <span class="chapter-title">Handgrip Examination</span></span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <a class="sidebar-item-text sidebar-link text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-3" role="navigation" aria-expanded="true">
+ <span class="menu-text">Special Measure</span></a>
+          <a class="sidebar-item-toggle text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-3" role="navigation" aria-expanded="true" aria-label="Toggle section">
+            <i class="bi bi-chevron-right ms-2"></i>
+          </a> 
+      </div>
+      <ul id="quarto-sidebar-section-3" class="collapse list-unstyled sidebar-section depth1 show">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./volume_status_assessment.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">42</span>&nbsp; <span class="chapter-title">Volume Status Assessment</span></span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <a class="sidebar-item-text sidebar-link text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-4" role="navigation" aria-expanded="true">
+ <span class="menu-text">internal_medicine</span></a>
+          <a class="sidebar-item-toggle text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-4" role="navigation" aria-expanded="true" aria-label="Toggle section">
+            <i class="bi bi-chevron-right ms-2"></i>
+          </a> 
+      </div>
+      <ul id="quarto-sidebar-section-4" class="collapse list-unstyled sidebar-section depth1 show">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./critical_care.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">43</span>&nbsp; <span class="chapter-title">Emergency &amp; Intensive Care Medicine</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./hematology_oncology.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">44</span>&nbsp; <span class="chapter-title">Hematology &amp; Medical Oncology</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./allergy_imunology.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">45</span>&nbsp; <span class="chapter-title">Allergy &amp; Immunology</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./rheumatology.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">46</span>&nbsp; <span class="chapter-title">Rheumatology</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./infectious_disease.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">47</span>&nbsp; <span class="chapter-title">Infectious Disease</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./cardiology.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">48</span>&nbsp; <span class="chapter-title">Cardiology &amp; Vascular Medicine</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./respirology.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">49</span>&nbsp; <span class="chapter-title">Respiratory Medicine</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./nefrology.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">50</span>&nbsp; <span class="chapter-title">Nefrology &amp; urology</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./gastroenterology_hepatology.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">51</span>&nbsp; <span class="chapter-title">Gastroenterology &amp; Hepatology</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./endocrine_metabolism.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">52</span>&nbsp; <span class="chapter-title">Endocrine &amp; Metabolism</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./psychosomatic.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">53</span>&nbsp; <span class="chapter-title">Psychosomatic Medicine</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./geriatry.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">54</span>&nbsp; <span class="chapter-title">Geriatry</span></span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <a class="sidebar-item-text sidebar-link text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-5" role="navigation" aria-expanded="true">
+ <span class="menu-text">others</span></a>
+          <a class="sidebar-item-toggle text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-5" role="navigation" aria-expanded="true" aria-label="Toggle section">
+            <i class="bi bi-chevron-right ms-2"></i>
+          </a> 
+      </div>
+      <ul id="quarto-sidebar-section-5" class="collapse list-unstyled sidebar-section depth1 show">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./clinical_nutrition.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">55</span>&nbsp; <span class="chapter-title">Clinical Nutrition</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./surgery.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">56</span>&nbsp; <span class="chapter-title">Surgery</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./neurology.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">57</span>&nbsp; <span class="chapter-title">neurology</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./anesthesiology.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">58</span>&nbsp; <span class="chapter-title">Perioperative Consultation &amp; Anesthesia</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./obgyn.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">59</span>&nbsp; <span class="chapter-title">Obstetric &amp; Gynecology</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./dermatology.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">60</span>&nbsp; <span class="chapter-title">Dermato-venereology</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./poison_drugs.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">61</span>&nbsp; <span class="chapter-title">Poison, Envenomation and Drug Overdose</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./enviromental.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">62</span>&nbsp; <span class="chapter-title">Disease due to Enviromental Exposure</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./travel_medicine.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">63</span>&nbsp; <span class="chapter-title">Travel Medicine</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./radiology.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">64</span>&nbsp; <span class="chapter-title">Radiology</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./anatomical_pathology.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">65</span>&nbsp; <span class="chapter-title">Anatomical Pathology</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./clinical_pathology.html" class="sidebar-item-text sidebar-link active">
+ <span class="menu-text"><span class="chapter-number">66</span>&nbsp; <span class="chapter-title">Clinical Pathology</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./clinical_microbiology.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">67</span>&nbsp; <span class="chapter-title">Clinical Microbiology</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./ent.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">68</span>&nbsp; <span class="chapter-title">Ear, Nose &amp; Throat</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./ophtalmology.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">69</span>&nbsp; <span class="chapter-title">Ophtalmology</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./rehabilitation.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">70</span>&nbsp; <span class="chapter-title">Rehabilitation &amp; Physical Medicine</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./disaster.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">71</span>&nbsp; <span class="chapter-title">Disaster Medicine, Wilderness medicine, Transport Medicine</span></span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./pharmacology.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">72</span>&nbsp; <span class="chapter-title">Pharmacology</span></span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./medical_procedure.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">73</span>&nbsp; <span class="chapter-title">Common Medical Procedures for Internist</span></span></a>
+  </div>
+</li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <a class="sidebar-item-text sidebar-link text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-6" role="navigation" aria-expanded="true">
+ <span class="menu-text">bioinformatics</span></a>
+          <a class="sidebar-item-toggle text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-6" role="navigation" aria-expanded="true" aria-label="Toggle section">
+            <i class="bi bi-chevron-right ms-2"></i>
+          </a> 
+      </div>
+      <ul id="quarto-sidebar-section-6" class="collapse list-unstyled sidebar-section depth1 show">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./genomic_medicine.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">74</span>&nbsp; <span class="chapter-title">Genomic Medicine</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./linux_programming.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">75</span>&nbsp; <span class="chapter-title">Linux &amp; Bioinformatic Programs</span></span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <a class="sidebar-item-text sidebar-link text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-7" role="navigation" aria-expanded="true">
+ <span class="menu-text">statistics</span></a>
+          <a class="sidebar-item-toggle text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-7" role="navigation" aria-expanded="true" aria-label="Toggle section">
+            <i class="bi bi-chevron-right ms-2"></i>
+          </a> 
+      </div>
+      <ul id="quarto-sidebar-section-7" class="collapse list-unstyled sidebar-section depth1 show">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./basic_r.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">76</span>&nbsp; <span class="chapter-title">Basic R and Base Plot</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./tidyverse_ggplot.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">77</span>&nbsp; <span class="chapter-title">Tidyverse &amp; ggplot2</span></span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <a class="sidebar-item-text sidebar-link text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-8" role="navigation" aria-expanded="true">
+ <span class="menu-text">mkdu</span></a>
+          <a class="sidebar-item-toggle text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-8" role="navigation" aria-expanded="true" aria-label="Toggle section">
+            <i class="bi bi-chevron-right ms-2"></i>
+          </a> 
+      </div>
+      <ul id="quarto-sidebar-section-8" class="collapse list-unstyled sidebar-section depth1 show">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./biomol.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">78</span>&nbsp; <span class="chapter-title">Biologi Molekular</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./metpen.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">79</span>&nbsp; <span class="chapter-title">Metodologi Penelitian</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./filsum.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">80</span>&nbsp; <span class="chapter-title">Filsafat Ilmu</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./statistik.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">81</span>&nbsp; <span class="chapter-title">Statistik Kedokteran Dasar</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./ebm.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">82</span>&nbsp; <span class="chapter-title">Evidence-based Medicine</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./tugasmkdu.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">83</span>&nbsp; <span class="chapter-title">Tugas MKDU</span></span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./references.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">References</span></a>
+  </div>
+</li>
+    </ul>
+    </div>
+</nav>
+<div id="quarto-sidebar-glass" class="quarto-sidebar-collapse-item" data-bs-toggle="collapse" data-bs-target=".quarto-sidebar-collapse-item"></div>
+<!-- margin-sidebar -->
+    <div id="quarto-margin-sidebar" class="sidebar margin-sidebar">
+        <nav id="TOC" role="doc-toc" class="toc-active">
+    <h2 id="toc-title">Daftar Isi Bab</h2>
+   
+  <ul>
+  <li><a href="#hematology-laboratory" id="toc-hematology-laboratory" class="nav-link active" data-scroll-target="#hematology-laboratory"><span class="header-section-number">66.1</span> Hematology Laboratory</a>
+  <ul class="collapse">
+  <li><a href="#hematologic-malignancy" id="toc-hematologic-malignancy" class="nav-link" data-scroll-target="#hematologic-malignancy"><span class="header-section-number">66.1.1</span> Hematologic Malignancy</a></li>
+  </ul></li>
+  <li><a href="#clinical-chemistry" id="toc-clinical-chemistry" class="nav-link" data-scroll-target="#clinical-chemistry"><span class="header-section-number">66.2</span> Clinical Chemistry</a>
+  <ul class="collapse">
+  <li><a href="#acid-base-analysis" id="toc-acid-base-analysis" class="nav-link" data-scroll-target="#acid-base-analysis"><span class="header-section-number">66.2.1</span> Acid-Base Analysis</a></li>
+  <li><a href="#liver-function-test" id="toc-liver-function-test" class="nav-link" data-scroll-target="#liver-function-test"><span class="header-section-number">66.2.2</span> Liver Function Test</a></li>
+  <li><a href="#disorder-of-lipids" id="toc-disorder-of-lipids" class="nav-link" data-scroll-target="#disorder-of-lipids"><span class="header-section-number">66.2.3</span> Disorder of Lipids</a></li>
+  <li><a href="#cardiac-markers" id="toc-cardiac-markers" class="nav-link" data-scroll-target="#cardiac-markers"><span class="header-section-number">66.2.4</span> Cardiac markers</a></li>
+  <li><a href="#coagulation-study" id="toc-coagulation-study" class="nav-link" data-scroll-target="#coagulation-study"><span class="header-section-number">66.2.5</span> Coagulation Study</a></li>
+  <li><a href="#renal-function-test" id="toc-renal-function-test" class="nav-link" data-scroll-target="#renal-function-test"><span class="header-section-number">66.2.6</span> Renal Function Test</a></li>
+  <li><a href="#urine-analysis" id="toc-urine-analysis" class="nav-link" data-scroll-target="#urine-analysis"><span class="header-section-number">66.2.7</span> Urine Analysis</a></li>
+  </ul></li>
+  </ul>
+</nav>
+    </div>
+<!-- main -->
+<main class="content" id="quarto-document-content">
+
+
+<header id="title-block-header" class="quarto-title-block default"><nav class="quarto-page-breadcrumbs quarto-title-breadcrumbs d-none d-lg-block" aria-label="breadcrumb"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="./clinical_nutrition.html">others</a></li><li class="breadcrumb-item"><a href="./clinical_pathology.html"><span class="chapter-number">66</span>&nbsp; <span class="chapter-title">Clinical Pathology</span></a></li></ol></nav>
+<div class="quarto-title">
+<h1 class="title"><span class="chapter-number">66</span>&nbsp; <span class="chapter-title">Clinical Pathology</span></h1>
+</div>
+
+
+
+<div class="quarto-title-meta">
+
+    
+  
+    
+  </div>
+  
+
+
+</header>
+
+
+<section id="hematology-laboratory" class="level2" data-number="66.1">
+<h2 data-number="66.1" class="anchored" data-anchor-id="hematology-laboratory"><span class="header-section-number">66.1</span> Hematology Laboratory</h2>
+<section id="hematologic-malignancy" class="level3" data-number="66.1.1">
+<h3 data-number="66.1.1" class="anchored" data-anchor-id="hematologic-malignancy"><span class="header-section-number">66.1.1</span> Hematologic Malignancy</h3>
+<p>The latest classification of hematopoetic and limfoid malignancy was WHO 2016. This classification combine clinical, morphological, immunophenotype, cytogenetics and meolecular features.</p>
+</section>
+</section>
+<section id="clinical-chemistry" class="level2" data-number="66.2">
+<h2 data-number="66.2" class="anchored" data-anchor-id="clinical-chemistry"><span class="header-section-number">66.2</span> Clinical Chemistry</h2>
+<section id="acid-base-analysis" class="level3" data-number="66.2.1">
+<h3 data-number="66.2.1" class="anchored" data-anchor-id="acid-base-analysis"><span class="header-section-number">66.2.1</span> Acid-Base Analysis</h3>
+<p>Understanding Acid-base analysis is essential for emergency/critical care.<span class="citation" data-cites="marino">(<a href="#ref-marino" role="doc-biblioref">Marino 2014</a>)</span></p>
+<section id="basic-concepts-of-acid-base" class="level4" data-number="66.2.1.1">
+<h4 data-number="66.2.1.1" class="anchored" data-anchor-id="basic-concepts-of-acid-base"><span class="header-section-number">66.2.1.1</span> Basic Concepts of Acid-Base</h4>
+<p>hydrogen ion concentration is expressed as pH:</p>
+<p><span class="math display">\[
+pH = Log (1/[H^+]) = - log [H^+]
+\]</span></p>
+<p>The physiological range is 7.40, which corresponds to a <span class="math inline">\([H^+] = 40 nEq/L\)</span></p>
+<p>The balance of of hidrogen ions in ECF is determined by partial pressure of CO2 and concentration of bicarbonate. The equation are as follows:</p>
+<p><span class="math display">\[
+[H^+ = 24 x (PCO_2 / HCO_3)]
+\]</span> The dynamics of <span class="math inline">\(PCO_2 / HCO_3\)</span> identifies the primary acid base disorders and the secondary responses. If the primary changes if the <span class="math inline">\(PCO_2\)</span> then the disturbance if called respiratory acidosis or alkalosis, if the primary forces is the changes in <span class="math inline">\(HCO_3\)</span> then it is metabolic acidosis or alkalosis. If there are primary forces, the the body will reacth with secondary responses to limit the changes in <span class="math inline">\(H^+\)</span>. This accomplished by changing the other component of <span class="math inline">\(PCO_2 / HCO_3\)</span> ratio in the same direction. if the primary problem is an increase in PaCO2 (respiratory acidosis), the secondary response will involve an increase in HCO3, and this will limit the change in [H+] produced by the increase in PaCO2. Secondary responses should not be called “compensatory responses” because they do not completely correct the change in [H+] produced by the primary acid-base disorder.<span class="citation" data-cites="marino">(<a href="#ref-marino" role="doc-biblioref">Marino 2014</a>)</span></p>
+<section id="metabolic-acidosis" class="level5" data-number="66.2.1.1.1">
+<h5 data-number="66.2.1.1.1" class="anchored" data-anchor-id="metabolic-acidosis"><span class="header-section-number">66.2.1.1.1</span> Metabolic Acidosis</h5>
+<p>The secondary response to metabolic acidosis is an increase in minute ventilation (tidak volume and respiratory rate) thus resulting in decreased of <span class="math inline">\(PCO_2\)</span>. This response appears in 30 - 120 minutes, and can take 12 - 24 hours to complete. The magnitude of the response is defined by the equation:</p>
+<p><span class="math display">\[
+\Delta PaCO_2 = 1.2 \times \Delta HCO_3
+\]</span> Using the normal PaCO2 of 40 mmHg, a normal HCO3 of 24 mEq/L <span class="math display">\[
+Expected \ PaCO_2 = 40 - [1.2 times (24 - currect \  HCO_3)]
+\]</span> For a metabolic acidosis with a plasma HCO3 of 14 mEq/L, the ΔHCO3 is 24 – 14 = 10 mEq/L, the ΔPaCO2 is 1.2 × 10 = 12 mm Hg, and the expected PaCO2 is 40 – 12 = 28 mm Hg. If the PaCO2 is &gt; 28 mm Hg, there is a secondary respiratory acidosis. If the PaCO2 is &lt; 28 mm Hg, there is a secondary respiratory alkalosis.</p>
+</section>
+<section id="metabolic-alkalosis" class="level5" data-number="66.2.1.1.2">
+<h5 data-number="66.2.1.1.2" class="anchored" data-anchor-id="metabolic-alkalosis"><span class="header-section-number">66.2.1.1.2</span> Metabolic Alkalosis</h5>
+<p>The secondary response to metabolic alkalosis is a decrease in minute ventilation and a subsequent increase in PaCO2.</p>
+<p><span class="math display">\[
+\Delta PaCO_2 = 0.7 x \Delta HCO_3
+\]</span> Using a normal PaCO2 of 40 mmHg and a normal HCO3 of 24 mEq/L, the above equation can be rewritten as follows:</p>
+<p><span class="math display">\[
+Expected \ PaCO_2 = 40 + [0.7 times (current \ HCO_3 - 24)]
+\]</span> For a metabolic alkalosis with a plasma HCO3 of 40 mEq/L, the ΔHCO3 is 40 – 24 = 16 mEq/L, the ΔPaCO2 is 0.7 × 16 = 11 mm Hg, and the expected PaCO2 is 40 + 11 = 51 mm Hg.</p>
+</section>
+<section id="respiratory-acidosis" class="level5" data-number="66.2.1.1.3">
+<h5 data-number="66.2.1.1.3" class="anchored" data-anchor-id="respiratory-acidosis"><span class="header-section-number">66.2.1.1.3</span> Respiratory Acidosis</h5>
+</section>
+<section id="respiratory-alkalosis" class="level5" data-number="66.2.1.1.4">
+<h5 data-number="66.2.1.1.4" class="anchored" data-anchor-id="respiratory-alkalosis"><span class="header-section-number">66.2.1.1.4</span> Respiratory Alkalosis</h5>
+</section>
+</section>
+</section>
+<section id="liver-function-test" class="level3" data-number="66.2.2">
+<h3 data-number="66.2.2" class="anchored" data-anchor-id="liver-function-test"><span class="header-section-number">66.2.2</span> Liver Function Test</h3>
+<section id="general-liver-function" class="level4" data-number="66.2.2.1">
+<h4 data-number="66.2.2.1" class="anchored" data-anchor-id="general-liver-function"><span class="header-section-number">66.2.2.1</span> General Liver Function</h4>
+<ol type="1">
+<li>Excretion Functions (Test bilirubin, urobilinogen)</li>
+<li>Synthetic Functions (Serum protein, albumin, globuilin, prothrombin,ammonia)</li>
+<li>General Metabolic Functions</li>
+<li>Storage Site</li>
+<li>Hematopoeisis</li>
+<li>Catabolism of Steoroid Hormones</li>
+<li>Clearence of Exogenous Substances (Bromosulphthalein)</li>
+</ol>
+<p>liver has a large amount of anatomical and functional reserve and capacity for rapid regeneration, functional deficiency becomes apparent if there is an extensive liver damage. Test for hepatic Injury (ALT, AST, GGT, ALP, 5’-nucleotidase)</p>
+<p><strong>Indication of Liver Function Test:</strong></p>
+<ol type="1">
+<li>Screen for liver disease;</li>
+<li>Identify the nature of liver disease (hepatocellular, cholestatic, or infiltrative);</li>
+<li>Assess severity and prognosis of liver disease; and</li>
+<li>Follow up the course of liver disease</li>
+</ol>
+<p><strong>Limitation Liver Function Test:</strong></p>
+<ol type="1">
+<li>Do not necessarily assess liver function</li>
+<li>Lack sensitivity (i.e.&nbsp;may be normal in some liver diseases like cirrhosis)</li>
+<li>Lack specificity (i.e.&nbsp;may be abnormal in non-liver disorders e.g.&nbsp;serum albumin is low in nephrotic syndrome and in cirrhosis)</li>
+</ol>
+<p><strong>Non hepatic Cause of Abnormal lver Function Test:</strong> <strong>Increased serum bilirubin:</strong> – Hemolysis – Ineffective erythropoiesis – Resorption of a large hematoma</p>
+<p><strong>Increased aminotransferases:</strong> – Muscle injury – Alcohol abuse – Myocardial infarction</p>
+<p><strong>Increased serum alkaline phosphatase:</strong> – Pregnancy – Bone disease</p>
+<p><strong>Low serum albumin:</strong> – Poor nutritional status – Proteinuria – Malabsorption – Severe illness causing protein catabolism</p>
+<section id="excretion-function" class="level5" data-number="66.2.2.1.1">
+<h5 data-number="66.2.2.1.1" class="anchored" data-anchor-id="excretion-function"><span class="header-section-number">66.2.2.1.1</span> Excretion Function</h5>
+<section id="bilirubin-metabolism" class="level6" data-number="66.2.2.1.1.1">
+<h6 data-number="66.2.2.1.1.1" class="anchored" data-anchor-id="bilirubin-metabolism"><span class="header-section-number">66.2.2.1.1.1</span> Bilirubin metabolism</h6>
+<p>Biliruin is mostly (85%) from breakdown of HB of Old red cells in reticuloendothelial cells, mainly in Spleen. Normal serum bilirubin is less than 1 mg/dl. Common method to measure bilirubin are Diazo methods, which measure total bilirubin and conjugated bilirubin (thus named an direct bilirubin), while the unconjugated bilirubin were calculated from substraction of total bilirubin - conjugated bilirubin Other derived from premature destruction of red cell precusor in bone marrow. The Steps are following:</p>
+<div id="bilirubin_normal" class="quarto-figure quarto-figure-center anchored">
+<figure class="figure">
+<p><img src="image/bilirubin_normal.png" class="img-fluid figure-img"></p>
+<figcaption>Normal Bilirubin Metabolism</figcaption>
+</figure>
+</div>
+<ol type="1">
+<li><p>HB, degraded within macropahes to form heme and globin. Globin consist of amino acids, which are recycled. While Heme (iron + protoporphyrin) release iron, which is stored as ferritin. The protoporphyrin then converted to biliverdin, then to bilirubin.<span class="citation" data-cites="PK_2018">(<a href="#ref-PK_2018" role="doc-biblioref">Kawthalkar 2018</a>)</span></p></li>
+<li><p>Released bilirubin into the circulation and bind albumin, this called unconjugated bilirubin. It is insoluble to water, but lipid soluble.</p></li>
+<li><p>Billirubin-albumin complex reaches the liver whee it is taken up by the hepatocytes. Albumin released back to the circulation.</p></li>
+<li><p>Bilirubin then conjugated with glucoronic acid to form bilirubin monoglucoronid and diglucoronid (conjugated bilirubin). This Process is mediated by the ezyme glucoronyl transferase. Conjugated bilirubin is more soluble in water.</p></li>
+<li><p>Conjugated bilirubin is secreted from the hepatocytes into biliary canaliculi, from where it passes into the bile duct and gallbladder along with bile.</p></li>
+<li><p>When bilirubin reaches the large instensites, it is converted to urobilinogen by the baterial enzyme.</p></li>
+<li><p>Most urobilinogen is excreted in feses as urobilin, thus coloring the feses yellow. A part of urobilinogen is absorbed into the circlation from where it reaches the liver, taken up and reexcreted into the bile. Small amaount of urobilinogen in cleared in urine.</p></li>
+</ol>
+<p>Jaundice or icterus referes to yellow discoloration of skin, screa and mucous membranes due to increased level of serum bilirubin. Jaundice will clinicaly evident when serum bilirubin level exceeds <strong>2.0 mg/dL</strong>.</p>
+<ol type="1">
+<li>According to type of dominant bilirubin:</li>
+</ol>
+<p>A. Predominant unconjugated hyperbilirubinemia</p>
+<p>If &gt; 85% of total is unconjugated bilirubin or indirect bilirubin. The cause are hemolysis, ineffective eryhtropoeisus, resorption large hematome, gilbert syndrome.</p>
+<p>B. Predominant conjugated hyperbilirubinemia</p>
+<p>If &gt; 50% of total is conjugated or direct bilirubin. Cause are hepatitis, cirrhosis, cholestasis, drugs (anabolic steroid, oral contraceptives), toxin, dubin johnson syndrome, rotor syndrome</p>
+<p>C. Mixed (Conjugated and Unconjugated)</p>
+<p>if conjugated bilirubin is 20-50% of total, it may results from viral or alcoholic hepatisis.</p>
+<ol start="2" type="1">
+<li>According to site of disease</li>
+</ol>
+<div id="sites_cholestasis" class="quarto-figure quarto-figure-center anchored">
+<figure class="figure">
+<p><img src="image/Site_Cholestasis.png" class="img-fluid figure-img"></p>
+<figcaption>Sites of Cholestasis</figcaption>
+</figure>
+</div>
+<p>A. Prehepatic There is excessive formation of bilirubin exceeding the capacity of the liver to conjugate it for excretion. The dominant bilirubin is unconjugated. Bilirubin is absent in urine, since of is water insoluble. Urobilinogen is increased in urine and feses. Jaudice is usually mild (total bilirubin usually &lt; 5.0 mg/dl, conjugated is &lt; 15% of total). The cuase is usually hematological problem.</p>
+<p>B. Hepatic</p>
+<p>Both Unconjugated and Conjuated are increased. mainly increased unconjunjugated 1. defective uptake 2. defective conjugation 3. physiologic jaundice (newborn)</p>
+<p>mainly Conjugated ilirubin 1. Hepatocellular disease: Liver enzume increase. Biliruibin is around 4.0 s.d 8.0 mg/dl. Conjugated bilirubin is 20-50% of total bilirubin. In hepatocellular injury, both conjugated and unconjugated bilirubins are increased. Unconjugated bilirubin is increased due to reduced ability of liver cells to conjugate bilirubin. Conjugated bilirubin is raised from cholestasis due to hepatocyte swelling.</p>
+<ol start="2" type="1">
+<li>Intrahepatic Cholestasis: In intrahepatic cholestasis, there may be (1) impairment of secretion of bilirubin from hepatocytes into the biliary canaliculi; (2) obstruction of bile flow in canaliculi by swollen hepatocytes;or (3) damage to intrahepatic canaliculi.</li>
+</ol>
+<p>Drugs commonly associated with cholestatic injury are oral contraceptives, anabolic steroids, oral anti-diabetics, phenothiazines, and erythromycin.</p>
+<p>Primary biliary cirrhosis, there is autoimmune destruction of intrahepatic bile ducts. It predominantly occurs in middle-aged, females and is characterized by chronic eleva- tion of alkaline phosphatase and positive anti-mitochondrial antibody in serum.</p>
+<p>Primary sclerosing cholangitis is an autoimmune disorder occurring in young to middle-aged men in whom there is inflammation and destruction of both intrahepatic and extra-hepatic bile ducts. Associated inflammatory bowel disease is often present. Serum alkaline phosphatase is elevated and many patients have circulating perinuclear antineutrophil cytoplasmic antibodies.</p>
+<p>C. Post Hepatic</p>
+<p>Obstruction of extrahepatic biliary tract prevents flow of bile into the duodenum. This causes “regurgitation” of conjugated bilirubin into the circulation. (Biliary canaliculi distend and rupture due to backpressure of bile and conjugated bilirubin escapes into the sinusoids). Conjugated bilirubin is usually &gt;50% of total in posthepatic jaundice. Urinary and fecal urobilinogen are decreased, faeces are clay-colored, and bilirubin (being conjugated and water-soluble) appears in urine. Cause of Posthepatic Jaundice:</p>
+<ul>
+<li>Carcinoma of head of pancreas</li>
+<li>Carcinoma of ampulla of Vater</li>
+<li>Secondaries in porta hepatis</li>
+<li>Gallstones in or stricture of common bile duct</li>
+</ul>
+<div id="dd_jaundice" class="quarto-figure quarto-figure-center anchored">
+<figure class="figure">
+<p><img src="image/Types_jaundice.png" class="img-fluid figure-img"></p>
+<figcaption>Three types of Jaundice Differential Diagnosis</figcaption>
+</figure>
+</div>
+</section>
+<section id="clinial-algorithm-of-jaundice" class="level6" data-number="66.2.2.1.1.2">
+<h6 data-number="66.2.2.1.1.2" class="anchored" data-anchor-id="clinial-algorithm-of-jaundice"><span class="header-section-number">66.2.2.1.1.2</span> Clinial Algorithm of Jaundice</h6>
+<p>Normal serum bilirubin is less than 1 mg/dl. conjugated bilirubin is 10% or less, while unconjugated bilirubin is 90% or more. This is because conjugated bilirubin is rapidly secreted into the bile after its formation and removed through the gut. Conjugated bilirubin is composed of blirubin glucuronide, bilirubin diglucuronide, and delta (δ) bilirubin. Delta bilirubin represents bilirubin covalently bound to albumin in circulation. Normally, δ bilirubin is absent or present in very small amount. In cholestasis, proportion of δ-bilirubin increases. Owing to its longer half-life, it is cleared slowly from circulation. Conjugated bilirubin is weakly bound to albumin, is water-soluble, and can be excreted in urine. Unconjugated bilirubin is tightly bound to albumin and is water-insoluble.</p>
+<div id="jaundice_algorithm" class="quarto-figure quarto-figure-center anchored">
+<figure class="figure">
+<p><img src="image/jaundice_algorithm.png" class="img-fluid figure-img"></p>
+<figcaption>Jaundice Algorithm</figcaption>
+</figure>
+</div>
+</section>
+</section>
+<section id="synthetic-function" class="level5" data-number="66.2.2.1.2">
+<h5 data-number="66.2.2.1.2" class="anchored" data-anchor-id="synthetic-function"><span class="header-section-number">66.2.2.1.2</span> Synthetic Function</h5>
+<p>Markers of hepatic synthetic function are serum albumin and prothrombin time (PT). Hypoalbuminemia and a prolonged PT indicate a severe functional impairment of liver.</p>
+<section id="protein-synthetic" class="level6" data-number="66.2.2.1.2.1">
+<h6 data-number="66.2.2.1.2.1" class="anchored" data-anchor-id="protein-synthetic"><span class="header-section-number">66.2.2.1.2.1</span> Protein Synthetic</h6>
+<p>Liver is the sole organ to synthesisze plasma protein, except gamma globulin which synthesized by Plasma Cell. Normal total serum protein in adults is about 5.5 - 8.0 gm / dl, albumin 3.5 - 5.0 which comprise the 60% of serum protein.</p>
+<p>Test for protein in liver disease incldue total serum protein, serum albumin, calculation of albumin/globulin rtio (normal &gt; 1.5) and serum electrophoresis.the common laboratory method to measure total protein is biuret and refractometer method.</p>
+<p>Total serum protein level is affected by both and gamma globulins. In cirrhosis, decrease in albumin level is often compensated by increase in the level of gamma globulins; therefore, estimation of total serum proteins is of limited value in cirrhosis. Estimation of serum albumin and serum protein electrophoresis are more helpful.</p>
+<p>Albumin is synthesized exclusively in liver and constitutes about 60% of total proteins in serum; therefore its estimation is an important investigation in liver disease. Half-life of albumin is about 20 days and therefore fall in its level in response to decreased synthesis is not immediately apparent. Therefore, in acute liver disease (e.g.&nbsp;viral hepatitis), there is little change in albumin level. Serum albumin level is low in chronic liver disease (cirrhosis) and correlates with synthetic capacity of hepatocytes; therefore, it is helpful in following progression of cirrhosis. Also, fall in serum albumin level correlates with severity of ascites. In cirrhosis and in chronic active hepatitis, serum gamma globulins are increased due to inflammation. Low albumin and raised gamma globulins in serum cause reversal of albumin/globulin ratio. Serum albumin is estimated by bromocresol green method</p>
+<p>Causes of decreased serum albumin: • Decreased intake: malnutrition. • Decreased absorption: malabsorption syndromes. • Decreased synthesis: liver disease, chronic infections. • Increased catabolism: thyrotoxicosis, fever, malignancy, infections. • Increased loss: nephrotic syndrome, severe burns, protein-losing enteropathies, ascites • Increased blood volume: pregnancy, congestive cardiac failure.</p>
+<p>Serum Protein Elektrophoresis: 1. In cirrhosis, albumin may be reduced and there may be polyclonal increase of IgG and IgA, with β-γ bridging. (IgA migrates between β and γ regions which obscures the demarcation between β and γ peaks). 2. In primary biliary cirrhosis, there is polyclonal increase of IgM. 3. In α1-antitrypsin deficiency (associated with cirrhosis) α1- globulin band is reduced. 4. In chronic active hepatitis, IgG is elevated.</p>
+<div id="spe" class="quarto-figure quarto-figure-center anchored">
+<figure class="figure">
+<p><img src="image/spe.png" class="img-fluid figure-img"></p>
+<figcaption>Serum Protein Electrophoresis patterns and densitometer scans in Normal, Cirhosis and Alpha 1 antitripsin deficienct individuals</figcaption>
+</figure>
+</div>
+</section>
+<section id="prothorombin-time-pt" class="level6" data-number="66.2.2.1.2.2">
+<h6 data-number="66.2.2.1.2.2" class="anchored" data-anchor-id="prothorombin-time-pt"><span class="header-section-number">66.2.2.1.2.2</span> Prothorombin Time (PT)</h6>
+<p>Most of the coagulation protein are synthesized in the liver. Vitamin K is required for the synthesis of factors II, VII, IX, X by the hepatocytes, thus it is called vitamin K dependent factors. Synthesis of the factors is deficient in hepatocellular disease. In Addition, in obstructive jaundice, vitamin K (a fat soluble vitamin) cannot be absorbed due to the absence of bile in the intentine.</p>
+<p>PT measures three out of four vitamin K-dependent factors (II, VII, and X) and is prolonged in hepatocellular disease and in obstructive jaundice. Intramuscular injection of vitamin K corrects prolonged PT in obstructive jaundice but not in hepatocellular jaundice. To distinguish between a prolonged PT due to hepato- cellular disease from that due to cholestasis with fat malabsorption, PT is repeated after administration of vitamin K. Reduction of prolonged PT occurs in cholestatic liver disease, but not in hepatocellular disease. In acute fulminant liver failure, marked prolongation of PT is an unfavourable prognostic sign.</p>
+</section>
+<section id="blood-ammonia" class="level6" data-number="66.2.2.1.2.3">
+<h6 data-number="66.2.2.1.2.3" class="anchored" data-anchor-id="blood-ammonia"><span class="header-section-number">66.2.2.1.2.3</span> Blood Ammonia</h6>
+<p>Blood ammonia is mainly derived from GI tract. In the gut, bacterial enzyme act on nitrogen-containing foods to produce ammonia, which is carried to the liver via portal vein. In the liver, ammonia is converted to non -toxic urea in urea cycle.</p>
+<p>Increased blood ammonia seen in: - Fulminant hepatic failure - cirrhosis - Reye’s Syndrome - “Shunting” of portal blood to systemic circulation - Gastrointestinal hemmorhage (there is increased of production of ammonia from blood proteins by bacterial enzymes). In hepatic disease, gastrointestinal hemmorhage is associated with increased risk of hepatic encepalopathy. - Inherited deficiensys of ure cycle enzymes.</p>
+<p>If the ammonia is inreased, it might helful indicates a hepatic encepalopathy.</p>
+</section>
+</section>
+<section id="test-hepatocellular-injury" class="level5" data-number="66.2.2.1.3">
+<h5 data-number="66.2.2.1.3" class="anchored" data-anchor-id="test-hepatocellular-injury"><span class="header-section-number">66.2.2.1.3</span> Test Hepatocellular Injury</h5>
+<p>Serum enzyme changes in liver disease result from hepatocyte damage and do not indicate hepatic functional capacity.</p>
+<ul>
+<li>Serum aspartate aminotransferase or AST (formerly called serum glutamic-oxaloacetic transaminase or SGOT)</li>
+<li>Serum alanine aminotransferase or ALT (formerly called serum glutamic-pyruvic transaminase or SGPT)</li>
+<li>Serum alkaline phosphatase or ALP</li>
+<li>γ-Glutamyl transferase or GGT (also called as - γ-glutamyl transpeptidase)</li>
+<li>5’-nucleotidase (5’-NT)</li>
+</ul>
+<section id="serum-aminotransferase-transaminitis" class="level6" data-number="66.2.2.1.3.1">
+<h6 data-number="66.2.2.1.3.1" class="anchored" data-anchor-id="serum-aminotransferase-transaminitis"><span class="header-section-number">66.2.2.1.3.1</span> Serum Aminotransferase (Transaminitis)</h6>
+<p>Both AST and ALT are sensitive marker of hepatocellular injury. ALT is cytosolic enzyme, AST is cytosolic and mitochondria. Normally, aminotransferases are present in serum at a low level. When necrosis or death of cells containing these enzymes occurs, aminotransferases are released into the blood and their concentration in blood increases. This level correlates with extent of tissue damage.</p>
+<p><strong>“Most marked elevations of ALT and AST (&gt;15 times normal) are seen in acute viral hepatitis, toxin-induced hepatocellular damage (e.g.&nbsp;carbon tetrachloride), and centrilobular necrosis due to ischemia (congestive cardiac failure).”</strong></p>
+<p>Moderate elevation (5-15X normal) occurs due to chronic hepatitis, autoimmune hepatitis, alcoholic hepatitis, acute biliary tract obstruction, and drug induced hepatitis. Mild elevation (1-3 x normal) seen in cirrhosis, non-alcoholic steatosis and cholestasis.</p>
+<p>Normal ratio AST/ALT is 0.7 to 1.4. Increased ratio (&gt;2.0) is highly suggestive of alcoholic hepatitis, while ratio &lt;1.0 is seen in acute viral hepatitis. ALT and AST are elevated in acute viral hepatitis even before the appearance of jaundice. Persistence of elevated ALT and AST beyond 6 months in a case of hepatitis indicates development of chronic hepatitis. Measurement of ALP is helpful in differentiation of hepatocellular jaundice from cholestatic jaundice.</p>
+</section>
+<section id="serum-alkaline-phospatase-alp" class="level6" data-number="66.2.2.1.3.2">
+<h6 data-number="66.2.2.1.3.2" class="anchored" data-anchor-id="serum-alkaline-phospatase-alp"><span class="header-section-number">66.2.2.1.3.2</span> Serum Alkaline Phospatase (ALP)</h6>
+<p>Alkaline phosphatase is distributed widely in various tissues like liver, bones, intestine, kidney, and placenta. In the liver, ALP, GGT, and 5’-NT are located normally on canalicular surface of hepatocytes. In cholestasis, accumulated bile acids dissolve canalicular side of hepatocyte membrane and enzymes are released in blood. Therefore, diseases that affect mainly hepatocyte secretion have elevated levels of ALP.</p>
+<p>ALP is increased in most cases of cholestatic type of jaundice. While hepatocellular injury is characterized by marked elevation of ALT and AST, cholestasis is characterized by marked increase (more than 3 times normal) of ALP. Since there are many other sources of ALP apart from liver, simultaneous measurement of serum GGT and serum 5’-NT may be used to ascertain whether increase of ALP is of hepatic origin. Main cause of increased ALP due to hepatobiliary disease are: Bile duct obstruction, primary biliarry cirhosis, primary sclerosing cholangitis, infilstrative diseae of liver.</p>
+<p>Disease of bones also could cause increased ALP. ALP present within osteoblasts, thus ALP increase when there is an increase osteoblastic activity. Pregnancy also increase ALP due to increased secretion from plancenta.</p>
+</section>
+<section id="serum-gamma-glutamyl-transferase-ggt" class="level6" data-number="66.2.2.1.3.3">
+<h6 data-number="66.2.2.1.3.3" class="anchored" data-anchor-id="serum-gamma-glutamyl-transferase-ggt"><span class="header-section-number">66.2.2.1.3.3</span> Serum Gamma-Glutamyl Transferase (GGT)</h6>
+<p>GGT presents in liver, pancreas, kidney, and prostate. The estimation of this enzyme is particularly useful in following: alcoholism (acute alcoholic hepatitis); Cholestasis (elevation of ALP and GGT significantly points toward liver disease); recovery from acute hepatitis (GGT is the last enzyme to return to normal, thus its normalization indicative favourable outcome)</p>
+</section>
+</section>
+</section>
+<section id="interpretation-of-liver-function-test" class="level4" data-number="66.2.2.2">
+<h4 data-number="66.2.2.2" class="anchored" data-anchor-id="interpretation-of-liver-function-test"><span class="header-section-number">66.2.2.2</span> Interpretation of Liver Function Test</h4>
+<p>Liver disease could broadly classified into two: hepatocellular and cholestasis.</p>
+<p><strong>1. Typical LFT profile in hepatocellular disease</strong></p>
+<p>• Marked elevation of AST and ALT (usually &gt;500 IU)</p>
+<p>• Mild increase of ALP (&lt;3 times normal)</p>
+<p>• Hyperbilirubinemia, if present, is of both conjugated and unconjugated type</p>
+<p>• Chronic hepatocellular injury, aminotransferases are moderately elevated, and serum albumin is reduced.</p>
+<p>If the LFT showed a hepatocellular disease, then next investigation is to detect underlying cause:</p>
+<ul>
+<li>Viral serology (viral hepatitis: IgM anti-hepatitis A antibody, hepatitis surface B antigen (HBsAg), antihepatitis C antibody),</li>
+<li>search for injurious drugs, toxins or alcohol,</li>
+<li>autoantibodies like antinuclear antibodies and anti-smooth muscle antibodies (autoimmune hepatitis), and serum ceruloplasmin (Wilson disease).</li>
+</ul>
+<div id="hepatocellular_injury" class="quarto-figure quarto-figure-center anchored">
+<figure class="figure">
+<p><img src="image/hepatocellular_injury.png" class="img-fluid figure-img"></p>
+<figcaption>History of Jaundice of nonspecific acute illness in the setting of increased aminotransferase</figcaption>
+</figure>
+</div>
+<p>If cause is not detected in the presence of persistent elevation of aminotransferases, liver biopsy is performed (that may reveal chronic viral hepatitis, autoimmune disorders, Wilson disease, haemochromatosis, and infiltrative diseases)</p>
+<p><strong>2. Typical LFT profile in cholestatic jaundice</strong></p>
+<p>• Marked elevation of ALP (&gt;3 times normal)</p>
+<p>• Elevation of GGT and 5’-NT</p>
+<p>• Mild or no increase of ALT and AST (usually &lt;200 IU)</p>
+<p>• Elevation of conjugated bilirubin</p>
+<p>• The pattern of elevated ALP but normal serum bilirubin is seen in infiltrative diseases</p>
+<div id="cholestatic_injury" class="quarto-figure quarto-figure-center anchored">
+<figure class="figure">
+<p><img src="image/cholestatic_injury.png" class="img-fluid figure-img"></p>
+<figcaption>Evaluation of Raised ALP in the suspicion of cholestatic injury</figcaption>
+</figure>
+</div>
+<p>In patients with cholestatic or infiltrative pattern of injury, imaging studies should be done for diagnosis of obstruction. If there is no evidence of obstruction, liver biopsy is usually done</p>
+<p>Finally, Severity of liver disease is assessed by serum bilirubin, serum albumin, and prothrombin time. Child-Turcotte-Pugh classification is commonly used to assess severity of cirrhosis and is based on both clinical and laboratory parameters</p>
+<div id="ctp" class="quarto-figure quarto-figure-center anchored">
+<figure class="figure">
+<p><img src="image/CTP.png" class="img-fluid figure-img"></p>
+<figcaption>Child-Turcotte-Pugh score to assese severity of cirhosis</figcaption>
+</figure>
+</div>
+<section id="normal-values" class="level5" data-number="66.2.2.2.1">
+<h5 data-number="66.2.2.2.1" class="anchored" data-anchor-id="normal-values"><span class="header-section-number">66.2.2.2.1</span> Normal Values</h5>
+<p>Serum alanine aminotransferase (ALT, SGPT): 5-42 U/L</p>
+<p>Serum aspartate aminotransferase (AST, SGOT): 5-40 U/L</p>
+<p>Serum alkaline phosphatase (ALP):</p>
+<p>• Children: 25-350 U/L</p>
+<p>• Adult males: 25-120 U/L</p>
+<p>• Adult females: 25-90 U/L</p>
+<p>AST/ALT ratio: 0.7-1.4</p>
+<p>Serum bilirubin:</p>
+<p>• Total: 0.3-1.0 mg/dl</p>
+<p>• Direct (Conjugated): 0-0.2 mg/dl</p>
+<p>Serum proteins, total: 5.5-8.0 gm/dl</p>
+<p>Serum albumin: 3.5-5.0 gm/dl</p>
+<p>Serum globulins: 1.8-3.5 gm/dl</p>
+<p>Albumin/Globulin (A/G) ratio: &gt;1.5</p>
+<p>Prothrombin time: 11-15 seconds</p>
+<p>Plasma ammonia: 9-33 μmol/L</p>
+<p>Serum gammaglutamyl transferase:</p>
+<p>• Males: Up to 40 U/L</p>
+<p>• Females: Up to 25 U/L</p>
+<p>Serum protein electrophoresis:</p>
+<p>Albumin 52-65%</p>
+<p>α1 globulin: 2.5-5%</p>
+<p>α2 globulin: 7-13%</p>
+<p>β globulin: 8-14%</p>
+<p>γ globulin: 12-22%</p>
+</section>
+</section>
+</section>
+<section id="disorder-of-lipids" class="level3" data-number="66.2.3">
+<h3 data-number="66.2.3" class="anchored" data-anchor-id="disorder-of-lipids"><span class="header-section-number">66.2.3</span> Disorder of Lipids</h3>
+</section>
+<section id="cardiac-markers" class="level3" data-number="66.2.4">
+<h3 data-number="66.2.4" class="anchored" data-anchor-id="cardiac-markers"><span class="header-section-number">66.2.4</span> Cardiac markers</h3>
+</section>
+<section id="coagulation-study" class="level3" data-number="66.2.5">
+<h3 data-number="66.2.5" class="anchored" data-anchor-id="coagulation-study"><span class="header-section-number">66.2.5</span> Coagulation Study</h3>
+</section>
+<section id="renal-function-test" class="level3" data-number="66.2.6">
+<h3 data-number="66.2.6" class="anchored" data-anchor-id="renal-function-test"><span class="header-section-number">66.2.6</span> Renal Function Test</h3>
+<p>Kidney performs following functions: 1. maintenance of extracellular fluid volume &amp; composition 2. Excretion of metabolic waste 3. Regulation of blood pressure 4. synthesis of erytheropoeitin 5. Production of Vitamin D3</p>
+<p>Kidney functions affected by:</p>
+<ol type="1">
+<li>Diffuse renal disease</li>
+<li>Pre-renal conditions</li>
+<li>Post-renal conditions</li>
+</ol>
+<p><strong>Classification of renal Function Test</strong></p>
+<p>A. Evaluation of Glomerular Function</p>
+<p>B Evaluation of Tubular Function</p>
+<section id="a.-test-to-evaluaste-glomerular-function" class="level4" data-number="66.2.6.1">
+<h4 data-number="66.2.6.1" class="anchored" data-anchor-id="a.-test-to-evaluaste-glomerular-function"><span class="header-section-number">66.2.6.1</span> A. Test to Evaluaste Glomerular Function</h4>
+<p>The best test to evaluate overall kidney functions is estimation of GFR. GFR varies with age, sex and BSA. Normal GFR in young adults is 120-130 ml/min per 1.73 m2 of body surface area. GFR declines progressively with age (due to arteriolosclerosis of glomeruli). After 40 years of age, there is a steady and progressive fall in the GFR at the rate of 1 ml/minute/year because of reduction in the number of glomeruli due to arteriolosclerosis.</p>
+<p>Kdigo 2022 divide Chronic Kidney Disease into :</p>
+<ol type="1">
+<li><p>Stage 1; Kidney damage with Normal to increased GFR (GFR <span class="math inline">\(\geq\)</span> 90 ml / min / 1.73 m<sup>2</sup>)</p></li>
+<li><p>Stage 2; Kidney damage with Mildly reduced GFR (GFR 60 - 89 ml / min / 1.73 m<sup>2</sup>)</p></li>
+<li><p>Stage 3; Moderately reduced GFR (GFR 30 - 59 ml / min / 1.73 m<sup>2</sup>)</p></li>
+<li><p>Stage 4; Severely reduced GFR (GFR 15 - 29 ml / min / 1.73 m<sup>2</sup>)</p></li>
+<li><p>Stage 5; Kidney Failure (GFR <span class="math inline">\(\leq\)</span> 15 ml / min / 1.73 m<sup>2</sup>)</p></li>
+</ol>
+<p>Kidney damage refers to presence of pathological abnormalities in blood or urine test or imaging studies. Symtoms usually present at GFR less than 60, which reflect loss of 50% Kidney Function.</p>
+<p>GFR, glomerular filtration rate referes to the rate in ML/min at which a substance is cleared from the circulation by the glomeruli. The ability of the glomeruli to filter a substance from the blood is assessed by clearance studies. If a substance is not bound to protein in plasma, is completely filtered by the glomeruli, and is neither secreted nor reabsorbed by the tubules, then its clearance rate is equal to the glomerular filtration rate (GFR).</p>
+<p>Clearance of a substance refers to the volume of plasma, which is completely cleared of that substance per minute; it is calculated from the following formula:</p>
+<p><span class="math display">\[
+clearance = \frac{UV}{P}
+\]</span></p>
+<p>U: concentration of substance in urine (mg/dl)</p>
+<p>V: volume of urine excreted in ml/min</p>
+<p>P: concentration of substance in plasma (mg/dl)</p>
+<p>all clearance value are adjusted to standard body surface area: 1.73 m<sup>2</sup>.</p>
+<p>Clearance tests are cumbersome to perform, expensive, and not readily available. One major problem with clearance studies is incomplete urine collection.</p>
+<p>The Particular “substance” are molecules which having the following properties: 1. It should be physiologically inert and preferably endogenous,</p>
+<ol start="2" type="1">
+<li>It should be freely filtered by glomeruli and should be neither reabsorbed nor secreted by renal tubules,</li>
+</ol>
+<p>3 It should not bind to plasma proteins and should not be metabolized by kidneys</p>
+<p>4 It should be excreted only by the kidneys</p>
+<p>Example of substance used to measure GFR are:</p>
+<ol type="1">
+<li><p>Exogenous: Inulin, Radiolabelled ethylenediamine tetraacetic acid (51Cr- EDTA), 125I-iothalamate</p></li>
+<li><p>Endogenous: Creatinine, Urea, Cystatin C</p></li>
+</ol>
+<section id="inulin-clearance" class="level5" data-number="66.2.6.1.1">
+<h5 data-number="66.2.6.1.1" class="anchored" data-anchor-id="inulin-clearance"><span class="header-section-number">66.2.6.1.1</span> Inulin Clearance</h5>
+<p>Inulin is inert polysacharide derived from the plant. It is called inert as it is freely filtered by the glomerulus, and is neither reabsorbed nor secreted by the tubules thus Inulin is an ideal agent for measuring GFR.</p>
+<p>Protocol: A bolus dose of inulin (25 ml of 10% solution IV) is administered followed by constant intravenous infusion (500 ml of 1.5% solution at the rate of 4 ml/min). Timed urine samples are collected and blood samples are obtained at the midpoint of timed urine collection. Average inulin clearance for males is 125 ml/min/1.73 m2 and for females is 110 ml/min/1.73 m2.</p>
+</section>
+<section id="cystatin-c-clearance" class="level5" data-number="66.2.6.1.2">
+<h5 data-number="66.2.6.1.2" class="anchored" data-anchor-id="cystatin-c-clearance"><span class="header-section-number">66.2.6.1.2</span> Cystatin C Clearance</h5>
+<p>This is a cysteine protease inhibitor of MW 13,000, which is produced at a constant rate by all the nucleated cells. It is not bound to protein, is freely filtered by glomeruli and is not returned to circulation after filtration. It is a more sensitive and specific marker of impaired renal function than plasma creatinine. Its level is not affected by sex, diet, or muscle mass. It is thought that cystatin C is a superior marker for estimation of GFR than creatinine clearance.</p>
+</section>
+<section id="creatinine-clearance" class="level5" data-number="66.2.6.1.3">
+<h5 data-number="66.2.6.1.3" class="anchored" data-anchor-id="creatinine-clearance"><span class="header-section-number">66.2.6.1.3</span> Creatinine Clearance</h5>
+<p>Creatinine is being produced constantly from creatine in muscle. It is completely filtered by glomeruli and is not reabsorbed by tubules; however, a small amount is secreted by tubules.</p>
+<p>A 24-hour urine sample is preferred. After getting up in the morning, the first voided urine is discarded. Subsequently all the urine passed is collected in the container provided. After getting up in the next morning, the first voided urine is also collected and the container is sent to the laboratory.</p>
+<p>A blood sample for estimation of plasma creatinine is obtained at midpoint of urine collection.</p>
+<p>Creatinine clearance is calculated from:</p>
+<ol type="1">
+<li><p>concentration of creatinine in urine in mg/ml (U),</p></li>
+<li><p>volume of urine excreted in ml/min (V) (this is calculated by the formula: volume of urine collected/collection time in minutes e.g.&nbsp;volume of urine collected in 24 hours ÷ 1440)</p></li>
+<li><p>concentration of creatinine in plasma in mg/dl (P).</p></li>
+<li><p>Creatinine clearance in ml/min per 1.73 m2 is then derived from the formula UV/P.</p></li>
+</ol>
+<p>Because of secretion of creatinine by renal tubules, the above formula overestimates GFR by about 10%. In advanced renal failure, secretion of creatinine by tubules is increased and thus overestimation of GFR is even more. Overestimation of GFR due to tubular secretion of creatinine is somewhat balanced by slight overestimation of serum creatinine by Jaffe’s reaction. To provide values closer to the actual GFR, cimetidine (which blocks secretion by renal tubules) can be administered before commencing urine collection</p>
+<p>Creatinine clearance has few weakness:</p>
+<ol type="1">
+<li><p>Tubular secretion of creatinin that icrease as the kidney disease advance</p></li>
+<li><p>Collection of urine often incomplete</p></li>
+<li><p>Creatinin level is affected by protein intake and muscle mass</p></li>
+<li><p>Creatinine level also affected by drugs, ie Cimetidine, Trimetophrim (which block tubular secretion of creatinine)</p></li>
+</ol>
+<p>Tips: BUN and serum creatinine, by themselves, are not sensitive indicators of early renal impairment since values may be normal e.g.&nbsp;if baseline values of serum creatinine is 0.5 mg/dl, then 50% reduction in kidney function would increase it to 1.0 mg/dl. Thus clearance tests are more helpful in early cases. If biochemical tests are normal and renal function impairment is suspected, then creatinine clearance test should be carried out. If biochemical tests are abnormal, then clearance tests need not be done.</p>
+</section>
+<section id="urea-clearance" class="level5" data-number="66.2.6.1.4">
+<h5 data-number="66.2.6.1.4" class="anchored" data-anchor-id="urea-clearance"><span class="header-section-number">66.2.6.1.4</span> Urea Clearance</h5>
+<p>Urea is filtered by the glomeruli, but about 40% of the filtered amount is reabsorbed by the tubules. The reabsorption depends on the rate of urine flow. Thus it underestimates GFR, depends on the urine flow rate, and is not a sensitive indicator of GFR.</p>
+</section>
+<section id="estimation-of-creatinine-clearance-from-serum-creatinin-by-equation" class="level5" data-number="66.2.6.1.5">
+<h5 data-number="66.2.6.1.5" class="anchored" data-anchor-id="estimation-of-creatinine-clearance-from-serum-creatinin-by-equation"><span class="header-section-number">66.2.6.1.5</span> Estimation of Creatinine Clearance from serum creatinin by equation</h5>
+<p>Estimation of GFR from Serum creatinin depend on age, sex, body weight and serum creatinine value (and in some formula includes ethnicity). This is called as estimated GFR (eGFR).</p>
+<ol type="1">
+<li>Modified Cockroft Gauld Equation (if SC Mg/Dl) <span class="math display">\[
+Creatine Clearance (ml/min) = \frac{(140 - age) \times (Weight) }{72 \times SC}
+\]</span></li>
+</ol>
+<p>In females, the value obtained from above equation is multiplied by 0.85 to get the result.</p>
+<ol start="2" type="1">
+<li><p>Modification of Diet in Renal Disease (MDRD) equation for estimated eGFR: <span class="math display">\[
+eGFR (mL/min/1.73 m2) = 175 × (s. creatinine in mg/dL) – 1.154 × (Age in year)–0.203 × (0.742 if female) × (1.210 if African – American)
+\]</span> This is applicable for adults between 18 and 70 years of age. It is more accurate than measured creatinine clearance from 24-hour urine collection and Cockroft-Gault equation. This is the most commonly used equation.</p></li>
+<li><p>CKD-EPI (chronic kidney disease-epidemiology) equation: This is a recently introduced more accurate equation.</p></li>
+</ol>
+<p><span class="math display">\[
+eGFR (mL/min/1.73 m2) = 141 × min (Scr/k,1)a × max (Scr/k, 1)–1.209 × (0.993)Age ×
+1.018 (if female) × 1.159 (if black)
+\]</span> where, Scr = Standardized serum creatinine (mg/dL) K = 0.7 (female) or 0.9 (male) a = –0.329 (female) or –0.411 (male), min = minimum of Scr/k or 1, max = maximum of Scr/k or 1, Age = years</p>
+<ol start="4" type="1">
+<li>In Children, Schwartz formula is used for estimation of GFR:</li>
+</ol>
+<p><span class="math display">\[
+Estimated GFR = \frac{K \times Height (cm)}{Sc}
+\]</span> k = 0.33 in preterm babies for the first year of life; k=0.45 for full term infants; for infants and children up to 12 years of age k is 0.55.</p>
+<p>Disadvantages of estimated GFR: 1. GFR estimated by Ckockcroft-Gault and MDRD formulas tends to underestimate renal function at high levels of GFR (&gt;60 mL/minute/1.73 m2);</p>
+<ol start="2" type="1">
+<li>Values may be misleading in acute kidney injury, pregnancy, decreased muscle mass (e.g.&nbsp;paraplegia, muscle wasting disorders, critically ill, patients with cancer), increased muscle mass in athletes and body builders, unusual diets, and extremes of age or weight.</li>
+</ol>
+<section id="blood-urea-nitrogen" class="level6" data-number="66.2.6.1.5.1">
+<h6 data-number="66.2.6.1.5.1" class="anchored" data-anchor-id="blood-urea-nitrogen"><span class="header-section-number">66.2.6.1.5.1</span> Blood Urea Nitrogen</h6>
+<p>Urea is produced in the liver from amino acids. Amino acids are utilized to produce energy, synthesize proteins, and are catabolized to ammonia. Urea is produced in the liver from ammonia in the Krebs urea cycle. Ammonia is toxic, and hence, is converted to urea, which is then excreted in urine.</p>
+<p>The concentration of blood urea is usually expressed as blood urea nitrogen. This is because older methods estimated only the nitrogen in urea. Molecular weight of urea is 60, and 28 g of nitrogen are present in a gram mole of urea. As the relationship between urea and BUN is 60/28, BUN can be converted to urea by multiplying BUN by 2.14, i.e.&nbsp;the real concentration of urea is BUN × (60/28). Urea is completely filtered by the glomeruli, and about 30–40% of the filtered amount is passively reabsorbed in the renal tubules depending on the person’s state of hydration.</p>
+<p>lood level of urea is affected by a number of nonrenal factors (e.g.&nbsp;dehydration, hypoperfusion of kidneys, high protein diet, protein catabolism, upper gastrointestinal hemorrhage, liver function, steroid administration, etc.), and therefore, utility of BUN as an indicator of renal function is limited. Also considerable destruction of renal parenchyma is required before elevation of blood urea can occur.</p>
+<p>The term azotemia refers to the increase in the blood level of urea; uremia is the clinical syndrome resulting from this increase. Reference range for BUN in adults is 7–18 mg/dL. In adults &gt;60 years, level is 8–21 mg/dL. laboratory method to analyze BUN are Diacetyl monoxime urea and urease-Brthol reaction.</p>
+</section>
+<section id="serum-creatinin" class="level6" data-number="66.2.6.1.5.2">
+<h6 data-number="66.2.6.1.5.2" class="anchored" data-anchor-id="serum-creatinin"><span class="header-section-number">66.2.6.1.5.2</span> Serum Creatinin</h6>
+<p>Creatinine is a nitrogenous waste product formed in muscle from creatine phosphate. Endogenous production of creatinine is proportional to muscle mass and body weight. Exogenous creatinine (from ingestion of meat) has little effect on daily creatinine excretion.</p>
+<p>Serum creatinine is a more specific and more sensitive indicator of renal function as compared to BUN because: - It is produced from muscles at a constant rate and its level in blood is not affected by diet, protein catabolism, or other exogenous factors - It is not reabsorbed, and very little is secreted by tubules.</p>
+<p>Significant kidney reserve, increase of serum creatinine level (from 1.0 mg/dl to 2.0 mg/dl) in blood does not occur until about 50% of kidney function is lost. Therefore, serum creatinine is not a sensitive indicator of early renal impairment <span class="citation" data-cites="SC_gfr">(<a href="#ref-SC_gfr" role="doc-biblioref"><strong>SC_gfr?</strong></a>)</span>. Laboratory report showing serum creatinine “within normal range” does not necessarily mean that the level is normal; the level should be correlated with body weight, age and sex of the individual. If renal function is absent, serum creatinine rises by 1.0 to 1.5 mg/dL/day.</p>
+<div id="SC_gfr" class="quarto-figure quarto-figure-center anchored">
+<figure class="figure">
+<p><img src="image/SC-GFR.png" class="img-fluid figure-img"></p>
+<figcaption>Relationship between glomerular filtration rate and serum creatinine. Significant increase of serum creatinine does not occur till a considerable fall in GFR</figcaption>
+</figure>
+</div>
+<p>Causes of decreased serum creatinine level:</p>
+<ol type="1">
+<li><p>Female sex.</p></li>
+<li><p>Vegetarian diet.</p></li>
+<li><p>Malnutrition, muscle wasting.</p></li>
+<li><p>Increasing age (reduction in muscle mass)</p></li>
+</ol>
+<p>Methods to estimate serum creatinin is Jaffe reaction and Enzymatic Methods. Reference range Adult males: 0.7–1.3 mg/dL. Adult females: 0.6–1.1 mg/dL.</p>
+</section>
+<section id="bunserum-creatinin-ratio" class="level6" data-number="66.2.6.1.5.3">
+<h6 data-number="66.2.6.1.5.3" class="anchored" data-anchor-id="bunserum-creatinin-ratio"><span class="header-section-number">66.2.6.1.5.3</span> BUN/Serum Creatinin Ratio</h6>
+<p>BUN/creatinine ratio to discriminate prerenal and postrenal azotemia from renal azotemia. Normal ratio is 12:1 to 20:1.</p>
+<p><strong>Causes of increased BUN/creatinine ratio (&gt;20:1):</strong> 1. Increased BUN with normal serum creatinine:</p>
+<ul>
+<li>Pre-renal azotemia (reduced renal perfusion)</li>
+</ul>
+<p>– High protein diet</p>
+<p>– Increased protein catabolism</p>
+<p>– Gastrointestinal hemorrhage.</p>
+<ol start="2" type="1">
+<li>Increase of both BUN and serum creatinine with disproportionately greater increase of BUN:</li>
+</ol>
+<p>Postrenal azotemia (Obstruction to the outflow of urine) Obstruction to the urine outflow causes diffusion of urinary urea back into the blood from tubules because of backpressure.</p>
+<ol start="3" type="1">
+<li>Causes of decreased BUN/creatinine ratio (&lt;10:1):</li>
+</ol>
+<ul>
+<li>Acute tubular necrosis</li>
+<li>Low protein diet, starvation</li>
+<li>Severe liver disease.</li>
+</ul>
+</section>
+</section>
+</section>
+<section id="b.-test-to-evaluaste-tubular-functions" class="level4" data-number="66.2.6.2">
+<h4 data-number="66.2.6.2" class="anchored" data-anchor-id="b.-test-to-evaluaste-tubular-functions"><span class="header-section-number">66.2.6.2</span> B. Test To Evaluaste Tubular Functions</h4>
+<p>Renal tubules efficiently reabsorb 99% of the glomerular filtrate to conserve the essential substances. Abnormality tubular function includes:</p>
+<ol type="1">
+<li><p>GLycosuria</p></li>
+<li><p>Generalized Aminoaciduria</p></li>
+<li><p>TUbular Proteinuria</p></li>
+<li><p>Urinary concentration of sodium</p></li>
+<li><p>Fractional excretion of sodum.</p></li>
+</ol>
+</section>
+</section>
+<section id="urine-analysis" class="level3" data-number="66.2.7">
+<h3 data-number="66.2.7" class="anchored" data-anchor-id="urine-analysis"><span class="header-section-number">66.2.7</span> Urine Analysis</h3>
+<section id="macroscopy" class="level4" data-number="66.2.7.1">
+<h4 data-number="66.2.7.1" class="anchored" data-anchor-id="macroscopy"><span class="header-section-number">66.2.7.1</span> Macroscopy</h4>
+</section>
+<section id="microscopy" class="level4" data-number="66.2.7.2">
+<h4 data-number="66.2.7.2" class="anchored" data-anchor-id="microscopy"><span class="header-section-number">66.2.7.2</span> Microscopy</h4>
+</section>
+<section id="chemical" class="level4" data-number="66.2.7.3">
+<h4 data-number="66.2.7.3" class="anchored" data-anchor-id="chemical"><span class="header-section-number">66.2.7.3</span> Chemical</h4>
+<section id="albuminuria" class="level5" data-number="66.2.7.3.1">
+<h5 data-number="66.2.7.3.1" class="anchored" data-anchor-id="albuminuria"><span class="header-section-number">66.2.7.3.1</span> Albuminuria</h5>
+<p>Normally, a very small amount of albumin is excreted in urine. The earliest evidence of glomerular damage in diabetes mellitus is occurrence of microalbuminuria (albuminuria in the range of 30 to 300 mg/24 hours). An albuminuria &gt;300 mg/24 hour is termed clinical or overt and indicates significant glomerular damage. Urine protein to creatinine ratio on a randome urine sample has been shown to correlate well with estimation of 24-hour urine protein.</p>
+
+
+<div id="refs" class="references csl-bib-body hanging-indent" role="list">
+<div id="ref-PK_2018" class="csl-entry" role="listitem">
+Kawthalkar, Shirish M. 2018. <em>Essentials of <span>Clinical</span> <span>Pathology</span></em>. Jaypee. <a href="https://www.jaypeedigital.com/book/9789380704197">https://www.jaypeedigital.com/book/9789380704197</a>.
+</div>
+<div id="ref-marino" class="csl-entry" role="listitem">
+Marino, Paul L. 2014. <em>Marino’s the ICU Book</em>. Lippincott Williams &amp; Wilkins.
+</div>
+</div>
+</section>
+</section>
+</section>
+</section>
+
+</main> <!-- /main -->
+<script id="quarto-html-after-body" type="application/javascript">
+  window.document.addEventListener("DOMContentLoaded", function (event) {
+    // Ensure there is a toggle, if there isn't float one in the top right
+    if (window.document.querySelector('.quarto-color-scheme-toggle') === null) {
+      const a = window.document.createElement('a');
+      a.classList.add('top-right');
+      a.classList.add('quarto-color-scheme-toggle');
+      a.href = "";
+      a.onclick = function() { try { window.quartoToggleColorScheme(); } catch {} return false; };
+      const i = window.document.createElement("i");
+      i.classList.add('bi');
+      a.appendChild(i);
+      window.document.body.appendChild(a);
+    }
+    setColorSchemeToggle(hasAlternateSentinel())
+    const icon = "";
+    const anchorJS = new window.AnchorJS();
+    anchorJS.options = {
+      placement: 'right',
+      icon: icon
+    };
+    anchorJS.add('.anchored');
+    const isCodeAnnotation = (el) => {
+      for (const clz of el.classList) {
+        if (clz.startsWith('code-annotation-')) {                     
+          return true;
+        }
+      }
+      return false;
+    }
+    const onCopySuccess = function(e) {
+      // button target
+      const button = e.trigger;
+      // don't keep focus
+      button.blur();
+      // flash "checked"
+      button.classList.add('code-copy-button-checked');
+      var currentTitle = button.getAttribute("title");
+      button.setAttribute("title", "Copied!");
+      let tooltip;
+      if (window.bootstrap) {
+        button.setAttribute("data-bs-toggle", "tooltip");
+        button.setAttribute("data-bs-placement", "left");
+        button.setAttribute("data-bs-title", "Copied!");
+        tooltip = new bootstrap.Tooltip(button, 
+          { trigger: "manual", 
+            customClass: "code-copy-button-tooltip",
+            offset: [0, -8]});
+        tooltip.show();    
+      }
+      setTimeout(function() {
+        if (tooltip) {
+          tooltip.hide();
+          button.removeAttribute("data-bs-title");
+          button.removeAttribute("data-bs-toggle");
+          button.removeAttribute("data-bs-placement");
+        }
+        button.setAttribute("title", currentTitle);
+        button.classList.remove('code-copy-button-checked');
+      }, 1000);
+      // clear code selection
+      e.clearSelection();
+    }
+    const getTextToCopy = function(trigger) {
+      const outerScaffold = trigger.parentElement.cloneNode(true);
+      const codeEl = outerScaffold.querySelector('code');
+      for (const childEl of codeEl.children) {
+        if (isCodeAnnotation(childEl)) {
+          childEl.remove();
+        }
+      }
+      return codeEl.innerText;
+    }
+    const clipboard = new window.ClipboardJS('.code-copy-button:not([data-in-quarto-modal])', {
+      text: getTextToCopy
+    });
+    clipboard.on('success', onCopySuccess);
+    if (window.document.getElementById('quarto-embedded-source-code-modal')) {
+      const clipboardModal = new window.ClipboardJS('.code-copy-button[data-in-quarto-modal]', {
+        text: getTextToCopy,
+        container: window.document.getElementById('quarto-embedded-source-code-modal')
+      });
+      clipboardModal.on('success', onCopySuccess);
+    }
+      var localhostRegex = new RegExp(/^(?:http|https):\/\/localhost\:?[0-9]*\//);
+      var mailtoRegex = new RegExp(/^mailto:/);
+        var filterRegex = new RegExp('/' + window.location.host + '/');
+      var isInternal = (href) => {
+          return filterRegex.test(href) || localhostRegex.test(href) || mailtoRegex.test(href);
+      }
+      // Inspect non-navigation links and adorn them if external
+     var links = window.document.querySelectorAll('a[href]:not(.nav-link):not(.navbar-brand):not(.toc-action):not(.sidebar-link):not(.sidebar-item-toggle):not(.pagination-link):not(.no-external):not([aria-hidden]):not(.dropdown-item):not(.quarto-navigation-tool):not(.about-link)');
+      for (var i=0; i<links.length; i++) {
+        const link = links[i];
+        if (!isInternal(link.href)) {
+          // undo the damage that might have been done by quarto-nav.js in the case of
+          // links that we want to consider external
+          if (link.dataset.originalHref !== undefined) {
+            link.href = link.dataset.originalHref;
+          }
+        }
+      }
+    function tippyHover(el, contentFn, onTriggerFn, onUntriggerFn) {
+      const config = {
+        allowHTML: true,
+        maxWidth: 500,
+        delay: 100,
+        arrow: false,
+        appendTo: function(el) {
+            return el.parentElement;
+        },
+        interactive: true,
+        interactiveBorder: 10,
+        theme: 'quarto',
+        placement: 'bottom-start',
+      };
+      if (contentFn) {
+        config.content = contentFn;
+      }
+      if (onTriggerFn) {
+        config.onTrigger = onTriggerFn;
+      }
+      if (onUntriggerFn) {
+        config.onUntrigger = onUntriggerFn;
+      }
+      window.tippy(el, config); 
+    }
+    const noterefs = window.document.querySelectorAll('a[role="doc-noteref"]');
+    for (var i=0; i<noterefs.length; i++) {
+      const ref = noterefs[i];
+      tippyHover(ref, function() {
+        // use id or data attribute instead here
+        let href = ref.getAttribute('data-footnote-href') || ref.getAttribute('href');
+        try { href = new URL(href).hash; } catch {}
+        const id = href.replace(/^#\/?/, "");
+        const note = window.document.getElementById(id);
+        if (note) {
+          return note.innerHTML;
+        } else {
+          return "";
+        }
+      });
+    }
+    const xrefs = window.document.querySelectorAll('a.quarto-xref');
+    const processXRef = (id, note) => {
+      // Strip column container classes
+      const stripColumnClz = (el) => {
+        el.classList.remove("page-full", "page-columns");
+        if (el.children) {
+          for (const child of el.children) {
+            stripColumnClz(child);
+          }
+        }
+      }
+      stripColumnClz(note)
+      if (id === null || id.startsWith('sec-')) {
+        // Special case sections, only their first couple elements
+        const container = document.createElement("div");
+        if (note.children && note.children.length > 2) {
+          container.appendChild(note.children[0].cloneNode(true));
+          for (let i = 1; i < note.children.length; i++) {
+            const child = note.children[i];
+            if (child.tagName === "P" && child.innerText === "") {
+              continue;
+            } else {
+              container.appendChild(child.cloneNode(true));
+              break;
+            }
+          }
+          if (window.Quarto?.typesetMath) {
+            window.Quarto.typesetMath(container);
+          }
+          return container.innerHTML
+        } else {
+          if (window.Quarto?.typesetMath) {
+            window.Quarto.typesetMath(note);
+          }
+          return note.innerHTML;
+        }
+      } else {
+        // Remove any anchor links if they are present
+        const anchorLink = note.querySelector('a.anchorjs-link');
+        if (anchorLink) {
+          anchorLink.remove();
+        }
+        if (window.Quarto?.typesetMath) {
+          window.Quarto.typesetMath(note);
+        }
+        if (note.classList.contains("callout")) {
+          return note.outerHTML;
+        } else {
+          return note.innerHTML;
+        }
+      }
+    }
+    for (var i=0; i<xrefs.length; i++) {
+      const xref = xrefs[i];
+      tippyHover(xref, undefined, function(instance) {
+        instance.disable();
+        let url = xref.getAttribute('href');
+        let hash = undefined; 
+        if (url.startsWith('#')) {
+          hash = url;
+        } else {
+          try { hash = new URL(url).hash; } catch {}
+        }
+        if (hash) {
+          const id = hash.replace(/^#\/?/, "");
+          const note = window.document.getElementById(id);
+          if (note !== null) {
+            try {
+              const html = processXRef(id, note.cloneNode(true));
+              instance.setContent(html);
+            } finally {
+              instance.enable();
+              instance.show();
+            }
+          } else {
+            // See if we can fetch this
+            fetch(url.split('#')[0])
+            .then(res => res.text())
+            .then(html => {
+              const parser = new DOMParser();
+              const htmlDoc = parser.parseFromString(html, "text/html");
+              const note = htmlDoc.getElementById(id);
+              if (note !== null) {
+                const html = processXRef(id, note);
+                instance.setContent(html);
+              } 
+            }).finally(() => {
+              instance.enable();
+              instance.show();
+            });
+          }
+        } else {
+          // See if we can fetch a full url (with no hash to target)
+          // This is a special case and we should probably do some content thinning / targeting
+          fetch(url)
+          .then(res => res.text())
+          .then(html => {
+            const parser = new DOMParser();
+            const htmlDoc = parser.parseFromString(html, "text/html");
+            const note = htmlDoc.querySelector('main.content');
+            if (note !== null) {
+              // This should only happen for chapter cross references
+              // (since there is no id in the URL)
+              // remove the first header
+              if (note.children.length > 0 && note.children[0].tagName === "HEADER") {
+                note.children[0].remove();
+              }
+              const html = processXRef(null, note);
+              instance.setContent(html);
+            } 
+          }).finally(() => {
+            instance.enable();
+            instance.show();
+          });
+        }
+      }, function(instance) {
+      });
+    }
+        let selectedAnnoteEl;
+        const selectorForAnnotation = ( cell, annotation) => {
+          let cellAttr = 'data-code-cell="' + cell + '"';
+          let lineAttr = 'data-code-annotation="' +  annotation + '"';
+          const selector = 'span[' + cellAttr + '][' + lineAttr + ']';
+          return selector;
+        }
+        const selectCodeLines = (annoteEl) => {
+          const doc = window.document;
+          const targetCell = annoteEl.getAttribute("data-target-cell");
+          const targetAnnotation = annoteEl.getAttribute("data-target-annotation");
+          const annoteSpan = window.document.querySelector(selectorForAnnotation(targetCell, targetAnnotation));
+          const lines = annoteSpan.getAttribute("data-code-lines").split(",");
+          const lineIds = lines.map((line) => {
+            return targetCell + "-" + line;
+          })
+          let top = null;
+          let height = null;
+          let parent = null;
+          if (lineIds.length > 0) {
+              //compute the position of the single el (top and bottom and make a div)
+              const el = window.document.getElementById(lineIds[0]);
+              top = el.offsetTop;
+              height = el.offsetHeight;
+              parent = el.parentElement.parentElement;
+            if (lineIds.length > 1) {
+              const lastEl = window.document.getElementById(lineIds[lineIds.length - 1]);
+              const bottom = lastEl.offsetTop + lastEl.offsetHeight;
+              height = bottom - top;
+            }
+            if (top !== null && height !== null && parent !== null) {
+              // cook up a div (if necessary) and position it 
+              let div = window.document.getElementById("code-annotation-line-highlight");
+              if (div === null) {
+                div = window.document.createElement("div");
+                div.setAttribute("id", "code-annotation-line-highlight");
+                div.style.position = 'absolute';
+                parent.appendChild(div);
+              }
+              div.style.top = top - 2 + "px";
+              div.style.height = height + 4 + "px";
+              div.style.left = 0;
+              let gutterDiv = window.document.getElementById("code-annotation-line-highlight-gutter");
+              if (gutterDiv === null) {
+                gutterDiv = window.document.createElement("div");
+                gutterDiv.setAttribute("id", "code-annotation-line-highlight-gutter");
+                gutterDiv.style.position = 'absolute';
+                const codeCell = window.document.getElementById(targetCell);
+                const gutter = codeCell.querySelector('.code-annotation-gutter');
+                gutter.appendChild(gutterDiv);
+              }
+              gutterDiv.style.top = top - 2 + "px";
+              gutterDiv.style.height = height + 4 + "px";
+            }
+            selectedAnnoteEl = annoteEl;
+          }
+        };
+        const unselectCodeLines = () => {
+          const elementsIds = ["code-annotation-line-highlight", "code-annotation-line-highlight-gutter"];
+          elementsIds.forEach((elId) => {
+            const div = window.document.getElementById(elId);
+            if (div) {
+              div.remove();
+            }
+          });
+          selectedAnnoteEl = undefined;
+        };
+          // Handle positioning of the toggle
+      window.addEventListener(
+        "resize",
+        throttle(() => {
+          elRect = undefined;
+          if (selectedAnnoteEl) {
+            selectCodeLines(selectedAnnoteEl);
+          }
+        }, 10)
+      );
+      function throttle(fn, ms) {
+      let throttle = false;
+      let timer;
+        return (...args) => {
+          if(!throttle) { // first call gets through
+              fn.apply(this, args);
+              throttle = true;
+          } else { // all the others get throttled
+              if(timer) clearTimeout(timer); // cancel #2
+              timer = setTimeout(() => {
+                fn.apply(this, args);
+                timer = throttle = false;
+              }, ms);
+          }
+        };
+      }
+        // Attach click handler to the DT
+        const annoteDls = window.document.querySelectorAll('dt[data-target-cell]');
+        for (const annoteDlNode of annoteDls) {
+          annoteDlNode.addEventListener('click', (event) => {
+            const clickedEl = event.target;
+            if (clickedEl !== selectedAnnoteEl) {
+              unselectCodeLines();
+              const activeEl = window.document.querySelector('dt[data-target-cell].code-annotation-active');
+              if (activeEl) {
+                activeEl.classList.remove('code-annotation-active');
+              }
+              selectCodeLines(clickedEl);
+              clickedEl.classList.add('code-annotation-active');
+            } else {
+              // Unselect the line
+              unselectCodeLines();
+              clickedEl.classList.remove('code-annotation-active');
+            }
+          });
+        }
+    const findCites = (el) => {
+      const parentEl = el.parentElement;
+      if (parentEl) {
+        const cites = parentEl.dataset.cites;
+        if (cites) {
+          return {
+            el,
+            cites: cites.split(' ')
+          };
+        } else {
+          return findCites(el.parentElement)
+        }
+      } else {
+        return undefined;
+      }
+    };
+    var bibliorefs = window.document.querySelectorAll('a[role="doc-biblioref"]');
+    for (var i=0; i<bibliorefs.length; i++) {
+      const ref = bibliorefs[i];
+      const citeInfo = findCites(ref);
+      if (citeInfo) {
+        tippyHover(citeInfo.el, function() {
+          var popup = window.document.createElement('div');
+          citeInfo.cites.forEach(function(cite) {
+            var citeDiv = window.document.createElement('div');
+            citeDiv.classList.add('hanging-indent');
+            citeDiv.classList.add('csl-entry');
+            var biblioDiv = window.document.getElementById('ref-' + cite);
+            if (biblioDiv) {
+              citeDiv.innerHTML = biblioDiv.innerHTML;
+            }
+            popup.appendChild(citeDiv);
+          });
+          return popup.innerHTML;
+        });
+      }
+    }
+  });
+  </script>
+<nav class="page-navigation">
+  <div class="nav-page nav-page-previous">
+      <a href="./anatomical_pathology.html" class="pagination-link" aria-label="Anatomical Pathology">
+        <i class="bi bi-arrow-left-short"></i> <span class="nav-page-text"><span class="chapter-number">65</span>&nbsp; <span class="chapter-title">Anatomical Pathology</span></span>
+      </a>          
+  </div>
+  <div class="nav-page nav-page-next">
+      <a href="./clinical_microbiology.html" class="pagination-link" aria-label="Clinical Microbiology">
+        <span class="nav-page-text"><span class="chapter-number">67</span>&nbsp; <span class="chapter-title">Clinical Microbiology</span></span> <i class="bi bi-arrow-right-short"></i>
+      </a>
+  </div>
+</nav>
+</div> <!-- /content -->
+
+
+
+
+</body></html>
