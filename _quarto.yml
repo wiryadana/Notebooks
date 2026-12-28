@@ -62,20 +62,47 @@ book:
     - part: Special Measure
       chapters:
         - volume_status_assessment.qmd
-    - part: internal_medicine
+    - part: Critical care
       chapters: 
         - critical_care.qmd
-        - hematology_oncology.qmd
+    - part: Hematology 
+      chapters:
+        - hematology.qmd
+    - part: Medical Oncology 
+      chapters:
+        - oncology.qmd
+    - part: Allergy Immunology
+      chapters:
         - allergy_imunology.qmd
+    - part: Rheumatology
+      chapters:
         - rheumatology.qmd
+    - part: Infectious Disease & Tropical Medicine
+      chapters:
         - infectious_disease.qmd
+    - part: Cardiology & Vascular Medicine
+      chapters:
         - cardiology.qmd
+    - part: Respirology/Pulmonology
+      chapters:
         - respirology.qmd
+        - post_tuberculosis_lung_disease.qmd
+    - part: Nephrology
+      chapters:
         - nefrology.qmd
+    - part: Gastroenterohepatology
+      chapters:
         - gastroenterology_hepatology.qmd
+        - upper_gi_bleeding.qmd
+    - part: Endocrinology & Metabolic Disorder
+      chapters:
         - endocrine_metabolism.qmd
+    - part: Psychosomatic & Paliative Medicine
+      chapters: 
         - psychosomatic.qmd
-        - geriatry.qmd
+    - part: Geriatric Medicine
+      chapters:
+        - geriatry.qmd   
     - part: others
       chapters:
         - clinical_nutrition.qmd
@@ -147,7 +174,10 @@ format:
     toc-title: "Daftar Isi Bab"
   pdf:
     documentclass: scrreprt
-    latex-auto-install: false
+    latex-auto-install: true
+    latex-tlmgr-opts:
+      - "--repository"
+      - "https://ftp.jaist.ac.jp/pub/CTAN/systems/texlive/tlnet"
     include-in-header: 
       text: |
         \usepackage{makeidx}

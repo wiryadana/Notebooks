@@ -2,7 +2,7 @@
 <html xmlns="http://www.w3.org/1999/xhtml" lang="en" xml:lang="en"><head>
 
 <meta charset="utf-8">
-<meta name="generator" content="quarto-1.9.38">
+<meta name="generator" content="quarto-1.10.19">
 
 <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
 
@@ -12,10 +12,13 @@
 /* Default styles provided by pandoc.
 ** See https://pandoc.org/MANUAL.html#variables-for-html for config info.
 */
-code{white-space: pre-wrap;}
 span.smallcaps{font-variant: small-caps;}
-div.columns{display: flex; gap: min(4vw, 1.5em);}
-div.column{flex: auto; overflow-x: auto;}
+div.columns{display: flex; gap: 1.5em;}
+div.column{flex: auto;}
+@media screen {
+div.columns{gap: min(4vw, 1.5em);}
+div.column{overflow-x: auto;}
+}
 div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
 ul.task-list{list-style: none;}
 ul.task-list li input[type="checkbox"] {
@@ -60,14 +63,14 @@ div.csl-indent {
 <script src="site_libs/quarto-html/tippy.umd.min.js"></script>
 <script src="site_libs/quarto-html/anchor.min.js"></script>
 <link href="site_libs/quarto-html/tippy.css" rel="stylesheet">
-<link href="site_libs/quarto-html/quarto-syntax-highlighting-15634bcf2e68342d4ad2dfa704d543f6.css" rel="stylesheet" class="quarto-color-scheme" id="quarto-text-highlighting-styles">
-<link href="site_libs/quarto-html/quarto-syntax-highlighting-dark-0a6b7249c26820e032cb0bd839ff02b1.css" rel="stylesheet" class="quarto-color-scheme quarto-color-alternate" id="quarto-text-highlighting-styles">
-<link href="site_libs/quarto-html/quarto-syntax-highlighting-15634bcf2e68342d4ad2dfa704d543f6.css" rel="stylesheet" class="quarto-color-scheme-extra" id="quarto-text-highlighting-styles">
+<link href="site_libs/quarto-html/quarto-syntax-highlighting-bf27225e3a48a9273f3daa8f8e829971.css" rel="stylesheet" class="quarto-color-scheme" id="quarto-text-highlighting-styles">
+<link href="site_libs/quarto-html/quarto-syntax-highlighting-dark-b626d73c4c936ccc3cb08be7d45d1df6.css" rel="stylesheet" class="quarto-color-scheme quarto-color-alternate" id="quarto-text-highlighting-styles">
+<link href="site_libs/quarto-html/quarto-syntax-highlighting-bf27225e3a48a9273f3daa8f8e829971.css" rel="stylesheet" class="quarto-color-scheme-extra" id="quarto-text-highlighting-styles">
 <script src="site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="site_libs/bootstrap/bootstrap-e2ef2a414d176e2a59a38d0e6f4b33df.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme" id="quarto-bootstrap" data-mode="light">
-<link href="site_libs/bootstrap/bootstrap-dark-ca0b4324751258cbd6e78ba1d30b895c.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme quarto-color-alternate" id="quarto-bootstrap" data-mode="dark">
-<link href="site_libs/bootstrap/bootstrap-e2ef2a414d176e2a59a38d0e6f4b33df.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme-extra" id="quarto-bootstrap" data-mode="light">
+<link href="site_libs/bootstrap/bootstrap-42185d909318bc531946a9ba6fa8caa1.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme" id="quarto-bootstrap" data-mode="light">
+<link href="site_libs/bootstrap/bootstrap-dark-83e3f8ce44923e1527f5139eea4bfc38.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme quarto-color-alternate" id="quarto-bootstrap" data-mode="dark">
+<link href="site_libs/bootstrap/bootstrap-42185d909318bc531946a9ba6fa8caa1.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme-extra" id="quarto-bootstrap" data-mode="light">
 <script id="quarto-search-options" type="application/json">{
   "location": "sidebar",
   "copy-button": false,
@@ -101,7 +104,7 @@ div.csl-indent {
 <meta name="referrer" content="strict-origin-when-cross-origin">
 
   <script src="https://cdnjs.cloudflare.com/polyfill/v3/polyfill.min.js?features=es6"></script>
-  <script defer="" src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml-full.js" type="text/javascript"></script>
+  <script defer="" src="https://cdn.jsdelivr.net/npm/mathjax@4/tex-chtml.js" type="text/javascript"></script>
 
 <script type="text/javascript">
 const typesetMath = (el) => {
@@ -651,7 +654,7 @@ window.Quarto = {
         <li class="sidebar-item sidebar-item-section">
       <div class="sidebar-item-container"> 
             <a class="sidebar-item-text sidebar-link text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-4" role="navigation" aria-expanded="true">
- <span class="menu-text">internal_medicine</span></a>
+ <span class="menu-text">Critical care</span></a>
           <a class="sidebar-item-toggle text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-4" role="navigation" aria-expanded="true" aria-label="Toggle section">
             <i class="bi bi-chevron-right ms-2"></i>
           </a> 
@@ -663,78 +666,12 @@ window.Quarto = {
  <span class="menu-text"><span class="chapter-number">43</span>&nbsp; <span class="chapter-title">Emergency &amp; Intensive Care Medicine</span></span></a>
   </div>
 </li>
-          <li class="sidebar-item">
-  <div class="sidebar-item-container"> 
-  <a href="./hematology_oncology.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text"><span class="chapter-number">44</span>&nbsp; <span class="chapter-title">Hematology &amp; Medical Oncology</span></span></a>
-  </div>
-</li>
-          <li class="sidebar-item">
-  <div class="sidebar-item-container"> 
-  <a href="./allergy_imunology.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text"><span class="chapter-number">45</span>&nbsp; <span class="chapter-title">Allergy &amp; Immunology</span></span></a>
-  </div>
-</li>
-          <li class="sidebar-item">
-  <div class="sidebar-item-container"> 
-  <a href="./rheumatology.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text"><span class="chapter-number">46</span>&nbsp; <span class="chapter-title">Rheumatology</span></span></a>
-  </div>
-</li>
-          <li class="sidebar-item">
-  <div class="sidebar-item-container"> 
-  <a href="./infectious_disease.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text"><span class="chapter-number">47</span>&nbsp; <span class="chapter-title">Infectious Disease</span></span></a>
-  </div>
-</li>
-          <li class="sidebar-item">
-  <div class="sidebar-item-container"> 
-  <a href="./cardiology.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text"><span class="chapter-number">48</span>&nbsp; <span class="chapter-title">Cardiology &amp; Vascular Medicine</span></span></a>
-  </div>
-</li>
-          <li class="sidebar-item">
-  <div class="sidebar-item-container"> 
-  <a href="./respirology.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text"><span class="chapter-number">49</span>&nbsp; <span class="chapter-title">Respiratory Medicine</span></span></a>
-  </div>
-</li>
-          <li class="sidebar-item">
-  <div class="sidebar-item-container"> 
-  <a href="./nefrology.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text"><span class="chapter-number">50</span>&nbsp; <span class="chapter-title">Nefrology &amp; urology</span></span></a>
-  </div>
-</li>
-          <li class="sidebar-item">
-  <div class="sidebar-item-container"> 
-  <a href="./gastroenterology_hepatology.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text"><span class="chapter-number">51</span>&nbsp; <span class="chapter-title">Gastroenterology &amp; Hepatology</span></span></a>
-  </div>
-</li>
-          <li class="sidebar-item">
-  <div class="sidebar-item-container"> 
-  <a href="./endocrine_metabolism.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text"><span class="chapter-number">52</span>&nbsp; <span class="chapter-title">Endocrine &amp; Metabolism</span></span></a>
-  </div>
-</li>
-          <li class="sidebar-item">
-  <div class="sidebar-item-container"> 
-  <a href="./psychosomatic.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text"><span class="chapter-number">53</span>&nbsp; <span class="chapter-title">Psychosomatic Medicine</span></span></a>
-  </div>
-</li>
-          <li class="sidebar-item">
-  <div class="sidebar-item-container"> 
-  <a href="./geriatry.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text"><span class="chapter-number">54</span>&nbsp; <span class="chapter-title">Geriatry</span></span></a>
-  </div>
-</li>
       </ul>
   </li>
         <li class="sidebar-item sidebar-item-section">
       <div class="sidebar-item-container"> 
             <a class="sidebar-item-text sidebar-link text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-5" role="navigation" aria-expanded="true">
- <span class="menu-text">others</span></a>
+ <span class="menu-text">Hematology</span></a>
           <a class="sidebar-item-toggle text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-5" role="navigation" aria-expanded="true" aria-label="Toggle section">
             <i class="bi bi-chevron-right ms-2"></i>
           </a> 
@@ -742,124 +679,16 @@ window.Quarto = {
       <ul id="quarto-sidebar-section-5" class="collapse list-unstyled sidebar-section depth1 show">  
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
-  <a href="./clinical_nutrition.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text"><span class="chapter-number">55</span>&nbsp; <span class="chapter-title">Clinical Nutrition</span></span></a>
-  </div>
-</li>
-          <li class="sidebar-item">
-  <div class="sidebar-item-container"> 
-  <a href="./surgery.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text"><span class="chapter-number">56</span>&nbsp; <span class="chapter-title">Surgery</span></span></a>
-  </div>
-</li>
-          <li class="sidebar-item">
-  <div class="sidebar-item-container"> 
-  <a href="./neurology.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text"><span class="chapter-number">57</span>&nbsp; <span class="chapter-title">neurology</span></span></a>
-  </div>
-</li>
-          <li class="sidebar-item">
-  <div class="sidebar-item-container"> 
-  <a href="./anesthesiology.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text"><span class="chapter-number">58</span>&nbsp; <span class="chapter-title">Perioperative Consultation &amp; Anesthesia</span></span></a>
-  </div>
-</li>
-          <li class="sidebar-item">
-  <div class="sidebar-item-container"> 
-  <a href="./obgyn.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text"><span class="chapter-number">59</span>&nbsp; <span class="chapter-title">Obstetric &amp; Gynecology</span></span></a>
-  </div>
-</li>
-          <li class="sidebar-item">
-  <div class="sidebar-item-container"> 
-  <a href="./dermatology.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text"><span class="chapter-number">60</span>&nbsp; <span class="chapter-title">Dermato-venereology</span></span></a>
-  </div>
-</li>
-          <li class="sidebar-item">
-  <div class="sidebar-item-container"> 
-  <a href="./poison_drugs.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text"><span class="chapter-number">61</span>&nbsp; <span class="chapter-title">Poison, Envenomation and Drug Overdose</span></span></a>
-  </div>
-</li>
-          <li class="sidebar-item">
-  <div class="sidebar-item-container"> 
-  <a href="./enviromental.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text"><span class="chapter-number">62</span>&nbsp; <span class="chapter-title">Disease due to Enviromental Exposure</span></span></a>
-  </div>
-</li>
-          <li class="sidebar-item">
-  <div class="sidebar-item-container"> 
-  <a href="./travel_medicine.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text"><span class="chapter-number">63</span>&nbsp; <span class="chapter-title">Travel Medicine</span></span></a>
-  </div>
-</li>
-          <li class="sidebar-item">
-  <div class="sidebar-item-container"> 
-  <a href="./radiology.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text"><span class="chapter-number">64</span>&nbsp; <span class="chapter-title">Radiology</span></span></a>
-  </div>
-</li>
-          <li class="sidebar-item">
-  <div class="sidebar-item-container"> 
-  <a href="./anatomical_pathology.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text"><span class="chapter-number">65</span>&nbsp; <span class="chapter-title">Anatomical Pathology</span></span></a>
-  </div>
-</li>
-          <li class="sidebar-item">
-  <div class="sidebar-item-container"> 
-  <a href="./clinical_pathology.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text"><span class="chapter-number">66</span>&nbsp; <span class="chapter-title">Clinical Pathology</span></span></a>
-  </div>
-</li>
-          <li class="sidebar-item">
-  <div class="sidebar-item-container"> 
-  <a href="./clinical_microbiology.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text"><span class="chapter-number">67</span>&nbsp; <span class="chapter-title">Clinical Microbiology</span></span></a>
-  </div>
-</li>
-          <li class="sidebar-item">
-  <div class="sidebar-item-container"> 
-  <a href="./ent.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text"><span class="chapter-number">68</span>&nbsp; <span class="chapter-title">Ear, Nose &amp; Throat</span></span></a>
-  </div>
-</li>
-          <li class="sidebar-item">
-  <div class="sidebar-item-container"> 
-  <a href="./ophtalmology.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text"><span class="chapter-number">69</span>&nbsp; <span class="chapter-title">Ophtalmology</span></span></a>
-  </div>
-</li>
-          <li class="sidebar-item">
-  <div class="sidebar-item-container"> 
-  <a href="./rehabilitation.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text"><span class="chapter-number">70</span>&nbsp; <span class="chapter-title">Rehabilitation &amp; Physical Medicine</span></span></a>
-  </div>
-</li>
-          <li class="sidebar-item">
-  <div class="sidebar-item-container"> 
-  <a href="./disaster.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text"><span class="chapter-number">71</span>&nbsp; <span class="chapter-title">Disaster Medicine, Wilderness medicine, Transport Medicine</span></span></a>
+  <a href="./hematology.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">44</span>&nbsp; <span class="chapter-title">Hematology</span></span></a>
   </div>
 </li>
       </ul>
   </li>
-        <li class="sidebar-item">
-  <div class="sidebar-item-container"> 
-  <a href="./pharmacology.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text"><span class="chapter-number">72</span>&nbsp; <span class="chapter-title">Pharmacology</span></span></a>
-  </div>
-</li>
-        <li class="sidebar-item">
-  <div class="sidebar-item-container"> 
-  <a href="./medical_procedure.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text"><span class="chapter-number">73</span>&nbsp; <span class="chapter-title">Common Medical Procedures for Internist</span></span></a>
-  </div>
-</li>
         <li class="sidebar-item sidebar-item-section">
       <div class="sidebar-item-container"> 
             <a class="sidebar-item-text sidebar-link text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-6" role="navigation" aria-expanded="true">
- <span class="menu-text">bioinformatics</span></a>
+ <span class="menu-text">Medical Oncology</span></a>
           <a class="sidebar-item-toggle text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-6" role="navigation" aria-expanded="true" aria-label="Toggle section">
             <i class="bi bi-chevron-right ms-2"></i>
           </a> 
@@ -867,14 +696,8 @@ window.Quarto = {
       <ul id="quarto-sidebar-section-6" class="collapse list-unstyled sidebar-section depth1 show">  
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
-  <a href="./genomic_medicine.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text"><span class="chapter-number">74</span>&nbsp; <span class="chapter-title">Genomic Medicine</span></span></a>
-  </div>
-</li>
-          <li class="sidebar-item">
-  <div class="sidebar-item-container"> 
-  <a href="./linux_programming.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text"><span class="chapter-number">75</span>&nbsp; <span class="chapter-title">Linux &amp; Bioinformatic Programs</span></span></a>
+  <a href="./oncology.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">45</span>&nbsp; <span class="chapter-title">Medical Oncology</span></span></a>
   </div>
 </li>
       </ul>
@@ -882,7 +705,7 @@ window.Quarto = {
         <li class="sidebar-item sidebar-item-section">
       <div class="sidebar-item-container"> 
             <a class="sidebar-item-text sidebar-link text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-7" role="navigation" aria-expanded="true">
- <span class="menu-text">statistics</span></a>
+ <span class="menu-text">Allergy Immunology</span></a>
           <a class="sidebar-item-toggle text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-7" role="navigation" aria-expanded="true" aria-label="Toggle section">
             <i class="bi bi-chevron-right ms-2"></i>
           </a> 
@@ -890,14 +713,8 @@ window.Quarto = {
       <ul id="quarto-sidebar-section-7" class="collapse list-unstyled sidebar-section depth1 show">  
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
-  <a href="./basic_r.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text"><span class="chapter-number">76</span>&nbsp; <span class="chapter-title">Basic R and Base Plot</span></span></a>
-  </div>
-</li>
-          <li class="sidebar-item">
-  <div class="sidebar-item-container"> 
-  <a href="./tidyverse_ggplot.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text"><span class="chapter-number">77</span>&nbsp; <span class="chapter-title">Tidyverse &amp; ggplot2</span></span></a>
+  <a href="./allergy_imunology.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">46</span>&nbsp; <span class="chapter-title">Allergy &amp; Immunology</span></span></a>
   </div>
 </li>
       </ul>
@@ -905,7 +722,7 @@ window.Quarto = {
         <li class="sidebar-item sidebar-item-section">
       <div class="sidebar-item-container"> 
             <a class="sidebar-item-text sidebar-link text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-8" role="navigation" aria-expanded="true">
- <span class="menu-text">mkdu</span></a>
+ <span class="menu-text">Rheumatology</span></a>
           <a class="sidebar-item-toggle text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-8" role="navigation" aria-expanded="true" aria-label="Toggle section">
             <i class="bi bi-chevron-right ms-2"></i>
           </a> 
@@ -913,38 +730,368 @@ window.Quarto = {
       <ul id="quarto-sidebar-section-8" class="collapse list-unstyled sidebar-section depth1 show">  
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
+  <a href="./rheumatology.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">47</span>&nbsp; <span class="chapter-title">Rheumatology</span></span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <a class="sidebar-item-text sidebar-link text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-9" role="navigation" aria-expanded="true">
+ <span class="menu-text">Infectious Disease &amp; Tropical Medicine</span></a>
+          <a class="sidebar-item-toggle text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-9" role="navigation" aria-expanded="true" aria-label="Toggle section">
+            <i class="bi bi-chevron-right ms-2"></i>
+          </a> 
+      </div>
+      <ul id="quarto-sidebar-section-9" class="collapse list-unstyled sidebar-section depth1 show">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./infectious_disease.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">48</span>&nbsp; <span class="chapter-title">Infectious Disease</span></span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <a class="sidebar-item-text sidebar-link text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-10" role="navigation" aria-expanded="true">
+ <span class="menu-text">Cardiology &amp; Vascular Medicine</span></a>
+          <a class="sidebar-item-toggle text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-10" role="navigation" aria-expanded="true" aria-label="Toggle section">
+            <i class="bi bi-chevron-right ms-2"></i>
+          </a> 
+      </div>
+      <ul id="quarto-sidebar-section-10" class="collapse list-unstyled sidebar-section depth1 show">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./cardiology.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">49</span>&nbsp; <span class="chapter-title">Cardiology &amp; Vascular Medicine</span></span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <a class="sidebar-item-text sidebar-link text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-11" role="navigation" aria-expanded="true">
+ <span class="menu-text">Respirology/Pulmonology</span></a>
+          <a class="sidebar-item-toggle text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-11" role="navigation" aria-expanded="true" aria-label="Toggle section">
+            <i class="bi bi-chevron-right ms-2"></i>
+          </a> 
+      </div>
+      <ul id="quarto-sidebar-section-11" class="collapse list-unstyled sidebar-section depth1 show">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./respirology.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">50</span>&nbsp; <span class="chapter-title">Respiratory Medicine</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./post_tuberculosis_lung_disease.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">51</span>&nbsp; <span class="chapter-title">Post-Tuberculosis Lung Disease</span></span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <a class="sidebar-item-text sidebar-link text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-12" role="navigation" aria-expanded="true">
+ <span class="menu-text">Nephrology</span></a>
+          <a class="sidebar-item-toggle text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-12" role="navigation" aria-expanded="true" aria-label="Toggle section">
+            <i class="bi bi-chevron-right ms-2"></i>
+          </a> 
+      </div>
+      <ul id="quarto-sidebar-section-12" class="collapse list-unstyled sidebar-section depth1 show">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./nefrology.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">52</span>&nbsp; <span class="chapter-title">Nefrology &amp; urology</span></span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <a class="sidebar-item-text sidebar-link text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-13" role="navigation" aria-expanded="true">
+ <span class="menu-text">Gastroenterohepatology</span></a>
+          <a class="sidebar-item-toggle text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-13" role="navigation" aria-expanded="true" aria-label="Toggle section">
+            <i class="bi bi-chevron-right ms-2"></i>
+          </a> 
+      </div>
+      <ul id="quarto-sidebar-section-13" class="collapse list-unstyled sidebar-section depth1 show">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./gastroenterology_hepatology.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">53</span>&nbsp; <span class="chapter-title">Gastroenterology &amp; Hepatology</span></span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <a class="sidebar-item-text sidebar-link text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-14" role="navigation" aria-expanded="true">
+ <span class="menu-text">Endocrinology &amp; Metabolic Disorder</span></a>
+          <a class="sidebar-item-toggle text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-14" role="navigation" aria-expanded="true" aria-label="Toggle section">
+            <i class="bi bi-chevron-right ms-2"></i>
+          </a> 
+      </div>
+      <ul id="quarto-sidebar-section-14" class="collapse list-unstyled sidebar-section depth1 show">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./endocrine_metabolism.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">54</span>&nbsp; <span class="chapter-title">Endocrine &amp; Metabolism</span></span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <a class="sidebar-item-text sidebar-link text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-15" role="navigation" aria-expanded="true">
+ <span class="menu-text">Psychosomatic &amp; Paliative Medicine</span></a>
+          <a class="sidebar-item-toggle text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-15" role="navigation" aria-expanded="true" aria-label="Toggle section">
+            <i class="bi bi-chevron-right ms-2"></i>
+          </a> 
+      </div>
+      <ul id="quarto-sidebar-section-15" class="collapse list-unstyled sidebar-section depth1 show">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./psychosomatic.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">55</span>&nbsp; <span class="chapter-title">Psychosomatic Medicine</span></span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <a class="sidebar-item-text sidebar-link text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-16" role="navigation" aria-expanded="true">
+ <span class="menu-text">Geriatric Medicine</span></a>
+          <a class="sidebar-item-toggle text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-16" role="navigation" aria-expanded="true" aria-label="Toggle section">
+            <i class="bi bi-chevron-right ms-2"></i>
+          </a> 
+      </div>
+      <ul id="quarto-sidebar-section-16" class="collapse list-unstyled sidebar-section depth1 show">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./geriatry.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">56</span>&nbsp; <span class="chapter-title">Geriatry</span></span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <a class="sidebar-item-text sidebar-link text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-17" role="navigation" aria-expanded="true">
+ <span class="menu-text">others</span></a>
+          <a class="sidebar-item-toggle text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-17" role="navigation" aria-expanded="true" aria-label="Toggle section">
+            <i class="bi bi-chevron-right ms-2"></i>
+          </a> 
+      </div>
+      <ul id="quarto-sidebar-section-17" class="collapse list-unstyled sidebar-section depth1 show">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./clinical_nutrition.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">57</span>&nbsp; <span class="chapter-title">Clinical Nutrition</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./surgery.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">58</span>&nbsp; <span class="chapter-title">Surgery</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./neurology.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">59</span>&nbsp; <span class="chapter-title">neurology</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./anesthesiology.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">60</span>&nbsp; <span class="chapter-title">Perioperative Consultation &amp; Anesthesia</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./obgyn.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">61</span>&nbsp; <span class="chapter-title">Obstetric &amp; Gynecology</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./dermatology.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">62</span>&nbsp; <span class="chapter-title">Dermato-venereology</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./poison_drugs.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">63</span>&nbsp; <span class="chapter-title">Poison, Envenomation and Drug Overdose</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./enviromental.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">64</span>&nbsp; <span class="chapter-title">Disease due to Enviromental Exposure</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./travel_medicine.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">65</span>&nbsp; <span class="chapter-title">Travel Medicine</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./radiology.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">66</span>&nbsp; <span class="chapter-title">Radiology</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./anatomical_pathology.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">67</span>&nbsp; <span class="chapter-title">Anatomical Pathology</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./clinical_pathology.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">68</span>&nbsp; <span class="chapter-title">Clinical Pathology</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./clinical_microbiology.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">69</span>&nbsp; <span class="chapter-title">Clinical Microbiology</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./ent.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">70</span>&nbsp; <span class="chapter-title">Ear, Nose &amp; Throat</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./ophtalmology.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">71</span>&nbsp; <span class="chapter-title">Ophtalmology</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./rehabilitation.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">72</span>&nbsp; <span class="chapter-title">Rehabilitation &amp; Physical Medicine</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./disaster.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">73</span>&nbsp; <span class="chapter-title">Disaster Medicine, Wilderness medicine, Transport Medicine</span></span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./pharmacology.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">74</span>&nbsp; <span class="chapter-title">Pharmacology</span></span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./medical_procedure.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">75</span>&nbsp; <span class="chapter-title">Common Medical Procedures for Internist</span></span></a>
+  </div>
+</li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <a class="sidebar-item-text sidebar-link text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-18" role="navigation" aria-expanded="true">
+ <span class="menu-text">bioinformatics</span></a>
+          <a class="sidebar-item-toggle text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-18" role="navigation" aria-expanded="true" aria-label="Toggle section">
+            <i class="bi bi-chevron-right ms-2"></i>
+          </a> 
+      </div>
+      <ul id="quarto-sidebar-section-18" class="collapse list-unstyled sidebar-section depth1 show">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./genomic_medicine.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">76</span>&nbsp; <span class="chapter-title">Genomic Medicine</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./linux_programming.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">77</span>&nbsp; <span class="chapter-title">Linux &amp; Bioinformatic Programs</span></span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <a class="sidebar-item-text sidebar-link text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-19" role="navigation" aria-expanded="true">
+ <span class="menu-text">statistics</span></a>
+          <a class="sidebar-item-toggle text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-19" role="navigation" aria-expanded="true" aria-label="Toggle section">
+            <i class="bi bi-chevron-right ms-2"></i>
+          </a> 
+      </div>
+      <ul id="quarto-sidebar-section-19" class="collapse list-unstyled sidebar-section depth1 show">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./basic_r.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">78</span>&nbsp; <span class="chapter-title">Basic R and Base Plot</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./tidyverse_ggplot.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">79</span>&nbsp; <span class="chapter-title">Tidyverse &amp; ggplot2</span></span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <a class="sidebar-item-text sidebar-link text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-20" role="navigation" aria-expanded="true">
+ <span class="menu-text">mkdu</span></a>
+          <a class="sidebar-item-toggle text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-20" role="navigation" aria-expanded="true" aria-label="Toggle section">
+            <i class="bi bi-chevron-right ms-2"></i>
+          </a> 
+      </div>
+      <ul id="quarto-sidebar-section-20" class="collapse list-unstyled sidebar-section depth1 show">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
   <a href="./biomol.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text"><span class="chapter-number">78</span>&nbsp; <span class="chapter-title">Biologi Molekular</span></span></a>
+ <span class="menu-text"><span class="chapter-number">80</span>&nbsp; <span class="chapter-title">Biologi Molekular</span></span></a>
   </div>
 </li>
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
   <a href="./metpen.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text"><span class="chapter-number">79</span>&nbsp; <span class="chapter-title">Metodologi Penelitian</span></span></a>
+ <span class="menu-text"><span class="chapter-number">81</span>&nbsp; <span class="chapter-title">Metodologi Penelitian</span></span></a>
   </div>
 </li>
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
   <a href="./filsum.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text"><span class="chapter-number">80</span>&nbsp; <span class="chapter-title">Filsafat Ilmu</span></span></a>
+ <span class="menu-text"><span class="chapter-number">82</span>&nbsp; <span class="chapter-title">Filsafat Ilmu</span></span></a>
   </div>
 </li>
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
   <a href="./statistik.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text"><span class="chapter-number">81</span>&nbsp; <span class="chapter-title">Statistik Kedokteran Dasar</span></span></a>
+ <span class="menu-text"><span class="chapter-number">83</span>&nbsp; <span class="chapter-title">Statistik Kedokteran Dasar</span></span></a>
   </div>
 </li>
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
   <a href="./ebm.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text"><span class="chapter-number">82</span>&nbsp; <span class="chapter-title">Evidence-based Medicine</span></span></a>
+ <span class="menu-text"><span class="chapter-number">84</span>&nbsp; <span class="chapter-title">Evidence-based Medicine</span></span></a>
   </div>
 </li>
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
   <a href="./tugasmkdu.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text"><span class="chapter-number">83</span>&nbsp; <span class="chapter-title">Tugas MKDU</span></span></a>
+ <span class="menu-text"><span class="chapter-number">85</span>&nbsp; <span class="chapter-title">Tugas MKDU</span></span></a>
   </div>
 </li>
       </ul>
@@ -1000,9 +1147,10 @@ window.Quarto = {
   <li><a href="#sec-lus-pleura-ptx" id="toc-sec-lus-pleura-ptx" class="nav-link" data-scroll-target="#sec-lus-pleura-ptx"><span class="header-section-number">19.6</span> Pleural Effusion, Empyema, Pneumothorax, and Ultrasound-Guided Thoracentesis Safety</a>
   <ul class="collapse">
   <li><a href="#pleural-effusion-characterization-yang-classification-and-tropical-pearls" id="toc-pleural-effusion-characterization-yang-classification-and-tropical-pearls" class="nav-link" data-scroll-target="#pleural-effusion-characterization-yang-classification-and-tropical-pearls"><span class="header-section-number">19.6.1</span> Pleural Effusion Characterization (Yang Classification) and Tropical Pearls</a></li>
-  <li><a href="#predicting-non-expandable-trapped-lung-before-drainage" id="toc-predicting-non-expandable-trapped-lung-before-drainage" class="nav-link" data-scroll-target="#predicting-non-expandable-trapped-lung-before-drainage"><span class="header-section-number">19.6.2</span> Predicting Non-Expandable (Trapped) Lung Before Drainage</a></li>
-  <li><a href="#stepwise-pneumothorax-rule-out-and-rule-in" id="toc-stepwise-pneumothorax-rule-out-and-rule-in" class="nav-link" data-scroll-target="#stepwise-pneumothorax-rule-out-and-rule-in"><span class="header-section-number">19.6.3</span> Stepwise Pneumothorax Rule-Out and Rule-In</a></li>
-  <li><a href="#safe-ultrasound-guided-thoracentesis-protocol-bts-2023-standard" id="toc-safe-ultrasound-guided-thoracentesis-protocol-bts-2023-standard" class="nav-link" data-scroll-target="#safe-ultrasound-guided-thoracentesis-protocol-bts-2023-standard"><span class="header-section-number">19.6.4</span> Safe Ultrasound-Guided Thoracentesis Protocol (BTS 2023 Standard)</a></li>
+  <li><a href="#pleuritis-pleural-thickening-autoimmune-serositis-and-malignant-pleural-mesothelioma" id="toc-pleuritis-pleural-thickening-autoimmune-serositis-and-malignant-pleural-mesothelioma" class="nav-link" data-scroll-target="#pleuritis-pleural-thickening-autoimmune-serositis-and-malignant-pleural-mesothelioma"><span class="header-section-number">19.6.2</span> Pleuritis, Pleural Thickening, Autoimmune Serositis, and Malignant Pleural Mesothelioma</a></li>
+  <li><a href="#predicting-non-expandable-trapped-lung-before-drainage" id="toc-predicting-non-expandable-trapped-lung-before-drainage" class="nav-link" data-scroll-target="#predicting-non-expandable-trapped-lung-before-drainage"><span class="header-section-number">19.6.3</span> Predicting Non-Expandable (Trapped) Lung Before Drainage</a></li>
+  <li><a href="#stepwise-pneumothorax-rule-out-and-rule-in" id="toc-stepwise-pneumothorax-rule-out-and-rule-in" class="nav-link" data-scroll-target="#stepwise-pneumothorax-rule-out-and-rule-in"><span class="header-section-number">19.6.4</span> Stepwise Pneumothorax Rule-Out and Rule-In</a></li>
+  <li><a href="#safe-ultrasound-guided-thoracentesis-protocol-bts-2023-standard" id="toc-safe-ultrasound-guided-thoracentesis-protocol-bts-2023-standard" class="nav-link" data-scroll-target="#safe-ultrasound-guided-thoracentesis-protocol-bts-2023-standard"><span class="header-section-number">19.6.5</span> Safe Ultrasound-Guided Thoracentesis Protocol (BTS 2023 Standard)</a></li>
   </ul></li>
   <li><a href="#sec-lus-diaphragm" id="toc-sec-lus-diaphragm" class="nav-link" data-scroll-target="#sec-lus-diaphragm"><span class="header-section-number">19.7</span> Diaphragmatic and Chest Wall Ultrasonography</a>
   <ul class="collapse">
@@ -1236,7 +1384,7 @@ Table&nbsp;19.2: Transducer Selection Matrix for Thoracic, Pleural, and Diaphrag
 <li><strong>12-Zone Protocol (ICU / ARDS / Weaning LUS Score):</strong> Adds 2 posterior zones per hemithorax (Posterior-Superior and Posterior-Inferior, between PAL and paravertebral line) to the 8-zone map, yielding <strong>6 zones per hemithorax (12 total)</strong> for quantitative aeration scoring (0–36) <span class="citation" data-cites="soummer_2012 bouhemad_2011">(<a href="references.html#ref-soummer_2012" role="doc-biblioref">Soummer et al. 2012</a>; <a href="references.html#ref-bouhemad_2011" role="doc-biblioref">Bouhemad et al. 2011</a>)</span>.</li>
 <li><strong>28-Zone Protocol (Cardiology / Hemodialysis Dry-Weight Monitoring):</strong> Scans parasternal, midclavicular, anterior axillary, and midaxillary lines across ICS 2–5 on the right (16 sites) and ICS 2–4 on the left (12 sites) to sum total B-lines; detailed congestion grading and dialysis titration are cross-referenced in <em>Volume Status Assessment</em> <span class="citation" data-cites="picano_2006 torino_2016 zoccali_2021">(<a href="references.html#ref-picano_2006" role="doc-biblioref">Picano et al. 2006</a>; <a href="references.html#ref-torino_2016" role="doc-biblioref">Torino et al. 2016</a>; <a href="references.html#ref-zoccali_2021" role="doc-biblioref">Zoccali et al. 2021</a>)</span>.</li>
 </ul>
-<div class="cell" data-original.code="[&quot;op <- par(mfrow = c(1, 3), mar = c(1.2, 0.8, 2.4, 0.8), bg = &quot;white&quot;)&quot;,&quot;&quot;,&quot;# Helper to draw rounded chest outline&quot;,&quot;draw_torso <- function(title_txt) {&quot;,&quot;  plot(0, 0, type = &quot;n&quot;, xlim = c(0, 10), ylim = c(0, 10),&quot;,&quot;       axes = FALSE, xlab = &quot;&quot;, ylab = &quot;&quot;, main = title_txt, cex.main = 1.05)&quot;,&quot;  # Torso polygon&quot;,&quot;  polygon(c(1.5, 2.2, 3.8, 6.2, 7.8, 8.5, 8.2, 8.0, 2.0, 1.8),&quot;,&quot;          c(7.8, 8.6, 9.1, 9.1, 8.6, 7.8, 4.5, 1.2, 1.2, 4.5),&quot;,&quot;          col = &quot;#f8f9fa&quot;, border = &quot;#495057&quot;, lwd = 1.6)&quot;,&quot;}&quot;,&quot;&quot;,&quot;# Panel A: Anterior 8-Zone + BLUE Points&quot;,&quot;draw_torso(&quot;A. Anterior &amp; Lateral (8-Zone / BLUE)&quot;)&quot;,&quot;# Midsternal line&quot;,&quot;segments(5, 8.7, 5, 2.2, col = &quot;#adb5bd&quot;, lty = 2, lwd = 1.2)&quot;,&quot;# Horizontal divider (ICS 4 / nipple line)&quot;,&quot;segments(1.85, 5.4, 8.15, 5.4, col = &quot;#0d6efd&quot;, lwd = 1.5)&quot;,&quot;# Lower thoracic margin (diaphragm line)&quot;,&quot;segments(2.0, 2.6, 8.0, 2.6, col = &quot;#495057&quot;, lty = 3, lwd = 1.3)&quot;,&quot;# Anterior axillary lines (AAL)&quot;,&quot;segments(2.7, 8.1, 2.7, 2.6, col = &quot;#0d6efd&quot;, lwd = 1.5)&quot;,&quot;segments(7.3, 8.1, 7.3, 2.6, col = &quot;#0d6efd&quot;, lwd = 1.5)&quot;,&quot;# Zone labels (Patient Right on viewer left)&quot;,&quot;text(3.85, 6.9, &quot;R1\n(Ant-Sup)&quot;, cex = 0.82, font = 2, col = &quot;#0b5ed7&quot;)&quot;,&quot;text(3.85, 3.9, &quot;R2\n(Ant-Inf)&quot;, cex = 0.82, font = 2, col = &quot;#0b5ed7&quot;)&quot;,&quot;text(2.25, 6.6, &quot;R3\nLat-S&quot;, cex = 0.72, font = 2, col = &quot;#198754&quot;)&quot;,&quot;text(2.30, 3.9, &quot;R4\nLat-I&quot;, cex = 0.72, font = 2, col = &quot;#198754&quot;)&quot;,&quot;text(6.15, 6.9, &quot;L1\n(Ant-Sup)&quot;, cex = 0.82, font = 2, col = &quot;#0b5ed7&quot;)&quot;,&quot;text(6.15, 3.9, &quot;L2\n(Ant-Inf)&quot;, cex = 0.82, font = 2, col = &quot;#0b5ed7&quot;)&quot;,&quot;text(7.75, 6.6, &quot;L3\nLat-S&quot;, cex = 0.72, font = 2, col = &quot;#198754&quot;)&quot;,&quot;text(7.70, 3.9, &quot;L4\nLat-I&quot;, cex = 0.72, font = 2, col = &quot;#198754&quot;)&quot;,&quot;# BLUE points (red circles)&quot;,&quot;points(c(3.85, 3.25, 6.15, 6.75), c(7.7, 4.7, 7.7, 4.7),&quot;,&quot;       pch = 21, bg = &quot;#dc3545&quot;, col = &quot;white&quot;, cex = 1.6, lwd = 1.2)&quot;,&quot;text(5.0, 0.5, &quot;Red dots = Upper &amp; Lower BLUE points | Right chest on left&quot;,&quot;,&quot;     cex = 0.72, col = &quot;#dc3545&quot;, font = 3)&quot;,&quot;&quot;,&quot;# Panel B: Posterior View (Zones 5 &amp; 6 per side -> 12-Zone)&quot;,&quot;draw_torso(&quot;B. Posterior Zones (Completing 12-Zone)&quot;)&quot;,&quot;# Spine line&quot;,&quot;segments(5, 8.9, 5, 1.8, col = &quot;#6c757d&quot;, lwd = 2.0, lty = 2)&quot;,&quot;# Scapular outlines (schematic)&quot;,&quot;polygon(c(2.6, 4.2, 3.8), c(7.6, 7.6, 5.7), col = &quot;#e9ecef&quot;, border = &quot;#adb5bd&quot;, lwd = 1)&quot;,&quot;polygon(c(7.4, 5.8, 6.2), c(7.6, 7.6, 5.7), col = &quot;#e9ecef&quot;, border = &quot;#adb5bd&quot;, lwd = 1)&quot;,&quot;# Horizontal divider (inferior scapular tip / T7)&quot;,&quot;segments(1.85, 5.4, 8.15, 5.4, col = &quot;#6f42c1&quot;, lwd = 1.5)&quot;,&quot;segments(2.0, 2.6, 8.0, 2.6, col = &quot;#495057&quot;, lty = 3, lwd = 1.3)&quot;,&quot;text(3.5, 6.7, &quot;L5\n(Post-Sup)&quot;, cex = 0.82, font = 2, col = &quot;#6f42c1&quot;)&quot;,&quot;text(3.5, 3.9, &quot;L6\n(Post-Inf)&quot;, cex = 0.82, font = 2, col = &quot;#6f42c1&quot;)&quot;,&quot;text(6.5, 6.7, &quot;R5\n(Post-Sup)&quot;, cex = 0.82, font = 2, col = &quot;#6f42c1&quot;)&quot;,&quot;text(6.5, 3.9, &quot;R6\n(Post-Inf)&quot;, cex = 0.82, font = 2, col = &quot;#6f42c1&quot;)&quot;,&quot;text(5.0, 0.5, &quot;12-Zone LUS Score = R1-6 + L1-6 (0-3 pts each; max 36)&quot;,&quot;,&quot;     cex = 0.72, col = &quot;#6f42c1&quot;, font = 3)&quot;,&quot;&quot;,&quot;# Panel C: Lateral Schematic (AAL, PAL, PLAPS, Diaphragm)&quot;,&quot;plot(0, 0, type = &quot;n&quot;, xlim = c(0, 10), ylim = c(0, 10),&quot;,&quot;     axes = FALSE, xlab = &quot;&quot;, ylab = &quot;&quot;, main = &quot;C. Lateral View (AAL, PAL &amp; PLAPS)&quot;, cex.main = 1.05)&quot;,&quot;rect(1.4, 2.2, 8.6, 8.4, col = &quot;#f8f9fa&quot;, border = &quot;#495057&quot;, lwd = 1.6)&quot;,&quot;# Vertical boundary lines: Anterior | Lateral | Posterior&quot;,&quot;segments(3.8, 2.2, 3.8, 8.4, col = &quot;#0d6efd&quot;, lwd = 1.6, lty = 2)&quot;,&quot;segments(6.2, 2.2, 6.2, 8.4, col = &quot;#198754&quot;, lwd = 1.6, lty = 2)&quot;,&quot;# Horizontal midline&quot;,&quot;segments(1.4, 5.3, 8.6, 5.3, col = &quot;#6c757d&quot;, lwd = 1.4)&quot;,&quot;# Curved diaphragm line&quot;,&quot;x_d <- seq(1.4, 8.6, length.out = 50)&quot;,&quot;y_d <- 3.0 + 0.6 * sin((x_d - 1.4) / 7.2 * pi)&quot;,&quot;lines(x_d, y_d, col = &quot;#fd7e14&quot;, lwd = 2.2)&quot;,&quot;text(2.6, 7.0, &quot;Anterior\n(Z1)&quot;, cex = 0.8, font = 2, col = &quot;#0b5ed7&quot;)&quot;,&quot;text(2.6, 4.3, &quot;Anterior\n(Z2)&quot;, cex = 0.8, font = 2, col = &quot;#0b5ed7&quot;)&quot;,&quot;text(5.0, 7.0, &quot;Lateral\n(Z3)&quot;, cex = 0.8, font = 2, col = &quot;#198754&quot;)&quot;,&quot;text(5.0, 4.3, &quot;Lateral\n(Z4)&quot;, cex = 0.8, font = 2, col = &quot;#198754&quot;)&quot;,&quot;text(7.4, 7.0, &quot;Posterior\n(Z5)&quot;, cex = 0.8, font = 2, col = &quot;#6f42c1&quot;)&quot;,&quot;text(7.4, 4.3, &quot;Posterior\n(Z6)&quot;, cex = 0.8, font = 2, col = &quot;#6f42c1&quot;)&quot;,&quot;text(3.8, 8.85, &quot;AAL&quot;, cex = 0.78, font = 2, col = &quot;#0d6efd&quot;)&quot;,&quot;text(6.2, 8.85, &quot;PAL&quot;, cex = 0.78, font = 2, col = &quot;#198754&quot;)&quot;,&quot;# PLAPS target&quot;,&quot;points(6.8, 3.9, pch = 21, bg = &quot;#dc3545&quot;, col = &quot;white&quot;, cex = 1.8, lwd = 1.3)&quot;,&quot;text(6.8, 2.6, &quot;PLAPS&quot;, cex = 0.78, font = 2, col = &quot;#dc3545&quot;)&quot;,&quot;text(5.0, 1.5, &quot;Orange curve = Diaphragm / Costophrenic Recess&quot;,&quot;,&quot;     cex = 0.72, col = &quot;#d9480f&quot;, font = 3)&quot;,&quot;text(5.0, 0.5, &quot;ZOA for Diaphragm DTF = ICS 8-10 (AAL-MAL)&quot;,&quot;,&quot;     cex = 0.72, col = &quot;#495057&quot;, font = 3)&quot;,&quot;&quot;,&quot;par(op)&quot;]">
+<div class="cell">
 <div class="cell-output-display">
 <div id="fig-lus-zones" class="quarto-float quarto-figure quarto-figure-center anchored">
 <figure class="quarto-float quarto-float-fig figure">
@@ -2173,7 +2321,7 @@ Figure&nbsp;19.8: Pulmonary aspergilloma (fungus ball / mycetoma) visualized on 
 <section id="pulmonary-infarction-and-triple-organ-bedside-pocus" class="level4" data-number="19.5.2.4">
 <h4 data-number="19.5.2.4" class="anchored" data-anchor-id="pulmonary-infarction-and-triple-organ-bedside-pocus"><span class="header-section-number">19.5.2.4</span> 4. Pulmonary Infarction and Triple-Organ Bedside POCUS</h4>
 <p>Subpleural pulmonary infarctions occur in distal thromboembolism and present as <strong><span class="math inline">\(\ge 2\)</span> small (0.5–3.0 cm), sharply demarcated, wedge-shaped or rounded hypoechoic subpleural consolidations</strong> in the <strong>posterior-basal zones</strong>, typically avascular on Color Doppler/CEUS and paired with a thin localized effusion <span class="citation" data-cites="squizzato_2013 gorg_2007">(<a href="references.html#ref-squizzato_2013" role="doc-biblioref">Squizzato et al. 2013</a>; <a href="references.html#ref-gorg_2007" role="doc-biblioref">Görg 2007</a>)</span>. Combining lung ultrasound with focused cardiac ultrasound (RV dilation, D-shaped septum) and <strong>2-point lower extremity DVT compression</strong> (<strong>Triple POCUS</strong>) achieves <strong>90% sensitivity and 86%–99% specificity</strong> for acute PE <span class="citation" data-cites="lichtenstein_2008 nazerian_2014 konstantinides_2019">(<a href="references.html#ref-lichtenstein_2008" role="doc-biblioref">Lichtenstein and Mezière 2008</a>; <a href="references.html#ref-nazerian_2014" role="doc-biblioref">Nazerian et al. 2014</a>; <a href="references.html#ref-konstantinides_2019" role="doc-biblioref">Konstantinides et al. 2019</a>)</span>.</p>
-<div class="cell" data-original.code="[&quot;op <- par(mfrow = c(1, 4), mar = c(1.2, 0.7, 2.5, 0.7), bg = &quot;white&quot;)&quot;,&quot;&quot;,&quot;draw_usg_frame <- function(title_txt) {&quot;,&quot;  plot(0, 0, type = &quot;n&quot;, xlim = c(0, 10), ylim = c(0, 10),&quot;,&quot;       axes = FALSE, xlab = &quot;&quot;, ylab = &quot;&quot;, main = title_txt, cex.main = 0.96)&quot;,&quot;  # Dark ultrasound sector box&quot;,&quot;  rect(0.4, 0.8, 9.6, 9.4, col = &quot;#181c20&quot;, border = &quot;#495057&quot;, lwd = 1.5)&quot;,&quot;  # Chest wall soft tissue layers&quot;,&quot;  rect(0.4, 8.1, 9.6, 9.4, col = &quot;#343a40&quot;, border = NA)&quot;,&quot;  # Two ribs + posterior shadows at margins&quot;,&quot;  polygon(c(0.4, 1.5, 1.5, 0.4), c(7.9, 7.9, 0.8, 0.8), col = &quot;#0b0d0f&quot;, border = NA)&quot;,&quot;  polygon(c(8.5, 9.6, 9.6, 8.5), c(7.9, 7.9, 0.8, 0.8), col = &quot;#0b0d0f&quot;, border = NA)&quot;,&quot;  rect(0.5, 7.8, 1.5, 8.2, col = &quot;#e9ecef&quot;, border = NA)&quot;,&quot;  rect(8.5, 7.8, 9.5, 8.2, col = &quot;#e9ecef&quot;, border = NA)&quot;,&quot;  # Pleural line&quot;,&quot;  segments(1.5, 7.55, 8.5, 7.55, col = &quot;#f8f9fa&quot;, lwd = 2.4)&quot;,&quot;  text(5.0, 8.75, &quot;Chest wall / Ribs&quot;, col = &quot;#ced4da&quot;, cex = 0.68)&quot;,&quot;}&quot;,&quot;&quot;,&quot;# Panel A: Lung Abscess&quot;,&quot;draw_usg_frame(&quot;A. Lung Abscess&quot;)&quot;,&quot;# Consolidated parenchyma halo&quot;,&quot;polygon(c(2.0, 8.0, 8.2, 7.0, 5.0, 2.8, 1.8), c(7.5, 7.5, 3.2, 2.2, 2.5, 2.3, 3.5),&quot;,&quot;        col = &quot;#495057&quot;, border = &quot;#adb5bd&quot;, lwd = 1.2)&quot;,&quot;# Thick irregular cavity wall + liquefied core&quot;,&quot;theta <- seq(0, 2 * pi, length.out = 80)&quot;,&quot;xc <- 5.0 + 2.1 * cos(theta)&quot;,&quot;yc <- 4.9 + 1.6 * sin(theta)&quot;,&quot;polygon(xc, yc, col = &quot;#212529&quot;, border = &quot;#dee2e6&quot;, lwd = 2.2)&quot;,&quot;# Air-fluid level (bright top gas cap + swirling dots below)&quot;,&quot;segments(3.3, 5.5, 6.7, 5.5, col = &quot;#fff3cd&quot;, lwd = 2.5)&quot;,&quot;points(c(4.1, 4.8, 5.6, 4.4, 5.3, 6.0), c(4.7, 4.2, 4.6, 3.9, 4.0, 4.3),&quot;,&quot;       pch = 16, cex = 0.6, col = &quot;#adb5bd&quot;)&quot;,&quot;# Hyperemic wall Doppler dots&quot;,&quot;points(c(2.7, 7.3, 5.0), c(5.0, 4.9, 3.1), pch = 16, cex = 0.9, col = &quot;#dc3545&quot;)&quot;,&quot;text(5.0, 6.0, &quot;Air-fluid level&quot;, col = &quot;#ffe69c&quot;, cex = 0.68, font = 2)&quot;,&quot;text(5.0, 1.45, &quot;Thick hyperemic wall\nSwirling pus; NO blind tube&quot;, col = &quot;#f8f9fa&quot;, cex = 0.66)&quot;,&quot;&quot;,&quot;# Panel B: Peripheral Lung Tumor&quot;,&quot;draw_usg_frame(&quot;B. Peripheral Tumor&quot;)&quot;,&quot;# Interrupted pleural line (chest wall invasion)&quot;,&quot;segments(3.2, 7.55, 6.8, 7.55, col = &quot;#dc3545&quot;, lwd = 2.6, lty = 2)&quot;,&quot;# Lobulated solid hypoechoic mass&quot;,&quot;xc2 <- 5.0 + 2.5 * cos(theta) * (1 + 0.08 * sin(3 * theta))&quot;,&quot;yc2 <- 5.0 + 2.1 * sin(theta) * (1 + 0.06 * cos(2 * theta))&quot;,&quot;polygon(xc2, yc2, col = &quot;#6c757d&quot;, border = &quot;#e9ecef&quot;, lwd = 1.6)&quot;,&quot;# Central necrotic core (dark)&quot;,&quot;polygon(5.0 + 1.0 * cos(theta), 4.9 + 0.8 * sin(theta),&quot;,&quot;        col = &quot;#212529&quot;, border = &quot;#adb5bd&quot;, lty = 2, lwd = 1.1)&quot;,&quot;# Chaotic peripheral Doppler vessels&quot;,&quot;lines(c(3.0, 3.5, 3.2), c(5.6, 5.0, 4.3), col = &quot;#dc3545&quot;, lwd = 1.8)&quot;,&quot;lines(c(6.9, 6.5, 7.0), c(5.8, 5.1, 4.4), col = &quot;#0dcaf0&quot;, lwd = 1.8)&quot;,&quot;text(5.0, 4.9, &quot;Necrosis&quot;, col = &quot;#ced4da&quot;, cex = 0.66, font = 2)&quot;,&quot;text(5.0, 7.05, &quot;No sliding (invasion)&quot;, col = &quot;#ff8787&quot;, cex = 0.64, font = 2)&quot;,&quot;text(5.0, 1.45, &quot;Solid rim + delayed CEUS\nBiopsy rim / SCV node&quot;, col = &quot;#f8f9fa&quot;, cex = 0.66)&quot;,&quot;&quot;,&quot;# Panel C: Fungus Ball (Aspergilloma)&quot;,&quot;draw_usg_frame(&quot;C. Fungus Ball (Post-TB)&quot;)&quot;,&quot;# Thick fibrotic cavity&quot;,&quot;polygon(5.0 + 2.4 * cos(theta), 5.0 + 1.9 * sin(theta),&quot;,&quot;        col = &quot;#121518&quot;, border = &quot;#ced4da&quot;, lwd = 2.6)&quot;,&quot;# Thin bright air/fluid crescent at top&quot;,&quot;lines(5.0 + 2.1 * cos(seq(0.35, pi - 0.35, length.out = 40)),&quot;,&quot;      5.0 + 1.65 * sin(seq(0.35, pi - 0.35, length.out = 40)),&quot;,&quot;      col = &quot;#ffe69c&quot;, lwd = 2.2)&quot;,&quot;# Dependent echogenic fungus ball&quot;,&quot;polygon(5.0 + 1.55 * cos(theta), 4.45 + 1.15 * sin(theta),&quot;,&quot;        col = &quot;#adb5bd&quot;, border = &quot;#f8f9fa&quot;, lwd = 1.4)&quot;,&quot;# Positional shift arrow&quot;,&quot;arrows(3.8, 4.45, 6.2, 4.45, code = 3, length = 0.06, col = &quot;#212529&quot;, lwd = 1.5)&quot;,&quot;text(5.0, 6.25, &quot;Air/fluid crescent&quot;, col = &quot;#ffe69c&quot;, cex = 0.64, font = 2)&quot;,&quot;text(5.0, 3.9, &quot;Gravity shift&quot;, col = &quot;#212529&quot;, cex = 0.62, font = 2)&quot;,&quot;text(5.0, 1.45, &quot;Avascular intracavitary mass\nCT req; NO routine biopsy&quot;, col = &quot;#f8f9fa&quot;, cex = 0.66)&quot;,&quot;&quot;,&quot;# Panel D: Subpleural Pulmonary Infarction&quot;,&quot;draw_usg_frame(&quot;D. Pulmonary Infarction&quot;)&quot;,&quot;# Thin reactive effusion strip&quot;,&quot;rect(1.5, 7.15, 8.5, 7.52, col = &quot;#0b0d0f&quot;, border = NA)&quot;,&quot;# Wedge-shaped hypoechoic infarct pointing inward&quot;,&quot;polygon(c(2.6, 7.4, 5.0), c(7.15, 7.15, 3.5),&quot;,&quot;        col = &quot;#343a40&quot;, border = &quot;#dee2e6&quot;, lwd = 1.6)&quot;,&quot;# Cutoff vessel at apex&quot;,&quot;segments(5.0, 3.5, 5.0, 2.3, col = &quot;#0dcaf0&quot;, lwd = 2.2)&quot;,&quot;points(5.0, 3.5, pch = 4, col = &quot;#dc3545&quot;, cex = 1.3, lwd = 2.0)&quot;,&quot;text(5.0, 5.7, &quot;Avascular\nwedge\n(0.5-3 cm)&quot;, col = &quot;#e9ecef&quot;, cex = 0.66, font = 2)&quot;,&quot;text(5.0, 1.45, &quot;Zero internal Doppler/CEUS\nCheck FoCUS + 2-pt DVT&quot;, col = &quot;#f8f9fa&quot;, cex = 0.66)&quot;,&quot;&quot;,&quot;par(op)&quot;]">
+<div class="cell">
 <div class="cell-output-display">
 <div id="fig-mass-cavitary-schematic" class="quarto-float quarto-figure quarto-figure-center anchored">
 <figure class="quarto-float quarto-float-fig figure">
@@ -2403,8 +2551,120 @@ Figure&nbsp;19.12: Thoracic ultrasound of a complex septated pleural effusion sh
 </figure>
 </div>
 </section>
-<section id="predicting-non-expandable-trapped-lung-before-drainage" class="level3" data-number="19.6.2">
-<h3 data-number="19.6.2" class="anchored" data-anchor-id="predicting-non-expandable-trapped-lung-before-drainage"><span class="header-section-number">19.6.2</span> Predicting Non-Expandable (Trapped) Lung Before Drainage</h3>
+<section id="pleuritis-pleural-thickening-autoimmune-serositis-and-malignant-pleural-mesothelioma" class="level3" data-number="19.6.2">
+<h3 data-number="19.6.2" class="anchored" data-anchor-id="pleuritis-pleural-thickening-autoimmune-serositis-and-malignant-pleural-mesothelioma"><span class="header-section-number">19.6.2</span> Pleuritis, Pleural Thickening, Autoimmune Serositis, and Malignant Pleural Mesothelioma</h3>
+<p>Beyond characterizing free pleural fluid, high-resolution <strong>linear-probe (7–12 MHz)</strong> and <strong>curvilinear-probe (2–5 MHz)</strong> inspection of the parietal pleura, visceral pleura, and diaphragmatic surface allows bedside differentiation of <strong>dry/fibrinous pleuritis</strong>, <strong>tuberculous vs.&nbsp;autoimmune serositis (SLE and RA)</strong>, and <strong>malignant pleural disease (including malignant pleural mesothelioma [MPM])</strong> <span class="citation" data-cites="qureshi_2009 laursen_2021 mathis_2018">(<a href="references.html#ref-qureshi_2009" role="doc-biblioref">Qureshi et al. 2009</a>; <a href="references.html#ref-laursen_2021" role="doc-biblioref">Laursen et al. 2021</a>; <a href="references.html#ref-mathis_2018" role="doc-biblioref">Mathis 2018</a>)</span>.</p>
+<section id="dry-fibrinous-pleuritis-sonographic-pleuritis-without-effusion" class="level4" data-number="19.6.2.1">
+<h4 data-number="19.6.2.1" class="anchored" data-anchor-id="dry-fibrinous-pleuritis-sonographic-pleuritis-without-effusion"><span class="header-section-number">19.6.2.1</span> 1. Dry / Fibrinous Pleuritis (“Sonographic Pleuritis” Without Effusion)</h4>
+<p>In patients with sharp, localized pleuritic chest pain and a normal chest radiograph, place a <strong>high-frequency linear probe directly over the point of maximal tenderness</strong>:</p>
+<ul>
+<li><strong>Key Findings:</strong> Focal interruption or fragmentation of the pleural line, mild localized pleural thickening (<span class="math inline">\(&gt;\)</span> 2–3 mm), <strong>tiny subpleural micro-consolidations (2–5 mm)</strong>, localized vertical <strong>B-lines</strong>, and focally diminished lung sliding—with zero or trace (<span class="math inline">\(&lt;\)</span> 5 mm) pleural fluid <span class="citation" data-cites="mathis_2018 laursen_2021">(<a href="references.html#ref-mathis_2018" role="doc-biblioref">Mathis 2018</a>; <a href="references.html#ref-laursen_2021" role="doc-biblioref">Laursen et al. 2021</a>)</span>.</li>
+<li><strong>Differential Context:</strong> Seen in viral pleurisy, early lupus or rheumatoid pleuritis, early tuberculous pleuritis, and micro-infarctions (correlate clinically and exclude pulmonary embolism before diagnosing benign viral pleurisy).</li>
+</ul>
+</section>
+<section id="differentiating-tb-pleuritis-slera-serositis-mesothelioma-and-benign-pleural-plaques" class="level4" data-number="19.6.2.2">
+<h4 data-number="19.6.2.2" class="anchored" data-anchor-id="differentiating-tb-pleuritis-slera-serositis-mesothelioma-and-benign-pleural-plaques"><span class="header-section-number">19.6.2.2</span> 2. Differentiating TB Pleuritis, SLE/RA Serositis, Mesothelioma, and Benign Pleural Plaques</h4>
+<div id="tbl-pleuritis-mesothelioma" class="striped hover quarto-float quarto-figure quarto-figure-center anchored" data-tbl-colwidths="[16,17,17,17,17,16]">
+<figure class="quarto-float quarto-float-tbl figure">
+<figcaption class="quarto-float-caption-top quarto-float-caption quarto-float-tbl" id="tbl-pleuritis-mesothelioma-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+Table&nbsp;19.11: Bedside Thoracic Ultrasound Differentiation of Infectious, Autoimmune, and Malignant Pleural Diseases.
+</figcaption>
+<div aria-describedby="tbl-pleuritis-mesothelioma-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<table class="table-striped table-hover caption-top table">
+<colgroup>
+<col style="width: 16%">
+<col style="width: 17%">
+<col style="width: 17%">
+<col style="width: 17%">
+<col style="width: 17%">
+<col style="width: 16%">
+</colgroup>
+<thead>
+<tr class="header">
+<th style="text-align: left;">Feature</th>
+<th style="text-align: left;">Tuberculous Pleuritis</th>
+<th style="text-align: left;">SLE Pleuritis (Lupus Serositis)</th>
+<th style="text-align: left;">Rheumatoid (RA) Pleuritis</th>
+<th style="text-align: left;">Mesothelioma (MPM) &amp; Pleural Metastases</th>
+<th style="text-align: left;">Benign Asbestos Plaques / Old Fibrothorax</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: left;"><strong>Laterality &amp; Effusion Volume</strong></td>
+<td style="text-align: left;">Typically <strong>unilateral</strong>, moderate-to-large</td>
+<td style="text-align: left;">Often <strong>bilateral</strong>, small-to-moderate</td>
+<td style="text-align: left;">Typically <strong>unilateral</strong> (asymmetric, male-predominant), chronic</td>
+<td style="text-align: left;">Usually <strong>unilateral</strong>, large and recurrent</td>
+<td style="text-align: left;"><strong>No effusion</strong> (or small benign asbestos effusion); bilateral plaques sparing costophrenic angles</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;"><strong>Fluid Echogenicity (Yang Class)</strong></td>
+<td style="text-align: left;">Complex <strong>septated (honeycomb fibrin strands)</strong> or swirling; early stage may be anechoic <span class="citation" data-cites="chen_2006_tb">(<a href="references.html#ref-chen_2006_tb" role="doc-biblioref">Chen et al. 2006</a>)</span></td>
+<td style="text-align: left;">Predominantly <strong>anechoic (simple)</strong> or mild non-septated echoes; dense septations rare unless superinfected</td>
+<td style="text-align: left;">Often <strong>complex echogenic / intense swirling</strong> (cholesterol crystals / <strong>pseudochylothorax</strong> mimicking empyema!)</td>
+<td style="text-align: left;">Anechoic or complex swirling (hemorrhagic); septations develop late</td>
+<td style="text-align: left;">Absent or simple reactive fluid</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;"><strong>Pleural Line &amp; Thickness</strong></td>
+<td style="text-align: left;"><strong>Diffuse, smooth, uniform</strong> hypoechoic thickening (usually <strong>2–8 mm</strong>, <span class="math inline">\(&lt;\)</span> 10 mm)</td>
+<td style="text-align: left;">Thin or mildly smooth thickening (<span class="math inline">\(&lt;\)</span> 3–4 mm); <strong>no nodularity</strong></td>
+<td style="text-align: left;">Prominent <strong>diffuse smooth</strong> parietal &amp; visceral thickening (high risk of <strong>trapped lung</strong>)</td>
+<td style="text-align: left;"><strong>Nodular, irregular, lobulated</strong> thickening <strong><span class="math inline">\(&gt;\)</span> 10 mm</strong> (circumferential <strong>“rind”</strong> in MPM) <span class="citation" data-cites="qureshi_2009">(<a href="references.html#ref-qureshi_2009" role="doc-biblioref">Qureshi et al. 2009</a>)</span></td>
+<td style="text-align: left;">Discrete, sharply marginated <strong>hyperechoic calcified plaques</strong> with dense <strong>posterior acoustic shadowing</strong> <span class="citation" data-cites="mathis_2018">(<a href="references.html#ref-mathis_2018" role="doc-biblioref">Mathis 2018</a>)</span></td>
+</tr>
+<tr class="even">
+<td style="text-align: left;"><strong>Diaphragm &amp; Visceral Pleura</strong></td>
+<td style="text-align: left;">Smooth thickening; visceral peel causes trapped lung</td>
+<td style="text-align: left;">Smooth, thin diaphragm</td>
+<td style="text-align: left;">Smooth visceral thickening; rare subpleural rheumatoid nodules</td>
+<td style="text-align: left;"><strong>Diaphragmatic thickening <span class="math inline">\(&gt;\)</span> 7 mm</strong> or discrete <strong>pleural/diaphragmatic nodules</strong> <span class="citation" data-cites="qureshi_2009">(<a href="references.html#ref-qureshi_2009" role="doc-biblioref">Qureshi et al. 2009</a>)</span></td>
+<td style="text-align: left;">Calcified plaques along diaphragmatic dome (smooth, static)</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;"><strong>Bedside Multiorgan Clues (IPD / ICU)</strong></td>
+<td style="text-align: left;">Apical subpleural consolidations/cavities; cervical/SCV nodes; high fluid <strong>ADA</strong></td>
+<td style="text-align: left;"><strong>Concomitant pericardial effusion</strong> on FoCUS (<em>polyserositis</em>); rapid steroid response</td>
+<td style="text-align: left;">Chronic joint deformity; <strong>RA-ILD</strong> basal B-lines + irregular pleura; very low fluid glucose</td>
+<td style="text-align: left;"><strong>Focal lost lung sliding</strong> (chest wall invasion), rib destruction, <strong>hepatic metastases</strong> (right side), SCV nodes</td>
+<td style="text-align: left;">Occupational asbestos history or remote TB/hemothorax; static across serial exams</td>
+</tr>
+</tbody>
+</table>
+</div>
+</figure>
+</div>
+</section>
+<section id="validated-qureshi-criteria-for-malignant-pleural-disease-mesothelioma-pearls" class="level4" data-number="19.6.2.3">
+<h4 data-number="19.6.2.3" class="anchored" data-anchor-id="validated-qureshi-criteria-for-malignant-pleural-disease-mesothelioma-pearls"><span class="header-section-number">19.6.2.3</span> 3. Validated Qureshi Criteria for Malignant Pleural Disease &amp; Mesothelioma Pearls</h4>
+<p>In patients with an undiagnosed unilateral exudative pleural effusion, <strong>Qureshi et al.</strong> validated four morphological thoracic ultrasound criteria that differentiate malignant from benign pleural disease with <strong>73% sensitivity, 100% specificity, and 100% positive predictive value (PPV)</strong> <span class="citation" data-cites="qureshi_2009">(<a href="references.html#ref-qureshi_2009" role="doc-biblioref">Qureshi et al. 2009</a>)</span>:</p>
+<ol type="1">
+<li><strong>Parietal pleural thickening <span class="math inline">\(&gt;\)</span> 10 mm</strong> (Spec 95%, PPV 93%, <span class="math inline">\(\text{LR}+ = 8.4\)</span>).</li>
+<li><strong>Pleural nodularity</strong> along the parietal or visceral surface (Spec 100%, PPV 100%).</li>
+<li><strong>Diaphragmatic thickening <span class="math inline">\(&gt;\)</span> 7 mm</strong> or discrete <strong>diaphragmatic nodularity</strong> (especially well visualized through the fluid acoustic window).</li>
+<li><strong>Visceral pleural thickening/nodularity</strong> or <strong>hepatic metastases</strong> detected on the right subcostal sweep.</li>
+</ol>
+<div class="callout callout-style-default callout-important callout-titled">
+<div class="callout-header d-flex align-content-center">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+<span class="screen-reader-only">Important</span>Clinical Pearls: Autoimmune Mimics &amp; Mesothelioma Biopsy Strategy
+</div>
+</div>
+<div class="callout-body-container callout-body">
+<ul>
+<li><strong>Do Not Mistake Lupus Serositis for Simple CHF—or RA Pseudochylothorax for Empyema:</strong> In a young woman with bilateral anechoic pleural effusions, always sweep the heart (FoCUS) for <strong>pericardial effusion</strong> (<em>SLE polyserositis</em>). Conversely, in chronic RA with an intensely echogenic, swirling unilateral effusion, check pleural fluid <strong>cholesterol (<span class="math inline">\(&gt;\)</span> 200 mg/dL)</strong> and triglycerides alongside Gram stain/culture so sterile <strong>pseudochylothorax</strong> is not aggressively mismanaged as bacterial empyema.</li>
+<li><strong>Mesothelioma Cytology Pitfall &amp; US-Guided Biopsy:</strong> Pleural fluid cytology has poor sensitivity in <strong>malignant pleural mesothelioma</strong> (often <span class="math inline">\(&lt;\)</span> 30%) <span class="citation" data-cites="scherpereel_2020">(<a href="references.html#ref-scherpereel_2020" role="doc-biblioref">Scherpereel et al. 2020</a>)</span>. When thoracic ultrasound identifies a thick nodular pleural rind (<span class="math inline">\(&gt;\)</span> 10 mm) or focal chest wall infiltration (loss of lung sliding), <strong>medical thoracoscopy</strong> (see <em>Thoracoscopy</em>) or <strong>physician-led ultrasound-guided cutting-needle pleural biopsy</strong> (diagnostic yield <strong>~94%</strong> when thoracoscopy is unfeasible or the pleural space is obliterated) provides definitive tissue for immunohistochemistry <span class="citation" data-cites="scherpereel_2020 laursen_2021">(<a href="references.html#ref-scherpereel_2020" role="doc-biblioref">Scherpereel et al. 2020</a>; <a href="references.html#ref-laursen_2021" role="doc-biblioref">Laursen et al. 2021</a>)</span>.</li>
+</ul>
+</div>
+</div>
+</section>
+</section>
+<section id="predicting-non-expandable-trapped-lung-before-drainage" class="level3" data-number="19.6.3">
+<h3 data-number="19.6.3" class="anchored" data-anchor-id="predicting-non-expandable-trapped-lung-before-drainage"><span class="header-section-number">19.6.3</span> Predicting Non-Expandable (Trapped) Lung Before Drainage</h3>
 <p>In chronic <strong>tuberculous fibrothorax</strong>, advanced empyema, or malignant pleural disease, a thick fibrous peel encases the visceral pleura, preventing re-expansion after fluid removal and risking severe chest pain, hydropneumothorax <em>ex vacuo</em>, or re-expansion pulmonary edema. Pre-drainage sonographic red flags for <strong>non-expandable lung</strong> include <span class="citation" data-cites="salamonsen_2014 roberts_2023">(<a href="references.html#ref-salamonsen_2014" role="doc-biblioref">Salamonsen et al. 2014</a>; <a href="references.html#ref-roberts_2023" role="doc-biblioref">Roberts et al. 2023</a>)</span>:</p>
 <ol type="1">
 <li><strong>Thickened, rigid visceral pleura</strong> (<span class="math inline">\(&gt; 2\)</span>–3 mm) enveloping a rounded, compressed lung lobe.</li>
@@ -2412,8 +2672,8 @@ Figure&nbsp;19.12: Thoracic ultrasound of a complex septated pleural effusion sh
 <li><strong>Absence of the sinusoid sign</strong> despite seemingly fluid-filled space.</li>
 </ol>
 </section>
-<section id="stepwise-pneumothorax-rule-out-and-rule-in" class="level3" data-number="19.6.3">
-<h3 data-number="19.6.3" class="anchored" data-anchor-id="stepwise-pneumothorax-rule-out-and-rule-in"><span class="header-section-number">19.6.3</span> Stepwise Pneumothorax Rule-Out and Rule-In</h3>
+<section id="stepwise-pneumothorax-rule-out-and-rule-in" class="level3" data-number="19.6.4">
+<h3 data-number="19.6.4" class="anchored" data-anchor-id="stepwise-pneumothorax-rule-out-and-rule-in"><span class="header-section-number">19.6.4</span> Stepwise Pneumothorax Rule-Out and Rule-In</h3>
 <p>Ultrasound outperforms supine chest radiography dramatically for pneumothorax detection (pooled sensitivity ~79%–88% vs.&nbsp;40%–52% for CXR; specificity 98%–99%) <span class="citation" data-cites="alrajab_2013">(<a href="references.html#ref-alrajab_2013" role="doc-biblioref">Alrajab et al. 2013</a>)</span>. In supine patients, free intrapleural air collects anteriorly at the <strong>least dependent chest (ICS 2–4 midclavicular to parasternal line)</strong>; in upright patients, scan the <strong>apices</strong>.</p>
 <ol type="1">
 <li><strong>Step 1 — Rule-Out (100% NPV at the scanned site):</strong> Look for <strong>ANY</strong> of three signs confirming visceral–parietal pleural contact: <strong>(a) Lung sliding</strong>, <strong>(b) B-lines</strong>, or <strong>(c) Lung pulse</strong>. Presence of even a single B-line or subtle lung pulse <strong>completely excludes pneumothorax at that interspace</strong> <span class="citation" data-cites="lichtenstein_2008 volpicelli_2012">(<a href="references.html#ref-lichtenstein_2008" role="doc-biblioref">Lichtenstein and Mezière 2008</a>; <a href="references.html#ref-volpicelli_2012" role="doc-biblioref">Volpicelli et al. 2012</a>)</span>.</li>
@@ -2424,8 +2684,8 @@ Figure&nbsp;19.12: Thoracic ultrasound of a complex septated pleural effusion sh
 </ul></li>
 </ol>
 </section>
-<section id="safe-ultrasound-guided-thoracentesis-protocol-bts-2023-standard" class="level3" data-number="19.6.4">
-<h3 data-number="19.6.4" class="anchored" data-anchor-id="safe-ultrasound-guided-thoracentesis-protocol-bts-2023-standard"><span class="header-section-number">19.6.4</span> Safe Ultrasound-Guided Thoracentesis Protocol (BTS 2023 Standard)</h3>
+<section id="safe-ultrasound-guided-thoracentesis-protocol-bts-2023-standard" class="level3" data-number="19.6.5">
+<h3 data-number="19.6.5" class="anchored" data-anchor-id="safe-ultrasound-guided-thoracentesis-protocol-bts-2023-standard"><span class="header-section-number">19.6.5</span> Safe Ultrasound-Guided Thoracentesis Protocol (BTS 2023 Standard)</h3>
 <p>Routine bedside ultrasound guidance reduces iatrogenic pneumothorax by <strong>~60%–70%</strong> (from ~8%–9% blind to ~1%–2% guided) and virtually eliminates solid-organ laceration <span class="citation" data-cites="gordon_2010 roberts_2023">(<a href="references.html#ref-gordon_2010" role="doc-biblioref">Gordon et al. 2010</a>; <a href="references.html#ref-roberts_2023" role="doc-biblioref">Roberts et al. 2023</a>)</span>. Refer to <em>Medical Procedures</em> for full sterile kit assembly and fluid biochemistry tubes; adhere strictly to the following <strong>sonographic safety protocol</strong>:</p>
 <ol type="1">
 <li><strong>Positioning &amp; Site Selection:</strong> Seat the patient upright leaning forward on a padded bedside table (or supine with ipsilateral arm raised for ICU patients within the <strong>triangle of safety</strong>: anterior border of latissimus dorsi, lateral border of pectoralis major, and a horizontal line superior to the nipple/ICS 5). For free-flowing effusions in upright patients, the posterior axillary to mid-scapular line 1–2 ICS below the upper fluid meniscus (and at least 1–2 ICS <em>above</em> the diaphragm) is preferred.</li>
@@ -2609,7 +2869,7 @@ Figure&nbsp;19.14: Step-by-step anterior subcostal diaphragmatic ultrasound acqu
 <li><strong>Diaphragmatic paralysis / weaning failure:</strong> <strong>DTF <span class="math inline">\(&lt;\)</span> 20%</strong> (unlike DE, DTF directly reflects active inspiratory muscle effort even during pressure-support ventilation).</li>
 </ul></li>
 </ul>
-<div class="cell" data-original.code="[&quot;op <- par(mfrow = c(1, 2), mar = c(3.8, 3.8, 2.6, 1.2), bg = &quot;white&quot;)&quot;,&quot;&quot;,&quot;# Panel A: M-mode Diaphragmatic Excursion Curves&quot;,&quot;t <- seq(0, 12, length.out = 400)&quot;,&quot;# Smooth respiratory cycle (~4 sec per breath)&quot;,&quot;resp_wave <- (1 - cos(2 * pi * t / 4)) / 2&quot;,&quot;de_normal <- 0.4 + 1.8 * (resp_wave^1.4)    # ~1.8 cm excursion&quot;,&quot;de_weak   <- 0.4 + 0.65 * (resp_wave^1.4)   # ~0.65 cm (dysfunction)&quot;,&quot;de_para   <- 0.4 - 0.55 * (resp_wave^1.4)   # paradoxical cranial motion&quot;,&quot;&quot;,&quot;plot(t, de_normal, type = &quot;l&quot;, col = &quot;#198754&quot;, lwd = 2.6,&quot;,&quot;     ylim = c(-0.6, 2.7), xlab = &quot;Time (seconds)&quot;, ylab = &quot;Caudal Displacement Toward Probe (cm)&quot;,&quot;,&quot;     main = &quot;A. Subcostal M-Mode Excursion (DE)&quot;, cex.main = 1.0, las = 1)&quot;,&quot;grid(col = &quot;#e9ecef&quot;, lty = 1)&quot;,&quot;abline(h = 0.4, col = &quot;#adb5bd&quot;, lty = 2)&quot;,&quot;# Weaning threshold band (0.4 + 1.1 to 0.4 + 1.4)&quot;,&quot;rect(0, 1.5, 12, 1.8, col = rgb(0.05, 0.43, 0.99, 0.12), border = NA)&quot;,&quot;abline(h = 1.5, col = &quot;#0d6efd&quot;, lty = 3, lwd = 1.2)&quot;,&quot;lines(t, de_normal, col = &quot;#198754&quot;, lwd = 2.6)&quot;,&quot;lines(t, de_weak,   col = &quot;#fd7e14&quot;, lwd = 2.4, lty = 2)&quot;,&quot;lines(t, de_para,   col = &quot;#dc3545&quot;, lwd = 2.4, lty = 4)&quot;,&quot;# Annotate excursion amplitude arrow&quot;,&quot;arrows(2.0, 0.42, 2.0, 2.18, code = 3, length = 0.08, col = &quot;#198754&quot;, lwd = 1.6)&quot;,&quot;text(2.3, 1.35, &quot;DE = 1.8 cm&quot;, col = &quot;#198754&quot;, cex = 0.78, font = 2, adj = 0)&quot;,&quot;text(9.0, 1.65, &quot;Weaning cutoff\n(DE >= 1.1-1.4 cm)&quot;, col = &quot;#0b5ed7&quot;, cex = 0.72, font = 3)&quot;,&quot;legend(&quot;topleft&quot;,&quot;,&quot;       legend = c(&quot;Normal (DE >= 1.4 cm)&quot;, &quot;Weakness (DE < 1.1 cm)&quot;, &quot;Paralysis (Paradoxical)&quot;),&quot;,&quot;       col = c(&quot;#198754&quot;, &quot;#fd7e14&quot;, &quot;#dc3545&quot;),&quot;,&quot;       lty = c(1, 2, 4), lwd = 2.2, bty = &quot;n&quot;, cex = 0.76)&quot;,&quot;&quot;,&quot;# Panel B: ZOA Diaphragm Thickening Fraction (DTF)&quot;,&quot;plot(0, 0, type = &quot;n&quot;, xlim = c(0, 10), ylim = c(0, 10),&quot;,&quot;     axes = FALSE, xlab = &quot;&quot;, ylab = &quot;&quot;, main = &quot;B. ZOA Linear View &amp; DTF Thresholds&quot;, cex.main = 1.0)&quot;,&quot;# End-Expiration Box (left half)&quot;,&quot;text(2.5, 9.2, &quot;End-Expiration (T_ee)&quot;, font = 2, cex = 0.88, col = &quot;#495057&quot;)&quot;,&quot;rect(0.8, 6.2, 4.2, 7.6, col = &quot;#dee2e6&quot;, border = &quot;#495057&quot;, lwd = 1.4)&quot;,&quot;segments(0.8, 7.6, 4.2, 7.6, col = &quot;#0d6efd&quot;, lwd = 3.0) # Pleura&quot;,&quot;segments(0.8, 6.2, 4.2, 6.2, col = &quot;#6f42c1&quot;, lwd = 3.0) # Peritoneum&quot;,&quot;arrows(4.5, 6.2, 4.5, 7.6, code = 3, length = 0.07, col = &quot;#212529&quot;, lwd = 1.4)&quot;,&quot;text(2.5, 6.9, &quot;Diaphragm\nT_ee = 2.0 mm&quot;, cex = 0.76, font = 2)&quot;,&quot;text(2.5, 8.05, &quot;Pleural line (bright)&quot;, cex = 0.7, col = &quot;#0d6efd&quot;)&quot;,&quot;text(2.5, 5.75, &quot;Peritoneal line (bright)&quot;, cex = 0.7, col = &quot;#6f42c1&quot;)&quot;,&quot;&quot;,&quot;# Peak-Inspiration Box (right half)&quot;,&quot;text(7.5, 9.2, &quot;Peak Inspiration (T_ei)&quot;, font = 2, cex = 0.88, col = &quot;#198754&quot;)&quot;,&quot;rect(5.8, 5.7, 9.2, 8.1, col = &quot;#d1e7dd&quot;, border = &quot;#198754&quot;, lwd = 1.6)&quot;,&quot;segments(5.8, 8.1, 9.2, 8.1, col = &quot;#0d6efd&quot;, lwd = 3.0)&quot;,&quot;segments(5.8, 5.7, 9.2, 5.7, col = &quot;#6f42c1&quot;, lwd = 3.0)&quot;,&quot;arrows(9.5, 5.7, 9.5, 8.1, code = 3, length = 0.07, col = &quot;#198754&quot;, lwd = 1.5)&quot;,&quot;text(7.5, 6.9, &quot;Contracted Muscle\nT_ei = 2.8 mm\n(DTF = 40%)&quot;, cex = 0.76, font = 2, col = &quot;#0f5132&quot;)&quot;,&quot;&quot;,&quot;# Horizontal Decision Bar for DTF&quot;,&quot;rect(0.8, 2.3, 3.8, 3.6, col = &quot;#f8d7da&quot;, border = &quot;#dc3545&quot;, lwd = 1.3)&quot;,&quot;rect(3.8, 2.3, 6.4, 3.6, col = &quot;#fff3cd&quot;, border = &quot;#ffc107&quot;, lwd = 1.3)&quot;,&quot;rect(6.4, 2.3, 9.2, 3.6, col = &quot;#d1e7dd&quot;, border = &quot;#198754&quot;, lwd = 1.3)&quot;,&quot;text(2.3, 2.95, &quot;DTF < 20%\nDysfunction /\nWean Failure&quot;, cex = 0.72, font = 2, col = &quot;#842029&quot;)&quot;,&quot;text(5.1, 2.95, &quot;20% - 29%\nGray Zone\n(Correlate LUS)&quot;, cex = 0.72, font = 2, col = &quot;#664d03&quot;)&quot;,&quot;text(7.8, 2.95, &quot;DTF >= 30-36%\nPredicts Weaning\nSuccess&quot;, cex = 0.72, font = 2, col = &quot;#0f5132&quot;)&quot;,&quot;text(5.0, 1.0, &quot;DTF = [(T_ei - T_ee) / T_ee] x 100%  |  Atrophy: T_ee < 1.5-1.7 mm&quot;,&quot;,&quot;     cex = 0.76, font = 3, col = &quot;#212529&quot;)&quot;,&quot;&quot;,&quot;par(op)&quot;]">
+<div class="cell">
 <div class="cell-output-display">
 <div id="fig-diaphragm-metrics" class="quarto-float quarto-figure quarto-figure-center anchored">
 <figure class="quarto-float quarto-float-fig figure">
@@ -2988,7 +3248,7 @@ Figure&nbsp;19.21: Diagnostic assessment of diaphragm dysfunction using bedside 
 <ul>
 <li><strong>Occult Rib &amp; Sternal Fractures:</strong> Using a <strong>high-frequency linear probe</strong> aligned <em>parallel</em> to the painful rib axis, point-of-care ultrasound detects cortical step-off/discontinuity, posterior acoustic shadowing interruption, and subperiosteal hematoma with substantially <strong>higher sensitivity than standard chest radiography</strong> (~80%–90% vs.&nbsp;~40%–50%) <span class="citation" data-cites="laursen_2021">(<a href="references.html#ref-laursen_2021" role="doc-biblioref">Laursen et al. 2021</a>)</span>. Always scan immediately beneath the fracture for localized hemothorax or pneumothorax.</li>
 <li><strong>Chest Wall Abscess &amp; Empyema Necessitans:</strong> Appears as a fluctuant, hypoechoic subcutaneous/intercostal fluid collection showing <strong>positive swirl sign on gentle compression</strong> and surrounding hyperemia on Doppler. Trace the deep tract to confirm whether it communicates with an intrathoracic empyema (<em>empyema necessitans</em>, classic for neglected TB or actinomycosis).</li>
-<li><strong>Subcutaneous Emphysema (E-Lines Pitfall):</strong> Trapped air bubbles within subcutaneous tissue create bright, disorganized vertical reverberation streaks called <strong>E-lines</strong> that originate <em>superficial</em> to the ribs and <strong>completely obliterate the bat sign, pleural line, and all deeper lung imaging</strong>. Never misinterpret E-lines as B-lines (see <a href="#tbl-classic-pitfalls" class="quarto-xref">Table&nbsp;<span>19.12</span></a>).</li>
+<li><strong>Subcutaneous Emphysema (E-Lines Pitfall):</strong> Trapped air bubbles within subcutaneous tissue create bright, disorganized vertical reverberation streaks called <strong>E-lines</strong> that originate <em>superficial</em> to the ribs and <strong>completely obliterate the bat sign, pleural line, and all deeper lung imaging</strong>. Never misinterpret E-lines as B-lines (see <a href="#tbl-classic-pitfalls" class="quarto-xref">Table&nbsp;<span>19.13</span></a>).</li>
 </ul>
 <hr>
 </section>
@@ -3003,7 +3263,7 @@ Figure&nbsp;19.21: Diagnostic assessment of diaphragm dysfunction using bedside 
 <div id="tbl-blue-profiles" class="striped hover quarto-float quarto-figure quarto-figure-center anchored" data-tbl-colwidths="[18,14,24,20,24]">
 <figure class="quarto-float quarto-float-tbl figure">
 <figcaption class="quarto-float-caption-top quarto-float-caption quarto-float-tbl" id="tbl-blue-profiles-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
-Table&nbsp;19.11: Summary of the Lichtenstein BLUE Protocol Profiles for Acute Respiratory Failure.
+Table&nbsp;19.12: Summary of the Lichtenstein BLUE Protocol Profiles for Acute Respiratory Failure.
 </figcaption>
 <div aria-describedby="tbl-blue-profiles-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
 <table class="table-striped table-hover caption-top table">
@@ -3099,7 +3359,7 @@ Table&nbsp;19.11: Summary of the Lichtenstein BLUE Protocol Profiles for Acute R
 <div id="tbl-classic-pitfalls" class="striped hover quarto-float quarto-figure quarto-figure-center anchored" data-tbl-colwidths="[20,34,46]">
 <figure class="quarto-float quarto-float-tbl figure">
 <figcaption class="quarto-float-caption-top quarto-float-caption quarto-float-tbl" id="tbl-classic-pitfalls-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
-Table&nbsp;19.12: Twelve Classic Thoracic Ultrasound Signs and Critical Bedside Pitfalls.
+Table&nbsp;19.13: Twelve Classic Thoracic Ultrasound Signs and Critical Bedside Pitfalls.
 </figcaption>
 <div aria-describedby="tbl-classic-pitfalls-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
 <table class="table-striped table-hover caption-top table">
@@ -3245,7 +3505,7 @@ Table&nbsp;19.12: Twelve Classic Thoracic Ultrasound Signs and Critical Bedside 
 <div id="tbl-lus-evidence" class="striped hover quarto-float quarto-figure quarto-figure-center anchored" data-tbl-colwidths="[18,24,18,16,24]">
 <figure class="quarto-float quarto-float-tbl figure">
 <figcaption class="quarto-float-caption-top quarto-float-caption quarto-float-tbl" id="tbl-lus-evidence-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
-Table&nbsp;19.13: Evidence-Based Diagnostic Accuracy of Point-of-Care Thoracic Ultrasound Compared With Chest Radiography.
+Table&nbsp;19.14: Evidence-Based Diagnostic Accuracy of Point-of-Care Thoracic Ultrasound Compared With Chest Radiography.
 </figcaption>
 <div aria-describedby="tbl-lus-evidence-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
 <table class="table-striped table-hover caption-top table">
@@ -3319,7 +3579,7 @@ Table&nbsp;19.13: Evidence-Based Diagnostic Accuracy of Point-of-Care Thoracic U
 <div id="tbl-lus-special-pop" class="striped hover quarto-float quarto-figure quarto-figure-center anchored" data-tbl-colwidths="[20,38,42]">
 <figure class="quarto-float quarto-float-tbl figure">
 <figcaption class="quarto-float-caption-top quarto-float-caption quarto-float-tbl" id="tbl-lus-special-pop-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
-Table&nbsp;19.14: Special Patient Populations, Sonographic Pitfalls, and Technical Adaptations.
+Table&nbsp;19.15: Special Patient Populations, Sonographic Pitfalls, and Technical Adaptations.
 </figcaption>
 <div aria-describedby="tbl-lus-special-pop-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
 <table class="table-striped table-hover caption-top table">
@@ -3547,7 +3807,7 @@ Figure&nbsp;19.27: Diagnostic and Procedural Safety Triage for Pleural-Based Con
 <h4 data-number="19.10.1.1" class="anchored" data-anchor-id="case-1-sudden-hypoxemia-after-right-internal-jugular-central-line-insertion"><span class="header-section-number">19.10.1.1</span> Case 1: Sudden Hypoxemia After Right Internal Jugular Central Line Insertion</h4>
 <p>A 64-year-old man with severe COPD and septic shock undergoes right internal jugular CVC placement in the ICU. Ten minutes later, his <span class="math inline">\(\text{SpO}_2\)</span> drops from 96% to 84%, blood pressure falls to 88/54 mmHg, and breath sounds are diminished bilaterally. Bedside linear ultrasound at the right 2nd ICS midclavicular line shows A-lines, absent lung sliding, absent lung pulse, and a <strong>stratosphere (barcode) sign</strong> on M-mode. The left anterior chest shows normal lung sliding and A-lines. Sweeping the probe laterally toward the right midaxillary line reveals a sharp boundary where granular seashore motion alternates rhythmically with barcode lines.</p>
 <div class="callout callout-style-default callout-note callout-titled">
-<div class="callout-header d-flex align-content-center collapsed" data-bs-toggle="collapse" data-bs-target=".callout-5-contents" aria-controls="callout-5" aria-expanded="false" aria-label="Toggle callout">
+<div class="callout-header d-flex align-content-center collapsed" data-bs-toggle="collapse" data-bs-target=".callout-6-contents" aria-controls="callout-6" aria-expanded="false" aria-label="Toggle callout">
 <div class="callout-icon-container">
 <i class="callout-icon"></i>
 </div>
@@ -3556,7 +3816,7 @@ Figure&nbsp;19.27: Diagnostic and Procedural Safety Triage for Pleural-Based Con
 </div>
 <div class="callout-btn-toggle d-inline-block border-0 py-1 ps-1 pe-0 float-end"><i class="callout-toggle"></i></div>
 </div>
-<div id="callout-5" class="callout-5-contents callout-collapse collapse">
+<div id="callout-6" class="callout-6-contents callout-collapse collapse">
 <div class="callout-body-container callout-body">
 <ul>
 <li><strong>Diagnosis:</strong> <strong>Right-sided iatrogenic pneumothorax</strong> (evolving toward hemodynamic compromise).</li>
@@ -3571,7 +3831,7 @@ Figure&nbsp;19.27: Diagnostic and Procedural Safety Triage for Pleural-Based Con
 <h4 data-number="19.10.1.2" class="anchored" data-anchor-id="case-2-subacute-fever-weight-loss-and-stony-dullness-in-a-young-indonesian-adult"><span class="header-section-number">19.10.1.2</span> Case 2: Subacute Fever, Weight Loss, and Stony Dullness in a Young Indonesian Adult</h4>
 <p>A 28-year-old male construction worker from Denpasar presents with 3 weeks of productive cough, night sweats, low-grade fever, and right-sided pleuritic dyspnea. Upright curvilinear thoracic ultrasound of the right posterior hemithorax shows a large pleural fluid collection spanning 5 intercostal spaces with a positive <strong>thoracic spine sign</strong>, an intricate <strong>honeycomb network of hyperechoic fibrin septations</strong>, swirling internal debris, and a <strong>3.5 mm thickened parietal pleura</strong>. The compressed right lower lobe shows sluggish M-mode movement without a clear sinusoid sign.</p>
 <div class="callout callout-style-default callout-note callout-titled">
-<div class="callout-header d-flex align-content-center collapsed" data-bs-toggle="collapse" data-bs-target=".callout-6-contents" aria-controls="callout-6" aria-expanded="false" aria-label="Toggle callout">
+<div class="callout-header d-flex align-content-center collapsed" data-bs-toggle="collapse" data-bs-target=".callout-7-contents" aria-controls="callout-7" aria-expanded="false" aria-label="Toggle callout">
 <div class="callout-icon-container">
 <i class="callout-icon"></i>
 </div>
@@ -3580,7 +3840,7 @@ Figure&nbsp;19.27: Diagnostic and Procedural Safety Triage for Pleural-Based Con
 </div>
 <div class="callout-btn-toggle d-inline-block border-0 py-1 ps-1 pe-0 float-end"><i class="callout-toggle"></i></div>
 </div>
-<div id="callout-6" class="callout-6-contents callout-collapse collapse">
+<div id="callout-7" class="callout-7-contents callout-collapse collapse">
 <div class="callout-body-container callout-body">
 <ul>
 <li><strong>Diagnosis:</strong> <strong>Complicated exudative pleural effusion — high pretest probability for Tuberculous Pleuritis / Fibrinopurulent Empyema</strong>, with warning signs of potential <strong>non-expandable (trapped) lung</strong>.</li>
@@ -3595,7 +3855,7 @@ Figure&nbsp;19.27: Diagnostic and Procedural Safety Triage for Pleural-Based Con
 <h4 data-number="19.10.1.3" class="anchored" data-anchor-id="case-3-acute-hypoxemic-respiratory-failure-in-a-diabetic-rice-farmer"><span class="header-section-number">19.10.1.3</span> Case 3: Acute Hypoxemic Respiratory Failure in a Diabetic Rice Farmer</h4>
 <p>A 52-year-old diabetic farmer from rural Bali is admitted during the rainy season with 5 days of high fever, productive rust-colored sputum, and severe hypoxemia (<span class="math inline">\(\text{PaO}_2/\text{FiO}_2 = 130\)</span> mmHg). Bedside 12-zone LUS reveals bilateral <strong>patchy coalescent B-lines</strong> interspersed with normal <strong>spared areas</strong>, a <strong>thickened and fragmented pleural line</strong>, and a 5 cm tissue-like consolidation in the right posterior-inferior zone (R6) containing bright branching <strong>dynamic air bronchograms</strong> (<span class="math inline">\(&gt; 1\)</span> mm inspiratory movement) alongside a 2.5 cm hypoechoic thick-walled cavity. Focused cardiac ultrasound shows a hyperdynamic LV and a collapsible IVC (<span class="math inline">\(&lt;\)</span> 1.2 cm).</p>
 <div class="callout callout-style-default callout-note callout-titled">
-<div class="callout-header d-flex align-content-center collapsed" data-bs-toggle="collapse" data-bs-target=".callout-7-contents" aria-controls="callout-7" aria-expanded="false" aria-label="Toggle callout">
+<div class="callout-header d-flex align-content-center collapsed" data-bs-toggle="collapse" data-bs-target=".callout-8-contents" aria-controls="callout-8" aria-expanded="false" aria-label="Toggle callout">
 <div class="callout-icon-container">
 <i class="callout-icon"></i>
 </div>
@@ -3604,7 +3864,7 @@ Figure&nbsp;19.27: Diagnostic and Procedural Safety Triage for Pleural-Based Con
 </div>
 <div class="callout-btn-toggle d-inline-block border-0 py-1 ps-1 pe-0 float-end"><i class="callout-toggle"></i></div>
 </div>
-<div id="callout-7" class="callout-7-contents callout-collapse collapse">
+<div id="callout-8" class="callout-8-contents callout-collapse collapse">
 <div class="callout-body-container callout-body">
 <ul>
 <li><strong>Diagnosis:</strong> <strong>Severe necrotizing pneumonia with early ARDS</strong> (high suspicion for <strong><em>Burkholderia pseudomallei</em> [melioidosis]</strong>, hypervirulent <em>Klebsiella</em>, or <em>Staphylococcus aureus</em> given diabetes and rural rainy-season exposure) <span class="citation" data-cites="wiersinga_2018">(<a href="references.html#ref-wiersinga_2018" role="doc-biblioref">Wiersinga et al. 2018</a>)</span>.</li>
@@ -3619,7 +3879,7 @@ Figure&nbsp;19.27: Diagnostic and Procedural Safety Triage for Pleural-Based Con
 <h4 data-number="19.10.1.4" class="anchored" data-anchor-id="case-4-repeated-ventilator-weaning-failure-in-the-icu"><span class="header-section-number">19.10.1.4</span> Case 4: Repeated Ventilator Weaning Failure in the ICU</h4>
 <p>A 69-year-old woman ventilated for 10 days for urosepsis passes her oxygenation criteria (<span class="math inline">\(\text{FiO}_2\)</span> 35%, PEEP 5 <span class="math inline">\(\text{cmH}_2\text{O}\)</span>) and begins a 30-minute T-piece SBT. At minute 20, her respiratory rate rises to 34 breaths/min with mild diaphoresis. Bedside thoracic ultrasound demonstrates a <strong>12-zone LUS Score of 19/36</strong> (coalescent B-lines across lateral/posterior bases and small bilateral effusions). Subcostal M-mode shows right <strong>diaphragmatic excursion (DE) of 0.8 cm</strong> (<span class="math inline">\(\text{D-RSBI} = 34 / 8 = 4.25\)</span> breaths/min/mm), and linear ZOA imaging yields <span class="math inline">\(T_{\text{ee}} = 1.4\)</span> mm and <span class="math inline">\(T_{\text{ei}} = 1.6\)</span> mm (<strong>DTF = 14.3%</strong>).</p>
 <div class="callout callout-style-default callout-note callout-titled">
-<div class="callout-header d-flex align-content-center collapsed" data-bs-toggle="collapse" data-bs-target=".callout-8-contents" aria-controls="callout-8" aria-expanded="false" aria-label="Toggle callout">
+<div class="callout-header d-flex align-content-center collapsed" data-bs-toggle="collapse" data-bs-target=".callout-9-contents" aria-controls="callout-9" aria-expanded="false" aria-label="Toggle callout">
 <div class="callout-icon-container">
 <i class="callout-icon"></i>
 </div>
@@ -3628,7 +3888,7 @@ Figure&nbsp;19.27: Diagnostic and Procedural Safety Triage for Pleural-Based Con
 </div>
 <div class="callout-btn-toggle d-inline-block border-0 py-1 ps-1 pe-0 float-end"><i class="callout-toggle"></i></div>
 </div>
-<div id="callout-8" class="callout-8-contents callout-collapse collapse">
+<div id="callout-9" class="callout-9-contents callout-collapse collapse">
 <div class="callout-body-container callout-body">
 <ul>
 <li><strong>Diagnosis:</strong> <strong>High risk of weaning/extubation failure</strong> driven by <strong>dual pathology</strong>: persistent extravascular lung water/de-aeration (<strong>LUS Score 19 <span class="math inline">\(&gt; 17\)</span></strong>) AND <strong>severe ICU-acquired diaphragmatic dysfunction/atrophy</strong> (<strong>DTF 14.3% <span class="math inline">\(&lt; 20\%\)</span></strong>, <strong>DE 0.8 cm <span class="math inline">\(&lt; 1.1\)</span> cm</strong>, <strong><span class="math inline">\(T_{\text{ee}} &lt; 1.5\)</span> mm</strong>, <strong>D-RSBI 4.25 <span class="math inline">\(&gt; 1.3\)</span></strong>) <span class="citation" data-cites="soummer_2012 dinino_2014 spadaro_2016">(<a href="references.html#ref-soummer_2012" role="doc-biblioref">Soummer et al. 2012</a>; <a href="references.html#ref-dinino_2014" role="doc-biblioref">DiNino et al. 2014</a>; <a href="references.html#ref-spadaro_2016" role="doc-biblioref">Spadaro et al. 2016</a>)</span>.</li>
@@ -3643,7 +3903,7 @@ Figure&nbsp;19.27: Diagnostic and Procedural Safety Triage for Pleural-Based Con
 <p><strong>Part A:</strong> A 24-year-old woman on Day 5 of confirmed Dengue fever develops rising hematocrit (48% from 38%), platelets <span class="math inline">\(28{,}000/\mu\text{L}\)</span>, and mild tachypnea (<span class="math inline">\(\text{SpO}_2\)</span> 95%). Curvilinear LUS reveals a moderate <strong>right-sided anechoic pleural effusion</strong> (Balik separation 25 mm <span class="math inline">\(\approx\)</span> 500 mL), normal anterior <strong>A-lines</strong> bilaterally, and marked gallbladder wall edema on subcostal sweep.<br>
 <strong>Part B:</strong> Meanwhile, in the next bed, a 58-year-old postoperative orthopedic patient develops sudden hypoxia (<span class="math inline">\(\text{SpO}_2\)</span> 86%) and tachycardia (124 bpm). Anterior LUS shows clear bilateral <strong>A-lines with normal lung sliding</strong> and no PLAPS, while 2-point leg compression ultrasound reveals a <strong>non-compressible right popliteal vein</strong>.</p>
 <div class="callout callout-style-default callout-note callout-titled">
-<div class="callout-header d-flex align-content-center collapsed" data-bs-toggle="collapse" data-bs-target=".callout-9-contents" aria-controls="callout-9" aria-expanded="false" aria-label="Toggle callout">
+<div class="callout-header d-flex align-content-center collapsed" data-bs-toggle="collapse" data-bs-target=".callout-10-contents" aria-controls="callout-10" aria-expanded="false" aria-label="Toggle callout">
 <div class="callout-icon-container">
 <i class="callout-icon"></i>
 </div>
@@ -3652,7 +3912,7 @@ Figure&nbsp;19.27: Diagnostic and Procedural Safety Triage for Pleural-Based Con
 </div>
 <div class="callout-btn-toggle d-inline-block border-0 py-1 ps-1 pe-0 float-end"><i class="callout-toggle"></i></div>
 </div>
-<div id="callout-9" class="callout-9-contents callout-collapse collapse">
+<div id="callout-10" class="callout-10-contents callout-collapse collapse">
 <div class="callout-body-container callout-body">
 <ul>
 <li><strong>Part A (Dengue Plasma Leakage):</strong> Ultrasound detects third-space plasma leakage earlier than CXR <span class="citation" data-cites="who_dengue_2009 venkata_sai_2005">(<a href="references.html#ref-who_dengue_2009" role="doc-biblioref">World Health Organization 2009</a>; <a href="references.html#ref-venkata_sai_2005" role="doc-biblioref">Venkata Sai et al. 2005</a>)</span>. Crucially, <strong>normal anterior A-lines</strong> confirm the lungs have not yet developed hydrostatic fluid overload, while the anechoic effusion reflects capillary leak—<strong>do NOT perform thoracentesis</strong> (high bleeding risk with severe thrombocytopenia and self-resolving during convalescence unless causing severe mechanical compromise). Use serial anterior LUS <strong>B-line surveillance</strong> as an early warning brake against iatrogenic fluid overload during crystalloid resuscitation!</li>
@@ -3669,7 +3929,7 @@ Figure&nbsp;19.27: Diagnostic and Procedural Safety Triage for Pleural-Based Con
 <div id="tbl-lus-checklist" class="striped hover quarto-float quarto-figure quarto-figure-center anchored" data-tbl-colwidths="[6,26,68]">
 <figure class="quarto-float quarto-float-tbl figure">
 <figcaption class="quarto-float-caption-top quarto-float-caption quarto-float-tbl" id="tbl-lus-checklist-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
-Table&nbsp;19.15: 10-Domain Thoracic, Pleural, and Diaphragmatic Ultrasound Competency Checklist.
+Table&nbsp;19.16: 10-Domain Thoracic, Pleural, and Diaphragmatic Ultrasound Competency Checklist.
 </figcaption>
 <div aria-describedby="tbl-lus-checklist-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
 <table class="table-striped table-hover caption-top table">
@@ -3753,7 +4013,7 @@ B. Switch to a dedicated lung preset turning OFF tissue harmonics, compound imag
 C. Switch to Color Doppler mode over the anterior intercostal spaces<br>
 D. Rotate the probe transversely and maximize time-gain compensation in the far field</p>
 <div class="callout callout-style-default callout-tip callout-titled">
-<div class="callout-header d-flex align-content-center collapsed" data-bs-toggle="collapse" data-bs-target=".callout-10-contents" aria-controls="callout-10" aria-expanded="false" aria-label="Toggle callout">
+<div class="callout-header d-flex align-content-center collapsed" data-bs-toggle="collapse" data-bs-target=".callout-11-contents" aria-controls="callout-11" aria-expanded="false" aria-label="Toggle callout">
 <div class="callout-icon-container">
 <i class="callout-icon"></i>
 </div>
@@ -3762,7 +4022,7 @@ D. Rotate the probe transversely and maximize time-gain compensation in the far 
 </div>
 <div class="callout-btn-toggle d-inline-block border-0 py-1 ps-1 pe-0 float-end"><i class="callout-toggle"></i></div>
 </div>
-<div id="callout-10" class="callout-10-contents callout-collapse collapse">
+<div id="callout-11" class="callout-11-contents callout-collapse collapse">
 <div class="callout-body-container callout-body">
 <p><strong>Correct Answer: B.</strong><br>
 B-lines are vertical reverberation artifacts generated by subpleural acoustic traps. Cosmetic image-smoothing algorithms (spatial compounding, tissue harmonics, and speckle reduction) are specifically engineered to erase artifacts and will artificially suppress B-lines <span class="citation" data-cites="laursen_2021">(<a href="references.html#ref-laursen_2021" role="doc-biblioref">Laursen et al. 2021</a>)</span>. Setting the focal zone at the pleural line (not the far field, eliminating A) and disabling post-processing filters immediately restores B-line sensitivity.</p>
@@ -3778,7 +4038,7 @@ B. Withdraw the endotracheal tube 2–3 cm and re-evaluate left lung sliding<br>
 C. Insert a left 28-Fr chest tube in the triangle of safety<br>
 D. Administer IV furosemide for unilateral pulmonary edema</p>
 <div class="callout callout-style-default callout-tip callout-titled">
-<div class="callout-header d-flex align-content-center collapsed" data-bs-toggle="collapse" data-bs-target=".callout-11-contents" aria-controls="callout-11" aria-expanded="false" aria-label="Toggle callout">
+<div class="callout-header d-flex align-content-center collapsed" data-bs-toggle="collapse" data-bs-target=".callout-12-contents" aria-controls="callout-12" aria-expanded="false" aria-label="Toggle callout">
 <div class="callout-icon-container">
 <i class="callout-icon"></i>
 </div>
@@ -3787,7 +4047,7 @@ D. Administer IV furosemide for unilateral pulmonary edema</p>
 </div>
 <div class="callout-btn-toggle d-inline-block border-0 py-1 ps-1 pe-0 float-end"><i class="callout-toggle"></i></div>
 </div>
-<div id="callout-11" class="callout-11-contents callout-collapse collapse">
+<div id="callout-12" class="callout-12-contents callout-collapse collapse">
 <div class="callout-body-container callout-body">
 <p><strong>Correct Answer: B.</strong><br>
 The presence of a <strong>lung pulse</strong> proves that the visceral and parietal pleura are still in direct physical contact, which <strong>100% rules out pneumothorax</strong> at that interspace <span class="citation" data-cites="lichtenstein_2003_pulse">(<a href="references.html#ref-lichtenstein_2003_pulse" role="doc-biblioref">Lichtenstein et al. 2003</a>)</span>. Immediately post-intubation, absent left lung sliding with a preserved left lung pulse and normal right sliding is the classic signature of <strong>right mainstem bronchus intubation</strong> (S-L-I-D-E pitfall). Withdrawing the ETT 2–3 cm restores left ventilation immediately, avoiding dangerous unnecessary needle decompression (A, C).</p>
@@ -3803,7 +4063,7 @@ B. Patchy bilateral B-lines with distinct spared areas, thickened fragmented ple
 C. Bilateral anterior A-lines with preserved lung sliding and absent PLAPS<br>
 D. Equidistant horizontal reverberation lines below a regular pleural line with seashore sign</p>
 <div class="callout callout-style-default callout-tip callout-titled">
-<div class="callout-header d-flex align-content-center collapsed" data-bs-toggle="collapse" data-bs-target=".callout-12-contents" aria-controls="callout-12" aria-expanded="false" aria-label="Toggle callout">
+<div class="callout-header d-flex align-content-center collapsed" data-bs-toggle="collapse" data-bs-target=".callout-13-contents" aria-controls="callout-13" aria-expanded="false" aria-label="Toggle callout">
 <div class="callout-icon-container">
 <i class="callout-icon"></i>
 </div>
@@ -3812,7 +4072,7 @@ D. Equidistant horizontal reverberation lines below a regular pleural line with 
 </div>
 <div class="callout-btn-toggle d-inline-block border-0 py-1 ps-1 pe-0 float-end"><i class="callout-toggle"></i></div>
 </div>
-<div id="callout-12" class="callout-12-contents callout-collapse collapse">
+<div id="callout-13" class="callout-13-contents callout-collapse collapse">
 <div class="callout-body-container callout-body">
 <p><strong>Correct Answer: B.</strong><br>
 While both cardiogenic pulmonary edema and ARDS produce diffuse bilateral B-lines, <strong>non-homogeneous patchy distribution with spared areas, pleural line thickening/fragmentation, reduced sliding, and subpleural consolidations</strong> distinguish ARDS/permeability edema from hydrostatic cardiogenic edema (A) <span class="citation" data-cites="copetti_2008 volpicelli_2012">(<a href="references.html#ref-copetti_2008" role="doc-biblioref">Copetti et al. 2008</a>; <a href="references.html#ref-volpicelli_2012" role="doc-biblioref">Volpicelli et al. 2012</a>)</span>. Options C and D describe normally aerated lung profiles.</p>
@@ -3828,7 +4088,7 @@ B. Passive compressive atelectasis from a massive pleural effusion<br>
 C. Alveolar pneumonia with patent conducting airways<br>
 D. Peripheral squamous cell carcinoma invading the visceral pleura</p>
 <div class="callout callout-style-default callout-tip callout-titled">
-<div class="callout-header d-flex align-content-center collapsed" data-bs-toggle="collapse" data-bs-target=".callout-13-contents" aria-controls="callout-13" aria-expanded="false" aria-label="Toggle callout">
+<div class="callout-header d-flex align-content-center collapsed" data-bs-toggle="collapse" data-bs-target=".callout-14-contents" aria-controls="callout-14" aria-expanded="false" aria-label="Toggle callout">
 <div class="callout-icon-container">
 <i class="callout-icon"></i>
 </div>
@@ -3837,7 +4097,7 @@ D. Peripheral squamous cell carcinoma invading the visceral pleura</p>
 </div>
 <div class="callout-btn-toggle d-inline-block border-0 py-1 ps-1 pe-0 float-end"><i class="callout-toggle"></i></div>
 </div>
-<div id="callout-13" class="callout-13-contents callout-collapse collapse">
+<div id="callout-14" class="callout-14-contents callout-collapse collapse">
 <div class="callout-body-container callout-body">
 <p><strong>Correct Answer: C.</strong><br>
 <strong>Dynamic air bronchograms</strong> (<span class="math inline">\(&gt; 1\)</span> mm inspiratory movement of hyperechoic air within consolidated lung) demonstrate patent bronchi communicating with the consolidated segment and confer <strong>~94% specificity for pneumonia</strong>, effectively ruling out complete resorptive/obstructive atelectasis (which displays <em>static</em> air bronchograms or absent air with a lung pulse; A) <span class="citation" data-cites="lichtenstein_2009_air">(<a href="references.html#ref-lichtenstein_2009_air" role="doc-biblioref">Lichtenstein et al. 2009</a>)</span>. Tumors (D) typically lack air bronchograms.</p>
@@ -3853,7 +4113,7 @@ B. Estimated volume is ~700 mL by the Balik formula, but anechoic appearance doe
 C. Estimated volume is ~350 mL by the Balik formula, and thoracentesis is unsafe because the pocket is too shallow<br>
 D. Estimated volume is ~1,400 mL by the Balik formula, and presence of a mirror-image artifact confirms the effusion</p>
 <div class="callout callout-style-default callout-tip callout-titled">
-<div class="callout-header d-flex align-content-center collapsed" data-bs-toggle="collapse" data-bs-target=".callout-14-contents" aria-controls="callout-14" aria-expanded="false" aria-label="Toggle callout">
+<div class="callout-header d-flex align-content-center collapsed" data-bs-toggle="collapse" data-bs-target=".callout-15-contents" aria-controls="callout-15" aria-expanded="false" aria-label="Toggle callout">
 <div class="callout-icon-container">
 <i class="callout-icon"></i>
 </div>
@@ -3862,7 +4122,7 @@ D. Estimated volume is ~1,400 mL by the Balik formula, and presence of a mirror-
 </div>
 <div class="callout-btn-toggle d-inline-block border-0 py-1 ps-1 pe-0 float-end"><i class="callout-toggle"></i></div>
 </div>
-<div id="callout-14" class="callout-14-contents callout-collapse collapse">
+<div id="callout-15" class="callout-15-contents callout-collapse collapse">
 <div class="callout-body-container callout-body">
 <p><strong>Correct Answer: B.</strong><br>
 Using the supine <strong>Balik formula</strong> (<span class="math inline">\(V\text{ [mL]} = 20 \times \text{Sep [mm]}\)</span>), <span class="math inline">\(20 \times 35 = 700\)</span> mL <span class="citation" data-cites="balik_2006">(<a href="references.html#ref-balik_2006" role="doc-biblioref">Balik et al. 2006</a>)</span>. Crucially, while complex/septated effusions are always exudative, <strong>anechoic effusions can still be exudates or infected (including spontaneous bacterial empyema or early TB)</strong> <span class="citation" data-cites="yang_1992 roberts_2023">(<a href="references.html#ref-yang_1992" role="doc-biblioref">Yang et al. 1992</a>; <a href="references.html#ref-roberts_2023" role="doc-biblioref">Roberts et al. 2023</a>)</span>. A mirror-image artifact (D) indicates aerated lung above the diaphragm, not effusion.</p>
@@ -3878,7 +4138,7 @@ B. Re-scan immediately before puncture in the exact final position and screen th
 C. Advance the needle during maximal expiration to push the diaphragm downward<br>
 D. Obtain a routine post-procedure upright CXR even if the procedure was uncomplicated and lung sliding is preserved</p>
 <div class="callout callout-style-default callout-tip callout-titled">
-<div class="callout-header d-flex align-content-center collapsed" data-bs-toggle="collapse" data-bs-target=".callout-15-contents" aria-controls="callout-15" aria-expanded="false" aria-label="Toggle callout">
+<div class="callout-header d-flex align-content-center collapsed" data-bs-toggle="collapse" data-bs-target=".callout-16-contents" aria-controls="callout-16" aria-expanded="false" aria-label="Toggle callout">
 <div class="callout-icon-container">
 <i class="callout-icon"></i>
 </div>
@@ -3887,7 +4147,7 @@ D. Obtain a routine post-procedure upright CXR even if the procedure was uncompl
 </div>
 <div class="callout-btn-toggle d-inline-block border-0 py-1 ps-1 pe-0 float-end"><i class="callout-toggle"></i></div>
 </div>
-<div id="callout-15" class="callout-15-contents callout-collapse collapse">
+<div id="callout-16" class="callout-16-contents callout-collapse collapse">
 <div class="callout-body-container callout-body">
 <p><strong>Correct Answer: B.</strong><br>
 Any posture shift after site-marking alters diaphragm and fluid geometry; the operator must <strong>re-verify the fluid pocket (<span class="math inline">\(\ge 15\)</span>–20 mm) and diaphragm clearance immediately before puncture</strong> <span class="citation" data-cites="roberts_2023">(<a href="references.html#ref-roberts_2023" role="doc-biblioref">Roberts et al. 2023</a>)</span>. In elderly patients and posterior interspaces, <strong>tortuous intercostal arteries</strong> frequently dip into the middle of the intercostal space—linear <strong>Color Doppler screening</strong> prevents life-threatening hemothorax <span class="citation" data-cites="salamonsen_2013">(<a href="references.html#ref-salamonsen_2013" role="doc-biblioref">Salamonsen et al. 2013</a>)</span>. Always enter <em>superior</em> to the lower rib (not beneath the upper rib, A); expiration moves the diaphragm <em>upward</em> (C); and routine CXR is unnecessary if asymptomatic with preserved lung sliding (D).</p>
@@ -3903,7 +4163,7 @@ B. DTF = 40.0%; favorable profile predicting weaning success<br>
 C. DTF = 71.4%; paradoxical diaphragmatic paralysis<br>
 D. DTF = 20.0%; indeterminate gray zone requiring tracheostomy</p>
 <div class="callout callout-style-default callout-tip callout-titled">
-<div class="callout-header d-flex align-content-center collapsed" data-bs-toggle="collapse" data-bs-target=".callout-16-contents" aria-controls="callout-16" aria-expanded="false" aria-label="Toggle callout">
+<div class="callout-header d-flex align-content-center collapsed" data-bs-toggle="collapse" data-bs-target=".callout-17-contents" aria-controls="callout-17" aria-expanded="false" aria-label="Toggle callout">
 <div class="callout-icon-container">
 <i class="callout-icon"></i>
 </div>
@@ -3912,7 +4172,7 @@ D. DTF = 20.0%; indeterminate gray zone requiring tracheostomy</p>
 </div>
 <div class="callout-btn-toggle d-inline-block border-0 py-1 ps-1 pe-0 float-end"><i class="callout-toggle"></i></div>
 </div>
-<div id="callout-16" class="callout-16-contents callout-collapse collapse">
+<div id="callout-17" class="callout-17-contents callout-collapse collapse">
 <div class="callout-body-container callout-body">
 <p><strong>Correct Answer: B.</strong><br>
 <span class="math inline">\(\text{DTF} = [(T_{\text{ei}} - T_{\text{ee}}) / T_{\text{ee}}] \times 100\% = [(2.8 - 2.0) / 2.0] \times 100\% = 40.0\%\)</span>. Combined with a low 12-zone LUS Score (<span class="math inline">\(9 &lt; 13\)</span>), DE <span class="math inline">\(\ge 1.1\)</span>–1.4 cm (1.6 cm), and D-RSBI <span class="math inline">\(= 22 / 16 = 1.38\)</span> (borderline, offset by strong DTF 40% and good aeration), his overall profile strongly favors <strong>successful extubation</strong> <span class="citation" data-cites="dinino_2014 soummer_2012 llamas_alvarez_2017">(<a href="references.html#ref-dinino_2014" role="doc-biblioref">DiNino et al. 2014</a>; <a href="references.html#ref-soummer_2012" role="doc-biblioref">Soummer et al. 2012</a>; <a href="references.html#ref-llamas_alvarez_2017" role="doc-biblioref">Llamas-Álvarez et al. 2017</a>)</span>.</p>
@@ -3928,7 +4188,7 @@ B. Benign Z-lines requiring no clinical intervention<br>
 C. E-lines caused by subcutaneous emphysema, rendering the lung surface unevaluable at that site<br>
 D. Multiple dynamic air bronchograms from post-traumatic aspiration pneumonia</p>
 <div class="callout callout-style-default callout-tip callout-titled">
-<div class="callout-header d-flex align-content-center collapsed" data-bs-toggle="collapse" data-bs-target=".callout-17-contents" aria-controls="callout-17" aria-expanded="false" aria-label="Toggle callout">
+<div class="callout-header d-flex align-content-center collapsed" data-bs-toggle="collapse" data-bs-target=".callout-18-contents" aria-controls="callout-18" aria-expanded="false" aria-label="Toggle callout">
 <div class="callout-icon-container">
 <i class="callout-icon"></i>
 </div>
@@ -3937,7 +4197,7 @@ D. Multiple dynamic air bronchograms from post-traumatic aspiration pneumonia</p
 </div>
 <div class="callout-btn-toggle d-inline-block border-0 py-1 ps-1 pe-0 float-end"><i class="callout-toggle"></i></div>
 </div>
-<div id="callout-17" class="callout-17-contents callout-collapse collapse">
+<div id="callout-18" class="callout-18-contents callout-collapse collapse">
 <div class="callout-body-container callout-body">
 <p><strong>Correct Answer: C.</strong><br>
 <strong>E-lines</strong> arise from subcutaneous air bubbles <em>superficial</em> to the ribs and obliterate the bat sign and pleural line completely. True B-lines and Z-lines must originate strictly <em>from</em> a clearly visualized pleural line beneath the ribs <span class="citation" data-cites="volpicelli_2012">(<a href="references.html#ref-volpicelli_2012" role="doc-biblioref">Volpicelli et al. 2012</a>)</span>. Because ultrasound cannot penetrate subcutaneous air, underlying pneumothorax or contusion cannot be excluded by LUS at that window—proceed to clinical correlation and CT if needed.</p>
@@ -3953,7 +4213,7 @@ B. A normal LUS rules out peripheral pleural effusion and pneumothorax, but cann
 C. Normal A-lines confirm COPD and exclude pulmonary embolism<br>
 D. Absence of B-lines eliminates the need for chest CT or bronchoscopy</p>
 <div class="callout callout-style-default callout-tip callout-titled">
-<div class="callout-header d-flex align-content-center collapsed" data-bs-toggle="collapse" data-bs-target=".callout-18-contents" aria-controls="callout-18" aria-expanded="false" aria-label="Toggle callout">
+<div class="callout-header d-flex align-content-center collapsed" data-bs-toggle="collapse" data-bs-target=".callout-19-contents" aria-controls="callout-19" aria-expanded="false" aria-label="Toggle callout">
 <div class="callout-icon-container">
 <i class="callout-icon"></i>
 </div>
@@ -3962,7 +4222,7 @@ D. Absence of B-lines eliminates the need for chest CT or bronchoscopy</p>
 </div>
 <div class="callout-btn-toggle d-inline-block border-0 py-1 ps-1 pe-0 float-end"><i class="callout-toggle"></i></div>
 </div>
-<div id="callout-18" class="callout-18-contents callout-collapse collapse">
+<div id="callout-19" class="callout-19-contents callout-collapse collapse">
 <div class="callout-body-container callout-body">
 <p><strong>Correct Answer: B.</strong><br>
 By the <strong>Pleural-Contact Law</strong>, any lesion surrounded by normal aerated lung parenchyma reflects ultrasound waves at the pleural line and appears as completely normal A-lines <span class="citation" data-cites="volpicelli_2012 laursen_2021">(<a href="references.html#ref-volpicelli_2012" role="doc-biblioref">Volpicelli et al. 2012</a>; <a href="references.html#ref-laursen_2021" role="doc-biblioref">Laursen et al. 2021</a>)</span>. In a smoker with hemoptysis, normal LUS does <em>not</em> exclude central lung cancer, hilar lymphadenopathy, or central PE without infarction—proceed to contrast-enhanced chest CT and bronchoscopy (see <em>Thoracic Imaging</em> and <em>Bronchoscopy</em>).</p>
@@ -3978,7 +4238,7 @@ B. Pulmonary aspergilloma (fungus ball); avoid percutaneous biopsy and confirm w
 C. Acute melioidosis lung abscess; insert an immediate 24-Fr chest tube into the cavity<br>
 D. Ruptured pulmonary hydatid cyst; perform immediate needle aspiration to confirm scolices</p>
 <div class="callout callout-style-default callout-tip callout-titled">
-<div class="callout-header d-flex align-content-center collapsed" data-bs-toggle="collapse" data-bs-target=".callout-19-contents" aria-controls="callout-19" aria-expanded="false" aria-label="Toggle callout">
+<div class="callout-header d-flex align-content-center collapsed" data-bs-toggle="collapse" data-bs-target=".callout-20-contents" aria-controls="callout-20" aria-expanded="false" aria-label="Toggle callout">
 <div class="callout-icon-container">
 <i class="callout-icon"></i>
 </div>
@@ -3987,7 +4247,7 @@ D. Ruptured pulmonary hydatid cyst; perform immediate needle aspiration to confi
 </div>
 <div class="callout-btn-toggle d-inline-block border-0 py-1 ps-1 pe-0 float-end"><i class="callout-toggle"></i></div>
 </div>
-<div id="callout-19" class="callout-19-contents callout-collapse collapse">
+<div id="callout-20" class="callout-20-contents callout-collapse collapse">
 <div class="callout-body-container callout-body">
 <p><strong>Correct Answer: B.</strong><br>
 An <strong>avascular echogenic intracavitary mass</strong> inside a chronic <strong>post-TB cavity</strong> showing <strong>gravity-dependent positional shift</strong> is the classic sonographic appearance of a <strong>fungus ball (aspergilloma / mycetoma)</strong> <span class="citation" data-cites="mathis_2018">(<a href="references.html#ref-mathis_2018" role="doc-biblioref">Mathis 2018</a>)</span>. Because the fibrotic cavity wall is lined by hypertrophied, friable bronchial arteries, <strong>percutaneous needle biopsy or blind drainage (A, C) carries a high risk of massive, potentially fatal hemoptysis</strong> and pleural fungal seeding. Furthermore, TUS is frequently limited by overlying air and fibrosis, so <strong>supine and prone chest CT</strong> (confirming the mobile <em>Monod/air-crescent sign</em>) plus serology/pulmonology-thoracic surgery consultation is the safest next step. Hydatid cysts (D) should likewise never be aspirated percutaneously due to anaphylaxis risk.</p>
@@ -4002,7 +4262,7 @@ An <strong>avascular echogenic intracavitary mass</strong> inside a chronic <str
 <div id="tbl-lus-resources" class="striped hover quarto-float quarto-figure quarto-figure-center anchored" data-tbl-colwidths="[22,36,42]">
 <figure class="quarto-float quarto-float-tbl figure">
 <figcaption class="quarto-float-caption-top quarto-float-caption quarto-float-tbl" id="tbl-lus-resources-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
-Table&nbsp;19.16: Curated Textbooks, International Guidelines, and POCUS Learning Resources for Thoracic &amp; Lung Ultrasound.
+Table&nbsp;19.17: Curated Textbooks, International Guidelines, and POCUS Learning Resources for Thoracic &amp; Lung Ultrasound.
 </figcaption>
 <div aria-describedby="tbl-lus-resources-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
 <table class="table-striped table-hover caption-top table">
@@ -4067,7 +4327,7 @@ Table&nbsp;19.16: Curated Textbooks, International Guidelines, and POCUS Learnin
 <p>Static reading alone cannot build probe-to-screen spatial reflexes. Pair <strong>Dual Coding</strong> with <strong>Spaced Repetition</strong> over a 4-week ward/ICU rotation:</p>
 <ol type="1">
 <li><strong>Image-to-Loop Pairing (Days 1–7):</strong> Create Anki image-occlusion cards pairing <strong>1 still schematic</strong> (e.g., <a href="#fig-lus-zones" class="quarto-xref">Figure&nbsp;<span>19.1</span></a> or <a href="#fig-diaphragm-metrics" class="quarto-xref">Figure&nbsp;<span>19.15</span></a>) with <strong>1 short dynamic clip</strong> (normal sliding vs.&nbsp;lung pulse vs.&nbsp;lung point; dynamic vs.&nbsp;static air bronchogram). Always force yourself to name the <strong>bat sign</strong> and <strong>artifact physics</strong> before flipping the card.</li>
-<li><strong>Competency-Based Supervised Portfolio (Weeks 2–3):</strong> Consistent with <strong>ERS and EFSUMB training standards</strong>, move beyond arbitrary scan-number quotas toward <strong>competency-based assessment</strong> <span class="citation" data-cites="laursen_2021 pietersen_2018">(<a href="references.html#ref-laursen_2021" role="doc-biblioref">Laursen et al. 2021</a>; <a href="references.html#ref-pietersen_2018" role="doc-biblioref">Pietersen et al. 2018</a>)</span>—combining simulation, direct faculty observation (using <a href="#tbl-lus-checklist" class="quarto-xref">Table&nbsp;<span>19.15</span></a>), and blind pre-CT/CXR interpretation across normal lungs, ADHF, pleural effusions, and ICU consolidations while explicitly recognizing personal and modality limits (knowing when to escalate to CT or specialist review).</li>
+<li><strong>Competency-Based Supervised Portfolio (Weeks 2–3):</strong> Consistent with <strong>ERS and EFSUMB training standards</strong>, move beyond arbitrary scan-number quotas toward <strong>competency-based assessment</strong> <span class="citation" data-cites="laursen_2021 pietersen_2018">(<a href="references.html#ref-laursen_2021" role="doc-biblioref">Laursen et al. 2021</a>; <a href="references.html#ref-pietersen_2018" role="doc-biblioref">Pietersen et al. 2018</a>)</span>—combining simulation, direct faculty observation (using <a href="#tbl-lus-checklist" class="quarto-xref">Table&nbsp;<span>19.16</span></a>), and blind pre-CT/CXR interpretation across normal lungs, ADHF, pleural effusions, and ICU consolidations while explicitly recognizing personal and modality limits (knowing when to escalate to CT or specialist review).</li>
 <li><strong>10-Second ICU Weaning Drill (Week 4 &amp; Ongoing):</strong> During every ICU SBT round, calculate a rapid <strong>12-zone LUS Score + ZOA DTF</strong> and compare your prediction against the 48-hour post-extubation outcome to calibrate bedside intuition.</li>
 </ol>
 </div>
@@ -4183,6 +4443,9 @@ Picano, Eugenio, Francesca Frassi, Eustachio Agricola, Suzana Gligorova, Luna Ga
 <div id="ref-pietersen_2018" class="csl-entry" role="listitem">
 Pietersen, Pia I., Kristian R. Madsen, Ole Graumann, Lars Konge, Bibi U. Nielsen, and Christian B. Laursen. 2018. <span>“Lung Ultrasound Training: A Systematic Review of Published Literature in Clinical Lung Ultrasound Training.”</span> <em>Critical Ultrasound Journal</em> 10 (1): 23. <a href="https://doi.org/10.1186/s13089-018-0103-6">https://doi.org/10.1186/s13089-018-0103-6</a>.
 </div>
+<div id="ref-qureshi_2009" class="csl-entry" role="listitem">
+Qureshi, N. R., N. M. Rahman, and F. V. Gleeson. 2009. <span>“Thoracic Ultrasound in the Diagnosis of Malignant Pleural Effusion.”</span> <em>Thorax</em> 64 (2): 139–43. <a href="https://doi.org/10.1136/thx.2008.100545">https://doi.org/10.1136/thx.2008.100545</a>.
+</div>
 <div id="ref-raghu_2022" class="csl-entry" role="listitem">
 Raghu, Ganesh, Martine Remy-Jardin, Luca Richeldi, et al. 2022. <span>“Idiopathic Pulmonary Fibrosis (an Update) and Progressive Pulmonary Fibrosis in Adults: An Official ATS/ERS/JRS/ALAT Clinical Practice Guideline.”</span> <em>American Journal of Respiratory and Critical Care Medicine</em> 205 (9): e18–47. <a href="https://doi.org/10.1164/rccm.202202-0399ST">https://doi.org/10.1164/rccm.202202-0399ST</a>.
 </div>
@@ -4203,6 +4466,9 @@ Salamonsen, Matthew, Karen Dobeli, David McGrath, et al. 2013. <span>“Physicia
 </div>
 <div id="ref-santana_2020" class="csl-entry" role="listitem">
 Santana, Pauliane Vieira, Leticia Zumpano Cardenas, André Luis Pereira de Albuquerque, Carlos Roberto Ribeiro de Carvalho, and Pedro Caruso. 2020. <span>“Diaphragmatic Ultrasound: A Review of Its Methodological Aspects and Clinical Uses.”</span> <em>Jornal Brasileiro de Pneumologia : Publicacao Oficial Da Sociedade Brasileira de Pneumologia e Tisilogia</em> 46 (6): e20200064. <a href="https://doi.org/10.36416/1806-3756/e20200064">https://doi.org/10.36416/1806-3756/e20200064</a>.
+</div>
+<div id="ref-scherpereel_2020" class="csl-entry" role="listitem">
+Scherpereel, Arnaud, Isabelle Opitz, Thierry Berghmans, et al. 2020. <span>“<span>ERS/ESTS/EACTS/ESTRO</span> Guidelines for the Management of Malignant Pleural Mesothelioma.”</span> <em>European Respiratory Journal</em> 55 (6): 1900953. <a href="https://doi.org/10.1183/13993003.00953-2019">https://doi.org/10.1183/13993003.00953-2019</a>.
 </div>
 <div id="ref-self_2013" class="csl-entry" role="listitem">
 Self, Wesley H., D. Mark Courtney, Candace D. McNaughton, Richard G. Wunderink, and Jeffrey A. Kline. 2013. <span>“High Discordance of Chest x-Ray and Computed Tomography for Detection of Pulmonary Opacities in <span>ED</span> Patients: Implications for Diagnosing Pneumonia.”</span> <em>The American Journal of Emergency Medicine</em> 31 (2): 401–5. <a href="https://doi.org/10.1016/j.ajem.2012.08.041">https://doi.org/10.1016/j.ajem.2012.08.041</a>.
