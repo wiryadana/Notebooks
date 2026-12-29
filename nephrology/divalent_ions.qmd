@@ -1,0 +1,826 @@
+# Disorders of Divalent Ions: Calcium, Phosphate, and Magnesium {#sec-divalent-ions}
+
+::: {.callout-note}
+## Four Emergency Checks Before Correcting Any Divalent Ion Disorder (ED, Ward, or ICU)
+1. **Confirm True Biologically Active Calcium and Acid--Base Status:** Never act on an isolated low or high total serum calcium without evaluating serum albumin and arterial or venous pH. In critically ill patients, chronic kidney disease (CKD), dysproteinemias, or acute alkalemia, measure **ionized calcium ($\text{Ca}^{2+}$)** directly before prescribing intravenous calcium or antiresorptive therapy.
+2. **Acquire an Immediate 12-Lead ECG:** Check the corrected QT interval ($\text{QTc}$), PR/QRS duration, and rhythm stability before and during correction. Prolonged $\text{QTc}$ signals impending *torsades de pointes* in hypocalcemia or hypomagnesemia, shortened $\text{QTc}$ accompanies severe hypercalcemia, and progressive PR/QRS widening or AV block warns of hypermagnesemic cardiotoxicity.
+3. **Measure the Entire Divalent Triad Plus Potassium and Renal Function Simultaneously:** Always order serum $\text{Ca}^{2+}$, inorganic phosphate ($\text{PO}_4^{3-}$), magnesium ($\text{Mg}^{2+}$), potassium ($\text{K}^+$), and creatinine/eGFR together. Refractory hypokalemia and hypocalcemia will not resolve until occult hypomagnesemia is corrected, while impaired renal clearance ($\text{eGFR} < 30\text{ mL/min/1.73 m}^2$) demands a 50% dose reduction of intravenous $\text{MgSO}_4$ and avoidance of zoledronic acid.
+4. **Verify Airway, Volume Status, Line Compatibility, and Thiamine First:** Assess for laryngospasm, carpopedal tetany, deep tendon reflex (DTR) loss, or hypovolemic shock. Never infuse intravenous calcium through the same lumen as sodium bicarbonate or phosphate salts (immediate insoluble precipitation), and always administer **intravenous thiamine prior to dextrose or nutritional initiation** in malnourished patients at risk of refeeding syndrome.
+:::
+
+## Physiological Foundations: The PTH--FGF23--Calcitriol Axis, CaSR Sensing, and Segmental Renal Handling {#sec-divalent-physiology}
+
+Calcium ($\text{Ca}^{2+}$), inorganic phosphate ($\text{PO}_4^{3-}$, circulating primarily as $\text{HPO}_4^{2-}$ and $\text{H}_2\text{PO}_4^-$ at physiologic pH), and magnesium ($\text{Mg}^{2+}$) form an interdependent physiological triad that governs membrane excitability, excitation--contraction coupling, high-energy phosphate metabolism, and skeletal mineralization [@blaine_2015; @harrison_2022]. Unlike sodium and water---whose extracellular concentrations reflect osmotic equilibrium across total body water---the serum concentrations of these divalent ions represent tiny, tightly policed windows into vast skeletal and intracellular reservoirs. Ninety-nine percent of total body calcium and approximately 85% of body phosphorus reside in bone hydroxyapatite crystals, while over 99% of body magnesium is sequestered inside bone (53%) and skeletal muscle or soft tissues (46%), leaving less than 1% circulating in plasma [@blaine_2015; @de_baaij_2015; @marino]. Because the extracellular pool is so small relative to total body stores, modest transcellular shifts, altered plasma protein binding, or subtle defects in renal tubular reclamation can provoke dramatic electrical, neuromuscular, and cardiopulmonary instability within hours.
+
+### Integrated Hormonal Orchestration: PTH, Calcitriol, and FGF23
+
+Systemic mineral stability rests upon a three-hormone feedback network linking the parathyroid glands, osteocytes, renal tubules, and intestinal epithelium [@blaine_2015]. The rapid minute-to-minute guardian of extracellular calcium is **parathyroid hormone (PTH)**, an 84-amino-acid peptide secreted by parathyroid chief cells whenever ionized calcium dips even slightly below its physiologic set-point. PTH executes three coordinated actions to restore normocalcemia: it stimulates osteoblastic RANKL expression to activate osteoclastic bone resorption (releasing both $\text{Ca}^{2+}$ and $\text{PO}_4^{3-}$ into the bloodstream), it maximizes distal renal tubular calcium reabsorption while suppressing proximal tubular phosphate reabsorption, and it transcriptionally upregulates renal proximal tubular $1\alpha$-hydroxylase (*CYP27B1*), accelerating the conversion of storage 25-hydroxyvitamin D [25(OH)D] into biologically active **calcitriol** [$1,25(\text{OH})_2\text{D}$] [@blaine_2015; @walker_2022]. Calcitriol then completes the gastrointestinal limb of the loop by upregulating apical epithelial calcium channels (TRPV6), intracellular calbindin-D9k, and intestinal sodium--phosphate cotransporters (NaPi-2b), thereby augmenting dietary absorption of both calcium and phosphate.
+
+Left unopposed, the simultaneous skeletal release and intestinal absorption of phosphate driven by PTH and calcitriol would precipitate dangerous hyperphosphatemia and soft-tissue vascular calcification. Nature solves this thermodynamic hazard through **fibroblast growth factor 23 (FGF23)**, a phosphaturic hormone synthesized by bone osteocytes and osteoblasts in response to rising serum phosphate and calcitriol concentrations [@blaine_2015; @imel_2012]. Acting through fibroblast growth factor receptor 1 (FGFR1) in complex with its obligate transmembrane coreceptor **$\alpha$-Klotho** in the renal proximal tubule, FGF23 executes a dual counter-regulatory program: it internalizes and degrades apical sodium--phosphate cotransporters (NaPi-2a and NaPi-2c) to induce vigorous phosphaturia, and it simultaneously suppresses $1\alpha$-hydroxylase while inducing the catabolic enzyme 24-hydroxylase (*CYP24A1*), shutting down calcitriol synthesis [@blaine_2015; @imel_2012]. In clinical nephrology, understanding this triad illuminates why chronic kidney disease produces early FGF23 surges long before serum phosphate rises (a chronic adaptive sequence detailed further in the dedicated *CKD Systemic Complications* chapter), whereas autonomous FGF23 overproduction from a mesenchymal tumor causes profound renal phosphate wasting with inappropriately low calcitriol.
+
+### The Calcium-Sensing Receptor (CaSR) and the Acid--Base Effect on Ionized Calcium
+
+At the molecular center of calcium surveillance sits the **calcium-sensing receptor (CaSR)**, a class C G-protein-coupled receptor anchored on the cell surface of parathyroid chief cells and the basolateral membrane of the thick ascending limb (TAL) of Henle's loop [@blaine_2015; @walker_2022]. Extracellular $\text{Ca}^{2+}$ acts as the receptor's primary ligand, binding its large extracellular Venus flytrap domain to activate $\text{G}_{\alpha q/11}$ and $\text{G}_{\alpha i}$ signaling cascades. Activation of phospholipase C elevates intracellular calcium and suppresses cyclic AMP (cAMP), abruptly arresting PTH exocytosis and downregulating PTH gene transcription. Crucially, the relationship between extracellular ionized $\text{Ca}^{2+}$ and PTH secretion follows a **steep inverse sigmoidal curve** centered on a narrow physiologic set-point of approximately 1.18 mmol/L (@fig-casr-pth-curve). Just a 0.05 mmol/L fall in ionized calcium unleashes a brisk surge in PTH release, whereas a subtle rise sharply suppresses secretion to a low basal floor.
+
+Pathologic states reshape this curve in distinct, diagnostically informative ways. In **primary hyperparathyroidism (PHPT)**, clonal parathyroid adenomas exhibit reduced CaSR expression and autonomous signaling, shifting the sigmoidal set-point to the right while elevating the non-suppressible secretory floor [@bilezikian_2022]. In **familial hypocalciuric hypercalcemia (FHH)**, heterozygous loss-of-function mutations in *CASR* render both parathyroid chief cells and renal TAL cells partially blind to ambient calcium, shifting the set-point rightward so that normal PTH secretion persists at mildly hypercalcemic levels while the kidney avidly reabsorbs calcium [@walker_2022; @christensen_2008]. Conversely, surgical destruction of the parathyroids or **severe hypomagnesemia**---which paralyzes intracellular G-protein coupling and adenylate cyclase activation required for PTH granule exocytosis---flattens the sigmoidal curve entirely, leaving the patient unable to mount a PTH defense against falling calcium [@de_baaij_2015; @khan_2022].
+
+```{r}
+#| label: fig-casr-pth-curve
+#| fig-cap: "Sigmoidal calcium-sensing receptor (CaSR) to parathyroid hormone (PTH) feedback relationship comparing normal physiology, right-shifted set-point disorders (primary hyperparathyroidism and familial hypocalciuric hypercalcemia), and blunted secretory states (hypoparathyroidism and severe hypomagnesemia)."
+#| fig-width: 7.5
+#| fig-height: 4.8
+
+ca <- seq(0.80, 1.65, length.out = 400)
+pth_norm <- 8 + (100 - 8) / (1 + (ca / 1.18)^22)
+pth_phpt <- 32 + (112 - 32) / (1 + (ca / 1.36)^16)
+pth_fhh  <- 12 + (100 - 12) / (1 + (ca / 1.32)^20)
+pth_hypo <- 4 + (14 - 4) / (1 + (ca / 1.05)^10)
+
+op <- par(mar = c(4.6, 4.6, 2.8, 1.5), bg = "white")
+plot(ca, pth_norm, type = "n", xlim = c(0.80, 1.65), ylim = c(0, 122),
+     xlab = expression("Serum Ionized " * Ca^{"2+"} * " (mmol/L)"),
+     ylab = "Relative PTH Secretion (% of Normal Maximum)",
+     main = "CaSR-PTH Sigmoidal Set-Point Curves Across Calcium Disorders",
+     cex.main = 1.05, cex.lab = 0.95, cex.axis = 0.9, las = 1)
+
+rect(1.15, 0, 1.30, 122, col = rgb(0.85, 0.93, 0.88, 0.55), border = NA)
+abline(v = c(1.15, 1.30), col = "#52796f", lty = 3, lwd = 1)
+grid(col = "gray88", lty = 3)
+
+lines(ca, pth_norm, col = "#1d3557", lwd = 2.8)
+lines(ca, pth_phpt, col = "#c1121f", lwd = 2.5, lty = 2)
+lines(ca, pth_fhh,  col = "#d97706", lwd = 2.3, lty = 4)
+lines(ca, pth_hypo, col = "#6c757d", lwd = 2.5, lty = 3)
+
+points(c(1.18, 1.36), c(54, 72), pch = 19, col = c("#1d3557", "#c1121f"), cex = 1.1)
+arrows(1.20, 62, 1.34, 62, length = 0.08, lwd = 1.5, col = "#c1121f")
+text(1.27, 68, "Right shift", col = "#c1121f", cex = 0.78, font = 2)
+text(1.225, 114, "Normal\n1.15-1.30", col = "#2d6a4f", cex = 0.75, font = 2)
+text(0.95, 22, "Hypoparathyroidism /\nSevere Hypomagnesemia", col = "#495057", cex = 0.78, font = 3)
+
+legend("topright", bty = "n", cex = 0.78,
+       legend = c("Normal CaSR-PTH Axis",
+                  "Primary Hyperparathyroidism (PHPT)",
+                  "Familial Hypocalciuric Hypercalcemia (FHH)",
+                  "Hypoparathyroidism / Severe Hypo-Mg"),
+       col = c("#1d3557", "#c1121f", "#d97706", "#6c757d"),
+       lty = c(1, 2, 4, 3), lwd = c(2.8, 2.5, 2.3, 2.5))
+par(op)
+```
+
+Circulating calcium exists in three distinct plasma fractions: roughly 45--50% is free, **biologically active ionized $\text{Ca}^{2+}$**; 40--45% is reversibly bound to plasma proteins (predominantly negatively charged carboxylate and histidine sites on albumin); and the remaining 10% is complexed to small diffusible anions such as bicarbonate, citrate, phosphate, and lactate [@rose_2001; @marino]. Hydrogen ions ($\text{H}^+$) compete directly with $\text{Ca}^{2+}$ for these anionic binding sites on albumin. Consequently, **extracellular pH acutely dictates the ionized calcium fraction without changing total serum calcium by a single milligram**. During acute respiratory alkalosis---classically seen in an anxious young adult hyperventilating in the emergency department or a mechanically ventilated ICU patient with excessive minute ventilation---the sudden fall in $\text{H}^+$ strips protons off albumin, exposing fresh negative charges that immediately avidly bind free $\text{Ca}^{2+}$. Ionized calcium plunges by approximately 0.05 mmol/L ($\approx 0.2\text{ mg/dL}$) for every 0.1-unit rise in arterial pH, lowering the neuronal sodium-channel firing threshold and precipitating dramatic perioral paresthesias and carpopedal tetany despite a completely normal total serum calcium [@rose_2001; @seifter_2014]. Conversely, metabolic acidemia in CKD or sepsis protonates albumin and liberates $\text{Ca}^{2+}$, temporarily masking severe hypocalcemia until overzealous sodium bicarbonate administration abruptly unmasks tetany or hypotension.
+
+### Segmental Renal Handling of Calcium, Phosphate, and Magnesium
+
+Because the glomerulus filters only the ultrafilterable (ionized plus anion-complexed) fractions of calcium ($\sim 60\%$ of total), magnesium ($\sim 70\%$ of total), and inorganic phosphate ($\sim 90\%$ of total), the nephron must reclaim 98--99% of filtered calcium, 95--97% of filtered magnesium, and 80--90% of filtered phosphate to prevent catastrophic mineral depletion [@blaine_2015]. Each nephron segment contributes a specialized, pharmacologically targetable mechanism (@tbl-renal-handling).
+
+In the **proximal convoluted tubule (PCT)**, roughly 60--65% of filtered $\text{Ca}^{2+}$ is reclaimed passively via the paracellular pathway, driven by solvent drag secondary to $\text{Na}^+$ and water reabsorption. This tight coupling between proximal $\text{Na}^+$ and $\text{Ca}^{2+}$ transport explains why intravascular volume depletion aggressively retains calcium and why isotonic saline resuscitation is the universal cornerstone of hypercalcemia therapy [@walker_2022]. By contrast, the PCT reabsorbs only 15--20% of filtered $\text{Mg}^{2+}$, yet it is the **primary regulatory site for inorganic phosphate**, reclaiming 75--85% of filtered $\text{PO}_4^{3-}$ via transcellular apical sodium--phosphate cotransporters **NaPi-2a (*SLC34A1*)** and **NaPi-2c (*SLC34A3*)** [@blaine_2015]. Both PTH and FGF23 trigger endocytic retrieval and lysosomal degradation of NaPi-2a/2c, immediately lowering the renal tubular maximum for phosphate reabsorption per unit GFR ($\text{TmP/GFR}$). Proximal tubular epithelial injury---such as **tenofovir disoproxil fumarate (TDF)** nephrotoxicity in HIV care or light-chain proximal tubulopathy in multiple myeloma---destroys NaPi-2a/2c capacity alongside glucose and bicarbonate reclamation, generating Fanconi syndrome and severe hypophosphatemic osteomalacia [@hall_2011; @imel_2012].
+
+The **thick ascending limb (TAL)** of Henle's loop is the master paracellular gateway for divalent cations, reclaiming 20--25% of filtered $\text{Ca}^{2+}$ and the bulk (**60--70%**) of filtered $\text{Mg}^{2+}$ [@blaine_2015; @de_baaij_2015]. Here, apical $\text{Na}^+$--$\text{K}^+$--$2\text{Cl}^-$ cotransport (**NKCC2**) works in tandem with apical potassium recycling via **ROMK** channels to establish a **lumen-positive transepithelial electrical potential (+8 to +10 mV)**. This positive luminal voltage repels divalent cations ($\text{Ca}^{2+}$ and $\text{Mg}^{2+}$) from the tubular lumen across cation-selective tight-junction pores built from **claudin-16 (paracellin-1)** and **claudin-19** into the peritubular interstitium [@blaine_2015; @de_baaij_2015]. Two major clinical phenomena follow directly from this electrophysiology. First, **loop diuretics** (furosemide, torsemide) block NKCC2, collapsing the lumen-positive voltage and forcing simultaneous urinary wasting of both $\text{Ca}^{2+}$ and $\text{Mg}^{2+}$. Second, hypercalcemia activates basolateral **CaSR** on TAL cells, which inhibits NKCC2/ROMK and upregulates claudin-14 (an inhibitory tight-junction subunit that plugs the claudin-16/19 pore), thereby promoting protective calciuresis and magnesiuresis [@blaine_2015].
+
+Fine-tuned, hormone-regulated transcellular reclamation takes place in the **distal convoluted tubule (DCT)** and connecting tubule. Here, 8--10% of filtered $\text{Ca}^{2+}$ enters the cell through apical **TRPV5** channels (upregulated by PTH and calcitriol), shuttles bound to calbindin-D28k, and exits basolaterally via the $\text{Na}^+/\text{Ca}^{2+}$ exchanger (NCX1) and $\text{Ca}^{2+}$-ATPase [@blaine_2015]. Concurrently, the final 5--10% of filtered $\text{Mg}^{2+}$ is reclaimed transcellularly through apical **TRPM6** channels (regulated by epidermal growth factor [EGF], insulin, and intracellular $\text{Mg}^{2+}$ status), which represent the ultimate gatekeeper of urinary magnesium balance [@de_baaij_2015]. This segmental architecture explains the classic **thiazide paradox**: by blocking the apical $\text{Na}^+$--$\text{Cl}^-$ cotransporter (NCC), thiazide diuretics induce mild volume contraction that augments proximal $\text{Ca}^{2+}$ uptake while hyperpolarizing DCT cells and enhancing TRPV5/NCX1-mediated calcium entry, rendering thiazides **hypocalciuric** (and mildly hypercalcemic). Paradoxically, chronic thiazide use downregulates apical TRPM6 expression in the DCT, producing **renal magnesium wasting** and hypomagnesemia [@blaine_2015; @de_baaij_2015].
+
+| Nephron Segment | $\text{Ca}^{2+}$ Reabsorption (% & Pathway) | $\text{PO}_4^{3-}$ Reabsorption (% & Pathway) | $\text{Mg}^{2+}$ Reabsorption (% & Pathway) | Key Hormonal & Pharmacologic Modulators |
+| :--- | :--- | :--- | :--- | :--- |
+| **Proximal Convoluted Tubule (PCT)** | 60--65% passive paracellular (coupled to $\text{Na}^+$/water) | 75--85% active transcellular (**NaPi-2a, NaPi-2c**) | 15--20% passive paracellular | **PTH & FGF23** inhibit NaPi-2a/2c; volume expansion reduces $\text{Ca}^{2+}$ uptake; **TDF/myeloma** causes Fanconi wasting |
+| **Thick Ascending Limb (TAL)** | 20--25% paracellular (**claudin-16/19** via lumen-positive voltage) | Negligible | **60--70%** paracellular (**claudin-16/19** via lumen-positive voltage) | **Loop diuretics** & **CaSR activation** collapse positive voltage $\rightarrow$ calciuresis & magnesiuresis; **PTH** enhances uptake |
+| **Distal Convoluted Tubule (DCT) & CNT** | 8--10% active transcellular (**TRPV5**, calbindin-D28k, NCX1) | 5--10% minor transcellular | 5--10% active transcellular (**TRPM6** gatekeeper) | **PTH & calcitriol** upregulate TRPV5; **thiazides** reduce calciuria but downregulate TRPM6 (hypomagnesemia); **CNIs/anti-EGFR** block TRPM6 |
+| **Collecting Duct (CD)** | $<1\%$ (final urinary calcium concentration) | Negligible | Negligible | **Luminal CaSR** activation by hypercalciuria blocks AQP2 insertion $\rightarrow$ secondary AVP resistance (nephrogenic DI) |
+
+: Segmental renal tubular handling of calcium, phosphate, and magnesium with clinical pharmacologic correlates [@blaine_2015; @de_baaij_2015]. {#tbl-renal-handling .striped .hover tbl-colwidths="[18,20,20,20,22]"}
+
+### Transcellular Shifting Dynamics in Refeeding Syndrome
+
+While renal excretion governs subacute balance, rapid intracellular sequestration can deplete extracellular phosphate, potassium, and magnesium within 24--72 hours despite zero urinary loss. During prolonged starvation---a daily clinical reality on Indonesian internal medicine wards among severely malnourished pulmonary tuberculosis (TB) patients, advanced gastrointestinal malignancy, chronic alcohol use disorder, and frail cachectic elders---catabolism relies on lipolysis and ketogenesis while total intracellular stores of $\text{PO}_4^{3-}$, $\text{K}^+$, $\text{Mg}^{2+}$, and **thiamine (vitamin $\text{B}_1$)** become profoundly depleted even though baseline serum concentrations often appear deceptively normal [@da_silva_2020]. The moment carbohydrate-rich enteral feeding, total parenteral nutrition, or even routine maintenance 5% dextrose infusion is abruptly introduced, a vigorous surge in **endogenous insulin** flips cellular metabolism back to anabolism. Insulin activates $\text{Na}^+/\text{K}^+$-ATPase and drives massive simultaneous intracellular influx of glucose, $\text{PO}_4^{3-}$ (consumed immediately to phosphorylate glycolytic intermediates and synthesize ATP and 2,3-bisphosphoglycerate [2,3-BPG]), $\text{K}^+$, and $\text{Mg}^{2+}$ [@da_silva_2020; @marino]. As illustrated in @fig-refeeding-dynamics, serum phosphate plunges fastest and deepest during **Days 1--4**, creating an acute cellular energy crisis that precipitates diaphragmatic respiratory failure, rhabdomyolysis, hemolysis, and ventricular arrhythmias if unrecognized.
+
+```{r}
+#| label: fig-refeeding-dynamics
+#| fig-cap: "Temporal trajectory of plasma insulin and key intracellular-shifting electrolytes (phosphate, potassium, and magnesium) during the first 7 days of aggressive nutritional repletion in a severely malnourished patient, highlighting the Days 1--4 high-risk cardiopulmonary crisis window."
+#| fig-width: 7.5
+#| fig-height: 4.8
+
+days <- seq(0, 7, by = 0.1)
+insulin <- 100 + 85 * (1 - exp(-days / 0.6)) * exp(-pmax(days - 1.5, 0) / 8)
+po4     <- 100 - 68 * (days / 2.6) * exp(1 - days / 2.6)
+k_ion   <- 100 - 34 * (days / 2.2) * exp(1 - days / 2.2)
+mg_ion  <- 100 - 30 * (days / 3.0) * exp(1 - days / 3.0)
+
+op <- par(mar = c(4.6, 4.6, 2.8, 4.4), bg = "white")
+plot(days, po4, type = "n", xlim = c(0, 7), ylim = c(20, 132),
+     xlab = "Days After Initiation of Carbohydrate / Nutritional Repletion",
+     ylab = "Serum Electrolyte (% of Day 0 Baseline)",
+     main = "Refeeding Syndrome Dynamics and Cardiopulmonary Crisis Window",
+     cex.main = 1.05, cex.lab = 0.95, cex.axis = 0.9, las = 1)
+
+rect(1.0, 20, 4.2, 132, col = rgb(0.95, 0.80, 0.80, 0.42), border = NA)
+abline(h = 100, col = "gray60", lty = 3, lwd = 1)
+abline(h = 45, col = "#9b2226", lty = 2, lwd = 1)
+grid(col = "gray88", lty = 3)
+
+lines(days, po4,    col = "#9b2226", lwd = 2.8)
+lines(days, k_ion,  col = "#1d3557", lwd = 2.4, lty = 2)
+lines(days, mg_ion, col = "#2a9d8f", lwd = 2.4, lty = 4)
+
+text(2.6, 121, "High-Risk Window (Days 1-4):\nDiaphragmatic failure, arrhythmia,\nrhabdomyolysis, hemolysis",
+     col = "#7f1d1d", cex = 0.74, font = 2)
+text(0.08, 48.5, "Severe hypo-PO4 risk zone", adj = 0, col = "#9b2226", cex = 0.74, font = 3)
+
+par(new = TRUE)
+plot(days, insulin, type = "l", xlim = c(0, 7), ylim = c(80, 235),
+     axes = FALSE, xlab = "", ylab = "", col = "#e76f51", lwd = 2.2, lty = 3)
+axis(4, col = "#e76f51", col.axis = "#b5482a", las = 1, cex.axis = 0.85)
+mtext("Relative Plasma Insulin (% Baseline)", side = 4, line = 2.9, col = "#b5482a", cex = 0.90)
+
+legend("bottomright", bty = "n", cex = 0.77,
+       legend = expression("Serum " * PO[4]^{"3-"},
+                           "Serum " * K^{"+"},
+                           "Serum " * Mg^{"2+"},
+                           "Plasma Insulin Surge (right axis)"),
+       col = c("#9b2226", "#1d3557", "#2a9d8f", "#e76f51"),
+       lty = c(1, 2, 4, 3), lwd = c(2.8, 2.4, 2.4, 2.2))
+par(op)
+```
+
+---
+
+## Clinical Presentation, Bedside Neuromuscular & ECG Triage, Reporting Templates, and Diagnostic Workflow {#sec-divalent-presentation}
+
+The clinical severity of any divalent ion abnormality depends not merely on the absolute serum value, but equally on the **velocity of change** and the patient's baseline physiological reserve. A chronic primary hyperparathyroidism patient may walk into clinic feeling merely fatigued at a serum calcium of 12.2 mg/dL, whereas a lung carcinoma patient whose calcium surges from 9.5 to 13.8 mg/dL over five days arrives obtunded, dehydrated, and oliguric.
+
+### Bedside Phenotypes Across the Divalent Ion Spectrum
+
+**Hypercalcemia** raises the threshold potential of excitable membranes (making depolarization harder), depresses central synaptic transmission, slows gastrointestinal smooth muscle peristalsis, and directly impairs renal water conservation [@walker_2022; @stewart_2005]. Classic neuropsychiatric progression moves from fatigue, impaired concentration, and depression to delirium, stupor, and coma as total calcium crosses 13--14 mg/dL. In the kidneys, hypercalcemia activates apical CaSR in the medullary collecting duct to downregulate aquaporin-2 water channels, inducing **secondary arginine vasopressin resistance (nephrogenic diabetes insipidus)**; the resulting polyuria combines with hypercalcemia-induced nausea and vomiting to produce severe intravascular volume contraction, afferent arteriolar vasoconstriction, and prerenal acute kidney injury [@walker_2022]. Gastrointestinal manifestations include intractable constipation, anorexia, peptic ulceration, and acute pancreatitis (from premature intrapancreatic trypsinogen activation). On the surface ECG, elevated extracellular $\text{Ca}^{2+}$ accelerates phase 2 plateau repolarization, producing a **shortened ST segment and shortened QTc interval** (see the dedicated *Electrocardiography* chapter), while extreme hypercalcemia ($>15\text{--}16\text{ mg/dL}$) may provoke Osborn-like J waves, PR/QRS prolongation, bradyarrhythmias, or sudden cardiac arrest [@walker_2022].
+
+**Hypocalcemia** acts in the exact opposite electrophysiological direction: lowering extracellular $\text{Ca}^{2+}$ diminishes surface charge screening on voltage-gated sodium channels, shifting the activation threshold closer to the resting membrane potential and rendering peripheral nerves, skeletal muscle, and cardiac Purkinje fibers spontaneously hyperexcitable [@shoback_2008; @khan_2022]. Early complaints include perioral numbness, tingling of the fingertips and toes, and painful muscle cramps. Bedside provocative testing seeks **latent tetany**: **Trousseau's sign**---inflating a sphygmomanometer cuff 20 mmHg above systolic blood pressure for 3 minutes to induce carpal spasm (wrist flexion, metacarpophalangeal flexion, interphalangeal extension, and thumb adduction, the *main d'accoucheur*)---is highly sensitive (up to 94%) and specific (99%) for clinically significant hypocalcemia [@mcgee_2018; @shoback_2008]. By contrast, **Chvostek's sign** (ipsilateral facial twitching upon tapping the facial nerve anterior to the ear) is far less reliable, being absent in up to one-third of hypocalcemic patients and falsely positive in 10--25% of normocalcemic individuals [@mcgee_2018]. Severe acute hypocalcemia---particularly within 24--72 hours after total thyroidectomy---escalates to overt carpopedal spasm, stridor from **laryngospasm**, generalized tonic--clonic seizures, reversible dilated cardiomyopathy, and **QTc prolongation** (driven by an elongated flat ST segment) predisposing to *torsades de pointes* [@khan_2022].
+
+**Severe hypophosphatemia** ($\text{PO}_4^{3-} < 1.0\text{--}1.5\text{ mg/dL}$) produces a silent but devastating **cellular energy failure** [@imel_2012; @da_silva_2020]. Depletion of intracellular ATP starves high-demand tissues: skeletal and respiratory muscles weaken acutely, manifesting on the ICU ventilator as **failure to wean**, hypercapnic respiratory failure from diaphragmatic fatigue, proximal myopathy, and acute **rhabdomyolysis** (which paradoxically releases intracellular phosphate back into serum, temporarily masking the underlying deficit!). Concurrently, depletion of erythrocyte **2,3-BPG** shifts the oxyhemoglobin dissociation curve sharply to the left, impairing tissue oxygen unloading, while ATP-starved red blood cells lose membrane deformability and undergo acute intravascular hemolysis [@marino]. Myocardial ATP depletion causes reversible systolic heart failure and ventricular ectopy, while central nervous system manifestations range from paresthesias and encephalopathy to delirium and coma mimicking Guillain--Barr{\'e} syndrome or Wernicke encephalopathy.
+
+**Disorders of magnesium** present as polar opposites across neuromuscular and cardiac excitability [@de_baaij_2015; @marino]. **Hypomagnesemia** mimics and amplifies hypocalcemia and hypokalemia: patients develop tremors, fasciculations, hyperreflexia, positive Trousseau sign, vertical nystagmus, seizures, and malignant ventricular arrhythmias---most notably **polymorphic ventricular tachycardia (*torsades de pointes*)** and digoxin toxicity. Crucially, mild-to-moderate hypomagnesemia often hides behind refractory hypokalemia or refractory hypocalcemia on the ward. Conversely, **hypermagnesemia** acts as a physiologic calcium-channel blocker and presynaptic acetylcholine release inhibitor at the neuromuscular junction: toxicity unfolds in a predictable concentration-dependent ladder beginning with nausea, flushing, and lethargy (4--6 mg/dL), progressing to **diminished or absent deep tendon reflexes** (7--10 mg/dL; the earliest reliable bedside warning during obstetric $\text{MgSO}_4$ infusions!), hypotension, bradycardia, PR/QRS prolongation, flaccid paralysis with **respiratory arrest** (12--15 mg/dL), and complete heart block or asystole ($>15\text{ mg/dL}$) [@de_baaij_2015; @marino].
+
+### Initial Bedside Triage and Diagnostic Workflow
+
+```{mermaid}
+%%| label: fig-divalent-triage
+%%| fig-cap: "Initial bedside triage and diagnostic workflow for suspected acute disorders of calcium, phosphate, and magnesium in the emergency department, ward, or ICU."
+flowchart LR
+    A["Suspected Divalent<br/>Ion Emergency"] --> B["Immediate Bedside Safety<br/>12-Lead ECG and QTc<br/>Airway, DTRs, Volume POCUS"]
+    B --> C["Stat Core Panel<br/>Ionized Ca, Albumin, pH<br/>PO4, Mg, K, Cr, eGFR"]
+    C --> D1["Hypercalcemia Crisis<br/>Ca > 14 or Delirium<br/>Saline, Antiresorptive, Steroid"]
+    C --> D2["Acute Hypocalcemia or<br/>Hypo-Mg / Torsades<br/>IV Ca Gluconate and MgSO4"]
+    C --> D3["Severe Hypo-PO4 < 1.5<br/>or Refeeding Risk<br/>IV Thiamine, Low kcal, PO4"]
+    C --> D4["Hypermagnesemia > 7<br/>or Absent DTRs / Block<br/>Stop Mg, IV Ca, Saline / HD"]
+```
+
+### Standardized Ward and ICU Reporting Templates
+
+::: {.panel-tabset}
+
+#### Severe Hypercalcemic Crisis
+```text
+DIVALENT ION EMERGENCY NOTE — HYPERCALCEMIC CRISIS
+- Presentation: [Confusion / lethargy / polyuria / constipation / bone pain]; onset [acute/subacute]
+- Labs: Total Ca [__] mg/dL | Albumin [__] g/dL | Corrected Ca [__] mg/dL | Ionized Ca [__] mmol/L
+- Concurrent Panel: Cr [__] mg/dL (eGFR [__]) | K+ [__] | Mg2+ [__] | PO4 [__] | ECG QTc [__] ms
+- Volume & POCUS: [Dry mucosa / low JVP / collapsing IVC / clear lung A-lines] vs [overload]
+- Etiologic Workup Drawn BEFORE Definitive Therapy: Intact PTH, 25(OH)D, 1,25(OH)2D, SPEP/FLC, CXR/CT (malignancy vs pulmonary/miliary TB)
+- Immediate Orders:
+  1. 0.9% NaCl bolus [1000 mL] over 1-2 h, then [200-250 mL/h] targeting UOP 100-150 mL/h (NO routine furosemide unless volume overload develops).
+  2. Antiresorptive: Zoledronic acid 4 mg IV over 15-30 min (if eGFR >= 30-35; dose-adjust if CrCl 30-60) OR Denosumab 120 mg SC (if eGFR < 30).
+  3. Bridge / Specific: Calcitonin 4 IU/kg SC q12h x 48h (if available) | Prednisone 40 mg/d PO or Hydrocortisone 200 mg/d IV if TB granulomatous / lymphoma calcitriol excess.
+  4. Monitor: Ionized Ca, K+, Mg2+, Cr q6-12h; strict I/O; consider urgent low-Ca HD if oliguric/refractory.
+```
+
+#### Acute Hypocalcemia / Post-Thyroidectomy
+```text
+DIVALENT ION EMERGENCY NOTE — ACUTE SYMPTOMATIC HYPOCALCEMIA
+- Trigger: [Post-total thyroidectomy POD __ / Hungry Bone / Pancreatitis / Citrate / Severe Hypo-Mg]
+- Bedside Exam: Perioral paresthesia [+/-] | Carpopedal spasm [+/-] | Trousseau [+/-] | Stridor [+/-]
+- ECG & Labs: QTc [__] ms (telemetry ON) | Ionized Ca [__] mmol/L | Total Ca [__] | Albumin [__] | Mg2+ [__] | PO4 [__] | PTH [__] | 25(OH)D [__]
+- Immediate Orders:
+  1. IV Calcium Gluconate 10%: [10-20 mL (1-2 g = 93-186 mg elemental Ca)] in 100 mL D5W over 15-20 min via dedicated IV line (NO bicarbonate/PO4 in same line).
+  2. Maintenance Infusion (if persistent tetany/QTc > 500 ms): 10 ampoules (10 g) 10% Ca-gluconate in 900 mL D5W (0.93 mg/mL elemental Ca) at 50-65 mL/h; titrate to ionized Ca 1.0-1.15 mmol/L.
+  3. Co-correct Magnesium: If Mg2+ < 1.8 mg/dL, give MgSO4 2 g IV (5 mL of 40% or 10 mL of 20%) in 100 mL NS over 1-2 h (halve if eGFR < 30).
+  4. Oral Transition: Calcium carbonate 1000-2000 mg elemental/day divided + Calcitriol 0.25-0.5 mcg BID.
+```
+
+#### High-Risk Refeeding & Severe Hypo-PO4
+```text
+METABOLIC SAFETY NOTE — REFEEDING SYNDROME / SEVERE HYPOPHOSPHATEMIA
+- Risk Profile (ASPEN 2020): [Cachectic pulmonary TB / BMI < 16 / >10% wt loss / NPO >5 days / alcohol]
+- Clinical Status: Respiratory rate [__], work of breathing / weaning tolerance, CK [__] U/L, hemolysis screen
+- Baseline Labs (Pre-Feeding): PO4 [__] mg/dL | K+ [__] mEq/L | Mg2+ [__] mg/dL | Glucose [__]
+- Safety Bundle:
+  1. THIAMINE FIRST: Thiamine 200-300 mg IV BEFORE any dextrose infusion or enteral feeding, then 100 mg IV/PO daily x 5-7 days.
+  2. Caloric Initiation: Start LOW at [10-15 kcal/kg/day] (max 100-150 g dextrose/day); advance by <= 33% every 1-2 days ONLY if electrolytes remain stable.
+  3. Phosphate Repletion:
+     - PO4 1.5-2.4 mg/dL (asymptomatic): Oral neutral phosphate 30-60 mmol/day divided (or high-PO4 milk/dietary plan if oral tablets unavailable; NEVER oral Na-PO4 enema).
+     - PO4 < 1.0-1.5 mg/dL or symptomatic (respiratory/cardiac/rhabdomyolysis): IV K-PO4 or Na-PO4 0.16-0.32 mmol/kg over 4-6 h (check K+ and Ca2+!).
+  4. Monitoring: Serum PO4, K+, Mg2+, Ca2+ q12-24h for Days 1-5; strict fluid balance (avoid sodium/water overload).
+```
+
+#### Refractory Hypo-Mg & Torsades Protocol
+```text
+DIVALENT ION PROTOCOL — HYPOMAGNESEMIA / TORSADES DE POINTES
+- Etiology Screen: [Long-term PPI / chronic diarrhea / aminoglycoside / cisplatin / loop-thiazide / alcohol]
+- Concurrent Deficits: Serum Mg2+ [__] mg/dL | K+ [__] mEq/L | Ionized Ca [__] mmol/L | eGFR [__]
+- Urine Diagnostic (collected BEFORE IV Mg): Spot FEMg = [__]% (<2% GI/PPI loss vs >=2-4% renal wasting)
+- Indonesian Stock Conversion (MgSO4 40% = 0.4 g/mL; MgSO4 20% = 0.2 g/mL; 1 g = 8.1 mEq = 4.06 mmol):
+  - Torsades / Seizure: MgSO4 2 g IV (5 mL of 40% or 10 mL of 20%) in 50-100 mL D5W over 5-15 min (2-5 min if pulseless/active TdP).
+  - Non-Emergent Ward Repletion (eGFR >= 30): MgSO4 2-4 g IV in 250 mL NS over 4-6 h daily x 3-5 days (slow infusion minimizes 50% renal spill) + oral Mg citrate/oxide.
+  - CKD Modification (eGFR < 30): HALVE dose (max 1-2 g IV slowly) and check patellar DTRs + serum Mg2+ before every repeat dose.
+- Root-Cause Action: Deprescribe PPI (switch to H2RA if possible) and co-replete K+ and Ca2+.
+```
+
+:::
+
+---
+
+## Disorders of Calcium Homeostasis: Hypercalcemia and Hypocalcemia {#sec-divalent-calcium}
+
+### Hypercalcemia: A Mechanistic Division via Intact PTH
+
+Once true hypercalcemia is verified by an elevated ionized calcium or properly interpreted albumin-adjusted total calcium, the entire diagnostic universe bisects cleanly along a single laboratory measurement: **intact serum PTH** [@walker_2022; @bilezikian_2022]. In a physiologically intact parathyroid gland, hypercalcemia engages the CaSR and suppresses PTH firmly below 20 pg/mL. Any intact PTH that is overtly elevated---or even "inappropriately normal" (typically $>20\text{--}25\text{ pg/mL}$) in the face of hypercalcemia---establishes **PTH-dependent hypercalcemia**, whereas a suppressed PTH ($<20\text{ pg/mL}$) defines **PTH-independent hypercalcemia** [@walker_2022].
+
+#### PTH-Dependent Hypercalcemia
+
+**Primary hyperparathyroidism (PHPT)** accounts for more than 90% of outpatient hypercalcemia and arises from a solitary benign parathyroid adenoma (80--85%), multiglandular hyperplasia (10--15%, sometimes linked to MEN1 or MEN2A syndromes), or rarely parathyroid carcinoma ($<1\%$) [@bilezikian_2022]. Autonomous PTH hypersecretion drives chronic mild-to-moderate hypercalcemia (typically 10.5--12.0 mg/dL), **hypophosphatemia** (from proximal tubular NaPi-2a/2c inhibition), elevated $1,25(\text{OH})_2\text{D}$, and normal-to-elevated urinary calcium excretion (because the massively increased filtered calcium load overwhelms PTH's distal reabsorptive enhancement). While classic textbook PHPT manifests as "stones, bones, groans, and psychiatric moans" (nephrolithiasis, osteitis fibrosa cystica, cortical bone loss at the distal radius---evaluated via dual-energy X-ray absorptiometry in the *BMD Examination* chapter), most modern cases are detected incidentally on routine chemistry panels.
+
+The critical mimic that every internist must exclude before referring a patient for neck surgery is **familial hypocalciuric hypercalcemia (FHH)** [@bilezikian_2022; @christensen_2008]. Caused by autosomal dominant inactivating mutations in *CASR* (FHH1, >65%), *GNA11* (FHH2), or *AP2S1* (FHH3), FHH produces lifelong, benign, asymptomatic mild hypercalcemia with normal or mildly elevated PTH and characteristically **blunted urinary calcium excretion** ($\text{CCCR} < 0.01$). Parathyroidectomy does not cure FHH and exposes the patient to needless surgical morbidity. Two additional PTH-dependent entities complete the differential: **chronic lithium therapy**, which desensitizes the parathyroid CaSR and shifts the set-point rightward (closely mimicking FHH or PHPT), and **tertiary hyperparathyroidism**, in which long-standing secondary hyperplasia in end-stage kidney disease or post-transplant patients transforms into autonomous hypercalcemic PTH secretion [@walker_2022].
+
+#### PTH-Independent Hypercalcemia
+
+Among hospitalized and emergency department patients, **hypercalcemia of malignancy (HCM)** is the dominant PTH-independent etiology and carries a grave short-term prognosis [@stewart_2005; @el_hajj_fuleihan_2023]. Malignancy elevates serum calcium through three distinct biological mechanisms:
+
+1. **Humoral Hypercalcemia of Malignancy ($\sim 80\%$):** Squamous cell carcinomas (lung, head and neck, esophagus, cervix), renal cell carcinoma, urothelial carcinoma, and ovarian tumors secrete **parathyroid hormone-related protein (PTHrP)** into the circulation [@stewart_2005]. Because the amino-terminal 13 residues of PTHrP share homology with native PTH, PTHrP activates the shared PTH1R receptor in bone and kidney, driving rampant osteoclastic resorption, distal calcium retention, and hypophosphatemia. Unlike native PTH, however, PTHrP poorly stimulates renal $1\alpha$-hydroxylase, so **$1,25(\text{OH})_2\text{D}$ levels remain low or normal**, while endogenous PTH is deeply suppressed.
+2. **Local Osteolytic Hypercalcemia ($\sim 20\%$):** Characteristic of **multiple myeloma** (a key CRAB diagnostic criterion [@rajkumar_2014]) and metastatic **breast cancer**, malignant plasma cells or tumor cells in the bone marrow release osteoclast-activating cytokines (RANKL, MIP-1$\alpha$, IL-6, TNF-$\alpha$) while secreting Dickkopf-1 (DKK1) to block osteoblastic bone repair. Both PTH and PTHrP are suppressed, and serum phosphate is normal or elevated (especially if myeloma cast nephropathy reduces eGFR).
+3. **Calcitriol-Mediated Hypercalcemia ($<1\%$ of cancers, but pivotal in Indonesia):** Lymphomas (Hodgkin and non-Hodgkin) and, critically in Indonesian clinical practice, **granulomatous infections---above all pulmonary, miliary, and extrapulmonary tuberculosis (TB)**---as well as sarcoidosis and disseminated fungal infections (histoplasmosis, cryptococcosis), harbor activated tissue macrophages that ectopically express **$1\alpha$-hydroxylase** [@sharma_2000; @tebben_2016]. Unlike renal $1\alpha$-hydroxylase, macrophage $1\alpha$-hydroxylase lacks negative feedback inhibition by hypercalcemia, suppressed PTH, or elevated FGF23. Consequently, ordinary vitamin D stores (or even modest sunlight exposure and routine vitamin D supplements) are converted unchecked into massive amounts of **$1,25(\text{OH})_2\text{D}$**, causing avid intestinal calcium and phosphate absorption, hypercalciuria, and severe hypercalcemia that responds dramatically to **systemic corticosteroids** [@tebben_2016].
+
+Other PTH-independent causes include **exogenous vitamin D toxicity** (elevated 25(OH)D, typically $>150\text{ ng/mL}$, from unregulated high-dose supplementation), **calcium--alkali (milk--alkali) syndrome** (triad of hypercalcemia, metabolic alkalosis, and AKI from heavy calcium carbonate antacid/supplement ingestion), **thyrotoxicosis** (direct thyroid hormone stimulation of osteoclastic turnover; see the *Endocrine & Metabolism* chapter), **adrenal insufficiency** (hemoconcentration plus enhanced proximal tubular calcium reabsorption), **prolonged immobilization** in young patients or Paget's disease, and **vitamin A intoxication** [@walker_2022].
+
+### Hypocalcemia: PTH Deficiency Versus PTH Resistance and Chelation
+
+Evaluating true hypocalcemia (low ionized $\text{Ca}^{2+}$) likewise begins with **intact PTH** paired with serum **magnesium** and **phosphate** [@shoback_2008; @khan_2022].
+
+#### Low or Inappropriately Normal PTH (Hypoparathyroidism)
+
+By far the most frequent cause on Indonesian general surgery and internal medicine wards is **postsurgical hypoparathyroidism** following total thyroidectomy for multinodular goiter or differentiated thyroid carcinoma (see also @haugen_2016), parathyroidectomy, or radical neck dissection, accounting for roughly 75% of all hypoparathyroidism cases [@khan_2022]. Accidental excision, thermal injury, or devascularization of the four tiny parathyroid glands precipitates an abrupt drop in PTH within 24--48 hours; because PTH's phosphaturic signal vanishes, patients develop the classic biochemical signature of **hypocalcemia with hyperphosphatemia** and low $1,25(\text{OH})_2\text{D}$. Non-surgical causes include autoimmune parathyroid destruction (isolated or within APS-1), infiltrative disease (hemochromatosis, Wilson disease, neck irradiation), activating *CASR* mutations (autosomal dominant hypocalcemia), and the paramount reversible ward mimic: **severe hypomagnesemia ($\text{Mg}^{2+} < 1.0\text{--}1.2\text{ mg/dL}$)**, which induces reversible functional hypoparathyroidism and end-organ PTH resistance [@de_baaij_2015; @khan_2022].
+
+#### Appropriately Elevated PTH (Secondary Hyperparathyroidism)
+
+When intact parathyroid glands respond appropriately to hypocalcemia, PTH climbs sharply. In **vitamin D deficiency** (low 25(OH)D) or impaired renal $1\alpha$-hydroxylation in **CKD**, intestinal calcium absorption falters; in pure nutritional vitamin D deficiency, the high PTH induces renal phosphate wasting, yielding **hypocalcemia with hypophosphatemia**, whereas in advanced CKD, falling GFR traps phosphate, yielding **hypocalcemia with hyperphosphatemia** [@shoback_2008]. Several acute hospital emergencies deplete ionized calcium through **extravascular sequestration or intravascular chelation**: severe **acute pancreatitis** releases pancreatic lipase that hydrolyzes retroperitoneal fat into free fatty acids, which precipitate with $\text{Ca}^{2+}$ as insoluble calcium soaps (**saponification**) [@de_madaria_2022]; **massive blood transfusion** delivers citrate anticoagulant faster than hepatic clearance, chelating free $\text{Ca}^{2+}$ [@marino]; **tumor lysis syndrome (TLS)** and **rhabdomyolysis** flood plasma with intracellular phosphate that precipitates calcium--phosphate salts into tissues [@howard_2011]; and potent antiresorptives (**zoledronic acid** or **denosumab**) administered to vitamin D-deficient or CKD patients halt skeletal calcium efflux abruptly [@el_hajj_fuleihan_2023]. Finally, after parathyroidectomy (or thyroidectomy in severe Graves' disease), chronically starved bone can reverse from net resorption to ravenous osteoblastic mineralization, pulling massive quantities of **$\text{Ca}^{2+}$, $\text{PO}_4^{3-}$, and $\text{Mg}^{2+}$** simultaneously out of the circulation---the dramatic **hungry bone syndrome** [@witteveen_2013].
+
+| Clinical Entity | Serum $\text{Ca}^{2+}$ | Intact PTH | Serum $\text{PO}_4^{3-}$ | 25(OH)D / $1,25(\text{OH})_2\text{D}$ | Urinary $\text{Ca}^{2+}$ & Indonesian Clinical Context |
+| :--- | :--- | :--- | :--- | :--- | :--- |
+| **Primary Hyperparathyroidism** | High | High / Inapp. Normal | Low / Low-Normal | Normal / High | High ($\text{CCCR} > 0.02$); nephrolithiasis, distal radial bone loss |
+| **FHH (*CASR* Loss-of-Function)** | Mildly High | Normal / Mildly High | Normal / Low-Normal | Normal / Normal | **Very Low ($\text{CCCR} < 0.01$)**; benign lifelong, avoid surgery |
+| **Humoral HCM (PTHrP)** | High / Crisis | **Suppressed** | Low | Normal / Low-Normal | High; squamous lung/cervix/head-neck or renal cancer; elevated PTHrP |
+| **Osteolytic HCM (Myeloma / Breast)** | High / Crisis | **Suppressed** | Normal / High | Normal / Low | High; CRAB lytic lesions, AKI, paraproteinemia [@rajkumar_2014] |
+| **TB / Granulomatous / Lymphoma** | Mod--High | **Suppressed** | Normal / High-Normal | Normal / **Markedly High** | **Very High**; ectopic macrophage $1\alpha$-hydroxylase; **steroid-responsive** |
+| **Vitamin D Intoxication** | Mod--High | **Suppressed** | High-Normal / High | **Very High** / Normal--High | High; unmonitored mega-dose vitamin D supplements |
+| **Postsurgical Hypoparathyroidism** | Low / Acute | **Low** | **High** | Normal / Low | Low; post-thyroidectomy for goiter/thyroid cancer (very common in Indonesia) |
+| **Severe Hypomagnesemia** | Low (Refractory) | **Low / Inapp. Normal** | Normal / Low | Normal / Low | Low; PPI, diarrhea, alcohol, aminoglycosides; resists Ca until $\text{Mg}^{2+}$ repleted |
+| **Vitamin D Deficiency** | Low / Normal | **High** | **Low** | **Low** / Variable | Very Low; indoor lifestyle, malabsorption, chronic anticonvulsants |
+| **Hungry Bone Syndrome** | **Severely Low** | Low--Normal (post-op) | **Severely Low** | Variable | Very Low; post-parathyroidectomy/Graves' surgery; concomitant hypo-$\text{Mg}^{2+}$ |
+| **TLS / Acute Pancreatitis / Citrate** | Low / Acute | **High** | **High** (TLS) / Var. | Normal / Low | Low; Ca--P tissue deposition (TLS), fat saponification, massive transfusion |
+
+: Comprehensive biochemical differentiation of hypercalcemia and hypocalcemia syndromes with Indonesian clinical correlations [@walker_2022; @bilezikian_2022; @khan_2022; @tebben_2016]. {#tbl-ca-differential .striped .hover tbl-colwidths="[22,12,15,13,16,22]"}
+
+---
+
+## Disorders of Phosphate and Magnesium Homeostasis {#sec-divalent-phosphate-magnesium}
+
+### Hypophosphatemia and Hyperphosphatemia
+
+Serum inorganic phosphate (normal adult range 2.5--4.5 mg/dL; 0.81--1.45 mmol/L) fluctuates more widely than serum calcium in response to meals, circadian rhythm, and insulin activity. Clinically significant **hypophosphatemia** ($<2.5\text{ mg/dL}$; severe $<1.0\text{--}1.5\text{ mg/dL}$) stems from three pathophysiologic mechanisms [@imel_2012; @da_silva_2020]:
+
+1. **Acute Intracellular Redistribution (Most Common in ICU/Wards):** Driven by insulin or intracellular alkalosis stimulating phosphofructokinase and glycolysis, shifting phosphate abruptly into cells. Prime triggers include **refeeding syndrome** in malnourished TB, oncology, or elderly patients [@da_silva_2020]; **recovery phase of diabetic ketoacidosis (DKA)** once insulin therapy begins (where baseline total-body phosphate depletion is unmasked rapidly; see @umpierrez_2024); **severe acute respiratory alkalosis** (e.g., Gram-negative sepsis, mechanical hyperventilation, hepatic encephalopathy, salicylate toxicity, where intracellular $\text{CO}_2$ efflux raises intracellular pH and accelerates glycolysis); and **hungry bone syndrome** [@witteveen_2013].
+2. **Renal Phosphate Wasting (Low $\text{TmP/GFR}$ or $\text{FE}_{\text{PO}_4} > 5\%$ during hypophosphatemia):** Divided into **PTH-mediated** (primary or secondary hyperparathyroidism), **FGF23-mediated** (X-linked hypophosphatemia [XLH], **tumor-induced osteomalacia [TIO]** caused by tiny benign phosphaturic mesenchymal tumors, and **intravenous ferric carboxymaltose** infusions that inhibit proteolytic cleavage of intact FGF23 [@wolf_2020]), and **intrinsic proximal tubulopathy (Fanconi syndrome)**. In Indonesia, **tenofovir disoproxil fumarate (TDF)**---widely deployed in first-line antiretroviral regimens for HIV and chronic hepatitis B---is an indispensable ward cause of acquired Fanconi syndrome, alongside multiple myeloma light chains, ifosfamide, and aminoglycosides [@hall_2011].
+3. **Decreased Intestinal Absorption:** Chronic diarrhea, steatorrhea, vitamin D deficiency, alcoholism, and chronic heavy use of aluminum- or magnesium-containing antacids that bind dietary phosphate in the gut lumen.
+
+**Hyperphosphatemia** ($>4.5\text{ mg/dL}$) occurs whenever renal phosphate clearance cannot keep pace with endogenous cellular release or exogenous load [@howard_2011; @blaine_2015]. Chronic hyperphosphatemia is overwhelmingly a manifestation of **CKD stage G4--G5D** (where nephron loss eventually overwhelms massive FGF23 and PTH compensation; see *CKD Systemic Complications*). Acute, life-threatening hyperphosphatemia arises from **massive cellular lysis**---most dramatically **tumor lysis syndrome (TLS)** following cytotoxic chemotherapy or corticosteroids in high-grade lymphomas and acute leukemias [@cairo_2004; @howard_2011], **rhabdomyolysis**, or severe hemolysis---as well as **hypoparathyroidism** (loss of PTH-mediated phosphaturia) and **exogenous phosphate poisoning** (especially oral or rectal sodium phosphate bowel-cleansing solutions in older adults or patients with CKD, causing acute phosphate nephropathy).
+
+### Hypomagnesemia and Hypermagnesemia
+
+Because less than 1% of total body magnesium resides in plasma, **normomagnesemia does not exclude severe intracellular magnesium depletion**, yet frank **hypomagnesemia** ($<1.7\text{ mg/dL}$ or $<0.70\text{ mmol/L}$) guarantees substantial whole-body deficit [@de_baaij_2015; @marino]. Diagnostic clarity hinges on distinguishing **gastrointestinal loss/malabsorption** ($\text{FE}_{\text{Mg}} < 2\%$) from **renal magnesium wasting** ($\text{FE}_{\text{Mg}} \ge 2\text{--}4\%$ despite hypomagnesemia and preserved GFR) [@elisaf_1995].
+
+Gastrointestinal magnesium depletion arises from chronic **secretory or tropical infectious diarrhea**, malabsorption, short bowel syndrome, acute pancreatitis (saponification), and---with surging frequency across internal medicine clinics---**long-term proton pump inhibitor (PPI) therapy** (omeprazole, lansoprazole, esomeprazole, pantoprazole) [@william_2014; @de_baaij_2015]. PPIs raise luminal colonic pH and downregulate active intestinal **TRPM6/TRPM7** absorption without injuring the kidney; thus, patients with PPI-induced hypomagnesemia exhibit appropriately suppressed urinary magnesium excretion ($\text{FE}_{\text{Mg}} < 2\%$) and recover promptly once the PPI is discontinued or substituted with an $\text{H}_2$-receptor antagonist [@william_2014].
+
+Renal magnesium wasting reflects either disruption of TAL paracellular claudin-16/19 reabsorption or inhibition of DCT transcellular TRPM6 channels [@de_baaij_2015]. High-yield culprits include **loop and thiazide diuretics**, **aminoglycosides** (gentamicin, amikacin---commonly used in septic ICU patients and multidrug-resistant TB regimens, which activate TAL CaSR and cause toxic tubular magnesium wasting), **cisplatin and carboplatin** (direct distal tubular necrosis persisting months after chemotherapy), **calcineurin inhibitors** (tacrolimus and cyclosporine in kidney transplant recipients, which downregulate TRPM6), **anti-EGFR monoclonal antibodies** (cetuximab), **uncontrolled osmotic diuresis** in diabetes mellitus, **chronic alcohol use** (inducing reversible proximal/TAL tubular dysfunction plus poor intake), post-obstructive diuresis, and inherited tubulopathies (**Gitelman syndrome**---inactivating *SLC12A3*/NCC mutations causing hypokalemia, metabolic alkalosis, hypomagnesemia, and **hypocalciuria**---versus **Bartter syndrome**, which mimics loop diuretics with **hypercalciuria**).
+
+Finally, **hypermagnesemia** ($>2.6\text{ mg/dL}$ or $>1.05\text{ mmol/L}$) is virtually never seen with normal kidneys unless a massive exogenous load overwhelms filtration capacity [@de_baaij_2015]. Almost every clinical case falls into one of two scenarios: (1) **iatrogenic $\text{MgSO}_4$ infusion overdose** during preeclampsia/eclampsia seizure prophylaxis (especially if oliguria or AKI develops during labor or peripartum sepsis), or (2) **unsupervised ingestion of magnesium-containing antacids (magnesium hydroxide) or laxatives** in an elderly patient or CKD stage G4--G5 patient with slowed gastrointestinal motility [@marino].
+
+| Divalent Disorder | Primary Mechanism | Classic Ward / ICU Triggers & Indonesian Context | Key Diagnostic Clues |
+| :--- | :--- | :--- | :--- |
+| **Hypophosphatemia (Redistribution)** | Insulin surge or intracellular alkalosis driving glycolysis | **Refeeding syndrome** (cachectic TB, oncology, elderly), DKA recovery, severe respiratory alkalosis, hungry bone | Rapid plunge over Days 1--4; low urinary $\text{PO}_4^{3-}$ ($\text{FE}_{\text{PO}_4} < 5\%$); check CK & diaphragm strength |
+| **Hypophosphatemia (Renal Wasting)** | Proximal NaPi-2a/2c loss (PTH, FGF23, or Fanconi injury) | **TDF in HIV/HBV**, primary hyperparathyroidism, **IV ferric carboxymaltose**, TIO, myeloma Fanconi | $\text{FE}_{\text{PO}_4} > 5\%$ (or low $\text{TmP/GFR}$) despite low serum $\text{PO}_4^{3-}$; normoglycemic glycosuria in Fanconi |
+| **Hyperphosphatemia** | Impaired GFR excretion or explosive intracellular release | CKD G4--G5D, AKI, **Tumor Lysis Syndrome**, rhabdomyolysis, hypoparathyroidism, oral $\text{NaPO}_4$ laxatives | High $\text{Ca} \times \text{P}$ product ($>55\text{--}60\text{ mg}^2/\text{dL}^2$); secondary hypocalcemia; high uric acid/LDH/$\text{K}^+$ in TLS |
+| **Hypomagnesemia (GI / Extrarenal)** | Impaired intestinal absorption or enteric fluid loss | **Long-term PPI use**, chronic tropical diarrhea, malabsorption, pancreatitis, alcoholism/malnutrition | **$\text{FE}_{\text{Mg}} < 2\%$** (urine collected *before* IV Mg); coexisting refractory hypo-$\text{K}^+$ and hypo-$\text{Ca}^{2+}$ |
+| **Hypomagnesemia (Renal Wasting)** | TAL claudin-16/19 voltage collapse or DCT TRPM6 blockade | **Loop/thiazide diuretics**, **aminoglycosides**, **cisplatin**, tacrolimus, cetuximab, alcohol, DKA/osmotic diuresis, Gitelman | **$\text{FE}_{\text{Mg}} \ge 2\text{--}4\%$** with preserved GFR; QTc prolongation and risk of *torsades de pointes* |
+| **Hypermagnesemia** | Reduced renal excretion plus exogenous Mg load | **Obstetric $\text{MgSO}_4$ toxicity** (preeclampsia + oliguria), Mg-antacids/laxatives in CKD or constipated elders | Dose-dependent progression: **absent DTRs** (7--10 mg/dL) $\rightarrow$ respiratory paralysis & AV block ($>12\text{ mg/dL}$) |
+
+: Pathophysiologic classification and bedside triggers of phosphate and magnesium disorders [@blaine_2015; @de_baaij_2015; @da_silva_2020; @cairo_2004]. {#tbl-po4-mg-summary .striped .hover tbl-colwidths="[20,22,30,28]"}
+
+---
+
+## Quantitative Laboratory Interpretation and Worked Bedside Equations {#sec-divalent-equations}
+
+Precision in divalent ion medicine demands moving past raw chemistry printouts. Four quantitative equations---paired with a critical appraisal of their physiological pitfalls---prevent the most common diagnostic and dosing errors in internal medicine and critical care.
+
+### 1. Albumin-Corrected Calcium (Payne Formula) Versus Direct Ionized Calcium
+
+Payne and colleagues derived the classic linear adjustment to estimate total serum calcium when albumin deviates from 4.0 g/dL [@payne_1973]:
+
+$$\text{Ca}_{\text{corrected}}\;(\text{mg/dL}) = \text{Ca}_{\text{measured}}\;(\text{mg/dL}) + 0.8 \times \bigl(4.0 - \text{Albumin}\;[\text{g/dL}]\bigr)$$
+
+In SI units, the parallel approximation is $\text{Ca}_{\text{corrected}}\;(\text{mmol/L}) = \text{Ca}_{\text{measured}} + 0.02 \times (40 - \text{Albumin}\;[\text{g/L}])$. However, modern large-scale validation studies have exposed major limitations of Payne's formula [@lian_2018; @pekar_2020]. Because calcium--albumin binding affinity varies with albumin concentration, blood pH, free fatty acids, uremic anions, and immunoglobulin paraproteins, the fixed 0.8 coefficient **systematically overestimates calcium status in severe hypoalbuminemia, ICU critical illness, and CKD**---sometimes misclassifying normocalcemic or even hypocalcemic patients as hypercalcemic, and occasionally missing true **pseudohypercalcemia** in multiple myeloma (where monoclonal IgG or IgM binds calcium avidly while ionized $\text{Ca}^{2+}$ remains completely normal) [@pekar_2020; @lian_2018]. Consequently, Payne's equation serves only as an outpatient screening heuristic when serum albumin is modestly reduced and pH is normal; **direct measurement of ionized $\text{Ca}^{2+}$** (normal 1.15--1.30 mmol/L, or 4.6--5.2 mg/dL) on an anaerobic heparinized blood gas specimen is mandatory in the ICU, CKD, acid--base disorders, and dysproteinemias [@marino; @pekar_2020].
+
+::: {.callout-tip}
+## Worked Example 1: Albumin Correction vs. Ionized Calcium and pH Shift
+**Scenario:** A 62-year-old Indonesian man with IgG multiple myeloma and acute confusion has total serum $\text{Ca} = 11.4\text{ mg/dL}$, serum albumin $= 2.0\text{ g/dL}$, and arterial $\text{pH} = 7.40$.
+
+1. **Step 1 (Albumin Deficit):** $4.0 - 2.0 = 2.0\text{ g/dL}$.
+2. **Step 2 (Payne Adjustment):** $0.8 \times 2.0 = 1.6\text{ mg/dL}$.
+3. **Step 3 (Corrected Total Calcium):** $\text{Ca}_{\text{corrected}} = 11.4 + 1.6 = \mathbf{13.0\text{ mg/dL}}$ ($\approx 3.25\text{ mmol/L}$).
+4. **Step 4 (Bedside Verification & pH Caution):** Because both hypoalbuminemia and monoclonal IgG can distort protein-bound calcium, an anaerobic ionized $\text{Ca}^{2+}$ is drawn immediately and returns **1.68 mmol/L** (normal 1.15--1.30 mmol/L), confirming true severe hypercalcemia rather than paraprotein pseudohypercalcemia. Note also the pH rule: if this patient had acute respiratory alkalosis ($\text{pH} = 7.60$, a $+0.20$ rise), increased albumin binding would lower ionized $\text{Ca}^{2+}$ by roughly $2 \times 0.05 = 0.10\text{ mmol/L}$ without altering total calcium.
+:::
+
+### 2. Calcium-to-Creatinine Clearance Ratio (CCCR)
+
+To separate **primary hyperparathyroidism** from **familial hypocalciuric hypercalcemia (FHH)** before committing a patient to parathyroidectomy, calculate the dimensionless calcium-to-creatinine clearance ratio from a 24-hour urine collection (with simultaneous serum values in identical units, e.g., all mg/dL) after confirming vitamin D sufficiency and withholding thiazides or lithium [@bilezikian_2022; @christensen_2008]:
+
+$$\text{CCCR} = \frac{U_{\text{Ca}} \times S_{\text{Cr}}}{S_{\text{Ca}} \times U_{\text{Cr}}}$$
+
+* **$\text{CCCR} < 0.01$:** Strongly suggests **FHH** ($\sim 80\%$ sensitivity, $>88\%$ specificity); proceed to family screening and *CASR*/*GNA11*/*AP2S1* genetic testing rather than surgery.
+* **$\text{CCCR} > 0.02$:** Typical of **primary hyperparathyroidism** (surgical evaluation if guideline criteria are met).
+* **$\text{CCCR}$ 0.01--0.02 (Indeterminate Gray Zone):** Approximately 20% of FHH and PHPT cases overlap here; exclude concomitant vitamin D deficiency or low dietary calcium intake and consider genetic testing before surgery [@christensen_2008].
+
+::: {.callout-tip}
+## Worked Example 2: Distinguishing FHH From Primary Hyperparathyroidism via CCCR
+**Scenario:** An asymptomatic 34-year-old woman has persistent mild hypercalcemia ($S_{\text{Ca}} = 10.9\text{ mg/dL}$), intact PTH $72\text{ pg/mL}$, 25(OH)D $36\text{ ng/mL}$, and $S_{\text{Cr}} = 0.8\text{ mg/dL}$. A 24-hour urine collection (2.0 L) shows $U_{\text{Ca}} = 4.5\text{ mg/dL}$ ($90\text{ mg/24 h}$) and $U_{\text{Cr}} = 65\text{ mg/dL}$ ($1300\text{ mg/24 h}$).
+
+1. **Numerator:** $U_{\text{Ca}} \times S_{\text{Cr}} = 4.5 \times 0.8 = 3.60$.
+2. **Denominator:** $S_{\text{Ca}} \times U_{\text{Cr}} = 10.9 \times 65 = 708.5$.
+3. **Calculate CCCR:**
+   $$\text{CCCR} = \frac{3.60}{708.5} = \mathbf{0.0051}$$
+4. **Clinical Decision:** Because $\text{CCCR} = 0.0051 < 0.01$ in a vitamin D-replete patient off thiazides, **FHH** is highly probable. **Cancel surgical referral**, check serum calcium in first-degree relatives, and pursue genetic confirmation. (Contrast this with a PHPT patient showing $S_{\text{Ca}} = 11.2$, $S_{\text{Cr}} = 0.9$, $U_{\text{Ca}} = 22$, $U_{\text{Cr}} = 70$: $\text{CCCR} = (22 \times 0.9) / (11.2 \times 70) = 19.8 / 784.0 = \mathbf{0.0253} > 0.02$.)
+:::
+
+### 3. Fractional Excretion of Magnesium ($\text{FE}_{\text{Mg}}$) With the 0.7 Ultrafilterable Factor
+
+Unlike sodium, approximately 30% of serum magnesium is bound to plasma proteins and does not cross the glomerular filtration barrier. Therefore, calculating $\text{FE}_{\text{Mg}}$ requires multiplying serum magnesium by **0.7** to represent the filterable fraction [@elisaf_1995; @de_baaij_2015]:
+
+$$\text{FE}_{\text{Mg}}\;(\%) = \frac{U_{\text{Mg}} \times S_{\text{Cr}}}{(0.7 \times S_{\text{Mg}}) \times U_{\text{Cr}}} \times 100$$
+
+Always collect the spot urine sample **before** administering intravenous magnesium, because IV boluses transiently flood the renal threshold and falsely elevate $\text{FE}_{\text{Mg}}$. In a hypomagnesemic patient with preserved renal function, **$\text{FE}_{\text{Mg}} < 2\%$** confirms avid renal conservation pointing to **extrarenal/GI loss** (e.g., PPI use, chronic diarrhea), whereas **$\text{FE}_{\text{Mg}} \ge 2\text{--}4\%$** (definitively $>4\%$) proves **inappropriate renal magnesium wasting** (e.g., cisplatin, aminoglycosides, loop/thiazide diuretics, tacrolimus) [@elisaf_1995; @william_2014].
+
+::: {.callout-tip}
+## Worked Example 3: Localizing Magnesium Loss With $\text{FE}_{\text{Mg}}$
+**Patient A (Post-Cisplatin Oncology Ward):** $S_{\text{Mg}} = 1.0\text{ mg/dL}$, $S_{\text{Cr}} = 1.0\text{ mg/dL}$, spot $U_{\text{Mg}} = 4.2\text{ mg/dL}$, $U_{\text{Cr}} = 80\text{ mg/dL}$.
+$$\text{FE}_{\text{Mg}} = \frac{4.2 \times 1.0}{(0.7 \times 1.0) \times 80} \times 100 = \frac{4.2}{56.0} \times 100 = \mathbf{7.5\%} \quad (\text{Renal wasting})$$
+
+**Patient B (Chronic Omeprazole User With Watery Diarrhea):** $S_{\text{Mg}} = 1.0\text{ mg/dL}$, $S_{\text{Cr}} = 0.9\text{ mg/dL}$, spot $U_{\text{Mg}} = 0.6\text{ mg/dL}$, $U_{\text{Cr}} = 90\text{ mg/dL}$.
+$$\text{FE}_{\text{Mg}} = \frac{0.6 \times 0.9}{(0.7 \times 1.0) \times 90} \times 100 = \frac{0.54}{63.0} \times 100 = \mathbf{0.86\%} \quad (\text{Extrarenal / GI loss})$$
+:::
+
+### 4. Practical Indonesian Ampoule Conversions: $\text{MgSO}_4$ 20%/40% and Calcium Gluconate 10%
+
+Across Indonesian district and referral hospitals, intravenous magnesium sulfate heptahydrate ($\text{MgSO}_4 \cdot 7\text{H}_2\text{O}$, molecular weight $246.47\text{ g/mol}$) is ubiquitously stocked on obstetric and emergency carts in **25 mL vials of 20% ($5\text{ g}$/vial) and 40% ($10\text{ g}$/vial)** concentrations. Confusing 20% with 40% vials is a preventable, potentially fatal medication error.
+
+* **Fundamental $\text{MgSO}_4 \cdot 7\text{H}_2\text{O}$ Equivalence:**
+  $$1\text{ g}\;\text{MgSO}_4 \cdot 7\text{H}_2\text{O} = \frac{1000\text{ mg}}{246.47\text{ mg/mmol}} = \mathbf{4.06\text{ mmol}} = \mathbf{8.1\text{ mEq}}\;\text{Mg}^{2+} \approx 98.6\text{ mg elemental Mg}$$
+* **Calcium Salt Equivalence (10% Ampoules, 10 mL = 1 g salt):**
+  * **10% Calcium Gluconate (10 mL):** Contains **93 mg** (90--93 mg) elemental $\text{Ca}^{2+}$ = **2.32 mmol** = **4.65 mEq**. Safe for peripheral IV infusion.
+  * **10% Calcium Chloride (10 mL):** Contains **272 mg** elemental $\text{Ca}^{2+}$ = **6.8 mmol** = **13.6 mEq** ($\approx 3\times$ elemental calcium!). Highly vesicant---restrict strictly to **central venous access** or cardiac arrest resuscitation.
+
+::: {.callout-tip}
+## Worked Example 4: Bedside Preparation of $\text{MgSO}_4$ 40% and Continuous Calcium Drip
+1. **Preparing 2 g IV $\text{MgSO}_4$ (16.2 mEq / 8.1 mmol) From Indonesian Stocks:**
+   * Using **$\text{MgSO}_4$ 40%** ($0.4\text{ g/mL}$): $\text{Volume} = 2\text{ g} / 0.4\text{ g/mL} = \mathbf{5\text{ mL}}$ (dilute in 100 mL D5W or 0.9% NaCl).
+   * Using **$\text{MgSO}_4$ 20%** ($0.2\text{ g/mL}$): $\text{Volume} = 2\text{ g} / 0.2\text{ g/mL} = \mathbf{10\text{ mL}}$ (dilute in 100 mL D5W or 0.9% NaCl).
+   * **CKD Adjustment ($\text{eGFR} < 30\text{ mL/min/1.73 m}^2$):** Reduce the dose by **50%** $\rightarrow$ draw **2.5 mL of 40%** (or **5 mL of 20%**) $= 1\text{ g}$ ($8.1\text{ mEq}$), infuse slowly over 1--2 hours, and verify patellar DTRs and serum $\text{Mg}^{2+}$ before repeating [@marino].
+2. **Preparing a Continuous Calcium Gluconate Drip for Post-Thyroidectomy Tetany (60 kg Patient):**
+   * Mix **10 ampoules ($100\text{ mL} = 10\text{ g}$)** of 10% Calcium Gluconate ($10 \times 93\text{ mg} = 930\text{ mg}$ elemental Ca) into $900\text{ mL}$ of D5W $\rightarrow$ total volume $1000\text{ mL}$ at **$0.93\text{ mg/mL}$** elemental Ca.
+   * Target starting infusion of $1.0\text{ mg/kg/h} = 60\text{ mg/h}$: pump rate $= 60 / 0.93 \approx \mathbf{65\text{ mL/h}}$ (commonly initiated at $50\text{ mL/h} = 46.5\text{ mg/h}$ and titrated q4--6h to keep ionized $\text{Ca}^{2+}$ between 1.00 and 1.15 mmol/L).
+:::
+
+---
+
+## Emergency and Subacute Management Protocols {#sec-divalent-management}
+
+### Hypercalcemic Crisis ($\text{Ca}_{\text{corr}} > 14\text{ mg/dL}$ or Acute Symptomatic Moderate Hypercalcemia)
+
+Effective resuscitation of hypercalcemic crisis unfolds in a disciplined sequence targeting intravascular volume, osteoclastic bone flux, and etiology-specific mechanisms [@walker_2022; @el_hajj_fuleihan_2023]:
+
+1. **Aggressive Isotonic Saline Resuscitation (Immediate, Hours 0--24):** Virtually every patient in hypercalcemic crisis is profoundly volume contracted from hypercalcemia-induced AVP resistance and vomiting. Begin with **0.9% NaCl** at 1000 mL over 1--2 hours, followed by 200--300 mL/h titrated to clinical perfusion, bedside lung/IVC POCUS (see the *Volume Status Assessment* chapter), and a target urine output of **100--150 mL/h** [@walker_2022; @marino]. Restoring intravascular volume increases GFR and inhibits proximal tubular $\text{Na}^+$/$\text{Ca}^{2+}$ co-reabsorption, lowering serum calcium by 1.0--2.0 mg/dL within 24 hours. **Do NOT administer routine loop diuretics (furosemide)** prior to achieving euvolemia; furosemide exacerbates hypovolemia, worsens prerenal AKI, and depletes $\text{K}^+$ and $\text{Mg}^{2+}$ [@legrand_2008]. Reserve IV furosemide strictly for patients who develop pulmonary congestion or overt volume overload during hydration (e.g., concomitant heart failure or CKD).
+2. **Definitive Antiresorptive Blockade (Start Within Hours 1--6):** Because saline alone rarely normalizes severe malignancy-driven hypercalcemia, administer an intravenous antiresorptive immediately once baseline renal function is reviewed [@el_hajj_fuleihan_2023]. **Zoledronic acid 4 mg IV over 15--30 minutes** is the standard first-line bisphosphonate in Indonesian BPJS referral oncology centers, achieving superior normocalcemia rates and longer durability than pamidronate (60--90 mg IV over 2--4 hours) [@major_2001]. Its therapeutic onset requires **48--72 hours** (nadir at Days 4--7). Adjust zoledronate dosing in moderate renal impairment ($\text{CrCl}$ 30--60 mL/min: 3.0--3.5 mg; extend infusion to 30 min) and **avoid zoledronate if $\text{eGFR} < 30\text{--}35\text{ mL/min}$** due to acute tubular necrosis and collapsing glomerulopathy risk. In severe CKD ($\text{eGFR} < 30$) or bisphosphonate-refractory HCM, the 2023 Endocrine Society guideline recommends **denosumab 120 mg SC** (a RANKL monoclonal antibody cleared independently of the kidneys), while vigilantly monitoring for delayed severe hypocalcemia (especially in CKD or vitamin D deficiency) [@el_hajj_fuleihan_2023].
+3. **Rapid Bridge Therapy With Calcitonin (Hours 0--48, When Available):** Where salmon calcitonin is stocked, administer **4 IU/kg SC or IM every 12 hours** (up to 8 IU/kg q6--12h) alongside saline and zoledronate for patients with $\text{Ca} > 14\text{ mg/dL}$ and altered mental status [@el_hajj_fuleihan_2023]. Calcitonin acts within **4--6 hours** (lowering calcium by 1--2 mg/dL) to bridge the 48-hour latency of bisphosphonates, but receptor downregulation induces **tachyphylaxis within 48 hours**, making prolonged dosing futile.
+4. **Etiology-Targeted Corticosteroids (Granulomatous TB and Lymphoma):** Whenever hypercalcemia is mediated by ectopic macrophage $1\alpha$-hydroxylase---most notably **pulmonary or miliary tuberculosis**, sarcoidosis, or lymphoma---systemic glucocorticoids (**prednisone 20--40 mg/day PO** or **hydrocortisone 200--300 mg/day IV** in divided doses) inhibit $1\alpha$-hydroxylase transcription and gut calcium absorption, normalizing serum calcium within **2--5 days** while definitive anti-TB chemotherapy or antineoplastic therapy takes effect [@tebben_2016; @sharma_2000].
+5. **Urgent Low-Calcium Hemodialysis:** Indicated immediately for life-threatening hypercalcemia ($\text{Ca} > 16\text{--}18\text{ mg/dL}$, coma, malignant arrhythmias) complicated by **oliguria/anuria, advanced renal failure, or severe heart failure** precluding aggressive saline resuscitation [@walker_2022; @el_hajj_fuleihan_2023]. Use a calcium-free or low-calcium dialysate (0--1.0 mEq/L [0--0.5 mmol/L]) with continuous cardiac telemetry.
+
+### Acute Symptomatic Hypocalcemia
+
+Patients presenting with tetany, carpopedal spasm, laryngospasm, seizures, $\text{QTc} > 500\text{ ms}$, or acute ionized $\text{Ca}^{2+} < 0.80\text{--}0.90\text{ mmol/L}$ require immediate **10% Calcium Gluconate 10--20 mL (1--2 g = 93--186 mg elemental Ca)** diluted in 50--100 mL of D5W or 0.9% NaCl, infused slowly over **10--20 minutes** under ECG monitoring [@khan_2022; @shoback_2008]. Rapid push risks bradycardia, heart block, or hypotension (and potentiates digoxin toxicity). Because an intravenous bolus raises serum calcium for only 2--3 hours, follow with a **continuous calcium gluconate infusion** (0.5--1.5 mg/kg/h elemental calcium) in post-thyroidectomy, hungry bone, or refractory cases while simultaneously checking and **repleting serum magnesium** and initiating oral **calcium carbonate** (1500--2000 mg elemental Ca/day divided with meals) plus **calcitriol** (0.25--0.5 $\mu$g twice daily, bypassing impaired renal $1\alpha$-hydroxylation) [@khan_2022].
+
+### Refeeding Syndrome Prevention and Severe Hypophosphatemia Management
+
+Preventing refeeding syndrome is vastly safer than rescuing a crashing patient on Day 3. Under the **ASPEN 2020 Consensus Recommendations**, identify high-risk patients *prior* to starting calories (BMI $<16\text{ kg/m}^2$, weight loss $>7.5\%$ in 3 months or $>10\%$ in 6 months, negligible caloric intake for $>5\text{--}7$ days, or low baseline $\text{PO}_4^{3-}$, $\text{K}^+$, or $\text{Mg}^{2+}$) [@da_silva_2020]. Always administer **thiamine 200--300 mg IV before any dextrose or feeding** (to prevent acute Wernicke encephalopathy and lactic acidosis triggered by glucose-driven pyruvate dehydrogenase demand), initiate energy cautiously at **10--20 kcal/kg/day** (10 kcal/kg/day in extreme cachexia), restrict excess sodium/water, and monitor serum $\text{PO}_4^{3-}$, $\text{K}^+$, and $\text{Mg}^{2+}$ daily for the first 5 days, advancing calories by no more than 33% every 1--2 days only when electrolytes remain stable [@da_silva_2020] (see also the *Clinical Nutrition* chapter).
+
+For established hypophosphatemia, match route and intensity to severity and Indonesian drug availability:
+
+* **Mild-to-Moderate Asymptomatic ($\text{PO}_4^{3-}$ 1.5--2.4 mg/dL):** Prefer **oral phosphate repletion** (30--60 mmol/day, roughly 1000--2000 mg elemental phosphorus divided into 3--4 doses to limit osmotic diarrhea). In Indonesian district hospitals where commercial oral neutral sodium/potassium phosphate tablets are unavailable, **skim or whole cow's milk** provides a safe, physiological enteral phosphate bridge ($\approx 1\text{ mmol}$ or $31\text{ mg}$ phosphorus per 30 mL; thus 1 liter of milk delivers $\approx 32\text{ mmol}$ of bioavailable phosphate alongside calcium and protein). **NEVER administer commercial hypertonic sodium phosphate rectal enemas (e.g., Fleet enema) by mouth or nasogastric tube**---an unsafe improvisation linked to fatal hyperphosphatemia, hypocalcemic tetany, severe hypernatremia, and acute phosphate nephropathy!
+* **Severe ($\text{PO}_4^{3-} < 1.0\text{--}1.5\text{ mg/dL}$) or Symptomatic (Weaning Failure, Rhabdomyolysis, Hemolysis, Heart Failure):** Administer **intravenous potassium phosphate** (if $\text{K}^+ < 4.0\text{ mEq/L}$) or **sodium phosphate** (if $\text{K}^+ \ge 4.0\text{ mEq/L}$) at **0.16--0.32 mmol/kg** (typically 15--30 mmol) infused slowly over **4--6 hours** (maximum rate $\le 7.5\text{ mmol/h}$ via central line or slower peripherally) [@da_silva_2020; @marino]. Recheck serum $\text{PO}_4^{3-}$, $\text{K}^+$, and **ionized $\text{Ca}^{2+}$** 2--4 hours post-infusion, as rapid IV phosphate chelates circulating calcium and can precipitate acute hypocalcemia or soft-tissue calcification.
+
+### Severe Hypermagnesemia Crisis
+
+If serum $\text{Mg}^{2+} > 7\text{ mg/dL}$ or the patient develops absent DTRs, respiratory depression, hypotension, or cardiac conduction block: (1) **immediately discontinue all magnesium infusions, antacids, and laxatives**; (2) infuse **10% Calcium Gluconate 10--20 mL (1--2 g) IV over 5--10 minutes** as a direct physiological antagonist at the neuromuscular junction and cardiac membrane (reversing respiratory depression and AV block within minutes; repeat as needed); (3) if renal function is intact, administer **0.9% NaCl plus IV furosemide** to accelerate renal magnesium clearance; and (4) in patients with **CKD stage G4--G5, oliguric AKI, or serum $\text{Mg}^{2+} > 10\text{--}12\text{ mg/dL}$ with cardiorespiratory toxicity**, initiate **urgent hemodialysis** against a low-magnesium dialysate [@de_baaij_2015; @marino].
+
+---
+
+## Complex Clinical Syndromes, Special Populations, and Indonesian Ward Pitfalls {#sec-divalent-pitfalls}
+
+### Pulmonary and Disseminated Tuberculosis Presenting With Hypercalcemia
+
+In high-TB-burden regions such as Indonesia, a hospitalized adult with weight loss, pulmonary infiltrates, lymphadenopathy, and hypercalcemia (often 11.5--14.5 mg/dL) is reflexively presumed to harbor metastatic lung cancer or lymphoma. Yet active **pulmonary, miliary, or peritoneal tuberculosis** is a major curable cause of PTH-independent hypercalcemia, reported in 2--25% of TB cohorts depending on baseline vitamin D status and geographic sun exposure [@sharma_2000; @tebben_2016]. Granuloma macrophages express autonomous $1\alpha$-hydroxylase unchecked by PTH suppression, flooding plasma with **$1,25(\text{OH})_2\text{D}$** even when serum 25(OH)D is normal. Notably, hypercalcemia may worsen transiently during the first weeks of anti-TB therapy (a paradoxical immune reconstitution phenomenon) or after well-intentioned vitamin D supplementation. Recognizing elevated $1,25(\text{OH})_2\text{D}$ alongside suppressed PTH spares the patient inappropriate palliative labeling: pairing **isotonic saline** with a short course of **prednisone (20--40 mg/day)** alongside standard anti-TB regimens (noting that **rifampin** accelerates hepatic CYP3A4 clearance of corticosteroids, sometimes necessitating a slightly higher steroid dose) resolves hypercalcemia rapidly [@tebben_2016].
+
+### Tenofovir Disoproxil Fumarate (TDF)-Induced Fanconi Syndrome in HIV Care
+
+Tens of thousands of Indonesian adults living with HIV or chronic hepatitis B receive **tenofovir disoproxil fumarate (TDF)**. TDF is actively transported into renal proximal tubular cells via basolateral organic anion transporters (OAT1/OAT3) and excreted apically via MRP4; intracellular accumulation causes mitochondrial DNA depletion and selective proximal tubular toxicity [@hall_2011]. Patients often present insidiously after months or years of therapy with diffuse bone pain, proximal muscle weakness, pseudofractures (osteomalacia), and progressive hypophosphatemia. The diagnostic bedside triad of TDF Fanconi syndrome is **hypophosphatemia with high urinary phosphate wasting ($\text{FE}_{\text{PO}_4} > 5\%$)**, **normoglycemic glycosuria** (dipstick glucose $+2/+3$ despite normal blood glucose!), and **hypouricemia with normal anion gap metabolic acidosis** (proximal RTA). Early recognition is crucial: **switch TDF immediately to tenofovir alafenamide (TAF) or a non-tenofovir regimen** (e.g., abacavir/dolutegravir-based therapy per national guidelines) and supplement oral phosphate and vitamin D until tubular recovery occurs [@hall_2011].
+
+### The Refractory Hypokalemia and Hypocalcemia Trap of Occult Hypomagnesemia
+
+One of the most persistent ward frustrations occurs when a patient's serum potassium stays stubbornly at 2.7 mEq/L despite 120 mEq/day of KCl, or post-diarrheal tetany recurs minutes after each ampoule of calcium gluconate. The culprit is almost always **uncorrected hypomagnesemia** [@whang_1992; @huang_2007]. Inside distal nephron principal cells, cytosolic $\text{Mg}^{2+}$ normally plugs the inner vestibule of apical **ROMK** channels, limiting outward $\text{K}^+$ secretion; magnesium depletion unplugs ROMK, causing incessant renal potassium wasting that renders potassium supplementation futile (see also the *Potassium Disorders* chapter) [@huang_2007]. Simultaneously, hypomagnesemia paralyzes parathyroid chief cell G-proteins, shutting down PTH release and blunting bone/renal PTH responsiveness [@de_baaij_2015].
+
+Equally critical is the **pharmacokinetic trap of rapid IV magnesium replacement**: because the renal threshold for magnesium reabsorption sits right near normal plasma concentration and TAL paracellular transport saturates quickly, **up to 50% of a rapid IV $\text{MgSO}_4$ bolus is immediately excreted in the urine** before it can equilibrate into the slow-exchanging intracellular compartment [@marino; @de_baaij_2015]. A single 2 g IV bolus produces a transient reassuring lab spike 30 minutes later, only for serum $\text{Mg}^{2+}$ to plunge again by morning. True intracellular repletion requires **slow intravenous infusions (over 4--6 hours) repeated daily for 3--5 consecutive days**, paired with oral maintenance therapy once gastrointestinal losses and offending drugs (especially PPIs!) are addressed.
+
+### The Routine Furosemide Pitfall in Hypercalcemia
+
+Legacy house-staff habits often pair 0.9% NaCl with automatic IV furosemide ("saline diuresis") on Hour 1 of hypercalcemia management. A landmark systematic review demonstrated that **high-dose furosemide lacks controlled evidence of benefit in hypercalcemia** and historically succeeded only when paired with massive 6--10 L/day saline replacement under central venous pressure monitoring [@legrand_2008]. Administering furosemide to an under-resuscitated hypercalcemic patient aggravates hypovolemia, reduces GFR, intensifies proximal tubular calcium reabsorption, and precipitates severe hypokalemia and hypomagnesemia. Resuscitate to euvolemia with isotonic saline first, give zoledronate early, and unlock furosemide *only* if bedside lung ultrasound or JVP examination reveals fluid overload.
+
+### Tumor Lysis Syndrome (TLS) and the Danger of IV Calcium in Asymptomatic Hypocalcemia
+
+In hematology--oncology wards treating Burkitt lymphoma, acute lymphoblastic leukemia (ALL), or high-burden AML, explosive tumor cell necrosis triggers **Cairo--Bishop laboratory TLS** ($\ge 2$ abnormalities within 3 days before or 7 days after therapy: uric acid $\ge 8\text{ mg/dL}$, $\text{K}^+ \ge 6.0\text{ mEq/L}$, $\text{PO}_4^{3-} \ge 4.5\text{ mg/dL}$ in adults, or corrected $\text{Ca} \le 7.0\text{ mg/dL}$ / ionized $\text{Ca}^{2+} \le 1.12\text{ mmol/L}$, or $\ge 25\%$ change from baseline) and **clinical TLS** (laboratory TLS plus AKI, cardiac arrhythmia, or seizure) [@cairo_2004; @howard_2011]. When acute hyperphosphatemia ($\text{PO}_4^{3-} > 6\text{--}8\text{ mg/dL}$) drives down serum calcium, the clinician's reflex to "normalize the low calcium" with IV calcium gluconate is **potentially catastrophic**: raising calcium in the presence of severe hyperphosphatemia drives the $\text{Ca} \times \text{P}$ product above $60\text{--}70\text{ mg}^2/\text{dL}^2$, accelerating **acute calcium--phosphate crystal precipitation in the renal tubules (nephrocalcinosis), myocardium, and vasculature** [@howard_2011]. Therefore, in TLS, **withhold IV calcium for asymptomatic hypocalcemia**; focus on vigorous isotonic hydration, lowering phosphate (oral binders, urgent hemodialysis/CRRT for refractory hyperphosphatemia or oliguria), and uric acid control (allopurinol for prophylaxis; rasburicase for established hyperuricemia/high-risk TLS, after screening for G6PD deficiency). Administer IV calcium gluconate in TLS *only* for active tetany, seizures, or life-threatening hyperkalemic/hypocalcemic ECG instability [@howard_2011].
+
+---
+
+## Targeted Pharmacotherapy, Monitoring Protocol, and Dual-Coding Mnemonics {#sec-divalent-pharmacotherapy}
+
+### Comprehensive Divalent Ion Pharmacotherapy Reference
+
+| Medication & Formulation | Standard Adult Dose & Route | Onset / Duration | Renal Adjustment & Key Hazards | Indonesian Hospital Availability |
+| :--- | :--- | :--- | :--- | :--- |
+| **Calcium Gluconate 10%** (10 mL = 1 g = 93 mg elem. Ca) | Bolus: 10--20 mL IV over 10--20 min; Drip: 0.5--1.5 mg/kg/h elem. Ca | Immediate / 2--3 h (bolus) | Safe peripherally; **never mix with $\text{HCO}_3^-$ or $\text{PO}_4^{3-}$**; caution in digoxin toxicity | Universal (all IGD, wards, ICU, Puskesmas) |
+| **Calcium Chloride 10%** (10 mL = 1 g = 272 mg elem. Ca) | 5--10 mL IV via **central line** (code blue / severe shock) | Immediate / 2--3 h | **$3\times$ elemental Ca**; severe tissue necrosis if extravasated; avoid peripheral IV | ICU / Operating Room / Code Cart |
+| **Zoledronic Acid** (4 mg/5 mL vial) | 4 mg IV in 100 mL NS over 15--30 min | 48--72 h / 3--6 wk | Adjust CrCl 30--60 (3--3.5 mg); **avoid if eGFR $<30$**; acute phase fever, ONJ, hypo-Ca | Referral & Oncology Hospitals (BPJS Formulary) |
+| **Calcitonin (Salmon)** (200 IU/mL) | 4 IU/kg SC/IM q12h (up to 8 IU/kg q6--12h) $\times$ 48 h | **4--6 h** / 48 h (tachyphylaxis) | Safe in CKD; flushing, nausea; always combine with saline + bisphosphonate/denosumab | Limited / Private & Tertiary Centers |
+| **Denosumab** (120 mg/1.7 mL vial) | 120 mg SC Day 1 (then D8, D15, D29, q4wk for HCM) | 3--10 days / Weeks--months | **Preferred in eGFR $<30$** & bisphosphonate-refractory HCM; **high severe hypo-Ca risk** | Tertiary Oncology / Limited BPJS Access |
+| **Prednisone / Hydrocortisone** | Prednisone 20--40 mg PO/d or Hydrocortisone 200--300 mg IV/d | 2--5 days / Duration of Rx | Specific for **TB granulomatous & lymphoma calcitriol excess**; monitor glucose & rifampin interaction | Universal (all facilities) |
+| **Calcitriol** (0.25 / 0.5 $\mu$g cap) | 0.25--0.5 $\mu$g PO q12--24h (up to 2 $\mu$g/d in hungry bone) | 1--3 days / 3--5 days | Active $1,25(\text{OH})_2\text{D}$ (bypasses renal $1\alpha$-hydroxylase); monitor hypercalciuria/nephrocalcinosis | Widely available (referral hospitals) |
+| **$\text{MgSO}_4$ 20% / 40%** (25 mL = 5 g / 10 g) | TdP: 2 g IV 5--15 min; Ward: 2--4 g IV over 4--6 h $\times$ 3--5 d | Immediate / Hours | 1 g = 8.1 mEq = 4.06 mmol; **halve dose if eGFR $<30$**; check patellar DTRs before repeat | Universal (obstetric & emergency stocks) |
+| **Oral Mg Citrate / Oxide** | Mg oxide 400--800 mg/d (or Mg citrate 200--400 mg elem./d) | Days / Maintenance | Citrate better absorbed than oxide (oxide has higher osmotic diarrhea); avoid in CKD G4--G5 | Oral Mg oxide/citrate widely available |
+| **Phosphate (Oral / IV K-$\text{PO}_4$ or Na-$\text{PO}_4$)** | Oral: 30--60 mmol/d divided; IV: 0.16--0.32 mmol/kg over 4--6 h | 1--6 h / Hours | IV risks hypo-Ca, Ca--P precipitation, hyper-$\text{K}^+$ (K-$\text{PO}_4$); **NEVER oral Fleet enema** | IV $\text{PO}_4$ restricted to tertiary ICU; milk/dietary bridge in district RS |
+| **Sevelamer / Calcium Carbonate** | Ca-carb: 500--1000 mg elem. TID w/ meals; Sevelamer: 800--1600 mg TID | Meals / Continuous | Ca-carb doubles as oral Ca supplement or $\text{PO}_4$ binder; prefer **sevelamer** if hypercalcemic/TLS | Ca-carb universal; Sevelamer referral/dialysis centers |
+
+: Targeted pharmacotherapy for acute and subacute divalent ion disorders with Indonesian formulary context [@el_hajj_fuleihan_2023; @khan_2022; @da_silva_2020; @marino]. {#tbl-divalent-pharma .striped .hover tbl-colwidths="[18,22,14,26,20]"}
+
+### Serial Bedside and Laboratory Monitoring Protocol
+
+* **Hypercalcemic Crisis:** Continuous pulse oximetry and urine output (target 100--150 mL/h), lung/IVC POCUS every 6--12 hours during saline infusion, serum ionized $\text{Ca}^{2+}$, $\text{K}^+$, $\text{Mg}^{2+}$, and creatinine every 6--12 hours for the first 48 hours, then daily until Day 5 (watching for delayed zoledronate/denosumab hypocalcemia).
+* **Acute Hypocalcemia Infusion:** Continuous cardiac telemetry monitoring QTc, ionized $\text{Ca}^{2+}$ every 4--6 hours until stable above 1.0 mmol/L, daily $\text{Mg}^{2+}$ and $\text{PO}_4^{3-}$, and inspection of the peripheral IV site every 2 hours for extravasation.
+* **Intravenous $\text{MgSO}_4$ Therapy:** Document **patellar deep tendon reflexes (DTRs)**, respiratory rate ($>14$/min), and urine output ($>30\text{ mL/h}$) before every repeat dose or every 4 hours during continuous infusion; check serum $\text{Mg}^{2+}$ 6--12 hours *after* completing an infusion (avoid immediate post-bolus sampling, which reflects transient intravascular peaks rather than intracellular equilibrium).
+* **Refeeding Syndrome High-Risk Patients:** Daily serum $\text{PO}_4^{3-}$, $\text{K}^+$, $\text{Mg}^{2+}$, $\text{Ca}^{2+}$, glucose, and fluid balance for **Days 1--5** (every 12 hours if baseline $\text{PO}_4^{3-} < 2.0\text{ mg/dL}$), daily body weight, and bedside inspiratory strength/respiratory rate surveillance [@da_silva_2020].
+
+::: {.callout-important}
+## Master Ward Mnemonics and Visual Mnemonics (Dual-Coding Anchors)
+
+**1. C-H-I-M-P** --- *Five Major PTH-Independent Hypercalcemia Groups*
+* **C**ancer (PTHrP humoral & osteolytic myeloma/breast)
+* **H**ypervitaminosis D / **H**igh calcitriol (**TB granulomas**, lymphoma, sarcoidosis)
+* **I**mmobilization / high bone turnover (thyrotoxicosis, Paget's)
+* **M**ilk--alkali (calcium--alkali syndrome: hypercalcemia + metabolic alkalosis + AKI)
+* **P**harmacologic (thiazides, vitamin A, exogenous vitamin D)
+
+> **Visual Mnemonic (5 Elements):** Picture a clinical balance scale labeled **"PTH = 0"** tipped downward by five icons on the hypercalcemia pan: a *cracked bone* (Cancer), a *glowing green lung granuloma* (TB Calcitriol), a *bedridden cast* (Immobilization), a *milk bottle with antacid tablets* (Milk--Alkali), and a *pill bottle* (Pharmacologic).
+
+**2. S-T-O-P-C** --- *Five-Step Emergency Resuscitation of Hypercalcemic Crisis*
+* **S**aline first (0.9% NaCl 200--300 mL/h; NO routine furosemide before euvolemia)
+* **T**urn off osteoclasts (Zoledronate 4 mg IV if eGFR $\ge 30$; Denosumab 120 mg SC if eGFR $<30$)
+* **O**nset bridge (Calcitonin 4 IU/kg SC q12h $\times$ 48 h where available)
+* **P**rednisone / Hydrocortisone (specifically for **TB granulomas** or lymphoma calcitriol excess)
+* **C**learance via low-Ca Hemodialysis (oliguria, heart failure, or refractory coma)
+
+> **Visual Mnemonic (5 Elements):** Picture a red **"STOP-C"** traffic light above a kidney: *1-IV Saline bag*, *2-Shield blocking an osteoclast*, *3-Fast stopwatch (4--6 h Calcitonin)*, *4-Steroid lock on a TB macrophage*, and *5-Dialyzer cartridge*.
+
+**3. R-E-F-E-E-D** --- *Six-Step ASPEN Refeeding Safety Bundle*
+* **R**isk screen before feeding (cachectic TB, BMI $<16$, NPO $>5$ d)
+* **E**nforce **IV Thiamine FIRST** (200--300 mg before any dextrose!)
+* **F**eed low and slow (10--20 kcal/kg/day)
+* **E**lectrolytes ($\text{PO}_4^{3-}$, $\text{K}^+$, $\text{Mg}^{2+}$) daily $\times$ 5 days
+* **E**scalate calories gradually ($\le 33\%$ every 1--2 days only if labs hold)
+* **D**etect diaphragm fatigue, rhabdomyolysis, and arrhythmias early
+
+> **Visual Mnemonic (6 Elements):** Picture a battery meter on a frail patient dropping from 100% to 20% on Days 1--4: a *golden $\text{B}_1$ key* unlocks a *slow-drip feeding pump* flanked by three falling gauges ($\text{PO}_4^{3-}$, $\text{K}^+$, $\text{Mg}^{2+}$) and a *diaphragm bellows*.
+
+**4. M-A-G-P-T-H** --- *The Six Pillars of the Hypomagnesemia Paradox*
+* **M**embrane instability (QTc prolongation & *torsades de pointes*)
+* **A**rrested PTH exocytosis (functional hypoparathyroidism)
+* **G**-protein end-organ PTH resistance (refractory hypocalcemia)
+* **P**otassium wasting via unplugged distal **ROMK** channels (refractory hypokalemia)
+* **T**herapy requires slow IV loading over 3--5 days (50% spills in urine on rapid bolus)
+* **H**alve dose in CKD ($\text{eGFR} < 30$) and monitor patellar DTRs
+
+> **Visual Mnemonic (6 Elements):** Picture a single **$\text{Mg}^{2+}$ cork** simultaneously holding two valves shut: corking the *ROMK potassium drain* and unlocking the *PTH chief-cell spigot* above a *Torsades ECG ribbon* and a *reflex hammer* safety gauge.
+:::
+
+---
+
+## Evidence-Based Diagnostic Performance, Key Controversies, and Syndromic Algorithms {#sec-divalent-algorithms}
+
+Clinical decisions in divalent ion disorders have evolved substantially over the past two decades as pragmatic observational cohorts and randomized trials overturned long-standing bedside dogmas (@tbl-divalent-evidence).
+
+| Clinical Question / Evidence Domain | Landmark Study / Guideline | Core Quantitative Finding & Diagnostic Performance | Bedside Practice Implication |
+| :--- | :--- | :--- | :--- |
+| **Albumin-Adjusted Ca (Payne) vs. Direct Ionized $\text{Ca}^{2+}$** | Pekar et al. (*Clin Chem* 2020) [@pekar_2020]; Lian & {\AA}sberg (*CCLM* 2018) [@lian_2018] | Payne formula misclassified up to 30--45% of hospitalized, hypoalbuminemic, and CKD patients compared with direct ionized $\text{Ca}^{2+}$, systematically overdiagnosing hypercalcemia | Never base ICU, CKD, alkalemia, or myeloma treatment solely on Payne-corrected Ca; measure **direct ionized $\text{Ca}^{2+}$** |
+| **Zoledronate vs. Pamidronate & Denosumab in HCM** | Major et al. (*JCO* 2001) [@major_2001]; Endocrine Society Guideline (*JCEM* 2023) [@el_hajj_fuleihan_2023] | Zoledronate 4 mg achieved 88.4% complete response vs. 69.7% for pamidronate 90 mg ($p=0.002$) with longer duration (32 vs. 18 d); 2023 Guideline favors denosumab in CKD/refractory HCM | Use **zoledronate 4 mg IV** as first-line BPJS agent when eGFR $\ge 30$; prefer **denosumab 120 mg SC** if eGFR $<30$ or bisphosphonate-refractory |
+| **Routine Loop Diuretics (Furosemide) in Hypercalcemia** | LeGrand et al. (*Ann Intern Med* 2008) [@legrand_2008] | Systematic review found **zero RCT evidence** supporting routine furosemide; legacy studies required 6--10 L/day saline and carried high hypovolemia/electrolyte harm | **Abandon routine furosemide** in hypercalcemia; prescribe only if overt volume overload develops during hydration |
+| **Chvostek vs. Trousseau Sign for Hypocalcemia** | McGee (*Evidence-Based Physical Diagnosis*, 4th ed.) [@mcgee_2018]; Shoback (*NEJM* 2008) [@shoback_2008] | **Trousseau:** sensitivity 94%, specificity 99%; **Chvostek:** sensitivity 29--71%, falsely positive in 10--25% of healthy adults | Rely on **Trousseau's sign** (3-min cuff inflation) and ECG QTc; do not rule out or confirm hypocalcemia by Chvostek alone |
+| **CCCR Threshold for FHH vs. PHPT** | Christensen et al. (*Eur J Endocrinol* 2008) [@christensen_2008]; Bilezikian et al. (*JBMR* 2022) [@bilezikian_2022] | $\text{CCCR} < 0.01$ identifies $\sim 80\%$ of FHH cases (specificity 88%); $\text{CCCR}$ 0.01--0.02 represents an overlap zone requiring genetic confirmation | Calculate CCCR on every mild PTH-dependent hypercalcemia case *before* parathyroidectomy |
+| **Refeeding Syndrome Risk & Caloric Initiation** | da Silva et al. (ASPEN Consensus, *Nutr Clin Pract* 2020) [@da_silva_2020] | Standardized moderate/high-risk criteria; starting at 10--20 kcal/kg/day with mandatory pre-dextrose thiamine reduces severe cardiopulmonary events | Apply ASPEN screening automatically to cachectic TB, oncology, and malnourished elderly admissions |
+| **IV Iron-Induced FGF23 Hypophosphatemia** | Wolf et al. (*JAMA* 2020) [@wolf_2020] | Pooled RCTs showed hypophosphatemia ($<2.0\text{ mg/dL}$) in **74.4%** with ferric carboxymaltose vs. **8.0%** with ferric derisomaltose ($p<0.001$) | Check serum $\text{PO}_4^{3-}$ in patients with fatigue/bone pain after IV ferric carboxymaltose; avoid repeat dosing if hypophosphatemic |
+
+: Evidence-based diagnostic accuracy and therapeutic landmark synthesis for divalent ion disorders. {#tbl-divalent-evidence .striped .hover tbl-colwidths="[22,22,30,26]"}
+
+### Algorithm 1: Diagnostic Workup of Confirmed Hypercalcemia
+
+```{mermaid}
+%%| label: fig-alg-hyperca-dx
+%%| fig-cap: "Stepwise diagnostic algorithm for confirmed hypercalcemia using intact PTH, CCCR, PTHrP, and vitamin D metabolites."
+flowchart LR
+    A["Confirmed Hypercalcemia<br/>Elevated Ionized Ca"] --> B["Measure Intact PTH"]
+    B --> C1["PTH Elevated or<br/>Inappropriately Normal<br/>PTH-Dependent"]
+    B --> C2["PTH Suppressed<br/>Below 20 pg/mL<br/>PTH-Independent"]
+    C1 --> D1["Check 24-h CCCR<br/>Exclude Thiazide and Lithium"]
+    D1 --> E1["CCCR > 0.02<br/>Primary Hyperparathyroidism"]
+    D1 --> E2["CCCR < 0.01<br/>Suspect FHH<br/>Avoid Surgery, Genetic Test"]
+    C2 --> D2["Measure PTHrP, 25-OH-D<br/>1,25-OH2-D, SPEP/FLC"]
+    D2 --> E3["High PTHrP or Lytic Bone<br/>Malignancy / Myeloma"]
+    D2 --> E4["High 1,25-OH2-D<br/>TB Granuloma, Lymphoma<br/>Sarcoidosis"]
+    D2 --> E5["High 25-OH-D or All Low<br/>Vit D Toxicity, Milk-Alkali<br/>Thyrotoxicosis, Immobilization"]
+```
+
+### Algorithm 2: Emergency Management of Hypercalcemic Crisis
+
+```{mermaid}
+%%| label: fig-alg-hyperca-tx
+%%| fig-cap: "Emergency resuscitation algorithm for severe or symptomatic hypercalcemic crisis stratified by renal function and underlying mechanism."
+flowchart LR
+    A["Hypercalcemic Crisis<br/>Ca > 14 mg/dL or<br/>Delirium / AKI / ECG"] --> B["Phase 1 Immediate<br/>0.9% NaCl 200-300 mL/h<br/>Target UOP 100-150 mL/h<br/>No Routine Furosemide"]
+    B --> C["Assess Renal Function<br/>Volume Tolerance<br/>and Etiology"]
+    C --> D1["eGFR >= 30 mL/min<br/>Zoledronic Acid 4 mg IV<br/>Add Calcitonin Bridge x48h"]
+    C --> D2["eGFR < 30 or Refractory<br/>Denosumab 120 mg SC<br/>Monitor Delayed Hypo-Ca"]
+    C --> D3["TB Granuloma or Lymphoma<br/>High 1,25-OH2-D<br/>Prednisone / Hydrocortisone"]
+    C --> D4["Oliguria, HF Overload<br/>or Refractory Coma<br/>Urgent Low-Ca Hemodialysis"]
+```
+
+### Algorithm 3: Diagnostic and Therapeutic Pathway for Hypocalcemia and Refractory Hypomagnesemia
+
+```{mermaid}
+%%| label: fig-alg-hypoca-mg
+%%| fig-cap: "Integrated diagnostic and therapeutic pathway for acute hypocalcemia and occult hypomagnesemia."
+flowchart LR
+    A["Confirmed Hypocalcemia<br/>Low Ionized Ca<br/>Check ECG QTc"] --> B["Symptoms or QTc > 500 ms<br/>or Ionized Ca < 0.85"]
+    B --> C1["Yes - Emergency<br/>IV Ca Gluconate 1-2 g<br/>Over 10-20 min, Telemetry"]
+    B --> C2["No - Stable / Chronic<br/>Oral Ca + Calcitriol/Vit D<br/>Avoid IV Ca in TLS"]
+    C1 --> D["Check Serum Mg2+<br/>Intact PTH, PO4, eGFR"]
+    C2 --> D
+    D --> E1["Mg2+ < 1.5 mg/dL<br/>Check Pre-Rx Spot FEMg<br/>Slow IV MgSO4 x 3-5 d"]
+    D --> E2["Low PTH + High PO4<br/>Post-Thyroidectomy / Hypo-PTH<br/>Oral Ca + Calcitriol"]
+    D --> E3["High PTH + Low PO4/25D<br/>Vit D Deficiency or Hungry Bone<br/>Replete Vit D, Ca, PO4, Mg"]
+```
+
+### Algorithm 4: Refeeding Syndrome Risk Stratification and Hypophosphatemia Management
+
+```{mermaid}
+%%| label: fig-alg-refeeding
+%%| fig-cap: "ASPEN 2020-aligned risk stratification and step-up management pathway for refeeding syndrome and severe hypophosphatemia."
+flowchart LR
+    A["High-Risk Malnutrition<br/>Cachectic TB, BMI < 16<br/>NPO > 5 d, Alcohol"] --> B["Mandatory Pre-Feeding<br/>IV Thiamine 200-300 mg<br/>Baseline PO4, K, Mg"]
+    B --> C["Initiate Low Calories<br/>10-20 kcal/kg/day<br/>Daily Labs Days 1-5"]
+    C --> D1["PO4 >= 2.5 mg/dL<br/>Advance Calories <= 33%<br/>Every 1-2 Days"]
+    C --> D2["PO4 1.5-2.4 mg/dL<br/>Hold Calorie Escalation<br/>Oral PO4 or Milk Bridge"]
+    C --> D3["PO4 < 1.5 or Symptomatic<br/>Weaning Fail / Rhabdo<br/>IV PO4 0.16-0.32 mmol/kg<br/>Monitor Ca2+ and K+"]
+```
+
+---
+
+## Clinical Cases, 10-Domain Bedside Checklist, Board-Style MCQs, and Study References {#sec-divalent-cases-mcqs}
+
+### Five High-Yield Clinical Ward and ICU Cases
+
+#### Case 1: Severe Hypercalcemic Crisis in Multiple Myeloma
+A 64-year-old Indonesian man presents to the emergency department with 5 days of worsening confusion, constipation, polyuria, and back pain. Blood pressure is 98/60 mmHg, heart rate 112 bpm, mucosa dry, and lung POCUS shows diffuse A-lines with a collapsing IVC. Labs: total $\text{Ca} = 13.8\text{ mg/dL}$, albumin $= 2.2\text{ g/dL}$, ionized $\text{Ca}^{2+} = 1.92\text{ mmol/L}$, creatinine $= 2.1\text{ mg/dL}$ ($\text{eGFR} = 34\text{ mL/min/1.73 m}^2$), hemoglobin $= 8.6\text{ g/dL}$, $\text{PO}_4^{3-} = 4.6\text{ mg/dL}$, intact PTH $= 7\text{ pg/mL}$. Skull and spine radiographs show punched-out lytic lesions. ECG shows sinus tachycardia with $\text{QTc} = 340\text{ ms}$.
+
+::: {.callout-tip collapse="true"}
+## Clinical Reasoning & Stepwise Management
+* **Diagnosis:** Severe PTH-independent **hypercalcemic crisis secondary to osteolytic multiple myeloma** (CRAB criteria met [@rajkumar_2014]). Note Payne-corrected calcium is $13.8 + 0.8(4.0 - 2.2) = 15.24\text{ mg/dL}$, verified by critically high ionized $\text{Ca}^{2+}$ (1.92 mmol/L).
+* **Immediate Resuscitation:** Start **0.9% NaCl** 1000 mL bolus followed by 200--250 mL/h targeting urine output 100--150 mL/h. **Do NOT give routine furosemide** because the patient is visibly hypovolemic (collapsing IVC, hypotension).
+* **Antiresorptive Strategy:** Because eGFR sits right at the borderline ($34\text{ mL/min}$) and may recover rapidly after saline rehydration, reassess renal function over the first 6--12 hours: if CrCl improves into the 35--60 mL/min range, give dose-adjusted **zoledronic acid** (3.0--3.5 mg IV over 30 minutes); if eGFR remains $<30\text{ mL/min}$, prefer **denosumab 120 mg SC** (or initiate myeloma-directed **high-dose dexamethasone** alongside hematology consultation, which rapidly suppresses myeloma osteoclast cytokines). Add calcitonin 4 IU/kg SC q12h $\times$ 48 h if available, and arrange urgent low-Ca hemodialysis if oliguria or coma worsens.
+:::
+
+#### Case 2: Granulomatous Hypercalcemia in Disseminated Tuberculosis
+A 41-year-old Indonesian man with 3 months of productive cough, night sweats, and 12 kg weight loss is admitted with lethargy and nausea. Chest radiograph reveals diffuse bilateral miliary nodules and a right upper-lobe cavity; sputum GeneXpert MTB/RIF detects *Mycobacterium tuberculosis* (rifampin-sensitive). Labs: corrected $\text{Ca} = 13.4\text{ mg/dL}$, ionized $\text{Ca}^{2+} = 1.66\text{ mmol/L}$, $\text{PO}_4^{3-} = 4.3\text{ mg/dL}$, creatinine $= 1.4\text{ mg/dL}$, intact PTH $= 6\text{ pg/mL}$, 25(OH)D $= 29\text{ ng/mL}$, and **$1,25(\text{OH})_2\text{D} = 124\text{ pg/mL}$** (normal 18--72 pg/mL).
+
+::: {.callout-tip collapse="true"}
+## Clinical Reasoning & Stepwise Management
+* **Diagnosis:** **Calcitriol-mediated granulomatous hypercalcemia secondary to active pulmonary/miliary tuberculosis** [@sharma_2000; @tebben_2016]. Activated macrophages inside tuberculous granulomas express autonomous $1\alpha$-hydroxylase, converting normal 25(OH)D stores into excess $1,25(\text{OH})_2\text{D}$ without PTH regulation.
+* **Management:** Initiate isotonic **0.9% NaCl** rehydration, halt any oral calcium or vitamin D supplements, start standard first-line anti-TB chemotherapy (RHZE), and administer **prednisone 40 mg/day PO** (or hydrocortisone 200 mg/day IV initially if unable to tolerate PO). Corticosteroids directly suppress macrophage $1\alpha$-hydroxylase and normalize calcium within 2--5 days; remember that **rifampin** induces hepatic steroid metabolism, so monitor serum calcium every 24--48 hours and taper prednisone gradually over 2--4 weeks as TB granuloma burden recedes.
+:::
+
+#### Case 3: Acute Post-Thyroidectomy Hypocalcemia With QTc Prolongation
+Thirty-six hours after total thyroidectomy for a large multinodular goiter with papillary thyroid carcinoma, a 48-year-old woman develops intense circumoral tingling, painful flexion spasm of both wrists, and mild hoarseness. Inflating a blood pressure cuff on her arm triggers carpal spasm within 45 seconds. ECG demonstrates sinus rhythm at 82 bpm with a long flat ST segment and **$\text{QTc} = 540\text{ ms}$**. Labs: ionized $\text{Ca}^{2+} = 0.78\text{ mmol/L}$, total $\text{Ca} = 6.4\text{ mg/dL}$, albumin $= 3.8\text{ g/dL}$, $\text{PO}_4^{3-} = 5.4\text{ mg/dL}$, $\text{Mg}^{2+} = 1.4\text{ mg/dL}$, intact PTH $= 5\text{ pg/mL}$.
+
+::: {.callout-tip collapse="true"}
+## Clinical Reasoning & Stepwise Management
+* **Diagnosis:** **Acute postsurgical hypoparathyroidism** with overt tetany, positive Trousseau sign, critical QTc prolongation (high risk of *torsades de pointes*), and concomitant mild hypomagnesemia [@khan_2022]. Check airway immediately for impending laryngospasm or neck hematoma!
+* **Immediate Treatment:** Place on continuous telemetry and infuse **10% Calcium Gluconate 20 mL (2 g = 186 mg elemental Ca)** in 100 mL D5W over 15--20 minutes via a dedicated IV line, followed by a continuous calcium gluconate infusion ($50\text{ mL/h}$ of 10 g in 1000 mL D5W). Simultaneously give **$\text{MgSO}_4$ 2 g IV** (5 mL of 40% solution in 100 mL NS over 1--2 hours) to abolish arrhythmia risk and restore residual parathyroid responsiveness. Start oral **calcium carbonate** (1500--2000 mg elemental/day divided) plus **calcitriol 0.5 $\mu$g PO BID**, tapering the IV drip once ionized $\text{Ca}^{2+}$ stabilizes above 1.00 mmol/L and QTc narrows.
+:::
+
+#### Case 4: Life-Threatening Refeeding Syndrome in Cachectic Pulmonary Tuberculosis
+A 52-year-old cachectic man (weight 38 kg, BMI $14.2\text{ kg/m}^2$) with advanced cavitary pulmonary TB is admitted after 2 weeks of minimal oral intake. On admission, baseline labs show $\text{PO}_4^{3-} = 2.7\text{ mg/dL}$, $\text{K}^+ = 3.6\text{ mEq/L}$, $\text{Mg}^{2+} = 1.8\text{ mg/dL}$. An aggressive high-calorie enteral formula (1800 kcal/day, $\approx 47\text{ kcal/kg/day}$) plus maintenance D5W is started without vitamin supplementation. By Hospital Day 3, the patient becomes acutely tachypneic (RR 34/min), uses accessory muscles, exhibits proximal leg weakness, and develops frequent premature ventricular contractions. ABG shows acute hypercapnia ($\text{pH} = 7.26$, $\text{PaCO}_2 = 62\text{ mmHg}$). Repeat labs: **$\text{PO}_4^{3-} = 0.8\text{ mg/dL}$**, $\text{K}^+ = 2.7\text{ mEq/L}$, $\text{Mg}^{2+} = 1.1\text{ mg/dL}$, CK $= 4,200\text{ U/L}$.
+
+::: {.callout-tip collapse="true"}
+## Clinical Reasoning & Stepwise Management
+* **Diagnosis:** **Severe refeeding syndrome** manifesting on Day 3 with profound hypophosphatemia ($0.8\text{ mg/dL}$), diaphragmatic hypercapnic respiratory failure, rhabdomyolysis, hypokalemia, and hypomagnesemia [@da_silva_2020]. Normal Day 0 serum electrolytes gave false reassurance despite profound intracellular depletion.
+* **Emergency Rescue:** Immediately **pause/reduce caloric infusion** to $\le 10\text{ kcal/kg/day}$ and stop D5W. Administer **thiamine 300 mg IV immediately** (then 100 mg IV daily $\times$ 5--7 days). Support ventilation (NIV or intubation if failing). Replete phosphate intravenously: **potassium phosphate 15 mmol IV** ($\approx 0.4\text{ mmol/kg}$ divided cautiously or 10--12 mmol over 4--6 hours in a 38 kg adult, co-treating $\text{K}^+ = 2.7$), paired with **$\text{MgSO}_4$ 2 g IV over 4 hours** and additional KCl. Recheck $\text{PO}_4^{3-}$, $\text{K}^+$, $\text{Mg}^{2+}$, and ionized $\text{Ca}^{2+}$ every 6--12 hours; resume gradual feeding escalation only after electrolytes and respiratory mechanics stabilize.
+:::
+
+#### Case 5: Refractory Hypokalemia and Hypocalcemia Unmasked as PPI-Induced Hypomagnesemia
+A 59-year-old woman taking omeprazole 40 mg/day for 4 years and experiencing 3 weeks of watery diarrhea is admitted with muscle cramps and palpitations. Admission labs show $\text{K}^+ = 2.6\text{ mEq/L}$, ionized $\text{Ca}^{2+} = 0.91\text{ mmol/L}$, creatinine $= 0.8\text{ mg/dL}$, and $\text{QTc} = 510\text{ ms}$. Over 48 hours she receives 160 mEq of IV/oral KCl and 3 g of IV calcium gluconate, yet her serum $\text{K}^+$ remains 2.7 mEq/L and ionized $\text{Ca}^{2+}$ drops back to 0.88 mmol/L. Serum magnesium is finally ordered and returns **$0.7\text{ mg/dL}$** ($0.29\text{ mmol/L}$); intact PTH is inappropriately low at 14 pg/mL. Spot urine collected *before* magnesium infusion yields $U_{\text{Mg}} = 0.5\text{ mg/dL}$ and $U_{\text{Cr}} = 75\text{ mg/dL}$.
+
+::: {.callout-tip collapse="true"}
+## Clinical Reasoning & Stepwise Management
+* **Quantitative Verification:**
+  $$\text{FE}_{\text{Mg}} = \frac{0.5 \times 0.8}{(0.7 \times 0.7) \times 75} \times 100 = \frac{0.40}{36.75} \times 100 = \mathbf{1.09\%} \quad (<2\%)$$
+* **Diagnosis:** **Severe extrarenal/GI hypomagnesemia** driven by **chronic PPI inhibition of intestinal TRPM6** compounded by secretory diarrhea [@william_2014; @de_baaij_2015]. Low cytosolic $\text{Mg}^{2+}$ unplugged distal ROMK channels (causing refractory renal $\text{K}^+$ wasting) and paralyzed parathyroid chief cell G-proteins (causing functional hypoparathyroidism and refractory hypocalcemia).
+* **Management:** Place on telemetry (QTc 510 ms). Give **$\text{MgSO}_4$ 2 g IV** (5 mL of 40% solution) over 30--60 minutes initially, followed by **$\text{MgSO}_4$ 4 g IV in 250 mL NS infused slowly over 6 hours daily for 3--5 days** to minimize the 50% rapid-bolus urinary loss and replete intracellular pools. Co-administer KCl and calcium gluconate (which will now correct briskly once $\text{Mg}^{2+}$ rises!). **Discontinue omeprazole** permanently (transition to famotidine if acid suppression remains necessary) and treat the diarrheal etiology.
+:::
+
+### 10-Domain Divalent Ion Bedside Safety Checklist
+
+| Domain | Bedside Verification Item | Critical Safety Threshold / Action |
+| :--- | :--- | :--- |
+| **1. True Calcium Status** | Verify direct ionized $\text{Ca}^{2+}$ and arterial/venous pH | Mandatory in ICU, CKD, alkalemia, hypoalbuminemia, and myeloma [@pekar_2020] |
+| **2. Cardiac Electrophysiology** | Obtain baseline and serial 12-lead ECG | Telemetry if $\text{QTc} > 500\text{ ms}$, shortened QTc w/ crisis, or PR/QRS widening |
+| **3. Simultaneous Triad Panel** | Check $\text{Ca}^{2+}$, $\text{PO}_4^{3-}$, $\text{Mg}^{2+}$, $\text{K}^+$, and eGFR together | Never treat refractory hypo-$\text{K}^+$ or hypo-$\text{Ca}^{2+}$ without checking $\text{Mg}^{2+}$ |
+| **4. Volume & POCUS Audit** | Assess JVP, lung B-lines, and IVC before fluids/diuretics | Resuscitate hypercalcemia with 0.9% NaCl; **no routine furosemide** [@legrand_2008] |
+| **5. Etiology Before Masking** | Draw intact PTH, 25(OH)D, $1,25(\text{OH})_2\text{D}$, and spot urine *before* Rx | Spot $\text{FE}_{\text{Mg}}$ must precede IV $\text{MgSO}_4$; screen for **TB** in PTH-independent high Ca |
+| **6. Line & Salt Compatibility** | Dedicated IV lumen for calcium; verify 10% gluconate vs. chloride | Never mix Ca with $\text{HCO}_3^-$ or $\text{PO}_4^{3-}$; $\text{CaCl}_2$ via central line only |
+| **7. Indonesian Stock Conversion** | Double-check $\text{MgSO}_4$ **20% (5 g/25 mL)** vs. **40% (10 g/25 mL)** | 2 g = 5 mL of 40% or 10 mL of 20%; **halve dose if eGFR $<30$** |
+| **8. Refeeding Safety Bundle** | Apply ASPEN risk screen to cachectic TB/oncology/elderly | **IV Thiamine 200--300 mg FIRST**; start 10--20 kcal/kg/d; check $\text{PO}_4^{3-}$ daily $\times$ 5 d |
+| **9. TLS & Nephrotoxicity Guard** | Calculate $\text{Ca} \times \text{P}$ product and eGFR before calcium or bisphosphonate | **No IV Ca for asymptomatic TLS hypocalcemia**; avoid zoledronate if eGFR $<30$ |
+| **10. Neuromuscular Monitoring** | Serial Trousseau/airway check (hypo-Ca) and patellar DTRs (hyper-Mg) | Hold $\text{MgSO}_4$ & give IV Ca gluconate immediately if DTRs vanish or RR $<12$/min |
+
+: Ten-domain bedside safety checklist for divalent ion emergencies in internal medicine and critical care. {#tbl-divalent-checklist .striped .hover tbl-colwidths="[22,36,42]"}
+
+### Board-Style Single-Best-Answer (SBA) Review Questions (ABIM / PAPDI / ICU Standard)
+
+**Question 1 (CCCR: PHPT vs. FHH).** A 32-year-old asymptomatic man is referred for parathyroidectomy after routine checkups reveal persistent serum total calcium of $10.8\text{ mg/dL}$ (albumin $4.2\text{ g/dL}$), intact PTH $76\text{ pg/mL}$, 25(OH)D $38\text{ ng/mL}$, and serum creatinine $0.8\text{ mg/dL}$. He takes no medications and has no history of nephrolithiasis or fractures. A 24-hour urine collection shows $U_{\text{Ca}} = 5.0\text{ mg/dL}$ and $U_{\text{Cr}} = 75\text{ mg/dL}$. What is the most appropriate next step?
+
+* A. Proceed directly to minimally invasive parathyroidectomy after sestamibi localization
+* B. Cancel parathyroidectomy, screen first-degree relatives, and pursue *CASR* genetic testing
+* C. Start intravenous zoledronic acid 4 mg to prevent cortical bone loss
+* D. Prescribe hydrochlorothiazide 25 mg daily to normalize urinary calcium excretion
+* E. Start oral calcitriol 0.5 $\mu$g daily to suppress intact PTH
+
+::: {.callout-tip collapse="true"}
+## Answer & Explanation (Q1)
+**Correct Answer: B.** Calculate the calcium-to-creatinine clearance ratio:
+$$\text{CCCR} = \frac{U_{\text{Ca}} \times S_{\text{Cr}}}{S_{\text{Ca}} \times U_{\text{Cr}}} = \frac{5.0 \times 0.8}{10.8 \times 75} = \frac{4.0}{810} = \mathbf{0.0049}$$
+A $\text{CCCR} < 0.01$ in a vitamin D-replete, asymptomatic young adult off thiazides strongly points to **familial hypocalciuric hypercalcemia (FHH)** [@bilezikian_2022; @christensen_2008]. Surgery is ineffective and unnecessary; family calcium screening and genetic confirmation are indicated. Thiazides (D) and calcitriol (E) worsen hypercalcemia.
+:::
+
+**Question 2 ($\text{FE}_{\text{Mg}}$ With the 0.7 Factor).** A 55-year-old man receiving cisplatin chemotherapy for nasopharyngeal carcinoma develops tremors and hypomagnesemia ($S_{\text{Mg}} = 1.1\text{ mg/dL}$, $S_{\text{Cr}} = 1.0\text{ mg/dL}$). Prior to magnesium replacement, a spot urine shows $U_{\text{Mg}} = 3.85\text{ mg/dL}$ and $U_{\text{Cr}} = 50\text{ mg/dL}$. What is his fractional excretion of magnesium ($\text{FE}_{\text{Mg}}$) and its clinical interpretation?
+
+* A. 1.0% --- consistent with extrarenal gastrointestinal loss
+* B. 4.2% --- consistent with PPI-induced malabsorption
+* C. 7.0% --- consistent with appropriate renal conservation
+* D. 10.0% --- consistent with renal magnesium wasting from cisplatin tubular injury
+* E. 14.3% --- invalid unless corrected for serum albumin using the Payne equation
+
+::: {.callout-tip collapse="true"}
+## Answer & Explanation (Q2)
+**Correct Answer: D.** Accounting for the 0.7 ultrafilterable fraction of plasma magnesium [@elisaf_1995]:
+$$\text{FE}_{\text{Mg}} = \frac{3.85 \times 1.0}{(0.7 \times 1.1) \times 50} \times 100 = \frac{3.85}{38.5} \times 100 = \mathbf{10.0\%}$$
+Because $\text{FE}_{\text{Mg}} \ge 2\text{--}4\%$ despite overt hypomagnesemia and normal creatinine, this proves **renal magnesium wasting**, a classic toxic distal tubular complication of cisplatin. (Notice that omitting the 0.7 factor yields the distractor 7.0%!)
+:::
+
+**Question 3 (Granulomatous TB Hypercalcemia).** A 38-year-old Indonesian woman with disseminated lymph node and pulmonary tuberculosis develops corrected serum calcium of $13.6\text{ mg/dL}$, intact PTH $6\text{ pg/mL}$, 25(OH)D $28\text{ ng/mL}$, and $1,25(\text{OH})_2\text{D}$ $118\text{ pg/mL}$. Alongside isotonic saline resuscitation and standard anti-TB therapy, which targeted intervention directly blocks the primary pathophysiologic driver of her hypercalcemia?
+
+* A. Oral prednisone 40 mg daily
+* B. Intravenous furosemide 40 mg every 6 hours
+* C. Oral cinacalcet 30 mg twice daily
+* D. High-dose oral cholecalciferol supplementation
+* E. Parathyroid sestamibi scan and surgical consultation
+
+::: {.callout-tip collapse="true"}
+## Answer & Explanation (Q3)
+**Correct Answer: A.** Activated granuloma macrophages in tuberculosis ectopically express **$1\alpha$-hydroxylase**, driving PTH-independent $1,25(\text{OH})_2\text{D}$ overproduction [@sharma_2000; @tebben_2016]. Systemic corticosteroids (**prednisone** or hydrocortisone) directly inhibit macrophage $1\alpha$-hydroxylase transcription and gut calcium uptake. Cinacalcet (C) targets PTH-dependent hypercalcemia; cholecalciferol (D) provides more substrate and severely worsens hypercalcemia.
+:::
+
+**Question 4 (Refeeding Syndrome Safety).** A 49-year-old man with severe cavitary pulmonary tuberculosis (BMI $14.5\text{ kg/m}^2$, negligible intake for 9 days) is admitted to the medical ward. Baseline serum $\text{PO}_4^{3-}$ is $2.4\text{ mg/dL}$, $\text{K}^+$ is $3.5\text{ mEq/L}$, and $\text{Mg}^{2+}$ is $1.7\text{ mg/dL}$. Which nutritional initiation sequence best prevents life-threatening refeeding syndrome?
+
+* A. Start 30 kcal/kg/day enteral nutrition immediately because baseline serum phosphate is nearly normal
+* B. Infuse 5% dextrose at 100 mL/h for 24 hours first to restore hepatic glycogen before giving vitamins
+* C. Administer IV thiamine 200--300 mg prior to any dextrose/feeding, start at 10--15 kcal/kg/day, and monitor $\text{PO}_4^{3-}/\text{K}^+/\text{Mg}^{2+}$ daily for 5 days
+* D. Give a single oral dose of hypertonic sodium phosphate enema solution via nasogastric tube prophylactically
+* E. Withhold all protein and electrolytes for 72 hours while infusing isotonic saline alone
+
+::: {.callout-tip collapse="true"}
+## Answer & Explanation (Q4)
+**Correct Answer: C.** Per ASPEN 2020 consensus guidelines, this patient is at extreme refeeding risk regardless of near-normal baseline serum electrolytes [@da_silva_2020]. **IV thiamine must precede any carbohydrate/dextrose load** to prevent acute Wernicke encephalopathy, caloric initiation must start low (10--15 kcal/kg/day), and daily $\text{PO}_4^{3-}$, $\text{K}^+$, and $\text{Mg}^{2+}$ checks are mandatory across Days 1--5. Oral sodium phosphate enema (D) is strictly contraindicated and potentially lethal.
+:::
+
+**Question 5 (Tumor Lysis Syndrome Hypocalcemia).** Two days after starting induction chemotherapy for Burkitt lymphoma, a 27-year-old man has creatinine $1.8\text{ mg/dL}$, $\text{K}^+ = 5.4\text{ mEq/L}$, uric acid $9.8\text{ mg/dL}$, $\text{PO}_4^{3-} = 8.4\text{ mg/dL}$, and total serum calcium $7.4\text{ mg/dL}$ (albumin $4.0\text{ g/dL}$). He has no paresthesias, negative Trousseau sign, and normal QTc (420 ms) on ECG. Which action is most appropriate regarding his hypocalcemia?
+
+* A. Infuse 10% calcium chloride 10 mL via peripheral IV immediately to normalize calcium above 8.5 mg/dL
+* B. Infuse 10% calcium gluconate 20 mL IV bolus followed by a continuous calcium drip
+* C. Withhold intravenous calcium; focus on aggressive hydration, lowering serum phosphate, and urate-lowering therapy
+* D. Administer oral calcitriol 2 $\mu$g stat to boost intestinal calcium absorption
+* E. Infuse sodium bicarbonate 150 mEq/L to alkalinize urine to pH 8.0
+
+::: {.callout-tip collapse="true"}
+## Answer & Explanation (Q5)
+**Correct Answer: C.** In **tumor lysis syndrome**, acute hyperphosphatemia ($\text{PO}_4^{3-} = 8.4\text{ mg/dL}$) already pushes the $\text{Ca} \times \text{P}$ product to $7.4 \times 8.4 = 62.2\text{ mg}^2/\text{dL}^2$ [@howard_2011]. Administering IV calcium for **asymptomatic** hypocalcemia accelerates soft-tissue and intratubular calcium--phosphate precipitation (nephrocalcinosis and worsening AKI). Likewise, urinary alkalinization (E) is no longer recommended because alkaline urine reduces calcium--phosphate solubility.
+:::
+
+**Question 6 (Acid--Base Effect on Ionized Calcium).** A 23-year-old medical student arrives in the emergency department during an acute panic attack with respiratory rate 36/min, perioral numbness, and painful flexion spasm of both hands. Total serum calcium is $9.3\text{ mg/dL}$, albumin is $4.2\text{ g/dL}$, magnesium is $2.0\text{ mg/dL}$, and arterial blood gas shows $\text{pH} = 7.58$, $\text{PaCO}_2 = 21\text{ mmHg}$, $\text{HCO}_3^- = 20\text{ mEq/L}$. What is the primary mechanism of her acute tetany?
+
+* A. Acute renal calcium wasting triggered by hypocapnia
+* B. Dissociation of $\text{H}^+$ ions from albumin binding sites, increasing calcium--albumin binding and acutely lowering ionized $\text{Ca}^{2+}$
+* C. Rapid intracellular shift of calcium into skeletal muscle driven by catecholamines
+* D. Acute suppression of parathyroid hormone secretion by respiratory alkalemia
+* E. Chelation of free calcium by elevated plasma lactate
+
+::: {.callout-tip collapse="true"}
+## Answer & Explanation (Q6)
+**Correct Answer: B.** Acute respiratory alkalemia lowers extracellular $[\text{H}^+]$, causing protons to dissociate from negatively charged binding sites on albumin [@rose_2001; @seifter_2014]. Free ionized $\text{Ca}^{2+}$ immediately binds those vacated anionic sites, decreasing active ionized $\text{Ca}^{2+}$ ($\approx 0.05\text{ mmol/L}$ per 0.1 pH rise) and lowering neuronal sodium-channel firing thresholds despite a normal total serum calcium. Reassurance and paced breathing normalize pH and reverse tetany within minutes.
+:::
+
+**Question 7 (Indonesian $\text{MgSO}_4$ 40% Conversion & Renal Dosing).** A 68-year-old man with CKD stage G4 ($\text{eGFR} = 22\text{ mL/min/1.73 m}^2$) and chronic diarrhea develops symptomatic hypomagnesemia ($S_{\text{Mg}} = 1.0\text{ mg/dL}$, $\text{QTc} = 505\text{ ms}$, intact patellar DTRs). Your ward stocks **$\text{MgSO}_4$ 40% (25 mL vials containing 10 g)**. What is the safest initial IV order?
+
+* A. Draw 10 mL of $\text{MgSO}_4$ 40% (4 g = 32.4 mEq) and push IV over 5 minutes
+* B. Draw 5 mL of $\text{MgSO}_4$ 40% (2 g = 16.2 mEq) and infuse q6h $\times$ 4 doses without checking labs
+* C. Draw 2.5 mL of $\text{MgSO}_4$ 40% (1 g = 8.1 mEq), dilute in 100 mL NS, infuse over 1--2 hours, and recheck DTRs and serum $\text{Mg}^{2+}$ before any repeat dose
+* D. Administer magnesium hydroxide antacid 30 mL PO every 4 hours
+* E. Infuse 25 mL of $\text{MgSO}_4$ 40% (10 g) over 2 hours to rapidly fill intracellular stores
+
+::: {.callout-tip collapse="true"}
+## Answer & Explanation (Q7)
+**Correct Answer: C.** Because $\text{MgSO}_4$ 40% contains $0.4\text{ g/mL}$ and $1\text{ g} = 8.1\text{ mEq} = 4.06\text{ mmol}$, a standard 2 g adult dose equals 5 mL of 40% solution. However, in **CKD with $\text{eGFR} < 30\text{ mL/min/1.73 m}^2$**, impaired renal excretion creates high risk of iatrogenic hypermagnesemia; therefore, **halve the standard dose to 1 g (2.5 mL of 40% = 8.1 mEq)**, infuse slowly, and verify patellar DTRs and repeat serum $\text{Mg}^{2+}$ prior to redosing [@marino].
+:::
+
+**Question 8 (TDF-Induced Fanconi Syndrome).** A 44-year-old man living with HIV on tenofovir disoproxil fumarate (TDF)/lamivudine/dolutegravir for 3 years presents with progressive proximal hip weakness and rib pain. Labs: $\text{PO}_4^{3-} = 1.4\text{ mg/dL}$, creatinine $= 1.5\text{ mg/dL}$, uric acid $= 2.1\text{ mg/dL}$, $\text{HCO}_3^- = 17\text{ mEq/L}$ (normal anion gap), fasting blood glucose $= 88\text{ mg/dL}$. Urinalysis shows $+3$ glycosuria, $1+$ proteinuria, and $\text{FE}_{\text{PO}_4} = 28\%$. What is the single most important definitive intervention?
+
+* A. Add oral hydrochlorothiazide to decrease urinary phosphate loss
+* B. Switch TDF to tenofovir alafenamide (TAF) or a non-tenofovir regimen, alongside oral phosphate and vitamin D repletion
+* C. Start intravenous burosumab (anti-FGF23 monoclonal antibody)
+* D. Order a $^{68}\text{Ga}$-DOTATATE PET scan to localize a phosphaturic mesenchymal tumor
+* E. Continue TDF unchanged and prescribe NSAIDs for bone pain
+
+::: {.callout-tip collapse="true"}
+## Answer & Explanation (Q8)
+**Correct Answer: B.** The triad of **hypophosphatemia with severe phosphaturia ($\text{FE}_{\text{PO}_4} = 28\%$)**, **normoglycemic glycosuria**, and **hypouricemia with proximal RTA** is diagnostic of **TDF-induced Fanconi syndrome** [@hall_2011]. Stopping TDF and switching to TAF or an alternative antiretroviral backbone addresses the root proximal tubular mitochondrial injury, while phosphate and vitamin D heal the secondary osteomalacia. Burosumab (C) and DOTATATE PET (D) target FGF23-mediated XLH/TIO rather than proximal tubulopathy.
+:::
+
+**Question 9 (Severe Hypercalcemia of Malignancy With Severe Renal Failure).** A 58-year-old woman with metastatic breast carcinoma is admitted with somnolence, total corrected calcium $15.4\text{ mg/dL}$ (ionized $\text{Ca}^{2+} = 1.88\text{ mmol/L}$), and creatinine $3.4\text{ mg/dL}$ ($\text{eGFR} = 15\text{ mL/min/1.73 m}^2$, urine output $40\text{ mL/h}$ after 1.5 L isotonic saline, bilateral basal lung B-lines beginning to appear on POCUS). Which antiresorptive and acute clearance strategy is most appropriate per Endocrine Society guidelines?
+
+* A. Infuse zoledronic acid 4 mg IV over 15 minutes plus 4 L additional saline
+* B. Administer denosumab 120 mg SC (with calcitonin bridge if available), monitor closely for delayed hypocalcemia, and prepare low-calcium hemodialysis if oliguria or encephalopathy persists
+* C. Give IV pamidronate 90 mg over 30 minutes plus high-dose oral calcium carbonate
+* D. Start oral prednisone 60 mg/day as monotherapy because breast cancer hypercalcemia is calcitriol-mediated
+* E. Observe without antiresorptive therapy until eGFR recovers above 60 mL/min
+
+::: {.callout-tip collapse="true"}
+## Answer & Explanation (Q9)
+**Correct Answer: B.** At $\text{eGFR} = 15\text{ mL/min/1.73 m}^2$, **zoledronic acid is contraindicated** due to high nephrotoxicity risk [@el_hajj_fuleihan_2023]. **Denosumab 120 mg SC** undergoes non-renal reticuloendothelial clearance and is recommended for severe renal impairment (requiring vigilant follow-up for severe delayed hypocalcemia). Because POCUS shows emerging pulmonary congestion with limited urine output and somnolence, **urgent low-calcium hemodialysis** provides rapid, safe calcium clearance without worsening volume overload.
+:::
+
+### Core Textbooks and Authoritative Guideline References
+
+| Resource / Guideline | Authors & Year | Core Chapters / Scope Relevant to This Chapter |
+| :--- | :--- | :--- |
+| **Endocrine Society HCM Guideline** | El-Hajj Fuleihan et al. (*JCEM*, 2023) [@el_hajj_fuleihan_2023] | Evidence-based use of zoledronate, denosumab, calcitonin, and CKD strategies in hypercalcemia of malignancy |
+| **Hypercalcemia: A Review** | Walker & Shane (*JAMA*, 2022) [@walker_2022] | Modern diagnostic workup (PTH/PTHrP/vitamin D/CCCR) and acute resuscitation standards |
+| **Fifth International Workshop on PHPT** | Bilezikian et al. (*JBMR*, 2022) [@bilezikian_2022] | PHPT surgical indications, normocalcemic PHPT, and CCCR differentiation from FHH |
+| **Second International Workshop on Hypoparathyroidism** | Khan et al. (*JBMR*, 2022) [@khan_2022] | Postsurgical hypoparathyroidism, acute IV calcium protocols, and oral calcitriol titration |
+| **Renal Control of $\text{Ca}^{2+}$, $\text{PO}_4^{3-}$, and $\text{Mg}^{2+}$** | Blaine, Chonchol & Levi (*CJASN*, 2015) [@blaine_2015] | Definitive nephron physiology: NaPi-2a/2c, TAL claudin-16/19, DCT TRPV5/TRPM6, CaSR, and FGF23 |
+| **Magnesium in Man** | de Baaij, Hoenderop & Bindels (*Physiol Rev*, 2015) [@de_baaij_2015] | Molecular magnesium transport, PPI/drug-induced wasting, ROMK/PTH paradox, and hypermagnesemia |
+| **ASPEN Refeeding Consensus** | da Silva et al. (*Nutr Clin Pract*, 2020) [@da_silva_2020] | Risk stratification, pre-dextrose thiamine mandate, low-calorie step-up, and IV/oral phosphate dosing |
+| **Tumor Lysis Syndrome Reviews** | Cairo & Bishop (*Br J Haematol*, 2004) [@cairo_2004]; Howard et al. (*NEJM*, 2011) [@howard_2011] | Laboratory/clinical TLS definitions, rasburicase vs. allopurinol, and avoiding IV Ca in asymptomatic hypo-Ca |
+| **Foundational Internal Medicine & ICU Texts** | Loscalzo et al. (*Harrison's*, 21e) [@harrison_2022]; Marino (*The ICU Book*) [@marino]; Rose & Post [@rose_2001] | Integrated acid--base/electrolyte coupling, unit conversions, and critical care resuscitation |
+
+: Core textbooks and international clinical practice guidelines supporting this chapter. {#tbl-divalent-references .striped .hover tbl-colwidths="[28,26,46]"}
+
+::: {.callout-note}
+## Dual-Coding and Spaced-Repetition Study Strategy
+To lock divalent ion physiology into rapid ward recall, redraw **@fig-casr-pth-curve** (CaSR--PTH set-points) and **@fig-refeeding-dynamics** (Days 1--4 refeeding plunge) from memory on Day 1, Day 3, Day 7, and Day 21, speaking aloud the causal link at every inflection point (*TAL lumen-positive voltage $\rightarrow$ claudin-16/19 $\rightarrow$ loop diuretic calciuria/magnesiuria; cytosolic $\text{Mg}^{2+}$ $\rightarrow$ ROMK plug & parathyroid G-protein*). Drill the four bedside calculations (Payne vs. ionized Ca, CCCR $<0.01$, $\text{FE}_{\text{Mg}}$ with the **0.7** factor, and Indonesian $\text{MgSO}_4$ 40% vs. 20% mL conversions) until each takes under 45 seconds without notes.
+:::
