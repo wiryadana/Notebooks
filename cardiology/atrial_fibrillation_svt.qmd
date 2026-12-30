@@ -1,0 +1,866 @@
+# Atrial Fibrillation, Atrial Flutter, and Supraventricular Tachycardias {#sec-atrial-fibrillation-svt}
+
+::: {.callout-note title="Pre-Action Bedside Check: Four Questions Before Administering Any Rate/Rhythm Drug or Shock"}
+Before prescribing an atrioventricular (AV) nodal blocker, antiarrhythmic drug (AAD), or synchronized electrical shock for a patient with atrial fibrillation (AF), atrial flutter (AFL), or supraventricular tachycardia (SVT), pause for 15 seconds and answer four sequential safety questions:
+
+1. **Is the patient hemodynamically unstable?** Hypotension (systolic blood pressure $< 90\text{ mmHg}$ or shock physiology), acute pulmonary edema, ongoing myocardial ischemia, or altered mental status driven by the tachyarrhythmia mandates immediate **synchronized direct-current cardioversion (DCCV)**—not intravenous pharmacotherapy.
+2. **Could this be pre-excited AF (Wolff--Parkinson--White [WPW])?** Any **irregularly irregular wide-complex tachycardia** (or rapid beat-to-beat variation in QRS width and morphology at rates approaching $220\text{--}300\text{ bpm}$) must be treated as pre-excited AF until proven otherwise. AV nodal blocking agents (verapamil, diltiazem, beta-blockers, digoxin, adenosine, and intravenous amiodarone) can precipitate **ventricular fibrillation**.
+3. **Is the rapid rate a compensatory response to an acute secondary driver?** In Indonesian emergency departments and wards, sepsis, hypovolemia, hemorrhage, pulmonary embolism, hypoxia, acute heart failure, **thyrotoxicosis**, and hypokalemia/hypomagnesemia frequently drive rapid AF or multifocal atrial tachycardia (MAT). Blunting compensatory tachycardia with diltiazem or beta-blockers without treating the underlying trigger can cause cardiovascular collapse.
+4. **What is the true onset duration, thromboembolic profile, and valvular status?** Verify whether symptom onset is clearly $< 48\text{ hours}$ (with heightened ESC 2024 caution favoring $< 24\text{ hours}$ before un-anticoagulated cardioversion) versus $\ge 48\text{ hours}$ or unknown, and screen clinically or echocardiographically for **moderate-to-severe rheumatic mitral stenosis (MS)** or a **mechanical heart valve**, where direct oral anticoagulants (DOACs) are strictly contraindicated.
+:::
+
+Supraventricular tachyarrhythmias encompass a mechanistic continuum spanning focal ectopic firing, anatomically constrained macroreentry, and diffuse atrial electrical chaos. Although they share an anatomic origin above the bifurcation of the His bundle, their clinical trajectories diverge sharply: paroxysmal AV nodal reentrant tachycardia (AVNRT) typically presents as an abrupt, curable nuisance in an otherwise healthy adult, whereas AF behaves as a progressive systemic *atrial cardiomyopathy* tethered to heart failure, stroke, dementia, and premature mortality [@lilly_2021; @joglar_2024; @van_gelder_2024]. This chapter integrates electrophysiological mechanisms, contemporary guideline architecture, bedside quantitative dosing, and Indonesian inpatient and outpatient realities. Cross-chapter boundaries are preserved deliberately: foundational narrow- versus wide-QRS waveform algorithms are detailed in `electrocardiography.qmd`; ventricular arrhythmias, bradyarrhythmias, syncope, and cardiac implantable electronic device (CIED) programming appear in `cardiology/ventricular_arrhythmias_bradycardia_cied.qmd`; structural hemodynamics and surgical intervention for rheumatic mitral valve disease reside in `cardiology/valvular_heart_disease.qmd`; and general acute endoscopic management of gastrointestinal hemorrhage is covered in `upper_gi_bleeding.qmd`.
+
+---
+
+## Physiological Foundations {#sec-af-svt-physiology}
+
+Normal cardiac activation begins in the sinoatrial (SA) node and propagates across the right and left atria through anisotropic atrial myocardium and preferential interatrial pathways, notably Bachmann's bundle, before converging upon the AV node. The AV node is not a simple passive wire; it behaves as a calcium-channel-dependent (*slow-response*) electrical gatekeeper endowed with **decremental conduction**—meaning that as atrial impulses arrive faster, conduction through the node progressively slows and its refractory period limits how many impulses reach the His--Purkinje network. This intrinsic ceiling ordinarily shields the ventricles from chaotic atrial rates exceeding $300\text{ bpm}$ [@lilly_2021].
+
+### Pulmonary Vein Triggers, Atrial Cardiomyopathy, and Perpetuation of AF
+
+In patients susceptible to paroxysmal AF, the electrical spark rarely arises from the body of the atria itself. Instead, sleeves of striated atrial myocardium extend several centimeters into the muscular walls of the **pulmonary veins (PVs)**, forming regions with distinct embryonic origins, shortened action potential durations, steep local ion-channel gradients, and heightened intracellular calcium instability [@haissaguerre_1998; @joglar_2024]. Spontaneous diastolic calcium leak from the sarcoplasmic reticulum generates delayed afterdepolarizations (DADs) and rapid burst firing that exit the PV ostia into the posterior left atrium. When an ectopic wavelet encounters adjacent atrial tissue displaying heterogeneous refractoriness—some myocytes fully repolarized and excitable, others still refractory—the wavefront fragments, curves around zones of functional block, and initiates **reentry**.
+
+Sustaining AF requires more than a trigger; it requires a vulnerable **substrate**, now conceptualized as *atrial cardiomyopathy* [@joglar_2024; @van_gelder_2024]. Chronic hemodynamic stretch from systemic hypertension, mitral stenosis or regurgitation, heart failure, obesity, obstructive sleep apnea (OSA), systemic inflammation (including activation of the NLRP3 inflammasome), alcohol excess, and autonomic imbalance drives fibroblast proliferation, interstitial collagen deposition, fibrofatty infiltration, and lateralization of connexin gap junctions [@joglar_2024]. These architectural changes slow conduction velocity while heterogeneous potassium-current upregulation shortens the atrial effective refractory period (ERP). Because the minimum path length needed to sustain a reentrant circuit—the *wavelength*, defined mathematically as the product of conduction velocity and ERP ($\lambda = \text{CV} \times \text{ERP}$)—shrinks dramatically, the left atrium can simultaneously accommodate **multiple wandering wavelets** or anchored high-frequency **rotors**. Once AF persists, intracellular calcium overload downregulates L-type calcium channels ($I_{\text{Ca-L}}$) within days, further shortening atrial ERP and perpetuating the classic clinical axiom that *"AF begets AF."* Sympathetic and parasympathetic hyperinnervation further lowers the threshold for ectopy and dispersion of refractoriness, creating a self-reinforcing electrical, contractile, and structural spiral.
+
+### Macroreentry in Atrial Flutter
+
+Unlike the disorganized fibrillatory waves of AF, **atrial flutter (AFL)** represents an organized, self-sustaining macroreentrant circuit tethered to predictable anatomical barriers [@lilly_2021; @brugada_2020]. In *typical (CTI-dependent) AFL*, the depolarization wavefront circulates continuously around the tricuspid valve annulus within the right atrium: anteriorly it is bounded by the electrically inert tricuspid ring, and posteriorly by the crista terminalis and Eustachian ridge. In the classic **counterclockwise** direction (90% of typical cases), the wavefront ascends the interatrial septum, crosses the right atrial roof, descends the lateral free wall, and sweeps slowly through the narrow muscular bridge between the inferior vena cava and the tricuspid annulus—the **cavotricuspid isthmus (CTI)** [@joglar_2024]. Because large sheets of atrial myocardium depolarize almost continuously throughout the $200\text{ ms}$ cycle (atrial rate $\approx 250\text{--}350\text{ bpm}$), the baseline lacks an isoelectric pause and inscribes continuous, negatively directed **"sawtooth" flutter waves** in the inferior leads (II, III, aVF). When the identical CTI-dependent loop rotates in the **clockwise** direction (*reverse typical AFL*), inferior flutter waves become predominantly positive. Circuits orbiting surgical atriotomy scars, ablation lines, or the mitral annulus—collectively termed **atypical (non-CTI-dependent) macroreentrant atrial tachycardias**—share the same reentrant physiology but cannot be cured by simple CTI ablation [@brugada_2020; @joglar_2024].
+
+### Microreentry, Accessory Pathways, and Ectopic Mechanisms in SVT
+
+Supraventricular tachycardias outside AF and AFL fall neatly into two physiological families [@brugada_2020; @lilly_2021]:
+
+- **Reentrant tachycardias involving the AV junction:**
+  - **AV nodal reentrant tachycardia (AVNRT)** accounts for approximately two-thirds of paroxysmal SVT referrals. Affected patients possess functional **dual AV nodal physiology** confined to the AV node and perinodal atrium: a *fast pathway* with rapid conduction velocity but a long refractory period, and a *slow pathway* (posteriorly adjacent to the coronary sinus ostium) with slow conduction but a short refractory period. During sinus rhythm, impulses travel smoothly down the fast pathway and simultaneously extinguish the slower arrival. A critically timed premature atrial beat finds the fast pathway still refractory, traverses anterogradely down the slow pathway, and—once the fast pathway recovers—conducts retrogradely back up to re-excite the atrium. This **typical (slow--fast) AVNRT** activates atria and ventricles almost simultaneously, producing a very short RP interval ($\le 60\text{ ms}$) with retrograde P waves buried in the QRS or masquerading as a pseudo-*r'* in V1 and pseudo-*s* in II, III, and aVF. **Atypical AVNRT** (*fast--slow* or *slow--slow*) reverses or modifies these limbs, generating a long RP interval.
+  - **Atrioventricular reentrant (reciprocating) tachycardia (AVRT)** uses an anatomically discrete **accessory pathway (AP)**—a muscular remnant bridging atrium and ventricle across the insulating fibrous annulus [@lilly_2021; @brugada_2020]. An AP with *manifest* anterograde conduction displays ventricular pre-excitation on the resting ECG (short PR interval, slurred **delta wave**) defining the **WPW pattern** (or *syndrome* when accompanied by tachyarrhythmia); a *concealed* AP conducts solely retrogradely and leaves the resting ECG entirely normal. In **orthodromic AVRT** ($> 90\%$ of AVRT), the impulse travels anterogradely down the AV node/His--Purkinje system (yielding a narrow QRS unless functional aberrancy occurs) and returns retrogradely via the AP, producing a short-RP tachycardia ($> 70\text{ ms}$). In **antidromic AVRT** ($3\text{--}8\%$), the loop reverses: anterograde ventricular activation occurs exclusively down the AP, generating a maximally pre-excited **wide QRS** closely mimicking ventricular tachycardia. Crucially, if AF develops in a patient with a manifest AP possessing a short anterograde ERP, fibrillatory impulses bypass the protective AV node entirely and bombard the ventricles at up to $300\text{ bpm}$ (**pre-excited AF**), risking immediate degeneration into ventricular fibrillation [@lilly_2021; @joglar_2024].
+- **Focal automaticity and triggered activity:**
+  - **Focal atrial tachycardia (FAT)** arises from a discrete atrial site exhibiting enhanced abnormal automaticity, triggered activity, or localized microreentry (rates $100\text{--}250\text{ bpm}$), generating uniform non-sinus P' waves separated by an isoelectric baseline [@brugada_2020].
+  - **Multifocal atrial tachycardia (MAT)** is driven largely by calcium-mediated **delayed afterdepolarizations (DADs)** provoked by hypoxia, hypercapnia, right atrial stretch, acidosis, catecholamines, theophylline toxicity, or hypomagnesemia—making it the signature arrhythmia of acute decompensated chronic obstructive pulmonary disease (COPD) and severe **post-tuberculosis lung disease (PTLD)** in Indonesian medical wards. At least three distinct P-wave morphologies with variable PP, PR, and RR intervals and preserved isoelectric baselines distinguish MAT from AF [@brugada_2020].
+
+### Virchow's Triad Within the Left Atrial Appendage
+
+Thromboembolic ischemic stroke in AF is not merely a mechanical byproduct of irregular heartbeats; it represents full convergence of **Virchow's triad** localized predominantly within the **left atrial appendage (LAA)**, a blind-ending trabeculated pouch accounting for over 90% of intracardiac thrombi in non-valvular AF [@joglar_2024; @van_gelder_2024]. First, **blood stasis** develops because disorganized atrial fibrillation replaces vigorous late-diastolic atrial contraction with quivering stasis; flow velocities inside the LAA plummet, frequently revealing spontaneous echo contrast ("smoke") on transesophageal echocardiography (TEE). Critically, even after electrical or pharmacological restoration of sinus rhythm, organized atrial mechanical contraction remains impaired for days to weeks—a phenomenon termed **atrial stunning**—explaining why thromboembolism clusters in the weeks *after* cardioversion rather than solely at the moment of shock. Second, **endothelial and endocardial injury/dysfunction** develops alongside atrial cardiomyopathy, characterized by elevated endocardial expression of von Willebrand factor (vWF), vascular cell adhesion molecule-1 (VCAM-1), and monocyte chemoattractant protein-1 (MCP-1) [@joglar_2024]. Third, a **hypercoagulable systemic milieu** (increased thrombin generation, platelet activation, elevated fibrin D-dimer, and inflammatory cytokines tied to heart failure, diabetes, or rheumatic valve disease) seals the prothrombotic loop. This mechanistic biology also clarifies why **antiplatelet monotherapy (aspirin)** fails to protect AF patients: LAA thrombi are fibrin-rich *red clots* driven by stasis and coagulation-cascade activation, not high-shear platelet-rich arterial clots [@joglar_2024].
+
+```{r}
+#| label: fig-af-net-clinical-benefit
+#| fig-cap: "Illustrative net clinical benefit of oral anticoagulation (DOAC) across sex-neutral CHA2DS2-VA scores (0 to 6+). Annual ischemic stroke risk without anticoagulation is modeled from published European cohort benchmarks (Lip et al., 2010; Friberg et al., 2012), residual stroke risk with DOAC assumes an approximate indirect relative risk of 0.29 (warfarin vs. placebo RR 0.36 multiplied by DOAC vs. warfarin RR 0.81 from Ruff et al., 2014), and excess major bleeding risk is modeled conservatively from pooled trial gradients (+0.5% to +1.8%/yr). Values represent population-level illustrations rather than exact individual probabilities; at scores >= 2, stroke reduction substantially exceeds major bleeding excess."
+#| fig-width: 8.6
+#| fig-height: 4.8
+
+oldpar <- par(no.readonly = TRUE)
+on.exit(par(oldpar))
+
+par(mfrow = c(1, 2), mar = c(4.6, 4.4, 3.2, 1.2), mgp = c(2.6, 0.7, 0))
+
+# Panel A: Annual Stroke Risk (No OAC vs DOAC) & Excess Major Bleed
+scores <- 0:6
+labels_x <- c("0", "1", "2", "3", "4", "5", "6+")
+stroke_no_oac <- c(0.2, 0.9, 2.2, 3.2, 4.8, 6.7, 9.8)
+stroke_doac   <- round(stroke_no_oac * 0.2916, 2)
+excess_bleed  <- c(0.5, 0.6, 0.8, 1.0, 1.2, 1.5, 1.8)
+ncb           <- (stroke_no_oac - stroke_doac) - excess_bleed
+
+plot(scores, stroke_no_oac, type = "n",
+     xlim = c(-0.2, 6.2), ylim = c(0, 11.2),
+     xaxt = "n", las = 1,
+     xlab = "CHA2DS2-VA Score (ESC 2024, Sex-Neutral)",
+     ylab = "Annual Event Rate (%/year)",
+     main = "A. Stroke Risk vs. Excess Major Bleeding")
+grid(col = "gray88", lty = 1)
+axis(1, at = scores, labels = labels_x)
+
+# Shaded ARR polygon (stroke prevented by DOAC)
+polygon(c(scores, rev(scores)),
+        c(stroke_no_oac, rev(stroke_doac)),
+        col = adjustcolor("#2b6cb0", alpha.f = 0.16), border = NA)
+
+lines(scores, stroke_no_oac, type = "b", pch = 19, lwd = 2.4, col = "#b91c1c")
+lines(scores, stroke_doac,   type = "b", pch = 17, lwd = 2.2, col = "#2b6cb0")
+lines(scores, excess_bleed,  type = "b", pch = 15, lwd = 2.0, lty = 2, col = "#d97706")
+
+abline(v = 1.5, lty = 3, col = "gray40", lwd = 1.4)
+text(1.5, 10.6, "Class I OAC\nthreshold (>=2)", pos = 4, cex = 0.72, col = "gray25")
+text(4.6, 7.6, "Ischemic stroke\nprevented (ARR)", cex = 0.72, col = "#1e4e8c", font = 2)
+
+legend("topleft",
+       legend = c("Stroke: No OAC", "Stroke: On DOAC", "Excess Major Bleed (DOAC)"),
+       col = c("#b91c1c", "#2b6cb0", "#d97706"),
+       pch = c(19, 17, 15), lty = c(1, 1, 2), lwd = c(2.2, 2.0, 2.0),
+       bty = "o", bg = "white", box.col = "gray80", cex = 0.72)
+
+# Panel B: Net Clinical Benefit (Events Prevented minus Excess Major Bleeds)
+bar_cols <- ifelse(ncb < 0, "#9ca3af", ifelse(ncb < 0.5, "#f59e0b", "#15803d"))
+bp <- barplot(ncb, names.arg = labels_x,
+              ylim = c(-1.0, 6.2), las = 1, col = bar_cols, border = "gray30",
+              xlab = "CHA2DS2-VA Score (ESC 2024, Sex-Neutral)",
+              ylab = "Net Clinical Benefit (%/year)",
+              main = "B. Net Benefit (ARR Minus Excess Bleed)")
+grid(nx = NA, ny = NULL, col = "gray88", lty = 1)
+barplot(ncb, names.arg = labels_x, col = bar_cols, border = "gray30", add = TRUE, yaxt = "n")
+abline(h = 0, lwd = 1.4, col = "gray20")
+
+text(bp, ifelse(ncb >= 0, ncb + 0.30, ncb - 0.32),
+     labels = sprintf("%+.2f", ncb), cex = 0.72, font = 2, col = "gray15")
+
+text(3.8, 5.55, "Widening NCB favors\nlong-term DOAC", cex = 0.76, col = "#166534", font = 2)
+```
+
+```{r}
+#| label: fig-aad-action-potential
+#| fig-cap: "Schematic fast-response atrial/ventricular myocyte (Panel A) and slow-response AV nodal pacemaker cell (Panel B) action potentials illustrating primary ion-channel targets of Vaughan Williams Class Ic, II, III, and IV antiarrhythmic drugs and vagotonic digoxin. Solid curves depict baseline potentials; dashed segments show characteristic electrophysiological prolongation of action potential duration (Class III) or depression of Phase 0/Phase 4 depolarization (Classes Ic, II, IV, and digoxin)."
+#| fig-width: 8.8
+#| fig-height: 4.5
+
+oldpar <- par(no.readonly = TRUE)
+on.exit(par(oldpar))
+
+par(mfrow = c(1, 2), mar = c(4.4, 4.4, 3.2, 1.0), mgp = c(2.6, 0.7, 0))
+
+# Panel A: Fast-response atrial myocyte (Phases 0-4)
+t_base <- c(0, 18, 22, 32, 130, 230, 265, 340)
+v_base <- c(-85, -85, 25, 8, 5, -75, -85, -85)
+
+# Class Ic: slower Phase 0 upstroke (slightly right-shifted)
+t_ic <- c(18, 30, 40)
+v_ic <- c(-85, 18, 7)
+
+# Class III: prolonged Phase 3 repolarization & ERP
+t_iii <- c(130, 190, 285, 315)
+v_iii <- c(5, 0, -72, -85)
+
+plot(t_base, v_base, type = "n",
+     xlim = c(0, 350), ylim = c(-102, 42), las = 1,
+     xlab = "Time (ms)", ylab = "Membrane Potential (mV)",
+     main = "A. Atrial Myocyte (Fast-Response AP)")
+grid(col = "gray90", lty = 1)
+
+# Shaded ERP difference (Class III)
+rect(235, -99, 295, -91, col = adjustcolor("#7c3aed", alpha.f = 0.25), border = "#7c3aed")
+text(265, -95, "Extended ERP", cex = 0.65, col = "#5b21b6", font = 2)
+
+lines(t_base, v_base, lwd = 2.6, col = "gray20")
+lines(t_ic, v_ic, lwd = 2.2, lty = 2, col = "#dc2626")
+lines(t_iii, v_iii, lwd = 2.2, lty = 2, col = "#7c3aed")
+
+# Phase labels
+text(12, -25, "0", font = 2, cex = 0.85, col = "gray20")
+text(31, 20, "1", font = 2, cex = 0.80, col = "gray20")
+text(82, 14, "2 (Plateau)", font = 2, cex = 0.72, col = "gray20")
+text(175, -26, "3", font = 2, cex = 0.85, col = "gray20")
+text(318, -77, "4", font = 2, cex = 0.85, col = "gray20")
+
+# Drug annotations
+arrows(78, 30, 27, -20, length = 0.08, lwd = 1.6, col = "#dc2626")
+text(82, 31, "Class Ic (Flecainide,\nPropafenone): Block INa", pos = 4, cex = 0.68, col = "#991b1b", font = 2)
+
+arrows(255, 8, 225, -28, length = 0.08, lwd = 1.6, col = "#7c3aed")
+text(255, 16, "Class III (Amiodarone,\nSotalol): Block IKr", pos = 3, cex = 0.68, col = "#5b21b6", font = 2)
+
+text(82, -55, "Atrial ERP lengthens\n-> breaks reentry", cex = 0.67, col = "gray35", pos = 4)
+
+# Panel B: Slow-response AV nodal cell (Phases 0, 3, 4)
+t_av <- c(0, 70, 125, 150, 235, 310)
+v_av <- c(-60, -40, 10, 8, -60, -40)
+
+# Class II / Digoxin: flattened Phase 4 slope + delayed Phase 0
+t_av_ii <- c(0, 108, 162, 188, 272)
+v_av_ii <- c(-60, -40, 10, 8, -60)
+
+# Class IV: flattened Phase 0 upstroke (L-type Ca2+ block)
+t_av_iv <- c(70, 150, 178)
+v_av_iv <- c(-40, 4, 2)
+
+plot(t_av, v_av, type = "n",
+     xlim = c(0, 330), ylim = c(-80, 34), las = 1,
+     xlab = "Time (ms)", ylab = "Membrane Potential (mV)",
+     main = "B. AV Nodal Cell (Slow-Response AP)")
+grid(col = "gray90", lty = 1)
+abline(h = -40, lty = 3, col = "gray50")
+text(12, -36, "Threshold (-40 mV)", pos = 4, cex = 0.64, col = "gray40")
+
+lines(t_av, v_av, lwd = 2.6, col = "gray20")
+lines(t_av_ii, v_av_ii, lwd = 2.2, lty = 2, col = "#0284c7")
+lines(t_av_iv, v_av_iv, lwd = 2.2, lty = 3, col = "#0f766e")
+
+text(92, -14, "0", font = 2, cex = 0.85, col = "gray20")
+text(200, -18, "3", font = 2, cex = 0.85, col = "gray20")
+text(26, -54, "4", font = 2, cex = 0.85, col = "gray20")
+
+arrows(128, -68, 60, -49, length = 0.08, lwd = 1.6, col = "#0284c7")
+text(132, -68, "Class II (Beta-blockers)\n& Digoxin (vagotonic):\nFlatten Phase 4, slow AVN", pos = 4, cex = 0.65, col = "#0369a1", font = 2)
+
+arrows(192, 22, 118, -12, length = 0.08, lwd = 1.6, col = "#0f766e")
+text(192, 24, "Class IV (Diltiazem,\nVerapamil): Block ICa-L", pos = 3, cex = 0.65, col = "#0f766e", font = 2)
+```
+
+---
+
+## Clinical Presentation, Triage, Reporting Templates, and Diagnostic Workflow {#sec-af-svt-triage}
+
+Symptoms span from complete silence (*subclinical AF* detected on CIEDs or opportunistic pulse palpation) to florid palpitations, exertional dyspnea, fatigue, presyncope, chest pressure, polyuria (mediated by atrial natriuretic peptide surge during rapid paroxysms), or acute cardiogenic shock. Classic physical examination reveals an **irregularly irregular** radial pulse with an apical--radial **pulse deficit** (short diastolic filling intervals fail to generate enough stroke volume to open the aortic valve), variable intensity of the first heart sound ($S_1$), and absence of jugular venous *a* waves in AF—contrasting with regular, rapid neck-vein pulsations (**"frog sign"** / regular cannon *a* waves) produced by simultaneous atrial and ventricular contraction against a closed tricuspid valve in typical AVNRT [@mcgee_2018]. Symptom severity is graded using the **modified EHRA (mEHRA) scale**, ranging from Class 1 (asymptomatic) through Class 2a (mild, normal daily activity unaffected), Class 2b (moderate, troubled by symptoms), Class 3 (severe, normal activity affected), to Class 4 (disabling, daily activity discontinued) [@van_gelder_2024].
+
+Hemodynamic instability takes absolute precedence over rhythm subtyping. **Unstable features** include hypotension ($< 90/60\text{ mmHg}$ or $> 30\text{ mmHg}$ drop with hypoperfusion), acute decompensated pulmonary edema, angina or dynamic ischemic ECG changes, and acute altered mentation [@brugada_2020; @van_gelder_2024]. A baseline diagnostic panel for every new AF or recurrent SVT admission should capture a 12-lead ECG (plus a rhythm strip during any vagal maneuver or adenosine push), complete blood count, serum creatinine (for Cockcroft--Gault CrCl), **potassium and magnesium**, **thyroid-stimulating hormone (TSH)**, liver panel, cardiac troponin when ischemia or heart failure is suspected, and transthoracic echocardiography (evaluating left atrial size, LVEF, LV hypertrophy, and valvular pathology—specifically excluding rheumatic MS) [@joglar_2024; @van_gelder_2024].
+
+### Rapid Acute Triage Workflow
+
+```{mermaid}
+flowchart LR
+  A["Patient with Rapid<br/>AF / AFL / SVT"] --> B{"Hemodynamically<br/>Unstable?<br/>(Shock, HF, Ischemia)"}
+  B -- "Yes" --> C["Immediate Synchronized<br/>DCCV + Sedation<br/>(AF 120-200J; AFL/SVT 50-100J)"]
+  B -- "No (Stable)" --> D{"QRS Regularity<br/>& Width?"}
+  D -- "Regular Narrow<br/>(Probable SVT/AFL)" --> E["Modified Valsalva<br/>then IV Adenosine 6-12mg<br/>(Unmasks AFL / breaks AVNRT)"]
+  D -- "Irregular Narrow<br/>(AF / MAT / Var AFL)" --> F["Exclude Secondary Driver<br/>(Sepsis, TSH, Hypovolemia)<br/>Rate Control + OAC Clock"]
+  D -- "Irregular Wide<br/>(Suspect WPW-AF)" --> G["AV Nodal Blockers<br/>CONTRAINDICATED!<br/>DCCV or Procainamide/Ibutilide"]
+  E --> H["Check Post-Conversion ECG<br/>(Delta Wave, QT, Ischemia)<br/>& Long-Term Care Plan"]
+  F --> H
+  G --> H
+```
+
+### Structured Clinical Documentation Templates
+
+::: {.panel-tabset}
+
+#### ED Unstable vs. Stable AF with RVR Note
+
+```text
+PATIENT / SETTING: [Age/Sex, ED Resuscitation / Observation]
+PRESENTING SYNDROME: Atrial fibrillation with rapid ventricular response (RVR)
+HEMODYNAMICS: BP ___/___ mmHg | HR ___ bpm (irregular) | RR ___/min | SpO2 ___% | Temp ___ C
+INSTABILITY SCREEN: [ ] Hypotension/shock [ ] Acute pulmonary edema [ ] Ongoing ischemia [ ] Altered mentation
+
+PRE-ACTION CHECK:
+- 12-lead ECG: AF without delta wave / wide-complex pre-excitation (QRS ___ ms); QTc ___ ms
+- Symptom onset clearly defined: [ ] <24 h [ ] 24-48 h [ ] >=48 h or UNKNOWN (Timestamp: ___)
+- Acute secondary drivers screened: Sepsis / Fever / Hypovolemia / GI Bleed / PE / Hypoxia / Anemia / Thyrotoxicosis (TSH pending) / K+ ___ / Mg2+ ___
+- Valvular / RHD history: [ ] Known mod-sev rheumatic MS or mechanical valve [ ] No / Pending echo
+
+ACUTE INTERVENTION:
+- [UNSTABLE PATH]: Airway/O2 + procedural sedation (if feasible) -> Synchronized biphasic DCCV at ___ J -> Rhythm post-shock: ___
+- [STABLE PATH]:
+  * Treated underlying trigger: ___ (crystalloid / antipyretic / antibiotics / O2 / K-Mg repletion)
+  * Rate control agent (check LVEF >40% before non-DHP CCB): Metoprolol / Bisoprolol / Diltiazem (___ mg IV/PO) / Digoxin / Amiodarone IV
+  * Anticoagulation initiated: [ ] UFH / LMWH bridge-to-OAC [ ] DOAC (CrCl ___ mL/min) [ ] Warfarin (if RHD MS/mechanical valve)
+  * Post-DCCV OAC requirement: Minimum 4 weeks uninterrupted anticoagulation (long-term per CHA2DS2-VA = ___)
+
+DISPOSITION & ESCALATION: Telemetry / Ward / CVCU; TTE ordered; cardiology EP follow-up if recurrent or HFrEF.
+```
+
+#### Outpatient AF-CARE Note
+
+```text
+DIAGNOSIS: AF ([ ] Paroxysmal [ ] Persistent [ ] Long-standing persistent [ ] Permanent) | ACC/AHA Stage: [ ] 3 [ ] 4
+SYMPTOM BURDEN: mEHRA Class ___ (1 / 2a / 2b / 3 / 4)
+
+[C] COMORBIDITY & RISK FACTOR MANAGEMENT:
+- BP target <130/80 mmHg (current: ___/___ mmHg); Obesity/Weight plan (BMI ___, target >=10% reduction if obese)
+- OSA screening (STOP-BANG ___); Alcohol intake (___ units/wk -> target <=3/wk or abstinence); DM (HbA1c ___%)
+- HF phenotype / GDMT (LVEF ___%); Structured exercise counseling; TSH verified (___ mIU/L)
+
+[A] AVOID STROKE & THROMBOEMBOLISM:
+- CHA2DS2-VA (ESC 2024): ___ (C:__ H:__ A>=75:__ D:__ S2:__ V:__ A65-74:__) | CHA2DS2-VASc: ___
+- Valvular screen: [ ] No RHD MS / mechanical valve -> DOAC eligible [ ] Mod-sev RHD MS or mechanical valve -> WARFARIN ONLY
+- Renal function: Actual Wt ___ kg, SCr ___ mg/dL -> Cockcroft-Gault CrCl = ___ mL/min (DO NOT dose by eGFR)
+- OAC Prescribed: Agent ___ Dose ___ (reduction criteria verified: [ ] Yes [ ] N/A)
+- Modifiable bleeding risks addressed (do NOT withhold OAC for score alone): Stop NSAID / unnecessary antiplatelet, control BP, PPI if high GI risk, alcohol, anemia workup (Hb ___ g/dL), herbal/jamu & rifampicin screen
+
+[R] REDUCE SYMPTOMS (RATE vs. RHYTHM CONTROL):
+- Strategy: [ ] Rate control (target <110 bpm lenient / <80 bpm strict) [ ] Early rhythm control (EAST-AFNET 4 eligible)
+- Agent / Procedure: ___ (verify no CAD/LVH/HFrEF before Class Ic; referral for catheter ablation discussed: [ ] Yes [ ] No)
+
+[E] EVALUATION & DYNAMIC REASSESSMENT:
+- Next review: ___ months (CrCl/Hb/LFT monitoring interval per renal function; TTR/INR schedule if warfarin; amiodarone surveillance if prescribed).
+```
+
+#### Peri-Procedural Anticoagulation Plan (PAUSE / Bridging)
+
+```text
+PATIENT / PROCEDURE: [Planned procedure / surgery] | Date: ___
+INDICATION: [ ] Non-valvular AF [ ] RHD mod-sev MS [ ] Mechanical valve ([ ] Aortic [ ] Mitral) [ ] Recent stroke/TIA (<3 mo)
+PROCEDURAL BLEEDING RISK: [ ] Minimal (dental, cataract, cutaneous) -> No interruption [ ] Low-to-Moderate [ ] High (neuraxial, intracranial, major abdominal/thoracic, cardiac)
+
+CURRENT ANTICOAGULANT & RENAL FUNCTION:
+- Agent / Dose: ___ | Actual Wt: ___ kg | SCr: ___ mg/dL | Cockcroft-Gault CrCl: ___ mL/min
+
+INTERRUPTION PLAN:
+- [DOAC - PAUSE Protocol, NO heparin bridging]:
+  * Last dose taken: ___ days pre-op (Low bleed risk: 1 day off [skip 1-2 doses]; High bleed risk: 2 days off; Dabigatran CrCl <50: 2 days low / 4 days high)
+  * Pre-op coags needed: Routine anti-Xa/dTT NOT required
+  * Resumption: Low bleed risk = 24 h post-op; High bleed risk = 48-72 h post-op once hemostasis confirmed
+- [WARFARIN]:
+  * Stop 5 days pre-op; check INR 1 day pre-op (target <=1.4-1.5 for most surgery)
+  * Heparin bridging (LMWH/UFH): [ ] NOT indicated (standard AF per BRIDGE trial - Harm!) [ ] INDICATED (mechanical mitral valve, recent stroke/TIA <3 mo, selected high-risk mechanical AVR)
+  * Resume warfarin evening of procedure day or POD 1 once hemostasis secure; monitor INR until therapeutic.
+- [CIED IMPLANT / GENERATOR CHANGE]: Continue uninterrupted warfarin (INR <=3.0) or uninterrupted/minimally interrupted DOAC (avoid bridging!).
+```
+
+#### ED Acute Regular Narrow-Complex SVT Termination Note
+
+```text
+PRESENTING RHYTHM: Regular narrow-complex tachycardia | HR ___ bpm | QRS ___ ms
+STABILITY: BP ___/___ mmHg | SpO2 ___% | Chest pain / HF / syncope: [ ] Absent [ ] Present (-> DCCV)
+
+STEPWISE TERMINATION LOG (Continuous 12-Lead Rhythm Strip Recorded):
+1. Vagal maneuver: Modified Valsalva (REVERT: 40 mmHg strain x 15 s semi-recumbent -> supine + 45 deg passive leg raise x 15 s)
+   - Result: [ ] Converted [ ] Unchanged [ ] Unmasked flutter waves
+   - Carotid sinus massage (only if no bruit/stroke/TIA): [ ] Not done [ ] Done - Result: ___
+2. IV Adenosine (large-bore proximal AC vein + immediate 20 mL NS flush; warn patient of brief chest tightness/flushing):
+   - Contraindication check: Severe bronchospasm/asthma? [ ] No | Transplant/dipyridamole/CVC (halve dose)? [ ] No | Pre-excitation? [ ] No
+   - Dose 1: 6 mg IV -> Result: ___ | Dose 2: 12 mg IV -> Result: ___ | Dose 3 (if needed): 12-18 mg IV -> Result: ___
+3. Second-line (if AVNRT/AVRT refractory & LVEF >40%, NO WPW): IV Diltiazem 0.25 mg/kg (___ mg) over 2 min OR Verapamil 5-10 mg OR Beta-blocker
+   - Result: ___
+4. Refractory / unstable: Synchronized DCCV (50-100 J biphasic)
+
+POST-TERMINATION REVIEW:
+- Resting 12-lead ECG: Check for delta wave (WPW!), PR, baseline QTc, pseudo-r'/ST changes (note benign post-SVT ST depression/TWI may persist)
+- Disposition: Discharge with outpatient Cardiology/EP referral for catheter ablation (Class I for recurrent symptomatic AVNRT/AVRT) + return precautions.
+```
+
+:::
+
+---
+
+## Pathophysiological Classification and Staging {#sec-af-svt-classification}
+
+Modern AF care rejects viewing AF purely as an isolated ECG label tied to episode duration. The **2024 ESC Guidelines** unify management around the **AF-CARE** framework (`[C]` Comorbidity and risk factor management; `[A]` Avoid stroke and thromboembolism; `[R]` Reduce symptoms by rate and rhythm control; `[E]` Evaluation and dynamic reassessment) [@van_gelder_2024]. In parallel, the **2023 ACC/AHA/ACCP/HRS Guideline** formalizes AF as a **four-stage biological continuum** (Stages 1--4), compelling clinicians to intervene *before* the first fibrillatory tracing ever reaches a clinic desk [@joglar_2024]. Notably, temporal clinical patterns (paroxysmal vs. persistent vs. permanent) remain essential for procedural planning—catheter ablation success is highest in paroxysmal disease—but **do not alter thromboembolic stroke risk stratification or anticoagulation indications**.
+
+| Classification Axis | Category / Stage | Defining Criteria | Core Management Focus |
+| :--- | :--- | :--- | :--- |
+| **ACC/AHA 2023 Stage** | Stage 1: At Risk | Presence of modifiable/non-modifiable risk factors (HTN, obesity, OSA, alcohol, DM, HF, aging) | Aggressive risk-factor modification; lifestyle prevention before remodeling |
+| **ACC/AHA 2023 Stage** | Stage 2: Pre-AF | Structural/electrical evidence of predisposition (LA enlargement, frequent PACs, short atrial runs, AFL, HF) | Risk-factor reversal, screening for AF, heightened surveillance |
+| **ACC/AHA 2023 Stage** | Stage 3: AF | Sub-classified: **3A** Paroxysmal, **3B** Persistent, **3C** Long-standing persistent, **3D** Successful ablation | Full AF-CARE: OAC per stroke risk, early rhythm/rate control, ongoing risk-factor control |
+| **ACC/AHA 2023 Stage** | Stage 4: Permanent AF | Joint patient--clinician decision to cease further rhythm-control attempts | Comorbidity care, OAC continuation, optimal rate control, dynamic reassessment |
+| **Temporal Pattern** | First-Diagnosed AF | AF documented for the first time, irrespective of duration or symptoms | Screen secondary triggers, evaluate substrate, confirm baseline OAC/rhythm plan |
+| **Temporal Pattern** | Paroxysmal AF | Terminates spontaneously or with intervention within **$\le 7\text{ days}$** of onset | High yield for first-line ablation or Class Ic/pill-in-the-pocket (if no SHD) |
+| **Temporal Pattern** | Persistent / Long-Standing | Continuous **$> 7\text{ days}$** (Long-standing: continuous **$> 12\text{ months}$** while rhythm strategy pursued) | Often requires DCCV plus AAD or more extensive ablation alongside substrate control |
+
+: Comparison of the 2023 ACC/AHA/ACCP/HRS Four-Stage AF Continuum and Traditional Temporal Clinical Patterns [@joglar_2024; @van_gelder_2024]. {#tbl-af-classification-stages .striped .hover tbl-colwidths="[18,22,30,30]"}
+
+---
+
+## Syndromic Differentiation and Structured Comparative Tables {#sec-af-svt-tables}
+
+Accurate bedside differentiation among supraventricular tachyarrhythmias prevents both delayed cardioversion and iatrogenic harm. Table @tbl-svt-comparison contrasts electrophysiological mechanisms, ventricular response patterns, hallmark P-wave/RP features, and definitive management across the six major syndromes.
+
+| Arrhythmia | Primary Mechanism | Atrial / Ventricular Rate & Regularity | Distinguishing ECG / RP Clue^a^ | Acute First-Line (Stable) | Chronic / Definitive Therapy |
+| :--- | :--- | :--- | :--- | :--- | :--- |
+| **AF** | PV triggers + wandering wavelets / rotors | Atrial $350\text{--}600$; Ventricular irregular | Absent P waves; fibrillatory baseline; narrow QRS (unless BBB/WPW) | Rate control (BB, CCB if LVEF $> 40\%$, digoxin) or DCCV/AAD | AF-CARE: OAC, early rhythm control/ablation, rate control |
+| **Atrial Flutter** | Macroreentry: CTI (typical) or scar (atypical) | Atrial $250\text{--}350$; Ventricular regular (often $2:1 \approx 150$) or variable | Sawtooth negative F waves II/III/aVF (CCW typical); positive (CW) | DCCV ($50\text{--}100\text{ J}$), rate control (harder!), ibutilide^b^ | **CTI ablation** (Class I, $> 90\text{--}95\%$ cure); **OAC = AF!** |
+| **AVNRT** | Dual AV nodal pathway microreentry | $150\text{--}250\text{ bpm}$; Regular | Very short RP ($\le 60\text{ ms}$); pseudo-*r'* V1, pseudo-*s* II/III/aVF | Modified Valsalva $\rightarrow$ IV adenosine $6\text{--}12\text{ mg}$ | **Slow-pathway ablation** ($> 95\%$ cure); BB/CCB |
+| **AVRT (Ortho / Anti)** | Macroreentry via AVN + accessory pathway | $150\text{--}250\text{ bpm}$; Regular (Pre-excited AF: irregular, up to $300$) | Ortho: narrow, short RP ($> 70\text{ ms}$). Anti: wide QRS. WPW-AF: irregular wide! | Ortho: adenosine. **WPW-AF: DCCV / procainamide^b^** | **AP catheter ablation** (Class I); avoid AVN blockers if manifest |
+| **Focal AT** | Ectopic automaticity, triggered, or microreentry | $100\text{--}250\text{ bpm}$; Usually regular (variable block possible) | Distinct monomorphic P' wave, long RP, isoelectric baseline | Adenosine (may transiently block/break), BB, CCB | Catheter ablation ($80\text{--}85\%$); BB/CCB/Class Ic (no SHD) |
+| **MAT** | DAD-driven multifocal ectopy (hypoxia/COPD/PTLD) | $100\text{--}160\text{ bpm}$; Irregular | $\ge 3$ distinct P-wave shapes; varying PP/PR/RR; isoelectric line | **Treat lung/sepsis** + IV MgSO4; BB/CCB (avoid DCCV!) | Optimize COPD/PTLD, stop theophylline, oral verapamil/BB |
+
+: Syndromic Differentiation of Atrial Fibrillation, Atrial Flutter, and Supraventricular Tachycardias [@brugada_2020; @joglar_2024; @van_gelder_2024]. ^a^Detailed narrow- versus wide-QRS waveform algorithms are referenced in `electrocardiography.qmd`. ^b^Intravenous ibutilide and procainamide are frequently unavailable in Indonesian emergency departments; synchronized DCCV is the safest immediate substitute. {#tbl-svt-comparison .striped .hover tbl-colwidths="[14,17,17,18,17,17]"}
+
+### Oral Anticoagulant Selection and Renal Dose-Reduction Rules
+
+Because DOACs reduce intracranial hemorrhage by roughly half ($RR \approx 0.48$) and all-cause mortality by roughly 10% ($RR \approx 0.90$) compared with warfarin across non-valvular AF trials [@ruff_2014; @joglar_2024], guidelines designate DOACs as first-line over vitamin K antagonists (VKAs)—with **two absolute exclusions** where warfarin remains mandatory: **moderate-to-severe rheumatic mitral stenosis** and **mechanical prosthetic heart valves** [@eikelboom_2013; @connolly_2022; @vahanian_2022; @van_gelder_2024]. Importantly, all four pivotal DOAC trials calculated renal eligibility using the **Cockcroft--Gault creatinine clearance (CrCl)** equation with actual body weight—never eGFR.
+
+| Drug & Class | PK / Renal Clearance | Standard AF Dose | Dose-Reduction Criteria (Cockcroft--Gault CrCl) | Key Exclusions, Interactions, & Pitfalls | Indonesian BPJS / ForNas Reality |
+| :--- | :--- | :--- | :--- | :--- | :--- |
+| **Apixaban** (FXa inhibitor) | ~27% renal; CYP3A4 / P-gp | $5\text{ mg}$ BID | **$2.5\text{ mg}$ BID** if **$\ge 2$ of 3**: Age $\ge 80\text{ y}$, Wt $\le 60\text{ kg}$, SCr $\ge 1.5\text{ mg/dL}$ | Avoid in Child-Pugh C, strong dual CYP3A4/P-gp inducers (**rifampicin**), RHD MS, mechanical valve; EMA: avoid CrCl $< 15$ | Available; frequently restricted/non-first-line under BPJS outpatient quotas; out-of-pocket higher |
+| **Rivaroxaban** (FXa inhibitor) | ~33% renal; CYP3A4 / P-gp | $20\text{ mg}$ OD **with meal** | **$15\text{ mg}$ OD** with meal if **CrCl $15\text{--}49\text{ mL/min}$** (caution $< 30$) | Take with food (bioavailability drops fasting!). Avoid Child-Pugh B/C, **rifampicin**, RHD MS (INVICTUS harm!) | Widely available; often restricted BPJS indication/specialist-only; still costlier than warfarin |
+| **Dabigatran** (Direct thrombin [IIa] inhibitor) | **~80% renal**; P-gp (no CYP) | $150\text{ mg}$ BID | **$110\text{ mg}$ BID** (ESC/label) if Age $\ge 80\text{ y}$, verapamil, or high bleed/CrCl $30\text{--}49$; US $75\text{ mg}$ BID for CrCl $15\text{--}30$ | **Contraindicated CrCl $< 30\text{ mL/min}$** (ESC/EMA) & mechanical valve (RE-ALIGN!). Higher GI bleed & dyspepsia; do NOT crush/open | Available in tertiary centers; **idarucizumab reversal rarely stocked** in Indonesian EDs |
+| **Edoxaban** (FXa inhibitor) | ~50% renal; P-gp | $60\text{ mg}$ OD | **$30\text{ mg}$ OD** if **ANY 1**: CrCl $15\text{--}50\text{ mL/min}$, Wt $\le 60\text{ kg}$, or potent P-gp inhibitor | **Reduced efficacy if CrCl $> 95\text{ mL/min}$** (FDA warning—avoid!). Avoid Child-Pugh C & rifampicin | Limited stock / less widely distributed across Indonesian regional hospitals |
+| **Warfarin** (VKA: II, VII, IX, X, Prot C/S) | Hepatic CYP2C9 / 3A4 / 1A2 | Titrated to **INR $2.0\text{--}3.0$** (mech mitral $2.5\text{--}3.5$) | Not renally dosed; initiate lower ($2\text{--}3\text{ mg}$/d) in frail/elderly/low-Wt/East-Asian patients | **Mandatory** for mod--sev RHD MS & mechanical valves! Major DDIs: **rifampicin**, amiodarone, antibiotics, leafy greens, **jamu/herbal** | **First-line covered by BPJS** (2 mg tablets standard); major bottleneck is INR lab access & TTR $< 60\%$ |
+
+: Comparative Pharmacology, Dose-Reduction Rules, and Indonesian Access Considerations for Oral Anticoagulants in AF [@connolly_2009; @patel_2011; @granger_2011; @giugliano_2013; @steffel_2021; @van_gelder_2024]. Abbreviations: BID, twice daily; CrCl, creatinine clearance; FXa, Factor Xa; OD, once daily; P-gp, P-glycoprotein; RHD MS, rheumatic heart disease mitral stenosis; TTR, time in therapeutic range. {#tbl-oac-comparison .striped .hover tbl-colwidths="[14,16,24,24,22]"}
+
+### Antiarrhythmic Drug Selection by Structural Heart Disease
+
+Because sodium-channel blockade in scarred or ischemic myocardium increases fatal ventricular proarrhythmia (as shown in the historical CAST trial), AAD selection is dictated first by **safety within the patient's underlying cardiac structure**, never by antiarrhythmic potency [@joglar_2024; @van_gelder_2024].
+
+| AAD (Vaughan Williams) | No Structural Heart Disease / Minimal HTN | CAD / Prior MI / Significant LVH^a^ | HFrEF (LVEF $\le 40\%$) / Decompensated HF | Critical Safety Rule / Pitfall |
+| :--- | :--- | :--- | :--- | :--- |
+| **Flecainide** (Class Ic) | **First-line** (oral maintenance or pill-in-the-pocket) | **CONTRAINDICATED** (proarrhythmic mortality!) | **CONTRAINDICATED** | Always co-prescribe **AV nodal blocker** to prevent $1:1$ atrial flutter! Avoid if QRS $> 120\text{ ms}$ / Brugada |
+| **Propafenone** (Class Ic) | **First-line** (mild intrinsic BB effect; still add AVN blocker) | **CONTRAINDICATED** | **CONTRAINDICATED** | Same $1:1$ flutter risk; hepatic CYP2D6 metabolism; metallic taste |
+| **Sotalol** (Class III + BB) | First/second-line (requires close QTc / renal monitoring) | Acceptable option (Class IIb/IIa if normal renal function & no severe LVH) | **AVOID** (negative inotropy + high TdP risk) | Contraindicated **CrCl $< 40\text{ mL/min}$**, baseline QTc $> 450\text{ ms}$, hypokalemia/hypomagnesemia |
+| **Dronedarone** (Multichannel III) | First/second-line (paroxysmal/persistent AF in SR) | Acceptable if no recent HF / preserved EF | **CONTRAINDICATED** (permanent AF or decompensated HF!) | Avoid in permanent AF (PALLAS harm) and symptomatic HF (ANDROMEDA harm); CYP3A4/P-gp inhibitor |
+| **Dofetilide** (Pure $I_{\text{Kr}}$ III) | Second-line (requires mandatory 3-day inpatient loading) | Acceptable (strict QTc/CrCl algorithm) | Acceptable (DIAMOND-CHF neutral mortality) | **Unavailable in Indonesia**; contraindicated CrCl $< 20\text{ mL/min}$, trimethoprim, verapamil, cimetidine |
+| **Amiodarone** (Multichannel III) | Reserve for refractory cases (long-term organ toxicity) | **First-line AAD** if CAD/LVH/HF coexists | **First-line AAD** (only safe AAD in severe HFrEF/ESKD) | Highest sinus rhythm efficacy, **zero renal dose change**; heavy thyroid/lung/liver/corneal/QT toxicity; raises warfarin & digoxin levels! |
+
+: Safety-Stratified Selection of Long-Term Antiarrhythmic Drugs for AF Rhythm Control [@joglar_2024; @van_gelder_2024]. ^a^Significant left ventricular hypertrophy (LVH) is defined in guidelines typically as wall thickness $\ge 1.4\text{--}1.5\text{ cm}$. Abbreviations: AVN, atrioventricular nodal; CAD, coronary artery disease; HFrEF, heart failure with reduced ejection fraction; SHD, structural heart disease; TdP, torsades de pointes. {#tbl-aad-selection .striped .hover tbl-colwidths="[15,21,21,21,22]"}
+
+---
+
+## Quantitative Bedside Interpretation and Worked Calculations {#sec-af-svt-equations}
+
+Precise numerical execution at the bedside prevents the three commonest avoidable medication errors in AF care: **eGFR-based DOAC overdosing** in frail Asian elders, miscalculating **stroke risk and warfarin titration**, and **wrong syringe-pump rates** for intravenous antiarrhythmics. Each worked calculation below shows complete arithmetic steps.
+
+### Calculation 1: Cockcroft--Gault CrCl vs. CKD-EPI 2021 eGFR in a Small-Framed Elderly Patient
+
+**Scenario:** An 81-year-old Indonesian woman with non-valvular AF weighs $44\text{ kg}$ (height $154\text{ cm}$, BMI $18.6\text{ kg/m}^2$, Mosteller BSA $1.37\text{ m}^2$) and has a stable serum creatinine ($\text{SCr}$) of $1.20\text{ mg/dL}$. The ward laboratory automatically reports an estimated GFR (CKD-EPI 2021 race-free equation [@inker_2021]) of **$45.5\text{ mL/min/1.73 m}^2$**. Calculate her Cockcroft--Gault CrCl [@cockcroft_1976] and select the safe DOAC regimen.
+
+$$\text{CrCl}_{\text{CG}} = \frac{(140 - \text{Age}) \times \text{Actual Body Weight (kg)}}{72 \times \text{SCr (mg/dL)}} \times 0.85 \text{ (if female)}$$
+
+1. **Numerator:** $(140 - 81) \times 44 = 59 \times 44 = 2596$.
+2. **Denominator:** $72 \times 1.20 = 86.4$.
+3. **Unadjusted (male) ratio:** $2596 / 86.4 = 30.05\text{ mL/min}$.
+4. **Female adjustment ($\times 0.85$):** $30.05 \times 0.85 = \mathbf{25.5\text{ mL/min}}$.
+5. **Contrast with automated CKD-EPI 2021 eGFR:**
+   $$\text{eGFR} = 142 \times \min\!\left(\frac{1.20}{0.7}, 1\right)^{-0.241} \times \max\!\left(\frac{1.20}{0.7}, 1\right)^{-1.200} \times 0.9938^{81} \times 1.012$$
+   $$= 142 \times 1.0 \times (1.7143)^{-1.200} \times 0.6043 \times 1.012 = 142 \times 0.5237 \times 0.6043 \times 1.012 = \mathbf{45.5\text{ mL/min/1.73 m}^2}$$
+   (Even *de-indexed* to her actual BSA of $1.37\text{ m}^2$, $45.5 \times 1.372 / 1.73 = 36.1\text{ mL/min}$—still overestimating Cockcroft--Gault CrCl by over $10\text{ mL/min}$!)
+
+**Bedside Action:** Relying on the reported eGFR ($45.5$) erroneously places her safely inside standard dabigatran dosing territory ($\ge 30\text{ mL/min}$). True **Cockcroft--Gault CrCl is $25.5\text{ mL/min}$** ($< 30\text{ mL/min}$): **dabigatran is contraindicated** under ESC/EMA labeling; **apixaban $2.5\text{ mg}$ BID** is indicated (meeting 2 of 3 criteria: age $\ge 80$ years AND weight $\le 60\text{ kg}$, even with $\text{SCr} < 1.5\text{ mg/dL}$); rivaroxaban requires reduction to **$15\text{ mg}$ OD** with food (used cautiously at CrCl $15\text{--}29\text{ mL/min}$); and edoxaban reduces to **$30\text{ mg}$ OD**.
+
+### Calculation 2: $\text{CHA}_2\text{DS}_2\text{-VA}$ vs. $\text{CHA}_2\text{DS}_2\text{-VASc}$, Annual Stroke Risk, and NNT
+
+| Letter | Risk Factor Component | $\text{CHA}_2\text{DS}_2\text{-VA}$ (ESC 2024) | $\text{CHA}_2\text{DS}_2\text{-VASc}$ (ACC/AHA 2023) |
+| :--- | :--- | :---: | :---: |
+| **C** | Chronic heart failure / LVEF $\le 40\%$ / cardiomyopathy | +1 | +1 |
+| **H** | Hypertension (on therapy or persistently elevated BP) | +1 | +1 |
+| **A$_2$** | Age **$\ge 75$ years** | **+2** | **+2** |
+| **D** | Diabetes mellitus | +1 | +1 |
+| **S$_2$** | Prior ischemic stroke, TIA, or systemic thromboembolism | **+2** | **+2** |
+| **V** | Vascular disease (prior MI, PAD, or aortic plaque) | +1 | +1 |
+| **A** | Age **65--74 years** | +1 | +1 |
+| **Sc** | Female sex category *(risk modifier, NOT scored in ESC 2024)* | **Omitted (0)** | +1 |
+
+: Point Allocation Comparing Sex-Neutral $\text{CHA}_2\text{DS}_2\text{-VA}$ (ESC 2024: OAC Class I if $\ge 2$, Class IIa if $1$) and $\text{CHA}_2\text{DS}_2\text{-VASc}$ (ACC/AHA 2023: OAC Class I if $\ge 2$ Men / $\ge 3$ Women) [@lip_2010; @joglar_2024; @van_gelder_2024]. {#tbl-cha2ds2va-scoring .striped .hover tbl-colwidths="[14,34,12,40]"}
+
+**Scenario:** A 68-year-old Indonesian woman with non-valvular AF has hypertension, type 2 diabetes, and a prior ischemic stroke (no HF, no vascular disease).
+
+1. **Score computation:**
+   - **$\text{CHA}_2\text{DS}_2\text{-VA}$ (ESC 2024):** $H (1) + D (1) + S_2 (2) + A_{65\text{--}74} (1) = \mathbf{5}$.
+   - **$\text{CHA}_2\text{DS}_2\text{-VASc}$ (ACC/AHA 2023):** $5 + Sc (1) = \mathbf{6}$.
+2. **Baseline annual risk & treatment effect (illustrative modeled calculation):** Using an illustrative cohort baseline ischemic stroke risk of **$6.7\%/\text{year}$** ($p_0 = 0.067$ [@lip_2010; @friberg_2012]):
+   - **Warfarin** (pooled RR vs. placebo $\approx 0.36$, ~64% RRR): residual risk $= 0.067 \times 0.36 = 0.0241$ ($2.41\%/\text{yr}$); $\text{ARR} = 6.70\% - 2.41\% = 4.29\%/\text{yr}$; 1-year $\text{NNT} = 1 / 0.0429 = \mathbf{23.3 \approx 23}$.
+   - **DOAC** (indirect RR vs. placebo $= 0.36 \times 0.81 = 0.2916$, ~70.8% RRR [@ruff_2014]): residual risk $= 0.067 \times 0.2916 = 0.0195$ ($1.95\%/\text{yr}$); $\text{ARR} = 6.70\% - 1.95\% = 4.75\%/\text{yr}$; 1-year $\text{NNT} = 1 / 0.0475 = \mathbf{21.1 \approx 21}$.
+   - **5-year cumulative horizon (compounded):** Without OAC, $1 - (1 - 0.067)^5 = \mathbf{29.3\%}$; on DOAC, $1 - (1 - 0.0195)^5 = \mathbf{9.4\%}$; 5-year $\text{ARR} = 19.9\%$; 5-year $\text{NNT} = 1 / 0.199 = \mathbf{5.0}$!
+   - **Harm context:** If DOAC adds an illustrative excess major bleeding risk of $+0.8\%/\text{yr}$, $\text{NNH} = 1 / 0.008 = \mathbf{125}$—meaning nearly **6 ischemic strokes are prevented for every 1 excess major bleed** over 1 year.
+
+### Calculation 3: Warfarin Rosendaal TTR and Total Weekly Dose (TWD) Adjustment
+
+**Scenario:** A 42-year-old Indonesian woman with rheumatic moderate mitral stenosis and AF takes warfarin $2\text{ mg}$ tablets: Monday/Wednesday/Friday $4\text{ mg}$ (2 tablets) and Tuesday/Thursday/Saturday/Sunday $2\text{ mg}$ (1 tablet). Target INR is **$2.0\text{--}3.0$**. Over 60 days, her clinic records: Day 0 INR $= 1.6$, Day 20 INR $= 2.4$, Day 40 INR $= 2.8$, Day 60 INR $= 3.4$. Compute her **Total Weekly Dose (TWD)**, **Rosendaal Time in Therapeutic Range (TTR)** [@rosendaal_1993], and safe weekly dose adjustments.
+
+1. **Current TWD:** $(3 \times 4\text{ mg}) + (4 \times 2\text{ mg}) = 12 + 8 = \mathbf{20\text{ mg/week}}$.
+2. **Linear interpolation (Rosendaal TTR across 60 days):**
+   - **Interval 1 (Day 0--20, $\Delta t = 20\text{ d}$, INR $1.6 \to 2.4$, $\Delta\text{INR} = 0.8$):** Below 2.0 $= \frac{2.0 - 1.6}{0.8} \times 20 = 10.00\text{ d}$; **In range (2.0--2.4)** $= \frac{2.4 - 2.0}{0.8} \times 20 = \mathbf{10.00\text{ d}}$.
+   - **Interval 2 (Day 20--40, $\Delta t = 20\text{ d}$, INR $2.4 \to 2.8$):** Entirely **in range** $= \mathbf{20.00\text{ d}}$.
+   - **Interval 3 (Day 40--60, $\Delta t = 20\text{ d}$, INR $2.8 \to 3.4$, $\Delta\text{INR} = 0.6$):** **In range (2.8--3.0)** $= \frac{3.0 - 2.8}{0.6} \times 20 = \mathbf{6.67\text{ d}}$; Above 3.0 $= \frac{3.4 - 3.0}{0.6} \times 20 = 13.33\text{ d}$.
+   - **Total TTR:** $\frac{10.00 + 20.00 + 6.67}{60} \times 100\% = \frac{36.67}{60} \times 100\% = \mathbf{61.1\%}$ (suboptimal; ESC 2024 targets $\ge 70\%$ for effective stroke protection!). *(For comparison, a volatile clinic profile of $1.4 \to 2.2 \to 3.6 \to 1.8$ over 60 days yields $5.00 + 11.43 + 11.11 = 27.54\text{ d}$, or **TTR = 45.9%**—prompting urgent investigation for adherence, diet, jamu, or rifampicin rather than reflex dose chasing.)*
+3. **Weekly Dose Adjustments (Asymptomatic, NO Bleeding):**
+   - **If INR is supratherapeutic ($3.8$, no bleeding):** Omit $0\text{--}1$ dose and **reduce TWD by $10\text{--}15\%$**: $20 \times 0.90 = \mathbf{18\text{ mg/week}}$ (Mon/Fri $4\text{ mg}$, remaining 5 days $2\text{ mg}$—exact using whole $2\text{ mg}$ tablets!) or $20 \times 0.85 = \mathbf{17\text{ mg/week}}$ ($2\text{ mg}$ daily $= 14\text{ mg}$ plus three extra $1\text{ mg}$ half-tablets).
+   - **If INR is subtherapeutic ($1.5$, confirmed adherence & no new DDI):** **Increase TWD by $10\text{--}20\%$**: $20 \times 1.10 = \mathbf{22\text{ mg/week}}$ (Mon/Wed/Fri/Sun $4\text{ mg}$, Tue/Thu/Sat $2\text{ mg}$—no splitting needed!) or $20 \times 1.15 = \mathbf{23\text{ mg/week}}$. Recheck INR in $5\text{--}7$ days.
+
+### Calculation 4: IV Amiodarone and IV Diltiazem Syringe-Pump Rates (Indonesian Ward/CVCU Standard)
+
+**Scenario:** A $60\text{ kg}$ patient in the CVCU requires (A) intravenous **amiodarone** (standard Indonesian ampoule: **$150\text{ mg} / 3\text{ mL}$** $= 50\text{ mg/mL}$) following the guideline 24-hour regimen ($150\text{ mg}$ over $10\text{ min}$, then $1\text{ mg/min} \times 6\text{ h}$, then $0.5\text{ mg/min} \times 18\text{ h}$), and (B) alternative intravenous **diltiazem** (standard Indonesian powder vial: **$50\text{ mg}$**).
+
+1. **IV Amiodarone — Phase 1 (Rapid Load):**
+   - Mix $1$ ampoule ($150\text{ mg}$ / $3\text{ mL}$) into $100\text{ mL}$ $\text{D5W}$ (always use $\text{D5W}$ to prevent precipitation; avoid normal saline).
+   - Rate for $10\text{ min}$ ($10/60 = 0.1667\text{ h}$): $\frac{100\text{ mL}}{0.1667\text{ h}} = \mathbf{600\text{ mL/h}}$. *(Slow or omit rapid bolus if SBP is borderline!)*
+2. **IV Amiodarone — Phases 2 & 3 (Maintenance via 50 mL CVC Syringe Pump):**
+   - **Preparation (Central Line ONLY—conc. $> 2\text{ mg/mL}$ causes severe chemical phlebitis!):** Draw $6$ ampoules ($900\text{ mg} = 18\text{ mL}$) + $32\text{ mL}$ $\text{D5W} = \mathbf{50\text{ mL}}$ total. Concentration $= 900 / 50 = \mathbf{18\text{ mg/mL}}$.
+   - **Phase 2 ($1\text{ mg/min} = 60\text{ mg/h}$ for $6\text{ h}$):** $\frac{60\text{ mg/h}}{18\text{ mg/mL}} = \mathbf{3.3\text{ mL/h}}$ ($3.33\text{ mL/h} \times 6\text{ h} = 20.0\text{ mL} = 360\text{ mg}$).
+   - **Phase 3 ($0.5\text{ mg/min} = 30\text{ mg/h}$ for $18\text{ h}$):** $\frac{30\text{ mg/h}}{18\text{ mg/mL}} = \mathbf{1.7\text{ mL/h}}$ ($1.67\text{ mL/h} \times 18\text{ h} = 30.0\text{ mL} = 540\text{ mg}$).
+   - *Verification:* Total volume $= 20 + 30 = \mathbf{50\text{ mL}}$ (exact single syringe for 24 h); total 24-hour dose $= 150 + 360 + 540 = \mathbf{1{,}050\text{ mg}}$.
+   - **Peripheral-Safe Alternative ($\le 2\text{ mg/mL}$):** Withdraw $18\text{ mL}$ from a $500\text{ mL}$ $\text{D5W}$ bag, add $900\text{ mg}$ ($18\text{ mL}$) $\rightarrow 500\text{ mL}$ total $= \mathbf{1.8\text{ mg/mL}}$. Infuse at **$33.3\text{ mL/h}$** for $6\text{ h}$ ($200\text{ mL}$) then **$16.7\text{ mL/h}$** for $18\text{ h}$ ($300\text{ mL}$).
+3. **IV Diltiazem ($60\text{ kg}$ Adult, Verify LVEF $> 40\%$ and No WPW):**
+   - **1st Bolus:** $0.25\text{ mg/kg} \times 60\text{ kg} = \mathbf{15\text{ mg}}$ IV slow push over $2\text{ min}$.
+   - **2nd Bolus (if HR remains $> 110\text{ bpm}$ and SBP adequate at $15\text{ min}$):** $0.35\text{ mg/kg} \times 60\text{ kg} = \mathbf{21\text{ mg}}$ IV over $2\text{ min}$.
+   - **Infusion ($50\text{ mg}$ vial diluted in $\text{D5W}$ or $0.9\%$ NaCl to $50\text{ mL}$ total $= \mathbf{1\text{ mg/mL}}$):** $5\text{ mg/h} = \mathbf{5\text{ mL/h}}$, $10\text{ mg/h} = \mathbf{10\text{ mL/h}}$, maximum $15\text{ mg/h} = \mathbf{15\text{ mL/h}}$ (each syringe runs $5\text{ h}$ at $10\text{ mL/h}$; use $100\text{ mg}/50\text{ mL} = 2\text{ mg/mL}$ at $2.5\text{--}7.5\text{ mL/h}$ to double duration).
+
+---
+
+## Acute and Emergency vs. Chronic Management {#sec-af-svt-management}
+
+### Acute AF with RVR and Safe Cardioversion
+
+The single most frequent ward error in acute AF with RVR is reaching immediately for IV diltiazem or beta-blockers without questioning **why** the ventricle is racing. Rapid AF in a febrile, hypotensive, volume-depleted septic patient [@evans_2021] or a patient with occult **thyrotoxicosis** [@ross_2016] often functions as a compensatory lifeline sustaining cardiac output; aggressive negative inotropy precipitates refractory shock. Treat sepsis, restore volume when preload-responsive, correct hypokalemia ($\text{K}^+ > 4.0\text{ mEq/L}$) and hypomagnesemia ($\text{Mg}^{2+} > 2.0\text{ mg/dL}$), control pain/fever, and send TSH before intensifying AV nodal blockade.
+
+When rate control *is* indicated in a hemodynamically stable patient, **LVEF dictates drug safety** [@joglar_2024; @van_gelder_2024]: if LVEF is $> 40\%$, intravenous beta-blockers (esmolol, metoprolol, or oral bisoprolol/metoprolol) or non-dihydropyridine calcium channel blockers (**diltiazem** or **verapamil**) achieve rapid control. If **LVEF is $\le 40\%$** or decompensated HFrEF is present [@mcdonagh_2021; @mcdonagh_2023], non-DHP CCBs are **strictly contraindicated** due to negative inotropy; use **digoxin**, cautious low-dose **beta-blockers** once decongested, or **intravenous amiodarone** (especially in critically ill patients intolerant of beta-blockade—remembering that amiodarone *can pharmacologically cardiovert* AF and cause stroke if un-anticoagulated!).
+
+When **synchronized cardioversion** (electrical DCCV: biphasic **$120\text{--}200\text{ J}$** escalating for AF; **$50\text{--}100\text{ J}$** for AFL/regular SVT) or pharmacological cardioversion is pursued in a **stable** patient, thromboembolic safety governs timing [@joglar_2024; @van_gelder_2024]. Historically, `< 48 hours` defined the "safe" window; however, observational registries reveal measurable peri-cardioversion stroke risk between 12--48 hours in patients with elevated stroke scores. Consequently, **2024 ESC Guidelines tighten caution to $< 24\text{ hours}$** (and ACC/AHA 2023 note uncertainty without imaging even at $12\text{--}48\text{ hours}$ when $\text{CHA}_2\text{DS}_2\text{-VASc} \ge 2$ [@joglar_2024]). If onset is **$\ge 48\text{ hours}$ or unknown** (or $\ge 24\text{ hours}$ with high risk per ESC 2024), defer elective cardioversion until the patient completes **$\ge 3$ weeks of uninterrupted therapeutic anticoagulation** (INR $2.0\text{--}3.0$ or adherent DOAC) **or** undergoes **TEE-guided cardioversion** confirming absence of LAA thrombus. If an LAA thrombus *is* visualized, maintain therapeutic OAC for $3\text{--}6$ weeks and repeat imaging prior to any shock [@joglar_2024]. Regardless of the pre-shock pathway, **at least 4 weeks of uninterrupted therapeutic anticoagulation after cardioversion is mandatory** (Class I) to bridge post-conversion atrial stunning—and indefinitely if $\text{CHA}_2\text{DS}_2\text{-VA} \ge 2$ (or per valvular indication). For selected patients with infrequent paroxysmal AF and *no* structural heart disease, a single self-administered oral loading dose of **flecainide ($200\text{--}300\text{ mg}$) or propafenone ($450\text{--}600\text{ mg}$)** combined with an AV nodal blocker (*"pill-in-the-pocket"*) effectively terminates episodes—provided the **first dose is tested under hospital monitoring** [@alboni_2004].
+
+### Chronic AF-CARE: Risk-Factor Modification, Rate vs. Early Rhythm Control
+
+Long-term management executes all four pillars of **AF-CARE** [@van_gelder_2024]:
+
+- **`[C]` Comorbidity & Risk-Factor Management:** Target systolic BP $< 130/80\text{ mmHg}$; achieve **$\ge 10\%$ sustained weight loss** in obese patients (disease-modifying regression of AF burden!); screen and treat OSA with CPAP; cut alcohol toward abstinence ($\le 3$ standard drinks/week); optimize diabetes (SGLT2 inhibitors reduce HF/cardiovascular events), lipids, and heart failure GDMT; and prescribe moderate regular aerobic exercise.
+- **`[A]` Avoid Stroke & Thromboembolism:** Use **$\text{CHA}_2\text{DS}_2\text{-VA}$** (ESC 2024: **Class I OAC at $\ge 2$**, **Class IIa at $1$**; note ACC/AHA 2023 Class I at $\ge 2$ men / $\ge 3$ women and Class IIa at $1$ men / $2$ women). **Never use bleeding risk scores (e.g., HAS-BLED $\ge 3$ [@pisters_2010]) in isolation to withhold OAC**—address *modifiable* bleeding risks (uncontrolled BP, NSAIDs, unneeded antiplatelets, alcohol excess, anemia, labile INR). **Never substitute aspirin or DAPT for OAC** [@connolly_2011_averroes; @joglar_2024]. Percutaneous **LAA occlusion (LAAO)** carries a Class IIa (ACC/AHA 2023) / Class IIb (ESC 2024) option for patients with true long-term contraindications to anticoagulation.
+- **`[R]` Reduce Symptoms by Rate & Rhythm Control:** Historical AFFIRM [@wyse_2002] showed no survival advantage of delayed, drug-heavy rhythm control over rate control—largely because of AAD toxicity and premature OAC cessation. **EAST-AFNET 4** overturned that paradigm for *early* AF ($\le 12$ months since diagnosis) with cardiovascular risk factors, demonstrating a **21% reduction** in cardiovascular death, stroke, or HF/ACS hospitalization with **early rhythm control** (AADs and/or ablation) alongside uninterrupted OAC [@kirchhof_2020]. When **rate control** is selected, **RACE II** established **lenient control (resting HR $< 110\text{ bpm}$)** as non-inferior to strict control ($< 80\text{ bpm}$) provided symptoms and LV function remain intact [@van_gelder_2010]; escalate to strict control for persistent symptoms or suspected tachycardia-induced cardiomyopathy. In older permanent AF patients, low-dose **digoxin** achieves comparable or superior quality-of-life relief to bisoprolol (RATE-AF [@kotecha_2020]). **Catheter ablation** (pulmonary vein isolation via radiofrequency, cryoablation, or non-thermal **pulsed field ablation [PFA]** [@reddy_2023]) is now **Class I first-line** in symptomatic paroxysmal AF (EARLY-AF [@andrade_2021]) and **HFrEF** (CASTLE-AF [@marrouche_2018]), and should be paired with continuous OAC based on stroke risk—*never* stop OAC simply because ablation appeared successful! When refractory rapid AF causes HF despite drugs, **"ablate and pace" (AV node ablation + CRT or conduction-system pacing)** improves survival (APAF-CRT [@glikson_2021; @joglar_2024]).
+- **`[E]` Evaluation & Dynamic Reassessment:** Reassess stroke risk, renal clearance, hemoglobin, liver function, symptoms, and medication adherence at least annually—and earlier after any hospitalization, age milestone (65 or 75 years), or weight shift.
+
+### Peri-Procedural Anticoagulation & Major Bleeding Reversal
+
+Two landmark studies ended reflexive "heparin bridging" for AF. In **BRIDGE**, interrupting warfarin for elective surgery *without* LMWH bridging caused **no excess arterial thromboembolism** ($0.4\%$ vs. $0.3\%$) while cutting major bleeding by **60%** ($1.3\%$ vs. $3.2\%$) [@douketis_2015]. Reserve warfarin bridging strictly for **mechanical mitral/high-risk prosthetic valves, recent stroke/TIA ($< 3$ months), or active intracardiac thrombus**. For DOACs, the standardized **PAUSE protocol** eliminates both heparin bridging and routine pre-op coagulation assays [@douketis_2019; @abraham_2022]:
+
+| DOAC Agent | Low-to-Moderate Bleeding Risk^a^ (Last Dose Pre-Op) | High Bleeding Risk^b^ (Last Dose Pre-Op) | Post-Op Resumption (Once Hemostasis Secure) | Heparin Bridging? |
+| :--- | :--- | :--- | :--- | :---: |
+| **Apixaban / Rivaroxaban / Edoxaban** | **1 full day off** (hold day $-1$; ~24--36 h) | **2 full days off** (hold days $-2, -1$; ~48--72 h) | Low risk: **24 h** (POD 1); High risk: **48--72 h** (POD 2--3) | **NO** |
+| **Dabigatran (CrCl $\ge 50\text{ mL/min}$)** | **1 full day off** (hold day $-1$) | **2 full days off** (hold days $-2, -1$) | Low risk: **24 h**; High risk: **48--72 h** | **NO** |
+| **Dabigatran (CrCl $30\text{--}49\text{ mL/min}$)** | **2 full days off** (hold days $-2, -1$) | **4 full days off** (hold days $-4$ to $-1$) | Low risk: **24 h**; High risk: **48--72 h** | **NO** |
+
+: Standardized PAUSE Peri-Procedural DOAC Interruption Protocol [@douketis_2019; @steffel_2021; @abraham_2022]. ^a^Minor procedures (simple dental extraction, cataract surgery, skin biopsy) proceed *uninterrupted*. ^b^High bleeding risk includes neuraxial anesthesia, intracranial/spinal surgery, major thoracic/abdominal/vascular surgery, and solid-organ biopsy. For CIED implantation or generator replacement, **uninterrupted warfarin** (INR $\le 3.0$) or uninterrupted/minimally interrupted DOAC dramatically lowers pocket hematoma compared with bridging. {#tbl-pause-protocol .striped .hover tbl-colwidths="[18,18,22,22,20]"}
+
+For **life-threatening major bleeding** (intracranial hemorrhage, hemodynamic shock, refractory bleeding): **stop OAC immediately**, resuscitate, obtain local hemostasis, and consult `upper_gi_bleeding.qmd` if GI source. For **warfarin**, administer **4-factor prothrombin complex concentrate (4F-PCC, $25\text{--}50\text{ IU/kg}$ IV)** *plus* **vitamin K $10\text{ mg}$ IV slowly** (PCC acts within minutes; vitamin K sustains reversal after PCC clears); if 4F-PCC is absent, substitute **fresh frozen plasma (FFP, $15\text{--}30\text{ mL/kg}$)** mindful of volume overload. For **dabigatran**, specific reversal is **idarucizumab $5\text{ g}$ IV** (two $2.5\text{ g}$ boluses [@pollack_2017]). For **Factor Xa inhibitors** (apixaban, rivaroxaban, edoxaban), **andexanet alfa** (ANNEXA-4 [@connolly_2019]) reverses anti-Xa activity but carries thrombotic risk, high cost, and **near-total unavailability across Indonesian hospitals**; consequently, **4F-PCC ($25\text{--}50\text{ IU/kg}$ IV, or fixed $2{,}000\text{ IU}$)** plus activated charcoal (if last dose $< 2\text{--}4$ hours) remains the pragmatic emergency standard in Indonesia [@steffel_2021; @abraham_2022].
+
+### Subclinical AF / AHRE, Atrial Flutter, and SVT Management
+
+Device-detected **atrial high-rate episodes (AHRE) / subclinical AF** last minutes to hours without clinical ECG confirmation. **NOAH-AFNET 6** (edoxaban vs. placebo, AHRE $\ge 6\text{ min}$) stopped early for futility and excess major bleeding [@kirchhof_2023], whereas **ARTESiA** (apixaban vs. aspirin) showed a modest ischemic stroke reduction ($0.78\%$ vs. $1.24\%/\text{yr}$, HR $0.63$) balanced against higher major bleeding ($1.71\%$ vs. $0.94\%/\text{yr}$, HR $1.80$) [@healy_2024]. Current synthesis reserves OAC for **longer episodes (especially $> 24\text{ h}$)** combined with high $\text{CHA}_2\text{DS}_2\text{-VA}$ ($\ge 2\text{--}3$ / prior stroke) and acceptable bleeding risk via shared decision-making [@van_gelder_2024].
+
+**Atrial Flutter** is deceptively treacherous in two respects: first, **ventricular rate control is substantially harder** than in AF because organized $300\text{ bpm}$ atrial impulses hit the AV node with monotonous regularity, frequently locking into refractory $2:1$ conduction ($150\text{ bpm}$)—and Class Ic AADs without concurrent AV nodal blockade can slow the flutter rate to $200\text{ bpm}$, precipitating catastrophic **$1:1$ ventricular conduction**! Second, **anticoagulation rules are IDENTICAL to AF** (both chronic stroke prophylaxis and peri-cardioversion $3\text{--}4$ week windows [@joglar_2024; @van_gelder_2024]). Acute conversion responds exquisitely to low-energy synchronized DCCV ($50\text{--}100\text{ J}$) or IV ibutilide (where stocked), while **CTI catheter ablation** delivers $> 90\text{--}95\%$ cure [@brugada_2020]. Remember to monitor high-risk post-CTI ablation patients for subsequent silent AF before halting OAC!
+
+**Acute Regular Narrow-Complex SVT (AVNRT / Orthodromic AVRT):** First execute the **modified Valsalva maneuver** (**REVERT trial**: $40\text{ mmHg}$ forced expiration into a manometer or $10\text{ mL}$ syringe plunger for $15\text{ s}$ semi-recumbent, followed instantly by lying flat with **$45^\circ$ passive leg raise** for $15\text{ s}$), boosting conversion from **$17\%$ to $43\%$** with zero drug toxicity [@appelboam_2015]. If unsuccessful (and no carotid bruit/TIA), consider unilateral carotid sinus massage, then push **IV adenosine $6\text{ mg}$ rapidly** through a proximal antecubital vein followed immediately by a $20\text{ mL}$ saline flush ($t_{1/2} < 10\text{ s}$; escalate to **$12\text{ mg}$**, then $12\text{--}18\text{ mg}$; **halve dose** in heart-transplant recipients, dipyridamole users, or central venous line injection [@brugada_2020]). If adenosine fails or recurs, administer IV diltiazem ($0.25\text{ mg/kg}$), verapamil ($5\text{--}10\text{ mg}$), or beta-blocker (provided LVEF $> 40\%$ and **no pre-excitation**). Note that self-administered **intranasal etripamil** (short-acting L-type CCB) has emerged in international outpatient trials for rapid PSVT termination, though not yet widely registered in Indonesia. Definitive **catheter ablation** is Class I for recurrent symptomatic AVNRT ($> 95\%$ cure, $\approx 1\%$ AV block risk) and AVRT ($> 92\%$ cure) [@brugada_2020].
+
+---
+
+## Complex Clinical Syndromes, Special Populations, and Indonesian Ward Pitfalls {#sec-af-svt-special}
+
+::: {.callout-warning title="Indonesian Ward Alert #1: Rheumatic Mitral Stenosis + AF (DOACs Are CONTRAINDICATED!)"}
+Rheumatic heart disease (RHD) remains endemic across Indonesia, making **moderate-to-severe mitral stenosis (MS) with AF** a staple outpatient and inpatient encounter—frequently affecting adults in their 20s to 50s who might appear "young and low risk" on a raw $\text{CHA}_2\text{DS}_2\text{-VA}$ score. In the landmark **INVICTUS** trial ($n = 4{,}531$, predominantly young RHD-AF patients in low- and middle-income countries), **rivaroxaban produced a 25% HIGHER composite rate of stroke, systemic embolism, MI, or death** compared with warfarin (HR $1.25$, $95\%$ CI $1.10\text{--}1.41$; higher all-cause mortality and stroke!) [@connolly_2022]. **Every patient with moderate-to-severe rheumatic MS and AF requires long-term warfarin (target INR $2.0\text{--}3.0$), independent of $\text{CHA}_2\text{DS}_2\text{-VA}$ score [@joglar_2024; @van_gelder_2024].** Do *not* switch RHD-MS patients to a DOAC simply to escape INR testing; instead, build structured BPJS INR clinic follow-up, standardize green leafy vegetable intake (consistency, not prohibition), and actively screen for *jamu*, herbal teas, NSAIDs, and antibiotics (metronidazole, cotrimoxazole, macrolides) that destabilize TTR. By contrast, other native valve lesions (MR, AS, AR) and bioprosthetic valves/repair *do* permit DOAC therapy [@vahanian_2022; @joglar_2024].
+:::
+
+::: {.callout-warning title="Indonesian Ward Alert #2: Pre-Excited AF / WPW (AV Nodal Blockers Are FATAL!)"}
+In **pre-excited AF (WPW + AF)**, ECG shows a rapid ($> 200\text{--}300\text{ bpm}$), **irregularly irregular wide-complex tachycardia** with striking beat-to-beat variation in QRS width and morphology ("*FBI*" — **F**ast, **B**road, **I**rregular). Administering **any AV nodal blocker**—verapamil, diltiazem, beta-blockers, digoxin, adenosine, or **IV amiodarone**—blocks the slow protective AV node, abolishes concealed retrograde penetration into the accessory pathway, unmasks unrestrained anterograde conduction across the bypass tract, and triggers **ventricular fibrillation** (Class III: Harm [@brugada_2020; @joglar_2024]). Guidelines list **IV procainamide** or **IV ibutilide** for stable patients; however, because **neither drug is stocked in the vast majority of Indonesian emergency departments**, **immediate sedated synchronized DCCV ($120\text{--}200\text{ J}$)** is the decisive, lifesaving first-line choice even for borderline-stable patients—followed by mandatory referral for **catheter ablation of the accessory pathway**.
+:::
+
+::: {.callout-important title="Indonesian Ward Alert #3: Tuberculosis + AF (The Rifampicin Anticoagulation Trap)"}
+Indonesia carries one of the world's highest tuberculosis burdens, and elderly or RHD patients routinely receive **rifampicin-based anti-tuberculosis therapy (OAT)** alongside AF anticoagulation. Rifampicin is one of medicine's most potent inducers of hepatic **CYP2C9, CYP3A4, and P-glycoprotein (P-gp)**. Consequently:
+
+- **With DOACs:** Rifampicin slashes plasma concentrations of rivaroxaban, apixaban, dabigatran, and edoxaban by roughly $50\text{--}80\%$, **causing catastrophic silent loss of stroke protection**; concurrent use is **contraindicated / strictly avoided** [@steffel_2021].
+- **With Warfarin:** Enzyme induction peaks within $1\text{--}2$ weeks, plunging INR to subtherapeutic levels and often demanding a **$2\text{--}3\times$ warfarin dose escalation**. The equally lethal mirror hazard occurs **when rifampicin is completed or stopped**: hepatic enzyme induction wears off over $2\text{--}4$ weeks while the inflated warfarin dose remains, triggering massive supratherapeutic INR and intracranial/GI hemorrhage! Monitor INR every $1\text{--}2$ weeks during OAT initiation *and* cessation, or bridge temporarily with weight-adjusted LMWH if INR proves uncontrollable.
+:::
+
+- **AF in CKD Stage 4--5 and Hemodialysis (`@kdigo_ckd_2024`):** Advanced CKD escalates *both* stroke and major hemorrhage exponentially while eliminating high-quality warfarin TTR. **RENAL-AF** (apixaban $5/2.5\text{ mg}$ BID vs. warfarin in hemodialysis AF) terminated early with only $154$ randomized patients and **no difference in major bleeding or stroke**—crucially revealing poor warfarin TTR ($44\%$) and **low absolute stroke risk dwarfed by major bleeding ($> 10\%/\text{yr}$ in both arms)** [@pokorney_2022]. Individualize shared decision-making: warfarin carries accelerated **calciphylaxis** risk; dabigatran and rivaroxaban are avoided in dialysis across most European guidelines; apixaban holds FDA labeling (with PK caveat) while European guidelines restrict it at CrCl $< 15\text{ mL/min}$—never assume automatic net benefit without weighing uremic bleeding risk.
+- **AF + Acute Coronary Syndrome or Recent PCI (`@byrne_2023`; `@lopes_2019`):** Prolonged "triple therapy" (OAC + aspirin + clopidogrel) triples major hemorrhage without protecting stents. In **AUGUSTUS**, **apixaban + a P2Y12 inhibitor (clopidogrel preferred)** *without* aspirin cut major/CRNM bleeding by **47%** ($10.5\%$ vs. $14.7\%$ vs. VKA; aspirin vs. placebo $16.1\%$ vs. $9.0\%$) with identical ischemic endpoints [@lopes_2019]. Contemporary standard: limit aspirin strictly to periprocedural / **$1\text{--}7$ days** (up to $1$ month *only* in extreme stent-thrombosis risk), continue **DOAC + clopidogrel** for $6$ months (chronic PCI) to $12$ months (ACS), then de-escalate to **DOAC monotherapy lifelong**!
+- **Thyrotoxicosis-Induced AF (`@ross_2016`):** Check **TSH in every new-onset or suddenly refractory AF**—subclinical or apathetic hyperthyroidism in elderly Indonesian patients frequently presents solely with rapid AF and weight loss. Treat with beta-blockers (propranolol or metoprolol; cautious esmolol if low output/thyrotoxic cardiomyopathy!) plus antithyroid therapy (methimazole/PTU). **Avoid starting amiodarone** before excluding thyrotoxicosis, as its $37\%$ iodine load precipitates refractory thyroid storm! Anticoagulate strictly according to $\text{CHA}_2\text{DS}_2\text{-VA}$—do *not* withhold OAC on the myth that hyperthyroid AF carries low stroke risk.
+- **Tachycardia-Induced Cardiomyopathy (TIC):** Persistent resting ventricular rates $> 100\text{--}110\text{ bpm}$ (from occult AF, incessant AFL, or focal AT) remodel and dilate the left ventricle over weeks to months, producing severe HFrEF. Suspect TIC whenever HFrEF presents with unexplained rapid supraventricular rhythm; aggressive rhythm control / catheter ablation routinely restores dramatic LVEF recovery [@marrouche_2018; @joglar_2024].
+- **SVT/AF in Pregnancy (Brief Ward Note):** For unstable arrhythmias, **synchronized DCCV is safe in every trimester** (place pads clear of uterus, fetal monitoring if viable). **IV adenosine** is first-line for stable SVT (negligible placental transfer); **beta-1-selective blockers** (metoprolol/bisoprolol, **never atenolol** due to fetal growth restriction) or verapamil (no WPW) serve as second-line [@brugada_2020]. Avoid DOACs and amiodarone during pregnancy; cross-reference `cardiology/perioperative_cardioobstetrics_achd.qmd`.
+- **Indonesian Formulary Scarcity Realities:** Most Indonesian district/provincial hospitals lack **IV procainamide, IV ibutilide, vernakalant, IV flecainide, dofetilide, idarucizumab, and andexanet alfa**. Mastery of **synchronized DCCV, IV amiodarone, IV diltiazem, IV beta-blockers, digoxin, adenosine, warfarin TTR stewardship, and 4F-PCC/FFP reversal** defines safe emergency practice locally.
+
+---
+
+## Targeted Pharmacotherapy, Monitoring Protocol, and Visual Mnemonics {#sec-af-svt-pharma}
+
+| Class & Agent | Acute / Maintenance Dose | Principal Toxicity / Contraindication | Monitoring Parameters | Indonesian BPJS / ForNas Reality |
+| :--- | :--- | :--- | :--- | :--- |
+| **Rate: Bisoprolol / Metoprolol** | PO: Bisoprolol $2.5\text{--}10\text{ mg}$ OD; IV Metoprolol $2.5\text{--}5\text{ mg}$ q5 min (max $15\text{ mg}$) | Bronchospasm, hypotension, decompensated cardiogenic shock, high-grade AV block, **WPW-AF** | HR, BP, lung wheeze, decompensation | **Widely covered (ForNas)**; oral bisoprolol ubiquitous; IV metoprolol/esmolol selective hospitals |
+| **Rate: Diltiazem** (Non-DHP CCB) | IV: $0.25\text{ mg/kg}$ over $2\text{ min}$ $\rightarrow$ $5\text{--}15\text{ mg/h}$; PO: $120\text{--}360\text{ mg/d}$ | **HFrEF (LVEF $\le 40\%$)**, hypotension, sick sinus, **WPW-AF** | Continuous BP/ECG; watch PR / bradycardia | Oral & IV $50\text{ mg}$ vials available in tertiary/Type B+ EDs & CVCU |
+| **Rate: Digoxin** | IV Load: $0.25\text{ mg}$ q2--6h (max $0.75\text{--}1.5\text{ mg}$); Maint: $0.125\text{--}0.25\text{ mg}$ OD (halve elderly/CKD!) | **Hypokalemia**, CKD toxicity, **WPW-AF**; blunted efficacy in high sympathetic/sepsis/thyroid states | $\text{K}^+$, CrCl, trough level ($0.5\text{--}0.9\text{ ng/mL}$); halve dose with amiodarone! | **Widely covered (ForNas)**; oral $0.25\text{ mg}$ & IV ampoules ubiquitous |
+| **Rhythm: Amiodarone** | IV: $150\text{ mg}/10\text{ min} \rightarrow 1\text{ mg/min} \times 6\text{ h} \rightarrow 0.5\text{ mg/min} \times 18\text{ h}$; PO load $6\text{--}10\text{ g}$, maint $200\text{ mg}$ OD | **Thyroid (AIT/hypo), pulmonary fibrosis**, hepatotoxicity, QTc/TdP, phlebitis ($> 2\text{ mg/mL}$), **WPW-AF (IV!)** | See Table @tbl-amiodarone-monitoring; **cut warfarin 30--50% & digoxin 50%** | **Widely covered (ForNas)**; oral $200\text{ mg}$ & IV $150\text{ mg}/3\text{ mL}$ standard |
+| **Rhythm: Flecainide / Propafenone** | Flecainide $50\text{--}150\text{ mg}$ BID (PiP $200\text{--}300\text{ mg}$); Propafenone $150\text{--}300\text{ mg}$ TID (PiP $450\text{--}600\text{ mg}$) | **CAD, prior MI, LVH, HFrEF**; **$1:1$ AFL** without AVN blocker | QRS width (stop if $> 25\%$ widening), echo/ischemia exclusion | Oral only in select centers / limited BPJS coverage; **IV forms absent** |
+| **SVT: Adenosine** | $6\text{ mg}$ rapid IV push $\rightarrow 12\text{ mg} \rightarrow 12\text{--}18\text{ mg}$ (+ $20\text{ mL}$ NS flush) | Severe asthma, **WPW-AF**; transient flushing, chest tightness, brief asystole | Continuous 12-lead ECG during push! | Stocked in most EDs/ICUs (essential resuscitation cart drug) |
+| **Reversal: Vitamin K + 4F-PCC / FFP** | Vit K $10\text{ mg}$ IV slow + 4F-PCC $25\text{--}50\text{ IU/kg}$ IV (or FFP $15\text{--}30\text{ mL/kg}$) | Thromboembolism, fluid overload (FFP), anaphylactoid flush (rapid Vit K IV) | INR at $15\text{--}30\text{ min}$ post-PCC & $6\text{--}24\text{ h}$; Hb | Vit K & FFP universal; **4F-PCC limited to Type A/referral**; idarucizumab/andexanet scarce |
+| **OACs (DOAC / Warfarin)** | Warfarin INR $2.0\text{--}3.0$; Apixaban $5/2.5$ BID; Rivaroxaban $20/15$ OD; Dabigatran $150/110$ BID | Major/GI/ICH bleeding; **DOAC contraindicated RHD MS / mech valve / rifampicin** | Warfarin: INR/TTR; DOAC: CG CrCl, Hb, LFT (see text) | Warfarin fully covered BPJS; DOACs restricted quotas / specialist prescriptions |
+
+: Targeted Pharmacotherapy Summary with Safety Boundaries and Indonesian Formulary Context [@brugada_2020; @steffel_2021; @joglar_2024; @van_gelder_2024]. Abbreviations: PiP, pill-in-the-pocket; 4F-PCC, four-factor prothrombin complex concentrate. {#tbl-pharmacotherapy-af-svt .striped .hover tbl-colwidths="[16,22,20,22,20]"}
+
+### Long-Term Amiodarone and DOAC Monitoring Schedules
+
+| Organ System | Baseline Evaluation | Ongoing Surveillance Interval | Threshold to Reduce / Discontinue |
+| :--- | :--- | :--- | :--- |
+| **Thyroid (TSH, fT4)** | Prior to initiation (also screens occult Graves!) | Every **6 months** (sooner if weight loss, AF recurrence, heat/cold intolerance) | Amiodarone-induced **thyrotoxicosis (AIT)** requires endocrine consult & withdrawal if feasible; **hypothyroidism** treated with levothyroxine |
+| **Pulmonary (CXR, PFT + DLCO)** | Baseline CXR; PFT with DLCO if pre-existing lung/PTLD disease | **Annual CXR** + prompt evaluation of any new cough, dyspnea, or hypoxia | **DLCO drop $> 20\%$** or interstitial infiltrates (stop drug + steroids after ruling out TB/infection!) |
+| **Hepatic (AST, ALT)** | Baseline transaminases & bilirubin | Every **6 months** | Persistent elevation **$> 2\text{--}3\times$ ULN** (dose-reduce or discontinue) |
+| **Cardiac (ECG, QTc, HR)** | Baseline 12-lead ECG (PR, QRS, QTc) | Every **6--12 months** or after dose/electrolyte shifts | Severe bradycardia/AV block, **QTc $> 500\text{ ms}$** (or $> 60\text{ ms}$ rise) |
+| **Ocular / Skin / Neuro** | Baseline history; slit-lamp if symptomatic | Annual exam for optic neuropathy / visual halos; Counsel **SPF sunscreen** | Optic neuropathy (urgent stop!); blue-gray skin discoloration; tremor/ataxia (dose-reduce) |
+
+: Structured Multi-Organ Toxicity Surveillance Protocol for Chronic Amiodarone Therapy [@joglar_2024; @van_gelder_2024]. For **DOACs**, check Cockcroft--Gault CrCl, hemoglobin/hematocrit, and liver enzymes every **12 months** if CrCl $> 60\text{ mL/min}$, every **3--6 months** if CrCl $30\text{--}59\text{ mL/min}$, every **1--3 months** if CrCl $< 30\text{ mL/min}$ or acute illness, and hemoglobin every **3 months** if HAS-BLED $\ge 3$. {#tbl-amiodarone-monitoring .striped .hover tbl-colwidths="[20,26,24,30]"}
+
+### Master Dual-Coding Visual Mnemonics
+
+::: {.callout-note title="Visual Mnemonic 1 — AF-CARE (2024 ESC Pillars)"}
+Picture four interlocking medical **CARE** shields guarding a beating atrium: **[C]** **C**omorbidities & risk factors (BP, obesity, OSA, alcohol, DM, HF) — **[A]** **A**void stroke & thromboembolism ($\text{CHA}_2\text{DS}_2\text{-VA}$, DOAC vs. warfarin) — **[R]** **R**educe symptoms (rate vs. early rhythm control/ablation) — **[E]** **E**valuation & dynamic reassessment (annual renal/Hb/INR/risk review).
+:::
+
+::: {.callout-note title="Visual Mnemonic 2 — CHA2DS2-VA (Sex-Neutral Stroke Risk)"}
+Imagine a highway odometer ticking up stroke points with **NO "Sc" passenger seat**: **C** (CHF/EF $\le 40\%$, +1) — **H** (HTN, +1) — **A$_2$** (Age $\ge 75$, **+2**) — **D** (Diabetes, +1) — **S$_2$** (Stroke/TIA/SE, **+2**) — **V** (Vascular MI/PAD/plaque, +1) — **A** (Age 65--74, +1). Score $\ge 2$ = **Class I OAC**; Score $1$ = **Class IIa**.
+:::
+
+::: {.callout-note title="Visual Mnemonic 3 — ABCD-AV (Fatal Drugs in Pre-Excited AF / WPW)"}
+Picture a **"NO ENTRY"** padlock stamped directly over the **AV node** beside an open lightning highway (accessory pathway): **A**denosine & **A**miodarone (IV) — **B**eta-blockers — **C**alcium channel blockers (**diltiazem/verapamil**) — **D**igoxin. Blocking the AV node diverts 100% of chaotic traffic down the unshielded bypass tract straight into **VF**!
+:::
+
+::: {.callout-note title="Visual Mnemonic 4 — \"T-L-L-Q-E-D\" (Amiodarone Organ Surveillance)"}
+Visualize a human silhouette lit at six warning beacons around a yellow amiodarone tablet: **T**hyroid (TSH q6m — AIT or hypo) — **L**ungs (CXR/DLCO — fibrosis!) — **L**iver (AST/ALT q6m) — **Q**Tc/bradycardia (ECG) — **E**yes/Epidermis (corneal microdeposits, optic neuropathy, blue-gray sunburn) — **D**rug interactions (halve digoxin, cut warfarin 30--50%!).
+:::
+
+::: {.callout-note title="Visual Mnemonic 5 — \"R-A-C-E\" for Acute SVT (REVERT Stepwise)"}
+Picture an ED bay clock counting down a regular $190\text{ bpm}$ narrow QRS: **R**EVERT modified Valsalva ($40\text{ mmHg}$ blow + supine leg raise) $\rightarrow$ **A**denosine rapid push + $20\text{ mL}$ flush ($6 \to 12 \to 12\text{--}18\text{ mg}$) $\rightarrow$ **C**CB / Beta-blocker (ONLY if LVEF $> 40\%$ and NO WPW!) $\rightarrow$ **E**lectrical synchronized DCCV ($50\text{--}100\text{ J}$) if unstable or refractory.
+:::
+
+---
+
+## Landmark Trials, Key Controversies, and Visual Algorithms {#sec-af-svt-evidence}
+
+| Trial (Year) | Population & Design | Comparison | Key Quantitative Finding | Bedside Takeaway |
+| :--- | :--- | :--- | :--- | :--- |
+| **AFFIRM** (2002) [@wyse_2002] | $n = 4{,}060$, AF with stroke risk; RCT | Rhythm (older AADs) vs. Rate control | 5-yr mortality $23.8\%$ vs. $21.3\%$ ($P = 0.08$); stroke clustered after stopping OAC | Never stop OAC after restoring SR; AAD toxicity negated historical rhythm benefit |
+| **RACE II** (2010) [@van_gelder_2010] | $n = 614$, permanent AF; RCT | Lenient ($< 110\text{ bpm}$) vs. Strict ($< 80\text{ bpm}$) | Composite CV events $12.9\%$ vs. $14.9\%$ (non-inferior, $P < 0.001$) | Lenient HR $< 110\text{ bpm}$ is acceptable first target if asymptomatic & preserved EF |
+| **EAST-AFNET 4** (2020) [@kirchhof_2020] | $n = 2{,}789$, early AF ($\le 12\text{ mo}$); RCT | Early rhythm control vs. Usual care | Primary CV composite HR **$0.79$** ($P = 0.005$); less stroke & CV death | Modern **early rhythm control** (with ongoing OAC) improves hard outcomes |
+| **RE-LY / ROCKET / ARISTOTLE / ENGAGE** (2009--13) | $n > 71{,}000$ pooled; pivotal RCTs [@connolly_2009; @patel_2011; @granger_2011; @giugliano_2013] | Dabigatran / Rivaroxaban / Apixaban / Edoxaban vs. Warfarin | Pooled meta-analysis [@ruff_2014]: Stroke/SE RR **$0.81$**, **ICH RR $0.48$**, mortality RR **$0.90$** | DOACs are first-line over warfarin in non-valvular AF (halved ICH risk!) |
+| **INVICTUS** (2022) [@connolly_2022] | $n = 4{,}531$, RHD-associated AF; RCT | Rivaroxaban $20/15\text{ mg}$ vs. Warfarin | Primary composite **HR $1.25$** (worse with rivaroxaban; higher stroke & death!) | **Warfarin MANDATORY** in moderate-to-severe rheumatic MS + AF |
+| **AUGUSTUS** (2019) [@lopes_2019] | $n = 4{,}614$, AF + recent ACS/PCI; $2 \times 2$ RCT | Apixaban vs. VKA; Aspirin vs. Placebo (+ P2Y12i) | Less bleeding: Apixaban $10.5\%$ vs. VKA $14.7\%$; Placebo $9.0\%$ vs. ASA $16.1\%$ | Drop aspirin early post-PCI; favor **DOAC + clopidogrel** dual therapy |
+| **BRIDGE** (2015) [@douketis_2015] | $n = 1{,}884$, AF on warfarin, elective surgery | No bridging vs. LMWH bridging | TE $0.4\%$ vs. $0.3\%$ (non-inferior); major bleed **$1.3\%$ vs. $3.2\%$** ($P = 0.005$) | **Do NOT bridge** routine AF on warfarin (exceptions: mech valve, recent stroke) |
+| **PAUSE** (2019) [@douketis_2019] | $n = 3{,}007$, AF on DOAC; cohort | Standardized hold (1--2 d; longer dabigatran CKD) | Major bleed $< 2\%$; arterial TE $< 0.6\%$; zero bridging/levels | Safe, simple CrCl-stratified DOAC interruption protocol |
+| **NOAH-AFNET 6** (2023) & **ARTESiA** (2024) | AHRE / Subclinical AF [@kirchhof_2023; @healy_2024] | Edoxaban vs. placebo; Apixaban vs. aspirin | NOAH stopped (bleed excess); ARTESiA: stroke **HR $0.63$**, bleed **HR $1.80$** | Shared decision; prioritize OAC if AHRE $> 24\text{ h}$ & high stroke score |
+| **REVERT** (2015) [@appelboam_2015] | $n = 428$, ED regular SVT; RCT | Modified Valsalva (leg raise) vs. Standard | Conversion **$43\%$ vs. $17\%$** (OR $3.7$, $P < 0.0001$) | First-line non-pharmacologic SVT maneuver in every ED |
+| **CASTLE-AF** (2018) & **CASTLE-HTx** (2023) | AF + HFrEF / end-stage HF [@marrouche_2018; @sohns_2023] | Catheter ablation vs. Medical therapy | CASTLE-AF mortality/HF **HR $0.62$**; CASTLE-HTx composite **HR $0.24$** | Ablation improves survival and LVEF in selected HFrEF/advanced HF |
+| **EARLY-AF** (2021) & **ADVENT** (2023) | Paroxysmal AF [@andrade_2021; @reddy_2023] | Cryoablation vs. AAD; PFA vs. Thermal | EARLY-AF lower recurrence (HR $0.48$); PFA non-inferior, tissue-selective | First-line ablation for symptomatic paroxysmal AF; PFA expanding rapidly |
+| **RENAL-AF** (2022) [@pokorney_2022] | $n = 154$, AF on hemodialysis; RCT | Apixaban vs. Warfarin | Stopped early; bleed $32\%$ vs. $26\%$ (major $\approx 10\%/\text{yr}$); TTR $44\%$ | Unproven net benefit in HD; cautious individualized decision-making |
+
+: Landmark Randomized Trials and Prospective Studies Shaping Modern AF, AFL, and SVT Practice. {#tbl-landmark-trials .striped .hover tbl-colwidths="[16,20,20,22,22]"}
+
+### Key Contemporary Controversies
+
+1. **Removing Sex from Stroke Scoring ($\text{CHA}_2\text{DS}_2\text{-VA}$ vs. $\text{CHA}_2\text{DS}_2\text{-VASc}$):** ESC 2024 [@van_gelder_2024] removed female sex because it acts as an age-dependent *risk modifier* rather than an independent standalone trigger, simplifying clinical thresholds to **$\ge 2$ Class I** for *all* patients (eliminating the awkward 1-vs-2 / 2-vs-3 divergence and better representing non-binary individuals). ACC/AHA 2023 [@joglar_2024] retained $\text{CHA}_2\text{DS}_2\text{-VASc}$ alongside ATRIA/GARFIELD-AF flexibility. Practically, both frameworks identify virtually identical high-risk patients requiring OAC.
+2. **Wearables & Subclinical AF / AHRE:** Consumer smartwatches and CIEDs uncover brief atrial runs far below traditional clinical AF burden. Balancing the stroke reduction in ARTESiA [@healy_2024] against the major bleeding excess across both ARTESiA and NOAH-AFNET 6 [@kirchhof_2023] cautions against reflex lifelong OAC for isolated 10-minute episodes in low-risk adults; burden ($> 24\text{ h}$), progression to clinical 12-lead AF, and underlying $\text{CHA}_2\text{DS}_2\text{-VA}$ should anchor shared decisions.
+3. **Anticoagulation in Hemodialysis-Dependent AF:** Neither warfarin nor apixaban holds definitive RCT proof of reducing ischemic stroke without excessive bleeding in ESKD [@pokorney_2022]. Many nephrologists withhold routine OAC unless prior thromboembolism or mechanical valves exist, while awaiting larger ongoing dialysis RCTs.
+4. **First-Line Ablation and Pulsed Field Ablation (PFA):** Catheter ablation clearly outperforms AADs in symptomatic paroxysmal AF [@andrade_2021] and HFrEF [@marrouche_2018; @sohns_2023], yet remains costly and access-limited in Indonesian BPJS referral centers. Non-thermal **PFA** delivers electroporation selectivity minimizing esophageal/phrenic-nerve injury [@reddy_2023], though rare transient coronary vasospasm warrants vigilance during CTI flutter ablation.
+
+### Core Clinical Decision Algorithms
+
+#### Algorithm 1: AF Anticoagulation & Renal DOAC Dosing
+
+```{mermaid}
+flowchart LR
+  A["AF or Atrial Flutter<br/>(Rule Out Acute Bleed)"] --> B{"Mechanical Valve or<br/>Mod-Sev RHD MS?"}
+  B -- "Yes" --> C["WARFARIN MANDATORY<br/>INR 2.0-3.0 (RHD MS)<br/>INR 2.5-3.5 (Mech Mitral)"]
+  B -- "No (Non-Valvular)" --> D{"CHA2DS2-VA<br/>(ESC 2024)"}
+  D -- "0" --> E["No Routine OAC<br/>Reassess Annually"]
+  D -- "1" --> F["Consider OAC (IIa)<br/>Shared Decision +<br/>Risk Modifiers"]
+  D -- ">= 2" --> G["DOAC First-Line (I)<br/>Dose by CG CrCl<br/>(NOT eGFR! Avoid Rifampicin)"]
+```
+
+#### Algorithm 2: Safe Cardioversion Based on Duration & Anticoagulation
+
+```{mermaid}
+flowchart LR
+  A["Indication for<br/>AF / AFL Cardioversion"] --> B{"Hemodynamically<br/>Unstable?"}
+  B -- "Yes" --> C["Immediate Sync DCCV<br/>Start Heparin/OAC ASAP<br/>(Do Not Delay Shock)"]
+  B -- "No (Elective/Stable)" --> D{"True Onset<br/><24h (ESC) / <48h?"}
+  D -- "Yes + Low Risk" --> E["Sync DCCV or AAD<br/>Give Perishock OAC<br/>(Check LAA if High Risk)"]
+  D -- ">=48h / Unknown<br/>or High-Risk 24-48h" --> F["3 Weeks Therapeutic OAC<br/>OR TEE-Guided No Thrombus<br/>(LAA Clot -> 3-6 wk OAC)"]
+  C --> G["Mandatory >=4 Weeks<br/>Uninterrupted OAC<br/>(Long-Term if Score >=2)"]
+  E --> G
+  F --> G
+```
+
+#### Algorithm 3: Rate vs. Early Rhythm Control & Structural AAD Selection
+
+```{mermaid}
+flowchart LR
+  A["Confirmed AF<br/>(Treat Secondary Drivers)"] --> B{"Early AF (<=12 mo)<br/>or Symptomatic / HFrEF?"}
+  B -- "No (Asymptomatic,<br/>Permanent)" --> C["Rate Control Strategy<br/>Lenient HR <110 bpm<br/>(BB / Digoxin; CCB if EF>40%)"]
+  B -- "Yes (EAST-AFNET 4 /<br/>HFrEF / TIC)" --> D{"Structural Heart<br/>Disease Check"}
+  D -- "No SHD /<br/>Min HTN" --> E["Flecainide / Propafenone<br/>(+ AVN Blocker), Sotalol,<br/>or First-Line Ablation"]
+  D -- "CAD / LVH<br/>(EF >40%)" --> F["Amiodarone, Sotalol,<br/>Dronedarone (no HF),<br/>or Catheter Ablation"]
+  D -- "HFrEF<br/>(EF <=40%)" --> G["Amiodarone + GDMT<br/>Catheter Ablation (I)<br/>(AVNA+CRT if Refractory)"]
+```
+
+#### Algorithm 4: Acute Regular SVT & Pre-Excited AF (WPW)
+
+```{mermaid}
+flowchart LR
+  A["ED Tachycardia<br/>(Check Stability First)"] --> B{"Wide Irregular QRS<br/>(Pre-Excited AF/WPW)?"}
+  B -- "Yes" --> C["NO AVN BLOCKERS!<br/>Immediate Sync DCCV<br/>(or IV Procainamide/Ibutilide)"]
+  B -- "No (Regular Narrow<br/>Suspected SVT)" --> D["Modified Valsalva<br/>(REVERT Leg Raise)<br/>+/- Carotid Massage"]
+  D -- "Persistent" --> E["IV Adenosine 6 mg -> 12 mg<br/>(Rapid Push + 20 mL Flush)<br/>Breaks AVNRT / Ortho AVRT"]
+  E -- "Refractory / Unmasks" --> F["If AVNRT/AVRT & EF>40%<br/>IV Diltiazem/BB or DCCV<br/>(If AFL -> Low-J DCCV)"]
+  C --> G["Cardiology EP Referral<br/>for Curative Ablation"]
+  F --> G
+```
+
+---
+
+## Clinical Integration and Mastery {#sec-af-svt-mastery}
+
+### Five Applied Clinical Cases
+
+#### Case 1: Irregular Wide-Complex Tachycardia in an Indonesian ED
+A 24-year-old Balinese man arrives with sudden palpitations and diaphoresis. BP is $96/62\text{ mmHg}$, HR fluctuates between $210$ and $265\text{ bpm}$. ECG demonstrates an **irregularly irregular wide-complex tachycardia** with beat-to-beat changes in QRS duration ($130\text{--}190\text{ ms}$) and morphology. No IV procainamide or ibutilide is stocked in the hospital. A junior doctor asks for IV verapamil $5\text{ mg}$ or IV amiodarone $150\text{ mg}$.
+
+::: {.callout-tip title="Case 1 Discussion & Action" collapse="true"}
+**Diagnosis:** **Pre-excited AF (WPW syndrome + AF)**. Rapid irregular wide complexes with varying QRS width ("FBI": Fast, Broad, Irregular) reflect variable fusion and pure anterograde conduction over an accessory pathway with a short ERP.
+
+**Fatal Trap Avoided:** **Refuse verapamil, diltiazem, beta-blockers, digoxin, adenosine, and IV amiodarone immediately!** Blocking the AV node removes decremental competition and precipitates ventricular fibrillation.
+
+**Optimal Indonesian ED Action:** Proceed immediately to **procedural sedation and synchronized biphasic DCCV ($120\text{--}200\text{ J}$)** with defibrillation pads positioned properly. Once sinus rhythm returns, record a 12-lead ECG confirming classic short PR and delta waves, check electrolytes, avoid prescribing oral beta-blockers/CCBs at discharge, and refer urgently to an electrophysiology center for **curative catheter ablation of the accessory pathway** (Class I [@brugada_2020; @joglar_2024]).
+:::
+
+#### Case 2: Young Woman with Rheumatic Mitral Stenosis Prescribed Rivaroxaban
+A 33-year-old Indonesian woman presents to the Internal Medicine clinic with persistent AF, an opening snap, and a rumbling mid-diastolic apical murmur. Echocardiography from last year records **rheumatic mitral stenosis (valve area $1.1\text{ cm}^2$, moderate-to-severe)** and dilated left atrium ($5.1\text{ cm}$). Her $\text{CHA}_2\text{DS}_2\text{-VA}$ score is $0$. Six months ago, a private clinic switched her from warfarin to **rivaroxaban $20\text{ mg}$ OD** to avoid monthly blood tests.
+
+::: {.callout-tip title="Case 2 Discussion & Action" collapse="true"}
+**Critical Safety Error:** **Rivaroxaban (and all DOACs) is strictly contraindicated in moderate-to-severe rheumatic mitral stenosis**, irrespective of a low $\text{CHA}_2\text{DS}_2\text{-VA}$ score! The **INVICTUS trial** proved higher ischemic stroke, systemic embolism, and all-cause mortality with rivaroxaban compared with warfarin [@connolly_2022].
+
+**Immediate Management:** Transition cleanly back to **warfarin (target INR $2.0\text{--}3.0$)** with overlapping therapy or direct protocol transition ensuring continuous protection (stop rivaroxaban when starting warfarin + LMWH bridging or INR check per local transition guidance; confirm INR reaches $\ge 2.0$). Address root causes of prior INR inconvenience: schedule structured BPJS clinic INR checks, educate on *consistent* rather than zero green-vegetable consumption, screen herbal/*jamu* use, and refer to cardiology for **percutaneous mitral balloon commissurotomy (PMBC) / surgical valve evaluation** (`cardiology/valvular_heart_disease.qmd`).
+:::
+
+#### Case 3: Small-Framed Elderly Patient Needing DOAC Adjustment and Elective Surgery
+An 81-year-old woman ($44\text{ kg}$, $154\text{ cm}$, $\text{SCr } 1.20\text{ mg/dL}$, laboratory eGFR $45.5\text{ mL/min/1.73 m}^2$, $\text{CHA}_2\text{DS}_2\text{-VA } 4$, no RHD) taking apixaban $5\text{ mg}$ BID is scheduled for an **elective laparoscopic cholecystectomy** (high bleeding risk) in two weeks. Her surgeon requests "stop apixaban 5 days prior and bridge with enoxaparin."
+
+::: {.callout-tip title="Case 3 Discussion & Action" collapse="true"}
+**Two Errors Caught:**
+1. **Dose Error:** Her **Cockcroft--Gault CrCl is $25.5\text{ mL/min}$** (not $45.5$!). Furthermore, she meets **2 of 3 ABC criteria** (age $\ge 80\text{ y}$ AND weight $\le 60\text{ kg}$). Reduce her chronic apixaban permanently to **$2.5\text{ mg}$ BID**!
+2. **Peri-Procedural Error:** Per the **PAUSE protocol** [@douketis_2019] and ACG/CAG guidance [@abraham_2022], **do NOT hold apixaban for 5 days and do NOT bridge with LMWH!** Bridging markedly increases surgical hemorrhage without reducing stroke.
+
+**Correct Plan:** Hold apixaban $2.5\text{ mg}$ BID for **2 full days pre-op** (last dose on the morning of day $-3$ / evening of day $-3$, yielding 48--72 h washout before high-bleeding-risk surgery). No routine anti-Xa testing required. Resume apixaban **$2.5\text{ mg}$ BID at 48--72 hours post-op** once surgical hemostasis is confirmed. Recheck CrCl and hemoglobin every 1--3 months given CrCl $< 30\text{ mL/min}$.
+:::
+
+#### Case 4: CVCU Rapid AF with Sepsis and Occult Thyrotoxicosis
+A 58-year-old man admitted to the medical ward with community-acquired pneumonia and sepsis develops new AF at $158\text{ bpm}$. BP is $92/58\text{ mmHg}$, temperature $39.1^\circ\text{C}$, lactate $3.6\text{ mmol/L}$, $\text{K}^+ 3.1\text{ mEq/L}$, $\text{Mg}^{2+} 1.5\text{ mg/dL}$. He also mentions 8 kg weight loss and hand tremor over 3 months. The intern prepares an IV diltiazem bolus and suggests elective cardioversion.
+
+::: {.callout-tip title="Case 4 Discussion & Action" collapse="true"}
+**Diagnosis:** **Secondary AF with RVR** driven by **septic shock physiology, hypokalemia/hypomagnesemia, AND probable overt thyrotoxicosis**.
+
+**Pitfalls Avoided:** Giving IV diltiazem into vasodilated septic shock can precipitate cardiovascular collapse (and LV function is unknown!). Performing elective DCCV in active sepsis and untreated thyrotoxicosis fails almost universally due to massive ongoing adrenergic/inflammatory triggers—and introduces stroke risk because onset/duration is uncertain!
+
+**Optimal Sequence:** (1) Execute Surviving Sepsis resuscitation (antibiotics, balanced crystalloids if fluid-responsive, vasopressor/norepinephrine if persistent hypotension [@evans_2021]). (2) **Aggressively replete $\text{K}^+ > 4.0$ and $\text{Mg}^{2+} > 2.0$**. (3) Send **urgent TSH and fT4**; if thyrotoxicosis is confirmed, start **antithyroid therapy (methimazole/PTU)** and cautious titratable **esmolol** (ultra-short half-life!) once perfusion is stabilized [@ross_2016]. Avoid **amiodarone** until hyperthyroidism is excluded (iodine load worsens thyroid storm!). Initiate anticoagulation once bleeding risk allows and assess $\text{CHA}_2\text{DS}_2\text{-VA}$ long term.
+:::
+
+#### Case 5: Refractory AVNRT in the Emergency Department
+A 36-year-old woman presents with 45 minutes of abrupt pounding palpitations. BP is $118/76\text{ mmHg}$, HR **$192\text{ bpm}$** regular, narrow QRS ($82\text{ ms}$) with tiny pseudo-*r'* deflections in V1 and no clear visible P waves. She already tried blowing into a straw while sitting upright without relief.
+
+::: {.callout-tip title="Case 5 Discussion & Action" collapse="true"}
+**Diagnosis:** **Typical (slow--fast) AVNRT** (very short RP tachycardia, regular cannon *a* waves/pseudo-*r'* in V1).
+
+**Stepwise Evidence-Based Action:**
+1. Repeat vagal maneuver properly using the **REVERT modified Valsalva** (blow into a manometer / $10\text{ mL}$ syringe to move plunger at $40\text{ mmHg}$ for $15\text{ s}$ semi-recumbent, then immediately lie flat and elevate legs $45^\circ$ for $15\text{ s}$ [@appelboam_2015])—43% conversion rate!
+2. If persistent, place a **large-bore IV in the proximal antecubital fossa**, turn on continuous 12-lead ECG printing, warn the patient of $5\text{--}10$ seconds of flushing/chest tightness, and give **IV adenosine $6\text{ mg}$ rapid push + immediate $20\text{ mL}$ NS flush** (escalating to $12\text{ mg}$ if unchanged after $1\text{--}2\text{ min}$).
+3. If still refractory (normal LVEF, no delta wave), give IV **diltiazem $0.25\text{ mg/kg}$** over $2\text{ min}$ (or verapamil $5\text{--}10\text{ mg}$).
+4. **Post-conversion:** Inspect resting ECG for delta waves (hidden WPW?) and reassure about benign post-SVT transient ST/T inversions. Refer to cardiology for **slow-pathway catheter ablation** (Class I, $> 95\%$ cure [@brugada_2020]).
+:::
+
+### 10-Domain Bedside Safety Checklist (AF, AFL, & SVT)
+
+| # | Safety Domain | Concrete Verification Action | Sign-Off Standard |
+| :---: | :--- | :--- | :--- |
+| 1 | **Hemodynamics** | Screen shock, pulmonary edema, angina, syncope, mentation | Unstable $\rightarrow$ immediate synchronized DCCV |
+| 2 | **Pre-Excitation** | Inspect QRS width, regularity, beat-to-beat morphology | Any irregular wide QRS = NO AVN blockers! |
+| 3 | **Secondary Drivers** | Sepsis, hypovolemia, PE, hypoxia, GI bleed, K/Mg, **TSH** | Treat trigger before aggressive rate suppression |
+| 4 | **Onset Clock** | Exact onset ($< 24\text{ h}$ / $< 48\text{ h}$ vs. $\ge 48\text{ h}$/unknown) | Uncertain $\rightarrow$ 3 wk OAC or TEE pre-DCCV |
+| 5 | **Valvular / RHD** | Exam/echo for mod--sev **rheumatic MS** or mech valve | Present $\rightarrow$ **Warfarin ONLY** (no DOAC!) |
+| 6 | **Stroke Score** | Calculate **$\text{CHA}_2\text{DS}_2\text{-VA}$** (+ note ACC $\text{CHA}_2\text{DS}_2\text{-VASc}$) | $\ge 2$ Class I OAC; NO aspirin monotherapy! |
+| 7 | **Bleeding Safety** | Identify modifiable risks (BP, NSAID, alcohol, Hb, TTR) | Fix risks—never withhold OAC for score alone |
+| 8 | **Renal Dosing** | Calculate **Cockcroft--Gault CrCl** with actual body weight | Verify exact DOAC dose-reduction cutoffs |
+| 9 | **DDI / Rifampicin** | Check OAT/rifampicin, *jamu*/herbal, amiodarone, CYP/P-gp | Stop DOAC w/ rifampicin; adjust warfarin INR q1--2 wk |
+| 10 | **Dynamic Follow-Up** | Schedule CrCl/Hb/LFT, warfarin TTR, amiodarone panels, EP | Annual reassessment minimum (`[E]` pillar) |
+
+: Ten-Domain Ward and Clinic Safety Checklist for Atrial Fibrillation, Atrial Flutter, and SVT Management. {#tbl-bedside-checklist .striped .hover tbl-colwidths="[8,24,42,26]"}
+
+### Nine Board-Level SBA Questions (ABIM / PAPDI Style)
+
+**Q1.** A 28-year-old man presents with dizziness and HR $240\text{ bpm}$ (irregularly irregular). QRS duration varies beat-to-beat between $125$ and $185\text{ ms}$; BP is $92/60\text{ mmHg}$. Which agent or intervention carries the **highest immediate risk of inducing ventricular fibrillation**?
+A. Synchronized biphasic cardioversion at $150\text{ J}$
+B. Intravenous procainamide infusion
+C. Intravenous ibutilide
+D. Intravenous diltiazem bolus
+E. Urgent direct-current cardioversion under ketamine sedation
+
+::: {.callout-tip title="Answer & Rationale — Q1" collapse="true"}
+**Correct: D (Intravenous diltiazem bolus).** Irregularly irregular wide-complex tachycardia with varying QRS morphology at rates $> 200\text{ bpm}$ is **pre-excited AF (WPW + AF)**. Non-DHP CCBs (diltiazem, verapamil), beta-blockers, digoxin, adenosine, and IV amiodarone selectively block the AV node and facilitate unopposed anterograde conduction down the accessory pathway, triggering **VF** (Class III: Harm [@brugada_2020; @joglar_2024]). Synchronized DCCV (or procainamide/ibutilide where available) is safe and definitive acutely.
+:::
+
+**Q2.** A 39-year-old woman has persistent AF and echocardiographically proven **moderate rheumatic mitral stenosis** (MVA $1.3\text{ cm}^2$), no hypertension, no diabetes, no HF, and no prior stroke ($\text{CHA}_2\text{DS}_2\text{-VA} = 0$). Which antithrombotic strategy is recommended?
+A. No anticoagulation because $\text{CHA}_2\text{DS}_2\text{-VA} = 0$
+B. Aspirin $80\text{ mg}$ plus clopidogrel $75\text{ mg}$ daily
+C. Rivaroxaban $20\text{ mg}$ daily for improved convenience
+D. Apixaban $5\text{ mg}$ twice daily
+E. Warfarin titrated to INR $2.0\text{--}3.0$
+
+::: {.callout-tip title="Answer & Rationale — Q2" collapse="true"}
+**Correct: E (Warfarin INR $2.0\text{--}3.0$).** Moderate-to-severe rheumatic MS mandates lifelong warfarin **independent of $\text{CHA}_2\text{DS}_2\text{-VA}$ score**. **INVICTUS** demonstrated higher composite stroke, systemic embolism, MI, or death with rivaroxaban compared with warfarin in RHD-AF [@connolly_2022; @joglar_2024]. Antiplatelet therapy is markedly inferior to anticoagulation.
+:::
+
+**Q3.** An 83-year-old Indonesian man weighs $55\text{ kg}$ with stable non-valvular AF, prior TIA, and $\text{SCr } 1.35\text{ mg/dL}$. Cockcroft--Gault CrCl is **$32\text{ mL/min}$**. He is initiated on apixaban. What is the **correct daily apixaban dose**?
+A. $5\text{ mg}$ BID (since $\text{SCr} < 1.5\text{ mg/dL}$ and CrCl $> 30$)
+B. $2.5\text{ mg}$ BID (meets 2 of 3 criteria: age $\ge 80$ y and weight $\le 60\text{ kg}$)
+C. $2.5\text{ mg}$ OD
+D. $5\text{ mg}$ OD
+E. Contraindicated; switch to dabigatran $150\text{ mg}$ BID
+
+::: {.callout-tip title="Answer & Rationale — Q3" collapse="true"}
+**Correct: B ($2.5\text{ mg}$ BID).** Apixaban dose reduction requires meeting **$\ge 2$ of 3 criteria**: age $\ge 80$ years (YES: 83), weight $\le 60\text{ kg}$ (YES: 55 kg), or $\text{SCr} \ge 1.5\text{ mg/dL}$ (NO: 1.35). With 2 criteria met, $2.5\text{ mg}$ BID is mandated. Dabigatran $150\text{ mg}$ BID risks severe accumulation at CrCl $32\text{ mL/min}$ (reduced $110\text{ mg}$ BID required in ESC labeling).
+:::
+
+**Q4.** A 67-year-old man with hypertension and diabetes ($\text{CHA}_2\text{DS}_2\text{-VA} = 3$) presents with symptomatic AF whose exact onset occurred **72 hours ago**; he takes no anticoagulants. A TEE shows no LAA thrombus, and synchronized DCCV restores sinus rhythm. What is the **minimum duration of uninterrupted oral anticoagulation** required immediately after cardioversion?
+A. None required because sinus rhythm was restored and TEE was clean
+B. 7 days of apixaban
+C. 4 weeks of therapeutic OAC, followed by **long-term OAC** given $\text{CHA}_2\text{DS}_2\text{-VA} = 3$
+D. 4 weeks of aspirin $100\text{ mg}$ daily
+E. 2 weeks of warfarin until atrial stunning resolves
+
+::: {.callout-tip title="Answer & Rationale — Q4" collapse="true"}
+**Correct: C.** A clean TEE excludes *pre-existing* thrombus but cannot prevent *de novo* thrombus formed during **post-cardioversion atrial stunning**. Uninterrupted therapeutic OAC is mandatory for **at least 4 weeks** post-cardioversion (Class I)—and indefinitely here because $\text{CHA}_2\text{DS}_2\text{-VA} = 3$ [@joglar_2024; @van_gelder_2024].
+:::
+
+**Q5.** A 70-year-old man with non-valvular AF ($\text{CHA}_2\text{DS}_2\text{-VA} = 3$) takes warfarin (target INR $2.0\text{--}3.0$, stable TTR $78\%$) and has no history of stroke, TIA, or prosthetic valves. He is scheduled for elective total knee arthroplasty. Based on the **BRIDGE trial**, which perioperative strategy is optimal?
+A. Continue warfarin uninterrupted at INR $2.5$
+B. Hold warfarin 5 days pre-op with full therapeutic LMWH bridging pre- and post-op
+C. Hold warfarin 5 days pre-op **without heparin bridging**; resume warfarin post-op once hemostasis is secured
+D. Switch permanently to aspirin 14 days before surgery
+E. Give fresh frozen plasma 24 hours before surgery
+
+::: {.callout-tip title="Answer & Rationale — Q5" collapse="true"}
+**Correct: C.** In **BRIDGE**, omitting LMWH bridging during warfarin interruption for elective surgery produced non-inferior thromboembolic rates ($0.4\%$ vs. $0.3\%$) while cutting major bleeding by more than half ($1.3\%$ vs. $3.2\%$) [@douketis_2015]. Bridging is reserved for mechanical valves or recent stroke/TIA ($< 3$ months).
+:::
+
+**Q6.** A 66-year-old man with non-valvular AF ($\text{CHA}_2\text{DS}_2\text{-VA} = 4$) undergoes uncomplicated drug-eluting stent placement to the LAD following NSTEMI. He is discharged without extreme stent-thrombosis anatomy. Based on **AUGUSTUS** and 2023 ESC ACS guidelines, which antithrombotic regimen minimizes bleeding while preserving ischemic protection over months 1--12?
+A. Warfarin + aspirin + clopidogrel for 12 full months
+B. Apixaban + aspirin + clopidogrel for 12 full months
+C. Brief periprocedural aspirin (up to 1 week) $\rightarrow$ **apixaban + clopidogrel** up to 12 months $\rightarrow$ **apixaban monotherapy** thereafter
+D. Dual antiplatelet therapy alone (no OAC) for 12 months
+E. Apixaban + prasugrel + aspirin for 6 months
+
+::: {.callout-tip title="Answer & Rationale — Q6" collapse="true"}
+**Correct: C.** **AUGUSTUS** proved apixaban + P2Y12 inhibitor (clopidogrel preferred) *without* prolonged aspirin sharply cuts major bleeding without increasing ischemic events [@lopes_2019; @byrne_2023]. After 12 months (or 6 months in chronic PCI), **DOAC monotherapy** replaces OAC + antiplatelet combinations [@joglar_2024].
+:::
+
+**Q7.** A 61-year-old Indonesian man on stable apixaban $5\text{ mg}$ BID for paroxysmal AF ($\text{CHA}_2\text{DS}_2\text{-VA} = 3$) is newly diagnosed with pulmonary tuberculosis and started on **rifampicin-based fixed-dose combination (RHZE)**. What is the **single most critical anticoagulation adjustment**?
+A. Continue apixaban $5\text{ mg}$ BID unchanged
+B. Reduce apixaban to $2.5\text{ mg}$ BID because of hepatotoxicity
+C. Double apixaban to $10\text{ mg}$ BID empirically
+D. **Switch off apixaban** (rifampicin powerfully induces CYP3A4/P-gp, eliminating DOAC efficacy) to **closely monitored warfarin** (INR q1--2 wk) or therapeutic LMWH
+E. Stop all anticoagulation for 6 months until TB therapy ends
+
+::: {.callout-tip title="Answer & Rationale — Q7" collapse="true"}
+**Correct: D.** Rifampicin induces CYP3A4 and P-gp dramatically, reducing all DOAC exposures to subtherapeutic levels with unpredictable stroke risk [@steffel_2021]. Never double DOAC doses empirically. Warfarin (requiring substantial upward dose titration under **serial INR checks q1--2 wk** during initiation *and* downward reduction when stopping rifampicin!) or LMWH provides measurable, safe protection.
+:::
+
+**Q8.** A 59-year-old man with paroxysmal AF and normal coronary arteries/echocardiogram (no SHD) starts **flecainide $100\text{ mg}$ BID** *as monotherapy* to prevent recurrences. Two weeks later, he arrives at the ED pale and diaphoretic with a **regular wide-complex tachycardia at $210\text{ bpm}$**. Which mechanism most likely explains this deterioration?
+A. Conversion of AF to **slowed atrial flutter conducting $1:1$** through an unblocked AV node with rate-dependent QRS widening
+B. Complete heart block with accelerated idioventricular escape
+C. Hyperkalemia-induced sine wave
+D. Digoxin toxicity
+E. Coronary vasospasm from flecainide
+
+::: {.callout-tip title="Answer & Rationale — Q8" collapse="true"}
+**Correct: A.** Class Ic drugs (flecainide, propafenone) organize AF into atrial flutter and slow the atrial flutter rate from $\approx 300$ down to $\approx 200\text{--}220\text{ bpm}$—slow enough for an **unblocked AV node** to conduct every single beat (**$1:1$ atrial flutter**), accompanied by use-dependent sodium-channel QRS widening [@joglar_2024]! Always co-prescribe a **beta-blocker or non-DHP CCB** whenever initiating Class Ic therapy.
+:::
+
+**Q9.** A 67-year-old man with severe **COPD / post-tuberculosis lung disease (PTLD)** is admitted with worsening dyspnea, hypoxia ($\text{SpO}_2 85\%$), and serum $\text{Mg}^{2+} 1.7\text{ mg/dL}$. ECG shows an irregular narrow-complex tachycardia at $138\text{ bpm}$ with **four distinct upright/biphasic P-wave morphologies**, varying PR intervals, and clear isoelectric baselines between beats. Which intervention is **LEAST appropriate**?
+A. Controlled supplemental oxygen targeting $\text{SpO}_2 88\text{--}92\%$ and bronchodilator optimization
+B. Intravenous **magnesium sulfate** (even if serum magnesium is low-normal)
+C. Oral/IV **verapamil or diltiazem** if LVEF $> 40\%$ and rate remains poorly tolerated
+D. Stopping/checking serum **theophylline** levels if prescribed
+E. **Synchronized direct-current cardioversion (DCCV)**
+
+::: {.callout-tip title="Answer & Rationale — Q9" collapse="true"}
+**Correct: E (Synchronized DCCV).** The ECG describes classic **multifocal atrial tachycardia (MAT)** driven by abnormal automaticity/DADs from hypoxia, right atrial stretch, acidosis, and catecholamines in severe PTLD/COPD. Because MAT is **non-reentrant**, it is **notoriously refractory to electrical cardioversion**—DCCV only exposes the patient to sedation risk and immediate recurrence [@brugada_2020]. Prioritize treating the pulmonary trigger, correcting electrolytes (IV $\text{MgSO}_4$ suppresses DADs even at normal levels!), and rate-slowing verapamil/diltiazem or cautious cardioselective beta-blocker.
+:::
+
+### Core Textbook and Guideline References
+
+| Resource / Guideline | Lead Body / Author & Year | Primary Chapter Role | Citation Key |
+| :--- | :--- | :--- | :--- |
+| *2024 ESC Guidelines for AF* | Van Gelder et al. (2024) | AF-CARE framework, $\text{CHA}_2\text{DS}_2\text{-VA}$, $< 24\text{ h}$ DCCV caution | `@van_gelder_2024` |
+| *2023 ACC/AHA/ACCP/HRS AF Guideline* | Joglar et al. (2024) | Stages 1--4 continuum, ablation COR 1, LAAO, VHD/WPW | `@joglar_2024` |
+| *2019 ESC SVT Guidelines* | Brugada et al. (2020) | AVNRT, AVRT, FAT, MAT, AFL, pregnancy SVT | `@brugada_2020` |
+| *2021 EHRA Practical Guide on NOACs* | Steffel et al. (2021) | Cockcroft--Gault dosing, DDIs (rifampicin), reversal | `@steffel_2021` |
+| *Pathophysiology of Heart Disease* (7e) | Lilly (2021) | Mechanistic impulse/reentry & arrhythmia prose model | `@lilly_2021` |
+| *Harrison's Principles of Internal Medicine* (21e) | Loscalzo et al. (2022) | Clinical IM integration across systemic comorbidities | `@harrison_2022` |
+| *Marino's The ICU Book* (4e) | Marino (2014) | Critical-care RVR, amiodarone infusions, shock triage | `@marino` |
+| *Evidence-Based Physical Diagnosis* (4e) | McGee (2018) | Pulse deficit, cannon *a* waves, bedside signs | `@mcgee_2018` |
+| *ACG--CAG GI Bleed / Anticoagulant Guideline* | Abraham et al. (2022) | Periendoscopic interruption & reversal strategies | `@abraham_2022` |
+| *2021 ESC/EACTS VHD Guidelines* | Vahanian et al. (2022) | Rheumatic MS, mechanical vs. bioprosthetic valves | `@vahanian_2022` |
+
+: Core Textbooks and International Guidelines Underpinning This Chapter. {#tbl-core-references .striped .hover tbl-colwidths="[26,22,22,30]"}
+
+::: {.callout-tip title="Study Mastery Strategy: Dual Coding & Spaced Repetition"}
+Consolidate this chapter by pairing **visual circuits** with **hard clinical anchors**: sketch the CTI loop, dual AV nodal pathways, and WPW bypass tract beside `@fig-aad-action-potential` while verbally explaining why each class of drug breaks—or fatally accelerates—the circuit. Convert the **four high-stakes Indonesian pitfalls** (RHD-MS/INVICTUS, WPW-AF "ABCD-AV", rifampicin + DOAC/warfarin, and Cockcroft--Gault vs. eGFR) plus the PAUSE holding days into active-recall flashcards reviewed on **Days 1, 3, 7, 21, and 60**. During your next ward *jaga* shift, force every new rapid-AF admission through the 4-question Pre-Action Check and Table @tbl-bedside-checklist before ordering a single milligram of drug.
+:::

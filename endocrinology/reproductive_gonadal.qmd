@@ -1,0 +1,955 @@
+# Gonadal and Reproductive Endocrinology for Internal Medicine {#sec-reproductive-gonadal}
+
+::: {.callout-note title="Four Strategic Questions Before Prescribing Sex Steroids or Gonadal Modulators"}
+Before initiating testosterone, estrogen, progestogens, anti-androgens, or ovulation-inducing agents, the internist must resolve four foundational safety checkpoints:
+
+1. **In suspected male hypogonadism:** Have **two separate early-morning (08:00--10:00) fasting total testosterone** assays confirmed unequivocally low concentrations, have serum LH and FSH localized the defect, and has the patient's **desire for current or near-term fertility** been explicitly established before prescribing exogenous testosterone replacement therapy (TRT), which suppresses spermatogenesis [@bhasin_2018; @salonia_2025]?
+2. **In new-onset or tender gynecomastia:** Have **testicular germ-cell malignancy** (serum $\beta$-hCG, LH, estradiol, and scrotal evaluation), hepatic cirrhosis, thyrotoxicosis, and offending medications (including isoniazid, efavirenz, spironolactone, digoxin, ketoconazole, and risperidone) been systematically excluded before attributing breast tissue proliferation to benign or idiopathic causes [@kanakis_2019_gynecomastia; @stephenson_2019]?
+3. **In secondary amenorrhea:** Has a **urine or serum $\beta$-hCG pregnancy test** been performed as the absolute first diagnostic step---regardless of reported contraception or marital status---before ordering pituitary panels, pelvic imaging, or progestin challenges [@hoffman_2020]?
+4. **In menopausal hormone therapy (MHT):** Does the patient possess an **intact uterus** (requiring concurrent systemic progestogen or a levonorgestrel intrauterine system to prevent unopposed estrogen-driven endometrial hyperplasia and carcinoma), and does her age, time since menopause, or thromboembolic risk profile mandate **transdermal estradiol** or non-hormonal therapy instead of oral estrogen [@nams_2022_mht; @nams_2023_nonhormonal]?
+:::
+
+Reproductive endocrinology sits at a busy crossroads of general internal medicine. Patients rarely announce themselves with neatly labeled hypothalamic or gonadal syndromes; instead, they arrive in medical wards and outpatient clinics with osteoporotic fragility fractures, unexplained normocytic anemia, worsening metabolic dysfunction-associated steatotic liver disease (MASLD), refractory hypertension, rapid breast tenderness during antituberculosis or antiretroviral therapy, or debilitating nocturnal vasomotor flares that erode sleep and cardiovascular health. Because the hypothalamic--pituitary--gonadal (HPG) axis is extraordinarily sensitive to systemic energy balance, inflammation, hepatic clearance, and pharmacologic perturbation, gonadal hormones act simultaneously as **drivers of reproductive capacity** and **barometers of systemic homeostasis** [@harrison_2022; @melmed_2020_williams].
+
+To avoid redundancy across this textbook, physical examination techniques for the scrotum, varicocele grading, Prader orchidometry, and acute testicular torsion are detailed in the Male Genital Examination chapter (`male_genital_exam.qmd`); pelvic speculum/bimanual techniques and PALM-COEIN classification of abnormal uterine bleeding are addressed in the Pelvic and Gynecologic Examination chapter (`pelvis_gynecology_exam.qmd`); sonographic scanning protocols are covered in Gynecologic Ultrasound (`gynecologic_usg.qmd`); general hormone-binding globulin theory appears in Endocrine and Metabolic Foundations (`endocrine_metabolism.qmd`); dedicated prolactinoma algorithms reside in Pituitary and Neuroendocrine Disorders (`endocrinology/pituitary_neuroendocrine.qmd`); and gestational diabetes or thyroid disease in pregnancy are addressed in Endocrine Disorders in Pregnancy (`endocrinology/endocrine_pregnancy.qmd`). The present chapter focuses rigorously on **HPG axis pathophysiology, biochemical localization, quantitative bedside endocrinology, and evidence-based medical therapeutics**.
+
+---
+
+## Physiological Foundations of the HPG Axis, Steroidogenesis, and Ovulatory/Spermatogenic Coupling {#sec-hpg-physiology}
+
+### The KNDy Pulse Generator and Gonadotropin Frequency Encoding
+
+Reproductive competence in both sexes depends upon an intricate neuroendocrine oscillator embedded within the arcuate nucleus of the mediobasal hypothalamus. Rather than secreting gonadotropin-releasing hormone (GnRH) continuously, specialized **KNDy neurons**---so named because they co-express **Kisspeptin**, **Neurokinin B (NKB)**, and **Dynorphin**---coordinate synchronous bursts of GnRH release into the hypophyseal portal circulation [@melmed_2020_williams; @harrison_2022]. Within this local microcircuit, NKB acts via **neurokinin 3 (NK3) receptors** as an autocrine and paracrine accelerator to initiate a pulse, kisspeptin drives the downstream GnRH neurons to discharge a bolus of decapeptide, and dynorphin provides the braking signal that terminates the burst.
+
+This architecture carries two profound clinical consequences for internal medicine. First, **continuous non-pulsatile GnRH exposure desensitizes and downregulates pituitary GnRH receptors**, paradoxically shutting down luteinizing hormone (LH) and follicle-stimulating hormone (FSH) secretion---the precise pharmacologic principle behind depot GnRH agonists used in prostate cancer, endometriosis, and central precocious puberty. Second, the same KNDy neurons project directly to the hypothalamic preoptic thermoregulatory center. During menopause, the loss of negative estradiol restraint causes KNDy neuronal hypertrophy and unopposed NKB signaling through NK3 receptors, narrowing the central thermoneutral zone and triggering vasomotor hot flashes; selective NK3 receptor blockade by **fezolinetant** directly targets this neuroanatomical pathway without activating peripheral estrogen receptors [@lederman_2023_skylight1; @johnson_2023_skylight2].
+
+Pituitary gonadotrophs decode not merely the presence of GnRH, but its **pulse frequency**. Rapid GnRH pulses (approximately every 60 minutes) preferentially upregulate $\beta$-subunit transcription for **LH**, whereas slower pulse frequencies (every 120--180 minutes) favor **FSH** synthesis and release [@harrison_2022]. Consequently, disorders characterized by chronically accelerated GnRH pulsatility---most notably **polycystic ovary syndrome (PCOS)**---generate tonic LH hypersecretion and a disproportionately elevated LH-to-FSH ratio, arresting follicular maturation while overstimulating ovarian thecal androgen synthesis.
+
+### Female Ovarian Architecture: The Two-Cell, Two-Gonadotropin Model and Dual Estradiol Feedback
+
+Normal ovarian steroidogenesis requires coordinated biochemical handoffs between two adjacent follicular compartments governed by distinct gonadotropins---the **two-cell, two-gonadotropin hypothesis** [@melmed_2020_williams; @hoffman_2020]:
+
+1. **Theca interna cells (LH-driven):** Express LH receptors and the steroidogenic machinery---including cholesterol side-chain cleavage enzyme (CYP11A1) and $17\alpha$-hydroxylase/17,20-lyase (CYP17A1)---to convert circulating LDL-derived cholesterol into **androstenedione and testosterone**. Critically, theca cells lack aromatase and therefore cannot synthesize estrogens.
+2. **Granulosa cells (FSH-driven):** Express FSH receptors and the cytochrome P450 enzyme **aromatase (CYP19A1)**, yet lack CYP17A1. Androgens synthesized in theca cells diffuse across the basal lamina into neighboring granulosa cells, where FSH-stimulated aromatase converts androstenedione to estrone and testosterone to **17$\beta$-estradiol**.
+
+Throughout the early and mid-follicular phase, rising estradiol and granulosa-derived **inhibin B** exert classical **negative feedback** on the hypothalamus and anterior pituitary, tapering FSH secretion so that only the single most sensitive, aromatase-rich dominant follicle survives while subordinate cohorts undergo atresia. Once the dominant preovulatory follicle sustains circulating estradiol concentrations above a critical threshold (typically $> 200$ pg/mL for 36--48 hours), pituitary feedback abruptly flips from negative to **positive feedback**, unleashing the **mid-cycle LH surge** [@harrison_2022]. Within 24--36 hours of the LH peak, follicular rupture releases the oocyte, and the collapsed follicular wall undergoes luteinization into the **corpus luteum**. Driven by tonic LH pulses, the corpus luteum secretes large quantities of **progesterone**, which stabilizes and transforms the estrogen-primed proliferative endometrium into a secretory lining, suppresses further GnRH pulsatility, and induces decidual stability. Without implantation and placental $\beta$-hCG rescue, the corpus luteum undergoes luteolysis after approximately 14 days; abrupt withdrawal of progesterone and estradiol triggers spiral arteriolar vasospasm and orderly menstrual shedding.
+
+In **anovulatory PCOS**, this sequential choreography collapses. Persistent high-frequency GnRH pulses elevate tonic LH while keeping FSH relatively subdued, causing theca cell hyperplasia and excess androgen production. Simultaneously, compensatory hyperinsulinemia acts as a **co-gonadotropin** on ovarian thecal insulin receptors to amplify androgen output and suppresses hepatic synthesis of sex hormone-binding globulin (SHBG), expanding the biologically active free androgen pool [@teede_2023_pcos]. Because follicles arrest at 2--9 mm without dominant selection, no mid-cycle LH surge or corpus luteum forms. The endometrium is therefore bathed continuously in steady, **unopposed estradiol** (augmented by peripheral aromatization of androstenedione to estrone in adipose tissue) without periodic luteal progesterone differentiation---creating the pathophysiological highway toward endometrial hyperplasia and type I endometrial adenocarcinoma.
+
+```{r}
+#| label: fig-hpg-menstrual-pcos
+#| fig-cap: "Normal 28-day ovulatory menstrual cycle hormonal architecture (Panel A) contrasted with chronic anovulatory polycystic ovary syndrome (Panel B). In ovulatory physiology, rising follicular estradiol triggers positive-feedback mid-cycle LH surge (Day 14), establishing a progesterone-dominant luteal phase that protects the endometrium. In anovulatory PCOS, tonic elevated LH relative to FSH drives hyperandrogenism while unopposed estradiol without luteal progesterone predisposes to endometrial hyperplasia."
+#| fig-width: 10.5
+#| fig-height: 4.8
+
+op <- par(mfrow = c(1, 2), mar = c(4.2, 4.2, 3.2, 1.2), oma = c(0, 0, 0.5, 0),
+          bg = "white", las = 1, cex.axis = 0.85, cex.lab = 0.92)
+
+days <- seq(1, 28, length.out = 280)
+
+# Panel A: Normal 28-day cycle (normalized physiological index 0-100)
+lh_norm  <- 14 + 78 * exp(-0.5 * ((days - 14) / 0.85)^2) + 4 * exp(-0.5 * ((days - 12.5) / 2.2)^2)
+fsh_norm <- 24 + 14 * exp(-0.5 * ((days - 4.5) / 3.0)^2) + 26 * exp(-0.5 * ((days - 14) / 1.0)^2) -
+            10 * (1 / (1 + exp(-(days - 17) / 1.8)))
+e2_norm  <- 16 + 56 * exp(-0.5 * ((days - 12.8) / 2.3)^2) + 36 * exp(-0.5 * ((days - 21.5) / 3.2)^2)
+p4_norm  <- 3 + 74 * exp(-0.5 * ((days - 21.2) / 3.1)^2) * (days > 13.2)
+
+plot(days, lh_norm, type = "n", xlim = c(1, 28), ylim = c(0, 105),
+     xlab = "Cycle Day", ylab = "Relative Hormone Level (Physiologic Index)",
+     main = "A. Normal Ovulatory Cycle (28 Days)", xaxt = "n", bty = "l")
+axis(1, at = c(1, 7, 14, 21, 28))
+rect(1, 0, 14, 105, col = rgb(0.92, 0.95, 0.98, 0.45), border = NA)
+rect(14, 0, 28, 105, col = rgb(0.98, 0.95, 0.90, 0.45), border = NA)
+abline(v = 14, lty = 2, col = "#6c757d", lwd = 1.2)
+lines(days, lh_norm, col = "#c1121f", lwd = 2.4)
+lines(days, fsh_norm, col = "#1b4965", lwd = 2.2, lty = 2)
+lines(days, e2_norm, col = "#2a9d8f", lwd = 2.4)
+lines(days, p4_norm, col = "#d97706", lwd = 2.6)
+
+text(7.2, 99, "Follicular Phase", cex = 0.78, font = 2, col = "#1b4965")
+text(21.2, 99, "Luteal Phase", cex = 0.78, font = 2, col = "#9a3412")
+text(14.4, 88, "LH Surge\n(Ovulation)", adj = 0, cex = 0.72, col = "#c1121f", font = 2)
+text(21.2, 83, "Progesterone\nEndometrial Protection", cex = 0.70, col = "#b45309", font = 2)
+
+legend("topleft", inset = c(0.01, 0.08),
+       legend = c("LH", "FSH", "Estradiol (E2)", "Progesterone"),
+       col = c("#c1121f", "#1b4965", "#2a9d8f", "#d97706"),
+       lwd = c(2.4, 2.2, 2.4, 2.6), lty = c(1, 2, 1, 1),
+       bty = "n", cex = 0.75)
+
+# Panel B: Anovulatory PCOS
+lh_pcos  <- 56 + 4.5 * sin(days * 0.9)
+fsh_pcos <- 19 + 1.5 * cos(days * 0.6)
+e2_pcos  <- 42 + 3.0 * sin(days * 0.45 + 1)
+p4_pcos  <- rep(4.0, length(days)) + 0.5 * sin(days * 0.3)
+
+plot(days, lh_pcos, type = "n", xlim = c(1, 28), ylim = c(0, 105),
+     xlab = "Time (28-Day Observation Window)", ylab = "Relative Hormone Level (Physiologic Index)",
+     main = "B. Anovulatory PCOS Hormonal Architecture", xaxt = "n", bty = "l")
+axis(1, at = c(1, 7, 14, 21, 28))
+rect(1, 0, 28, 105, col = rgb(0.99, 0.93, 0.93, 0.38), border = NA)
+lines(days, lh_pcos, col = "#c1121f", lwd = 2.4)
+lines(days, fsh_pcos, col = "#1b4965", lwd = 2.2, lty = 2)
+lines(days, e2_pcos, col = "#2a9d8f", lwd = 2.4)
+lines(days, p4_pcos, col = "#d97706", lwd = 2.6)
+
+text(14.5, 71, "Tonic Elevated LH (High LH/FSH Ratio)\nDrives Thecal Hyperandrogenism", cex = 0.73, col = "#c1121f", font = 2)
+text(14.5, 49, "Steady Unopposed Estradiol (Hyperplasia Risk)", cex = 0.72, col = "#1f7a6e", font = 2)
+text(14.5, 27, "Subdued FSH -> Follicular Arrest", cex = 0.72, col = "#1b4965", font = 2)
+text(14.5, 11, "Flat Progesterone (Anovulation / No Corpus Luteum)", cex = 0.72, col = "#b45309", font = 2)
+
+par(op)
+```
+
+### Male Gonadal Coupling: Leydig--Sertoli Architecture and the Intratesticular Testosterone Imperative
+
+In the adult male testis, endocrine and exocrine functions are anatomically segregated yet tightly interdependent [@harrison_2022; @bhasin_2018]:
+
+- **Interstitial Leydig cells (LH-controlled):** Comprise less than 15% of testicular volume and respond to pulsatile pituitary LH by synthesizing **testosterone** (approximately 5--7 mg/day). Circulating testosterone feeds back negatively on hypothalamic KNDy/GnRH neurons and pituitary gonadotrophs---partially directly through androgen receptors and substantially after local aromatization to estradiol. Testosterone also undergoes tissue-specific enzymatic activation: **5$\alpha$-reductase** converts it into the high-affinity androgen **dihydrotestosterone (DHT)** in the prostate, seminal vesicles, and hair follicles, whereas **aromatase** converts it into **estradiol** in adipose tissue, bone (essential for epiphyseal closure and trabecular bone density), and brain.
+- **Seminiferous tubules and Sertoli cells (FSH- and intratesticular testosterone-controlled):** Account for **80--90% of testicular volume**. FSH stimulates Sertoli cells to secrete androgen-binding protein (ABP) and **inhibin B**, which selectively exerts negative feedback on pituitary FSH. Crucially, normal spermatogenesis requires **intratesticular testosterone concentrations 50- to 100-fold higher than serum levels**, sustained exclusively by local paracrine diffusion from adjacent LH-stimulated Leydig cells [@bhasin_2018; @anawalt_2019_aas].
+
+This anatomical design explains two pivotal clinical phenomena. First, because seminiferous tubules constitute the bulk of testicular mass, primary tubular failure (such as Klinefelter syndrome) or prolonged gonadotropin suppression (such as exogenous anabolic steroid abuse) produces palpable **testicular atrophy** (volume $< 15$ mL; often $< 4$ mL in classic Klinefelter syndrome) [@prader_1966]. Second, **exogenous TRT acts as a male hormonal contraceptive**: raising serum testosterone into the normal physiological range suppresses pituitary LH and FSH, collapsing local Leydig synthesis and plummeting intratesticular testosterone below the threshold required for spermatogenesis, resulting in severe oligozoospermia or azoospermia [@bhasin_2018; @salonia_2025].
+
+### SHBG Modulation, Adipose Aromatase, and the Hypogonadal--Obesity Cycle
+
+Approximately 40--50% of circulating testosterone is tightly bound to **SHBG**, 50--55% is loosely bound to albumin (bioavailable), and only 1--3% circulates as unbound **free testosterone** [@vermeulen_1999]. Adipose tissue is not an inert energy depot; it is an active steroid-metabolizing organ rich in **aromatase (CYP19A1)** and inflammatory cytokines. In men with visceral obesity, two synergistic mechanisms destabilize the HPG axis:
+
+1. **Hyperinsulinemia suppresses hepatic SHBG production**, lowering measured serum total testosterone even when free testosterone remains initially preserved.
+2. **Adipose aromatase converts circulating testosterone into estradiol**, elevating the estradiol-to-testosterone ratio. Excess estradiol exerts potent negative feedback on hypothalamic GnRH pulsatility, creating true **secondary (hypogonadotropic) functional hypogonadism** while simultaneously stimulating breast ductal proliferation (**gynecomastia**) [@bhasin_2018; @kanakis_2019_gynecomastia]. Low testosterone in turn promotes further visceral fat deposition and insulin resistance, locking the patient into a bidirectional hypogonadal--obesity loop that responds best to **weight loss** rather than reflex hormone prescribing.
+
+```{r}
+#| label: fig-male-hpg-quadrants
+#| fig-cap: "Male HPG axis biochemical localization quadrant mapping fasting early-morning total testosterone (ng/dL) against serum luteinizing hormone (LH, IU/L). Integrating both variables separates intrinsic testicular failure (primary hypogonadism) from hypothalamic-pituitary suppression (secondary/functional hypogonadism), exogenous anabolic-androgenic steroid (AAS) suppression, and high-SHBG or androgen-resistance states."
+#| fig-width: 8.8
+#| fig-height: 5.6
+
+op <- par(mar = c(4.5, 4.5, 3.0, 1.5), bg = "white", las = 1, cex.axis = 0.88, cex.lab = 0.95)
+
+plot(NA, xlim = c(0, 1150), ylim = c(0, 24),
+     xlab = "Fasting Morning Total Testosterone (ng/dL)",
+     ylab = "Serum Luteinizing Hormone, LH (IU/L)",
+     main = "Male HPG Axis Biochemical Localization Map",
+     bty = "l")
+
+# Shaded diagnostic quadrants
+# 1. Primary Hypogonadism (Low T < 264, High LH > 8.6)
+rect(0, 8.6, 264, 24, col = rgb(0.96, 0.84, 0.84, 0.65), border = NA)
+# 2. Secondary / Central Hypogonadism (Low T < 264, Low/Inappropriately Normal LH <= 8.6)
+rect(0, 0, 264, 8.6, col = rgb(0.84, 0.91, 0.97, 0.65), border = NA)
+# 3. Normal Eugonadal Zone (T 264-900, LH 1.8-8.6)
+rect(264, 1.8, 900, 8.6, col = rgb(0.85, 0.95, 0.88, 0.70), border = NA)
+# 4. Exogenous AAS / Supraphysiologic TRT (High T > 900 or variable synthetic, Suppressed LH < 1.8)
+rect(264, 0, 1150, 1.8, col = rgb(0.98, 0.91, 0.80, 0.75), border = NA)
+rect(900, 0, 1150, 8.6, col = rgb(0.98, 0.91, 0.80, 0.45), border = NA)
+# 5. Androgen Resistance / Hyperthyroidism (High T > 900, High LH > 8.6)
+rect(900, 8.6, 1150, 24, col = rgb(0.92, 0.88, 0.96, 0.65), border = NA)
+# Compensated primary dysfunction (Normal T 264-900, Elevated LH > 8.6)
+rect(264, 8.6, 900, 24, col = rgb(0.95, 0.95, 0.95, 0.60), border = NA)
+
+# Cutoff lines
+abline(v = 264, lty = 2, lwd = 1.6, col = "#343a40")
+abline(v = 900, lty = 3, lwd = 1.3, col = "#6c757d")
+abline(h = 8.6, lty = 2, lwd = 1.6, col = "#343a40")
+abline(h = 1.8, lty = 2, lwd = 1.4, col = "#b45309")
+
+# Threshold annotations
+text(274, 23.2, "CDC Lower Limit\n264 ng/dL", adj = c(0, 1), cex = 0.72, col = "#343a40")
+text(1140, 9.1, "ULN LH = 8.6 IU/L", adj = c(1, 0), cex = 0.72, col = "#343a40")
+text(1140, 2.2, "LLN LH = 1.8 IU/L", adj = c(1, 0), cex = 0.72, col = "#92400e")
+
+# Region headers
+text(132, 21.5, "PRIMARY\nHYPOGONADISM", cex = 0.82, font = 2, col = "#9b1c1c")
+text(132, 16.5, "Testicular Failure\n(47,XXY Klinefelter,\nOrchitis, Chemo/RT)", cex = 0.70, col = "#7f1d1d")
+
+text(132, 6.2, "SECONDARY / CENTRAL\nHYPOGONADISM", cex = 0.78, font = 2, col = "#1e3a8a")
+text(132, 2.7, "Kallmann, Prolactinoma,\nOpioids, Obesity,\nPost-AAS Withdrawal", cex = 0.68, col = "#1e40af")
+
+text(580, 5.2, "NORMAL EUGONADAL AXIS", cex = 0.86, font = 2, col = "#14532d")
+
+text(580, 16.5, "Compensated Leydig\nDysfunction\n(Early Testicular Injury /\nAging Reserve Loss)", cex = 0.74, col = "#495057")
+
+text(740, 0.9, "EXOGENOUS AAS / TRT SUPPRESSED AXIS (LH < 1.8)", cex = 0.74, font = 2, col = "#9a3412")
+
+text(1025, 19.5, "ANDROGEN\nRESISTANCE /\nHIGH SHBG", cex = 0.75, font = 2, col = "#5b21b6")
+text(1025, 13.5, "Hyperthyroidism,\nCirrhosis, PAIS,\nLH-Secreting\nAdenoma", cex = 0.68, col = "#4c1d95")
+
+# Representative clinical vignettes plotted as points
+pts_x <- c(140, 145, 540, 1040, 1050)
+pts_y <- c(19.5, 0.3, 4.8, 0.4, 15.2)
+pts_col <- c("#c1121f", "#1d4ed8", "#15803d", "#d97706", "#6d28d9")
+points(pts_x, pts_y, pch = 19, cex = 1.4, col = pts_col)
+
+text(140, 18.2, "Klinefelter", cex = 0.68, col = "#9b1c1c", font = 3)
+text(145, 1.1, "Post-AAS / Opioid", cex = 0.68, col = "#1e3a8a", font = 3)
+text(1040, 3.2, "Active Testosterone\nAbuse", cex = 0.68, col = "#9a3412", font = 3)
+
+par(op)
+```
+
+### Physiology of the Menopausal Transition
+
+Unlike male Leydig function, which declines gradually by roughly 1--2% per year after age 40, female ovarian reserve is finite and non-renewable. Beginning approximately 4--6 years before the final menstrual period (**perimenopause**), depletion of primordial follicles reduces granulosa cell **inhibin B** and **anti-Müllerian hormone (AMH)** output [@nams_2022_mht; @harrison_2022]. Loss of inhibin B negative feedback drives an early, selective elevation in **follicular-phase FSH** (initially maintaining or even transiently overshooting estradiol levels via accelerated follicular recruitment), followed by erratic anovulatory cycles, luteal progesterone deficiency, and ultimately permanent follicular exhaustion. **Natural menopause** is a retrospective clinical diagnosis established after **12 consecutive months of spontaneous amenorrhea** without alternative pathological cause, occurring at a median age of 50--51 years globally (and frequently 48--50 years in Indonesian cohorts). Postmenopausally, serum FSH typically exceeds 40 IU/L, estradiol falls below 20--30 pg/mL, and the predominant circulating estrogen becomes weak **estrone** derived from peripheral adipose aromatization of adrenal androstenedione.
+
+---
+
+## Clinical Presentation, Triage, Reporting Templates, and Diagnostic Workflow {#sec-hpg-workflow}
+
+Evaluating reproductive endocrine disorders in internal medicine requires separating **specific end-organ deficiency signals** from nonspecific constitutional complaints. In men, decreased spontaneous morning erections, markedly reduced libido, hot flashes, loss of axillary/pubic hair, gynecomastia, shrinking testes, and unexplained low-trauma fractures carry the highest diagnostic specificity for androgen deficiency, whereas isolated fatigue, depressed mood, or weight gain overlap broadly with depression, obstructive sleep apnea (OSA), hypothyroidism, and iron deficiency [@bhasin_2018; @salonia_2025]. In women, menstrual regularity serves as a monthly clinical vital sign: cycles shorter than 21 days or longer than 35 days (or fewer than 8 cycles per year), primary amenorrhea (no menarche by age 15 with secondary sexual characteristics, or by age 13 without breast development), and secondary amenorrhea (absence of menses for $\ge 3$ months in previously regular cycles or $\ge 6$ months in previously irregular cycles) all demand structured endocrine evaluation [@hoffman_2020; @teede_2023_pcos].
+
+Red-flag symptoms requiring urgent escalation rather than routine outpatient titration include:
+- **Rapidly progressive, unilateral, firm/fixed, or bloody nipple-discharge breast mass in a man** $\rightarrow$ rule out male breast carcinoma; **rapid painful bilateral/unilateral gynecomastia in a young man** $\rightarrow$ urgent serum $\beta$-hCG, AFP, LDH, and scrotal ultrasound to exclude testicular germ-cell neoplasm [@stephenson_2019].
+- **Rapidly progressive virilization** (clitoromegaly, voice deepening, severe frontotemporal balding, increased muscle mass over $< 12$ months) $\rightarrow$ rule out ovarian or adrenal androgen-secreting tumor [@martin_2018_hirsutism].
+- **Bitemporal visual field loss, severe headache, or acute hypopituitarism** $\rightarrow$ urgent sellar MRI and cortisol/thyroid axis protection (cross-reference `endocrinology/pituitary_neuroendocrine.qmd`).
+- **Postmenopausal vaginal bleeding** (even a single spotting episode) $\rightarrow$ prompt gynecologic referral for transvaginal ultrasound endometrial thickness measurement ($\le 4$ mm threshold) and/or endometrial biopsy [@acog_2018_pmb].
+
+### Standardized Clinical Documentation Templates
+
+::: {.panel-tabset}
+
+#### Male Hypogonadism & TRT Note
+
+```text
+CLINICAL CONSULTATION NOTE -- MALE HYPOGONADISM & TRT SAFETY AUDIT
+Date / Time: [YYYY-MM-DD] | Patient: [Age] y/o Male | BMI: [xx.x] kg/m2
+Chief Complaint: [Reduced libido / Loss of morning erections / Infertility / Fatigue]
+
+1. SYMPTOM & REVERSIBLE CAUSE AUDIT:
+   - Specific androgen-deficiency symptoms: [Libido / Spontaneous erections / Hot flashes / Fractures]
+   - Fertility desire (next 12-24 mo): [YES -> TRT CONTRAINDICATED / NO]
+   - Reversible suppressors screened: [Obesity / OSA / Opioids / Glucocorticoids / AAS or gym supplements / HIV / Alcohol]
+   - Contraindication screen: [Prostate or male breast Ca / Active LUTS / Uncontrolled HF / Recent MI or stroke <6 mo / VTE history / Hct >50%]
+
+2. BIOCHEMICAL CONFIRMATION (CDC-STANDARDIZED MORNING FASTING 08:00-10:00):
+   - Morning Total T #1: [xxx] ng/dL ([x.xx] nmol/L) | Date: [YYYY-MM-DD]
+   - Morning Total T #2: [xxx] ng/dL ([x.xx] nmol/L) | Date: [YYYY-MM-DD]
+   - SHBG: [xx] nmol/L | Calculated Free T (if BMI >30 or borderline T): [x.x] ng/dL
+   - Gonadotropins: LH [x.x] IU/L | FSH [x.x] IU/L -> Localization: [Primary / Secondary / AAS-Suppressed]
+   - Etiologic workup: Prolactin [xx] ng/mL | Ferritin/TSAT [xx] | Karyotype / Sellar MRI: [Indicated / Not indicated]
+
+3. BASELINE SAFETY PANEL & PLAN:
+   - Hematocrit: [xx.x]% | Baseline PSA (age >=40): [x.xx] ng/mL | DRE: [Normal / Deferred] | Lipids / HbA1c / DXA: [Results]
+   - Therapy Selected: [Lifestyle weight loss first / IM Testosterone Undecanoate 1000 mg q10-14wk / Transdermal Gel / Fertility-preserving hCG or Clomiphene]
+   - Monitoring Schedule: Repeat T, Hct, and PSA at 3 mo, 6 mo, then annually (HOLD TRT if Hct >54%; Urology referral if PSA rise >1.4 ng/mL/yr or PSA >4.0 ng/mL).
+```
+
+#### Gynecomastia Evaluation Note
+
+```text
+CLINICAL CONSULTATION NOTE -- GYNECOMASTIA ETIOLOGIC EVALUATION & DRUG AUDIT
+Date: [YYYY-MM-DD] | Patient: [Age] y/o Male | Duration: [x] months | Pain/Tenderness: [Yes / No]
+
+1. BREAST & GONADAL DIFFERENTIATION:
+   - Palpation: [Concentric rubbery subareolar glandular disc >2 cm -> True Gynecomastia / Soft adipose without disc -> Pseudogynecomastia / Eccentric hard fixed mass, skin dimpling, bloody discharge -> URGENT MAMMOGRAPHY + BIOPSY]
+   - Laterality: [Bilateral symmetric / Unilateral or asymmetric]
+   - Testicular exam (refer male_genital_exam.qmd): [Normal 15-25 mL / Atrophic <12 mL / Palpable intratesticular mass]
+
+2. INDONESIAN WARD/CLINIC MEDICATION & SUBSTANCE AUDIT:
+   - TB / HIV Regimens: [Isoniazid (INH) / Efavirenz (EFV)]
+   - Cardiovascular / Endocrine / GI / Psych: [Spironolactone / Digoxin / Ketoconazole / Risperidone / Haloperidol / Finasteride / Cimetidine / Omeprazole]
+   - Illicit / Ergogenic Exposure: [Anabolic-androgenic steroids (AAS) / Cannabis / Chronic alcohol]
+
+3. TARGETED BIOCHEMICAL WORKUP (IF NON-PHYSIOLOGIC, RAPID, TENDER, OR >4 CM):
+   - Serum beta-hCG: [x.x] mIU/mL (URGENT scrotal USG if detectable!)
+   - Morning Total T: [xxx] ng/dL | Estradiol: [xx] pg/mL | LH: [x.x] IU/L | FSH: [x.x] IU/L
+   - TSH / Free T4: [Normal / Thyrotoxicosis] | Prolactin: [xx] ng/mL | AST/ALT/Albumin/Creatinine: [Cirrhosis / CKD screen]
+
+4. ASSESSMENT & MANAGEMENT:
+   - Etiology: [Drug-induced / Hypogonadism / Cirrhosis / Hyperthyroidism / Germ-cell tumor / Post-AAS / Idiopathic]
+   - Plan: [Withdraw or substitute offending drug (e.g., spironolactone -> eplerenone; EFV -> DTG); observe 3-6 mo; consider Tamoxifen 20 mg PO daily x3 mo if early painful idiopathic/refractory; Surgical referral if fibrotic >12-24 mo].
+```
+
+#### PCOS 2023 Diagnosis & Metabolic Note
+
+```text
+CLINICAL CONSULTATION NOTE -- PCOS (2023 INTERNATIONAL GUIDELINE) & METABOLIC CARE
+Date: [YYYY-MM-DD] | Patient: [Age] y/o Female | BMI: [xx.x] kg/m2 | Waist Circ: [xx] cm (Asian cutoff >=80 cm)
+
+1. ROTTERDAM / 2023 DIAGNOSTIC CRITERIA (>=2 OF 3 AFTER EXCLUDING MIMICS):
+   [ ] Ovulatory dysfunction: Cycle interval [<21 d / >35 d / <8 cycles per year]
+   [ ] Hyperandrogenism:
+       - Clinical: Modified Ferriman-Gallwey (mFG) score = [x]/36 (SE/East Asian cutoff >=4-6) | Acne / Female-pattern hair loss
+       - Biochemical: Total T [xx] ng/dL | SHBG [xx] nmol/L | FAI = [x.x]% | Calc Free T [x.x] pg/mL
+   [ ] PCOM (adults only; avoid USG <8 yr post-menarche): [>=20 follicles 2-9 mm per ovary or vol >=10 mL] OR elevated Serum AMH [x.x] ng/mL
+   - Assigned Phenotype: [A: HA+OD+PCOM / B: HA+OD / C: HA+PCOM / D: OD+PCOM]
+
+2. MANDATORY EXCLUSION OF MIMICS:
+   - Pregnancy (beta-hCG): [Negative] | TSH: [Normal] | Prolactin: [Normal]
+   - Early follicular 08:00 17-OHP: [xxx] ng/dL (<200 excludes NCCAH; 200-1000 -> ACTH stim)
+   - Red flags (rapid virilization / T >150-200 ng/dL / Cushingoid features): [Absent / Present -> workup]
+
+3. CARDIOMETABOLIC & PSYCHOSOCIAL SCREENING (MANDATORY EVEN IN LEAN PCOS):
+   - Glycemic: 75-g OGTT (FPG [xx] mg/dL, 2-hr PG [xxx] mg/dL) | HbA1c [x.x]%
+   - Lipids: TC / LDL-C / HDL-C / TG | BP: [xxx/xx] mmHg | ALT/AST (MASLD screen) | OSA & PHQ-2/GAD-2 screen
+
+4. PHENOTYPE-DIRECTED THERAPY:
+   - Lifestyle: [Diet + resistance/aerobic exercise; 5-10% weight loss target if overweight; visceral fat reduction if lean]
+   - Endometrial protection & Hyperandrogenism: [Low-dose COCP (20-30 mcg EE) +/- Spironolactone 50-100 mg BID WITH MANDATORY CONTRACEPTION]
+   - Metabolic adjunct: [Metformin 500-2000 mg/day ER if IGT/T2DM/BMI >=25 or high metabolic risk]
+   - Fertility desire: [Letrozole 2.5-5 mg/day cycle days 3-7 as first-line ovulation induction (ObGyn/REI co-management)].
+```
+
+#### Secondary Amenorrhea & MHT Note
+
+```text
+CLINICAL CONSULTATION NOTE -- SECONDARY AMENORRHEA / MENOPAUSAL HORMONE THERAPY (MHT)
+Date: [YYYY-MM-DD] | Patient: [Age] y/o Female | LMP: [YYYY-MM-DD] | Uterus: [Intact / Hysterectomized]
+
+PART A -- SECONDARY AMENORRHEA WORKUP (IF AGE <45 OR UNEXPLAINED >=3-6 MO):
+- Step 1: Urine/Serum beta-hCG = [NEGATIVE]
+- Step 2: TSH [x.x] mIU/L | Prolactin [xx] ng/mL | FSH [xx] IU/L | LH [x.x] IU/L | Estradiol [xx] pg/mL
+- Step 3: Classification -> [Hypergonadotropic (FSH >25-40 x2 >=4 wk apart -> POI) / Hypogonadotropic (Low LH/FSH/E2 -> FHA vs Pituitary/Sheehan) / Normogonadotropic (PCOS vs Outflow tract)]
+- Outflow / Endemic TB Check: History of D&C, postpartum curettage, or pulmonary/pelvic TB? Estrogen-progestin challenge: [Withdrawal bleed / No bleed -> Hysteroscopy for Asherman or Female Genital TB].
+
+PART B -- MHT ELIGIBILITY, ROUTE SELECTION, & BENEFIT-RISK AUDIT:
+- Indication: [Moderate-to-severe VMS (hot flashes/night sweats) / POI (<40 y/o) / Early menopause (<45 y/o) / GSM only]
+- Timing Hypothesis Check: Age [<60 y/o] AND Time since menopause [<10 yr] -> [Favorable Benefit-Risk Window / Unfavorable]
+- Absolute Contraindications Screened: [Unexplained vaginal bleeding / Breast or estrogen-dependent Ca / Active or prior VTE / Prior MI or stroke / Active liver disease] -> [ALL ABSENT / PRESENT -> Non-Hormonal Path]
+- Route Selection: [Transdermal Estradiol (preferred if BMI >=30, migraine with aura, HTG, smoker, or VTE risk factors) vs Oral Estradiol]
+- Endometrial Protection: [Intact uterus -> ADD Micronized Progesterone 100-200 mg QHS or MPA or LNG-IUS | Prior hysterectomy -> Estrogen-only]
+- Non-Hormonal Alternative (if MHT contraindicated/declined): [Fezolinetant 45 mg PO daily (baseline + monthly LFTs x3 mo, then mo 6 & 9) / Paroxetine 7.5 mg / Venlafaxine / Gabapentin].
+```
+
+:::
+
+### Diagnostic Workflow for Secondary Amenorrhea
+
+A disciplined, stepwise biochemical sequence prevents premature empiric hormone prescribing and avoids missing pregnancy, premature ovarian insufficiency (POI), or structural uterine obliteration---including **female genital tuberculosis** in Indonesian clinics [@sharma_2015; @hoffman_2020].
+
+```{mermaid}
+%%| label: fig-secondary-amenorrhea-flow
+%%| fig-cap: "Stepwise diagnostic algorithm for secondary amenorrhea in internal medicine, prioritizing universal pregnancy exclusion followed by endocrine axis localization and outflow-tract evaluation (including Asherman syndrome and female genital tuberculosis)."
+flowchart LR
+    A["Secondary Amenorrhea<br/>No menses >=3 mo regular<br/>or >=6 mo irregular"] --> B["Step 1 Mandatory<br/>Urine or Serum beta-hCG"]
+    B -->|"Positive"| C["Obstetric Care<br/>Rule Out Ectopic"]
+    B -->|"Negative"| D["Step 2 Core Panel<br/>TSH, Prolactin, FSH, LH,<br/>Estradiol"]
+
+    D -->|"High TSH or<br/>High Prolactin"| E["Treat Hypothyroidism<br/>or Audit Drugs & MRI<br/>for Prolactinoma"]
+    D -->|"High FSH >25-40<br/>Low E2 x2 draws"| F["Hypergonadotropic<br/>POI if Age <40<br/>Karyotype, FMR1, 21-OH Ab"]
+    D -->|"Low/Normal FSH & LH<br/>Low E2"| G["Hypogonadotropic<br/>Screen FHA Stress/Weight<br/>Sellar MRI & Sheehan"]
+    D -->|"Normal FSH & E2"| H["Normogonadotropic<br/>Assess Androgens<br/>& Progestin Challenge"]
+
+    H -->|"Hyperandrogenic or<br/>Withdrawal Bleed"| I["Evaluate PCOS 2023<br/>17-OHP for NCCAH"]
+    H -->|"No Bleed After<br/>E2-Progestin Cycle"| J["Outflow Obstruction<br/>Hysteroscopy & TB Screen<br/>Asherman or Genital TB"]
+```
+
+---
+
+## Pathophysiological Classification and Syndromic Differentiation: Male Hypogonadism & Gynecomastia {#sec-male-classification}
+
+### Primary Versus Secondary/Functional Versus AAS-Induced Male Hypogonadism
+
+Once two fasting morning total testosterone measurements fall below the CDC-harmonized reference cutoff of **264 ng/dL** (9.15 nmol/L; many trials and clinical guidelines also evaluate symptomatic men below 300 ng/dL), serum LH and FSH cleanly bisect the differential diagnosis [@bhasin_2018; @salonia_2025]. When the testes fail intrinsically (**primary/hypergonadotropic hypogonadism**), loss of negative testosterone and inhibin B feedback unleashes a vigorous pituitary surge in LH and FSH. Conversely, when the hypothalamus or pituitary fails to generate adequate GnRH or gonadotropins (**secondary/hypogonadotropic hypogonadism**), serum LH and FSH are low or *inappropriately normal* in the face of hypogonadal testosterone levels.
+
+Among organic primary etiologies, **Klinefelter syndrome (47,XXY)** represents the single most frequent congenital cause (affecting roughly 1 in 600 live male births), yet remains overwhelmingly undiagnosed in Indonesian adult medicine clinics until patients present with azoospermia, eunuchoid proportions, gynecomastia, metabolic syndrome, or osteopenia. Because seminiferous tubule hyalinization begins in puberty, classic Klinefelter patients display **very small, firm testes ($< 4$ mL)** paired with markedly elevated FSH and LH [@bhasin_2018; @harrison_2022]. Acquired primary testicular injury follows mumps orchitis (particularly post-pubertal), cytotoxic alkylating chemotherapy, pelvic radiotherapy, bilateral testicular torsion, or tuberculous epididymo-orchitis.
+
+Among secondary causes, internists must actively distinguish **organic structural/infiltrative disease**---pituitary macroadenomas, prolactinomas, **hereditary hemochromatosis** (iron deposition selectively destroying pituitary gonadotrophs; always check fasting ferritin and transferrin saturation in unexplained secondary hypogonadism!), and congenital **Kallmann syndrome** (failure of GnRH and olfactory neuron migration presenting with hypogonadism plus **anosmia/hyposmia**)---from **reversible functional suppression** driven by severe obesity, uncontrolled type 2 diabetes, OSA, chronic high-dose opioids, systemic glucocorticoids, or **surreptitious anabolic-androgenic steroid (AAS) abuse** [@bhasin_2018; @anawalt_2019_aas].
+
+| Feature | Primary Hypogonadism (Hypergonadotropic) | Secondary / Functional Hypogonadism | Exogenous AAS-Induced Suppression |
+| :--- | :--- | :--- | :--- |
+| **Anatomical Level & Prototypes** | Intrinsic testis: Klinefelter (47,XXY), mumps orchitis, chemo/RT, trauma | Hypothalamus/pituitary: Kallmann (anosmia), prolactinoma, hemochromatosis, obesity, opioids | Exogenous synthetic androgens suppressing KNDy/GnRH and pituitary LH/FSH |
+| **LH & FSH Profile** | Elevated LH and FSH^a^ | Low or inappropriately normal LH and FSH | Deeply suppressed (often undetectable $< 0.2$ IU/L) |
+| **Testicular Volume & Semen** | Markedly small, firm ($< 4$ mL in 47,XXY); severe oligo/azoospermia | Normal-to-mildly reduced (pre-pubertal onset $< 4$ mL); reversible spermatogenesis | Progressive atrophy (6--12 mL); reversible azoospermia after cessation |
+| **Targeted Confirmatory Workup** | Karyotype (47,XXY), scrotal USG, exclude prior orchitis/gonadotoxins | Prolactin, ferritin/TSAT, anterior pituitary panel, sellar MRI (if T $< 150$ ng/dL or mass signs) | Non-judgmental gym/supplement history; CBC (high Hct), suppressed HDL, LFTs |
+| **Therapeutic Strategy** | TRT (fertility rarely salvageable without micro-TESE in 47,XXY) | Treat reversible cause (weight loss, stop opioid, cabergoline); TRT or **hCG/clomiphene** if fertility desired | Immediate cessation; counsel recovery (3--12 mo); short-term hCG/clomiphene only if severe prolonged suppression |
+
+: Comparative pathophysiological and diagnostic matrix of primary, secondary/functional, and anabolic-androgenic steroid (AAS)-induced male hypogonadism [@bhasin_2018; @salonia_2025; @anawalt_2019_aas]. ^a^In isolated seminiferous tubular damage (e.g., Sertoli-cell-only syndrome), FSH rises selectively while LH and total testosterone may remain normal. {#tbl-male-hypogonadism .striped .hover tbl-colwidths="[18,27,27,28]"}
+
+### Gynecomastia: True Glandular Proliferation, Malignancy Mimics, and Indonesian Ward Drug Audits
+
+**Gynecomastia** denotes benign proliferation of male breast glandular tissue arising from an **increased effective estrogen-to-androgen ratio** acting on breast ductal epithelium---driven by absolute estrogen excess (aromatase overexpression, hCG-producing tumors, cirrhosis), androgen deficiency, or direct blockade of androgen receptors [@kanakis_2019_gynecomastia]. Clinically, the examiner must immediately distinguish three entities:
+
+| Clinical Entity | Palpation & Physical Characteristics | Key Pathophysiology / Red Flags | First-Line Diagnostic Action |
+| :--- | :--- | :--- | :--- |
+| **True Gynecomastia** | Concentric, rubbery-to-firm subareolar glandular disc ($\ge 2$ cm) mobile beneath the nipple--areola complex; often bilateral and tender if acute ($< 6$ mo) | Elevated E2/T ratio: physiologic (neonatal, pubertal, aging), drugs, hypogonadism, cirrhosis, thyrotoxicosis, hCG tumor | Medication audit, testicular exam, morning T, LH, FSH, E2, $\beta$-hCG, TSH, LFTs, creatinine |
+| **Pseudogynecomastia (Lipomastia)** | Soft, diffuse subareolar and peripheral adipose fullness without a discrete concentric rubbery disc beneath the nipple | Generalized adiposity / obesity without true ductal epithelial proliferation | Reassurance and weight management; no endocrine workup unless hypogonadal symptoms coexist |
+| **Male Breast Carcinoma** | Unilateral, **eccentric** (off-center), hard, fixed, painless mass; skin dimpling, nipple retraction, ulceration, or **bloody nipple discharge**; axillary lymphadenopathy | Accounts for $< 1\%$ of male breast enlargements; heightened risk in **Klinefelter syndrome** and *BRCA2* carriers | Urgent diagnostic mammography, breast ultrasound, and core-needle biopsy (never delay for hormone panels) |
+
+: Clinical differentiation of true gynecomastia, pseudogynecomastia, and male breast carcinoma [@kanakis_2019_gynecomastia; @harrison_2022]. {#tbl-gynecomastia-diff .striped .hover tbl-colwidths="[20,30,26,24]"}
+
+In Indonesian internal medicine wards and outpatient clinics, **drug-induced gynecomastia** accounts for up to 20--25% of non-physiologic cases and is disproportionately driven by infectious-disease and cardiometabolic therapies that clinicians prescribe daily [@kanakis_2019_gynecomastia]:
+
+- **Isoniazid (INH):** A cornerstone of first-line antituberculosis therapy (OAT) in Indonesia; induces painless or tender gynecomastia via altered hepatic estrogen metabolism and pyridoxine-linked neuroendocrine modulation, typically resolving within months of completing or adjusting therapy.
+- **Efavirenz (EFV):** Frequently encountered in Indonesian HIV clinics; binds directly to estrogen receptor-$\alpha$ in breast tissue, producing prominent painful gynecomastia that reliably improves upon switching to an integrase strand-transfer inhibitor (**dolutegravir**).
+- **Spironolactone:** Widely prescribed under BPJS for heart failure, cirrhotic ascites, and resistant hypertension; competitively antagonizes peripheral androgen receptors, inhibits 17$\alpha$-hydroxylase/17,20-lyase, and accelerates peripheral testosterone aromatization. Switching to the selective mineralocorticoid receptor antagonist **eplerenone** (when affordable) eliminates the anti-androgenic effect.
+- **Digoxin:** Exhibits structural similarity to estradiol and stimulates breast estrogen receptors.
+- **Ketoconazole (oral):** Potently inhibits cytochrome P450 steroidogenesis (CYP17A1 and CYP11A1), slashing testicular testosterone output while relatively sparing estradiol.
+- **Risperidone (and typical antipsychotics / metoclopramide):** Potent D2-receptor blockade elevates serum prolactin, suppressing hypothalamic kisspeptin/GnRH pulsatility and triggering secondary hypogonadism plus direct lactotrophic breast stimulation.
+
+---
+
+## Pathophysiological Classification and Syndromic Differentiation: PCOS, Hyperandrogenism, & Amenorrhea {#sec-female-classification}
+
+### Polycystic Ovary Syndrome (2023 International Evidence-Based Guideline)
+
+Polycystic ovary syndrome (PCOS) is the most prevalent endocrinopathy of reproductive-aged women, affecting 10--13% globally [@teede_2023_pcos]. Under the **2023 International Evidence-Based PCOS Guideline** (endorsed by CRE-WHiRL, ASRM, Endocrine Society, ESE, and ESHRE), adult diagnosis retains the revised Rotterdam framework---requiring **at least two of three criteria** after rigorously excluding mimicking endocrinopathies---with two pivotal modern updates:
+
+1. **Biochemical hyperandrogenism** should be assessed using high-quality **calculated free testosterone, free androgen index (FAI), or equilibrium dialysis free testosterone** rather than relying solely on insensitive total testosterone assays.
+2. **Serum anti-Müllerian hormone (AMH)** may now serve as an **alternative to transvaginal pelvic ultrasound** for defining polycystic ovarian morphology (PCOM) in **adults** (neither ultrasound nor AMH should be used to diagnose PCOM in adolescents within 8 years of menarche because multifollicular ovaries are physiological during puberty) [@teede_2023_pcos].
+
+Classifying patients into **Phenotypes A through D** carries immediate prognostic value for cardiometabolic risk stratification: hyperandrogenic phenotypes (A and B) carry the highest burden of insulin resistance, dyslipidemia, hypertension, and MASLD, whereas Phenotype D exhibits milder metabolic perturbation. Crucially, in **Indonesian and Southeast/East Asian clinical practice**, a substantial proportion of women present with **"lean PCOS"** (BMI 18.5--24.9 kg/m^2^). Despite normal body weight, Asian women accumulate disproportionate **visceral and hepatic ectopic fat**, manifesting marked postprandial hyperinsulinemia, impaired glucose tolerance, and elevated waist circumference ($\ge 80$ cm)---meaning normal BMI never exempts a patient from full metabolic screening [@teede_2023_pcos].
+
+| PCOS Phenotype | Clinical / Biochemical Hyperandrogenism (HA) | Ovulatory Dysfunction (OD) | PCOM (USG or Adult AMH) | Classic Clinical Profile & Cardiometabolic Risk |
+| :--- | :--- | :--- | :--- | :--- |
+| **Phenotype A (Classic Complete)** | Present | Present | Present | Most common clinic phenotype; **highest** insulin resistance, MASLD, dyslipidemia, and endometrial risk |
+| **Phenotype B (Classic Non-PCOM)** | Present | Present | Absent | Comparable severe insulin resistance and metabolic risk to Phenotype A; requires aggressive glycemic surveillance |
+| **Phenotype C (Ovulatory PCOS)** | Present | Absent | Present | Regular ovulatory menses with hirsutism/acne; intermediate metabolic risk; higher spontaneous fertility |
+| **Phenotype D (Non-Hyperandrogenic)** | Absent | Present | Present | Oligomenorrhea + PCOM/high AMH without clinical or biochemical hyperandrogenism; mildest metabolic profile^a^ |
+
+: Diagnostic classification and cardiometabolic stratification of the four adult PCOS phenotypes according to the 2023 International Evidence-Based Guideline [@teede_2023_pcos]. ^a^Must rigorously exclude functional hypothalamic amenorrhea (FHA), hyperprolactinemia, and thyroid dysfunction before assigning Phenotype D. {#tbl-pcos-phenotypes .striped .hover tbl-colwidths="[22,18,16,18,26]"}
+
+### Differential Diagnosis of Female Hyperandrogenism
+
+Because PCOS is fundamentally a **diagnosis of exclusion**, every hyperandrogenic woman must be screened systematically against four high-stakes endocrine mimics [@martin_2018_hirsutism; @speiser_2018_cah; @teede_2023_pcos].
+
+| Disorder | Onset & Virilization Tempo | Key Distinguishing Biochemical Signature | Confirmatory Test / Imaging |
+| :--- | :--- | :--- | :--- |
+| **PCOS** | Peripubertal, gradual over years; hirsutism/acne without true virilization | Mildly elevated Free T / FAI (Total T typically $< 150$ ng/dL); LH/FSH often $> 2$; normal 17-OHP | Clinical exclusion + Rotterdam/2023 criteria (USG or AMH) |
+| **Non-Classic CAH (21-Hydroxylase Deficiency)** | Peripubertal or young adulthood; clinically indistinguishable from PCOS | Elevated early-follicular 08:00 **17-OHP** ($\ge 200$ ng/dL screen; $> 1,000$ ng/dL diagnostic) | 250 mcg cosyntropin (ACTH) stimulation test (60-min 17-OHP $> 1,000$ ng/dL); *CYP21A2* genetics |
+| **Androgen-Secreting Tumor (Ovarian or Adrenal)** | **Rapid ($< 1$ year)** with severe virilization (clitoromegaly, voice deepening, balding) | **Total T $> 150\text{--}200$ ng/dL** (ovarian Leydig/Sertoli-Leydig) or **DHEA-S $> 700$ mcg/dL** (adrenocortical carcinoma) | Dedicated pelvic USG/MRI (ovary) and adrenal CT/MRI (adrenal cortex) |
+| **Cushing Syndrome** | Progressive central obesity, violaceous striae $> 1$ cm, proximal myopathy, easy bruising | Elevated 1 mg overnight dexamethasone suppression cortisol, late-night salivary cortisol, or 24-hr UFC | Plasma ACTH localization + pituitary/adrenal imaging (see `adrenal_disorders.qmd`) |
+| **Hyperprolactinemia** | Oligo/amenorrhea $\pm$ galactorrhea; mild hirsutism via adrenal DHEA-S stimulation | Elevated monomeric serum **prolactin** (confirm PEG precipitation if asymptomatic macroprolactinemia) | Exclude pregnancy, TSH, dopamine-blocking drugs; sellar MRI |
+
+: Differential diagnosis of female hyperandrogenism distinguishing PCOS from non-classic congenital adrenal hyperplasia (NCCAH), androgen-secreting neoplasms, Cushing syndrome, and hyperprolactinemia [@teede_2023_pcos; @speiser_2018_cah; @martin_2018_hirsutism]. {#tbl-hyperandrogen-diff .striped .hover tbl-colwidths="[20,25,30,25]"}
+
+### Classification of Primary and Secondary Amenorrhea
+
+In **primary amenorrhea**, rapid bedside anatomical triage relies on two physical milestones---**presence of breast development** (reflecting endogenous estrogen exposure) and **presence of a uterus** (confirmed by pelvic examination or ultrasound)---paired with karyotype and serum FSH [@hoffman_2020]:
+
+- **Breasts present, Uterus absent:** Perform karyotype and serum testosterone. A **46,XX** karyotype with normal female testosterone confirms **Müllerian agenesis (Mayer--Rokitansky--Küster--Hauser [MRKH] syndrome)**, whereas a **46,XY** karyotype with male-range testosterone and scant pubic/axillary hair diagnoses **Complete Androgen Insensitivity Syndrome (CAIS)** (requiring post-pubertal gonadectomy due to germ-cell tumor risk).
+- **Breasts present, Uterus present:** Evaluate identically to secondary amenorrhea (after ruling out anatomical outflow obstruction such as **imperforate hymen** or transverse vaginal septum presenting with cyclic pelvic pain and hematocolpos).
+- **Breasts absent, Uterus present:** Measure FSH. **Elevated FSH** indicates gonadal dysgenesis---classically **Turner syndrome (45,X)** (short stature, webbed neck, coarctation of the aorta, bicuspid aortic valve, autoimmune thyroiditis). **Low FSH** indicates central failure---**Kallmann syndrome** (anosmia), constitutional delay of puberty, severe chronic systemic illness, or sellar mass (craniopharyngioma).
+
+In **secondary amenorrhea** (once pregnancy, thyroid disease, and hyperprolactinemia are excluded), four core endocrinological and structural compartments account for nearly all cases [@gordon_2017_fha; @panay_2024_poi; @sharma_2015]:
+
+| Compartment & Syndrome | Gonadotropin & Estradiol Profile | Core Pathophysiology & Clinical Clues | Key Diagnostic & Indonesian Clinical Pearls |
+| :--- | :--- | :--- | :--- |
+| **Functional Hypothalamic Amenorrhea (FHA)** | Low/normal LH & FSH; **low estradiol** ($< 30\text{--}50$ pg/mL) | Energy deficit, excessive exercise, low BMI, or psychosocial stress suppresses KNDy/GnRH pulsatility; diagnosis of exclusion | Screen eating disorders, bone density (DXA), and stress fractures; sellar MRI if severe headache or unexplained |
+| **Premature Ovarian Insufficiency (POI)** | **Elevated FSH ($> 25\text{--}40$ IU/L)** on 2 draws $\ge 4$ wk apart; low E2 | Depletion or dysfunction of ovarian follicles before **age 40**; spontaneous intermittent ovulation still occurs in 5--10% | Order karyotype (Turner mosaic), *FMR1* premutation, and **21-hydroxylase antibodies** (autoimmune adrenal risk!) |
+| **Pituitary / Sheehan Syndrome** | Low LH, FSH, E2; often concurrent central hypothyroidism or hypocortisolism | Postpartum ischemic pituitary necrosis after severe obstetric hemorrhage; presents with **failure to lactate** + persistent amenorrhea | Crucial in Indonesian rural/referral obstetric histories; always replace **hydrocortisone before levothyroxine** |
+| **Outflow Tract: Asherman Syndrome & Female Genital TB** | **Normal** LH, FSH, and ovulatory estradiol (biphasic) | Intrauterine fibrous synechiae obliterating the endometrial cavity after curettage (Asherman) or **tuberculous endometritis** | Fails estrogen--progestin withdrawal bleed; hysteroscopy + endometrial PCR/histopathology for *M. tuberculosis* [@sharma_2015] |
+
+: Pathophysiological classification of major causes of secondary amenorrhea beyond pregnancy, thyroid disease, hyperprolactinemia, and PCOS [@gordon_2017_fha; @panay_2024_poi; @sharma_2015]. {#tbl-secondary-amenorrhea .striped .hover tbl-colwidths="[22,22,28,28]"}
+
+---
+
+## Quantitative Reproductive Endocrinology & Worked Bedside Equations {#sec-quantitative-repro}
+
+Hormone assays become dangerously misleading when interpreted without unit conversions, binding-protein adjustments, population-calibrated clinical thresholds, or longitudinal safety deltas. The four worked bedside calculations below anchor safe daily prescribing.
+
+### Equation 1: Total Testosterone Unit Conversion ($\text{ng/dL} \leftrightarrow \text{nmol/L}$) and Free Androgen Index (FAI)
+
+Because Indonesian laboratories alternate between conventional mass units ($\text{ng/dL}$) and SI molar units ($\text{nmol/L}$), and because **obesity suppresses SHBG** in both sexes, clinicians must convert seamlessly using the molecular weight of testosterone ($288.42\text{ g/mol}$) [@bhasin_2018; @vermeulen_1999]:
+
+$$\text{Total Testosterone (nmol/L)} = \frac{\text{Total Testosterone (ng/dL)}}{28.84}$$
+
+$$\text{FAI (\%)} = \frac{\text{Total Testosterone (nmol/L)}}{\text{SHBG (nmol/L)}} \times 100$$
+
+**Worked Clinical Scenarios (The SHBG Paradox in Obesity):**
+
+- *Scenario 1A (Lean Indonesian woman evaluated for PCOS):* A 24-year-old woman has a fasting morning Total Testosterone of $58\text{ ng/dL}$ (which appears "borderline normal" on a standard female reference cutoff of $< 60\text{ ng/dL}$) and a low SHBG of $22\text{ nmol/L}$ driven by visceral insulin resistance.
+  1. Convert Total Testosterone to SI units: $58 \div 28.84 = 2.01\text{ nmol/L}$.
+  2. Calculate FAI: $(2.01 \div 22) \times 100 = 9.14\%$ (reference upper limit for reproductive-aged women is typically $4.5\text{--}5.0\%$).
+  3. **Clinical Conclusion:** Relying on Total Testosterone alone would have missed biochemical hyperandrogenism; the markedly elevated **FAI of 9.14%** confirms true androgen excess per the 2023 PCOS guideline [@teede_2023_pcos].
+- *Scenario 1B (Obese Indonesian man screened for fatigue):* A 46-year-old man with BMI $34.2\text{ kg/m}^2$ and newly diagnosed type 2 diabetes has a fasting morning Total Testosterone of $240\text{ ng/dL}$ ($240 \div 28.84 = 8.32\text{ nmol/L}$), SHBG of $12\text{ nmol/L}$ (suppressed by hyperinsulinemia), and serum albumin of $4.3\text{ g/dL}$.
+  1. Although Total Testosterone ($240\text{ ng/dL}$) sits below the $264\text{ ng/dL}$ cutoff, low SHBG artificially drags down the bound fraction.
+  2. Applying the **Vermeulen equilibrium equation** (preferred over FAI in men) yields a **calculated Free Testosterone of $7.27\text{ ng/dL}$ ($252\text{ pmol/L}$)**---squarely above the lower limit of normal ($\sim 6.5\text{ ng/dL}$ or $225\text{ pmol/L}$) [@vermeulen_1999; @bhasin_2018].
+  3. **Clinical Conclusion:** This patient has **SHBG-mediated pseudo-hypogonadism**, NOT organic androgen deficiency. Prescribing TRT would expose him to erythrocytosis and infertility unnecessarily; structured weight loss and glycemic control are indicated.
+
+### Equation 2: Morning 17-Hydroxyprogesterone (17-OHP) Stratification for NCCAH
+
+Non-classic congenital adrenal hyperplasia (21-hydroxylase deficiency) mimics PCOS almost identically yet requires entirely different genetic counseling and glucocorticoid options if fertility or severe hyperandrogenism proves refractory [@speiser_2018_cah]. Sampling **must** occur at **08:00 AM during the early follicular phase** (cycle days 2--5, or random morning if amenorrheic), because luteal corpus luteum secretion of 17-OHP produces false positives.
+
+$$\text{17-OHP Decision Zones (Early Follicular 08:00 AM):} \quad \begin{cases} < 200\text{ ng/dL } (< 6.0\text{ nmol/L}) & \rightarrow \text{Excludes NCCAH} \\ 200\text{--}1,000\text{ ng/dL } (6.0\text{--}30.3\text{ nmol/L}) & \rightarrow \text{Gray Zone: 250 mcg ACTH Stim Test} \\ > 1,000\text{ ng/dL } (> 30.3\text{ nmol/L}) & \rightarrow \text{Diagnostic of NCCAH} \end{cases}$$
+
+**Worked Clinical Scenario:** A 22-year-old woman with oligomenorrhea and facial hirsutism undergoes an 08:00 AM cycle-day-3 serum 17-OHP measurement, returning at **$380\text{ ng/dL}$** ($380 \times 0.0303 = 11.5\text{ nmol/L}$).
+1. Because $380\text{ ng/dL}$ falls inside the $200\text{--}1,000\text{ ng/dL}$ indeterminate zone, PCOS cannot yet be diagnosed.
+2. A **250 mcg IV/IM cosyntropin (ACTH) stimulation test** is performed; 60-minute post-stimulation 17-OHP surges to **$1,420\text{ ng/dL}$** ($43.0\text{ nmol/L}$).
+3. **Clinical Conclusion:** A stimulated 17-OHP $> 1,000\text{ ng/dL}$ confirms **NCCAH** (rather than PCOS). Before conception, *CYP21A2* genotyping of the patient and partner is warranted to assess the risk of classic salt-wasting CAH in offspring [@speiser_2018_cah].
+
+### Equation 3: Ethnicity-Adjusted Modified Ferriman--Gallwey (mFG) Hirsutism Score & Virilization Red Flags
+
+The **modified Ferriman--Gallwey (mFG) score** grades terminal (coarse, pigmented) hair growth from 0 (none) to 4 (frankly virile) across **9 androgen-sensitive anatomical sites** (upper lip, chin, chest, upper abdomen, lower abdomen, upper back, lower back, upper arms, thighs; maximum score = 36) [@yildiz_2010_mfg; @martin_2018_hirsutism]. Applying Western Caucasian cutoffs ($\ge 8$) blindly in Indonesia systematically underdiagnoses clinical hyperandrogenism in Southeast and East Asian women, who possess lower baseline hair-follicle density and 5$\alpha$-reductase activity [@teede_2023_pcos].
+
+$$\text{mFG}_{\text{total}} = \sum_{i=1}^{9} \text{Site Score}_i \quad \left(\text{Cutoff: } \ge 4\text{--}6 \text{ in East/SE Asian vs. } \ge 8 \text{ in Caucasian women}\right)$$
+
+**Worked Clinical Scenario:** A 24-year-old Balinese woman with 45-day menstrual cycles displays terminal hair rated as upper lip = 1, chin = 2, lower abdomen (linea alba) = 1, medial thighs = 1, and 0 across the remaining five regions.
+1. Compute total score: $\text{mFG} = 1 + 2 + 1 + 1 + 0 = 5$.
+2. Compare ethnic cutoffs: Under a Caucasian threshold ($\ge 8$), a score of 5 would be dismissed as normal. Under the **2023 International PCOS Guideline ethnicity-adjusted cutoff ($\ge 4\text{--}6$)** for Southeast/East Asian women, an **mFG of 5 confirms clinical hyperandrogenism** [@teede_2023_pcos].
+3. Screen tumor red flags: Her symptoms evolved slowly over 5 years without clitoromegaly or voice deepening, and her Total Testosterone is $62\text{ ng/dL}$ (well below the neoplasm red-flag threshold of **$> 150\text{--}200\text{ ng/dL}$** or DHEA-S $> 700\text{ mcg/dL}$), securely excluding an androgen-secreting tumor.
+
+### Equation 4: TRT Safety Audit --- Hematocrit Escalation & PSA Velocity Thresholds
+
+Exogenous testosterone stimulates renal erythropoietin synthesis and suppresses hepatic hepcidin, expanding red cell mass dose-dependently---most steeply during the first 3--6 months and most pronouncedly with injectable esters [@bhasin_2018; @salonia_2025]. Simultaneously, physiological androgen restoration produces a modest expected rise in prostate-specific antigen (PSA) within the first year, beyond which excessive velocity signals occult prostate pathology.
+
+$$\text{TRT Safety Ceilings:} \quad \text{Target T} = 450\text{--}600\text{ ng/dL} \quad | \quad \text{Hold if Hct} > 54\% \quad | \quad \text{Urology if } \Delta\text{PSA} > 1.4\text{ ng/mL/yr or PSA} > 4.0\text{ ng/mL}$$
+
+**Worked Clinical Scenario:** A 56-year-old man with organic secondary hypogonadism (post-pituitary surgery) receives intramuscular testosterone undecanoate $1,000\text{ mg}$ every 12 weeks. Baseline labs: Hematocrit = $44.0\%$, PSA = $1.6\text{ ng/mL}$. At his 6-month trough review (1 week prior to next injection): Total Testosterone = $710\text{ ng/dL}$, Hematocrit = $55.2\%$, PSA = $3.2\text{ ng/mL}$.
+1. **Trough T Audit:** $710\text{ ng/dL}$ exceeds the mid-normal target window ($450\text{--}600\text{ ng/dL}$; TRAVERSE safety cap $750\text{ ng/dL}$), indicating over-replacement at a 12-week interval.
+2. **Hematocrit Audit:** $\text{Hct} = 55.2\% > 54\%$ safety ceiling ($\Delta\text{Hct} = +11.2\%$). **Action:** **Withhold TRT immediately**, evaluate for undiagnosed obstructive sleep apnea, smoking, or hypoxemia, perform therapeutic phlebotomy if hyperviscosity symptoms occur or Hct remains $> 54\%$, and only resume at an extended interval (e.g., every 14--16 weeks) or transdermal gel once Hct returns $< 50\%$.
+3. **PSA Audit:** $\Delta\text{PSA} = 3.2 - 1.6 = +1.6\text{ ng/mL}$ over 6 months, breaching the **$> 1.4\text{ ng/mL}$ within 12 months** threshold [@bhasin_2018]. **Action:** Confirm repeat PSA (ruling out acute prostatitis or recent instrumentation), perform digital rectal examination, and refer to **urology** before restarting TRT.
+
+---
+
+## Evidence-Based Management Protocols {#sec-management-protocols}
+
+### Male Hypogonadism: Organic Replacement Versus Fertility Preservation
+
+The decision to prescribe testosterone rests on a strict two-key lock: **consistent hypogonadal symptoms** plus **unequivocal biochemical confirmation** (two fasting morning total testosterone levels $< 264\text{--}300$ ng/dL, verified by free testosterone whenever SHBG is altered) [@bhasin_2018; @salonia_2025]. In men with **functional hypogonadism** driven by obesity ($\text{BMI} > 27\text{ kg/m}^2$), poorly controlled diabetes, OSA, or chronic opioid exposure, **treating the underlying disorder (targeting 5--10% weight loss, CPAP therapy, or opioid tapering) is mandatory first-line therapy**; exogenous TRT is not a weight-loss drug.
+
+When organic primary or secondary hypogonadism warrants treatment and the patient **does not desire fertility**, TRT restores libido, erectile quality, lean muscle mass, hemoglobin, and bone mineral density. Formulation choice balances pharmacokinetics with Indonesian formulary realities:
+- **Long-acting intramuscular testosterone undecanoate ($1,000$ mg deep gluteal IM at week 0, week 6 loading, then every 10--14 weeks):** Widely accessible in Indonesian tertiary centers; avoids the severe peak-and-trough mood swings of short-acting esters, though patients require 30-minute post-injection observation for rare oil pulmonary microembolism. Measure trough T 1 week prior to the next injection.
+- **Short-acting intramuscular testosterone enanthate or cypionate ($50\text{--}100$ mg weekly or $100\text{--}200$ mg every 2 weeks):** Low cost, but higher erythrocytosis risk and fluctuating troughs; check T midway between injections.
+- **Transdermal testosterone gel 1.62%--2% (applied daily to clean, dry shoulders/upper arms):** Provides smooth physiological levels with the **lowest erythrocytosis risk** and rapid reversibility if side effects occur, making it ideal for older men; however, it requires counseling against skin-to-skin transfer to women/children and is largely out-of-pocket in Indonesia.
+
+**Absolute Contraindications to TRT:** Active or suspected prostate cancer (or unevaluated prostate nodule / PSA $> 4.0$ ng/mL), male breast cancer, **active desire for fertility**, baseline hematocrit $> 50\%$ (hold if $> 54\%$ on therapy), severe untreated OSA, severe lower urinary tract symptoms (IPSS $> 19$), uncontrolled NYHA class III--IV heart failure, or recent myocardial infarction/stroke within 6 months [@bhasin_2018; @salonia_2025].
+
+**Fertility-Preserving Therapy (Secondary Hypogonadism Only):** In men with hypothalamic--pituitary hypogonadism wishing to father children, exogenous TRT is strictly contraindicated. Instead, **human chorionic gonadotropin (hCG)** ($1,500\text{--}3,000$ IU SC/IM 2--3 times weekly) mimics LH to stimulate Leydig cells directly and restore intratesticular testosterone; if sperm counts remain inadequate after 3--6 months, recombinant **FSH** ($75\text{--}150$ IU SC 3 times weekly) is added. In mild-to-moderate functional/secondary hypogonadism with an intact pituitary, off-label **clomiphene citrate** ($25\text{--}50$ mg PO every other day) blocks hypothalamic estrogen negative feedback, raising endogenous LH, FSH, testosterone, and spermatogenesis simultaneously [@bhasin_2018].
+
+### Gynecomastia Management
+
+Management prioritizes **causal reversal**. Physiological pubertal gynecomastia regresses spontaneously in $> 80\%$ of boys within 1--2 years and merits reassurance. For drug-induced gynecomastia, stopping or substituting the offending agent (e.g., switching efavirenz to dolutegravir, spironolactone to eplerenone, or reviewing INH timing with pulmonology) typically induces regression within 3--6 months [@kanakis_2019_gynecomastia]. Because glandular tissue undergoes irreversible **hyalinization and fibrosis after 12--24 months**, pharmacologic intervention works only during the **early, painful, proliferative phase ($< 6\text{--}12$ months)**: a 3-month trial of the selective estrogen receptor modulator **tamoxifen ($20$ mg PO once daily)** effectively relieves breast pain and shrinks subareolar tissue in roughly 70--80% of early idiopathic or refractory cases (preferred over aromatase inhibitors like anastrozole, which have shown inferior efficacy in randomized trials). Once dense fibrosis has supervened beyond 1--2 years, **subcutaneous mastectomy/liposuction** is the sole definitive option for distressing symptoms.
+
+### PCOS Management (2023 International Evidence-Based Guideline)
+
+Management of PCOS must extend far beyond cosmetic concerns to address **lifelong cardiometabolic disease and endometrial cancer prevention** [@teede_2023_pcos]:
+
+1. **Lifestyle and Metabolic Screening (Universal --- Including Lean PCOS):** Every patient requires baseline and periodic surveillance with a **75-g oral glucose tolerance test (OGTT)** (preferred over HbA1c alone because early postprandial dysglycemia predominates), fasting lipid profile, blood pressure at every visit, liver transaminases for MASLD, OSA screening, and depression/anxiety screening (PHQ-2/GAD-2). In overweight/obese patients, modest **5--10% weight loss** lowers circulating insulin, raises SHBG, and frequently restores spontaneous ovulation; in Indonesian *lean* PCOS, dietary glycemic-index reduction and resistance exercise specifically target visceral adiposity.
+2. **Menstrual Regulation & Endometrial Protection:** Any patient with $< 4$ spontaneous menstrual bleeds per year faces unopposed estrogen stimulation. **First-line therapy** for women not seeking pregnancy is a **low-dose combined oral contraceptive pill (COCP)** containing $20\text{--}30$ mcg ethinyl estradiol plus a progestin (no single progestin generation is mandatorily superior; avoid high-dose $35$ mcg ethinyl estradiol + cyproterone acetate as routine first-line due to higher VTE risk unless severe refractory hyperandrogenism warrants it) [@teede_2023_pcos]. COCPs suppress pituitary LH, raise hepatic SHBG (slashing free testosterone), and provide daily progestin endometrial protection. If estrogen is contraindicated (migraine with aura, prior VTE, uncontrolled hypertension), protect the endometrium with **cyclic progestin** (e.g., medroxyprogesterone acetate [MPA] $10$ mg PO daily for 10--14 days every 1--3 months, or micronized progesterone $200$ mg daily for 12 days) or a **levonorgestrel intrauterine system (LNG-IUS)**.
+3. **Hirsutism & Hyperandrogenism:** COCP monotherapy requires at least **6 months** to demonstrate visible hair reduction because of hair-follicle cycling kinetics. If hirsutism remains distressing after 6 months, add an anti-androgen---**spironolactone ($50\text{--}100$ mg PO twice daily)**---which blocks cutaneous androgen receptors and inhibits 5$\alpha$-reductase. **CRITICAL SAFETY MANDATE:** Spironolactone is **teratogenic** (can feminize a 46,XY male fetus) and must **NEVER** be prescribed to a sexually active woman without reliable concurrent contraception (COCP or LARC) [@teede_2023_pcos; @martin_2018_hirsutism].
+4. **Role of Metformin:** Recommended for adults with BMI $\ge 25\text{ kg/m}^2$ (and considered in lower-BMI high-risk Asian phenotypes) to improve insulin sensitivity, glucose tolerance, and lipid profiles. Crucially, **metformin alone provides unreliable endometrial protection** and is inferior to COCPs for hirsutism.
+5. **Ovulation Induction (Infertility):** The **2023 International Guideline firmly establishes letrozole** (an oral aromatase inhibitor, $2.5\text{--}5$ mg daily on cycle days 3--7) as **first-line pharmacological therapy** for ovulation induction in PCOS, superseding clomiphene citrate due to significantly higher live-birth rates and lower multiple-gestation risk [@legro_2014_ppcos2; @teede_2023_pcos].
+
+### Amenorrhea, POI, Menopausal Hormone Therapy (MHT), and Non-Hormonal Options
+
+- **Premature Ovarian Insufficiency (POI) & Severe FHA:** Women experiencing ovarian failure before age 40 (POI) or prolonged hypoestrogenic FHA face accelerated trabecular bone loss, premature cardiovascular atherosclerosis, and neurocognitive decline. In **POI**, **physiologic systemic estrogen plus progestogen replacement** (e.g., transdermal estradiol $50\text{--}100$ mcg/day or oral estradiol $2$ mg/day plus cyclic or continuous micronized progesterone) is strongly recommended **until the natural age of menopause (~50--51 years)** unless strictly contraindicated---this is physiological *replacement*, not elective postmenopausal therapy, and carries a vastly more favorable risk profile than late postmenopausal MHT [@panay_2024_poi]. In **FHA**, nutritional rehabilitation and weight/energy restoration remain primary therapy; if menses fail to resume after 6--12 months of nutritional effort and BMD declines, **transdermal estradiol with cyclic oral progestin** (preferred over oral COCPs, which suppress hepatic IGF-1 and fail to reliably restore bone mass!) is recommended [@gordon_2017_fha].
+- **Systemic Menopausal Hormone Therapy (MHT) & The Timing Hypothesis:** MHT remains the most effective therapy for moderate-to-severe **vasomotor symptoms (VMS)** and prevention of early postmenopausal bone loss. Contemporary consensus driven by re-analyses of the Women's Health Initiative (WHI) and ELITE trials centers on the **timing hypothesis**: initiating MHT in symptomatic women **aged $< 60$ years OR within 10 years of menopause onset** yields a highly favorable benefit-to-risk balance, whereas initiating systemic MHT $> 10\text{--}20$ years post-menopause (or age $\ge 60$) elevates stroke, VTE, and coronary risks [@nams_2022_mht; @manson_2013_whi; @hodis_2016_elite].
+  - **Route Selection:** **Transdermal estradiol** (patch or gel) bypasses hepatic first-pass metabolism, avoiding upregulation of clotting factors, triglycerides, SHBG, and C-reactive protein. Choose transdermal estradiol preferentially in women with **obesity, hypertriglyceridemia, migraine with aura, controlled hypertension, diabetes, gallbladder disease, or elevated VTE risk** [@nams_2022_mht].
+  - **Endometrial Protection Rule:** Women with an **intact uterus MUST receive a progestogen** (micronized progesterone $100$ mg daily continuous or $200$ mg nightly for 12--14 days/month is preferred for its favorable breast and vascular profile; oral MPA or LNG-IUS are practical alternatives). Women after **total hysterectomy** receive **estrogen-only therapy** (which actually showed reduced breast cancer incidence in the WHI estrogen-alone arm!).
+- **Genitourinary Syndrome of Menopause (GSM):** When symptoms are confined to vulvovaginal dryness, dyspareunia, or recurrent UTIs, **low-dose local vaginal estrogen** (estradiol cream, tablet, or ring) produces negligible systemic absorption and **does not require concurrent progestogen** for endometrial protection [@nams_2022_mht].
+- **Non-Hormonal VMS Therapy:** For women with absolute MHT contraindications (hormone-receptor-positive breast cancer, prior VTE, prior MI/stroke, unexplained vaginal bleeding) or personal preference against hormones, evidence-based options include [@nams_2023_nonhormonal]:
+  1. **Fezolinetant ($45$ mg PO once daily):** First-in-class selective **NK3 receptor antagonist** acting directly on hypothalamic KNDy neurons to rapidly slash hot flash frequency and severity [@lederman_2023_skylight1; @johnson_2023_skylight2]. **MANDATORY HEPATIC SAFETY BOXED WARNING:** Check baseline AST, ALT, and bilirubin (do not start if $\ge 2\times$ ULN or in cirrhosis/ESRD), then monitor **monthly for the first 3 months, and again at months 6 and 9**; discontinue immediately if transaminases $> 5\times$ ULN or $> 3\times$ ULN with bilirubin $> 2\times$ ULN.
+  2. **SSRIs / SNRIs:** Low-dose **paroxetine ($7.5$ mg/day)**, **venlafaxine ($37.5\text{--}75$ mg/day)**, escitalopram, or citalopram. **Critical Oncology Pitfall:** Avoid potent CYP2D6 inhibitors (**paroxetine, fluoxetine**) in breast cancer survivors taking **tamoxifen**, as they block conversion of tamoxifen to its active metabolite endoxifen; choose **venlafaxine or escitalopram** instead!
+  3. **Gabapentin ($300\text{--}900$ mg PO at bedtime):** Particularly helpful for nocturnal hot flashes disrupting sleep.
+
+---
+
+## Complex Clinical Syndromes, Special Populations, and Indonesian Clinic Pitfalls {#sec-complex-pitfalls}
+
+### Anabolic-Androgenic Steroid (AAS) Abuse in Young Indonesian Men
+
+Across urban Indonesian fitness centers, unregulated oral and injectable AAS (nandrolone, trenbolone, stanozolol, supraphysiologic testosterone esters) and adulterated "pro-hormone" gym supplements are increasingly used by men aged 20--40 years. Clinicians encounter two distinct biochemical snapshots: during **active cycling**, exogenous synthetic steroids produce deeply suppressed LH and FSH ($< 0.2$ IU/L), testicular shrinkage, severe **erythrocytosis**, precipitous **HDL-C suppression** ($< 20$ mg/dL), cholestatic transaminitis (with 17$\alpha$-alkylated oral agents), and paradoxically *low* serum testosterone if the patient uses non-cross-reacting synthetic esters like nandrolone or trenbolone [@anawalt_2019_aas]. Upon **abrupt cessation**, endogenous KNDy/GnRH neurons remain dormant for 3--12 months, plunging the patient into severe **AAS-induced withdrawal hypogonadism** marked by depression, suicidality, erectile failure, rebound **gynecomastia**, and **azoospermia**. Management requires empathetic, non-judgmental cessation counseling, psychiatric safety assessment, cardiovascular/hematocrit surveillance, and reassurance that spontaneous HPG recovery occurs in most men within 6--12 months; avoid reflexively prescribing long-term TRT (which perpetuates suppression), reserving short-term hCG or clomiphene solely for refractory symptomatic hypogonadism or urgent fertility restoration beyond 6 months of verified abstinence [@anawalt_2019_aas].
+
+### Opioid-Induced, Critical Illness, and HIV-Associated Hypogonadism
+
+Chronic systemic opioids ($\ge 100$ mg oral morphine equivalents/day, including methadone maintenance) bind hypothalamic $\mu$-opioid receptors to suppress GnRH pulsatility in over 50--70% of male users, causing hypogonadotropic hypogonadism and osteoporosis [@bhasin_2018]. Similarly, acute critical illness, sepsis, major trauma, and severe burn injury trigger cytokine-mediated central HPG suppression ("sick eugonadal/hypogonadal state"); **never measure serum testosterone or diagnose hypogonadism during acute hospitalization**, as levels transiently plummet and normalize upon recovery. In men living with HIV (particularly with weight loss or lipodystrophy), elevated SHBG frequently masks free androgen deficiency---always calculate free testosterone rather than relying solely on total testosterone, and screen concurrently for **efavirenz-induced gynecomastia**.
+
+### Testicular Germ-Cell Tumors Presenting as Rapid Gynecomastia
+
+Approximately 2--7% of men with **testicular germ-cell tumors** (choriocarcinoma, embryonal carcinoma, mixed non-seminomatous germ-cell tumors, or hCG-producing seminoma) present initially to an internist not with scrotal pain, but with **rapidly progressive, painful gynecomastia** [@stephenson_2019; @kanakis_2019_gynecomastia]. Mechanistically, tumor-secreted **$\beta$-hCG** shares an identical $\alpha$-subunit and high receptor homology with LH, relentlessly stimulating testicular Leydig cells to hypersecrete **estradiol** (both directly and via enhanced testicular aromatase). The classic biochemical footprint is unmistakable: **detectable/elevated $\beta$-hCG, elevated estradiol, normal-to-high testosterone, and suppressed pituitary LH**. Any young or middle-aged man with rapid tender gynecomastia requires immediate $\beta$-hCG testing and scrotal ultrasound regardless of whether a testicular mass is palpated on bedside exam.
+
+### Female Genital Tuberculosis (FGTB): Indonesia's Overlooked Cause of Secondary Amenorrhea
+
+In TB-endemic regions such as Indonesia, **female genital tuberculosis**---caused almost always by hematogenous spread of *Mycobacterium tuberculosis* from a primary pulmonary focus (even one treated years earlier)---is a major, frequently missed etiology of **secondary amenorrhea, unexplained infertility, and Asherman-like intrauterine synechiae** [@sharma_2015]. Caseating granulomatous destruction of the basal endometrial layer obliterates the uterine cavity, producing **normogonadotropic amenorrhea** (normal FSH, LH, and ovulatory estradiol) that fails to bleed even after an exogenous **estrogen--progestin challenge test**. Because pelvic tuberculosis often lacks fever or pulmonary symptoms, clinicians must maintain a high index of suspicion in any Indonesian woman with secondary amenorrhea, history of pulmonary or pleural TB, chronic pelvic pain, or failed withdrawal bleeding, referring promptly for **hysteroscopy, endometrial biopsy (histopathology + Xpert MTB/RIF PCR + mycobacterial culture)**, and standard 6-month RIPE antituberculosis therapy [@sharma_2015].
+
+### Chronic Unopposed Estrogen and Endometrial Carcinoma Risk in PCOS
+
+Women with longstanding untreated anovulatory PCOS carry a **2- to 6-fold increased lifetime risk of endometrial cancer** compared with ovulatory peers [@teede_2023_pcos]. Chronic proliferation without cyclic progesterone differentiation induces disordered proliferative endometrium, atypical hyperplasia, and eventually endometrioid adenocarcinoma---often presenting in women in their 30s or early 40s with heavy intermenstrual bleeding after years of oligomenorrhea. Guaranteeing at least **4 progestin-induced or COCP-regulated withdrawal bleeds annually** (or placing an LNG-IUS) eliminates this preventable malignancy.
+
+::: {.callout-warning title="High-Frequency Indonesian Clinic Pitfalls in Reproductive Endocrinology"}
+1. **The Afternoon Testosterone Trap:** Ordering a single random afternoon Total Testosterone in an obese, fatigued Indonesian man (whose SHBG is low and circadian peak has passed), then prescribing injectable TRT without checking LH/FSH or fertility plans---**iatrogenically destroying his spermatogenesis** when he never had organic hypogonadism.
+2. **Metformin Monotherapy Neglect in PCOS:** Treating an oligomenorrheic PCOS patient exclusively with metformin $500$ mg BID for years without confirming regular ovulatory cycles or providing COCP/cyclic progestin endometrial protection---leaving her exposed to silent endometrial hyperplasia.
+3. **Unprotected Spironolactone Prescribing:** Prescribing spironolactone for PCOS acne/hirsutism in a married or sexually active woman without documented dual contraception---creating preventable fetal teratogenicity.
+4. **Unopposed Estrogen in an Intact Uterus:** Prescribing oral estradiol valerate or conjugated estrogens alone to a perimenopausal/menopausal woman who has not undergone hysterectomy, markedly inflating endometrial cancer risk within 1--2 years.
+5. **Missed Ward Drug Causes of Gynecomastia:** Launching costly pituitary MRIs for a male inpatient with new tender subareolar enlargement before auditing his medication chart for **isoniazid (OAT TB), efavirenz (HIV ART), spironolactone, digoxin, ketoconazole, or risperidone**.
+:::
+
+---
+
+## Reproductive Endocrinology Pharmacotherapy, Monitoring, and Dual-Coding Master Mnemonics {#sec-pharmacology-mnemonics}
+
+### Comprehensive Pharmacotherapy Reference Table (With Indonesian Formulary Reality)
+
+| Drug / Formulation | Mechanism of Action | Standard Adult Dosing | Key Contraindications & Adverse Effects | Monitoring & Indonesian BPJS / Formulary Reality |
+| :--- | :--- | :--- | :--- | :--- |
+| **Testosterone Undecanoate (IM)** | Long-acting androgen ester (depot oil) | $1,000$ mg deep IM at wk 0, wk 6, then q10--14 wk | Prostate/male breast Ca, **fertility desire**, Hct $> 50\%$, uncontrolled HF; rare oil microembolism | Check trough T (1 wk pre-dose), Hct, PSA at 3, 6, 12 mo; **available in Indonesia (mostly self-pay / tertiary RSUD)** |
+| **Testosterone Enanthate / Cypionate (IM)** | Short/medium-acting androgen ester | $50\text{--}100$ mg IM q1wk or $100\text{--}200$ mg IM q2wk | Same as above; highest peak-trough fluctuation and erythrocytosis incidence | Check mid-cycle T, Hct, PSA; **limited formal supply; caution against illicit gym formulations** |
+| **Testosterone Transdermal Gel (1.62%--2%)** | Daily cutaneous androgen absorption | $20.25\text{--}81$ mg applied to shoulders/arms daily | Same as above; **skin-to-skin transfer** to women/children | Check T 2--4 hr post-application; lowest Hct spike; **not on BPJS; imported/self-pay only** |
+| **Human Chorionic Gonadotropin (hCG)** | LH receptor analog stimulating Leydig cells | $1,500\text{--}3,000$ IU SC/IM 2--3$\times$/wk ($\pm$ FSH) | Androgen-dependent tumors; gynecomastia (via E2), fluid retention | Monitor T, E2, semen analysis q3 mo; **available in fertility clinics; out-of-pocket (non-BPJS)** |
+| **Clomiphene Citrate** | Hypothalamic SERM raising endogenous LH/FSH | Men (off-label): $25\text{--}50$ mg PO qOD; Women: 2nd-line ovulation | Pregnancy, liver disease, visual scotomas/blurring; ovarian hyperstimulation | Monitor T, LH, E2, vision; **widely available at private pharmacies; generally non-BPJS** |
+| **Letrozole** | Non-steroidal aromatase inhibitor (transiently lowers E2 $\rightarrow$ rises FSH) | PCOS ovulation (1st-line): $2.5\text{--}5$ mg PO daily cycle days 3--7 | Pregnancy (exclude before every cycle!); hot flashes, fatigue, mild arthralgia | Follicular USG tracking (ObGyn/REI); **BPJS restricted to breast Ca; self-pay in fertility clinics** |
+| **Combined Oral Contraceptive Pill (COCP)** | Suppresses LH/FSH, raises SHBG, stabilizes endometrium | Low-dose EE $20\text{--}30$ mcg + progestin PO daily (21/7 or 24/4) | Migraine with aura, prior VTE, age $\ge 35$ + smoker, BP $\ge 160/100$, breast Ca | Baseline BP & VTE history; **widely available via BPJS/BKKBN & retail pharmacies** |
+| **Spironolactone** | Competitive androgen receptor antagonist + 5$\alpha$-reductase inhibitor | PCOS hirsutism: $50\text{--}100$ mg PO BID (**MUST pair with contraception**) | **Pregnancy (teratogenic)**, hyperkalemia, severe CKD; irregular spotting if used alone | Check K$^+$/creatinine at baseline & 1--3 mo (especially if CKD/ACEi); **widely available on BPJS** |
+| **Metformin** | AMPK activator; improves hepatic/peripheral insulin sensitivity | $500\text{--}2,000$ mg/day PO (titrate ER with meals) | eGFR $< 30$ mL/min, acute acidosis; GI upset, long-term B12 deficiency | Annual eGFR & B12; **broadly covered on BPJS (essential medicine)** |
+| **Estradiol (Oral vs. Transdermal)** | Estrogen receptor agonist relieving VMS & preserving bone | Oral $0.5\text{--}2$ mg/day; Transdermal patch $25\text{--}100$ mcg/day or gel | Breast Ca, prior VTE, MI/stroke, unexplained bleeding, active liver disease; **oral raises VTE/TG** | Reassess benefit-risk annually; **oral estradiol/CEE accessible; transdermal patch/gel scarce & self-pay in Indonesia** |
+| **Micronized Progesterone / MPA** | Secretory endometrial transformation opposing estrogen | Micronized P4 $100$ mg QHS continuous or $200$ mg $\times$ 12--14 d/mo; MPA $2.5$ mg daily or $10$ mg $\times$ 10--14 d/mo | Breast Ca, active thromboembolism (MPA); sedation (take micronized P4 at bedtime) | Mandatory for intact uterus on systemic E2; **MPA widely covered on BPJS; micronized P4 mostly self-pay** |
+| **Tamoxifen (Early Gynecomastia)** | Breast-tissue estrogen receptor antagonist | $20$ mg PO once daily for 3 months (early painful $< 12$ mo only) | Prior VTE, stroke; hot flashes, GI discomfort | Reassess disc size & tenderness at 3 mo; **available on BPJS for breast Ca; off-label self-pay for gynecomastia** |
+| **Fezolinetant** | Selective hypothalamic KNDy **NK3 receptor antagonist** (non-hormonal) | $45$ mg PO once daily for moderate-to-severe VMS | **Cirrhosis, ESRD, strong CYP1A2 inhibitors**; hepatotoxicity (DILI) risk | **Baseline LFTs, then monthly $\times$ 3 mo, mo 6 & 9**; **not yet on BPJS / limited specialty import in Indonesia** |
+
+: Reproductive endocrinology pharmacotherapy matrix integrating mechanisms, clinical dosing, safety monitoring, and Indonesian BPJS/formulary accessibility [@bhasin_2018; @teede_2023_pcos; @nams_2022_mht; @nams_2023_nonhormonal; @kanakis_2019_gynecomastia]. {#tbl-repro-pharma .striped .hover tbl-colwidths="[17,19,20,22,22]"}
+
+### Dual-Coding Master Mnemonics
+
+1. **Visual Mnemonic --- "2-M-F-H-P" (Five Gates Before Starting TRT):**
+   - **2** separate **M**orning fasting total testosterone levels ($< 264\text{--}300$ ng/dL, 08:00--10:00 AM).
+   - **F**ertility desire verified (if YES $\rightarrow$ NO TRT; switch to hCG/clomiphene).
+   - **H**ematocrit baseline $< 50\%$ (HOLD if $> 54\%$ on therapy).
+   - **P**SA & prostate check in men $\ge 40$ years (Urology referral if rise $> 1.4$ ng/mL/yr or $> 4.0$ ng/mL).
+
+2. **Visual Mnemonic --- "DISKER-T" (Indonesian Ward Causes of Gynecomastia):**
+   - **D**igoxin (estrogen mimic).
+   - **I**soniazid (OAT TB therapy).
+   - **S**pironolactone (androgen receptor blockade).
+   - **K**etoconazole (CYP steroidogenesis blockade).
+   - **E**favirenz (HIV ART direct ER-$\alpha$ agonist).
+   - **R**isperidone (hyperprolactinemia).
+   - **T**esticular germ-cell tumor (always check **$\beta$-hCG**!).
+
+3. **Visual Mnemonic --- "L-A-S-M-E" (PCOS 2023 Five-Pillar Outpatient Bundle):**
+   - **L**etrozole = 1st-line ovulation induction (NOT clomiphene).
+   - **A**MH = adult alternative to ultrasound for PCOM; **A**sian mFG cutoff $\ge 4\text{--}6$.
+   - **S**pironolactone = anti-androgen **only** with reliable contraception.
+   - **M**etabolic screen = 75-g OGTT, lipids, BP, MASLD, OSA, mood (even in **lean** PCOS).
+   - **E**ndometrial protection = COCP or cyclic progestin ($\ge 4$ bleeds/yr).
+
+4. **Visual Mnemonic --- "P-T-P-F-O" (Secondary Amenorrhea 5-Step Ladder):**
+   - **P**regnancy ($\beta$-hCG **always first**).
+   - **T**hyroid (TSH).
+   - **P**rolactin (exclude drugs, hypothyroidism, macroprolactin, prolactinoma).
+   - **F**SH & Estradiol (High FSH = **POI**; Low FSH/E2 = **FHA/Sheehan**; Normal = **PCOS**).
+   - **O**utflow tract (failed E2--progestin bleed $\rightarrow$ hysteroscopy for **Asherman or Indonesian Female Genital TB**).
+
+5. **Visual Mnemonic --- "60-10-U-T-F" (Menopausal Therapy Safety Compass):**
+   - **$< 60$** years old OR **$< 10$** years post-menopause = favorable systemic MHT window (*timing hypothesis*).
+   - **U**terus intact = **mandatory progestogen** alongside systemic estrogen.
+   - **T**ransdermal estradiol = preferred route if obesity, migraine with aura, HTG, or VTE risk.
+   - **F**ezolinetant = non-hormonal NK3 antagonist when MHT is contraindicated (monitor **LFTs** baseline, months 1, 2, 3, 6, 9!).
+
+---
+
+## Landmark Trials, Key Controversies, and Algorithmic Pathways {#sec-evidence-algorithms}
+
+### Landmark Clinical Trials in Reproductive Endocrinology
+
+| Trial / Study | Design & Population | Primary Endpoint & Key Results | Clinical Practice Impact |
+| :--- | :--- | :--- | :--- |
+| **TRAVERSE** [@lincoff_2023_traverse] | Double-blind RCT ($n = 5,246$ men aged 45--80 yr, T $< 300$ ng/dL $\times 2$, pre-existing CVD or high CV risk); 1.62% T gel vs. placebo | **MACE noninferior** (7.0% vs. 7.3%; HR 0.96, 95% CI 0.78--1.17). **Safety signals:** higher **atrial fibrillation** (3.5% vs. 2.4%), **AKI** (2.3% vs. 1.5%), **pulmonary embolism** (0.9% vs. 0.5%), and clinical fractures | Reassures regarding MI/stroke risk in confirmed hypogonadism, but underscores TRT is not benign---demands strict indication, Hct/VTE vigilance, and avoiding casual prescribing |
+| **WHI (CEE + MPA & CEE-Alone)** [@rossouw_2002_whi; @manson_2013_whi] | Randomized trials ($n = 27,347$ postmenopausal women aged 50--79 yr; mean age 63 yr) | Overall E+P arm increased breast Ca, CHD, stroke, VTE; **age-stratified 50--59 yr subgroup** had favorable all-cause mortality and lower CHD; E-alone arm reduced breast Ca | Established the **timing hypothesis** ($< 60$ yr or $< 10$ yr post-menopause) and demonstrated progestogen choice and oral route drive differential risk |
+| **ELITE** [@hodis_2016_elite] | Double-blind RCT ($n = 643$ healthy postmenopausal women stratified $< 6$ yr vs. $\ge 10$ yr post-menopause); oral estradiol vs. placebo | Oral estradiol significantly slowed carotid intima-media thickness (CIMT) progression in **early** ($< 6$ yr) menopause ($p = 0.008$) but had **zero benefit** in late ($\ge 10$ yr) menopause | Provided direct prospective vascular confirmation of the **timing hypothesis** in humans |
+| **PPCOS II (Letrozole vs. Clomiphene)** [@legro_2014_ppcos2] | Multicenter double-blind RCT ($n = 750$ infertile women with PCOS) | Cumulative **live-birth rate significantly higher with letrozole** (27.5% vs. 19.1%; $p = 0.007$) with lower twin pregnancy rate (3.4% vs. 7.4%) | Dethroned clomiphene citrate and established **letrozole** as universal 1st-line ovulation induction in the 2023 PCOS guideline |
+| **SKYLIGHT 1 & 2** [@lederman_2023_skylight1; @johnson_2023_skylight2] | Phase 3 double-blind RCTs ($n = 1,022$ postmenopausal women with $\ge 7$ moderate-to-severe VMS/day); fezolinetant 30/45 mg vs. placebo | Fezolinetant $45$ mg significantly reduced VMS frequency ($\sim 2.5$ fewer episodes/day vs. placebo) and severity from week 1 through 52 weeks | Validated hypothalamic KNDy NK3 blockade as a potent non-hormonal VMS therapy; postmarketing DILI prompted structured LFT monitoring |
+
+: Landmark clinical trials shaping contemporary internal medicine practice in gonadal and reproductive endocrinology. {#tbl-landmark-trials .striped .hover tbl-colwidths="[18,24,30,28]"}
+
+### Contemporary Clinical Controversies
+
+1. **Cardiovascular, Thrombotic, and Prostate Safety of Long-Term TRT:** While **TRAVERSE** decisively refuted earlier retrospective fears of excess myocardial infarction and stroke over a mean follow-up of 33 months, the unexpected elevations in **atrial fibrillation, acute kidney injury, pulmonary embolism, and clinical bone fractures** (the latter paradoxically occurring despite improved bone density in earlier TTrials [@snyder_2016_ttrials]) remind internists that exogenous testosterone carries non-atherosclerotic vascular and renal risks [@lincoff_2023_traverse]. Furthermore, because prostate cancer evolves over decades, TRAVERSE cannot fully establish 10--15-year prostate safety, maintaining mandatory baseline and serial PSA/DRE surveillance.
+2. **Functional Hypogonadism in Obesity and Type 2 Diabetes:** Observational studies document low total testosterone in up to 30--40% of men with T2DM and obesity, sparking debate over whether TRT should be used adjunctively to improve insulin sensitivity. Both the Endocrine Society [@bhasin_2018] and European Association of Urology [@salonia_2025] maintain that **weight loss (lifestyle, GLP-1/GIP agonists, or bariatric surgery) is first-line** because losing 10% of body weight robustly restores endogenous testosterone without suppressing fertility or raising hematocrit; TRT should be reserved for persistently symptomatic men with verified low free/total testosterone despite optimal comorbidity control.
+3. **Low-Dose Testosterone Therapy in Women:** Global consensus guidelines [@davis_2019_testosterone_women] support a single evidence-based indication for transdermal testosterone in **postmenopausal women**: **hypoactive sexual desire disorder (HSDD)** causing personal distress, titrated strictly to keep serum total testosterone within the normal physiological *premenopausal female* range (measuring baseline and 3--6-week levels). Testosterone is **not** indicated in women for fatigue, depression, cognitive decline, or generalized bone protection.
+4. **Continuing MHT Beyond Age 65:** Routine mandatory discontinuation of MHT solely at age 60 or 65 is no longer endorsed by The Menopause Society [@nams_2022_mht]. Up to 15--20% of women continue experiencing disruptive vasomotor symptoms into their late 60s; individualized continuation at the lowest effective **transdermal** dose is reasonable after documented annual shared decision-making weighing breast cancer, stroke, and VTE risk against quality of life and bone preservation.
+
+### Algorithmic Decision Pathways
+
+```{mermaid}
+%%| label: fig-algo-male-hypogonadism
+%%| fig-cap: "Diagnostic and therapeutic algorithm for adult male hypogonadism integrating repeat fasting morning testosterone verification, LH/FSH localization, fertility preservation triage, and TRT safety monitoring."
+flowchart LR
+    A["Hypogonadal Symptoms<br/>Low Libido, Erectile Loss,<br/>Bone Loss"] --> B["2x Fasting Morning T<br/>0800-1000 AM<br/>Add Free T if Obese"]
+    B -->|"Normal T & Free T"| C["Exclude Hypogonadism<br/>Evaluate OSA, Mood,<br/>Thyroid"]
+    B -->|"Confirmed Low<br/>T <264-300 ng/dL"| D["Measure LH & FSH<br/>Screen Opioids, AAS,<br/>Obesity"]
+
+    D -->|"High LH & FSH"| E["Primary Testicular<br/>Karyotype 47,XXY<br/>Check Prior Orchitis"]
+    D -->|"Low/Normal LH & FSH"| F["Secondary or Functional<br/>PRL, Ferritin, MRI<br/>Weight Loss / Stop AAS"]
+
+    E --> G["Check Fertility Plans<br/>& Contraindications<br/>Hct <50%, PSA, CV"]
+    F --> G
+
+    G -->|"Fertility Desired<br/>Secondary Axis"| H["Fertility-Preserving<br/>hCG +/- FSH or<br/>Clomiphene Citrate"]
+    G -->|"No Fertility Plans<br/>Organic Deficit"| I["Initiate TRT<br/>T-Undecanoate or Gel<br/>Audit Hct <=54% & PSA"]
+```
+
+```{mermaid}
+%%| label: fig-algo-gynecomastia
+%%| fig-cap: "Clinical triage algorithm for adult male breast enlargement emphasizing immediate breast cancer red-flag exclusion, medication audit, and biochemical detection of hCG-secreting testicular neoplasms."
+flowchart LR
+    A["Male Breast Enlargement"] --> B["Bedside Palpation<br/>Subareolar Disc vs Fat<br/>vs Eccentric Hard Mass"]
+    B -->|"Soft Diffuse Fat<br/>No Glandular Disc"| C["Pseudogynecomastia<br/>Reassure & Weight<br/>Management"]
+    B -->|"Eccentric Hard Fixed<br/>Bloody Discharge"| D["Suspect Male Breast Ca<br/>Urgent Mammography<br/>& Core Biopsy"]
+    B -->|"Concentric Rubbery<br/>Disc >=2 cm"| E["True Gynecomastia<br/>Audit Drugs INH, EFV,<br/>Spiro, Digoxin, AAS"]
+
+    E -->|"Clear Drug Cause<br/>Normal Testes"| F["Stop or Switch Drug<br/>Observe 3-6 Mo"]
+    E -->|"Rapid, Tender, >4 cm,<br/>or Unexplained"| G["Labs beta-hCG, LH, T,<br/>E2, TSH, PRL, LFTs"]
+
+    G -->|"Detectable beta-hCG<br/>High E2, Low LH"| H["URGENT Scrotal USG<br/>Rule Out Testicular<br/>Germ-Cell Tumor"]
+    G -->|"Idiopathic or Persistent<br/>Painful <12 Mo"| I["Tamoxifen 20 mg x3 Mo<br/>Surgery if Fibrotic<br/>>12-24 Mo"]
+```
+
+```{mermaid}
+%%| label: fig-algo-pcos
+%%| fig-cap: "2023 International Guideline diagnostic and phenotype-directed management pathway for adult polycystic ovary syndrome, highlighting Asian mFG thresholds, universal metabolic screening, and letrozole first-line ovulation induction."
+flowchart LR
+    A["Suspected Adult PCOS<br/>Oligomenorrhea and/or<br/>Hirsutism / Acne"] --> B["Exclude Mimics<br/>hCG, TSH, PRL,<br/>0800 17-OHP, Red Flags"]
+    B --> C["Confirm >=2 of 3 Criteria<br/>1. Ovulatory Dysfunction<br/>2. HA Asian mFG >=4-6 / FAI<br/>3. PCOM USG or Adult AMH"]
+
+    C --> D["Universal Metabolic Audit<br/>Even in Lean PCOS<br/>75g OGTT, Lipids, BP, ALT"]
+
+    D -->|"Pregnancy NOT Desired"| E["Endometrial Protection<br/>Low-Dose COCP 1st-Line<br/>or Cyclic Progestin"]
+    D -->|"Pregnancy Desired"| F["1st-Line Ovulation<br/>Letrozole Days 3-7<br/>Optimize Weight & FPG"]
+
+    E -->|"Persistent Hirsutism<br/>After 6 Mo COCP"| G["Add Spironolactone<br/>50-100 mg BID<br/>MANDATORY Contraception"]
+    E -->|"IGT, T2DM, or<br/>BMI >=25"| H["Add Metformin<br/>500-2000 mg/day<br/>+ Lifestyle Therapy"]
+```
+
+```{mermaid}
+%%| label: fig-algo-mht
+%%| fig-cap: "Menopausal hormone therapy (MHT) eligibility, timing-hypothesis stratification, route selection, endometrial protection, and non-hormonal management algorithm."
+flowchart LR
+    A["Menopausal Symptoms<br/>Moderate-Severe VMS<br/>or GSM"] --> B["Symptoms Localized<br/>to GSM Only?"]
+    B -->|"Yes GSM Only"| C["Low-Dose Vaginal E2<br/>No Progestogen Needed"]
+    B -->|"No Systemic VMS"| D["Screen Contraindications<br/>Breast Ca, VTE, MI/Stroke,<br/>Unexplained Bleeding"]
+
+    D -->|"Contraindicated or<br/>Age >=60 & >10 yr Post"| E["Non-Hormonal Therapy<br/>Fezolinetant Monitor LFTs<br/>SNRI/SSRI or Gabapentin"]
+    D -->|"Eligible & Within<br/>Age <60 or <10 yr Post"| F["Select Estradiol Route<br/>Transdermal if Obese,<br/>Aura Migraine, HTG, VTE Risk"]
+
+    F -->|"Intact Uterus"| G["Estradiol PLUS Progestogen<br/>Micronized P4, MPA,<br/>or LNG-IUS"]
+    F -->|"Prior Hysterectomy"| H["Estrogen-Only Therapy<br/>Annual Benefit-Risk<br/>Review"]
+```
+
+---
+
+## Clinical Synthesis & Mastery {#sec-synthesis-mastery}
+
+### Bedside Clinical Vignettes
+
+::: {.callout-tip collapse="true" title="Case 1: The 29-Year-Old Bodybuilder With Infertility and Shrinking Testes"}
+**Presentation:** A 29-year-old Indonesian fitness coach presents to the internal medicine clinic with 14 months of secondary infertility, erectile dysfunction, and fatigue after stopping "muscle recovery injections" purchased online 4 months ago. On exam, he has muscular habitus, mild bilateral subareolar tenderness, and soft bilateral testes measuring 8 mL each.
+
+**Laboratory Data:** Fasting 08:30 AM Total Testosterone = $145$ ng/dL (5.03 nmol/L; repeat 1 week later = $152$ ng/dL), LH $< 0.2$ IU/L, FSH $< 0.1$ IU/L, Prolactin = $11$ ng/mL, Hematocrit = $52.8\%$, HDL-C = $24$ mg/dL, semen analysis = azoospermia.
+
+**Clinical Reasoning & Management:** Undetectable LH and FSH paired with severely depressed endogenous testosterone, testicular atrophy, elevated baseline hematocrit, and markedly suppressed HDL-C represent the classic signature of **anabolic-androgenic steroid (AAS)-induced hypogonadotropic hypogonadism** [@anawalt_2019_aas]. Prescribing exogenous TRT would be a catastrophic error because it would permanently perpetuate pituitary suppression and azoospermia while driving his hematocrit past $54\%$. Management consists of complete, verified cessation of all synthetic androgens and adulterated supplements, empathetic counseling regarding mood/withdrawal symptoms, and monitoring for spontaneous HPG axis recovery over 6--12 months. Because his primary goal is fertility and his gonadotropins remain deeply suppressed at 4 months, referral for supervised short-term **hCG ($1,500\text{--}2,000$ IU SC 2--3$\times$/week) or clomiphene citrate ($25\text{--}50$ mg PO every other day)** can accelerate spermatogenic recovery while tracking serial LH, T, hematocrit, and semen parameters.
+:::
+
+::: {.callout-tip collapse="true" title="Case 2: Rapidly Progressive Painful Right Gynecomastia in a 26-Year-Old Man"}
+**Presentation:** A 26-year-old previously healthy male office worker presents with a 6-week history of progressive, painful enlargement beneath the right nipple (3.5 cm concentric rubbery disc) and milder left subareolar fullness. He denies medications, gym supplements, alcohol abuse, or scrotal pain.
+
+**Laboratory Data:** Morning Total Testosterone = $680$ ng/dL (normal), **Estradiol = $98$ pg/mL** (markedly elevated; male reference $< 40$ pg/mL), **LH $< 0.3$ IU/L** (suppressed), FSH $< 0.5$ IU/L, TSH = $1.8$ mIU/L, and **serum $\beta$-hCG = $850$ mIU/mL** (normal male $< 2$ mIU/mL).
+
+**Clinical Reasoning & Management:** Rapidly progressive tender gynecomastia with suppressed LH, markedly elevated estradiol, and detectable **$\beta$-hCG** is a **malignant testicular germ-cell tumor** until proven otherwise [@stephenson_2019; @kanakis_2019_gynecomastia]. Tumor-secreted $\beta$-hCG binds Leydig LH receptors, driving disproportionate estradiol production that simultaneously stimulates breast tissue and suppresses endogenous pituitary LH. Even if bedside scrotal palpation feels unremarkable, **urgent high-resolution scrotal ultrasound**, serum **AFP and LDH**, staging chest/abdomen/pelvis CT, and immediate **urology/oncology referral** for radical inguinal orchiectomy (and sperm banking prior to chemotherapy) are mandatory. Never biopsy a testicular mass trans-scrotally.
+:::
+
+::: {.callout-tip collapse="true" title="Case 3: Lean Indonesian Woman With Oligomenorrhea and Mild Facial Hair"}
+**Presentation:** A 24-year-old Balinese university graduate presents with menstrual cycles occurring every 45--65 days since age 19 and coarse dark hairs on her chin and upper lip. Her BMI is **$22.8\text{ kg/m}^2$** (normal weight), waist circumference is $83$ cm (exceeding the $\ge 80$ cm Asian central obesity threshold), BP is $122/78$ mmHg, and her modified Ferriman--Gallwey (mFG) score is **$6$**. She is not currently seeking pregnancy.
+
+**Laboratory & Imaging Data:** Urine $\beta$-hCG negative, TSH $1.9$ mIU/L, Prolactin $14$ ng/mL, 08:00 AM 17-OHP $95$ ng/dL (excludes NCCAH), Total Testosterone $54$ ng/dL, SHBG $24$ nmol/L (calculated **FAI = $7.8\%$**, elevated). Pelvic ultrasound reveals bilateral enlarged ovaries with $> 22$ peripheral follicles (2--8 mm) per ovary.
+
+**Clinical Reasoning & Management:** Although her BMI is normal and an mFG score of 6 would fall below the Caucasian threshold of 8, she unequivocally fulfills **all three criteria for Phenotype A *lean* PCOS** under the 2023 International Guideline (oligomenorrhea + clinical/biochemical hyperandrogenism using the Asian mFG cutoff $\ge 4\text{--}6$ and elevated FAI + PCOM) [@teede_2023_pcos]. Critically, lean Asian PCOS still confers substantial visceral insulin resistance: she requires a **75-g OGTT** (not just fasting glucose), fasting lipid panel, and ALT screen for MASLD. First-line management combines lifestyle optimization (low-glycemic nutrition and resistance training) with a **low-dose COCP** ($20\text{--}30$ mcg ethinyl estradiol + progestin) to guarantee endometrial protection, raise SHBG, and reduce hirsutism over 6 months. If chin hirsutism remains bothersome at 6 months, add **spironolactone** while strictly maintaining COCP contraception.
+:::
+
+::: {.callout-tip collapse="true" title="Case 4: Secondary Amenorrhea 14 Months After Pulmonary Tuberculosis"}
+**Presentation:** A 31-year-old Indonesian woman presents with 14 months of complete secondary amenorrhea and secondary infertility. She completed a 6-month course of first-line antituberculosis therapy for smear-positive pulmonary TB two years ago. She reports mild chronic lower abdominal discomfort but no hot flashes, galactorrhea, weight loss, or hirsutism. She has no history of uterine curettage.
+
+**Laboratory & Dynamic Testing:** Serum $\beta$-hCG negative, TSH $2.1$ mIU/L, Prolactin $12$ ng/mL, FSH $6.4$ IU/L, LH $5.8$ IU/L, Estradiol $118$ pg/mL (intact ovulatory HPG axis). A 10-day medroxyprogesterone acetate challenge yields **no withdrawal bleeding**; a subsequent 28-day sequential **estrogen--progestin challenge** also produces **zero bleeding**.
+
+**Clinical Reasoning & Management:** Normal gonadotropins and physiological estradiol confirm intact hypothalamic--pituitary--ovarian function, while complete failure to bleed after sequential exogenous estrogen and progestin localizes the lesion unequivocally to the **uterine outflow tract / endometrium** [@hoffman_2020]. In an Indonesian patient without prior curettage who has a history of pulmonary TB, **female genital tuberculosis (tuberculous endometritis with intrauterine synechiae)** is the leading diagnosis [@sharma_2015]. She should be referred to gynecology for **diagnostic hysteroscopy** (to visualize pale, scarred synechiae and obtain targeted endometrial biopsies for histopathology, Xpert MTB/RIF PCR, and AFB culture) and, if confirmed, initiate a full 6-month antituberculosis regimen before any reconstructive fertility planning.
+:::
+
+::: {.callout-tip collapse="true" title="Case 5: Severe Vasomotor Flushes in a 53-Year-Old Woman With Migraine With Aura"}
+**Presentation:** A 53-year-old woman (last menstrual period 18 months ago; intact uterus) presents with 10--12 severe hot flashes and drenching night sweats daily, causing severe insomnia and workplace impairment. Her medical history includes **migraine with visual aura** (1--2 episodes/year) and mild hypertriglyceridemia ($240$ mg/dL). She has no personal or family history of breast cancer, VTE, stroke, or coronary artery disease, and her screening mammogram 3 months ago was normal (BI-RADS 1).
+
+**Clinical Reasoning & Management:** She sits squarely inside the favorable **MHT timing-hypothesis window** (age $< 60$ years and $< 10$ years post-menopause) with no absolute contraindication to systemic estrogen [@nams_2022_mht]. However, **oral estrogen is undesirable** because hepatic first-pass metabolism elevates coagulation factors and serum triglycerides, compounding ischemic stroke and VTE risk in a patient with migraine with aura. The optimal evidence-based regimen is **transdermal 17$\beta$-estradiol** (e.g., $25\text{--}50$ mcg/day patch or low-dose estradiol gel, which avoids hepatic first-pass procoagulant and hypertriglyceridemic effects) **PLUS endometrial protection** because her uterus is intact---ideally **oral micronized progesterone $100$ mg nightly** (which also improves sleep quality). If transdermal estradiol is unavailable or unaffordable under local Indonesian out-of-pocket constraints, discuss **non-hormonal alternatives** (venlafaxine $37.5\text{--}75$ mg/day, gabapentin at bedtime, or fezolinetant $45$ mg/day with strict LFT monitoring) rather than defaulting carelessly to high-dose oral estrogen.
+:::
+
+### Ten-Domain Reproductive & Hormonal Safety Checklist
+
+1. **Pre-Test Verification (Men):** Never diagnose hypogonadism from a single afternoon total testosterone or during acute inpatient illness; require **two fasting morning (08:00--10:00) measurements** plus calculated free testosterone if BMI $> 30\text{ kg/m}^2$ or SHBG is abnormal.
+2. **Fertility Lock (Men):** Explicitly document paternal fertility plans before every TRT prescription; if pregnancy is desired within 1--2 years, **TRT is contraindicated** (use hCG $\pm$ FSH or clomiphene).
+3. **TRT Surveillance Ceilings:** Check T, hematocrit, and PSA at 3 and 6 months, then annually; **hold TRT if Hct $> 54\%$**, and refer to urology if **PSA increases $> 1.4$ ng/mL/year** or exceeds $4.0$ ng/mL.
+4. **Gynecomastia Malignancy & Drug Screen:** Always perform a testicular exam, audit ward/clinic drugs (**INH, efavirenz, spironolactone, digoxin, ketoconazole, risperidone, AAS**), and check **$\beta$-hCG** in rapid, painful, or unexplained breast enlargement.
+5. **Universal Pregnancy Exclusion (Women):** Obtain urine or serum **$\beta$-hCG first** in every reproductive-aged woman presenting with secondary amenorrhea, oligomenorrhea, or abnormal bleeding.
+6. **Ethnicity-Calibrated PCOS & Lean Metabolic Vigilance:** Apply the **Asian mFG threshold ($\ge 4\text{--}6$)**, use FAI/free T, and screen **every PCOS patient (including lean phenotypes)** with a 75-g OGTT, lipid panel, BP, ALT, and mood assessment.
+7. **Endometrial & Teratogenicity Guards in PCOS:** Guarantee $\ge 4$ progestin-regulated bleeds/year (COCP or cyclic progestin) to prevent endometrial cancer, and **never prescribe spironolactone without reliable concurrent contraception**.
+8. **Endemic TB Awareness in Amenorrhea:** In Indonesian women with normogonadotropic secondary amenorrhea failing an estrogen--progestin withdrawal challenge, actively evaluate for **female genital tuberculosis** alongside Asherman syndrome.
+9. **MHT Route & Uterus Check:** Verify the timing hypothesis ($< 60$ yr or $< 10$ yr post-menopause), prescribe **progestogen whenever the uterus is intact**, and select **transdermal estradiol** when VTE, migraine with aura, obesity, or hypertriglyceridemia exist.
+10. **Fezolinetant & Tamoxifen Drug-Safety Rules:** Check **LFTs** at baseline, months 1, 2, 3, 6, and 9 on fezolinetant; never combine **paroxetine or fluoxetine** with tamoxifen in breast cancer survivors (use venlafaxine or escitalopram).
+
+---
+
+### Board-Style Self-Assessment Questions (ABIM / PAPDI)
+
+::: {.callout-note collapse="true" title="Question 1: Confirming Male Hypogonadism in an Obese Patient"}
+A 48-year-old man with BMI $35.4\text{ kg/m}^2$ and well-controlled hypertension presents with 1 year of daytime fatigue and mild erectile difficulty. A single serum total testosterone drawn at 15:30 PM during an outpatient visit returns at $218\text{ ng/dL}$. He has two children and desires no further children. Which of the following is the **most appropriate next step**?
+
+- **A.** Initiate intramuscular testosterone undecanoate $1,000$ mg today after checking PSA and hematocrit
+- **B.** Repeat two separate fasting morning (08:00--10:00 AM) total testosterone measurements along with SHBG/calculated free testosterone
+- **C.** Order an urgent contrast-enhanced sellar MRI
+- **D.** Start clomiphene citrate $50$ mg every other day
+- **E.** Measure random serum dihydrotestosterone (DHT)
+
+**Correct Answer: B**
+
+- **Rationale for B:** Testosterone exhibits a steep circadian peak in the early morning and declines significantly by mid-afternoon, and glucose ingestion acutely lowers serum testosterone. Furthermore, class II obesity suppresses hepatic SHBG, artificially depressing total testosterone even when free testosterone is normal. Guideline-concordant diagnosis mandates **two separate fasting early-morning (08:00--10:00) total testosterone** measurements plus **calculated or equilibrium-dialysis free testosterone** in obese men before confirming hypogonadism [@bhasin_2018; @salonia_2025].
+- **Why A is incorrect:** Initiating lifelong TRT from a single unconfirmed afternoon sample risks treating SHBG-mediated pseudo-hypogonadism or reversible obesity-related suppression.
+- **Why C is incorrect:** Sellar MRI is indicated only after confirmed secondary hypogonadism (especially with total T $< 150$ ng/dL, elevated prolactin, visual deficits, or panhypopituitarism).
+- **Why D is incorrect:** Clomiphene is not indicated prior to establishing a confirmed hypogonadal diagnosis, nor is fertility preservation required here.
+- **Why E is incorrect:** Serum DHT does not diagnose systemic male hypogonadism.
+:::
+
+::: {.callout-note collapse="true" title="Question 2: Fertility-Preserving Therapy in Secondary Hypogonadism"}
+A 32-year-old man with congenital anosmia and confirmed Kallmann syndrome (morning Total T $92\text{ ng/dL}$ on two occasions, LH $0.4\text{ IU/L}$, FSH $0.5\text{ IU/L}$, bilateral testicular volume $4\text{ mL}$) has been stable on transdermal testosterone gel for 5 years. He and his wife now wish to conceive within the next year. Semen analysis demonstrates azoospermia. Which therapeutic modification is **most appropriate**?
+
+- **A.** Double the transdermal testosterone gel dose to increase intratesticular androgen diffusion
+- **B.** Switch from transdermal gel to intramuscular testosterone undecanoate
+- **C.** Discontinue exogenous testosterone and initiate subcutaneous human chorionic gonadotropin (hCG), adding recombinant FSH if spermatogenesis remains insufficient
+- **D.** Continue testosterone gel and add oral anastrozole
+- **E.** Refer immediately for bilateral testicular biopsy to rule out Klinefelter syndrome
+
+**Correct Answer: C**
+
+- **Rationale for C:** Exogenous testosterone suppresses endogenous gonadotropins and collapses the high intratesticular testosterone concentration (50--100$\times$ serum levels) required for spermatogenesis. In men with congenital hypogonadotropic hypogonadism (Kallmann syndrome) seeking paternity, exogenous TRT must be discontinued and replaced with **gonadotropin therapy---hCG** (an LH analog that stimulates Leydig intratesticular testosterone synthesis) combined with **recombinant FSH** (essential in pre-pubertal-onset Kallmann syndrome with small testes to stimulate Sertoli cell maturation and spermatogenesis) [@bhasin_2018; @salonia_2025].
+- **Why A & B are incorrect:** Any exogenous testosterone formulation suppresses spermatogenesis regardless of route or dose.
+- **Why D is incorrect:** Continuing exogenous testosterone perpetuates azoospermia; moreover, clomiphene or aromatase inhibitors fail in severe congenital GnRH deficiency because the hypothalamus lacks functional GnRH neurons.
+- **Why E is incorrect:** His diagnosis is already established as hypogonadotropic Kallmann syndrome (low LH/FSH + anosmia), not hypergonadotropic Klinefelter syndrome.
+:::
+
+::: {.callout-note collapse="true" title="Question 3: Interpreting the TRAVERSE Trial and TRT Safety Audits"}
+A 61-year-old man with confirmed organic hypogonadism (post-bilateral mumps orchitis) and stable coronary artery disease has been receiving intramuscular testosterone enanthate for 6 months. At follow-up, his symptoms have markedly improved, mid-cycle Total Testosterone is $640\text{ ng/dL}$, **hematocrit has risen from $45\%$ to $55.4\%$**, and PSA rose from $1.8$ to $2.1\text{ ng/mL}$. According to Endocrine Society guidelines and post-TRAVERSE safety standards, which action is **most appropriate**?
+
+- **A.** Continue current therapy unchanged because TRAVERSE proved TRT does not increase MACE
+- **B.** Immediately discontinue TRT permanently and start therapeutic apixaban
+- **C.** Temporarily hold TRT, evaluate for OSA/hypoxia, consider therapeutic phlebotomy, and resume at a lower dose or transdermal gel once hematocrit falls below $50\%$
+- **D.** Refer urgently for prostate biopsy due to a $0.3\text{ ng/mL}$ PSA rise
+- **E.** Add oral aspirin $325$ mg daily and maintain the same injection schedule
+
+**Correct Answer: C**
+
+- **Rationale for C:** A **hematocrit $> 54\%$** is a mandatory action ceiling during TRT due to hyperviscosity and thromboembolic risk---a concern reinforced by the increased **pulmonary embolism** signal in TRAVERSE [@lincoff_2023_traverse; @bhasin_2018]. TRT should be temporarily withheld, secondary erythrocytosis drivers (OSA, smoking, COPD) screened, therapeutic phlebotomy considered, and therapy later resumed at a reduced dose or switched to **transdermal gel** (which carries the lowest risk of erythrocytosis) once Hct returns $< 50\%$.
+- **Why A & E are incorrect:** While TRAVERSE demonstrated noninferiority for MACE, leaving hematocrit $> 54\%$ unaddressed violates core TRT safety standards; aspirin does not correct testosterone-induced erythrocytosis.
+- **Why B is incorrect:** Permanent cessation is unnecessary for organic testicular failure once erythrocytosis is corrected and dosing/route is optimized; empiric anticoagulation without VTE is unwarranted.
+- **Why D is incorrect:** A PSA rise of $+0.3\text{ ng/mL}$ over 6 months is well within the expected benign physiological response (urology referral threshold is $> 1.4\text{ ng/mL}$ within 12 months or absolute PSA $> 4.0\text{ ng/mL}$).
+:::
+
+::: {.callout-note collapse="true" title="Question 4: Indonesian Ward Drug Audit in Gynecomastia"}
+A 42-year-old Indonesian man living with HIV (CD4 380 cells/$\mu$L, HIV RNA undetectable on tenofovir/lamivudine/efavirenz) who recently completed 4 months of antituberculosis therapy develops bilateral painful 3-cm concentric subareolar discs. Scrotal exam is normal; serum $\beta$-hCG is undetectable, TSH is normal, and morning total testosterone is $510\text{ ng/dL}$. Which pair of medications in his recent regimen is **most strongly implicated** in causing true gynecomastia?
+
+- **A.** Tenofovir and ethambutol
+- **B.** Lamivudine and pyrazinamide
+- **C.** Efavirenz and isoniazid
+- **D.** Rifampicin and lamivudine
+- **E.** Dolutegravir and ethambutol
+
+**Correct Answer: C**
+
+- **Rationale for C:** **Efavirenz** directly activates breast estrogen receptor-$\alpha$ and is the classic antiretroviral driver of painful gynecomastia (resolving reliably after switching to dolutegravir). **Isoniazid (INH)** is likewise a well-documented cause of gynecomastia during Indonesian antituberculosis regimens [@kanakis_2019_gynecomastia].
+- **Why A, B, D, & E are incorrect:** Tenofovir, lamivudine, ethambutol, pyrazinamide, rifampicin, and dolutegravir are not classic inducers of glandular breast proliferation (switching from efavirenz to dolutegravir is in fact the standard clinical remedy).
+:::
+
+::: {.callout-note collapse="true" title="Question 5: PCOS First-Line Ovulation Induction (2023 Guideline)"}
+A 28-year-old woman with confirmed Phenotype A PCOS (BMI $27.5\text{ kg/m}^2$, normal semen analysis in partner, patent fallopian tubes) has lost 7% of her body weight over 6 months through diet and exercise but remains anovulatory and strongly desires pregnancy. Fasting glucose and HbA1c are normal. Which pharmacological agent is recommended as **first-line therapy for ovulation induction**?
+
+- **A.** Clomiphene citrate
+- **B.** Letrozole
+- **C.** Metformin monotherapy
+- **D.** Spironolactone plus cyclic medroxyprogesterone
+- **E.** Low-dose combined oral contraceptive pill
+
+**Correct Answer: B**
+
+- **Rationale for B:** Based on the landmark PPCOS II randomized trial [@legro_2014_ppcos2] and meta-analyses, the **2023 International Evidence-Based PCOS Guideline** recommends **letrozole** (an oral aromatase inhibitor) as **first-line pharmacological therapy** for ovulation induction in PCOS because it achieves superior live-birth rates and fewer multiple gestations than clomiphene citrate [@teede_2023_pcos].
+- **Why A is incorrect:** Clomiphene citrate is now second-line (or an alternative where letrozole is legally restricted/unavailable).
+- **Why C is incorrect:** Metformin alone yields substantially lower live-birth rates than letrozole for ovulation induction.
+- **Why D is incorrect:** Spironolactone is **teratogenic** and strictly contraindicated in women attempting conception.
+- **Why E is incorrect:** COCPs prevent pregnancy via ovulation suppression.
+:::
+
+::: {.callout-note collapse="true" title="Question 6: Distinguishing PCOS From Non-Classic CAH"}
+A 21-year-old woman presents with oligomenorrhea (cycles every 50 days) and progressive chin and lower-abdominal hirsutism (mFG score 7). Pregnancy test, TSH, and prolactin are normal. An 08:00 AM cycle-day-3 serum **17-hydroxyprogesterone (17-OHP)** returns at **$460\text{ ng/dL}$** ($13.9\text{ nmol/L}$). Which is the **most appropriate next diagnostic step**?
+
+- **A.** Diagnose PCOS immediately because 17-OHP is below $1,000\text{ ng/dL}$
+- **B.** Order an adrenal CT scan to localize an androgen-secreting carcinoma
+- **C.** Perform a 250 mcg cosyntropin (ACTH) stimulation test measuring 60-minute serum 17-OHP
+- **D.** Repeat 17-OHP during the mid-luteal phase (cycle day 21)
+- **E.** Start hydrocortisone replacement immediately
+
+**Correct Answer: C**
+
+- **Rationale for C:** An early-follicular 08:00 AM 17-OHP between **$200$ and $1,000\text{ ng/dL}$** lies in the diagnostic gray zone where non-classic 21-hydroxylase deficiency (NCCAH) cannot be ruled out or confirmed [@speiser_2018_cah]. A **250 mcg cosyntropin stimulation test** is mandatory; a 60-minute stimulated 17-OHP **$> 1,000\text{ ng/dL}$** confirms NCCAH.
+- **Why A is incorrect:** Values $\ge 200\text{ ng/dL}$ do not exclude NCCAH; diagnosing PCOS prematurely misses genetic counseling implications.
+- **Why B is incorrect:** Adrenal imaging is prompted by rapid virilization or DHEA-S $> 700\text{ mcg/dL}$, not moderate isolated 17-OHP elevation.
+- **Why D is incorrect:** Mid-luteal 17-OHP is physiologically elevated by the corpus luteum and invalidates NCCAH screening.
+- **Why E is incorrect:** Glucocorticoid therapy is not initiated before biochemical confirmation (and even in confirmed NCCAH, COCPs/anti-androgens are preferred over chronic steroids unless fertility or refractory hyperandrogenism dictates otherwise).
+:::
+
+::: {.callout-note collapse="true" title="Question 7: Bone Protection in Functional Hypothalamic Amenorrhea (FHA)"}
+A 23-year-old competitive distance runner (BMI $17.8\text{ kg/m}^2$) has had secondary amenorrhea for 15 months despite 6 months of sports-nutrition counseling. Pregnancy test, TSH, and prolactin are normal; FSH is $3.1\text{ IU/L}$, LH is $1.2\text{ IU/L}$, and estradiol is $18\text{ pg/mL}$. Sellar MRI is normal. A lumbar spine DXA scan reveals a Z-score of $-2.3$ with a recent tibial stress fracture. While continuing multidisciplinary nutritional rehabilitation, which **hormonal strategy** is recommended to protect her skeleton?
+
+- **A.** High-dose combined oral contraceptive pill (35 mcg ethinyl estradiol)
+- **B.** Transdermal 17$\beta$-estradiol with cyclic oral progestin
+- **C.** Oral bisphosphonate (alendronate) monotherapy
+- **D.** Unopposed transdermal estradiol without progestin
+- **E.** Intramuscular depot medroxyprogesterone acetate (DMPA) every 3 months
+
+**Correct Answer: B**
+
+- **Rationale for B:** Per the Endocrine Society FHA guideline [@gordon_2017_fha], when nutritional weight restoration has not yet restored menses after 6--12 months and bone density is declining, **short-term transdermal 17$\beta$-estradiol combined with cyclic oral progestin** is the recommended hormonal regimen. Unlike oral ethinyl estradiol, transdermal estradiol bypasses hepatic first-pass suppression of **IGF-1**, allowing superior skeletal anabolic recovery while cyclic progestin protects her intact uterus.
+- **Why A is incorrect:** Oral COCPs suppress hepatic IGF-1 production and fail to reliably improve bone mineral density in FHA (while creating artificial withdrawal bleeds that mask whether true nutritional recovery has occurred).
+- **Why C is incorrect:** Bisphosphonates are avoided in young women of childbearing potential due to long skeletal half-life and potential fetal risk.
+- **Why D is incorrect:** Unopposed systemic estrogen in a woman with an intact uterus causes endometrial hyperplasia/cancer.
+- **Why E is incorrect:** Depot MPA further suppresses endogenous estrogen and actively *worsens* bone loss.
+:::
+
+::: {.callout-note collapse="true" title="Question 8: Premature Ovarian Insufficiency (POI) Workup & Autoimmune Surveillance"}
+A 34-year-old woman presents with 8 months of secondary amenorrhea and nocturnal hot flashes. Urine $\beta$-hCG is negative; TSH and prolactin are normal. Two FSH measurements obtained 6 weeks apart return at $58\text{ IU/L}$ and $64\text{ IU/L}$ with estradiol $< 20\text{ pg/mL}$. She has no history of pelvic surgery, chemotherapy, or radiation. In addition to karyotyping and *FMR1* premutation testing, which **autoimmune antibody** is essential to measure because a positive result identifies a potentially life-threatening comorbidity?
+
+- **A.** Anti-dsDNA antibody
+- **B.** 21-Hydroxylase (adrenal cortex) antibody
+- **C.** Anti-Müllerian hormone receptor antibody
+- **D.** Anti-centromere antibody
+- **E.** Anti-smooth muscle antibody
+
+**Correct Answer: B**
+
+- **Rationale for B:** In spontaneous **premature ovarian insufficiency (POI)** (hypergonadotropic hypogonadism before age 40), the three mandatory etiologic tests are **karyotype** (Turner mosaicism), ***FMR1* premutation** (fragile X-associated POI), and **21-hydroxylase antibodies** (alongside thyroid peroxidase antibodies) [@panay_2024_poi]. Roughly 3--5% of women with spontaneous POI harbor adrenal autoantibodies and face a high risk of developing **primary adrenal insufficiency (Addison disease)** / autoimmune polyglandular syndrome, which can precipitate fatal adrenal crisis if unrecognized.
+- **Why A, C, D, & E are incorrect:** None of these antibodies are part of the standard evidence-based etiologic workup for POI or screen for acute life-threatening adrenal insufficiency.
+:::
+
+::: {.callout-note collapse="true" title="Question 9: Non-Hormonal Vasomotor Therapy in a Breast Cancer Survivor"}
+A 54-year-old postmenopausal woman with a history of stage II estrogen-receptor-positive breast cancer (currently taking **tamoxifen $20$ mg daily**) reports 9 severe hot flashes daily that severely disrupt her sleep. Systemic MHT is contraindicated. Baseline liver function tests are normal (AST 22 U/L, ALT 24 U/L, total bilirubin 0.7 mg/dL). Which of the following non-hormonal management statements is **most accurate**?
+
+- **A.** Paroxetine $7.5$ mg daily is the ideal SSRI because it enhances tamoxifen activation
+- **B.** Fezolinetant $45$ mg daily is contraindicated solely because of her prior breast cancer
+- **C.** Venlafaxine $37.5\text{--}75$ mg daily is a safe first-line option because it does not potently inhibit CYP2D6-mediated tamoxifen activation; alternatively, fezolinetant requires monthly LFT checks for the first 3 months, then at months 6 and 9
+- **D.** Local low-dose vaginal estradiol cream effectively eliminates systemic hot flashes
+- **E.** Oral estradiol plus micronized progesterone is safe once she is 2 years post-mastectomy
+
+**Correct Answer: C**
+
+- **Rationale for C:** In women taking **tamoxifen**, potent CYP2D6 inhibitors (**paroxetine, fluoxetine**) block hepatic conversion of tamoxifen into its active anti-estrogen metabolite **endoxifen** and should be avoided; **venlafaxine** (or escitalopram/gabapentin) has minimal CYP2D6 inhibition and effectively reduces VMS [@nams_2023_nonhormonal]. **Fezolinetant** (an NK3 receptor antagonist) is non-hormonal and does not activate estrogen receptors, making it an alternative when accessible, provided strict hepatic surveillance is performed (**baseline LFTs, monthly for months 1--3, and again at months 6 and 9**) [@lederman_2023_skylight1].
+- **Why A is incorrect:** Paroxetine is a strong CYP2D6 inhibitor that *reduces* tamoxifen efficacy.
+- **Why B is incorrect:** Fezolinetant is non-hormonal (contraindications are cirrhosis, ESRD, strong CYP1A2 inhibitors, or baseline AST/ALT/bilirubin $\ge 2\times$ ULN).
+- **Why D is incorrect:** Local vaginal estrogen treats GSM only and achieves negligible systemic concentrations for VMS.
+- **Why E is incorrect:** Systemic MHT remains contraindicated in survivors of hormone-receptor-positive breast cancer.
+:::
+
+---
+
+### Core Textbooks & Clinical Practice Guidelines
+
+| Resource / Guideline | Scope & Primary Utility in This Chapter | Key Citation |
+| :--- | :--- | :--- |
+| **Endocrine Society Male Hypogonadism Guideline** | Diagnostic thresholds ($264$ ng/dL CDC harmonized), primary vs. secondary workup, TRT formulations, hematocrit/PSA safety ceilings | [@bhasin_2018] |
+| **EAU Sexual & Reproductive Health Guidelines (2025)** | Contemporary European andrology update integrating TRAVERSE CV safety, functional hypogonadism lifestyle priority, and fertility preservation | [@salonia_2025] |
+| **TRAVERSE Trial (*NEJM* 2023)** | Definitive randomized CV safety trial of TRT showing MACE noninferiority alongside AF, AKI, PE, and fracture signals | [@lincoff_2023_traverse] |
+| **EAA Gynecomastia Clinical Practice Guideline** | True vs. pseudogynecomastia differentiation, hCG/tumor workup, drug audit, tamoxifen window, and surgical timing | [@kanakis_2019_gynecomastia] |
+| **2023 International Evidence-Based PCOS Guideline** | Adult AMH option for PCOM, FAI/free T priority, ethnic mFG cutoffs, universal cardiometabolic screening, and letrozole 1st-line ovulation | [@teede_2023_pcos] |
+| **Endocrine Society FHA & CAH Guidelines** | Diagnostic algorithms for functional hypothalamic amenorrhea (transdermal E2 bone protection) and 17-OHP/ACTH testing for NCCAH | [@gordon_2017_fha; @speiser_2018_cah] |
+| **2024 International POI Guideline & Female Genital TB Review** | Autoimmune/genetic POI workup (21-OH Ab, *FMR1*, karyotype), physiologic E2 replacement to age 50, and TB-endemic genital amenorrhea | [@panay_2024_poi; @sharma_2015] |
+| **The Menopause Society (NAMS) 2022 MHT & 2023 Nonhormonal Statements** | Timing hypothesis ($< 60$ yr / $< 10$ yr), transdermal vs. oral estradiol selection, progestogen rules, and fezolinetant/SSRI/SNRI guidance | [@nams_2022_mht; @nams_2023_nonhormonal] |
+| **Harrison's & Williams Endocrinology / Gynecology** | Foundational HPG neuroendocrinology, KNDy physiology, steroidogenesis, and systemic internal medicine integration | [@harrison_2022; @melmed_2020_williams; @hoffman_2020] |
+
+: Essential textbooks, international guidelines, and landmark evidence supporting this chapter. {#tbl-repro-references .striped .hover tbl-colwidths="[30,52,18]"}
+
+::: {.callout-tip title="Dual Coding & Spaced Repetition Strategy"}
+To lock reproductive endocrinology permanently into clinical recall:
+
+- **Dual Coding Anchor:** Re-sketch **@fig-hpg-menstrual-pcos** (normal ovulatory surge vs. tonic PCOS LH/unopposed E2) and **@fig-male-hpg-quadrants** (Testosterone vs. LH localization quadrants) from memory on a blank sheet, then pair each quadrant with one Indonesian clinic vignette (e.g., 47,XXY Klinefelter, post-AAS bodybuilder, obese low-SHBG pseudo-hypogonadism).
+- **Spaced Repetition Schedule (Day 1 $\rightarrow$ Day 3 $\rightarrow$ Day 7 $\rightarrow$ Day 21):** Drill the **5 Visual Mnemonics** (`2-M-F-H-P`, `DISKER-T`, `L-A-S-M-E`, `P-T-P-F-O`, `60-10-U-T-F`) alongside the four quantitative thresholds (CDC T $< 264$ ng/dL, Hct $> 54\%$, PSA delta $> 1.4$ ng/mL/yr, Asian mFG $\ge 4\text{--}6$, and 17-OHP $200\text{--}1,000$ ng/dL gray zone) using active flashcards before clinic rotations.
+:::

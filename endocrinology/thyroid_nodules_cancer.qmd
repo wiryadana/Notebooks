@@ -1,0 +1,853 @@
+# Thyroid Nodules, Goiter, and Thyroid Cancer Essentials for the Internist {#sec-thyroid-nodules-cancer}
+
+::: {.callout-note title="Four Strategic Questions Before Ordering Any Biopsy, Surgery, or Levothyroxine Regimen"}
+Before ordering a fine-needle aspiration biopsy (FNAB), referring a patient to surgery, or titrating levothyroxine for a thyroid mass, pause and answer four high-stakes questions:
+
+1. **Has serum TSH been measured *before* ordering an FNAB?** A suppressed TSH demands radionuclide scintigraphy first to detect an autonomously functioning ("hot") nodule. Hot nodules are almost universally benign (`< 1%` malignancy risk) yet frequently yield hypercellular microfollicular aspirates (Bethesda IV) that trigger unnecessary thyroidectomies when biopsied blindly [@haugen_2016; @ross_2016].
+2. **Is a rapidly enlarging, stony-hard neck mass an airway emergency from anaplastic thyroid carcinoma (ATC) or primary thyroid lymphoma?** Stridor, fixed tracheal deviation, or vocal cord palsy requires immediate airway triage and **ultrasound-guided core-needle biopsy**---never blind thyroidectomy and never a limited FNA alone. ATC demands urgent *BRAF* V600E immunohistochemistry, whereas thyroid lymphoma (typically arising in Hashimoto thyroiditis) is cured with chemoimmunotherapy rather than resection [@bible_2021; @stein_2013_lymphoma].
+3. **If medullary thyroid carcinoma (MTC) is suspected or confirmed, have pheochromocytoma and primary hyperparathyroidism been excluded *before* neck surgery?** Operating on an unrecognized pheochromocytoma in Multiple Endocrine Neoplasia type 2 (MEN 2) precipitates lethal intraoperative hypertensive crisis. Measure plasma free or 24-hour urine fractionated metanephrines, check serum calcium/PTH, and order germline *RET* mutation testing on every MTC patient [@wells_2015].
+4. **In a post-thyroidectomy patient with low-risk differentiated thyroid cancer (DTC), is aggressive TSH suppression (`< 0.1 mIU/L`) harming the heart and skeleton without improving survival?** Modern dynamic risk stratification permits de-escalation to physiologic TSH (`0.5--2.0 mIU/L`) in patients achieving an *Excellent Response*, preventing iatrogenic atrial fibrillation, cardioembolic stroke, and osteoporotic fractures [@haugen_2016; @tuttle_2010].
+:::
+
+## Physiological Foundations of Follicular vs. Parafollicular Oncogenesis and TSH-Driven Growth {#sec-thyroid-onc-physiology}
+
+Thyroid nodularity is among the most common clinical findings in internal medicine. High-resolution neck ultrasonography detects incidental thyroid nodules in 20% to 67% of unselected adults, yet over 90% of these lesions are biologically benign [@haugen_2016; @harrison_2022]. In Indonesia, the clinical baseline is further shaped by historical and persistent regional iodine deficiency across mountainous and inland archipelagic populations, which drives a high burden of large non-toxic multinodular goiters (MNG) presenting with tracheal compression or retrosternal extension [@who_2007]. The internist's central challenge is therefore twofold: to identify the minority of clinically significant thyroid malignancies without subjecting the vast majority of patients with benign goiters to avoidable surgery or lifelong iatrogenic thyrotoxicosis, and to steer postoperative oncologic care with physiological precision.
+
+Understanding thyroid neoplasia begins with the embryological and functional dichotomy between the gland's two distinct endocrine cell populations:
+
+* **Thyroid Follicular Epithelial Cells (Endodermal Origin):** These polarized epithelial cells line thyroid follicles, express the **thyroid-stimulating hormone receptor (TSHR)** on their basolateral membrane, actively concentrate iodide via the **sodium-iodide symporter (NIS)**, oxidize and organify iodine via thyroid peroxidase (TPO), and synthesize **thyroglobulin (Tg)** as the protein scaffold for T4 and T3 production [@melmed_2020]. Because well-differentiated tumors derived from these cells---**papillary thyroid carcinoma (PTC)**, **follicular thyroid carcinoma (FTC)**, and **oncocytic (formerly Hürthle cell) carcinoma**---retain varying degrees of TSHR expression, NIS activity, and Tg synthesis, they remain amenable to **TSH-suppressive levothyroxine therapy**, **radioactive iodine ($^{131}\text{I}$ / RAI) ablation**, and **serum Tg tumor surveillance** [@haugen_2016].
+* **Parafollicular C Cells (Neural Crest Origin):** Scattered within the upper-to-middle third of the thyroid lobes, C cells synthesize **calcitonin** and **carcinoembryonic antigen (CEA)**. Crucially, C cells express **neither TSHR nor NIS** and produce **no thyroglobulin**. Consequently, **medullary thyroid carcinoma (MTC)** is completely insensitive to RAI ablation and gains zero benefit from TSH suppression; serum calcitonin and CEA serve as its definitive biomarkers [@wells_2015].
+
+### Chronic Iodine Deficiency, TSH-Driven Hyperplasia, and Multinodular Goiter
+
+When dietary iodine falls chronically below physiologic requirements (`< 150 mcg/day` in non-pregnant adults), intrathyroidal T4 and T3 synthesis declines, removing negative feedback on the anterior pituitary thyrotrophs [@who_2007; @melmed_2020]. Sustained TSH elevation binds basolateral TSHR, activating Gs-protein/adenylyl cyclase/cAMP signaling that promotes follicular hypertrophy and hyperplasia (diffuse non-toxic goiter). Over decades of continuous mitotic stimulation and oxidative stress from hydrogen peroxide generation during hormonogenesis, random somatic mutations accumulate within proliferating follicular clones. Activating point mutations in *TSHR* or *GNAS* confer constitutive, ligand-independent cAMP signaling, allowing discrete nodules to grow and secrete thyroid hormone autonomously. Cycles of focal hyperplasia, central ischemia, hemorrhage, cystic degeneration, and fibrosis remodel the gland into an asymmetric **multinodular goiter (MNG)**---a process that frequently spans decades before patients in rural Indonesian provinces present with obstructive dyspnea or a visible anterior neck mass.
+
+Critically, because constitutive cAMP activation drives *differentiated function* (hormone synthesis and iodide trapping) rather than unchecked malignant invasion, autonomously functioning "hot" nodules almost never harbor thyroid cancer. By contrast, malignant transformation of follicular cells follows distinct oncogenic signaling cascades.
+
+### Molecular Pathways of Follicular Dedifferentiation and RAI Refractoriness
+
+Differentiated thyroid carcinogenesis is governed by largely mutually exclusive driver alterations across two canonical intracellular pathways [@xing_2014; @harrison_2022]:
+
+1. **The MAPK Pathway (RAS--RAF--MEK--ERK Axis) in PTC:** Constitutive MAPK activation is the hallmark of PTC, most frequently triggered by the somatic ***BRAF* V600E** point mutation (40--60% of adult PTC) or ***RET/PTC* chromosomal rearrangements** (common in pediatric and radiation-induced PTC). Strong, sustained MAPK flux suppresses transcriptional regulators of thyroid differentiation (including *NIS*, *TPO*, and *TSHR*), explaining why *BRAF*-mutant PTC exhibits classic nuclear atypia, avid lymphatic spread to cervical nodes, and variably diminished iodine avidity.
+2. **The PI3K/AKT/mTOR Pathway and *RAS*/*PAX8-PPARG* Axis in FTC:** Follicular thyroid carcinoma and encapsulated follicular-variant lesions are enriched for ***RAS* point mutations** (*NRAS*, *HRAS*, *KRAS*), ***PAX8-PPARG* fusions**, and *PIK3CA*/*PTEN* alterations. These drivers favor hematogenous angioinvasion (metastasizing to bone and lung rather than regional lymph nodes) and often preserve follicular architecture closely mimicking benign follicular adenomas---which is why cytology alone cannot distinguish benign adenoma from invasive FTC.
+3. **The "Genetic Duet" (*BRAF* V600E + *TERT* Promoter) and Anaplastic Transformation:** Isolated *BRAF* V600E carries modest independent prognostic weight. However, when *BRAF* V600E or *RAS* co-occurs with a ***TERT* promoter mutation** (*c.-124C>T* or *c.-146C>T*), MAPK-activated ETS transcription factors bind the mutant *TERT* promoter, reactivating telomerase and silencing NIS expression [@xing_2014]. This synergistic duet drives radioiodine-refractory (RAIR) DTC and markedly increases recurrence and mortality. Progressive acquisition of ***TP53*** loss and *PI3K/AKT* or *CTNNB1* mutations culminates in complete loss of follicular polarity and NIS expression, giving rise to **anaplastic thyroid carcinoma (ATC)** [@bible_2021].
+
+### Biological Rationale of TSH Suppression in DTC
+
+Because well-differentiated thyroid cancer cells retain functional TSH receptors, endogenous TSH acts as a trophic growth stimulus for microscopic residual tumor deposits. Administering supraphysiologic doses of oral levothyroxine suppresses pituitary TSH secretion via negative feedback, depriving residual DTC cells of mitogenic cAMP signaling [@haugen_2016]. However, the same excess circulating thyroid hormone binds nuclear thyroid hormone receptors ($\text{TR}\alpha_1$ in myocardium and $\text{TR}\alpha_1/\text{TR}\beta_1$ in bone), accelerating atrial ectopic automaticity (atrial fibrillation) and osteoclastic bone resorption (osteoporosis). Modern thyroid oncology therefore replaces universal lifelong suppression with **risk-adapted, dynamic TSH targeting**.
+
+```{r}
+#| label: fig-tirads-thresholds
+#| fig-cap: "ACR TI-RADS Category Size Thresholds for Surveillance vs. FNAB and Corresponding Malignancy Probability Ranges. Higher sonographic suspicion lowers the FNA diameter cutoff (TR3 >= 2.5 cm, TR4 >= 1.5 cm, TR5 >= 1.0 cm) while TR1 and TR2 nodules require neither biopsy nor routine follow-up."
+#| fig-width: 8.5
+#| fig-height: 4.4
+
+op <- par(no.readonly = TRUE)
+par(mfrow = c(1, 2), mar = c(4.6, 4.4, 3.2, 1.2), oma = c(0, 0, 0.5, 0),
+    family = "sans", cex.axis = 0.85, cex.lab = 0.9, cex.main = 0.95)
+
+cats <- c("TR1\n(0 pts)", "TR2\n(2 pts)", "TR3\n(3 pts)",
+          "TR4\n(4-6 pts)", "TR5\n(>=7 pts)")
+x_pos <- 1:5
+
+# Panel A: Size Thresholds (cm)
+fu_cm  <- c(NA, NA, 1.5, 1.0, 0.5)
+fna_cm <- c(NA, NA, 2.5, 1.5, 1.0)
+
+plot(NA, xlim = c(0.4, 5.6), ylim = c(0, 3.2), xaxt = "n",
+     xlab = "ACR TI-RADS Category", ylab = "Maximum Nodule Diameter (cm)",
+     main = "A. Size Cutoffs: Follow-Up vs. FNAB")
+grid(nx = NA, ny = NULL, col = "grey88", lty = 3)
+axis(1, at = x_pos, labels = cats, tick = FALSE, line = -0.3)
+
+# Shaded "No FNA" zone for TR1-TR2
+rect(0.55, 0.05, 2.45, 2.95, col = rgb(0.88, 0.95, 0.90, 0.7), border = "#2E7D32", lty = 2)
+text(1.5, 1.65, "No FNAB\nNo Routine US\nFollow-Up", col = "#1B5E20", cex = 0.82, font = 2)
+
+# Grouped bars for TR3-TR5
+bw <- 0.28
+for (i in 3:5) {
+  rect(i - bw - 0.03, 0, i - 0.03, fu_cm[i], col = "#5C9EAD", border = "#2B5B66")
+  rect(i + 0.03, 0, i + bw + 0.03, fna_cm[i], col = "#C0392B", border = "#7B241C")
+  text(i - bw/2 - 0.03, fu_cm[i] + 0.12, sprintf("%.1f", fu_cm[i]), cex = 0.78, font = 2, col = "#1F4E5F")
+  text(i + bw/2 + 0.03, fna_cm[i] + 0.12, sprintf("%.1f", fna_cm[i]), cex = 0.78, font = 2, col = "#7B241C")
+}
+legend("topright", legend = c("US Follow-Up Threshold", "FNAB Threshold"),
+       fill = c("#5C9EAD", "#C0392B"), border = c("#2B5B66", "#7B241C"),
+       bty = "n", cex = 0.8)
+box()
+
+# Panel B: Malignancy Probability Ranges (%)
+low_m  <- c(0.2, 0.5, 2.0, 5.0, 20.0)
+high_m <- c(1.5, 2.0, 5.0, 20.0, 45.0)
+mid_m  <- c(0.3, 1.5, 4.8, 9.1, 35.0)
+cols_b <- c("#2E7D32", "#558B2F", "#F9A825", "#EF6C00", "#C62828")
+
+plot(NA, xlim = c(0.4, 5.6), ylim = c(0, 52), xaxt = "n",
+     xlab = "ACR TI-RADS Category", ylab = "Estimated Malignancy Risk (%)",
+     main = "B. Malignancy Risk Range Across TR1-TR5")
+grid(nx = NA, ny = NULL, col = "grey88", lty = 3)
+axis(1, at = x_pos, labels = cats, tick = FALSE, line = -0.3)
+
+for (i in 1:5) {
+  rect(i - 0.25, low_m[i], i + 0.25, high_m[i], col = adjustcolor(cols_b[i], alpha.f = 0.35),
+       border = cols_b[i], lwd = 1.6)
+  segments(i - 0.25, mid_m[i], i + 0.25, mid_m[i], col = cols_b[i], lwd = 3)
+}
+text(1, 5.5, "<2%", cex = 0.78, font = 2, col = "#2E7D32")
+text(2, 6.0, "<2%", cex = 0.78, font = 2, col = "#558B2F")
+text(3, 9.0, "~5%", cex = 0.78, font = 2, col = "#B7791F")
+text(4, 24.0, "5-20%", cex = 0.78, font = 2, col = "#BF360C")
+text(5, 48.5, ">20-35%+", cex = 0.78, font = 2, col = "#B71C1C")
+legend("topleft", legend = c("Expected Risk Range", "Typical Cohort Point Est."),
+       lty = c(NA, 1), pch = c(22, NA), lwd = c(1.5, 3),
+       pt.bg = c("grey80", NA), col = c("grey30", "grey20"),
+       bty = "n", cex = 0.78)
+box()
+
+par(op)
+```
+
+```{r}
+#| label: fig-tg-surveillance
+#| fig-cap: "Longitudinal Thyroglobulin (Tg) Surveillance Trajectories and the Anti-Tg Antibody (TgAb) Interference Trap in Post-Thyroidectomy DTC. Panel A contrasts flat undetectable Tg (Excellent Response) against slowly drifting Biochemical Incomplete Response and exponential Structural Recurrence (short Tg doubling time). Panel B demonstrates how rising TgAb causes falsely undetectable immunometric Tg despite active tumor progression."
+#| fig-width: 8.5
+#| fig-height: 4.4
+
+op <- par(no.readonly = TRUE)
+par(mfrow = c(1, 2), mar = c(4.6, 4.5, 3.2, 4.0), oma = c(0, 0, 0.5, 0),
+    family = "sans", cex.axis = 0.85, cex.lab = 0.88, cex.main = 0.93)
+
+months <- c(0, 6, 12, 18, 24, 30, 36, 42, 48)
+
+# Panel A: Tg Trajectories (TgAb-negative patients)
+tg_exc <- rep(0.15, length(months))
+tg_bio <- c(1.2, 1.4, 1.5, 1.7, 1.9, 2.0, 2.1, 2.3, 2.4)
+tg_str <- c(0.8, 1.2, 2.0, 3.4, 5.8, 9.8, 16.5, 27.0, 44.0)
+
+plot(months, tg_str, type = "o", pch = 17, lwd = 2.4, col = "#C62828",
+     ylim = c(0, 48), xlab = "Months Post-Total Thyroidectomy + RAI",
+     ylab = "Unstimulated Serum Tg (ng/mL)",
+     main = "A. Tg Patterns (TgAb-Negative)")
+grid(col = "grey88", lty = 3)
+lines(months, tg_bio, type = "o", pch = 15, lwd = 2.2, col = "#EF6C00", lty = 2)
+lines(months, tg_exc, type = "o", pch = 16, lwd = 2.4, col = "#2E7D32")
+
+abline(h = 0.2, col = "#2E7D32", lty = 3)
+abline(h = 1.0, col = "#EF6C00", lty = 3)
+text(34, 41, "Structural Recurrence\n(Tg-DT ~8 mo)", col = "#B71C1C", cex = 0.76, font = 2)
+text(34, 6.2, "Biochemical Incomplete\n(Tg 1-3 ng/mL, US neg)", col = "#BF360C", cex = 0.74, font = 2)
+text(28, 2.8, "Excellent (<0.2 ng/mL)", col = "#1B5E20", cex = 0.74, font = 2, pos = 1)
+
+legend("topleft",
+       legend = c("Structural Recurrence", "Biochemical Incomplete", "Excellent Response"),
+       col = c("#C62828", "#EF6C00", "#2E7D32"),
+       lty = c(1, 2, 1), pch = c(17, 15, 16), lwd = 2.2, bty = "n", cex = 0.75)
+
+# Panel B: TgAb Interference Trap (Dual Axis)
+tg_false <- c(0.15, 0.14, 0.16, 0.15, 0.14, 0.15, 0.16, 0.15, 0.18)
+tgab_rise <- c(40, 48, 65, 95, 140, 205, 285, 340, 395)
+
+plot(months, tg_false, type = "o", pch = 16, lwd = 2.2, col = "#1565C0",
+     ylim = c(0, 5.0), xlab = "Months Post-Thyroidectomy",
+     ylab = "Measured IMA Tg (ng/mL) [Falsely Flat]",
+     main = "B. The TgAb Interference Trap")
+grid(col = "grey88", lty = 3)
+
+par(new = TRUE)
+plot(months, tgab_rise, type = "o", pch = 18, lwd = 2.5, col = "#8E24AA",
+     axes = FALSE, xlab = "", ylab = "", ylim = c(0, 450))
+axis(4, col = "#8E24AA", col.axis = "#6A1B9A")
+mtext("Serum TgAb Titer (IU/mL)", side = 4, line = 2.6, col = "#6A1B9A", cex = 0.84)
+
+rect(22, 15, 47, 125, col = rgb(1, 0.96, 0.88, 0.9), border = "#E65100")
+text(34.5, 70, "TRAP: IMA Tg reads <0.2\nRising TgAb signals\noccult nodal recurrence!",
+     col = "#BF360C", cex = 0.72, font = 2)
+legend("topleft",
+       legend = c("IMA Tg (False Negative)", "Rising TgAb (True Surrogate)"),
+       col = c("#1565C0", "#8E24AA"), pch = c(16, 18), lwd = 2.2, bty = "n", cex = 0.75)
+
+par(op)
+```
+
+---
+
+## Clinical Presentation, Triage, Reporting Templates, and Diagnostic Workflow {#sec-thyroid-onc-workflow}
+
+Most thyroid nodules are asymptomatic and discovered either on routine neck palpation or incidentally on carotid Doppler, chest CT, or cervical spine MRI. Detailed neck palpation maneuvers, the Pemberton sign for thoracic inlet obstruction, clinical thyrotoxicosis/hypothyroidism scoring, cervical lymph node level anatomy (Levels I--VII), and neck ultrasound probe acquisition techniques are covered in the dedicated Physical Examination (`neck_exam.qmd`) and Neck Ultrasonography (`neck_USG.qmd`) chapters [@siminoski_1995; @pemberton_1946; @robbins_2002; @som_1999]. In the internal medicine clinic or ward, the internist's priority is translating bedside red flags and imaging into rapid, safe diagnostic triage:
+
+* **High-Suspicion Clinical Red Flags (`~7-fold` higher malignancy likelihood):** Rapid enlargement over weeks, stony-hard consistency, fixation to trachea or strap muscles, persistent hoarseness or vocal cord paresis, dysphagia/stridor, ipsilateral cervical lymphadenopathy, childhood head-and-neck irradiation, or first-degree family history of MTC/MEN 2 or papillary thyroid cancer [@haynes_2015; @pynnonen_2017; @nccn_thyroid_2024].
+* **First-Line Mandatory Test---Serum TSH:** Every patient with a palpable or sonographically confirmed thyroid nodule requires a **serum TSH** level before any biopsy decision [@haugen_2016].
+  * If **TSH is subnormal/suppressed** (`< 0.4 mIU/L`), obtain Free T4 (and Free T3 if FT4 is normal) plus a **radionuclide thyroid scan** ($^{99\text{m}}\text{Tc}$-pertechnetate or $^{123}\text{I}$). Autonomous "hot" nodules are managed for hyperthyroidism (see `endocrinology/thyroid_function_emergencies.qmd`) and **do not require FNAB**; only cold/isofunctioning nodules on the scan undergo ACR TI-RADS-guided FNAB.
+  * If **TSH is normal or elevated**, proceed directly to high-resolution **neck ultrasound (thyroid + bilateral cervical nodal compartments Levels II--VI)** and score each nodule using **ACR TI-RADS** [@tessler_2017]. Notice that serum thyroglobulin (Tg) has **no role** in the initial diagnostic workup of an intact thyroid nodule because benign goiter, thyroiditis, and cancer all elevate Tg; routine basal calcitonin screening of all nodules is likewise not endorsed by ATA/NCCN guidelines unless MTC or MEN 2 is clinically suspected [@haugen_2016; @nccn_thyroid_2024].
+
+### Structured Clinical Reporting Templates
+
+::: {.panel-tabset}
+
+#### 1. Nodule Risk & FNAB Order
+```text
+OUTPATIENT ENDOCRINE NOTE -- THYROID NODULE RISK STRATIFICATION
+Patient: [Name / Age / Sex] | Date: [YYYY-MM-DD]
+History Red Flags: [None / Rapid growth / Hoarseness / Dysphagia / Neck radiation / FH MTC or PTC]
+Physical Exam Summary: [Palpable lobe/size, mobility, tracheal deviation, cervical LAD; ref neck_exam.qmd]
+
+BIOCHEMICAL TRIAGE (Pre-Biopsy Gate):
+- Serum TSH: [___ mIU/L] (Ref 0.4--4.0) | FT4: [___ ng/dL] (if TSH abnormal)
+- Scintigraphy (only if TSH low): [Not indicated / Performed: Hot vs Cold]
+
+THYROID & NECK ULTRASOUND (ACR TI-RADS, Tessler 2017):
+- Index Nodule Location: [Right / Left / Isthmus; upper/mid/lower pole]
+- Dimensions (L x W x H): [___ x ___ x ___ cm] | Volume (0.52*L*W*H): [___ mL]
+- ACR TI-RADS Points:
+  * Composition: [Cystic 0 / Spongiform 0 / Mixed 1 / Solid 2] = [__]
+  * Echogenicity: [Anechoic 0 / Hyper-Iso 1 / Hypoechoic 2 / Very hypoechoic 3] = [__]
+  * Shape: [Wider-than-tall 0 / Taller-than-wide 3] = [__]
+  * Margin: [Smooth/Ill-defined 0 / Lobulated-Irregular 2 / ETE 3] = [__]
+  * Echogenic Foci: [None/Comet-tail 0 / Macrocalc 1 / Rim 2 / Punctate 3] = [__]
+- TOTAL SCORE: [__ pts] -> Category: [TR1 / TR2 / TR3 / TR4 / TR5]
+- Cervical Lymph Nodes (Levels II--VI): [No suspicious nodes / Suspicious node at Level __, ___ cm]
+
+CLINICAL PLAN:
+[ ] No FNAB, No Routine US Follow-Up (TR1/TR2 or below follow-up cutoff)
+[ ] Active US Surveillance in [12 / 24] months (below FNA cutoff)
+[ ] ORDER US-Guided FNAB of [Index Nodule / Suspicious LN + FNA-Tg washout]
+    - Anticoagulation/Antiplatelet check: [Reviewed; low bleeding risk, hold only if high risk]
+    - Cytology Reporting Requested: 2023 Bethesda System (Categories I--VI)
+```
+
+#### 2. Bethesda Cytology & Surgical Referral
+```text
+CYTOLOGY INTERPRETATION & SURGICAL REFERRAL NOTE
+Patient: [Name / Age / Sex] | Index Nodule: [Lobe, ___ cm, ACR TI-RADS TR__]
+FNAB Date & Pathology ID: [Date / Lab ID]
+
+2023 BETHESDA SYSTEM CLASSIFICATION:
+- Category: [I Nondiagnostic / II Benign / III AUS (Nuclear vs Other) / IV Follicular Neoplasm (Oncocytic Y/N) / V Suspicious / VI Malignant]
+- Implied Risk of Malignancy (ROM): [___%]
+- Clinical-Sonographic Concordance: [Concordant / Discordant -> review slides & repeat FNA]
+
+INDONESIAN RESOURCE-ADAPTED ACTION PLAN:
+- Molecular Classifier (Afirma/ThyroSeq): [Not available under BPJS / Self-pay declined]
+- Decision:
+  [ ] Bethesda I: Repeat US-guided FNAB (2--3 passes, ROSE if available)
+  [ ] Bethesda II: US surveillance at [12--24 mo]; NO LT4 suppression therapy
+  [ ] Bethesda III (AUS): [Repeat US-FNAB in 3 mo / Diagnostic lobectomy if TR5 or Nuclear Atypia]
+  [ ] Bethesda IV (FN): Refer Surgical Oncology for Diagnostic Lobectomy (or Total if >4 cm/bilateral)
+  [ ] Bethesda V/VI (PTC/FTC): Refer Surgical Oncology for [Lobectomy vs Total Thyroidectomy +/- CND]
+  [ ] Bethesda V/VI (Suspected MTC): URGENT pre-op Plasma/Urine Metanephrines, Ca/PTH, Calcitonin, CEA, Germline RET BEFORE any surgery!
+  [ ] Suspected ATC/Lymphoma: URGENT ENT Airway Eval + Core-Needle Biopsy (BRAF V600E IHC + Lymphoma panel)
+```
+
+#### 3. Post-Op DTC Staging & TSH Plan
+```text
+POST-THYROIDECTOMY ONCOLOGY CARE PLAN (DTC)
+Patient: [Name / Age / Sex] | Surgery Date & Extent: [Lobectomy / Total Thyroidectomy +/- CND/LND]
+Histopathology: [PTC (classic/tall-cell/fvPTC) / FTC / Oncocytic] | Size: [___ cm]
+Staging & Pathology Risk Factors:
+- AJCC 8th Ed TNM: [pT__ pN__ cM__] | Stage: [I / II / III / IV]
+- Extrathyroidal Extension: [None / Microscopic / Gross] | Margins: [R0 / R1]
+- Vascular Invasion: [None / <4 foci / >=4 foci] | Positive LNs: [__/__, largest ___ cm, ENE Y/N]
+
+ATA INITIAL RECURRENCE RISK STRATIFICATION:
+[ ] Low Risk (<5%)  [ ] Intermediate Risk (5--20%)  [ ] High Risk (>20%)
+
+RADIOIODINE (I-131 / RAI) DECISION & INDONESIA QUEUE PLAN:
+[ ] RAI NOT Indicated (ATA Low Risk, ESTIMABL2 concordant)
+[ ] RAI Selective / Recommended: Target Dose [30 mCi ablation / 100--150 mCi adjuvant-therapy]
+    - Nuclear Medicine Referral Sent to: [Center]; Est. Queue: [___ months]
+    - Prep Method: [Thyroid Hormone Withdrawal 3--4 wks (BPJS standard) vs rhTSH]
+    - Pre-RAI Checklist: 2-wk Low-Iodine Diet (<50 mcg/d), Negative b-hCG, >=2 mo since IV CT contrast
+
+LEVOTHYROXINE & TSH TARGET (Risk-Benefit Adjusted):
+- Comorbidities: [Age >=60 / Atrial Fibrillation / CAD / Postmenopausal Osteoporosis T <= -2.5]
+- Initial TSH Target: [<0.1 mIU/L (High) / 0.1--0.5 mIU/L (Int) / 0.5--2.0 mIU/L (Low)]
+- Prescription: Levothyroxine [___ mcg] PO once daily (60 min before breakfast, separate from Ca/Fe by 4 h)
+- Surveillance Due at 6--12 Months: TSH, FT4, unstimulated Tg, TgAb (same assay), Neck US
+```
+
+#### 4. Post-Op Hypoparathyroidism & RLN Ward Note
+```text
+POST-THYROIDECTOMY WARD SAFETY MONITORING NOTE (POD 0--2)
+Patient: [Name / Age / Sex] | Procedure: [Total Thyroidectomy +/- Central Neck Dissection]
+
+1. AIRWAY & NECK HEMATOMA CHECK (q2h x 12h, then q4h):
+   - Neck circumference/swelling: [Soft / Tense hematoma -> BEDSIDE SUTURE RELEASE!]
+   - Voice & Airway: [Clear / Hoarse (suspect RLN injury) / Stridor (suspect bilateral RLN palsy -> ENT/ICU)]
+
+2. EARLY PARATHYROID & CALCIUM PROTOCOL (ref nephrology/divalent_ions.qmd for acute tetany):
+   - Post-Op 4-Hour or POD 1 AM Intact PTH: [___ pg/mL]
+     * PTH >= 15 pg/mL: Low risk; routine oral Ca if mild dip.
+     * PTH < 10--15 pg/mL: High risk of symptomatic hypocalcemia -> START PROPHYLAXIS NOW.
+   - Serum Corrected Ca / Ionized Ca: [___ mg/dL / ___ mmol/L] | Mg: [___ mg/dL] | PO4: [___ mg/dL]
+   - Bedside Neuromuscular Signs: [Paresthesia / Chvostek / Trousseau / QTc on ECG: ___ ms]
+
+3. POST-OP ORDERS:
+   - Prophylactic/Maintenance Oral Regimen: Calcium Carbonate [1,000 mg elemental BID-TID with meals]
+     + Calcitriol [0.25--0.5 mcg PO BID] (separate calcium from morning levothyroxine by >= 4 hours!)
+   - Magnesium Repletion if Mg < 1.8 mg/dL (hypomagnesemia blocks PTH secretion/action).
+   - Discharge Readiness: Stable/rising Ca >= 8.0 mg/dL without IV rescue x 24 h; outpatient Ca/PTH in 1--2 wks.
+```
+
+:::
+
+### Bedside Diagnostic Triage Flowchart
+
+```{mermaid}
+flowchart LR
+    A["Palpable or Incidental<br/>Thyroid Nodule"] --> B{"Airway Red Flags?<br/>Rapid Growth / Stridor<br/>Hard Fixed Mass"}
+    B -->|"Yes"| C["Urgent ENT Airway Eval<br/>+ US Core-Needle Biopsy<br/>(ATC vs Lymphoma)"]
+    B -->|"No"| D["Measure Serum TSH<br/>(Mandatory Gate)"]
+    D -->|"TSH Suppressed<br/>< 0.4 mIU/L"| E["Check FT4/FT3 +<br/>Radionuclide Scan<br/>(Tc-99m or I-123)"]
+    E -->|"Hot Nodule"| F["Treat Hyperthyroidism<br/>NO FNAB Needed"]
+    E -->|"Cold / Iso Nodule"| G["Neck US + ACR TI-RADS<br/>+ Cervical LN Map"]
+    D -->|"TSH Normal / High"| G
+    G -->|"Below FNA Cutoff<br/>or TR1/TR2"| H["Reassure or Serial<br/>US Surveillance"]
+    G -->|"Meets FNA Cutoff<br/>(TR3-TR5)"| I["US-Guided FNAB<br/>Bethesda 2023 Report"]
+```
+
+---
+
+## Classification Matrices: ACR TI-RADS and 2023 Bethesda System {#sec-thyroid-classifications}
+
+Standardized risk stratification requires pairing sonographic architecture (**ACR TI-RADS**) with cytological morphology (**2023 Bethesda System**). While the 2015 ATA guideline uses a pattern-recognition system with slightly higher pooled sensitivity (89% vs. 84%), **ACR TI-RADS** uses an additive point system that achieves substantially higher specificity (67% vs. 46%) and reduces unnecessary benign biopsies by roughly 20--30%---a decisive advantage in high-volume Indonesian clinics where endemic multinodular goiter is pervasive [@tessler_2017; @castellana_2020].
+
+| Sonographic Feature Category | 0 Points | 1 Point | 2 Points | 3 Points |
+| :--- | :--- | :--- | :--- | :--- |
+| **Composition**^a^ | Cystic / almost completely cystic; Spongiform | Mixed cystic and solid | Solid or almost completely solid | --- |
+| **Echogenicity**^a^ | Anechoic | Hyperechoic or isoechoic (relative to thyroid) | Hypoechoic (darker than thyroid) | Very hypoechoic (darker than strap muscles) |
+| **Shape**^a^ | Wider-than-tall (transverse view) | --- | --- | Taller-than-wide (AP > transverse diameter) |
+| **Margin**^a^ | Smooth; Ill-defined | --- | Lobulated or irregular | Extrathyroidal extension (ETE) |
+| **Echogenic Foci**^b^ | None or large comet-tail artifacts | Macrocalcifications | Peripheral (rim) calcifications | Punctate echogenic foci (microcalcifications) |
+
+: ACR TI-RADS Point-Scoring Matrix Across Five Sonographic Feature Categories (`@tessler_2017`).^a^ Choose one option per category. ^b^ Choose all applicable echogenic foci and sum their points. {#tbl-acr-tirads .striped .hover tbl-colwidths="[18,22,20,20,20]"}
+
+Summing the points across all five categories yields five risk tiers (@tbl-tirads-tiers). Note two critical operational rules: first, **no more than two nodules** with the highest TI-RADS scores meeting size criteria should be biopsied in a multinodular gland; second, **suspicious cervical lymph nodes** (loss of fatty hilum, round shape, cystic change, punctate microcalcifications, peripheral vascularity) warrant FNAB with needle-washout thyroglobulin (FNA-Tg) or calcitonin regardless of the primary thyroid nodule's diameter [@tessler_2017; @haugen_2016].
+
+| ACR TI-RADS Tier | Total Points | Estimated Malignancy Risk | Follow-Up US Threshold | FNAB Threshold |
+| :--- | :--- | :--- | :--- | :--- |
+| **TR1 (Benign)** | 0 points | `< 2%` (`~0.3%`) | None | No FNAB |
+| **TR2 (Not Suspicious)** | 2 points | `< 2%` (`~1.5%`) | None | No FNAB |
+| **TR3 (Mildly Suspicious)** | 3 points | `~5%` (2--5%) | `$\ge$ 1.5 cm` (US at 1, 3, 5 yrs) | `$\ge$ 2.5 cm` |
+| **TR4 (Moderately Suspicious)** | 4--6 points | 5--20% (`~9%`) | `$\ge$ 1.0 cm` (US at 1, 2, 3, 5 yrs) | `$\ge$ 1.5 cm` |
+| **TR5 (Highly Suspicious)** | `$\ge$ 7 points` | `> 20%` (typical 35%+) | `$\ge$ 0.5 cm` (annual US x 5 yrs) | `$\ge$ 1.0 cm` |
+
+: ACR TI-RADS Risk Tiers, Implied Malignancy Rates, and Diameter Thresholds for Surveillance vs. FNAB (`@tessler_2017`). {#tbl-tirads-tiers .striped .hover tbl-colwidths="[18,14,18,26,24]"}
+
+### The 2023 Bethesda System for Reporting Thyroid Cytopathology
+
+The third edition of the Bethesda System (2023) streamlined reporting by assigning a **single standardized name** to each of the six categories (retiring duplicate terms such as "FLUS" and "Suspicious for Follicular Neoplasm"), aligned terminology with the 2022 WHO classification ("follicular nodular disease", "oncocytic neoplasm"), subclassified Bethesda III into **AUS-nuclear atypia** (higher malignancy risk) versus **AUS-other**, and updated implied Risks of Malignancy (ROM) [@ali_2023]. In resource-rich centers, indeterminate aspirates (Bethesda III and IV) are triaged with commercial genomic classifiers (*Afirma GSC*, *ThyroSeq v3*) to avoid unnecessary diagnostic surgery. Because these assays cost several thousand US dollars and are **not covered by BPJS Kesehatan in Indonesia**, internists must master the pragmatic sonographic-cytologic integration detailed in @tbl-bethesda-2023.
+
+| Bethesda 2023 Category | Mean ROM (Range)^a^ | Cytologic Essence | Standard Management (ATA/NCCN) | Indonesian Pragmatic Strategy (No Molecular Panel) |
+| :--- | :--- | :--- | :--- | :--- |
+| **I. Nondiagnostic** | 13% (5--20%) | `< 6` groups of 10 follicular cells; cyst fluid only; obscuring blood | Repeat US-guided FNAB | Repeat US-FNAB with onsite adequacy check if available; if persistently nondiagnostic + TR4/TR5, consider core biopsy or lobectomy |
+| **II. Benign** | 4% (2--7%) | Follicular nodular disease (colloid/adenomatoid); Hashimoto or subacute thyroiditis | Clinical & US follow-up (interval based on TI-RADS) | Repeat US in 12--24 mo (earlier if TR5 discordant!); avoid LT4 suppression; surgery/RFA only if symptomatic compressive goiter |
+| **III. Atypia of Undetermined Significance (AUS)** | 22% (13--30%) | Subdivided into **AUS-nuclear atypia** (higher ROM) vs. **AUS-other** (architectural/oncocytic) | Repeat FNA, molecular testing, diagnostic lobectomy, or surveillance | Repeat US-FNAB at 3 mo (resolves ~50% to Bethesda II). If **repeat AUS**, **AUS-nuclear atypia**, or **TR5/size > 3--4 cm**, refer for **diagnostic lobectomy** |
+| **IV. Follicular Neoplasm (FN)** | 30% (23--34%) | Crowded microfollicles; specify if **oncocytic** type (capsular/vascular invasion requires histology) | Molecular profiling or diagnostic lobectomy | Verify TSH was not low (rule out hot adenoma); proceed directly to **diagnostic lobectomy** (total thyroidectomy if > 4 cm or bilateral) |
+| **V. Suspicious for Malignancy (SM)** | 74% (67--83%) | Features highly suspicious for PTC, MTC, lymphoma, or metastasis, short of definitive criteria | Lobectomy or total thyroidectomy (molecular optional) | Surgical referral for lobectomy vs. total thyroidectomy; if suspicious for MTC/lymphoma, perform serum calcitonin or core biopsy first |
+| **VI. Malignant** | 97% (97--100%) | Definitive PTC, high-grade DTC, MTC, ATC, lymphoma, or metastasis | Surgical resection (DTC/MTC); chemoimmunotherapy (lymphoma); rapid triage (ATC) | Proceed directly to histotype-specific definitive care; ensure pre-op cervical LN mapping (Levels II--VI) for all DTC/MTC |
+
+: The 2023 Bethesda System for Reporting Thyroid Cytopathology: Updated Names, Implied Risk of Malignancy (ROM), and Indonesian Resource-Adapted Management (`@ali_2023; @nccn_thyroid_2024`). ^a^ROM values include Noninvasive Follicular Thyroid Neoplasm with Papillary-Like Nuclear Features (NIFTP). {#tbl-bethesda-2023 .striped .hover tbl-colwidths="[16,13,20,24,27]"}
+
+---
+
+## Comparative Matrix of Thyroid Cancer Histotypes {#sec-thyroid-histotypes}
+
+Clinical behavior, metastatic route, biomarker selection, and therapeutic responsiveness diverge dramatically across thyroid malignancies. Conflating these histotypes leads to catastrophic errors---such as administering RAI for MTC or performing mutilating thyroidectomy for primary thyroid lymphoma.
+
+| Histotype (% of Cases) | Cell of Origin | Primary Spread Route | Key Driver Mutations | Tumor Marker & RAI Avidity | Prognosis & Core Therapy |
+| :--- | :--- | :--- | :--- | :--- | :--- |
+| **Papillary (PTC)** (80--85%) | Follicular epithelium | **Lymphatic** (central Level VI $\to$ lateral Levels II--IV) | *BRAF* V600E (40--60%), *RET/PTC*, *RAS*, *NTRK*; *TERT* worsens risk | **Tg** (+ TgAb); **RAI-avid** (reduced in *BRAF*+*TERT*) | 10-yr survival `> 95%`; Lobectomy/Total thyroidectomy, selective RAI, risk-adapted TSH suppression |
+| **Follicular (FTC)** (10--15%)^a^ | Follicular epithelium | **Hematogenous** (bone, lung; nodal spread rare) | *RAS* (30--45%), *PAX8-PPARG*, *PIK3CA*, *PTEN*, *TERT* | **Tg** (+ TgAb); **RAI-avid** | 10-yr survival 85--90% (lower in widely invasive); Surgery (dx needs capsular/vascular invasion), selective RAI |
+| **Oncocytic (Hürthle)** (3--5%) | Follicular epithelium (mitochondria-rich) | **Hematogenous** & lymphatic | Mitochondrial DNA mutations, chromosomal haploidization, *TERT* | **Tg** (+ TgAb); **Often poor RAI avidity** (FDG-PET avid) | More aggressive than classic FTC; Total thyroidectomy for invasive disease, consider RAI/FDG-PET surveillance |
+| **Medullary (MTC)** (2--4%) | **Parafollicular C cells** (neural crest) | Early **lymphatic** & hematogenous (liver, lung, bone) | **Germline *RET*** (25%: MEN 2A/2B); **Somatic *RET* M918T** (~60% sporadic) | **Calcitonin & CEA**; **NO RAI avidity**; NO TSH suppression | 10-yr survival ~75--85% (stage-dependent); Total thyroidectomy + Level VI CND (exclude pheo first!); selpercatinib/vandetanib if advanced |
+| **Anaplastic (ATC)** (`< 2%`) | Dedifferentiated follicular cell | Explosive local invasion (trachea, vessels) + distant | *TP53*, *TERT*, *BRAF* V600E (~40%), *RAS*, *PIK3CA* | None useful; **NO RAI avidity** (all Stage IV at dx) | Median survival 4--6 mo (improved with *BRAF*-targeted tx); Airway triage, **core biopsy + rapid *BRAF* IHC**, dabrafenib+trametinib, palliative care |
+| **Primary Thyroid Lymphoma** (`< 2%`) | Intrathyroidal B lymphocytes (Hashimoto background) | Rapid diffuse neck mass + systemic nodal spread | B-cell clonal rearrangement (DLBCL 60--70%, MALT 10--30%) | LDH, beta-2 microglobulin; **NO RAI avidity** | 5-yr survival 75--90% (stage-dependent); **Core biopsy + flow cytometry/IHC**; **R-CHOP chemo +/- RT** (**NO thyroidectomy!**) |
+
+: Comparative Clinicopathologic Matrix of Primary Thyroid Malignancies (`@haugen_2016; @wells_2015; @bible_2021; @stein_2013_lymphoma; @nccn_thyroid_2024`). ^a^Higher relative proportion of FTC occurs in chronically iodine-deficient regions. {#tbl-histotypes .striped .hover tbl-colwidths="[15,14,17,18,16,20]"}
+
+---
+
+## Quantitative Thyroid Oncology Assessment: 4 Worked Bedside Equations {#sec-thyroid-equations}
+
+Precision thyroid care depends on four bedside quantitative calculations that directly determine biopsy eligibility, progression detection, metastatic velocity, and safe hormone titration.
+
+### 1. ACR TI-RADS Composite Point Calculation and Microcarcinoma Cutoff
+
+A 42-year-old euthyroid woman (TSH 1.9 mIU/L) undergoes neck ultrasound revealing a solitary right mid-pole nodule measuring $1.2 \times 1.0 \times 0.9\text{ cm}$ with the following features: completely **solid**, **very hypoechoic** (darker than the adjacent sternohyoid muscle), **taller-than-wide** on transverse view, **lobulated margin**, and multiple **punctate echogenic foci**. No suspicious cervical lymph nodes are present.
+
+$$\text{TI-RADS Score} = \text{Composition} + \text{Echogenicity} + \text{Shape} + \text{Margin} + \text{Echogenic Foci}$$
+
+$$\text{TI-RADS Score} = 2 + 3 + 3 + 2 + 3 = 13\text{ points} \longrightarrow \textbf{TR5 (Highly Suspicious, } \ge 7\text{ points)}$$
+
+* **Clinical Decision at 1.2 cm:** Because the maximum diameter ($1.2\text{ cm}$) meets the TR5 FNAB threshold ($\ge 1.0\text{ cm}$), **US-guided FNAB is indicated** [@tessler_2017].
+* **Contrast with Subcentimeter Microcarcinoma:** If the identical 13-point TR5 nodule measured only $0.8 \times 0.7 \times 0.6\text{ cm}$ (`< 1.0 cm`) without extrathyroidal extension or suspicious nodes, **immediate FNAB is NOT recommended** by ACR TI-RADS; instead, initiate annual ultrasound surveillance (or structured active surveillance if biopsy-proven low-risk papillary microcarcinoma) [@tessler_2017; @ito_2014].
+
+### 2. Thyroid Nodule Ellipsoid Volume and ATA Significant Growth Threshold
+
+A 50-year-old man with a biopsy-proven benign (Bethesda II) colloid nodule in a multinodular goiter returns for 18-month ultrasound follow-up. Baseline measurements were $L_1 = 1.8\text{ cm}$, $W_1 = 1.4\text{ cm}$, $H_1 = 1.2\text{ cm}$. Current measurements are $L_2 = 2.2\text{ cm}$, $W_2 = 1.7\text{ cm}$, $H_2 = 1.4\text{ cm}$. Does this meet the ATA threshold for **significant growth** requiring repeat FNAB?
+
+$$V = \frac{\pi}{6} \times L \times W \times H \approx 0.52 \times L \times W \times H$$
+
+1. **Baseline Volume ($V_1$):**
+   $$V_1 = 0.52 \times 1.8 \times 1.4 \times 1.2 = 0.52 \times 3.024 = 1.57\text{ mL}$$
+2. **Follow-Up Volume ($V_2$):**
+   $$V_2 = 0.52 \times 2.2 \times 1.7 \times 1.4 = 0.52 \times 5.236 = 2.72\text{ mL}$$
+3. **Relative Percentage Growth:**
+   $$\Delta L = \frac{2.2 - 1.8}{1.8} \times 100\% = +22.2\%\ (+4\text{ mm}); \quad \Delta W = \frac{1.7 - 1.4}{1.4} \times 100\% = +21.4\%\ (+3\text{ mm})$$
+   $$\Delta V = \frac{2.72 - 1.57}{1.57} \times 100\% = +73.2\%$$
+
+* **ATA Criterion Check:** Significant growth is defined as a **$\ge 20\%$ increase in at least two nodule dimensions (with a minimum absolute increase of 2 mm)** OR a **$> 50\%$ increase in total volume** [@haugen_2016]. Because this nodule satisfies *both* criteria ($+22.2\%$ and $+21.4\%$ linear growth, and $+73.2\%$ volume expansion), **repeat US-guided FNAB is indicated** to exclude a false-negative initial biopsy.
+
+### 3. Calcitonin and Thyroglobulin Doubling Time (DT)
+
+A 54-year-old man who underwent total thyroidectomy and bilateral central neck dissection for sporadic MTC has persistent biochemical disease. Serial basal serum calcitonin values (measured on the same assay) rise from $C_1 = 80\text{ pg/mL}$ to $C_2 = 260\text{ pg/mL}$ over $\Delta t = 8\text{ months}$. Calculate the calcitonin doubling time ($DT$):
+
+$$DT = \frac{\ln(2) \times \Delta t}{\ln(C_2 / C_1)}$$
+
+$$DT = \frac{0.6931 \times 8}{\ln(260 / 80)} = \frac{5.545}{\ln(3.25)} = \frac{5.545}{1.1787} = 4.70\text{ months}$$
+
+* **Prognostic & Therapeutic Impact:** In MTC, a calcitonin (or CEA) doubling time **$< 6\text{ months}$** identifies highly aggressive progression associated with ~25% 5-year survival, mandating immediate full restaging (contrast CT neck/chest, triphasic liver CT/MRI, bone imaging) and evaluation for systemic therapy [@wells_2015; @barbet_2005]. Conversely, a $DT > 24\text{ months}$ predicts indolent disease (`> 95%` 5--10-year survival) managed by observation alone. The exact same formula calculates **thyroglobulin doubling time (Tg-DT)** in TgAb-negative DTC, where $\text{Tg-DT} < 12\text{ months}$ strongly predicts structural progression and poor survival.
+
+### 4. Post-Thyroidectomy TSH Suppression Levothyroxine Dose and Comorbidity De-Escalation
+
+A 68-year-old postmenopausal woman weighing $60\text{ kg}$ undergoes total thyroidectomy for ATA High-Risk PTC (pT3bN1b with gross extrathyroidal extension). Calculate her initial suppressive levothyroxine dose, and determine her dose adjustment if she later develops paroxysmal atrial fibrillation and osteoporosis (DXA lumbar spine T-score $-2.7$):
+
+1. **Initial Suppressive Dose (Target TSH $< 0.1\text{ mIU/L}$):** Standard replacement after total thyroidectomy is $\approx 1.6\text{ mcg/kg/day}$, whereas full TSH suppression typically requires $2.0\text{--}2.2\text{ mcg/kg/day}$:
+   $$\text{Initial Dose} = 60\text{ kg} \times 2.0\text{ mcg/kg/day} = 120\text{ mcg/day} \longrightarrow \text{Prescribe } \mathbf{125\text{ mcg/day}}$$
+2. **Risk-Benefit Adjustment for AF & Osteoporosis:** Chronic TSH $< 0.1\text{ mIU/L}$ triples the risk of atrial fibrillation and accelerates cortical/trabecular bone loss in postmenopausal women [@haugen_2016]. Once AF and osteoporosis are identified:
+   * If structural disease persists, relax target TSH cautiously from `< 0.1` to **`0.1--0.5 mIU/L`** (reduce dose by ~15--20%, e.g., **$100\text{ mcg/day}$**), add beta-blockade/anticoagulation per $\text{CHA}_2\text{DS}_2\text{-VASc}$, and initiate calcium 1,200 mg/day + vitamin D 1,000 IU/day + bisphosphonate therapy.
+   * If she achieves an *Excellent Response* on dynamic restaging, de-escalate target TSH fully to **`0.5--2.0 mIU/L`** ($\approx 1.5\text{--}1.6\text{ mcg/kg/day}$, i.e., **$88\text{--}100\text{ mcg/day}$**), rechecking TSH/FT4 in 6--8 weeks.
+
+---
+
+## Evidence-Based Management of Benign Goiter, DTC, MTC, and ATC {#sec-thyroid-management}
+
+### Benign Nodules and Non-Toxic Multinodular Goiter (MNG)
+
+In Indonesia, large euthyroid MNGs are frequently encountered in general medicine clinics. Management follows four firm principles:
+
+* **Observation:** Asymptomatic, cytologically benign (Bethesda II) nodules and euthyroid goiters require only periodic ultrasound surveillance (e.g., 12--24 months, lengthening or stopping if stable) [@haugen_2016].
+* **Why Levothyroxine Suppression Is Obsolete for Benign Goiter:** Older clinical habits of prescribing levothyroxine to "shrink" benign thyroid nodules are **explicitly discouraged** by ATA and European guidelines. Randomized trials show minimal, clinically insignificant volume reduction (mostly in iodine-deficient areas, where nodules regrow once LT4 stops) at the price of a substantial excess of atrial fibrillation, left ventricular hypertrophy, and osteoporotic fractures [@haugen_2016].
+* **Surgical Indications:** Lobectomy (for unilateral symptomatic nodule) or total thyroidectomy (for bilateral compressive MNG) is indicated for **tracheal compression or stridor**, **dysphagia**, **substernal/retrosternal extension** (confirmed by non-contrast neck/chest CT), or severe cosmetic disfigurement.
+* **Minimally Invasive Thermal & Chemical Ablation:** For symptomatic benign **predominantly cystic** nodules recurring after aspiration, ultrasound-guided **Percutaneous Ethanol Ablation (PEA)** after a single benign FNA achieves `> 80%` durable volume reduction. For symptomatic benign **solid** nodules in patients wishing to avoid surgery, **Radiofrequency Ablation (RFA)**---requiring **two separate benign (Bethesda II) FNA confirmations** beforehand---achieves 60--85% volume reduction while preserving native thyroid function [@papini_2020]. RFA is increasingly available at major Indonesian tertiary centers (Jakarta, Surabaya, Bali) as an out-of-pocket or selected referral option.
+
+### Differentiated Thyroid Cancer (DTC): Surgery, Selective RAI, and Dynamic Risk Stratification
+
+#### Surgical Extent: Lobectomy vs. Total Thyroidectomy
+For localized, intrathyroidal DTC measuring **1--4 cm** without extrathyroidal extension (cT1b--T2), clinically negative lymph nodes (cN0), no contralateral nodules, and no prior neck irradiation, **thyroid lobectomy alone** achieves equivalent disease-specific survival to total thyroidectomy while eliminating the risk of permanent hypoparathyroidism and preserving endogenous thyroid function in many patients [@haugen_2016; @nccn_thyroid_2024]. **Total thyroidectomy** is reserved for tumors **$> 4\text{ cm}$**, gross extrathyroidal extension, clinical nodal metastasis (cN1a/cN1b), distant metastasis, bilateral disease, aggressive histologic variants (tall cell, hobnail, columnar, poorly differentiated), or when postoperative RAI ablation is clearly anticipated. Therapeutic neck dissection is performed only for biopsy-proven or clinically involved nodal compartments.
+
+#### ATA Initial Recurrence Risk and Selective Radioiodine ($^{131}\text{I}$ / RAI)
+Postoperative histopathology stratifies DTC into three initial recurrence risk tiers that directly govern RAI eligibility [@haugen_2016; @nccn_thyroid_2024]:
+
+1. **ATA Low Risk (`< 5%` recurrence):** Intrathyroidal PTC, complete resection, no vascular invasion, cN0 (or $\le 5$ microscopic nodal metastases `< 0.2 cm`), no aggressive histology, minimally invasive FTC with `< 4` foci of vascular invasion. **RAI is NOT routinely indicated** (confirmed by the ESTIMABL2 trial [@leboulleux_2022]). Recognizing low-risk patients in Indonesia is vital: withholding unnecessary RAI protects patients from sialadenitis, nasolacrimal duct stenosis, and secondary malignancy while immediately relieving severe **nuclear medicine waiting-list bottlenecks** for high-risk patients who genuinely need I-131!
+2. **ATA Intermediate Risk (5--20% recurrence):** Microscopic extrathyroidal extension, aggressive histology, vascular invasion, `> 5` positive lymph nodes (or any node `0.2--3.0 cm`), or multifocal papillary microcarcinoma with extrathyroidal extension and *BRAF* V600E. **RAI is selectively considered** (30--100 mCi based on postoperative unstimulated Tg and neck US).
+3. **ATA High Risk (`> 20%` recurrence):** Gross extrathyroidal extension, incomplete tumor resection (R1/R2), distant metastases, any metastatic lymph node `$\ge$ 3 cm`, extensive vascular invasion ($\ge 4$ foci in FTC), or inappropriately elevated postoperative Tg suggestive of distant disease. **RAI is strongly recommended** (100--150 mCi adjuvant/therapeutic; up to 150--200 mCi for distant metastases, with dosimetry considered in older adults or renal impairment).
+
+#### Practical RAI Preparation and Navigating Indonesian Nuclear Medicine Queues
+Effective I-131 uptake requires **TSH elevation (`> 30 mIU/L`)** to upregulate NIS transcription plus intrathyroidal iodine depletion [@nccn_thyroid_2024]:
+
+* **Thyroid Hormone Withdrawal (THW) vs. rhTSH:** Recombinant human TSH (**rhTSH**, thyrotropin alfa 0.9 mg IM on days 1 and 2, followed by I-131 on day 3) maintains euthyroidism and quality of life with equivalent remnant ablation efficacy [@mallick_2012]. However, because rhTSH is expensive and rarely covered by BPJS Indonesia, **THW (withholding levothyroxine for 3--4 weeks post-total thyroidectomy until serum TSH `> 30 mIU/L`)** remains the Indonesian standard of care. Counsel patients on transient hypothyroid fatigue, constipation, and driving safety during withdrawal, and avoid THW in frail cardiac patients whenever possible.
+* **Two-Week Low-Iodine Diet (`< 50 mcg/day`):** Enforce strict avoidance of iodized salt (switch to non-iodized kosher/sea-free salt), seafood, seaweed (*rumput laut*), dairy, egg yolks, soy products, and multivitamins for 10--14 days prior to I-131. Verify a **minimum 2-month washout** after any intravenous iodinated CT contrast (and check for amiodarone exposure), and document a **negative pregnancy test** in all women of childbearing potential (`RAI is strictly contraindicated in pregnancy and lactation`).
+* **Managing Long RAI Queues in Indonesia:** When a patient with intermediate- or high-risk DTC faces a 3- to 9-month waiting list at a regional nuclear medicine center (e.g., RSCM Jakarta, RSHS Bandung, RSUP Prof. Ngoerah Denpasar, or RSUD Dr. Soetomo Surabaya), **do NOT leave the patient hypothyroid** during the wait! Immediately initiate **suppressive levothyroxine** (`TSH < 0.1` for high risk; `0.1--0.5` for intermediate risk), perform baseline neck US and Tg/TgAb at 6--12 weeks post-op to exclude resectable gross nodal disease, and commence the 3--4 week THW protocol *only* once a confirmed I-131 admission date is scheduled.
+
+#### Dynamic Risk Stratification and Response-to-Therapy TSH Targets
+Six to twelve months after initial surgery ($\pm$ RAI), every DTC patient must be restaged using **Dynamic Risk Stratification** combining neck ultrasound, unstimulated (or stimulated) serum Tg, and TgAb (@tbl-dynamic-risk) [@tuttle_2010; @haugen_2016]. This dynamic reassessment overrides initial staging when determining long-term TSH targets.
+
+| Dynamic Response Category | Biochemical & Imaging Criteria (Post-Total Thyroidectomy + RAI)^a^ | Recurrence / Persistence Risk | Target TSH Range (mIU/L) | Surveillance & Clinical Action |
+| :--- | :--- | :--- | :--- | :--- |
+| **Excellent Response** | Negative neck US AND unstimulated Tg `< 0.2 ng/mL` (or stimulated Tg `< 1 ng/mL`) AND undetectable TgAb | 1--4% recurrence (`< 1%` death) | **0.5--2.0** (de-escalate even if initially intermediate risk!) | Annual TSH, Tg, TgAb; neck US every 2--3 yrs (or stop US if persistently NED) |
+| **Indeterminate Response** | Nonspecific imaging findings OR unstimulated Tg `0.2--< 1.0 ng/mL` (stimulated `1--< 10 ng/mL`) OR stable/declining TgAb | 15--20% eventually develop structural disease | **0.1--0.5** (relax to `0.5--2.0` if AF/osteoporosis) | Repeat Tg, TgAb, and neck US every 6--12 mo; reclassify over time |
+| **Biochemical Incomplete Response** | Negative imaging AND unstimulated Tg `$\ge$ 1.0 ng/mL` (or stimulated Tg `$\ge$ 10 ng/mL`) OR **rising TgAb** | ~20% develop structural disease; 30% remit spontaneously | **0.1--0.5** (consider `< 0.1` if Tg rising rapidly & low CV/bone risk) | Serial Tg/TgAb q6mo (calculate Tg-DT); cross-sectional CT/FDG-PET if Tg `> 10` or rapidly rising |
+| **Structural Incomplete Response** | Biopsy-proven or radiologically definite locoregional or distant structural disease (any Tg/TgAb) | 50--85% persistent; highest mortality risk | **`< 0.1`** (relax to `0.1--0.5` only if severe AF/fragility) | Surgical resection if operable; I-131 if RAI-avid; **lenvatinib/sorafenib** if progressive RAIR-DTC |
+
+: ATA Dynamic Risk Stratification (Response-to-Therapy) Matrix and Long-Term TSH Targets (`@haugen_2016; @tuttle_2010`). ^a^After total thyroidectomy *without* RAI, unstimulated Tg typically remains low and stable (`< 1--2.5 ng/mL`) and trend stability plus negative neck US defines Excellent Response. {#tbl-dynamic-risk .striped .hover tbl-colwidths="[18,28,16,18,20]"}
+
+### Medullary Thyroid Carcinoma (MTC)
+
+Approximately 75% of MTC cases are sporadic and 25% are hereditary (MEN 2A, MEN 2B, or Familial MTC) caused by autosomal dominant germline *RET* proto-oncogene mutations [@wells_2015]. Detailed MEN 2 screening schedules and prophylactic pediatric thyroidectomy thresholds are covered in `endocrinology/nets_men_aps.qmd`. For the internist encountering an adult with MTC:
+
+1. **Mandatory Preoperative Safety Bundle:** Measure **basal serum calcitonin**, **CEA**, **neck ultrasound (Levels II--VI)**, **serum calcium and PTH** (exclude primary hyperparathyroidism), and **plasma free metanephrines or 24-hour urine fractionated metanephrines** (exclude pheochromocytoma). If pheochromocytoma is found, it **MUST be resected first** after alpha- then beta-adrenergic blockade! Order **germline *RET* testing** on *every* patient with MTC regardless of family history (~7% of apparently sporadic cases harbor occult germline mutations). If calcitonin exceeds `500 pg/mL`, obtain contrast CT neck/chest, triphasic liver CT/MRI, and bone imaging before surgery.
+2. **Definitive Surgery:** **Total thyroidectomy + bilateral central (Level VI) lymph node dissection** is standard for all MTC `$\ge$ 1 cm` or bilateral disease, with therapeutic lateral neck dissection when lateral nodes are involved [@wells_2015; @nccn_thyroid_2024].
+3. **Postoperative Management:** Start physiologic replacement levothyroxine targeting **euthyroid TSH (`0.5--2.0 mIU/L`)**---never suppress TSH and never administer RAI. Measure calcitonin and CEA at 3 months post-op; if elevated, compute **calcitonin/CEA doubling time** to guide surveillance versus systemic *RET*-selective (**selpercatinib**) or multikinase (**vandetanib, cabozantinib**) therapy for progressive structural disease [@hadoux_2023; @wells_2012].
+
+### Anaplastic Thyroid Carcinoma (ATC) vs. Primary Thyroid Lymphoma
+
+An elderly patient presenting with a stony-hard anterior neck mass doubling in size over 2--6 weeks, accompanied by hoarseness, dysphagia, or stridor, constitutes an **endocrine oncology emergency**. Two radically different diseases produce this exact phenotype:
+
+* **Anaplastic Thyroid Carcinoma (ATC):** Always classified as **AJCC Stage IV** (IVA intrathyroidal, IVB gross extrathyroidal/nodal, IVC distant metastases) [@bible_2021]. Secure airway evaluation with ENT/anesthesia immediately (avoid elective tracheostomy unless impending asphyxiation, as tumor fungation around stomas degrades quality of life). Perform **ultrasound-guided core-needle biopsy** rather than FNA alone to ensure sufficient tissue for immunohistochemistry and **rapid *BRAF* V600E testing** (IHC turnaround 24--72 hours). If ***BRAF* V600E-positive**, combination **dabrafenib + trametinib** produces dramatic, rapid responses (ORR ~56--69%) that can shrink unresectable Stage IVB tumors to resectability [@subbiah_2018]. Engage palliative care at diagnosis to align airway, feeding, and end-of-life goals.
+* **Primary Thyroid Lymphoma:** Typically Diffuse Large B-Cell Lymphoma (DLBCL) or extranodal marginal zone (MALT) lymphoma arising in a gland with chronic **Hashimoto thyroiditis** (high anti-TPO antibodies) [@stein_2013_lymphoma]. **Thyroidectomy does NOT improve survival** and increases airway/RLN morbidity; definitive treatment is systemic **R-CHOP chemoimmunotherapy** ($\pm$ involved-site radiotherapy), which frequently melts the obstructing mass within days of starting corticosteroids and rituximab-based chemotherapy.
+
+---
+
+## Complex Clinical Syndromes, Special Populations, and Indonesian Clinic Pitfalls {#sec-thyroid-complex}
+
+### The Anti-Thyroglobulin Antibody (TgAb) Interference Trap
+
+Roughly **20--25% of DTC patients** harbor circulating **anti-thyroglobulin antibodies (TgAb)** (compared with ~10% of the general population), which bind endogenous thyroglobulin and mask epitopes recognized by standard two-site **immunometric assays (IMA)** [@spencer_2011; @haugen_2016]. This creates a dangerous **false-negative Tg readout**: a patient with bulky cervical nodal recurrence may report an "undetectable" Tg `< 0.2 ng/mL` solely because TgAb interferes with the assay (@fig-tg-surveillance, Panel B).
+
+* **Mandatory Rule:** **NEVER order serum Tg without simultaneous serum TgAb**, and always run serial assays at the **same laboratory using the same assay platform**.
+* **Using TgAb as a Surrogate Tumor Marker:** In TgAb-positive patients, follow the quantitative TgAb trend. A `> 50%` decline in TgAb over 6--12 months predicts low recurrence risk; **stable or rising TgAb titers** indicate persistent or recurrent disease and mandate high-resolution neck ultrasonography (with FNA-Tg washout of suspicious nodes, which is largely unaffected by serum TgAb) or cross-sectional imaging/FDG-PET. Where available, **liquid chromatography--tandem mass spectrometry (LC-MS/MS)** digests antibodies via trypsin prior to Tg quantification and bypasses TgAb interference.
+
+### Active Surveillance of Low-Risk Papillary Thyroid Microcarcinoma ($\le 1.0\text{ cm}$)
+
+Pioneered by **Kuma Hospital in Japan**, prospective long-term cohorts demonstrate that adult patients with intrathyroidal, unifocal papillary microcarcinoma ($\le 1.0\text{ cm}$, cT1aN0M0) located away from the trachea and recurrent laryngeal nerve groove exhibit remarkably low 10-year progression rates (~8% growth $\ge 3\text{ mm}$, ~3.8% novel nodal metastasis, and **zero cancer-specific deaths**) [@ito_2014]. Notably, **older patients (`$\ge$ 60 years`) have the lowest progression rate**, making them ideal candidates for active surveillance (high-resolution neck US every 6--12 months), whereas younger patients (`< 40 years`) carry higher progression risk and often prefer early lobectomy. In Indonesia, active surveillance should be offered *only* when reliable ultrasound follow-up and patient adherence can be guaranteed.
+
+### Thyroid Nodules and Thyroid Cancer in Pregnancy
+
+* **Evaluation:** Check serum TSH (using trimester-specific reference ranges) and perform neck ultrasound. **US-guided FNAB is completely safe in every trimester** [@alexander_2017].
+* **Strict Contraindications:** Radionuclide scintigraphy ($^{99\text{m}}\text{Tc}$ / $^{123}\text{I}$) and **therapeutic $^{131}\text{I}$ RAI are strictly contraindicated** during pregnancy and breastfeeding due to fetal thyroid ablation and radiation teratogenicity. Defer pregnancy for at least 6 months after RAI therapy.
+* **Timing of Surgery:** Newly diagnosed DTC discovered during pregnancy does not worsen maternal prognosis when surgery is **deferred until postpartum**; monitor with neck US each trimester and operate in the **second trimester** only if the tumor grows significantly (`> 20%` in two dimensions or `> 50%` volume) or develops new cervical nodal metastases [@alexander_2017]. Maintain pre-pregnancy levothyroxine TSH targets (typically requiring a 25--30% dose increase upon positive pregnancy test).
+
+### Early Post-Thyroidectomy Hypoparathyroidism and Recurrent Laryngeal Nerve (RLN) Injury
+
+Transient hypoparathyroidism complicates 20--30% of total thyroidectomies (permanent in 1--3%) due to parathyroid devascularization or inadvertent resection, and severe hypocalcemia may be amplified by **hungry bone syndrome** in patients with longstanding Graves thyrotoxicosis or vitamin D deficiency [@orloff_2018; @shoback_2008; @khan_2022].
+
+* **Proactive PTH-Guided Prevention Protocol:** Measure **intact PTH** at 1--4 hours postoperatively (or POD 1 morning) alongside corrected/ionized calcium and serum magnesium [@orloff_2018].
+  * If **post-op PTH $< 10\text{--}15\text{ pg/mL}$**, initiate prophylactic **oral calcium carbonate** (1,000--2,000 mg elemental calcium/day in divided doses with meals) plus **calcitriol** (0.25--0.5 mcg twice daily) *before* paresthesias or carpopedal spasm occur.
+  * Correct concurrent **hypomagnesemia** (`Mg < 1.8 mg/dL`), which impairs residual PTH secretion and end-organ responsiveness.
+  * Instruct patients to **separate calcium supplements from morning levothyroxine by at least 4 hours** to prevent levothyroxine malabsorption.
+  * For acute symptomatic tetany, seizures, laryngospasm, or QTc prolongation requiring **intravenous calcium gluconate**, follow the complete electrolyte emergency protocol in `nephrology/divalent_ions.qmd`.
+* **RLN Palsy Surveillance:** Unilateral RLN injury produces hoarseness and aspiration risk; **bilateral RLN injury** causes acute inspiratory stridor immediately post-extubation and constitutes an airway emergency requiring reintubation/ENT intervention.
+
+### High-Yield Clinical Pitfalls in Indonesian Internal Medicine Practice
+
+::: {.callout-warning title="Four Recurring Pitfalls in Indonesian Thyroid Clinics"}
+1. **Biopsying Without a Prior Serum TSH:** Ordering FNAB on a 2.5 cm nodule in a patient with unrecognized subclinical hyperthyroidism (`TSH 0.06 mIU/L`) frequently yields a cellular Bethesda IV aspirate and sends a benign toxic adenoma to unnecessary lobectomy.
+2. **Operating on Primary Thyroid Lymphoma or Asymptomatic Colloid Goiter:** Performing debulking thyroidectomy on a rapidly growing neck mass in an older patient with Hashimoto thyroiditis exposes the patient to tracheal/RLN injury for a lymphoma that melts rapidly with R-CHOP chemotherapy.
+3. **Lifelong Aggressive TSH Suppression (`< 0.1 mIU/L`) in Low-Risk DTC:** Failing to de-escalate levothyroxine after an *Excellent Response* in postmenopausal or elderly patients precipitates avoidable atrial fibrillation, cardioembolic stroke, and hip/vertebral fractures.
+4. **Ordering IV Contrast Neck CT Shortly Before Planned RAI:** Performing a contrast-enhanced CT neck/chest without coordinating with nuclear medicine floods the thyroid iodide pool and delays I-131 ablation by at least **2 months**. Use high-resolution neck ultrasound or non-contrast CT/MRI whenever pre-RAI imaging is needed.
+:::
+
+---
+
+## Thyroid Oncology Pharmacotherapy, Surveillance Protocol, and Dual-Coding Mnemonics {#sec-thyroid-pharma}
+
+Therapeutic selection in thyroid oncology must balance international evidence with realistic access under Indonesia's national health insurance (**BPJS Kesehatan / Formularium Nasional [FORNAS]**) (@tbl-pharma-thyroid-onc).
+
+| Agent / Class | Core Clinical Indication | Standard Dosing & Practical Rules | Major Toxicities & Monitoring | Indonesian Formulary (BPJS / FORNAS) Reality |
+| :--- | :--- | :--- | :--- | :--- |
+| **Levothyroxine (LT4)** | Post-op replacement (MTC / low-risk DTC) or TSH suppression (Int/High DTC) | Replacement ~1.6 mcg/kg/d; Suppression ~2.0--2.2 mcg/kg/d. Take fasting 60 min pre-breakfast; separate from Ca/Fe/PPI by 4 h | Atrial fibrillation, angina, bone loss/fracture if TSH `< 0.1`; check TSH/FT4 q6--8wk until stable | **Widely available & covered by BPJS** (50 mcg, 100 mcg tablets); main challenge is tablet brand switching (recheck TSH 6--8 wk after switch) |
+| **Radioactive Iodine ($^{131}\text{I}$ / RAI)** | Selective remnant ablation (30 mCi) or adjuvant/therapeutic DTC (100--150 mCi) | Requires TSH `> 30 mIU/L`, 2-wk low-iodine diet, negative pregnancy test, `$\ge$ 2 mo` post-IV contrast | Acute sialadenitis (use sour candies/hydration), transient bone marrow suppression, secondary malignancy (`> 600 mCi`) | **Covered by BPJS** at tertiary nuclear medicine centers, but **long waiting lists (3--9+ mo)**; prepare predominantly via **THW** |
+| **Recombinant Human TSH (rhTSH / Thyrotropin alfa)** | Euthyroid preparation for RAI ablation or stimulated Tg testing | 0.9 mg IM on Days 1 & 2; I-131 on Day 3 (or stimulated Tg on Day 5) | Mild nausea/headache; avoids hypothyroid morbidity & lowers whole-body radiation | **Not routinely covered by BPJS**; high out-of-pocket cost & scarce supply; reserve for cardiac/frail/hypopituitary patients |
+| **Calcium Carbonate + Calcitriol** | Post-thyroidectomy hypoparathyroidism prophylaxis & maintenance | CaCO3 1,000--2,000 mg elemental/d (with meals) + Calcitriol 0.25--0.5 mcg BID | Hypercalciuria, nephrolithiasis, soft-tissue calcification if over-treated; target Ca low-normal (`8.0--8.5 mg/dL`) | **Widely available & covered by BPJS**; monitor Ca, PO4, Mg, albumin, and 24-h urine Ca in chronic cases |
+| **Lenvatinib / Sorafenib** (VEGFR-TKIs) | Progressive, symptomatic **RAI-refractory (RAIR) DTC** | Lenvatinib 24 mg PO daily (preferred first-line, SELECT); Sorafenib 400 mg PO BID (DECISION) | Severe **hypertension** (~68%), proteinuria, hand-foot skin reaction, diarrhea, QT prolongation, fistula/bleeding | **Very limited BPJS coverage** (restricted oncology referral / special access or self-pay); strict BP & urine protein monitoring mandatory |
+| **Dabrafenib + Trametinib** (BRAF + MEK inh.) | ***BRAF* V600E-mutant ATC** (resectable neoadjuvant or Stage IVB/IVC) | Dabrafenib 150 mg PO BID + Trametinib 2 mg PO daily | Pyrexia syndrome, fatigue, cardiomyopathy (check LVEF), ocular toxicity, transaminitis | **Not covered by BPJS**; requires rapid *BRAF* V600E IHC + oncology compassionate/private access; counsel families early |
+| **Selpercatinib / Vandetanib / Cabozantinib** | Progressive structural **MTC** (Selpercatinib preferred if *RET*-mutant) | Selpercatinib 160 mg PO BID (`$\ge$ 50 kg`); Vandetanib 300 mg PO daily | Selpercatinib: hypertension, AST/ALT rise, QTc. Vandetanib: **QTc prolongation / Torsades**, rash, diarrhea | **Not covered by BPJS**; accessible only via private/clinical trial channels; manage local control with surgery/EBRT & symptomatic care |
+
+: Thyroid Oncology Pharmacotherapy Matrix with Monitoring Requirements and Indonesian BPJS Formulary Realities (`@haugen_2016; @schlumberger_2015; @subbiah_2018; @hadoux_2023; @orloff_2018`). {#tbl-pharma-thyroid-onc .striped .hover tbl-colwidths="[16,18,22,22,22]"}
+
+### Structured Post-Thyroidectomy Surveillance Schedule (DTC)
+
+| Follow-Up Window | Mandatory Clinical & Laboratory Tests | Imaging & Oncology Decisions |
+| :--- | :--- | :--- |
+| **POD 0--2 (Inpatient Ward)** | Intact PTH (4 h post-op or POD 1 AM), corrected/ionized Ca, Mg, PO4; voice & neck hematoma checks | Start oral CaCO3 + calcitriol if PTH `< 10--15 pg/mL`; start suppressive/replacement LT4 immediately unless scheduled for immediate THW-RAI within 4 weeks |
+| **6--12 Weeks Post-Op** | TSH, FT4, unstimulated Tg + TgAb, Ca/PTH (if on supplements); review final pathology | Assign ATA Initial Risk (Low/Int/High); finalize RAI eligibility; adjust LT4 to initial TSH target |
+| **6--12 Months Post-Op** | TSH, FT4, unstimulated Tg + TgAb (same lab/assay); stimulated Tg only if indicated | High-resolution **neck ultrasound (thyroid bed + Levels II--VI)**; assign **Dynamic Risk Category** & de-escalate TSH if Excellent Response |
+| **Years 2--5+ (Long-Term)** | Excellent: annual TSH, Tg, TgAb. Incomplete: q6mo TSH, Tg, TgAb (track Tg-DT) | Excellent: neck US q2--3y (or discontinue after 5 yrs NED). Incomplete/Rising TgAb: neck US q6--12m, FNA-Tg washout, CT chest/neck or FDG-PET |
+
+: Longitudinal Post-Thyroidectomy Monitoring Protocol for Differentiated Thyroid Cancer (`@haugen_2016; @nccn_thyroid_2024; @orloff_2018`). {#tbl-surveillance-protocol .striped .hover tbl-colwidths="[20,38,42]"}
+
+### Dual-Coding Master Mnemonics
+
+1. **Visual Mnemonic --- "T-S-H Before the Needle" (Initial Nodule Gatekeeper):** Picture a **T**raffic light hanging over the biopsy needle: **T**SH normal/high = green light to ultrasound/TI-RADS; **S**uppressed TSH = amber caution light $\to$ **H**ot scan (scintigraphy) first so you never stab an autonomous hot adenoma!
+2. **Visual Mnemonic --- "S-V-T-R-P" (The 5 High-Point ACR TI-RADS Red Flags):** Imagine a malignant nodule as a **Sharp Vertical Pointed Rock**: **S**olid (+2), **V**ery hypoechoic (+3), **T**aller-than-wide (+3), **R**ough/irregular margin (+2) or ETE (+3), **P**unctate microcalcifications (+3).
+3. **Visual Mnemonic --- "P-R-E-O-P M-T-C" (Medullary Thyroid Cancer Safety Bundle):** **P**heochromocytoma excluded first (metanephrines), ***R***ET germline tested in everyone, **E**valuate Ca/PTH (exclude PHPT), **O**perate total thyroidectomy + central Level VI nodes, **P**ass on RAI and TSH suppression (C cells lack NIS and TSHR!).
+4. **Visual Mnemonic --- "A-B-C-D" of Dynamic DTC Surveillance:** **A**ntibodies (always pair TgAb with Tg---rising TgAb = hidden recurrence), **B**asal/stimulated Tg trajectory (calculate Tg-DT), **C**ervical ultrasound (bed + Levels II--VI), **D**e-escalate TSH (`0.5--2.0`) once *Excellent Response* is achieved to save the heart and bones.
+5. **Visual Mnemonic --- "C-O-R-E" for the Rapidly Enlarging Elderly Neck Mass:** **C**all ENT for airway patency, **O**btain core-needle biopsy (never FNA alone, never blind thyroidectomy), **R**apid *BRAF* V600E IHC for ATC (dabrafenib + trametinib), **E**xclude Hashimoto-associated lymphoma (R-CHOP cures without a scalpel).
+
+---
+
+## Landmark Trials, Key Controversies, and Clinical Decision Algorithms {#sec-thyroid-evidence}
+
+Modern thyroid oncology has shifted decisively toward **de-escalation for low-risk disease** and **precision targeted therapy for aggressive disease**, anchored by seven landmark clinical studies (@tbl-evidence-thyroid-onc).
+
+| Study / Guideline | Population & Design | Intervention vs. Comparator | Key Quantitative Outcome | Practice-Changing Takeaway |
+| :--- | :--- | :--- | :--- | :--- |
+| **ACR TI-RADS & Meta-Analysis** (`@tessler_2017; @castellana_2020`) | 12 studies, 14,867 thyroid nodules | ACR TI-RADS vs. 2015 ATA US criteria | Pooled sens 84% vs 89%; **spec 67% vs 46%**; 20--30% fewer benign FNAs | Higher specificity cuts unnecessary biopsies in MNG-prevalent populations like Indonesia |
+| **ESTIMABL2** (`@leboulleux_2022`) | 776 low-risk DTC patients post-total thyroidectomy (Phase 3 RCT) | **No RAI** vs. 30 mCi (1.1 GBq) RAI + rhTSH | 3-yr event-free survival: **95.6% vs 95.9%** (noninferior, diff `-0.3%`) | Safely omits RAI in ATA low-risk DTC, sparing toxicity and reducing nuclear medicine queues |
+| **HiLo Trial** (`@mallick_2012`) | 438 DTC patients post-total thyroidectomy (2x2 factorial RCT) | **30 mCi vs 100 mCi** RAI; **rhTSH vs THW** | Ablation success: 85.0% vs 88.9% (noninferior); rhTSH 87.1% vs THW 86.7% | Low-dose 30 mCi matches 100 mCi for remnant ablation with far fewer side effects |
+| **Kuma Hospital Cohort** (`@ito_2014`) | 1,235 low-risk papillary microcarcinomas ($\le 1\text{ cm}$) | **Active surveillance** (serial US) vs. immediate surgery | 10-yr growth $\ge 3\text{ mm}$: **8.0%**; nodal mets: **3.8%**; **0 cancer deaths** | Validates active surveillance for intrathyroidal PTMC, especially in adults `$\ge$ 60 yrs` |
+| **SELECT Trial** (`@schlumberger_2015`) | 392 progressive RAI-refractory DTC patients (Phase 3 RCT) | **Lenvatinib** 24 mg/d vs. placebo | Median PFS: **18.3 vs 3.6 mo** (HR 0.21, $P < 0.001$); ORR 64.8% | Establishes lenvatinib as preferred first-line VEGFR-TKI for progressive RAIR-DTC |
+| **ZETA & LIBRETTO-531** (`@wells_2012; @hadoux_2023`) | Advanced/metastatic MTC (Phase 3 RCTs) | Vandetanib vs placebo (ZETA); **Selpercatinib** vs MKI (LIBRETTO-531) | ZETA PFS 30.5 vs 19.3 mo; LIBRETTO-531 12-mo PFS **86.8% vs 65.7%** (HR 0.28) | Selpercatinib is superior and better tolerated first-line therapy in *RET*-mutant MTC |
+| **ROAR Basket Trial** (`@subbiah_2018`) | *BRAF* V600E-mutant ATC (Phase 2) | **Dabrafenib + Trametinib** | Confirmed ORR **56--69%**; 12-mo OS **~50--80%** (vs historical `< 20%`) | Mandates urgent *BRAF* V600E testing at diagnosis in every ATC patient |
+
+: Landmark Diagnostic and Therapeutic Trials Shaping Contemporary Thyroid Oncology. {#tbl-evidence-thyroid-onc .striped .hover tbl-colwidths="[18,18,20,22,22]"}
+
+### Four Active Clinical Controversies
+
+1. **Lobectomy vs. Total Thyroidectomy for 1--4 cm Low-Risk DTC:** While ATA and NCCN endorse lobectomy to lower hypoparathyroidism and RLN risk, total thyroidectomy simplifies postoperative Tg interpretation and avoids potential completion surgery if occult high-risk pathology (vascular invasion, aggressive histology) is uncovered on final paraffin section. Shared decision-making must weigh surgical volume and patient access to long-term follow-up.
+2. **Omitting RAI in Low-Risk DTC (ESTIMABL2) in Developing Health Systems:** Although ESTIMABL2 proves oncologic noninferiority without RAI, critics note that intact thyroid remnants complicate Tg interpretation and require high-quality serial ultrasonography. In Indonesia, where nuclear medicine capacity is strictly bottlenecked, adhering to ESTIMABL2 is both evidence-based and ethically essential to prioritize intermediate- and high-risk patients.
+3. **Active Surveillance of Papillary Microcarcinoma vs. Early Lobectomy:** In Japan, structured ultrasound registries ensure near-perfect follow-up adherence. In Indonesian rural or archipelagic settings where patients may be lost to follow-up for years, a single low-morbidity lobectomy by an experienced surgeon may remain more pragmatic than indefinite surveillance for younger patients (`< 40 years`).
+4. **Duration and Depth of TSH Suppression in Elderly Patients:** Observational data increasingly suggest that maintaining TSH `< 0.1 mIU/L` beyond 3--5 years in patients without structural progression yields diminishing oncologic returns while steadily accruing cardiovascular and fracture mortality, driving a modern shift toward earlier de-escalation to `0.1--0.5` or `0.5--2.0 mIU/L`.
+
+### Master Clinical Decision Algorithms
+
+#### Algorithm 1: Thyroid Nodule Initial Workup (TSH, Scintigraphy, ACR TI-RADS)
+
+```{mermaid}
+flowchart LR
+    A1["Thyroid Nodule<br/>Detected"] --> B1["Measure Serum TSH"]
+    B1 -->|"TSH < 0.4 mIU/L"| C1["Check FT4/FT3 +<br/>Tc-99m or I-123 Scan"]
+    C1 -->|"Hot Nodule"| D1["Benign Toxic Adenoma<br/>NO FNAB; Treat Hyperthyroidism"]
+    C1 -->|"Cold / Iso Nodule"| E1["High-Res Neck US<br/>Score ACR TI-RADS"]
+    B1 -->|"TSH Normal or High"| E1
+    E1 -->|"TR1 or TR2"| F1["No FNAB<br/>No Routine Follow-Up"]
+    E1 -->|"TR3 >= 2.5 cm<br/>TR4 >= 1.5 cm<br/>TR5 >= 1.0 cm"| G1["US-Guided FNAB<br/>(Max 2 Nodules)"]
+    E1 -->|"Below FNA Cutoff<br/>(Above FU Cutoff)"| H1["Serial Neck US<br/>TR3-TR5 Protocol"]
+```
+
+#### Algorithm 2: Bethesda 2023 Category I--VI Action Pathway (with Indonesian Pragmatic Branch)
+
+```{mermaid}
+flowchart LR
+    A2["Bethesda 2023<br/>Cytology Result"] --> B2["Cat I Nondiagnostic<br/>or Cat II Benign"]
+    A2 --> C2["Cat III AUS or<br/>Cat IV Follicular Neoplasm"]
+    A2 --> D2["Cat V Suspicious or<br/>Cat VI Malignant"]
+    B2 -->|"Cat I"| E2["Repeat US-FNAB<br/>(Core if Repeat I + TR5)"]
+    B2 -->|"Cat II"| F2["US Surveillance 12-24 mo<br/>(NO LT4 Suppression)"]
+    C2 -->|"Cat III AUS<br/>(Indonesia No Molecular)"| G2["Repeat US-FNAB at 3 mo<br/>Lobectomy if Repeat AUS<br/>or Nuclear Atypia / TR5"]
+    C2 -->|"Cat IV FN<br/>(Confirm TSH Not Low)"| H2["Diagnostic Lobectomy<br/>(Total if > 4 cm / Bilateral)"]
+    D2 -->|"DTC"| I2["Pre-Op Neck US Map<br/>Lobectomy vs Total"]
+    D2 -->|"MTC / ATC / Lymphoma"| J2["Histotype Safety Path<br/>(See Algorithm 4)"]
+```
+
+#### Algorithm 3: Post-Thyroidectomy DTC Risk Stratification, RAI Selection, & Dynamic TSH Targets
+
+```{mermaid}
+flowchart LR
+    A3["Post-Total Thyroidectomy<br/>DTC Pathology"] --> B3["ATA Low Risk<br/>(< 5% Recurrence)"]
+    A3 --> C3["ATA Intermediate Risk<br/>(5-20% Recurrence)"]
+    A3 --> D3["ATA High Risk<br/>(> 20% Recurrence)"]
+    B3 --> E3["Omit RAI (ESTIMABL2)<br/>TSH 0.5-2.0 mIU/L"]
+    C3 --> F3["Selective RAI 30-100 mCi<br/>(THW Queue Bridge LT4)<br/>Initial TSH 0.1-0.5"]
+    D3 --> G3["RAI 100-150 mCi<br/>(2-wk LID, TSH > 30)<br/>Initial TSH < 0.1"]
+    E3 --> H3["6-12 mo Dynamic Restage<br/>(US + Tg + TgAb)"]
+    F3 --> H3
+    G3 --> H3
+    H3 -->|"Excellent Response"| I3["De-escalate TSH<br/>to 0.5-2.0 mIU/L"]
+    H3 -->|"Biochem / Structural<br/>Incomplete"| J3["Maintain Suppressed TSH<br/>+ US/CT/PET +/- TKI"]
+```
+
+#### Algorithm 4: Rapidly Enlarging Neck Mass Emergency (ATC vs. Lymphoma) & MTC Pre-Op Safety
+
+```{mermaid}
+flowchart LR
+    A4["High-Risk Phenotype<br/>Emergency Triage"] --> B4["Rapidly Growing Hard Mass<br/>Stridor / Hoarseness"]
+    A4 --> C4["Suspected or Confirmed<br/>Medullary Carcinoma (MTC)"]
+    B4 --> D4["Immediate ENT Airway Eval<br/>+ US Core-Needle Biopsy"]
+    D4 -->|"ATC Confirmed"| E4["URGENT BRAF V600E IHC<br/>Dabrafenib+Trametinib if +<br/>Early Palliative Care"]
+    D4 -->|"Thyroid Lymphoma<br/>(Hashimoto Context)"| F4["Flow Cytometry + Staging<br/>R-CHOP Chemo +/- RT<br/>NO Thyroidectomy"]
+    C4 --> G4["Pre-Op Mandatory Labs<br/>Metanephrines + Ca/PTH<br/>+ Calcitonin/CEA + RET"]
+    G4 -->|"Pheo Positive"| H4["Alpha/Beta Blockade -><br/>Adrenalectomy FIRST!"]
+    G4 -->|"Pheo Excluded"| I4["Total Thyroidectomy +<br/>Level VI CND; TSH 0.5-2.0<br/>NO RAI Therapy"]
+```
+
+---
+
+## Clinical Synthesis & Mastery {#sec-thyroid-synthesis}
+
+### Five High-Yield Clinic and Ward Cases
+
+::: {.callout-tip title="Case 1: The Suppressed TSH Trap (45-Year-Old Woman with a 2.2 cm Nodule)" collapse="true"}
+**Presentation:** A 45-year-old woman is referred by a primary clinic for an FNAB of a newly palpated 2.2 cm right thyroid nodule. She reports mild palpitations and 3 kg weight loss over 4 months. Neck ultrasound performed externally scores the solid isoechoic nodule as ACR TI-RADS TR3 (`3 points`, `2.2 cm`) and notes "consider FNA." Serum TSH returns `0.08 mIU/L` (ref `0.4--4.0`), Free T4 `1.9 ng/dL` (ref `0.8--1.8`).
+
+**Clinical Reasoning & Management:**
+1. **Do NOT perform FNAB.** A suppressed TSH overrides sonographic biopsy algorithms until radionuclide scintigraphy ($^{99\text{m}}\text{Tc}$-pertechnetate or $^{123}\text{I}$) defines functional status [@haugen_2016; @ross_2016].
+2. Scintigraphy demonstrates intense focal radiotracer uptake exclusively in the right 2.2 cm nodule with suppression of the contralateral lobe---confirming an **autonomously functioning ("hot") toxic adenoma**.
+3. Malignancy risk in a hot nodule is `< 1%`. Biopsying it often yields cellular microfollicles read as Bethesda IV, triggering avoidable surgery. Treat the hyperthyroidism definitively with I-131 ablation, hemithyroidectomy, or methimazole/RFA according to patient preference (`endocrinology/thyroid_function_emergencies.qmd`).
+:::
+
+::: {.callout-tip title="Case 2: Bethesda III (AUS) at a Regional Indonesian Hospital Without Molecular Testing" collapse="true"}
+**Presentation:** A 38-year-old euthyroid man (TSH 2.1 mIU/L) presents to a Type-B regional hospital in Bali with a solitary 1.8 cm solid, hypoechoic, smooth-margined left thyroid nodule (ACR TI-RADS **TR4**, 4 points). US-guided FNAB is reported as **Bethesda III: Atypia of Undetermined Significance (AUS -- nuclear atypia)**. Commercial genomic testing (*Afirma/ThyroSeq*) is unavailable under BPJS.
+
+**Clinical Reasoning & Management:**
+1. Under the 2023 Bethesda System, AUS carries a mean ROM of 22% (range 13--30%), with the **AUS-nuclear atypia** subcategory carrying substantially higher malignancy risk (~30--40%) than AUS-other [@ali_2023].
+2. **Pragmatic Indonesian Strategy:** Two evidence-based options exist without molecular classifiers: (a) **repeat US-guided FNAB in 3 months** (which reclassifies ~50% of AUS lesions definitively into Bethesda II benign or Bethesda V/VI malignant), OR (b) given **AUS-nuclear atypia + TR4** morphology, proceed directly to **diagnostic left lobectomy** after shared decision-making.
+3. Avoid empiric total thyroidectomy for Bethesda III (overtreatment in > 60% of cases) and avoid prescribing levothyroxine suppression.
+:::
+
+::: {.callout-tip title="Case 3: Iatrogenic Cardiovascular & Skeletal Harm From Over-Suppression" collapse="true"}
+**Presentation:** A 71-year-old postmenopausal woman presents to the internal medicine clinic with new-onset rapid **atrial fibrillation** (HR 128 bpm) and acute mid-thoracic back pain (T8 osteoporotic compression fracture; DXA femoral neck T-score `-2.9`). Eight years ago, she underwent total thyroidectomy for a 1.4 cm intrathyroidal classic PTC (pT1bN0M0, no ETE, no vascular invasion). She never received RAI, her annual neck ultrasounds have been completely negative, and her unstimulated Tg has remained `< 0.2 ng/mL` with negative TgAb for 7 consecutive years. She still takes **levothyroxine 125 mcg/day**; today's **TSH is 0.04 mIU/L** and Free T4 is `1.95 ng/dL`.
+
+**Clinical Reasoning & Management:**
+1. She had **ATA Low-Risk DTC** and has sustained an **Excellent Response** for 7 years (recurrence risk `< 1--2%`). Maintaining TSH `< 0.1 mIU/L` in a 71-year-old woman provides **zero oncologic benefit** while directly precipitating atrial fibrillation and osteoporotic vertebral collapse [@haugen_2016].
+2. **Immediate Action:** De-escalate target TSH to the physiologic reference range (**`0.5--2.0 mIU/L`**) by reducing levothyroxine by ~20--25% (e.g., to **88--100 mcg/day**) and rechecking TSH/FT4 in 6--8 weeks.
+3. Manage AF rate/rhythm and anticoagulation (`CHA2DS2-VASc`), and initiate secondary fracture prevention (calcium, vitamin D, and bisphosphonate or denosumab).
+:::
+
+::: {.callout-tip title="Case 4: The Hidden Recurrence Behind an 'Undetectable' Thyroglobulin" collapse="true"}
+**Presentation:** A 52-year-old man is 3 years post-total thyroidectomy and 100 mCi RAI for ATA Intermediate-Risk PTC (pT2N1a, 6 positive central nodes). His clinic lab panel today shows TSH `0.22 mIU/L`, **unstimulated serum Tg `< 0.2 ng/mL` (reported as "undetectable")**, and **serum TgAb `380 IU/mL`**. Review of prior records from the same laboratory shows TgAb was `40 IU/mL` at 12 months and `145 IU/mL` at 24 months.
+
+**Clinical Reasoning & Management:**
+1. **Classic TgAb Interference Trap:** His immunometric Tg assay is **falsely negative** because rising TgAb masks circulating thyroglobulin [@spencer_2011; @haugen_2016]. Reassuring him as "Excellent Response" would miss active recurrent cancer!
+2. Rising TgAb classifies him as **Biochemical Incomplete Response** at minimum.
+3. **Next Step:** Order immediate **high-resolution neck ultrasonography** (thyroid bed + bilateral Levels II--VI). If a suspicious lateral cervical lymph node is found, perform **US-guided FNAB with needle-washout Tg (FNA-Tg)**---intranodal Tg concentrations are orders of magnitude higher than serum and overcome TgAb interference---to confirm structural recurrence for targeted lateral neck dissection.
+:::
+
+::: {.callout-tip title="Case 5: The 4-Week Expanding Elderly Neck Mass (ATC vs. Thyroid Lymphoma)" collapse="true"}
+**Presentation:** A 66-year-old man with a 10-year history of untreated hypothyroidism presents with a stony-hard, diffuse anterior neck mass that rapidly enlarged over 4 weeks, causing progressive hoarseness, dysphagia to solids, and mild inspiratory stridor when supine. Serum calcitonin is normal (`< 5 pg/mL`), TSH is `18 mIU/L`, and anti-TPO antibodies are markedly elevated (`> 600 IU/mL`).
+
+**Clinical Reasoning & Management:**
+1. **Immediate Priority:** Airway assessment with ENT/anesthesia (flexible laryngoscopy for vocal cord mobility + airway patency) and contrast CT neck/chest to map tracheal compression and vascular encasement (RAI is irrelevant for both ATC and lymphoma, so contrast is safe and essential here!).
+2. **Diagnostic Biopsy:** Order **ultrasound-guided core-needle biopsy**---NOT FNA alone and NOT emergency debulking thyroidectomy. Request simultaneous **flow cytometry/lymphoma IHC panel (CD20, CD3, Ki-67)** AND **rapid *BRAF* V600E IHC**.
+3. **Why This Distinction Saves Lives:** Markedly elevated anti-TPO antibodies and rapid diffuse enlargement strongly raise suspicion for **Primary Thyroid Lymphoma (DLBCL)** arising in Hashimoto thyroiditis, which is treated with **R-CHOP chemoimmunotherapy** without surgery [@stein_2013_lymphoma]. Conversely, if core biopsy confirms **ATC**, rapid *BRAF* V600E positivity unlocks **dabrafenib + trametinib**, while *BRAF*-negative unresectable disease warrants early palliative/multidisciplinary airway and radiation planning [@bible_2021].
+:::
+
+### 10-Domain Thyroid Nodule & Cancer Safety Checklist
+
+| Safety Domain | Mandatory Bedside Verification | Consequence of Omission |
+| :--- | :--- | :--- |
+| **1. Pre-Biopsy TSH Gate** | Confirm serum TSH before ordering FNAB; do scintigraphy if TSH `< 0.4` | Unnecessary surgery on benign autonomous hot nodule |
+| **2. Standardized US Scoring** | Report all 5 ACR TI-RADS features + bilateral cervical LNs (Levels II--VI) | Over-biopsy of benign MNG or missed lateral nodal metastasis |
+| **3. Bethesda 2023 Alignment** | Document exact category (I--VI), AUS subclassification, & US concordance | Discordant TR5/Bethesda II missed malignancy |
+| **4. MTC Pre-Op Safety** | Exclude pheochromocytoma (metanephrines) & PHPT; order germline *RET* | Lethal intraoperative hypertensive crisis; missed familial MEN 2 |
+| **5. Rapid Mass Airway & Core** | ENT airway triage + core biopsy (lymphoma panel + rapid *BRAF* IHC) | Catastrophic thyroidectomy in lymphoma; delayed *BRAF* therapy in ATC |
+| **6. No LT4 for Benign Goiter** | Never prescribe suppressive LT4 to shrink benign euthyroid nodules | Avoidable AF and osteoporotic fractures without durable shrinkage |
+| **7. Selective RAI & Iodine Guard** | Omit RAI in ATA Low-Risk; enforce 2-wk LID, negative b-hCG, `$\ge$ 2 mo` post-CT contrast | Fetal radiation injury, failed I-131 uptake, wasted nuclear medicine slots |
+| **8. Post-Op Parathyroid Guard** | Check 4-h/POD 1 intact PTH + Ca/Mg; start prophylactic Ca + calcitriol if PTH `< 15` | Acute hypocalcemic tetany, laryngospasm, QTc prolongation |
+| **9. Paired Tg + TgAb Rule** | Always order TgAb alongside Tg on the same assay; track TgAb trend | False reassurance from TgAb-masked structural recurrence |
+| **10. Dynamic TSH De-Escalation** | Restage at 6--12 mo; relax TSH to `0.5--2.0` in Excellent Response / elderly AF | Chronic iatrogenic thyrotoxicosis, stroke, and fragility fractures |
+
+: Ten-Domain Clinical Safety Checklist for Thyroid Nodules and Thyroid Malignancy. {#tbl-safety-checklist .striped .hover tbl-colwidths="[22,46,32]"}
+
+### Board-Style Self-Assessment Questions (ABIM / PAPDI)
+
+::: {.callout-note title="Question 1: Initial Workup of a Solitary Thyroid Nodule" collapse="true"}
+A 53-year-old woman has an incidental 2.4 cm solid, isoechoic right thyroid nodule found on carotid Doppler. She feels well. Serum TSH is `0.11 mIU/L` and Free T4 is `1.5 ng/dL` (normal). What is the single most appropriate next step?
+
+* **A.** Immediate ultrasound-guided FNAB
+* **B.** Serum thyroglobulin and calcitonin measurement
+* **C.** $^{99\text{m}}\text{Tc}$-pertechnetate or $^{123}\text{I}$ thyroid scintigraphy
+* **D.** Empiric methimazole 10 mg daily
+* **E.** Repeat ultrasound in 12 months
+
+**Correct Answer: C.**
+* **Rationale:** Whenever serum TSH is suppressed (`< 0.4 mIU/L`) in a patient with a thyroid nodule, radionuclide thyroid scintigraphy is mandatory *before* FNAB to determine whether the nodule is autonomously functioning ("hot") [@haugen_2016]. **A** risks biopsying a benign hot adenoma. **B** has no diagnostic role in initial routine nodule evaluation. **D** treats prematurely without confirming etiology or hyperthyroid indication. **E** ignores subclinical hyperthyroidism.
+:::
+
+::: {.callout-note title="Question 2: ACR TI-RADS Biopsy Threshold" collapse="true"}
+A 49-year-old euthyroid man undergoes neck ultrasound showing a solitary 1.3 cm left thyroid nodule that is solid (2 pts), hypoechoic (2 pts), wider-than-tall (0 pts), smooth-margined (0 pts), with macrocalcifications (1 pt). Cervical lymph nodes are normal. According to ACR TI-RADS, what is the correct classification and management?
+
+* **A.** TR3 (3 pts) -- no follow-up needed
+* **B.** TR4 (5 pts) -- ultrasound follow-up without immediate FNAB
+* **C.** TR4 (5 pts) -- immediate US-guided FNAB
+* **D.** TR5 (7 pts) -- immediate US-guided FNAB
+* **E.** TR2 (2 pts) -- reassure
+
+**Correct Answer: B.**
+* **Rationale:** Total score = `2 + 2 + 0 + 0 + 1 = 5 points` $\to$ **TR4 (Moderately Suspicious, 4--6 pts)** [@tessler_2017]. For TR4, the **FNAB cutoff is `$\ge$ 1.5 cm`** and the **follow-up ultrasound cutoff is `$\ge$ 1.0 cm`**. At 1.3 cm, serial US surveillance (at 1, 2, 3, and 5 years) without immediate biopsy is recommended. **C** applies the wrong size threshold (`1.5 cm`, not `1.0 cm`). **A, D, E** miscalculate points.
+:::
+
+::: {.callout-note title="Question 3: Cytology-Histology Correlation in Bethesda IV" collapse="true"}
+A 44-year-old euthyroid woman with a 2.6 cm TR4 thyroid nodule undergoes US-guided FNAB yielding **Bethesda IV (Follicular Neoplasm)**. Molecular testing is unavailable. Why can cytopathology not definitively distinguish benign follicular adenoma from follicular thyroid carcinoma (FTC)?
+
+* **A.** FTC cells lack thyroglobulin production
+* **B.** FTC diagnosis requires demonstrating capsular or vascular invasion on tissue architecture
+* **C.** FNA needles cannot aspirate cells from follicular tumors
+* **D.** Calcitonin staining is required to identify FTC
+* **E.** Follicular lesions are always multifocal
+
+**Correct Answer: B.**
+* **Rationale:** Benign follicular adenomas and invasive FTC share identical cytomorphology (crowded microfollicles); distinguishing carcinoma requires histologic evaluation of the entire tumor capsule for **capsular and/or vascular invasion** via diagnostic lobectomy [@ali_2023; @nccn_thyroid_2024]. **A** is false (FTC produces Tg). **D** applies to MTC.
+:::
+
+::: {.callout-note title="Question 4: Preoperative Safety in Medullary Thyroid Carcinoma" collapse="true"}
+A 36-year-old man undergoes FNAB of a 2.1 cm TR5 thyroid nodule; cytology confirms **Medullary Thyroid Carcinoma (MTC)** with serum calcitonin `640 pg/mL`. Before scheduling total thyroidectomy and central neck dissection, which test is most critical to prevent intraoperative mortality?
+
+* **A.** Serum thyroglobulin and TgAb
+* **B.** Diagnostic $^{131}\text{I}$ whole-body scan
+* **C.** Plasma free metanephrines (or 24-hour urine fractionated metanephrines)
+* **D.** Serum anti-TPO antibodies
+* **E.** Fine-needle aspiration of the contralateral lobe
+
+**Correct Answer: C.**
+* **Rationale:** Up to 25% of MTC cases represent hereditary MEN 2A/2B, and ~7% of apparently sporadic cases harbor germline *RET* mutations. Unrecognized **pheochromocytoma** can trigger fatal hypertensive crisis and arrhythmia during induction or neck dissection and must be excluded biochemically (and resected first if present) prior to thyroid surgery [@wells_2015]. **A** and **B** are useless in C-cell malignancies.
+:::
+
+::: {.callout-note title="Question 5: Selective Postoperative RAI Eligibility (ESTIMABL2)" collapse="true"}
+A 41-year-old woman undergoes total thyroidectomy for a 1.6 cm unifocal classic papillary thyroid carcinoma confined entirely to the thyroid (pT1bN0M0), with negative margins, no vascular invasion, and no aggressive histologic features. At 8 weeks post-op, unstimulated Tg is `0.15 ng/mL`, TgAb is negative, and neck ultrasound is normal. Which postoperative RAI strategy is most appropriate?
+
+* **A.** Administer 150 mCi $^{131}\text{I}$ after 4 weeks of THW
+* **B.** Administer 100 mCi $^{131}\text{I}$ after rhTSH
+* **C.** Administer 30 mCi $^{131}\text{I}$ routinely to all patients with tumors `> 1 cm`
+* **D.** Omit RAI therapy and proceed with surveillance (TSH target `0.5--2.0 mIU/L`)
+* **E.** Administer external beam radiation therapy (EBRT)
+
+**Correct Answer: D.**
+* **Rationale:** This patient has **ATA Low-Risk DTC** (`< 5%` recurrence). The Phase 3 **ESTIMABL2** trial demonstrated that omitting RAI is noninferior to 30 mCi RAI in low-risk DTC (3-year event-free survival 95.6% vs. 95.9%) [@leboulleux_2022; @haugen_2016]. **A, B, C** expose her to unnecessary radiation toxicity and strain limited nuclear medicine capacity. **E** has no role in resected low-risk DTC.
+:::
+
+::: {.callout-note title="Question 6: Interpreting Discordant Tg and TgAb in Surveillance" collapse="true"}
+A 57-year-old woman, 2 years post-total thyroidectomy and RAI for intermediate-risk PTC, has TSH `0.3 mIU/L`, unstimulated immunometric Tg `< 0.2 ng/mL`, and serum TgAb `290 IU/mL` (previously `55 IU/mL` 1 year ago on the same assay). What is the most accurate interpretation and next step?
+
+* **A.** Excellent response; reduce levothyroxine and recheck in 2 years
+* **B.** Assay error; repeat Tg without TgAb
+* **C.** Possible occult recurrence masked by TgAb interference; order high-resolution neck ultrasound
+* **D.** Benign autoimmune Hashimoto flare; start prednisone
+* **E.** Normal post-RAI immune response; discharge from oncology clinic
+
+**Correct Answer: C.**
+* **Rationale:** Positive TgAb interferes with immunometric Tg assays, causing **falsely low/undetectable Tg values** [@spencer_2011]. A rising TgAb titer on the same assay is a validated surrogate marker for persistent or recurrent DTC (Biochemical Incomplete Response) and mandates high-resolution neck ultrasound (plus FNA-Tg washout of any suspicious lymph nodes) [@haugen_2016].
+:::
+
+::: {.callout-note title="Question 7: Molecular Prognostication and RAI Refractoriness" collapse="true"}
+Which somatic genomic combination in papillary thyroid carcinoma synergistically silences sodium-iodide symporter (NIS) expression and confers the highest risk of radioiodine-refractory progression and disease-specific mortality?
+
+* **A.** Isolated *TSHR* activating point mutation
+* **B.** Co-occurrence of *BRAF* V600E and *TERT* promoter mutation
+* **C.** Isolated *PAX8-PPARG* rearrangement
+* **D.** Isolated *RET/PTC1* fusion in a 35-year-old adult
+* **E.** Isolated *GNAS* mutation
+
+**Correct Answer: B.**
+* **Rationale:** The **"genetic duet"** of *BRAF* V600E plus a *TERT* promoter mutation drives MAPK-activated ETS transcription factors to hyperactivate telomerase, suppressing NIS/TPO expression, impairing RAI uptake, and sharply reducing recurrence-free and disease-specific survival [@xing_2014]. **A** and **E** cause benign toxic adenomas.
+:::
+
+::: {.callout-note title="Question 8: Rapidly Enlarging Thyroid Mass in Hashimoto Thyroiditis" collapse="true"}
+A 69-year-old woman with long-standing Hashimoto thyroiditis presents with a firm, painless thyroid mass that has tripled in size over 5 weeks, causing mild dysphagia. Core-needle biopsy reveals sheets of large CD20-positive B lymphocytes with Ki-67 `85%`. What is the primary treatment modality?
+
+* **A.** Emergent total thyroidectomy with bilateral radical neck dissection
+* **B.** High-dose $^{131}\text{I}$ radioiodine ablation (150 mCi)
+* **C.** Systemic chemoimmunotherapy (R-CHOP) with or without radiotherapy
+* **D.** Dabrafenib plus trametinib
+* **E.** High-dose levothyroxine TSH suppression (`< 0.1 mIU/L`)
+
+**Correct Answer: C.**
+* **Rationale:** Rapidly enlarging goiter in chronic Hashimoto thyroiditis with CD20-positive large B cells diagnoses **Primary Thyroid Diffuse Large B-Cell Lymphoma (DLBCL)**. Standard curative therapy is **R-CHOP chemoimmunotherapy** ($\pm$ involved-site radiotherapy) [@stein_2013_lymphoma]. **A** (thyroidectomy) is contraindicated because it does not improve survival and increases surgical complications; **B, D, E** are ineffective for lymphoma.
+:::
+
+::: {.callout-note title="Question 9: Post-Thyroidectomy Hypoparathyroidism Prevention" collapse="true"}
+Four hours after total thyroidectomy and central neck dissection for PTC, a 47-year-old woman is asymptomatic, with serum corrected calcium `8.5 mg/dL`, magnesium `1.9 mg/dL`, and **intact PTH `7 pg/mL`** (ref `15--65 pg/mL`). What is the most appropriate ward management?
+
+* **A.** Discharge home with no supplements because calcium is currently normal
+* **B.** Administer IV calcium gluconate bolus immediately
+* **C.** Start prophylactic oral calcium carbonate and calcitriol now, separating calcium from morning levothyroxine by at least 4 hours
+* **D.** Start oral vitamin D3 (cholecalciferol) alone without calcium
+* **E.** Hold levothyroxine indefinitely until PTH recovers
+
+**Correct Answer: C.**
+* **Rationale:** Because serum calcium takes 24--48 hours to nadir after parathyroid stunning, an early postoperative **intact PTH `< 10--15 pg/mL`** strongly predicts impending symptomatic hypocalcemia [@orloff_2018]. Starting prophylactic **oral calcium carbonate + active calcitriol** prevents tetany and shortens hospital stay, while separating calcium from levothyroxine by $\ge 4$ hours prevents LT4 malabsorption. **B** is reserved for symptomatic tetany or severe hypocalcemia (`< 7.5 mg/dL` / QTc prolongation). **D** (native cholecalciferol) cannot be 1-alpha-hydroxylated efficiently without PTH.
+:::
+
+### Key Reference Textbooks and Clinical Guidelines
+
+| Source / Guideline | Primary Domain Covered | Key Clinical Utility for the Internist |
+| :--- | :--- | :--- |
+| **ATA Thyroid Nodule & DTC Guidelines** (`@haugen_2016`) | Nodule evaluation, surgical extent, ATA recurrence risk, dynamic restaging, TSH targets | Foundational reference for DTC management and risk-adapted TSH suppression |
+| **ACR TI-RADS White Paper** (`@tessler_2017`) | 5-category ultrasound point scoring and FNA/follow-up diameter cutoffs | Highest-specificity bedside ultrasound triage tool to reduce unnecessary biopsies |
+| **2023 Bethesda System (3rd Ed.)** (`@ali_2023`) | Cytologic categories I--VI, updated ROM, AUS subclassification | Standardizes cytopathology communication and indeterminate nodule triage |
+| **ATA Medullary & Anaplastic Guidelines** (`@wells_2015; @bible_2021`) | MTC pre-op pheo/RET safety, calcitonin DT; ATC airway triage & *BRAF* V600E | Essential emergency and specialist protocols for high-mortality non-DTC histotypes |
+| **NCCN Thyroid Carcinoma Guidelines** (`@nccn_thyroid_2024`) | Annual updated algorithms for PTC, FTC, oncocytic, MTC, ATC, and TKIs | Rapidly updated systemic therapy sequencing (lenvatinib, selpercatinib, BRAF/MEK) |
+| **Williams Textbook & Harrison's** (`@melmed_2020; @harrison_2022`) | Molecular pathogenesis, iodine-deficiency physiology, endocrine oncology | Deep pathophysiological foundation for board mastery |
+
+: Core Textbooks and Practice Guidelines for Thyroid Nodules and Thyroid Oncology. {#tbl-references-thyroid-onc .striped .hover tbl-colwidths="[26,34,40]"}
+
+::: {.callout-important title="Dual Coding & Spaced Repetition Strategy for Mastery"}
+* **Dual Coding Recall:** Sketch the **ACR TI-RADS diameter ladder** (`TR3 2.5 -> TR4 1.5 -> TR5 1.0 cm`) beside the **TgAb Interference Graph** (flat IMA Tg vs. climbing TgAb) from memory before clinic rounds. Visually pairing the two curves permanently cements the rule that *undetectable Tg means nothing if TgAb is rising*.
+* **Spaced Repetition Intervals (1 -- 7 -- 21 -- 60 Days):**
+  * **Day 1:** Re-solve the 4 bedside equations (TI-RADS score, ellipsoid volume +50% growth rule, calcitonin doubling time, and LT4 suppression de-escalation).
+  * **Day 7:** Recite the 5 Visual Mnemonics and walk through all 4 Mermaid decision algorithms without notes.
+  * **Day 21:** Redo Cases 1--5 and Board Questions 1--9, paying special attention to BPJS-adapted Bethesda III/IV triage and RAI queue management.
+  * **Day 60:** Apply the 10-Domain Safety Checklist prospectively on your next five thyroid nodule or post-thyroidectomy clinic patients.
+:::

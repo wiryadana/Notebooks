@@ -1,0 +1,920 @@
+# Pericardial Diseases (Acute/TB Pericarditis, Tamponade, Constriction) and Myocarditis {#sec-pericardial-myocardial}
+
+::: {.callout-note title="Pre-Action Strategic & Emergency Checklist: Pause Before Treating"}
+Before prescribing empirical anti-inflammatory agents, corticosteroids, anticoagulants, or advancing a needle into the pericardial sac, answer four high-stakes questions at the bedside:
+
+1. **Is this cardiac tamponade—and if so, is the cause surgical?** Perform immediate point-of-care ultrasound (POCUS) and measure pulsus paradoxus. If tamponade stems from **Stanford Type A acute aortic dissection** or **post-infarction left ventricular free wall rupture**, needle pericardiocentesis is **strictly contraindicated** because sudden blood-pressure restoration can trigger fatal aortic or myocardial rupture; activate cardiothoracic surgery immediately.
+2. **Have you excluded tuberculous or purulent pericarditis before giving corticosteroids?** In Indonesia and other tuberculosis-endemic regions, administering empirical dexamethasone or methylprednisolone for undifferentiated pericardial effusion or pleuritic chest pain without anti-tuberculosis therapy (OAT) risks catastrophic mycobacterial dissemination and septic progression—and in idiopathic viral pericarditis, early steroid exposure dramatically increases recurrence rates.
+3. **Are you truly looking at STEMI—or at acute myopericarditis?** Giving thrombolysis or therapeutic anticoagulation to a patient with diffuse concave ST-segment elevation and PR depression caused by acute pericarditis risks lethal **hemopericardium** and tamponade. Always correlate symptom quality, regional vs. non-territorial ECG distribution, bedside echocardiography, and troponin trajectory before fibrinolysis or systemic anticoagulation.
+4. **Does the patient with suspected myocarditis have a "red-flag" fulminant or immune checkpoint inhibitor (ICI) phenotype?** New cardiogenic shock, sustained ventricular arrhythmias, second- or third-degree atrioventricular (AV) block, or recent exposure to PD-1/PD-L1/CTLA-4 inhibitors demands immediate CCU/ICU transfer, avoidance of NSAIDs, and urgent evaluation for endomyocardial biopsy (EMB) or empirical high-dose **methylprednisolone pulse (1 g/day IV)**—especially when overlapping with myositis or myasthenia gravis.
+:::
+
+## Physiological Foundations {#sec-pericardial-physiology}
+
+### Pericardial Anatomy and the J-Shaped Pressure--Volume Compliance Curve
+
+The pericardium is a double-layered fibroserous envelope enclosing the heart and the proximal roots of the great vessels. Its inner visceral layer (epicardium) is a single sheet of mesothelial cells tightly adherent to the myocardium, whereas its outer parietal layer consists of a dense, collagen-rich fibrous sac lined internally by mesothelium [@lilly_2021]. Between these two surfaces lies the pericardial cavity, which normally contains $15\text{ to }50\text{ mL}$ of clear plasma ultrafiltrate that lubricates systolic-diastolic motion, reduces friction, and serves as an immunologic and anatomic barrier against adjacent pulmonary or mediastinal infection [@adler_2015]. Crucially, because the outer fibrous pericardium is composed largely of inelastic collagen bundles with sparse elastic fibers, its mechanical behavior obeys a steep **J-shaped pressure--volume compliance curve** rather than a linear relationship [@lilly_2021].
+
+At normal physiologic volumes, the pericardial sac retains a small reserve capacity along the flat initial limb of the compliance curve, so minor fluctuations in cardiac chamber size or small additions of fluid produce negligible changes in intrapericardial pressure (normally $-2\text{ to }+2\text{ mmHg}$, tracking intrathoracic pressure closely). However, once intrapericardial volume exceeds the anatomic reserve limit of the nondistensible fibrous envelope, the curve turns sharply upward onto its vertical limb. Beyond this critical inflection point—the **"last-drop" phenomenon**—even an additional $20\text{ to }50\text{ mL}$ of fluid generates a precipitous spike in intrapericardial pressure that compresses the low-pressure cardiac chambers and collapses transmural filling gradients [@ristic_2014].
+
+This nonlinear biomechanics explains a foundational bedside paradox: the **rate of fluid accumulation** governs hemodynamic collapse far more strongly than absolute fluid volume alone [@lilly_2021]. When blood pours rapidly into an unstretched pericardial sac—as in penetrating trauma, iatrogenic coronary perforation, or retrograde rupture of a Type A aortic dissection—the fibrous collagen matrix has no time to remodel. As little as **$150\text{ to }250\text{ mL}$** of acute hemopericardium drives intrapericardial pressure above right atrial and right ventricular diastolic pressure, precipitating abrupt obstructive shock and cardiac arrest. Conversely, when an effusion accumulates insidiously over weeks to months—most classically in **tuberculous pericarditis**, malignancy, or severe hypothyroidism—chronic wall tension induces gradual collagen remodeling and sac distension. This shifts the compliance curve markedly rightward, enabling the pericardium to accommodate **$1,000\text{ to }2,000\text{ mL}$** of fluid at low pressures with minimal resting symptoms, until the sac finally exhausts its stretching limit and decompensates abruptly along the steep terminal limb [@adler_2015; @roy_2007]. By the exact same geometry, aspirating even the first $50\text{ to }100\text{ mL}$ during emergent pericardiocentesis drops the system back down the vertical cliff, producing dramatic immediate hemodynamic recovery.
+
+```{r}
+#| label: fig-pericardial-pv-curve
+#| fig-cap: "Pericardial pressure--volume compliance curves contrasting rapid acute accumulation (hemopericardium from aortic dissection, trauma, or catheter perforation) against slow chronic effusion (tuberculous or malignant pericarditis). Acute accumulation crosses the diastolic chamber collapse threshold at 150--250 mL, whereas slow remodeling shifts the curve rightward to tolerate >1,200 mL before surging abruptly at the critical last-drop inflection point."
+#| fig-width: 8.5
+#| fig-height: 4.8
+
+op <- par(mar = c(4.5, 4.8, 3.2, 1.5), bg = "white", family = "sans")
+
+# Acute effusion curve (rapid rise between 100 and 260 mL)
+v_acute <- seq(0, 310, by = 2)
+p_acute <- 1.5 + 0.012 * v_acute + 24 / (1 + exp(-0.042 * (v_acute - 195)))
+
+# Chronic effusion curve (right-shifted, stretches up to ~1500 mL before steep climb)
+v_chron <- seq(0, 1780, by = 5)
+p_chron <- 1.5 + 0.0032 * v_chron + 25 / (1 + exp(-0.014 * (v_chron - 1520)))
+
+plot(NA, xlim = c(0, 1850), ylim = c(0, 30),
+     xlab = "Intrapericardial Fluid Volume (mL)",
+     ylab = "Intrapericardial Pressure (mmHg)",
+     main = "Pericardial Pressure-Volume Compliance: Acute vs. Chronic Effusion",
+     las = 1, cex.axis = 0.9, cex.lab = 1.0, cex.main = 1.1)
+
+grid(col = "gray88", lty = "dotted")
+
+# Shaded Tamponade / Diastolic Collapse Zone
+rect(0, 12, 1850, 30, col = rgb(0.85, 0.2, 0.2, 0.08), border = NA)
+abline(h = 12, col = "#b2182b", lty = 2, lwd = 1.5)
+text(980, 13.4, "Tamponade Threshold (Pericardial Pressure > RA/RV Diastolic Pressure)",
+     col = "#b2182b", cex = 0.85, font = 2)
+
+# Plot curves
+lines(v_acute, p_acute, col = "#d73027", lwd = 3)
+lines(v_chron, p_chron, col = "#2166ac", lwd = 3)
+
+# Inflection points & key annotations
+points(195, 1.5 + 0.012 * 195 + 12, pch = 19, col = "#d73027", cex = 1.2)
+arrows(430, 21.5, 220, 16.5, length = 0.1, col = "#d73027", lwd = 1.4)
+text(440, 22.8, "Acute Effusion (Trauma / Dissection)\n150-250 mL triggers fatal tamponade",
+     adj = 0, col = "#b2182b", cex = 0.82, font = 2)
+
+points(1480, 1.5 + 0.0032 * 1480 + 25 / (1 + exp(-0.014 * (1480 - 1520))),
+       pch = 19, col = "#2166ac", cex = 1.2)
+arrows(1180, 8.8, 1455, 14.5, length = 0.1, col = "#2166ac", lwd = 1.4)
+text(640, 7.6, "Chronic Effusion (TB / Malignancy)\nSac stretches over weeks (1,000-1,500 mL)\nuntil final 'last-drop' decompensation",
+     adj = 0, col = "#1b4f72", cex = 0.82, font = 2)
+
+# Last-drop relief bracket on chronic curve
+arrows(1640, 24, 1520, 17, length = 0.09, col = "#1b7837", lwd = 1.6)
+text(1220, 26.2, "Aspirating 50-100 mL drops\npressure sharply off steep limb",
+     adj = 0, col = "#1b7837", cex = 0.8, font = 2)
+
+legend("bottomright",
+       legend = c("Acute Accumulation (Unstretched Sac)", "Chronic Accumulation (Remodeled Sac)"),
+       col = c("#d73027", "#2166ac"), lwd = 3, bty = "o", bg = "white", cex = 0.82)
+
+par(op)
+```
+
+### Ventricular Interdependence, Pulsus Paradoxus, and Kussmaul Sign
+
+Under normal physiology, the right and left ventricles share a common interventricular septum and reside within the same pericardial compartment, yet pericardial constraint is minimal at rest. During spontaneous inspiration, diaphragmatic descent generates negative intrathoracic pressure that is transmitted equally to the extrapericardial systemic veins, pulmonary veins, and all four cardiac chambers. Systemic venous return into the right atrium (RA) and right ventricle (RV) rises, subtly bowing the interventricular septum leftward and reducing left ventricular (LV) stroke volume by a negligible amount; consequently, systemic systolic blood pressure normally dips by less than $10\text{ mmHg}$ on inspiration, while jugular venous pressure (JVP) falls as blood is drawn briskly into the right heart [@lilly_2021; @mcgee_2018].
+
+In **cardiac tamponade**, high-pressure circumferential fluid surrounds the heart throughout the entire cardiac cycle, elevating and equalizing diastolic pressures across all four chambers ($\text{RA} \approx \text{RVEDP} \approx \text{LA} \approx \text{LVEDP} \approx \text{pericardial pressure}$). Because total intrapericardial cardiac volume is compressed to a fixed, shrunken ceiling, any inspiratory expansion of one ventricle can occur **only** at the direct expense of the other—a state of **exaggerated ventricular interdependence**. Crucially, liquid pericardial fluid still transmits negative intrathoracic pressure to the cardiac chambers during inspiration, allowing systemic venous return to surge into the RV. Unable to expand outward against the tense fluid envelope, the RV bows the interventricular septum sharply into the LV cavity, simultaneously reducing LV preload, LV stroke volume, and aortic systolic pressure by **$> 10\text{ mmHg}$** (**pulsus paradoxus**; physical measurement technique detailed in `thoracic_exam.qmd`) [@roy_2007; @lilly_2021]. Furthermore, because external fluid compression persists continuously throughout diastole, passive atrial emptying after tricuspid valve opening is choked off, producing a characteristically **blunted or absent $y$ descent** on the JVP tracing while the systolic $x$ descent remains preserved as ventricular ejection transiently shrinks total cardiac volume [@lilly_2021].
+
+In **constrictive pericarditis (CP)**, a scarred, fibrotic, or calcified pericardial shell replaces fluid compression with two distinct mechanical distortions: (1) **dissociation of intrathoracic and intracardiac pressures** and (2) **fixed late-diastolic constraint with preserved early-diastolic filling** [@welch_2014]. Because the rigid shell insulates the cardiac chambers from respiratory pleural swings, negative intrathoracic pressure during inspiration lowers pressure in the extrapericardial **pulmonary veins** without lowering left atrial (LA) pressure. This collapses the pulmonary venous-to-LA driving gradient, starving the LV of early-diastolic inflow. Because the total volume inside the rigid shell is fixed, the underfilled LV permits the interventricular septum to shift abruptly leftward (*septal bounce*), expanding RV volume and augmenting RV systolic pressure precisely while LV systolic pressure falls (**ventricular discordance**) [@lilly_2021]. Conversely, on the right side, inspiratory negative intrathoracic pressure draws systemic venous blood toward the thorax, but the already-encased right heart cannot expand to receive it; venous blood backs up into the superior vena cava and neck veins, causing JVP to rise paradoxically during inspiration (**Kussmaul sign**) [@lilly_2021; @mcgee_2018]. Unlike tamponade, early diastole in CP is initially unimpeded because the ventricles recoil inside the rigid shell before hitting its outer wall. Blood therefore rushes rapidly from the high-pressure RA into the RV the instant the tricuspid valve opens—generating an **accentuated, steep $y$ descent** (Friedreich sign)—only to slam abruptly against the unyielding pericardial armor in mid-diastole, creating an audible **pericardial knock** and the classic **dip-and-plateau ("square-root") ventricular pressure tracing** [@lilly_2021].
+
+In **restrictive cardiomyopathy (RCM)**, the pericardium is thin and compliant, so intrathoracic pressure swings transmit normally to both the pulmonary veins and cardiac chambers. Although intrinsic myocardial stiffness also causes an early rapid filling arrest and elevated diastolic pressures, there is **no exaggerated ventricular interdependence**: LV and RV systolic pressures rise and fall together in **respiratory concordance**, and LVEDP typically exceeds RVEDP by $> 5\text{ mmHg}$ rather than equalizing [@welch_2014].
+
+```{r}
+#| label: fig-constriction-discordance
+#| fig-cap: "Simultaneous left ventricular (LV) and right ventricular (RV) hemodynamic pressure waveforms contrasting Constrictive Pericarditis (left) versus Restrictive Cardiomyopathy (right). Constrictive pericarditis demonstrates pathognomonic inspiratory ventricular discordance (LV systolic peak falls while RV systolic peak rises during inspiration), diastolic pressure equalization (LVEDP = RVEDP), and a sharp dip-and-plateau (square-root) diastolic contour. Restrictive cardiomyopathy exhibits respiratory concordance and persistent LVEDP > RVEDP separation."
+#| fig-width: 9.0
+#| fig-height: 4.8
+
+op <- par(mfrow = c(1, 2), mar = c(4.2, 4.2, 3.2, 1.2), oma = c(0, 0, 1.8, 0), bg = "white")
+
+make_beat <- function(n = 200, sys_peak = 120, edp = 20, dip = 4, square_root = TRUE) {
+  x <- seq(0, 1, length.out = n)
+  y <- numeric(n)
+  # Systole: 0.00 to 0.36
+  s_idx <- x <= 0.36
+  y[s_idx] <- edp + (sys_peak - edp) * sin(pi * x[s_idx] / 0.36)^1.3
+  # Early rapid drop & diastole: 0.36 to 1.00
+  d_idx <- x > 0.36
+  xd <- (x[d_idx] - 0.36) / 0.64
+  if (square_root) {
+    # Dip-and-plateau (square-root sign)
+    y[d_idx] <- ifelse(xd < 0.14,
+                       edp - (edp - dip) * sin(pi * xd / 0.28),
+                       ifelse(xd < 0.32,
+                              dip + (edp - dip) * ((xd - 0.14) / 0.18),
+                              edp + 1.0 * (xd - 0.32)))
+  } else {
+    # Restrictive gradual/steep climb without flat plateau equalization
+    y[d_idx] <- ifelse(xd < 0.18,
+                       edp - (edp - dip) * sin(pi * xd / 0.36),
+                       dip + (edp - dip) * (1 - exp(-4.2 * (xd - 0.18))))
+  }
+  y
+}
+
+# --- Panel A: Constrictive Pericarditis (Discordance) ---
+lv_cp <- c(make_beat(200, 122, 20, 4, TRUE),
+           make_beat(200, 102, 20, 4, TRUE),
+           make_beat(200, 96,  20, 4, TRUE),
+           make_beat(200, 120, 20, 4, TRUE))
+rv_cp <- c(make_beat(200, 38,  20, 4, TRUE),
+           make_beat(200, 50,  20, 4, TRUE),
+           make_beat(200, 54,  20, 4, TRUE),
+           make_beat(200, 39,  20, 4, TRUE))
+t_seq <- seq(0, 4, length.out = length(lv_cp))
+
+plot(t_seq, lv_cp, type = "n", ylim = c(0, 145),
+     xlab = "Cardiac Cycles (Time, s)", ylab = "Ventricular Pressure (mmHg)",
+     main = "A. Constrictive Pericarditis (Discordant)", las = 1, cex.main = 1.0)
+rect(1.0, 0, 3.0, 145, col = rgb(0.18, 0.55, 0.85, 0.12), border = NA)
+text(2.0, 139, "INSPIRATION", col = "#1b4f72", font = 2, cex = 0.85)
+text(0.5, 139, "EXP", col = "gray40", font = 2, cex = 0.8)
+text(3.5, 139, "EXP", col = "gray40", font = 2, cex = 0.8)
+
+lines(t_seq, lv_cp, col = "#b2182b", lwd = 2.4)
+lines(t_seq, rv_cp, col = "#2166ac", lwd = 2.4)
+
+# Discordance arrows
+arrows(0.25, 126, 2.25, 102, col = "#b2182b", lwd = 1.6, lty = 2, length = 0.08)
+arrows(0.25, 42,  2.25, 58,  col = "#2166ac", lwd = 1.6, lty = 2, length = 0.08)
+text(2.05, 118, "LV Peak Falls", col = "#b2182b", cex = 0.78, font = 2)
+text(2.05, 65,  "RV Peak Rises", col = "#2166ac", cex = 0.78, font = 2)
+text(2.0, 10, "Square-root dip & LVEDP = RVEDP (20 mmHg)", col = "#333333", cex = 0.74, font = 2)
+
+legend("topright", legend = c("LV Pressure", "RV Pressure"),
+       col = c("#b2182b", "#2166ac"), lwd = 2.4, bty = "n", cex = 0.78)
+
+# --- Panel B: Restrictive Cardiomyopathy (Concordance) ---
+lv_rcm <- c(make_beat(200, 122, 26, 10, FALSE),
+            make_beat(200, 114, 26, 10, FALSE),
+            make_beat(200, 112, 26, 10, FALSE),
+            make_beat(200, 121, 26, 10, FALSE))
+rv_rcm <- c(make_beat(200, 56,  16, 6,  FALSE),
+            make_beat(200, 49,  16, 6,  FALSE),
+            make_beat(200, 48,  16, 6,  FALSE),
+            make_beat(200, 55,  16, 6,  FALSE))
+
+plot(t_seq, lv_rcm, type = "n", ylim = c(0, 145),
+     xlab = "Cardiac Cycles (Time, s)", ylab = "Ventricular Pressure (mmHg)",
+     main = "B. Restrictive Cardiomyopathy (Concordant)", las = 1, cex.main = 1.0)
+rect(1.0, 0, 3.0, 145, col = rgb(0.18, 0.55, 0.85, 0.12), border = NA)
+text(2.0, 139, "INSPIRATION", col = "#1b4f72", font = 2, cex = 0.85)
+text(0.5, 139, "EXP", col = "gray40", font = 2, cex = 0.8)
+text(3.5, 139, "EXP", col = "gray40", font = 2, cex = 0.8)
+
+lines(t_seq, lv_rcm, col = "#b2182b", lwd = 2.4)
+lines(t_seq, rv_rcm, col = "#2166ac", lwd = 2.4)
+
+# Concordance arrows
+arrows(0.25, 126, 2.25, 116, col = "#b2182b", lwd = 1.6, lty = 2, length = 0.08)
+arrows(0.25, 60,  2.25, 51,  col = "#2166ac", lwd = 1.6, lty = 2, length = 0.08)
+text(2.05, 126, "LV & RV Fall Together", col = "#444444", cex = 0.78, font = 2)
+text(2.0, 68, "Higher PA/RV Systolic Pressure", col = "#2166ac", cex = 0.75, font = 2)
+text(2.0, 7, "LVEDP (26) > RVEDP (16) by >5 mmHg", col = "#333333", cex = 0.74, font = 2)
+
+mtext("Hemodynamic Differentiation: Ventricular Interdependence During Respiration",
+      outer = TRUE, cex = 1.1, font = 2)
+par(op)
+```
+
+### Immunopathogenesis of Myocarditis and Autoinflammatory Pericarditis
+
+Whereas acute pericarditis predominantly involves mesothelial serositis—increasingly recognized as an **NLRP3 inflammasome-driven autoinflammatory loop** releasing interleukin-1$\alpha$ (IL-1$\alpha$) and IL-1$\beta$ in recurrent phenotypes [@klein_2021_rhapsody; @esc_2025_imps]—**myocarditis** represents inflammatory infiltration of the myocardium accompanied by non-ischemic myocyte necrosis [@caforio_2013]. In the classic **three-phase viral--immune paradigm**, cardiotropic viruses (such as enteroviruses/coxsackievirus B, parvovirus B19, human herpesvirus 6, adenoviruses, SARS-CoV-2, or dengue virus in tropical wards) initiate **Phase 1 (Days 1--4)** through direct viral entry and cardiomyocyte cytolysis, exposing cryptic intracellular contractile antigens such as cardiac myosin. **Phase 2 (Days 5--14)** is driven by an exuberant innate and adaptive host response: natural killer cells, macrophages, and autoreactive CD4+ and CD8+ T lymphocytes infiltrate the myocardium, releasing perforin, granzyme, tumor necrosis factor-$\alpha$, and interferon-$\gamma$ that often cause greater contractile depression and electrical instability than the virus itself. In **Phase 3 (Weeks to Months)**, the process either resolves completely with preserved systolic function or transitions into chronic autoimmune remodeling, replacement fibrosis, and dilated cardiomyopathy [@drazner_2024].
+
+Specific non-viral phenotypes bypass this viral sequence and carry radically different therapeutic imperatives. **Giant cell myocarditis (GCM)** is a fulminant T-cell-mediated autoimmune destruction characterized histologically by multinucleated giant cells, diffuse myocyte necrosis, and rapid progression to refractory heart failure, ventricular storm, or complete heart block unless treated aggressively with multi-agent immunosuppression [@cooper_2007_emb]. **Eosinophilic myocarditis** results from drug hypersensitivity (DRESS syndrome, beta-lactams, sulfonamides, clozapine, anticonvulsants), parasitic infestation, or hypereosinophilic syndromes, wherein degranulating eosinophils release major basic protein that injures both cardiomyocytes and the endocardium. **Immune checkpoint inhibitor (ICI)-associated myocarditis** arises when blockade of CTLA-4, PD-1, or PD-L1 removes peripheral T-cell self-tolerance, unleashing clonal cytotoxic T cells against shared epitopes expressed on tumor cells, cardiomyocytes, and skeletal muscle—explaining the lethal clinical overlap of **myocarditis, myositis, and myasthenia gravis** [@mahmood_2018; @salem_2023]. Finally, in Indonesian tropical practice, **diphtheria myocarditis** is mediated not by cellular infiltration alone, but by *Corynebacterium diphtheriae* exotoxin inhibiting elongation factor-2 (EF-2) protein synthesis, causing direct toxic myocytolysis and fatty degeneration of the His--Purkinje conduction system [@who_diphtheria_2024].
+
+## Clinical Presentation, Triage, Reporting Templates, and Diagnostic Workflow {#sec-pericardial-workflow}
+
+The 2025 ESC Guidelines unify acute pericarditis, myocarditis, and overlapping syndromes under the spectrum of **Inflammatory Myopericardial Syndrome (IMPS)**, emphasizing early hemodynamic triage, exclusion of acute coronary syndrome (ACS) and acute aortic syndrome, and risk-stratified diagnostic escalation [@esc_2025_imps]. Meanwhile, the 2024 ACC Expert Consensus Decision Pathway frames myocarditis across four progressive clinical stages (**Stage A**: at risk; **Stage B**: asymptomatic subclinical myocardial inflammation; **Stage C**: symptomatic myocarditis; **Stage D**: advanced myocarditis with hemodynamic instability, malignant arrhythmia, or cardiogenic shock) [@drazner_2024].
+
+At the emergency department or ward bedside, clinicians must rapidly separate low-risk uncomplicated acute pericarditis—eligible for outpatient colchicine plus NSAID therapy—from high-risk pericardial and myocardial emergencies requiring hospital admission, etiologic investigation, pericardial drainage, or intensive cardiac monitoring. Classic high-risk predictors ("red flags") in acute pericarditis include **fever $> 38^\circ\text{C}$**, **subacute onset** over days to weeks, **large pericardial effusion ($> 20\text{ mm}$ end-diastolic echo-free space)**, **cardiac tamponade**, **failure to respond to NSAID therapy after 7 days**, immunosuppression, trauma, oral anticoagulant therapy, and myocardial involvement (**myopericarditis/perimyocarditis**) [@adler_2015; @esc_2025_imps]. Note that detailed ECG differentiation of acute pericarditis from benign early repolarization and STEMI is covered in `electrocardiography.qmd`, and bedside techniques for eliciting pulsus paradoxus and jugular venous waveforms are detailed in `thoracic_exam.qmd`.
+
+```{mermaid}
+%%| label: fig-triage-chest-pain-effusion
+%%| fig-cap: "Rapid bedside triage algorithm for suspected pericardial disease or myocarditis presenting with chest pain, dyspnea, or pericardial effusion."
+flowchart LR
+  A["Suspected Pericardial /<br/>Myocardial Syndrome<br/>ECG + POCUS + hs-cTn + CRP"] --> B{"Hemodynamic Collapse<br/>or Tamponade Physiology?"}
+  B -- "Yes" --> C{"Aortic Dissection /<br/>LV Free Wall Rupture?"}
+  C -- "Yes" --> D["NO Needle Drainage<br/>Emergent Cardiac Surgery"]
+  C -- "No" --> E["Avoid Intubation / PPV<br/>US-Guided Pericardiocentesis<br/>Send Fluid ADA/Xpert/Cytol"]
+  B -- "No" --> F{"High-Risk Myocarditis<br/>Shock, LVEF <40%,<br/>AV Block, VA, or ICI?"}
+  F -- "Yes" --> G["CCU/ICU Admission<br/>Rule Out ACS + CMR/EMB<br/>Pulse Steroids if ICI/GCM"]
+  F -- "No" --> H{"Pericarditis Red Flags<br/>Fever >38C, Large PEff,<br/>Subacute/TB, NSAID Fail?"}
+  H -- "Yes" --> I["Admit for Etiologic Workup<br/>Exclude TB/Malignancy/Uremia<br/>NSAID + Colchicine or OAT"]
+  H -- "No" --> J["Outpatient Pathway<br/>Full-Dose NSAID + Colchicine<br/>PPI + Exercise Restriction"]
+```
+
+::: {.panel-tabset}
+
+### Acute Pericarditis Triage & Order Note
+
+```text
+========================================================================
+ED / WARD ACUTE PERICARDITIS TRIAGE & TREATMENT ORDER NOTE
+========================================================================
+Patient / Age / Weight / CrCl : [Name] / [__] y / [__] kg / [__] mL/min
+Diagnostic Criteria (>=2 of 4):
+  [ ] Pleuritic chest pain (worse supine/inspiration, better leaning forward)
+  [ ] Pericardial friction rub (scratchy, triphasic, left lower sternal border)
+  [ ] New diffuse concave ST-elevation / PR-depression (see ECG chapter)
+  [ ] New or worsening pericardial effusion on bedside TTE/POCUS: [__] mm
+Supporting Inflammatory Markers:
+  hs-CRP: [__] mg/L | ESR: [__] mm/h | WBC: [__] | hs-cTnI/T: [__] ng/L
+  LVEF on TTE: [__]% | Regional WMA: [Absent/Present] -> [Pure Pericarditis / Myopericarditis]
+
+ESC High-Risk Predictors (Any Major = ADMIT & Etiologic Workup):
+  Major: [ ] Fever >38 C  [ ] Subacute onset  [ ] Large PEff (>20 mm)
+         [ ] Tamponade    [ ] Failure of NSAID >=7 days
+  Minor: [ ] Myopericarditis  [ ] Immunosuppression  [ ] Trauma  [ ] OAC use
+TB / Tropical Screen (Indonesia):
+  [ ] Chronic cough / night sweats / weight loss / HIV risk / CXR infiltrates
+
+Disposition: [Outpatient Low-Risk / Admit Ward / Admit CCU]
+Orders (First-Line Idiopathic/Viral; HOLD Steroids unless contraindicated & TB excluded):
+  1. NSAID: Ibuprofen 600 mg PO q8h (OR Aspirin 750-1000 mg PO q8h if CAD) x 1-2 wk,
+     then taper by 200-400 mg/day q1-2 wk ONLY after symptoms & hs-CRP normalize.
+     (NOTE: Avoid high-dose NSAID if LVEF <40% or severe CKD!)
+  2. Colchicine (weight- & renal-adjusted):
+     - >=70 kg & CrCl >=50: 0.5 mg PO BID x 3 mo (6 mo if recurrent)
+     - <70 kg OR CrCl 30-50: 0.5 mg PO OD x 3 mo (6 mo if recurrent)
+  3. Gastroprotection: Omeprazole 20 mg PO OD while on NSAID.
+  4. Activity: Strict restriction of strenuous/competitive exercise until symptom-free
+     AND hs-CRP normal (minimum 3 mo for athletes / any myopericarditis).
+  5. Follow-up: Repeat hs-CRP & clinical review in 7-14 days; TTE if effusion >=10 mm.
+========================================================================
+```
+
+### Tamponade & Pericardiocentesis Note
+
+```text
+========================================================================
+CARDIAC TAMPONADE STABILIZATION & PERICARDIOCENTESIS PROCEDURE NOTE
+========================================================================
+Pre-Procedure Hemodynamics & Risk Check:
+  BP: [__]/[__] mmHg | HR: [__] bpm | Pulsus Paradoxus: [__] mmHg (>10 mmHg = Pos)
+  JVP: [__] cmH2O (absent y descent) | ESC Triage Score: [__] pts (>=6 = Immediate)
+  Absolute Contraindications Excluded:
+    [ ] Type A Aortic Dissection (CT/TTE aortic root intact, no intimal flap)
+    [ ] Post-MI LV Free Wall Rupture | [ ] Severe uncorrected coagulopathy (relative if arrest)
+
+Pre-Drainage Stabilization:
+  - Avoid endotracheal intubation & positive-pressure ventilation prior to drainage!
+  - Cautious crystalloid bolus (250-500 mL) ONLY if hypovolemic/SBP <100 mmHg.
+  - Hold vasodilators and diuretics; prepare norepinephrine bridge if shock persists.
+
+Procedure Summary (Ultrasound-Guided Seldinger Technique):
+  Approach: [Subxiphoid / Apical / Left Parasternal] (largest fluid pocket: [__] mm)
+  Needle/Catheter: 18G echo-tip needle -> guidewire confirmed in pericardial space
+    (agitated saline contrast bubble check / fluoroscopy) -> 7F-8F pigtail catheter.
+  Initial Aspiration: [__] mL (LIMIT initial rapid draw to <500 mL to prevent
+    pericardial decompression syndrome!), appearance: [Straw / Serosanguinous / Bloody / Purulent].
+  Post-Drainage Hemodynamics: BP improved to [__]/[__] mmHg | HR [__] bpm | PP [__] mmHg.
+  Post-Drainage TTE: Residual effusion [__] mm; RA/RV collapse resolved; check for
+    persistent septal bounce / high RAP (rule out Effusive-Constrictive Pericarditis!).
+
+Mandatory Indonesian Pericardial Fluid Diagnostic Panel (Send on FIRST Tap!):
+  1. Cell count & differential (lymphocytic vs. neutrophilic) + Protein, LDH, Glucose
+     (paired with simultaneous serum protein, LDH, glucose).
+  2. Adenosine Deaminase (ADA) (>=40 U/L strongly supports TB pericarditis).
+  3. Xpert MTB/RIF Ultra + AFB smear + Mycobacterial culture (MGIT/LJ).
+  4. Gram stain, aerobic/anaerobic bacterial culture (inoculate blood culture bottles).
+  5. Cytology (large volume >=50-100 mL) for lung/breast/lymphoma malignancy.
+
+Catheter Plan: Intermittent gravity/syringe drainage; remove pigtail when output <30 mL/24 h
+  and TTE confirms minimal residual fluid. Monitor for pericardial decompression syndrome.
+========================================================================
+```
+
+### TB Pericarditis & Constriction Note
+
+```text
+========================================================================
+TB PERICARDITIS & CONSTRICTIVE PHYSIOLOGY EVALUATION NOTE
+========================================================================
+Clinical Phenotype: [ ] Effusive  [ ] Effusive-Constrictive  [ ] Chronic Constrictive
+Indonesian Endemic & HIV Stratification:
+  HIV Rapid/ELISA: [Negative / Positive -> CD4: __ / ART status: __]
+  Tygerberg TB Score: Fever>38(+1) [ ] Night sweats(+1) [ ] Weight loss(+2) [ ]
+    Serum globulin >40 g/L (+3) [ ] Blood WBC <10x10^9/L (+3) [ ] -> Total: [__]/10
+  Pericardial Fluid: ADA [__] U/L | Lymphocytes [__]% | Xpert MTB/RIF [Pos/Neg]
+  Extracardiac TB: Sputum Xpert [__] | CXR [__] | Lymph node/pleural involvement [__]
+
+Constrictive Physiology Assessment (TTE / CT / CMR):
+  - Respirophasic septal shift ("septal bounce"): [Present / Absent]
+  - Mitral E-wave respiratory variation: [__]% (>25% = Constrictive)
+  - Tissue Doppler: Medial e' [__] cm/s | Lateral e' [__] cm/s -> Annulus Reversus: [Y/N]
+  - Hepatic vein expiratory diastolic flow reversal: [Present / Absent]
+  - IVC diameter [__] mm, collapsibility [<50% / >50%]
+  - Pericardial thickness [__] mm | Calcification on CT/CXR: [Absent / Present]
+  - Active inflammation (hs-CRP [__] mg/L; CMR pericardial LGE if available): [Y/N]
+
+Management Plan:
+  1. Anti-TB Therapy (OAT): Standard 6-month regimen (2RHZE / 4RH) + Pyridoxine 25-50 mg OD.
+     Baseline LFTs, renal function, uric acid, and visual acuity checked.
+  2. Adjunctive Prednisolone (IMPI-Guided):
+     - HIV-negative with high constriction risk / effusive-constrictive phenotype:
+       Prednisolone 60 mg/day wk 1-2 -> 30 mg/day wk 3-4 -> 15 mg/day wk 5 -> 5 mg/day wk 6
+       (alternative IMPI high-dose taper: 120 -> 90 -> 60 -> 30 -> 15 -> 5 mg weekly x 6 wk).
+     - HIV-positive (especially untreated/low CD4): AVOID routine steroids due to Kaposi
+       sarcoma/malignancy risk; prioritize prompt OAT + ART coordination.
+  3. Reassessment at 4-8 Weeks: Repeat TTE & hs-CRP. Persistent NYHA III-IV constriction or
+     calcific shell refractory to medical therapy -> Cardiothoracic referral for Pericardiectomy.
+========================================================================
+```
+
+### Acute / Fulminant / ICI Myocarditis Note
+
+```text
+========================================================================
+SUSPECTED ACUTE / FULMINANT / ICI MYOCARDITIS MANAGEMENT NOTE
+========================================================================
+ACC Stage: [ ] Stage B (Subclinical)  [ ] Stage C (Symptomatic)  [ ] Stage D (Shock/VA/AVB)
+Suspected Etiology:
+  [ ] Viral/Post-viral  [ ] Immune Checkpoint Inhibitor (Drug: [__], Cycle: [__])
+  [ ] Tropical (Dengue / Diphtheria / Leptospirosis)  [ ] Giant Cell / Eosinophilic / Autoimmune
+
+Baseline Risk Profile & Biomarkers:
+  hs-cTnI/T: [__] ng/L (trend: __) | NT-proBNP: [__] pg/mL | hs-CRP: [__] mg/L
+  CK / Aldolase (mandatory if ICI): [__] U/L | Eosinophil count: [__]/uL
+  ECG: [Sinus / Diffuse ST-T / QRS widening >120 ms / AV block / NSVT-VT]
+  TTE: LVEF [__]% | Wall thickness (edema) [__] mm | Regional WMA / PEff [__]
+  ACS Exclusion: [Coronary Angiography / CCTA / Low pre-test probability]
+  ICI 3M Overlap Screen: [ ] Ptosis/diplopia  [ ] Dysphagia/dysarthria  [ ] Proximal weakness
+                         [ ] Elevated CK/AST/ALT  [ ] AChR Ab / bedside ice-pack test
+
+Advanced Diagnostics:
+  - CMR (2018 Revised Lake Louise Criteria: T2 edema + T1/ECV/LGE): [Scheduled / Unavailable]
+  - Endomyocardial Biopsy (EMB) Indication Met?
+    [ ] Fulminant shock <2 wk  [ ] New HF + 2nd/3rd-degree AV block or refractory VA
+    [ ] Suspected Giant Cell / Eosinophilic myocarditis  [ ] Steroid-refractory deterioration
+
+Immediate Therapy & Precautions:
+  1. Telemetry / CCU monitoring; hemodynamic/MCS escalation per Cardiogenic Shock chapter.
+  2. AVOID NSAIDs (worsen myocardial inflammation/mortality in myopericarditis with LV injury).
+  3. Initiate HF GDMT once hemodynamically stable (beta-blocker cautiously after shock clears).
+  4. Specific Etiology Action:
+     - ICI Myocarditis: PERMANENTLY STOP ICI immediately; start IV Methylprednisolone
+       1,000 mg/day x 3-5 days -> slow oral taper; escalate early to Abatacept/Ruxolitinib
+       (or MMF/IVIG/plasmapheresis per local availability) if troponin/arrhythmia refractory.
+     - Diphtheria Myocarditis: Immediate Diphtheria Antitoxin (DAT) + antibiotics + early
+       transvenous temporary pacing standby for conduction progression.
+  5. Exercise Restriction: Strict abstinence from moderate-to-vigorous/competitive sports
+     for minimum 3-6 months; repeat TTE, Holter, hs-cTn, and CMR before clearance.
+========================================================================
+```
+
+:::
+
+## Pathophysiological Classification & Syndromic Differentiation {#sec-pericardial-classification}
+
+### Acute, Incessant, and Recurrent Pericarditis
+
+Clinically, pericarditis is classified by temporal evolution into four categories: **acute pericarditis** (duration $< 4$ weeks), **incessant pericarditis** (persistent inflammation lasting $> 4$ weeks but $< 3$ months without a symptom-free interval, or relapsing immediately during drug tapering), **chronic pericarditis** ($> 3$ months), and **recurrent pericarditis** (documented relapse after a symptom-free interval of $\ge 4\text{ to }6$ weeks) [@adler_2015; @esc_2025_imps]. Diagnosis of acute pericarditis requires **at least two of four clinical criteria**: (1) sharp, pleuritic pericarditic chest pain relieved by sitting upright and leaning forward; (2) a scratchy, high-pitched pericardial friction rub best heard along the left lower sternal border during end-expiration; (3) new widespread concave ST-segment elevation or PR-segment depression on ECG; and (4) a new or worsening pericardial effusion [@adler_2015]. Elevation of inflammatory biomarkers (hs-CRP, ESR, leukocytosis) and pericardial edema or late gadolinium enhancement (LGE) on cardiovascular magnetic resonance (CMR) provide objective confirmation—particularly vital in elderly or atypical patients who may lack classic pleuritic pain [@esc_2025_imps].
+
+Recurrence affects $15\%\text{ to }30\%$ of patients after an initial episode of acute pericarditis and rises up to $50\%$ after a first relapse when initial therapy is inadequate—most notoriously when **colchicine is omitted**, when anti-inflammatory drugs are tapered prematurely before CRP normalizes, or when **corticosteroids are used as first-line therapy** [@imazio_2013_icap; @esc_2025_imps]. Corticosteroids blunt acute symptoms rapidly but impair viral clearance and perturb innate inflammasome regulation, creating a state of steroid dependence characterized by rebound flares whenever prednisone falls below $10\text{ to }15\text{ mg/day}$ [@adler_2015].
+
+| Etiology | Epidemiologic Context (Indonesia vs. West) | Clinical & Fluid Clues | Risk of Tamponade / Constriction | Core Specific Therapy |
+| :--- | :--- | :--- | :--- | :--- |
+| **Idiopathic / Viral** | Most common in Western cohorts; common in young Indonesian outpatients with mild acute pain | Acute pleuritic pain after viral prodrome; small/absent effusion; self-limited; rapid NSAID response | Tamponade rare ($1\text{--}2\%$); constriction very rare ($< 1\%$) | Full-dose NSAID/aspirin + colchicine 3 mo; avoid steroids |
+| **Tuberculous (TB)** | **Dominant cause** of large effusion, tamponade, and constriction in Indonesia & HIV cohorts^a^ | Subacute dyspnea, fever, night sweats, weight loss; lymphocytic exudate, **ADA $\ge 40\text{ U/L}$**, Xpert MTB/RIF | Tamponade high ($> 30\%$); constriction $20\text{--}30\%$ without OAT ($< 10\%$ with OAT) | **OAT 6 mo (2RHZE/4RH)** + selective prednisolone (HIV-negative) |
+| **Neoplastic / Malignant** | Lung cancer, breast cancer, lymphoma (major differential of bloody effusion in Indonesian wards) | Insidious large hemorrhagic effusion; painless tamponade; cytology positive in $60\text{--}80\%$ (lower in lymphoma) | Tamponade very high; frequent rapid fluid re-accumulation | Drainage + pericardial window/sclerotherapy + systemic oncology therapy |
+| **Uremic / Dialysis-Associated** | Frequent in late-presenting CKD G5 patients delaying hemodialysis in Indonesia [@dad_2016] | Often **absent pleuritic pain & absent diffuse ST-elevation** despite large fibrinous effusion; elevated BUN | Tamponade moderate--high (hemorrhagic risk during heparinized HD) | Urgent/intensified **heparin-free hemodialysis** (see `nephrology/ckd_complications.qmd`) |
+| **Post-Cardiac Injury (PCIS / Dressler)** | Days to weeks after AMI, cardiac surgery, catheter ablation, or CIED lead perforation | Pleuritic pain, fever, pleural effusion, high CRP; immune-mediated serositis | Tamponade variable; recurrent flares common | Aspirin (preferred post-MI) + colchicine; avoid non-aspirin NSAIDs early post-MI |
+| **Purulent / Bacterial** | Rare but lethal ($S.\text{ aureus}$, *Streptococcus*, Gram-negatives, melioidosis in tropics) | High spiking fever, sepsis, septic shock; turbid pus, **fluid/serum glucose $< 0.3$**, $> 90\%$ neutrophils | Tamponade & sepsis fatal if undrained; constriction $20\text{--}30\%$ | Emergent **surgical drainage** + broad-spectrum IV antibiotics ($\ge 3$ wk) |
+
+: Comparative etiologic profile of acute pericarditis and pericardial effusion with Indonesian clinical epidemiology. ^a^Always obtain simultaneous pericardial ADA, Xpert MTB/RIF, mycobacterial culture, bacterial culture, and cytology on the first diagnostic tap. {#tbl-pericardial-etiologies .striped .hover tbl-colwidths="[16,22,24,18,20]"}
+
+### Tuberculous Pericarditis: The Four-Stage Spectrum
+
+In Indonesia—one of the highest tuberculosis-burden nations globally—*Mycobacterium tuberculosis* reaches the pericardium primarily via retrograde lymphatic spread from peritracheal, peribronchial, or mediastinal lymph nodes, or less commonly via hematogenous miliary seeding. Pathologically and clinically, TB pericarditis evolves across **four progressive stages** [@esc_2025_imps; @mayosi_2014_impi]:
+
+1. **Stage I (Dry / Fibrinous Pericarditis):** Diffuse fibrin deposition and early granulomatous inflammation with minimal fluid; rarely captured in developing settings because patients present late.
+2. **Stage II (Effusive Pericarditis):** Accumulation of a large, lymphocyte-predominant serosanguinous exudate driven by delayed-type hypersensitivity to mycobacterial antigens, frequently culminating in subacute cardiac tamponade.
+3. **Stage III (Effusive--Constrictive Pericarditis):** Fluid absorption accompanied by organization of fibrinous exudate and thickening of the **visceral epicardial layer**, producing persistent constrictive physiology even after fluid is drained [@sagrista_sauleda_2004].
+4. **Stage IV (Chronic Constrictive Pericarditis):** Dense, collagenous, and often calcified scarring of both visceral and parietal pericardium encasing the heart like a rigid cast, resulting in severe chronic right-sided venous congestion and low-output cardiac cachexia.
+
+Because mycobacterial smear microscopy of pericardial fluid has abysmal sensitivity ($< 5\text{--}10\%$) and culture requires $2\text{ to }6$ weeks, establishing a rapid high-probability diagnosis relies on combining **pericardial fluid adenosine deaminase (ADA) $\ge 40\text{ U/L}$**, **Xpert MTB/RIF Ultra** (which provides rapid rifampicin-resistance testing with $\sim 65\text{--}75\%$ sensitivity and $> 95\%$ specificity), lymphocytic exudative biochemistry, and clinical prediction indices such as the **Tygerberg Score** [@reuter_2006; @esc_2025_imps]. Equally mandatory at the first tap is large-volume **cytology** ($50\text{--}100\text{ mL}$), because metastatic lung adenocarcinoma and lymphoma frequently mimic tuberculous lymphocytic exudates in middle-aged and older Indonesian adults.
+
+### Constrictive Pericarditis vs. Restrictive Cardiomyopathy vs. Cardiac Tamponade
+
+Differentiating constrictive pericarditis (CP) from restrictive cardiomyopathy (RCM) is one of the highest-yield diagnostic exercises in internal medicine and cardiology because **CP is surgically curable** (or medically reversible in its transient inflammatory phase), whereas **RCM is an intrinsic myocardial disorder** (such as cardiac amyloidosis, endomyocardial fibrosis, hemochromatosis, or radiation-induced myocardial fibrosis) for which pericardiectomy carries prohibitive mortality without benefit [@welch_2014]. Meanwhile, both syndromes must be separated cleanly from **cardiac tamponade**, which requires immediate decompression rather than diuretics.
+
+| Clinical / Diagnostic Feature | Constrictive Pericarditis (CP) | Restrictive Cardiomyopathy (RCM) | Cardiac Tamponade |
+| :--- | :--- | :--- | :--- |
+| **Core Mechanism** | Rigid fibrotic/calcified pericardial shell; normal intrinsic myocardium | Stiff infiltrated/fibrotic myocardium; normal thin pericardium | High-pressure intrapericardial fluid compressing all chambers |
+| **JVP Waveform & Kussmaul Sign** | Prominent $x$ and **steep $y$ descent** (W/M pattern); **Kussmaul sign +++** | Prominent $y$ descent; Kussmaul sign variable (+/++) | Preserved $x$ descent; **blunted/absent $y$ descent**; Kussmaul sign absent |
+| **Pulsus Paradoxus ($> 10\text{ mmHg}$)** | Uncommon ($< 20\%$; more likely in effusive-constrictive variant) | Absent | **Hallmark finding (+++)** unless severe AR, ASD, or LV hypertrophy |
+| **Auscultation** | High-pitched early diastolic **pericardial knock** | $S_3$ or $S_4$ gallop; mitral/tricuspid regurgitant murmurs | **Muffled/distant heart sounds** (part of Beck's triad) |
+| **Echocardiography & Tissue Doppler** | **Septal bounce**; mitral $E$ respiratory variation **$> 25\%$**; medial $e' \ge 8\text{--}9\text{ cm/s}$; **annulus reversus** ($e'_{\text{med}} > e'_{\text{lat}}$)^a^ | Biatrial enlargement; thick/sparkling walls (amyloid); mitral variation $< 15\%$; medial **$e' < 6\text{ cm/s}$**; $e'_{\text{lat}} > e'_{\text{med}}$ | Circumferential effusion; **RA systolic & RV diastolic collapse**; plethoric IVC; mitral variation $> 30\%$ |
+| **Catheterization & CT/CMR** | **LV/RV systolic discordance**; dip-and-plateau; LVEDP $\approx$ RVEDP; CT calcification / CMR pericardial LGE | **LV/RV systolic concordance**; LVEDP $>$ RVEDP ($> 5\text{ mmHg}$); PASP $> 50\text{ mmHg}$; CMR myocardial LGE | Equalized diastolic pressures ($\text{RA} = \text{RVEDP} = \text{PCWP} = P_{\text{peri}}$); resolves immediately on drainage |
+
+: Comprehensive bedside, echocardiographic, and hemodynamic differentiation of Constrictive Pericarditis, Restrictive Cardiomyopathy, and Cardiac Tamponade. ^a^Because compensatory longitudinal septal motion elevates medial $e'$ despite high left atrial pressure, CP also produces **annulus paradoxus** (an inverse correlation between medial $E/e'$ and PCWP). {#tbl-cp-rcm-tamponade .striped .hover tbl-colwidths="[18,28,27,27]"}
+
+Recognizing **transient constrictive pericarditis** is critically important before referring a patient for pericardiectomy. Approximately $10\%\text{ to }20\%$ of patients with acute inflammatory or tuberculous pericarditis transiently exhibit full echocardiographic features of constriction (septal bounce, annulus reversus, respiratory mitral variation $> 25\%$) caused by acute epicardial edema and fibrin deposition rather than irreversible calcification [@esc_2025_imps]. Elevated hs-CRP, absence of dense pericardial calcification on chest CT, and intense **pericardial LGE and T2-STIR edema on CMR** identify active reversible inflammation that frequently resolves completely after $2\text{ to }3$ months of intensive anti-inflammatory therapy (NSAIDs + colchicine $\pm$ steroids) or anti-tuberculosis therapy [@esc_2025_imps].
+
+### Myocarditis: Clinical Spectrum, Revised Lake Louise Criteria, and EMB Indications
+
+Myocarditis is a great clinical chameleon presenting across four dominant syndromes: (1) **infarct-like acute chest pain** mimicking STEMI or NSTEMI with elevated high-sensitivity troponin and unobstructed coronary arteries (MINOCA); (2) **new-onset or worsening heart failure** progressing to acute cardiogenic shock (**fulminant myocarditis**); (3) **arrhythmic presentations** ranging from frequent ventricular ectopy and sustained ventricular tachycardia/fibrillation to high-grade AV block or sudden cardiac death; and (4) **overlapping myopericarditis** (predominant pericarditis with elevated troponin and preserved LVEF) versus **perimyocarditis** (pericarditis with new focal or global LV systolic dysfunction) [@caforio_2013; @drazner_2024; @esc_2025_imps].
+
+In hemodynamically stable patients after obstructive coronary artery disease is excluded (via invasive coronary angiography or coronary CT angiography according to clinical likelihood), **cardiovascular magnetic resonance (CMR)** is the non-invasive diagnostic gold standard [@drazner_2024; @esc_2025_imps]. Under the **2018 Revised Lake Louise Criteria**, a high-specificity CMR diagnosis of acute myocardial inflammation requires **at least one T2-based criterion** (indicating **myocardial edema**: regional or global increase in T2 relaxation time on T2 mapping, or regional hyperintensity on T2-weighted STIR imaging) **AND at least one T1-based criterion** (indicating **non-ischemic myocardial injury**: regional or global increase in native T1 or extracellular volume [ECV], or classic **subepicardial/mid-myocardial non-ischemic late gadolinium enhancement [LGE]** sparing the subendocardium) [@ferreira_2018]. Supportive criteria include pericardial inflammation/effusion or LV systolic wall motion abnormality.
+
+Where CMR is unavailable—as in most Indonesian district hospitals—diagnosis relies on integrating clinical red flags, serial hs-cTn trajectories, ECG evolution (PR/QRS widening, diffuse T-wave inversions), exclusion of ACS, and bedside echocardiography demonstrating increased myocardial wall thickness (interstitial edema), global or non-coronary regional wall motion abnormalities, and reduced global longitudinal strain. Crucially, **endomyocardial biopsy (EMB)** is no longer routine for stable mild myocarditis but carries a **Class I indication** in specific high-risk scenarios where histology directly dictates life-saving immunosuppression [@cooper_2007_emb; @drazner_2024; @esc_2025_imps]:
+
+- **Fulminant myocarditis** (new-onset heart failure of $< 2$ weeks duration with hemodynamic compromise or cardiogenic shock requiring inotropes or mechanical circulatory support).
+- **Subacute heart failure ($2\text{ weeks to }3\text{ months}$) with dilated LV** accompanied by **new ventricular arrhythmias**, **second- or third-degree AV block**, or **failure to respond to standard care within 1--2 weeks**.
+- **Suspected Giant Cell Myocarditis (GCM)**, **Eosinophilic Myocarditis**, **Cardiac Sarcoidosis**, or **steroid-refractory ICI myocarditis** when diagnostic uncertainty persists.
+
+| Myocarditis Phenotype | Typical Trigger & Epidemiology | Hallmarks & Red Flags | Diagnostic Cornerstone | Targeted Management Strategy |
+| :--- | :--- | :--- | :--- | :--- |
+| **Acute Viral / Lymphocytic** | Enterovirus, parvovirus B19, adenovirus, SARS-CoV-2; young adults | Infarct-like chest pain, mild-to-moderate troponin rise, usually preserved or mildly reduced LVEF | Exclude ACS + **CMR (Revised Lake Louise)**; routine viral serology NOT recommended^a^ | Supportive care + HF GDMT if LVEF $< 50\%$; **avoid NSAIDs** if LV dysfunction; sport ban 3--6 mo |
+| **Fulminant Myocarditis** | Viral, autoimmune, drug, or GCM; abrupt deterioration $< 2$ wk | Rapid cardiogenic shock, thickened edematous LV walls, lactic acidosis, malignant VA | Urgent **EMB** (once stabilized) + coronary exclusion; early CCU/ICU & MCS transfer | Inotropes/vasopressors + early **VA-ECMO / Impella** (see shock chapter) + etiology-specific steroids |
+| **Giant Cell Myocarditis (GCM)** | Idiopathic T-cell autoimmunity; 20% have concurrent autoimmune disease | Rapidly progressive refractory HF, incessant VT/VF storm, high-grade AV block; high mortality | **EMB mandatory** (multinucleated giant cells + diffuse myocyte necrosis) | Immediate **multi-agent immunosuppression** (IV methylprednisolone + cyclosporine/tacrolimus + azathioprine/MMF $\pm$ ATG) |
+| **Eosinophilic Myocarditis** | Drug hypersensitivity (DRESS: antibiotics, anticonvulsants, clozapine), parasites, EGPA | Rash, fever, peripheral eosinophilia (may be absent early!), apical LV thrombus, shock | **EMB** (eosinophilic infiltrate & degranulation) + drug/parasite screen + CMR | **Stop offending drug immediately** + high-dose systemic corticosteroids + anticoagulation if mural thrombus |
+| **ICI-Associated Myocarditis** | PD-1 (pembrolizumab, nivolumab), PD-L1, CTLA-4 inhibitors (median onset 30--60 d) | **3M Overlap** (Myocarditis + Myositis + Myasthenia gravis), rising CK, AV block, high fatality ($30\text{--}50\%$) | Elevated hs-cTn + CK + ECG conduction delay + TTE/CMR (LVEF often preserved!) $\pm$ EMB | **Permanently discontinue ICI** + **IV Methylprednisolone 1 g/day immediately** + Abatacept/Ruxolitinib if refractory |
+| **Tropical / Toxin-Mediated (Indonesia)** | **Diphtheria** exotoxin, **Severe Dengue**, **Leptospirosis** | Diphtheria: pseudomembrane + **sudden complete AV block**; Dengue: shock refractory to fluids + high TnI | Clinical/microbiologic syndrome + serial ECG/TTE + troponin (CMR/EMB rarely feasible) | Diphtheria: **DAT + antibiotics + temporary pacing**; Dengue: cautious inotropes, **avoid fluid overload!** |
+
+: Phenotypic classification and targeted management of acute and specific myocarditis syndromes. ^a^Routine viral serology is Class III (not recommended) except for HIV, hepatitis C, *Borrelia* (Lyme), or specific tropical pathogens (dengue NS1/IgM, leptospira, diphtheria culture/PCR) where therapy changes directly [@esc_2025_imps]. {#tbl-myocarditis-phenotypes .striped .hover tbl-colwidths="[16,20,22,20,22]"}
+
+## Quantitative Bedside Interpretation & Worked Calculations {#sec-pericardial-calculations}
+
+Bedside decision-making in pericardial and myocardial diseases should never rest on vague gestalt ("looks like a big effusion" or "maybe constriction"). Mastering four quantitative calculations converts physical signs, fluid biochemistry, Doppler echocardiography, and pharmacotherapy dosing into objective, reproducible clinical actions.
+
+### Calculation 1: Pulsus Paradoxus Quantification & ESC 2014 Cardiac Tamponade Triage Score
+
+**Clinical Scenario:** A 39-year-old Indonesian man with 3 weeks of progressive dyspnea, night sweats, and weight loss arrives at the emergency department with BP $94/68\text{ mmHg}$, heart rate $122\text{ bpm}$, respiratory rate $28\text{ breaths/min}$, and marked jugular venous distension. Using a manual sphygmomanometer, Korotkoff sounds first appear intermittently during **expiration** at $94\text{ mmHg}$ and become continuously audible throughout **both inspiration and expiration** at $72\text{ mmHg}$. Bedside POCUS reveals a large circumferential pericardial effusion ($26\text{ mm}$), right ventricular diastolic collapse, and a plethoric non-collapsible IVC ($24\text{ mm}$). Chest radiograph shows apical fibrotic infiltrates suggestive of tuberculosis. Calculate the pulsus paradoxus and the **ESC Tamponade Triage Score** [@ristic_2014; @esc_2025_imps].
+
+**Step 1 -- Quantify Pulsus Paradoxus:**
+$$\text{Pulsus Paradoxus} = \text{SBP}_{\text{expiration}} - \text{SBP}_{\text{continuous (inspiration)}} = 94 - 72 = 22\text{ mmHg}$$
+
+Because $22\text{ mmHg} > 10\text{ mmHg}$ (and $> 12\text{ mmHg}$, which carries a positive likelihood ratio of $5.9$ for cardiac tamponade [@roy_2007]), severe exaggerated ventricular interdependence is confirmed.
+
+**Step 2 -- Compute the ESC Tamponade Triage Score (`@ristic_2014`):**
+
+- **Step A (Etiology):** Suspected tuberculosis $= +2.0$ points.
+- **Step B (Clinical Presentation):** Dyspnea/tachypnea ($+1.0$) $+$ Hypotension $\text{SBP} < 95\text{ mmHg}$ ($+0.5$) $+$ Progressive sinus tachycardia ($+1.0$) $+$ Pulsus paradoxus $> 10\text{ mmHg}$ ($+2.0$) $= 4.5$ points.
+- **Step C (Imaging):** Large circumferential pericardial effusion ($+3.0$) $+$ RV diastolic collapse ($+1.5$) $+$ Dilated non-collapsible IVC ($+1.5$) $= 6.0$ points.
+
+$$\text{Total ESC Triage Score} = 2.0 + 4.5 + 6.0 = 12.5\text{ points}$$
+
+**Clinical Interpretation:** A cumulative score **$\ge 6$ points** across at least two categories (after excluding aortic dissection and LV free wall rupture) mandates **immediate urgent pericardiocentesis** without delay. Scores $< 6$ without shock allow careful monitored postponement for $12\text{ to }48$ hours while optimizing coagulation or transferring to a catheterization laboratory [@ristic_2014].
+
+### Calculation 2: Pericardial Fluid Biochemical Index, ADA, and Tygerberg TB Scoring Index
+
+**Clinical Scenario:** Diagnostic pericardiocentesis from the patient above yields serosanguinous fluid with total protein $5.6\text{ g/dL}$ (paired serum protein $6.8\text{ g/dL}$), LDH $620\text{ U/L}$ (paired serum LDH $280\text{ U/L}$), glucose $58\text{ mg/dL}$ (serum $102\text{ mg/dL}$), leukocyte count $1,950/\mu\text{L}$ ($84\%$ lymphocytes), and **pericardial ADA $68\text{ U/L}$**. Peripheral blood shows WBC $7.4 \times 10^9\text{/L}$ and serum globulin $44\text{ g/L}$ ($4.4\text{ g/dL}$). Evaluate exudative classification (noting Light's criteria caveat) and calculate the **Tygerberg Diagnostic Index** [@reuter_2006].
+
+**Step 1 -- Pericardial-to-Serum Ratios (with Light's Criteria Caution):**
+$$\frac{\text{Fluid Protein}}{\text{Serum Protein}} = \frac{5.6}{6.8} = 0.82 \quad (> 0.50)$$
+$$\frac{\text{Fluid LDH}}{\text{Serum LDH}} = \frac{620}{280} = 2.21 \quad (> 0.60)$$
+
+*Bedside Caveat:* Normal physiologic pericardial fluid is naturally enriched in protein and LDH compared with pleural fluid, so applying Light's criteria alone yields high sensitivity but poor specificity (frequent false-positive "exudates" in heart failure). Therefore, biochemical ratios must always be paired with cell differential, glucose ratio ($58 / 102 = 0.57$, arguing against purulent bacterial pericarditis where ratio averages $\le 0.30$), cytology, Xpert MTB/RIF, and ADA.
+
+**Step 2 -- Adenosine Deaminase (ADA) Threshold:**
+$$\text{Pericardial ADA} = 68\text{ U/L} \ge 40\text{ U/L}$$
+
+An ADA level $\ge 40\text{ U/L}$ in a lymphocyte-predominant exudate provides $\sim 87\text{--}93\%$ sensitivity and $\sim 89\text{--}97\%$ specificity for tuberculous pericarditis (noting that lymphoma and rheumatoid arthritis can occasionally cause false-positive ADA elevation).
+
+**Step 3 -- Tygerberg TB Diagnostic Score (`@reuter_2006`):**
+
+- Fever $> 38^\circ\text{C}$ ($+1$): Absent $= 0$
+- Night sweats ($+1$): Present $= +1$
+- Weight loss ($+2$): Present $= +2$
+- Serum globulin $> 40\text{ g/L}$ ($+3$): $44\text{ g/L}$ $= +3$
+- Blood leukocyte count $< 10 \times 10^9\text{/L}$ ($+3$): $7.4 \times 10^9\text{/L}$ $= +3$
+
+$$\text{Tygerberg Score} = 0 + 1 + 2 + 3 + 3 = 9\text{ points} \quad (\text{out of } 10)$$
+
+**Clinical Interpretation:** A Tygerberg score **$\ge 6$** ($86\%$ sensitivity, $85\%$ specificity) combined with lymphocytic exudate and $\text{ADA} = 68\text{ U/L}$ justifies **immediate initiation of empirical 6-month anti-TB therapy (2RHZE/4RH)** while awaiting Xpert MTB/RIF, mycobacterial culture, and cytology [@reuter_2006; @esc_2025_imps].
+
+### Calculation 3: Echocardiographic Respiratory Mitral Inflow Variation ($\%\Delta E$) and Annulus Reversus Ratio
+
+**Clinical Scenario:** A 52-year-old woman treated for tuberculous pleural and pericardial effusion 14 months ago presents with progressive ascites, hepatomegaly, and peripheral edema previously attributed to cirrhosis. Transthoracic echocardiography with simultaneous respirometry demonstrates a normal LVEF ($62\%$), dilated non-collapsible IVC ($23\text{ mm}$), and prominent early diastolic septal bounce. Pulsed-wave Doppler across the mitral valve records a peak early-diastolic $E$-wave velocity of **$104\text{ cm/s}$ on first beat of expiration** and **$70\text{ cm/s}$ on first beat of inspiration**. Tissue Doppler records **medial mitral annular $e' = 12.6\text{ cm/s}$** and **lateral mitral annular $e' = 8.4\text{ cm/s}$**. Quantify respiratory inflow variation and the annulus reversus ratio [@welch_2014].
+
+**Step 1 -- Mitral Inflow Respiratory Variation ($\%\Delta E$):**
+$$\%\Delta E = \frac{E_{\text{exp}} - E_{\text{insp}}}{E_{\text{exp}}} \times 100\% = \frac{104 - 70}{104} \times 100\% = \frac{34}{104} \times 100\% = 32.7\%$$
+
+**Step 2 -- Annulus Reversus Ratio:**
+$$\text{Annulus Reversus Ratio} = \frac{e'_{\text{medial}}}{e'_{\text{lateral}}} = \frac{12.6}{8.4} = 1.50$$
+
+**Clinical Interpretation:** A mitral $E$-wave respiratory fall **$> 25\%$** ($32.7\%$), paired with preserved/augmented medial $e'$ ($\ge 8\text{--}9\text{ cm/s}$) and an **annulus reversus ratio $> 1.0$** ($1.50$) due to lateral pericardial tethering, strongly confirms **constrictive pericarditis** over restrictive cardiomyopathy (in which medial $e'$ is typically $< 6\text{ cm/s}$, lateral $e' >$ medial $e'$, and mitral respiratory variation is $< 15\%$) [@welch_2014]. Obtain chest CT to evaluate pericardial calcification and check hs-CRP (plus CMR LGE if available) to distinguish reversible transient constriction from chronic calcific constriction requiring surgical pericardiectomy.
+
+### Calculation 4: Weight- and Renal-Adjusted Colchicine Dosing & CRP-Guided NSAID Tapering
+
+**Clinical Scenario:** A 48-year-old Indonesian man (body weight $62\text{ kg}$, serum creatinine $1.1\text{ mg/dL}$) presents with his first episode of uncomplicated acute viral pericarditis (pleuritic chest pain, diffuse ST-elevation, small $6\text{ mm}$ effusion, normal hs-cTnI, hs-CRP $48\text{ mg/L}$, no TB risk factors). Calculate creatinine clearance, select the exact weight-adjusted colchicine regimen, and design his CRP-guided ibuprofen taper [@imazio_2013_icap; @esc_2025_imps].
+
+**Step 1 -- Estimate Creatinine Clearance (Cockcroft--Gault):**
+$$\text{CrCl} = \frac{(140 - \text{Age}) \times \text{Weight (kg)}}{72 \times \text{SCr (mg/dL)}} = \frac{(140 - 48) \times 62}{72 \times 1.1} = \frac{92 \times 62}{79.2} = \frac{5,704}{79.2} = 72.0\text{ mL/min}$$
+
+**Step 2 -- Weight- & Renal-Adjusted Colchicine Dose:**
+
+- Renal clearance is adequate ($\text{CrCl} = 72.0\text{ mL/min} \ge 50\text{ mL/min}$).
+- However, body weight is **$62\text{ kg}$ ($< 70\text{ kg}$)**—the decisive ICAP/ESC weight cutoff [@imazio_2013_icap; @esc_2025_imps].
+- **Prescribed Colchicine:** **$0.5\text{ mg}$ orally ONCE daily** (no loading dose!) for **3 months** (for a first episode; extend to $\ge 6$ months if recurrent). Prescribing $0.5\text{ mg}$ twice daily to a $62\text{ kg}$ Indonesian adult markedly increases severe diarrhea and gastrointestinal intolerance without improving efficacy. *(Note: if $\text{CrCl}$ were $30\text{--}50\text{ mL/min}$, dose would also be capped at $0.5\text{ mg}$ once daily regardless of weight; if $\text{CrCl} < 30\text{ mL/min}$ or on dialysis, avoid colchicine or consult specialist due to neuromyopathy/myelosuppression risk.)*
+
+**Step 3 -- CRP-Guided Ibuprofen Attack & Tapering Schedule:**
+
+- **Attack Phase (Weeks 1--2):** Ibuprofen $600\text{ mg}$ PO every $8\text{ hours}$ ($1,800\text{ mg/day}$) plus omeprazole $20\text{ mg}$ PO daily. Do **not** begin tapering until chest pain resolves completely **AND** hs-CRP returns to normal ($< 5\text{ mg/L}$).
+- **Tapering Phase (Assuming hs-CRP Normalizes at Day 14):** Reduce total daily ibuprofen by $200\text{ to }400\text{ mg}$ every $1\text{ to }2$ weeks while continuing colchicine $0.5\text{ mg}$ OD uninterrupted:
+  - Weeks 3--4: Ibuprofen $400\text{ mg}$ PO every $8\text{ hours}$ ($1,200\text{ mg/day}$).
+  - Week 5: Ibuprofen $400\text{ mg}$ PO every $12\text{ hours}$ ($800\text{ mg/day}$).
+  - Week 6: Ibuprofen $400\text{ mg}$ PO once daily ($400\text{ mg/day}$), then discontinue NSAID and PPI.
+  - Weeks 7--12: Continue **colchicine $0.5\text{ mg}$ OD alone** through completion of Month 3 (no taper needed for colchicine).
+
+## Acute/Emergency vs. Chronic Management {#sec-pericardial-management}
+
+### Acute, Incessant, and Recurrent Pericarditis
+
+First-line therapy for uncomplicated idiopathic or viral acute pericarditis combines **full anti-inflammatory doses of an NSAID** (ibuprofen $600\text{--}800\text{ mg}$ every 8 hours, or aspirin $750\text{--}1,000\text{ mg}$ every 8 hours—preferred in patients with concomitant coronary artery disease or post-MI pericarditis) with **weight-adjusted colchicine** for 3 months and proton pump inhibitor gastroprotection [@adler_2015; @esc_2025_imps]. Adding colchicine cuts incessant or recurrent pericarditis by more than half (ICAP trial: $16.7\%$ vs. $37.5\%$, number needed to treat $= 4$) [@imazio_2013_icap]. Strict restriction of strenuous physical activity is mandatory until both symptoms and hs-CRP normalize (minimum 3 months for competitive athletes) because tachycardia and heightened adrenergic stress accelerate pericardial friction and relapse [@esc_2025_imps].
+
+**Corticosteroids are strictly second-line** for idiopathic/viral acute pericarditis and should be reserved only for patients with true NSAID contraindications (e.g., active peptic ulcer, advanced CKD, late pregnancy, therapeutic anticoagulation with bleeding risk), incomplete response to full-dose NSAID plus colchicine, or specific systemic autoimmune etiologies—**always after ruling out tuberculosis and bacterial infection** [@adler_2015; @esc_2025_imps]. When steroids are unavoidable, use **low-to-moderate doses** (prednisone $0.2\text{--}0.5\text{ mg/kg/day}$, NOT $1\text{ mg/kg/day}$) alongside colchicine and taper agonizingly slowly once CRP normalizes, especially below $15\text{ mg/day}$ (reducing by $1\text{--}2.5\text{ mg}$ every $2\text{--}4$ weeks) to avoid triggering steroid-dependent flares [@esc_2025_imps]. For **colchicine-resistant, corticosteroid-dependent recurrent pericarditis with an inflammatory phenotype (elevated CRP or CMR LGE)**, **anti-IL-1 biotherapies** (**anakinra** $100\text{ mg}$ SC daily or **rilonacept** $320\text{ mg}$ SC load then $160\text{ mg}$ SC weekly) achieve rapid remission and steroid withdrawal and are now strongly endorsed across 2025 ESC and ACC consensus guidance [@brucato_2016_airtrip; @klein_2021_rhapsody; @esc_2025_imps]. Because IL-1 antagonists remain unavailable or non-reimbursed under Indonesia's BPJS formulary, Indonesian clinicians rely on meticulous colchicine adherence, slow triple-therapy tapering, or **azathioprine** ($1\text{--}2\text{ mg/kg/day}$) / **intravenous immunoglobulin (IVIG)** in refractory autoimmune cases.
+
+### Tuberculous Pericarditis
+
+Definitive treatment of tuberculous pericarditis requires standard **6-month multidrug anti-tuberculosis therapy (OAT)**—2 months of rifampicin, isoniazid, pyrazinamide, and ethambutol followed by 4 months of rifampicin and isoniazid (**2RHZE/4RH**)—which reduces progression to constrictive pericarditis from $> 50\text{--}80\%$ historically down to $< 10\text{--}20\%$ [@esc_2025_imps]. Extending OAT to $9\text{--}12$ months provides no added benefit over 6 months [@mayosi_2014_impi].
+
+Based on the landmark **IMPI trial** ($n = 1,400$), adjunctive 6-week **prednisolone** did not lower the primary composite of death, tamponade requiring pericardiocentesis, or constriction overall ($23.8\%$ vs. $24.5\%$; HR $0.95$, $P = 0.66$), but **significantly reduced the secondary incidence of constrictive pericarditis by $44\%$** ($4.4\%$ vs. $7.8\%$; HR $0.56$, $P = 0.009$) and reduced hospitalizations [@mayosi_2014_impi]. Crucially, however, prednisolone tripled the risk of HIV-associated malignancies—predominantly **Kaposi sarcoma** ($1.8\%$ vs. $0.6\%$; HR $3.27$, $P = 0.03$)—among HIV-infected participants [@mayosi_2014_impi]. Consequently, contemporary guidelines recommend **selective adjunctive prednisolone in HIV-negative patients** with TB pericarditis at high risk for constriction (large effusion, high inflammatory activity, or effusive-constrictive features), while **avoiding routine corticosteroids in HIV-positive patients** (especially with low CD4 counts) unless severe life-threatening effusive-constrictive physiology mandates specialist-guided short-term therapy alongside prompt antiretroviral initiation [@esc_2025_imps].
+
+### Cardiac Tamponade: Stabilization and Drainage
+
+Definitive therapy for cardiac tamponade is **prompt mechanical evacuation of pericardial fluid**. While preparing for drainage, supportive stabilization follows strict physiological rules [@ristic_2014; @esc_2025_imps]:
+
+- **Cautious preload support:** Give modest isotonic crystalloid boluses ($250\text{--}500\text{ mL}$) **only if the patient is hypovolemic or hypotensive** ($\text{SBP} < 100\text{ mmHg}$). Aggressive over-resuscitation in euvolemic or hypervolemic patients raises RV diastolic pressure and can paradoxically worsen septal shift and LV underfilling. Strictly avoid diuretics and vasodilators.
+- **Avoid endotracheal intubation and positive-pressure ventilation (PPV) prior to drainage whenever possible!** Converting negative spontaneous intrathoracic pressure to positive airway pressure crushes systemic venous return across the superior and inferior vena cavae, frequently precipitating immediate pulseless electrical activity (PEA) arrest in tamponade [@marino; @esc_2025_imps]. If airway protection is unavoidable, perform rapid awake/ketamine-assisted preparation only with the pericardiocentesis needle scrubbed and ready at the bedside.
+- **Ultrasound-guided percutaneous pericardiocentesis:** Preferred for most circumferential medical effusions (TB, malignancy, viral, uremic). Use the acoustic window with the largest, shortest, safest fluid pocket (typically subxiphoid or apical) under real-time ultrasound guidance. **Limit initial rapid aspiration to $< 500\text{ mL}$** to prevent **pericardial decompression syndrome** (paradoxical acute ventricular dilation and pulmonary edema triggered by sudden surge in venous return into a previously compressed, stunned ventricle) [@esc_2025_imps]. Leave a soft pigtail catheter in place for intermittent drainage until daily output falls to **$< 30\text{ mL/24 h}$**.
+- **Surgical drainage / pericardial window:** Indicated as first-line for **purulent pericarditis** (to break loculations and prevent constriction), **loculated posterior effusions** inaccessible percutaneously, **recurrent malignant effusions**, and **emergent cardiothoracic repair** in **Type A aortic dissection**, **post-MI free wall rupture**, or **penetrating cardiac trauma** (where needle pericardiocentesis is contraindicated) [@ristic_2014; @esc_2025_imps].
+
+### Constrictive Pericarditis: Transient Medical Trial vs. Pericardiectomy
+
+Management hinges on distinguishing **reversible inflammatory (transient) constriction** from **irreversible chronic fibrotic/calcific constriction**. In hemodynamically stable patients with recent-onset constriction ($< 3$ months), elevated hs-CRP, absent dense pericardial calcification, or bright pericardial LGE on CMR, initiate a **2- to 3-month trial of anti-inflammatory therapy** (NSAIDs + colchicine $\pm$ low-dose corticosteroids) or full **OAT** if tuberculous, supplemented by gentle loop diuretics solely for symptomatic edema relief [@esc_2025_imps]. Reassess clinically and by TTE at 4--8 weeks.
+
+In **chronic calcific or non-inflammatory constriction** (or TB pericarditis deteriorating despite $4\text{--}8$ weeks of OAT), **radical surgical pericardiectomy** (phrenic-to-phrenic decortication of both parietal and epicardial fibrous peel) is the **only definitive curative therapy** [@adler_2015; @esc_2025_imps]. Early surgical referral before development of NYHA Class IV cachexia, cardiac cirrhosis, or severe renal dysfunction is critical, because perioperative mortality rises sharply from $\sim 5\%$ in NYHA II--III patients to $> 15\text{--}25\%$ in advanced end-stage constriction.
+
+### Myocarditis: Supportive Care, Immunosuppression, and Return to Play
+
+In **uncomplicated viral/lymphocytic myocarditis**, management centers on close telemetry monitoring (minimum 48--72 hours for troponin-positive cases), exclusion of ACS, and standard **guideline-directed medical therapy (GDMT)** for heart failure if LVEF is reduced (ACEi/ARB/ARNI, beta-blocker once euvolemic and off inotropes, MRA, SGLT2 inhibitor; see `cardiology/chronic_hf_cardiomyopathies.qmd`) [@mcdonagh_2021; @drazner_2024]. **Avoid NSAIDs** in myocarditis and perimyocarditis with significant myocardial necrosis or LV dysfunction (LVEF $< 50\%$), as experimental and clinical observations link NSAIDs to impaired myocardial healing, worsened inflammation, and fluid retention [@caforio_2013; @esc_2025_imps]. If chest pain is prominent in pure myopericarditis with preserved LVEF, use the lowest effective dose of aspirin/NSAID solely for analgesia alongside colchicine.
+
+In **fulminant myocarditis with cardiogenic shock**, prioritize early transfer to a tertiary center capable of **mechanical circulatory support (VA-ECMO or Impella)** to bridge the myocardium through the acute inflammatory nadir (detailed in `cardiology/acute_heart_failure_cardiogenic_shock.qmd`) [@drazner_2024]. Targeted **immunosuppression** is indicated in specific biopsy-proven or clinically definite non-viral forms:
+
+- **Giant Cell Myocarditis:** Immediate pulse IV methylprednisolone ($500\text{--}1,000\text{ mg/day}$ for 3 days) followed by multi-agent maintenance (prednisone + cyclosporine/tacrolimus + azathioprine or mycophenolate mofetil) [@cooper_2007_emb; @drazner_2024].
+- **Eosinophilic Myocarditis:** Immediate culprit drug withdrawal plus high-dose corticosteroids (prednisone $1\text{ mg/kg/day}$ or IV pulse in shock).
+- **ICI-Associated Myocarditis:** **Permanent discontinuation** of the immune checkpoint inhibitor and immediate **IV methylprednisolone $1,000\text{ mg/day}$ for 3--5 days** (do NOT wait for EMB or CMR to start the first dose!) followed by prolonged oral steroid taper [@mahmood_2018; @drazner_2024]. In steroid-refractory or fulminant ICI cases (rising troponin, persistent AV block/VA, or respiratory muscle failure), early escalation to **abatacept** (CTLA-4 agonist) plus **ruxolitinib** (JAK1/2 inhibitor) has dramatically reduced mortality from $> 50\%$ to $< 5\%$ in contemporary cohorts [@salem_2023]; where unavailable in Indonesia, escalate to mycophenolate mofetil, IVIG, or plasmapheresis.
+- **Virus-Negative Chronic Inflammatory Cardiomyopathy (EMB-proven):** Combined prednisone plus azathioprine for 6 months (TIMIC protocol) improves LVEF after viral genome persistence is ruled out by PCR [@frustaci_2009_timic].
+
+Finally, **strict abstinence from moderate-to-vigorous and competitive exercise for at least 3 to 6 months** is mandatory across all acute myocarditis cases because catecholamine surges and heightened wall stress during active inflammation precipitate fatal ventricular fibrillation [@zeppenfeld_2022; @drazner_2024]. Return to play requires normalization of hs-cTn and hs-CRP, recovery of LVEF, absence of complex ventricular arrhythmias on 24-hour Holter and graded exercise testing, and—ideally—resolution of myocardial edema and stability/absence of extensive LGE on follow-up CMR [@esc_2025_imps].
+
+## Complex Syndromes, Special Populations, & Indonesian Pitfalls {#sec-pericardial-pitfalls}
+
+### Effusive--Constrictive Pericarditis (ECP)
+
+**Effusive--constrictive pericarditis** is a deceptive hybrid syndrome in which tense pericardial fluid compresses the heart **simultaneously** with a stiff, inflamed visceral epicardium [@sagrista_sauleda_2004]. Clinically, the patient presents identically to classic cardiac tamponade, yet following successful pericardiocentesis—when intrapericardial pressure drops to near $0\text{ mmHg}$—**right atrial pressure fails to decline by $\ge 50\%$ or remains $\ge 10\text{ mmHg}$**, and jugular venous waveforms shift suddenly from a blunted $y$ descent to a steep $y$ descent with persistent septal bounce and annulus reversus on post-tap echocardiography [@sagrista_sauleda_2004; @esc_2025_imps]. In Indonesia, tuberculosis is the single leading cause of ECP (followed by malignancy and radiation). Recognizing ECP prevents futile repeat tapping of a tiny residual effusion and directs urgent medical therapy (OAT + adjunctive prednisolone in HIV-negative TB, or intensive anti-inflammatory drugs in idiopathic ECP) to resolve the visceral epicardial inflammation before irreversible surgical constriction sets in.
+
+### Low-Pressure Cardiac Tamponade
+
+Clinicians frequently miss tamponade when blood pressure is borderline and jugular veins appear flat. In **low-pressure tamponade**—encountered in severely dehydrated patients, gastrointestinal bleeders, cancer cachexia, or hemodialysis patients after aggressive ultrafiltration—intravascular hypovolemia lowers baseline RA and RV diastolic pressures to $2\text{--}5\text{ mmHg}$. Consequently, an intrapericardial pressure of only **$6\text{ to }12\text{ mmHg}$** is sufficient to exceed intracardiac diastolic pressure, triggering full RA/RV echocardiographic collapse and low-output shock **without elevated JVP or classic Beck's triad** [@adler_2015]. A cautious fluid challenge ($250\text{--}500\text{ mL}$ crystalloid) often unmasks elevated JVP and classic pulsus paradoxus while temporarily bridging the patient to pericardiocentesis.
+
+### High-Stakes Indonesian Ward & Emergency Department Pitfalls
+
+1. **Needle Pericardiocentesis in Type A Aortic Dissection:** An older hypertensive patient with tearing chest/back pain, widened mediastinum, and hemopericardium with tamponade must NEVER undergo routine needle pericardiocentesis. Abrupt decompression raises aortic systolic blood pressure and shear stress ($dP/dt$), precipitating catastrophic free intrapericardial exsanguination. Proceed directly to emergent cardiothoracic surgery (controlled minimal aspiration of $10\text{--}30\text{ mL}$ only as a desperate bridge during peri-arrest transfer to the operating room) [@ristic_2014].
+2. **Thrombolysis or Full Anticoagulation for Pericarditis Masquerading as STEMI:** In Indonesian regional hospitals without 24/7 primary PCI, misreading diffuse concave ST-elevation and PR depression as anterior STEMI and administering streptokinase, alteplase, or therapeutic enoxaparin can convert benign serous pericarditis into **fatal hemorrhagic cardiac tamponade**. Always examine lead aVR (PR elevation/ST depression), check the ST/T height ratio in $V_6$ (`electrocardiography.qmd`), listen for a rub, and perform a 60-second bedside POCUS before pushing lytics [@spodick_1976].
+3. **Empirical Dexamethasone in the ED Before Excluding TB or Purulent Pericarditis:** Prescribing IV dexamethasone or oral methylprednisolone at the first visit for "pericarditis" or "large effusion" is a recurrent ward error in Indonesia. If the etiology is idiopathic/viral, early steroids dramatically raise recurrence risk; if the etiology is tuberculous (without OAT) or purulent bacterial, steroids trigger fatal systemic dissemination and sepsis.
+4. **Misdiagnosing Constrictive Pericarditis as Decompensated Liver Cirrhosis:** Because chronic post-TB constrictive pericarditis produces massive ascites, congestive hepatomegaly, hypoalbuminemia, and lower-extremity edema with normal LVEF, patients frequently cycle through gastroenterology wards for repeated paracentesis labeled "cryptogenic cirrhosis." One simple bedside check breaks the illusion: **inspect the neck veins!** Cirrhosis has a **normal/low JVP**, whereas constrictive pericarditis exhibits **markedly elevated JVP with Kussmaul sign and steep $y$ descent** (`thoracic_exam.qmd`).
+5. **ICI Myocarditis--Myositis--Myasthenia Gravis ("3M") Overlap Syndrome:** As pembrolizumab, nivolumab, and atezolizumab expand in Indonesian tertiary oncology centers, internists must recognize that **up to $30\text{--}40\%$ of ICI myocarditis patients simultaneously develop myositis (markedly elevated CK, myalgias) or myasthenia gravis (ptosis, diplopia, bulbar weakness, hypercapnic respiratory failure)**—often with a **normal LVEF on initial TTE** [@mahmood_2018; @salem_2023]. Whenever an ICI-treated patient develops unexplained troponin rise, new PR/QRS prolongation, or ptosis, check CK and transaminases, stop ICI permanently, and administer IV methylprednisolone $1\text{ g/day}$ immediately. (Non-ICI cardiotoxicities such as anthracycline, HER2, and VEGF-inhibitor cardiomyopathy are detailed separately in `cardiology/cardio_oncology.qmd`.)
+6. **Tropical Myocarditis Traps—Diphtheria and Severe Dengue:**
+   - **Diphtheria Myocarditis:** Occurs in $10\text{--}25\%$ of pharyngeal diphtheria cases (typically Week 1--2 of illness) and carries $50\text{--}75\%$ mortality once **new bundle branch block, PR prolongation, or complete AV block** appears [@who_diphtheria_2024]. Administer **Diphtheria Antitoxin (DAT)** as early as clinically suspected (neutralizes only circulating free toxin, not bound toxin!), give IV erythromycin/penicillin, monitor continuous telemetry, and prepare early temporary transvenous pacing (`cardiology/ventricular_arrhythmias_bradycardia_cied.qmd`).
+   - **Severe Dengue Myocarditis:** In Indonesian dengue outbreaks, persistent hypotension and rising lactate despite adequate fluid resuscitation during the critical plasma-leakage phase is too often treated with escalating crystalloid boluses—precipitating lethal pulmonary edema—when bedside POCUS actually reveals **acute dengue myocarditis** (global hypokinesis, LVEF $< 40\%$, elevated hs-cTnI, and normal/plethoric IVC) [@who_dengue_2009]. Switch immediately from fluid boluses to judicious inotropic/vasopressor support.
+   - **Uremic Pericarditis:** Remember that uremic pericarditis frequently presents **without pleuritic pain or diffuse ECG ST-elevation** and responds poorly to NSAIDs or colchicine; urgent **heparin-free hemodialysis** is the primary cure (`nephrology/ckd_complications.qmd`) [@dad_2016].
+
+## Targeted Pharmacotherapy, Monitoring Protocol, & Dual-Coding Mnemonics {#sec-pericardial-pharmacology}
+
+### Targeted Pharmacotherapy Table (with Indonesian BPJS / ForNas Reality)
+
+| Agent / Regimen | Primary Indication | Initial Dose & Tapering Protocol | Key Contraindications & Major Toxicities | Indonesian BPJS / ForNas Reality |
+| :--- | :--- | :--- | :--- | :--- |
+| **Ibuprofen** | First-line acute/recurrent pericarditis (preserved LVEF) | $600\text{--}800\text{ mg}$ PO q8h $\times 1\text{--}2$ wk (with PPI); taper by $200\text{--}400\text{ mg/day}$ q1--2 wk after CRP normalizes | Avoid in LVEF $< 40\%$ myocarditis, CKD G4--5, active GI bleed, third-trimester pregnancy, early post-MI | **Widely available & covered by BPJS** (400 mg tablets standard; prescribe 1.5 tabs q8h for 600 mg) |
+| **High-Dose Aspirin** | First-line acute pericarditis (preferred in CAD / post-MI PCIS) | $750\text{--}1,000\text{ mg}$ PO q8h $\times 1\text{--}2$ wk (with PPI); taper by $250\text{--}500\text{ mg}$ q1--2 wk | GI hemorrhage, salicylism/tinnitus, severe asthma/AERD, advanced renal/hepatic impairment | **Available & BPJS-covered** (note: standard Indonesian cardio-aspirin is 80--100 mg enteric-coated; high-dose regimens require 500 mg formulations or ibuprofen switch if non-CAD) |
+| **Indomethacin** | Incessant or recurrent pericarditis refractory to ibuprofen/aspirin | $25\text{--}50\text{ mg}$ PO q8h $\times 1\text{--}2$ wk; taper by $25\text{ mg}$ q1--2 wk | **Strictly avoid in CAD / elderly** (coronary vasoconstriction, CNS dizziness, high GI/renal risk) | Limited hospital availability; largely reserved for younger refractory recurrent cases |
+| **Colchicine** | **Mandatory adjunct** in acute (3 mo) and recurrent ($\ge 6$ mo) pericarditis | **$< 70\text{ kg}$:** $0.5\text{ mg}$ PO OD; **$\ge 70\text{ kg}$:** $0.5\text{ mg}$ PO BID (NO loading dose; no taper needed) | Diarrhea (most common), myelosuppression, neuromyopathy; **reduce/avoid if CrCl $< 30\text{ mL/min}$** or strong CYP3A4/P-gp inhibitors (clarithromycin, cyclosporine) | **Available & BPJS-covered** ($0.5\text{ mg}$ tablets widely stocked for gout; verify off-label cardiology coding per hospital PPK) |
+| **Prednisone / IV Methylprednisolone** | Second-line pericarditis (low dose); selective HIV-neg TB (IMPI); **pulse for ICI/GCM/eosinophilic myocarditis** | Pericarditis: $0.2\text{--}0.5\text{ mg/kg/day}$ (very slow taper $< 15\text{ mg/day}$); ICI/GCM: **IV Methylprednisolone $1,000\text{ mg/day}$ $\times 3\text{--}5$ d** | **Increases relapse** if given first-line in idiopathic pericarditis; Kaposi sarcoma risk in HIV+ TB; hyperglycemia, infection, adrenal suppression | **Universally available & BPJS-covered** across all hospital tiers (oral prednisone 5 mg, methylprednisolone 4--16 mg, IV 125--500 mg vials) |
+| **Anakinra / Rilonacept (Anti-IL-1)** | Colchicine-resistant, steroid-dependent recurrent pericarditis (inflammatory phenotype, high CRP) | Anakinra $100\text{ mg}$ SC daily ($\ge 6$ mo, slow alternate-day taper); Rilonacept $320\text{ mg}$ SC load $\rightarrow 160\text{ mg}$ SC weekly | Injection-site reactions, neutropenia, serious infection/latent TB reactivation (**must screen TB first!**) | **Not listed in BPJS ForNas** and rarely stocked in Indonesia; high out-of-pocket cost $\rightarrow$ fallback to azathioprine or IVIG |
+| **OAT (2RHZE / 4RH)** | **Definitive therapy** for Tuberculous pericarditis (effusive, ECP, early constriction) | Weight-banded FDC 4-drug intensive phase $\times 2$ mo + 2-drug continuation $\times 4$ mo (total 6 mo) + pyridoxine | Drug-induced liver injury (DILI), optic neuritis (E), hyperuricemia (Z); rifampicin induces CYP enzymes (slashes steroid/DOAC/colchicine levels!)^a^ | **100% free via National TB Program (Program TB Nasional) & BPJS** at all Puskesmas and hospitals |
+| **Azathioprine / MMF / Abatacept** | Steroid-sparing refractory recurrent pericarditis (AZA); GCM / chronic virus-negative myocarditis / ICI rescue | AZA $1\text{--}2.5\text{ mg/kg/day}$; MMF $1\text{ g}$ BID; Abatacept $10\text{--}20\text{ mg/kg}$ IV (ICI rescue protocol) | Leukopenia, hepatotoxicity, opportunistic infection; monitor CBC and LFTs every 2--4 weeks | **AZA & MMF available at tertiary BPJS hospitals** (rheumatology/transplant formulary); Abatacept/Ruxolitinib severely restricted to select national cancer centers |
+
+: Targeted pharmacotherapy for pericardial diseases and myocarditis with Indonesian BPJS and National Formulary (ForNas) operational guidance. ^a^Rifampicin accelerates hepatic metabolism of prednisolone by $\sim 40\text{--}50\%$ and markedly reduces colchicine and DOAC concentrations; monitor clinical response closely and avoid DOACs during rifampicin therapy. {#tbl-pericardial-myocardial-drugs .striped .hover tbl-colwidths="[15,18,24,22,21]"}
+
+### Structured Surveillance & Monitoring Protocol
+
+Effective longitudinal monitoring prevents premature drug withdrawal, detects silent progression to constriction, and safeguards return to exercise:
+
+- **Acute/Recurrent Pericarditis:** Recheck symptoms and **hs-CRP at 1--2 weeks** (never begin tapering NSAIDs or corticosteroids until hs-CRP normalizes!). Perform repeat TTE at 1--2 weeks if initial effusion was moderate-to-large ($\ge 10\text{ mm}$), and monitor CBC, serum creatinine, and ALT/AST at baseline and 1 month while on colchicine plus NSAIDs [@esc_2025_imps].
+- **Post-Drainage & TB Pericarditis:** Re-evaluate hemodynamics and perform **repeat TTE at 4--8 weeks and 3--6 months** specifically screening for **septal bounce, annulus reversus, and mitral respiratory variation** to catch evolving effusive-constrictive or chronic constrictive pericarditis early [@esc_2025_imps]. Monitor LFTs closely during the first 2 months of 2RHZE.
+- **Acute & Specific Myocarditis:** Serial hs-cTn and 12-lead ECGs every 6--12 hours during the first 48--72 hours to detect QRS widening or progressive AV block; repeat TTE before discharge and at 1--3 months; perform **24-hour Holter monitoring, exercise stress testing, and repeat CMR (where available) at 3--6 months** before lifting competitive sport restrictions [@drazner_2024; @esc_2025_imps].
+
+### Dual-Coding Master Visual Mnemonics
+
+::: {.callout-tip title="Visual Mnemonic 1: The Two Bottles (Compliance Curve — Acute vs. Chronic Effusion)"}
+Picture **two vessels side by side**: on the left, a **rigid glass bottle** (the unstretched acute pericardium) where pouring just one teacup ($150\text{--}200\text{ mL}$) of blood from a torn aorta instantly overflows and crushes the heart inside; on the right, a **thick latex balloon stretched slowly over months** (chronic TB pericarditis) holding $1.5\text{ L}$ quietly until **one single final drop** snaps it onto the vertical pressure wall—and pulling back just $50\text{ mL}$ immediately relieves the choke.
+:::
+
+::: {.callout-tip title="Visual Mnemonic 2: The Locked Elevators (Tamponade vs. Constriction JVP & Interdependence)"}
+- **Tamponade = "Underwater Crush, No Y-Exit":** Fluid squeezes the heart constantly throughout diastole $\rightarrow$ **blunted/absent $y$ descent**, **pulsus paradoxus +++**, **no Kussmaul sign**.
+- **Constriction = "Iron Armor, Deep Y-Drop & Opposing Pistons":** Early diastole drops sharply into the cage then slams shut $\rightarrow$ **steep $y$ descent + pericardial knock + square-root sign**, **Kussmaul sign +++**, **annulus reversus ($e'_{\text{med}} > e'_{\text{lat}}$)**, and **LV/RV opposing pistons (inspiratory discordance)**.
+:::
+
+::: {.callout-tip title="Visual Mnemonic 3: ADA-40 + T-Y-G-E-R (Diagnosing TB Pericarditis in Indonesia)"}
+Before hanging empirical steroids on an Indonesian ward effusion, run the **TB Gatekeeper**: check **Pericardial ADA $\ge 40\text{ U/L}$**, **Xpert MTB/RIF**, **Cytology**, and the **5 Tygerberg clues** (**F**ever $+1$, **N**ight sweats $+1$, **W**eight loss $+2$, **G**lobulin $> 40\text{ g/L}$ $+3$, **W**BC $< 10$ $+3$; score $\ge 6$ = high-probability TB $\rightarrow$ start **2RHZE/4RH**).
+:::
+
+::: {.callout-tip title="Visual Mnemonic 4: NO-STEROID First, C-R-P Guides the Taper (Acute Pericarditis)"}
+Visualize a **three-rung therapeutic ladder**: Rung 1 = **Full-Dose NSAID + Weight-Adjusted Colchicine ($< 70\text{ kg} \rightarrow 0.5\text{ mg}$ OD; $\ge 70\text{ kg} \rightarrow 0.5\text{ mg}$ BID)**; Rung 2 = **Low-Dose Prednisone** ONLY if NSAID contraindicated/failed AND TB excluded; Rung 3 = **IL-1 Blockers** (Anakinra/Rilonacept) for inflammatory steroid-dependent relapse. **Never step down a rung until CRP is flat normal!**
+:::
+
+::: {.callout-tip title="Visual Mnemonic 5: The ICI 3M Alarm + 1-Gram Shield (Immune Checkpoint Myocarditis)"}
+Whenever an oncology patient on pembrolizumab/nivolumab/atezolizumab presents with elevated troponin or new bundle branch block, scan immediately for the **3M Triad**: **M**yocarditis (troponin, AV block, normal LVEF trap!) + **M**yositis (high CK, myalgia) + **M**yasthenia Gravis (ptosis, diplopia, weak neck/bulbar muscles). Action: **Stop ICI forever + IV Methylprednisolone 1 g/day NOW**—do not wait for biopsy!
+:::
+
+## Evidence-Based Trials, Key Controversies, & Clinical Algorithms {#sec-pericardial-evidence}
+
+### Landmark Clinical Trials & Evidence Base
+
+| Trial / Study (Year) | Population & Design | Intervention vs. Comparator | Primary Outcome & Key Finding | Bedside Takeaway |
+| :--- | :--- | :--- | :--- | :--- |
+| **ICAP** (`@imazio_2013_icap`) | $n = 240$; first episode acute pericarditis; multicenter double-blind RCT | Weight-adjusted colchicine $\times 3$ mo vs. placebo (on top of NSAID/aspirin) | Incessant/recurrent pericarditis: **$16.7\%$ vs. $37.5\%$** (RRR $56\%$, $P < 0.001$; NNT $= 4$) | Establishes colchicine as **mandatory Class I first-line adjunct** for every acute pericarditis episode |
+| **CORP / CORP-2** (`@imazio_2011_corp`; `@imazio_2014_corp2`) | $n = 120$ (first relapse) & $n = 240$ (multiple relapses); double-blind RCTs | Weight-adjusted colchicine $\times 6$ mo vs. placebo (+ conventional therapy) | Recurrent pericarditis cut by **$\sim 50\%$** (CORP-2: $21.6\%$ vs. $42.5\%$, $P = 0.0009$; NNT $= 5$) | Colchicine for **$\ge 6$ months** halves relapse even in multi-recurrent pericarditis |
+| **IMPI** (`@mayosi_2014_impi`) | $n = 1,400$ (two-thirds HIV+); definite/probable TB pericarditis; $2 \times 2$ RCT | 6-wk prednisolone vs. placebo (and *M. indicus pranii* vs. placebo) on top of OAT | Primary composite neutral ($23.8\%$ vs. $24.5\%$, $P = 0.66$); **constriction reduced $44\%$** ($4.4\%$ vs. $7.8\%$, $P = 0.009$); **HIV cancer tripled** ($1.8\%$ vs. $0.6\%$, $P = 0.03$) | Give adjunctive steroids **selectively to HIV-negative TB pericarditis**; avoid routine steroids in HIV+ |
+| **AIRTRIP** (`@brucato_2016_airtrip`) | $n = 21$; colchicine-resistant, steroid-dependent recurrent pericarditis (high CRP) | Anakinra $2\text{ mg/kg/day}$ (max $100\text{ mg}$) vs. placebo withdrawal RCT | Recurrence: **$18.2\%$ vs. $90.0\%$** ($P < 0.001$); dramatic rapid pain & CRP remission | Proof-of-concept that recurrent inflammatory pericarditis is an **IL-1-driven autoinflammatory disease** |
+| **RHAPSODY** (`@klein_2021_rhapsody`) | $n = 86$ (61 randomized withdrawal); recurrent pericarditis with elevated CRP | Rilonacept ($320\text{ mg}$ load $\rightarrow 160\text{ mg}$ SC weekly) vs. placebo | Recurrence: **$7\%$ vs. $74\%$** (HR $0.04$, $P < 0.001$); $96\%$ relative risk reduction | Elevated IL-1 traps to **guideline standard** for refractory/steroid-dependent inflammatory pericarditis |
+| **ESC Tamponade Triage Score** (`@ristic_2014`) | Expert consensus & observational validation of pericardial effusion urgency | Weighted score across Etiology + Clinical + Imaging (cutoff $\ge 6$ points) | Score $\ge 6$ identifies patients requiring **immediate drainage** vs. safe $12\text{--}48$ h delay | Standardizes objective emergency triage and prevents delayed drainage of decompensating effusions |
+| **MTT & TIMIC** (`@mason_1995_mtt`; `@frustaci_2009_timic`) | MTT ($n = 111$, unselected myocarditis) vs. TIMIC ($n = 85$, virus-negative chronic EMB-proven) | MTT: Prednisone + AZA/CsA (neutral); TIMIC: Prednisone + AZA $\times 6$ mo vs. placebo | MTT neutral (no viral PCR selection); **TIMIC: $88\%$ LVEF improvement** vs. $0\%$ placebo ($P < 0.001$) | Empiric steroids fail in unselected viral myocarditis, but **targeted immunosuppression succeeds in virus-negative/autoimmune EMB phenotypes** |
+
+: Landmark clinical trials shaping contemporary management of pericardial diseases and myocarditis. {#tbl-pericardial-myocardial-trials .striped .hover tbl-colwidths="[16,20,22,22,20]"}
+
+### Key Contemporary Controversies
+
+1. **Routine vs. Selective Corticosteroids in Tuberculous Pericarditis:** Following IMPI, clinicians debate whether HIV-positive patients already virally suppressed on stable antiretroviral therapy (high CD4 count, low Kaposi sarcoma risk) might safely benefit from adjunctive prednisolone to prevent constriction. Current ESC guidance maintains a conservative boundary: favor adjunctive prednisolone in **HIV-negative** patients with high constriction risk, and withhold routine steroids in **HIV-positive** individuals unless effusive-constrictive hemodynamics worsen despite OAT [@mayosi_2014_impi; @esc_2025_imps].
+2. **Stepwise Pharmacoeconomic vs. Early Second-Line Anti-IL-1 Therapy:** While both European and North American guidelines embrace IL-1 blockers for inflammatory recurrent pericarditis, the **2025 ESC Guidelines** favor a pharmacoeconomic stepwise sequence (NSAID + colchicine $\rightarrow$ low-dose steroids $\rightarrow$ anti-IL-1 as third-line) to preserve access to low-cost drugs, whereas **ACC consensus pathways** support earlier second-line anti-IL-1 use to avoid steroid toxicity altogether [@esc_2025_imps]. In Indonesia's BPJS environment, the stepwise ESC sequence remains the only financially realistic pathway, reinforcing why strict first-line colchicine adherence is paramount.
+3. **Role of Endomyocardial Biopsy in Hemodynamically Stable Myocarditis:** With modern parametric T1/T2 CMR mapping achieving $> 85\text{--}90\%$ diagnostic accuracy [@ferreira_2018], routine EMB in stable, preserved-LVEF viral myocarditis is unnecessary and exposes patients to procedural perforation risk ($\sim 1\%$). However, delaying EMB in intermediate-risk patients who fail to recover within $1\text{--}2$ weeks risks missing treatable giant cell, eosinophilic, or cardiac sarcoid phenotypes [@drazner_2024; @esc_2025_imps].
+4. **Return-to-Sport Duration in the CMR-LGE Era:** Historically, all myocarditis patients received a blanket 3--6 month exercise ban. Emerging 2024--2025 guidance emphasizes individualized risk stratification: patients with complete symptom/biomarker normalization, normal LVEF, no ventricular ectopy on Holter/stress test, and **absent LGE** may resume graded activity earlier (around 3 months), whereas patients with **extensive septal or ring-like LGE** (especially non-ischemic fibrotic scar) remain at elevated long-term arrhythmic risk even after LVEF normalizes and require prolonged electrophysiological surveillance [@corrado_2020; @drazner_2024; @esc_2025_imps].
+
+### Core Clinical Management Algorithms
+
+```{mermaid}
+%%| label: fig-alg-acute-recurrent-pericarditis
+%%| fig-cap: "Stepwise diagnostic and therapeutic algorithm for acute, incessant, and recurrent pericarditis."
+flowchart LR
+  A["Confirmed Acute Pericarditis<br/>(>=2/4 Criteria + CRP + TTE)<br/>Exclude TB, Purulent, Uremia"] --> B["First-Line Therapy<br/>Full-Dose NSAID or Aspirin + PPI<br/>+ Weight-Adjusted Colchicine 3 mo"]
+  B --> C{"Remission + Normal hs-CRP<br/>at 1-2 Weeks?"}
+  C -- "Yes" --> D["Slow NSAID Taper q1-2 wk<br/>Finish Full 3 mo Colchicine<br/>Resume Sport After CRP Normal"]
+  C -- "No / Relapse" --> E["Verify Adherence & Exclude<br/>Secondary Cause / TB / Cancer<br/>Extend Colchicine >=6 mo"]
+  E --> F["Second-Line Therapy<br/>Add Low-Dose Prednisone<br/>0.2-0.5 mg/kg/d (Very Slow Taper)"]
+  F --> G{"Steroid-Dependent &<br/>Inflammatory (High CRP/LGE)?"}
+  G -- "Yes" --> H["Third-Line Anti-IL-1<br/>Anakinra / Rilonacept<br/>(Indonesia BPJS - AZA or IVIG)"]
+  G -- "No" --> I["Optimize NSAID/Indomethacin<br/>+ Colchicine / Pain Control"]
+```
+
+```{mermaid}
+%%| label: fig-alg-tamponade-drainage
+%%| fig-cap: "Emergency stabilization and drainage algorithm for suspected cardiac tamponade."
+flowchart LR
+  A["Suspected Tamponade<br/>Hypotension, JVD, PP >10 mmHg<br/>Immediate Bedside POCUS"] --> B{"Type A Aortic Dissection<br/>or Post-MI Free Wall Rupture?"}
+  B -- "Yes" --> C["DO NOT Perform Routine<br/>Needle Pericardiocentesis<br/>Emergent Cardiac Surgery"]
+  B -- "No" --> D["Stabilize Without PPV<br/>Avoid Intubation & Diuretics<br/>Cautious 250-500 mL Bolus if Dry"]
+  D --> E{"ESC Triage Score >=6<br/>or Hemodynamic Shock?"}
+  E -- "Yes" --> F["Immediate US-Guided<br/>Pericardiocentesis<br/>Initial Rapid Draw <500 mL"]
+  E -- "No (Score <6)" --> G["Monitored 12-48 h Delay<br/>Optimize Coags / Cath Lab<br/>or Treat Underlying Etiology"]
+  F --> H{"Purulent / Loculated /<br/>Recurrent Malignant?"}
+  H -- "Yes" --> I["Surgical Pericardial Window<br/>+ Broad IV Abx if Purulent"]
+  H -- "No" --> J["Indwelling Pigtail Drain<br/>Remove When <30 mL/24 h<br/>Check Post-Tap Echo for ECP"]
+```
+
+```{mermaid}
+%%| label: fig-alg-tb-effusion-indonesia
+%%| fig-cap: "Diagnostic and therapeutic pathway for suspected tuberculous pericardial effusion in endemic settings such as Indonesia."
+flowchart LR
+  A["Large / Subacute Pericardial<br/>Effusion in TB-Endemic Setting<br/>Check HIV Status + CXR"] --> B["First Diagnostic Tap<br/>Send ADA, Xpert MTB/RIF,<br/>Culture, Cytology, Gram/Glucose"]
+  B --> C{"Definite/Probable TB?<br/>Xpert+, ADA >=40 U/L,<br/>or Tygerberg >=6 (Cytol Neg)"}
+  C -- "No" --> D["Manage Malignancy, Uremia,<br/>Purulent, or Autoimmune Cause<br/>Consider Biopsy if Unclear"]
+  C -- "Yes" --> E["Start Standard OAT 6 mo<br/>(2RHZE / 4RH + Pyridoxine)"]
+  E --> F{"HIV Status &<br/>Constriction Risk?"}
+  F -- "HIV-Negative" --> G["Add 6-Week Prednisolone<br/>(IMPI Protocol) to Cut<br/>Constrictive Progression"]
+  F -- "HIV-Positive" --> H["Avoid Routine Steroids<br/>(Kaposi Sarcoma Risk)<br/>Coordinate Early ART"]
+  G --> I["Repeat TTE & CRP at 4-8 wk<br/>Persistent NYHA III-IV Constriction<br/>-> Refer Pericardiectomy"]
+  H --> I
+```
+
+```{mermaid}
+%%| label: fig-alg-myocarditis-ici
+%%| fig-cap: "Risk-stratified diagnostic and therapeutic algorithm for acute, fulminant, and immune checkpoint inhibitor (ICI) myocarditis."
+flowchart LR
+  A["Suspected Myocarditis<br/>Chest Pain / HF / VA / AVB<br/>ECG + hs-cTn + TTE + Exclude ACS"] --> B{"Recent ICI Therapy<br/>(PD-1 / PD-L1 / CTLA-4)?"}
+  B -- "Yes" --> C["Screen 3M Overlap + CK<br/>STOP ICI Permanently<br/>IV Methylpred 1 g/d NOW"]
+  C --> D{"Steroid-Refractory<br/>or Fulminant Shock/AVB?"}
+  D -- "Yes" --> E["Escalate Early - Abatacept<br/>+ Ruxolitinib (or MMF/IVIG)<br/>ICU + MCS Standby"]
+  D -- "No" --> F["Prolonged Oral Steroid Taper<br/>Serial hs-cTn & Telemetry"]
+  B -- "No" --> G{"High-Risk / Fulminant<br/>Shock, LVEF <40%,<br/>AVB, Refractory VA?"}
+  G -- "Yes" --> H["CCU/ICU + Early MCS<br/>Urgent EMB (Rule Out GCM /<br/>Eosinophilic / Sarcoid)"]
+  G -- "No (Stable)" --> I["CMR (Revised Lake Louise)<br/>GDMT + Avoid NSAIDs<br/>Sport Ban 3-6 mo + Re-Eval"]
+```
+
+## Clinical Integration & Mastery {#sec-pericardial-cases}
+
+### Clinical Case Scenarios
+
+::: {.callout-note title="Case 1 (Emergency Department): Massive Effusion, Pulsus Paradoxus 22 mmHg, and Suspected TB"}
+A 36-year-old Balinese construction worker presents to the ED with 3 weeks of worsening exertional dyspnea, orthopnea, evening fever, and a 5-kg weight loss. Vitals: BP $90/64\text{ mmHg}$, HR $124\text{ bpm}$, RR $30/\text{min}$, $\text{SpO}_2$ $94\%$ on room air. Neck veins are distended to the angle of the jaw with a blunted $y$ descent; heart sounds are distant; pulsus paradoxus measures $22\text{ mmHg}$. Bedside POCUS shows a $28\text{ mm}$ circumferential pericardial effusion with right ventricular diastolic collapse and a plethoric IVC. The junior resident prepares rapid sequence intubation for tachypnea and orders IV furosemide $40\text{ mg}$ for "heart failure."
+
+**Questions:** (1) Why are intubation and furosemide both potentially fatal right now? (2) What is the immediate priority, and what fluid tests must be ordered on the very first tap?
+
+::: {.callout-tip title="Case 1 Clinical Reasoning & Management" collapse="true"}
+1. **Airway & Diuretic Hazard:** Positive-pressure ventilation after intubation collapses systemic venous return across the compressed right atrium, frequently causing immediate PEA cardiac arrest in tamponade. Loop diuretics strip away the high filling pressure required to overcome elevated intrapericardial pressure, precipitating abrupt cardiovascular collapse.
+2. **Immediate Action:** Administer supplemental oxygen via non-rebreather mask (preserving spontaneous negative-pressure breathing), give a cautious $250\text{ mL}$ isotonic crystalloid bolus, exclude aortic dissection on POCUS, and perform **immediate ultrasound-guided pericardiocentesis** (ESC Triage Score $> 10$). Limit rapid initial aspiration to **$< 500\text{ mL}$** to avoid pericardial decompression syndrome and leave a pigtail catheter in place until output is $< 30\text{ mL/24 h}$.
+3. **Indonesian First-Tap Diagnostic Panel:** Send fluid simultaneously for cell count/differential, protein/LDH/glucose (paired with serum), **ADA ($\ge 40\text{ U/L}$)**, **Xpert MTB/RIF Ultra**, AFB smear/mycobacterial culture, Gram stain/bacterial culture, and **large-volume cytology** to exclude malignancy. Test HIV status immediately; if TB is confirmed/highly probable and HIV is negative, start **2RHZE/4RH plus 6-week adjunctive prednisolone** (IMPI-guided) and re-echo post-drainage to exclude effusive-constrictive pericarditis.
+:::
+:::
+
+::: {.callout-note title="Case 2 (Internal Medicine Ward): Recurrent Pericarditis After Early Empirical Dexamethasone"}
+A 32-year-old previously healthy teacher is readmitted for his third episode of sharp retrosternal pleuritic chest pain within 5 months. During his first ED visit 5 months ago for classic acute viral pericarditis (diffuse concave ST-elevation, small $5\text{ mm}$ effusion, normal troponin, normal CXR), he was given **IV dexamethasone $5\text{ mg}$ followed by oral methylprednisolone $16\text{ mg}$ daily for 10 days** without colchicine. Pain vanished within 24 hours, but every time steroids were stopped or reduced below $8\text{ mg/day}$, pain and hs-CRP ($64\text{ mg/L}$) rebounded violently. Weight is $64\text{ kg}$; CrCl is $92\text{ mL/min}$; TB and autoimmune screens are negative.
+
+**Questions:** (1) Why did this patient develop recurrent steroid-dependent pericarditis? (2) How should you restructure his therapy today in an Indonesian BPJS hospital without access to anakinra or rilonacept?
+
+::: {.callout-tip title="Case 2 Clinical Reasoning & Management" collapse="true"}
+1. **Pathophysiology of Iatrogenic Relapse:** First-line corticosteroids in idiopathic/viral acute pericarditis impair viral clearance and dysregulate innate inflammasome resolution, producing steroid-dependent rebound inflammation—compounded here by omission of colchicine and rapid steroid withdrawal without CRP tracking [@adler_2015; @esc_2025_imps].
+2. **Restructuring Therapy:** Do **NOT** escalate steroid doses further if avoidable. Add **full-dose Ibuprofen $600\text{ mg}$ PO q8h** (+ PPI) **AND weight-adjusted Colchicine $0.5\text{ mg}$ PO ONCE daily** (because weight $64\text{ kg} < 70\text{ kg}$) planned for **at least 6 months** [@imazio_2014_corp2]. Stabilize the current low-dose steroid until symptoms completely resolve and **hs-CRP normalizes ($< 5\text{ mg/L}$)**.
+3. **Ultra-Slow Tapering & BPJS Escalation:** Once CRP is normal, taper the corticosteroid first very slowly below $15\text{ mg/day}$ prednisone-equivalent (e.g., $1\text{--}2\text{ mg}$ reductions every $2\text{--}4$ weeks) while maintaining NSAID + colchicine; taper ibuprofen only after steroids are off. Restrict strenuous exercise until remission. If flares persist despite triple therapy and strict adherence, add **azathioprine** ($1\text{--}2\text{ mg/kg/day}$) as a BPJS-accessible steroid-sparing agent (noting anti-IL-1 agents would be Class I/preferred where available).
+:::
+:::
+
+::: {.callout-note title="Case 3 (Outpatient Clinic): Refractory 'Cirrhosis' With Ascites Two Years After Tuberculosis"}
+A 54-year-old man is referred to the internal medicine clinic for "diuretic-resistant cryptogenic cirrhosis" after three large-volume abdominal paracenteses over 6 months. Serum-ascites albumin gradient (SAAG) is $1.5\text{ g/dL}$ with ascitic fluid total protein **$3.6\text{ g/dL}$** (high-SAAG, high-protein!). Abdominal ultrasound shows a smooth enlarged liver with dilated hepatic veins and no nodularity. Two years ago, he completed irregular treatment for tuberculous pleuropericarditis. On exam, his JVP is **$14\text{ cmH}_2\text{O}$ and rises sharply on deep inspiration**, with a crisp extra early-diastolic sound. TTE shows LVEF $60\%$, septal bounce, mitral $E$-wave respiratory variation $34\%$, medial $e' = 13\text{ cm/s}$, lateral $e' = 8\text{ cm/s}$, and dense pericardial calcification on non-contrast chest CT. hs-CRP is $2.1\text{ mg/L}$.
+
+**Questions:** (1) How do the ascitic fluid profile, JVP exam, and TTE definitively overturn the diagnosis of cirrhosis? (2) Should this patient receive a trial of corticosteroids or be referred directly for surgery?
+
+::: {.callout-tip title="Case 3 Clinical Reasoning & Management" collapse="true"}
+1. **Overturning "Cirrhosis":** High-SAAG ($\ge 1.1\text{ g/dL}$) with **high ascitic protein ($\ge 2.5\text{ g/dL}$)** points immediately to **post-sinusoidal cardiac/pericardial venous congestion** rather than sinusoidal cirrhosis (which has low ascitic protein). Markedly elevated JVP with **Kussmaul sign**, early-diastolic **pericardial knock**, respirophasic septal bounce, mitral respiratory variation $> 25\%$, and **annulus reversus** ($e'_{\text{medial}} / e'_{\text{lateral}} = 1.63$) confirm **chronic calcific constrictive pericarditis** secondary to prior tuberculosis [@welch_2014].
+2. **Definitive Therapy:** Because hs-CRP is normal ($2.1\text{ mg/L}$), disease duration exceeds 1--2 years, and chest CT demonstrates **dense pericardial calcification**, this represents irreversible burnt-out chronic constriction—**NOT transient inflammatory constriction**. Corticosteroids and colchicine will fail. Optimize cautious loop diuretics for volume control and refer promptly for **radical surgical pericardiectomy** before irreversible cardiac cirrhosis or cachexia supervenes [@esc_2025_imps].
+:::
+:::
+
+::: {.callout-note title="Case 4 (CVCU): Young Woman With Fulminant Myocarditis and Complete AV Block"}
+A 27-year-old woman with a history of Hashimoto thyroiditis presents with 6 days of rapidly worsening dyspnea, palpitations, and syncope. In the CVCU, BP is $82/54\text{ mmHg}$, HR is $42\text{ bpm}$ in **complete third-degree AV block** with wide-complex escape beats and frequent polymorphic NSVT. hs-cTnI is $14,800\text{ ng/L}$; lactate is $4.6\text{ mmol/L}$. Bedside TTE shows severely reduced biventricular function (LVEF $22\%$), thickened edematous LV walls ($14\text{ mm}$), and a tiny pericardial effusion. Urgent coronary angiography reveals completely normal coronary arteries.
+
+**Questions:** (1) Which specific myocarditis etiology must be suspected immediately, and what diagnostic test is a Class I mandate here? (2) Outline the immediate hemodynamic, electrical, and immunosuppressive strategy.
+
+::: {.callout-tip title="Case 4 Clinical Reasoning & Management" collapse="true"}
+1. **Suspected Etiology & Mandatory Test:** Fulminant cardiogenic shock ($< 2$ weeks) paired with **high-grade AV block, malignant ventricular arrhythmias**, and autoimmune history (Hashimoto thyroiditis) is the classic hallmark of **Giant Cell Myocarditis (GCM)** (differential: necrotizing eosinophilic myocarditis or fulminant cardiac sarcoidosis). **Urgent endomyocardial biopsy (EMB)** is a **Class I recommendation** to establish histologic proof immediately [@cooper_2007_emb; @drazner_2024; @esc_2025_imps].
+2. **Immediate Stabilization & Targeted Immunosuppression:** Insert a **temporary transvenous pacemaker** for complete AV block, avoid NSAIDs, initiate norepinephrine/inotropic support, and activate early **mechanical circulatory support (VA-ECMO)** if shock progresses (`cardiology/acute_heart_failure_cardiogenic_shock.qmd`). Because GCM deteriorates fatally within days if untreated, initiate **IV methylprednisolone $1,000\text{ mg/day}$** promptly (immediately after EMB sampling, or empirically while arranging EMB if life-threatening shock/VA storm persists) and escalate upon histologic confirmation to **multi-agent immunosuppression** (corticosteroids + calcineurin inhibitor [cyclosporine/tacrolimus] + azathioprine/mycophenolate mofetil).
+:::
+:::
+
+::: {.callout-note title="Case 5 (Oncology Ward): Lung Cancer Patient Post-Pembrolizumab With Elevated Troponin and Ptosis"}
+A 63-year-old man with Stage IV non-small-cell lung cancer receives his second cycle of **pembrolizumab** (PD-1 inhibitor). Three weeks later, he develops mild exertional dyspnea, neck weakness, bilateral drooping eyelids (**ptosis**), and proximal thigh aches. ECG shows new first-degree AV block (PR $240\text{ ms}$) and new right bundle branch block. Labs reveal hs-cTnI $1,120\text{ ng/L}$, **creatine kinase (CK) $3,840\text{ U/L}$**, and AST $210\text{ U/L}$. Bedside TTE shows a **normal LVEF of $60\%$** and no pericardial effusion. The oncology resident suggests holding steroids until a cardiac MRI can be scheduled next week because "LVEF is normal."
+
+**Questions:** (1) Why is waiting for CMR because LVEF is $60\%$ a potentially fatal mistake? (2) What is the exact syndrome and immediate first-hour treatment?
+
+::: {.callout-tip title="Case 5 Clinical Reasoning & Management" collapse="true"}
+1. **The Normal-LVEF Trap:** Roughly **half of all patients with fatal ICI-associated myocarditis present with a preserved LVEF ($\ge 50\%$)** on initial echocardiography, yet die abruptly from sudden complete heart block, ventricular fibrillation, or myasthenic respiratory arrest [@mahmood_2018]. Waiting a week for CMR is unacceptable.
+2. **Syndrome & First-Hour Action:** This is the pathognomonic **ICI 3M Overlap Syndrome** (**Myocarditis** [high hs-cTnI, new PR/RBBB] + **Myositis** [CK $3,840\text{ U/L}$, myalgia, high AST from muscle] + **Myasthenia Gravis** [ptosis, neck weakness]). **Immediately and permanently discontinue pembrolizumab**, transfer to CCU/ICU with continuous telemetry and serial bedside negative inspiratory force (NIF)/vital capacity monitoring (risk of sudden hypercapnic respiratory failure!), and administer **IV Methylprednisolone $1,000\text{ mg/day}$ for 3--5 days RIGHT NOW** [@drazner_2024]. Check AChR antibodies and arrange CMR/EMB without delaying steroid dosing; if troponin keeps rising, conduction worsens, or neuromuscular weakness progresses within 24--48 hours, escalate immediately to **abatacept + ruxolitinib** (or MMF/IVIG/plasmapheresis depending on Indonesian center availability) [@salem_2023].
+:::
+:::
+
+### 10-Domain Bedside Safety Checklist (Pericardial & Myocardial Disease)
+
+1. **Immediate Tamponade & Dissection Gate:** Perform POCUS on every hypotensive chest-pain or dyspnea patient; confirm intact ascending aorta before needle drainage.
+2. **Airway Protection Rule in Tamponade:** Never routinely intubate a tamponade patient before pericardial drainage unless in refractory apnea/arrest.
+3. **Controlled Aspiration Ceiling:** Cap initial rapid pericardiocentesis aspiration at $< 500\text{ mL}$ and leave a pigtail drain until output is $< 30\text{ mL/24 h}$ to prevent pericardial decompression syndrome.
+4. **Indonesian First-Tap Discipline:** Send ADA ($\ge 40\text{ U/L}$), Xpert MTB/RIF, mycobacterial/bacterial cultures, paired protein/LDH/glucose, and large-volume cytology on the **first** pericardiocentesis.
+5. **No Empirical Steroids Without TB/Infection Clearance:** Reserve steroids as second-line in idiopathic pericarditis; never give steroids without OAT in TB-endemic effusions, and avoid routine steroids in HIV-positive TB pericarditis.
+6. **Weight- & Renal-Adjusted Colchicine:** Use $0.5\text{ mg}$ OD for weight $< 70\text{ kg}$ or CrCl $30\text{--}50\text{ mL/min}$; $0.5\text{ mg}$ BID only for $\ge 70\text{ kg}$ with normal renal function; zero loading doses.
+7. **CRP-Guided Tapering:** Never taper NSAIDs or corticosteroids until symptoms resolve **and** hs-CRP returns to normal.
+8. **Avoid Anticoagulation / Lytics in Acute Pericarditis & Avoid NSAIDs in Severe Myocarditis:** Verify ECG/POCUS before thrombolysis to prevent hemopericardium; withhold NSAIDs when LVEF $< 40\text{--}50\%$ in myocarditis.
+9. **Screen the ICI 3M Triad & Tropical Red Flags:** Check CK, ptosis, and ECG conduction in every ICI patient with elevated troponin; monitor AV conduction closely in diphtheria and perform POCUS before fluid boluses in refractory dengue shock.
+10. **Enforce Return-to-Play Clearance:** Prohibit moderate-to-vigorous/competitive sports until CRP normalizes in pericarditis, and for **at least 3--6 months** (with normalized troponin, LVEF, Holter, and ideally CMR) after acute myocarditis.
+
+### Board-Style Self-Assessment Questions (ABIM / PAPDI SBA)
+
+**Question 1.** A 67-year-old man with uncontrolled hypertension arrives in the ED with sudden tearing chest pain radiating to the interscapular back, BP $78/50\text{ mmHg}$, JVP distended to the jaw, and HR $118\text{ bpm}$. Bedside POCUS reveals a $16\text{ mm}$ pericardial effusion with RV diastolic collapse and a mobile linear flap inside a dilated $5.2\text{ cm}$ ascending aorta. Which is the most appropriate immediate intervention?
+A. Immediate subxiphoid ultrasound-guided pericardiocentesis removing $300\text{ mL}$
+B. Rapid infusion of $2\text{ L}$ normal saline followed by IV thrombolysis
+C. Immediate cardiothoracic surgical activation for emergent ascending aortic repair without routine needle drainage
+D. Endotracheal intubation with high PEEP ($12\text{ cmH}_2\text{O}$) to reduce LV afterload
+E. Intravenous methylprednisolone $1\text{ g}$ and colchicine $0.5\text{ mg}$ BID
+
+::: {.callout-tip title="Answer & Rationale — Question 1" collapse="true"}
+**Correct Answer: C.** Tamponade secondary to **Stanford Type A acute aortic dissection** is an absolute contraindication to routine needle pericardiocentesis because sudden relief of intrapericardial pressure restores systemic blood pressure and aortic wall shear stress, risking catastrophic fatal aortic rupture into the pericardium [@ristic_2014]. Immediate cardiothoracic surgical repair is the only definitive life-saving therapy (with cautious beta-blockade/heart-rate control if hemodynamics allow). High-PEEP intubation (D) worsens tamponade collapse.
+:::
+
+**Question 2.** A 42-year-old man (weight $60\text{ kg}$, CrCl $85\text{ mL/min}$) presents with his first episode of uncomplicated acute viral pericarditis (pleuritic pain, diffuse concave ST-elevation, $4\text{ mm}$ effusion, normal hs-cTnI, hs-CRP $38\text{ mg/L}$, no fever or TB exposure). Which outpatient regimen best reduces his risk of recurrent pericarditis?
+A. Prednisone $40\text{ mg}$ daily for 14 days then stop
+B. Ibuprofen $600\text{ mg}$ q8h + omeprazole $20\text{ mg}$ OD for 2 weeks alone
+C. Ibuprofen $600\text{ mg}$ q8h (+ PPI, CRP-guided taper) + colchicine $0.5\text{ mg}$ **once daily** for 3 months
+D. Ibuprofen $600\text{ mg}$ q8h (+ PPI) + colchicine $0.5\text{ mg}$ **twice daily** for 3 months after a $2\text{ mg}$ loading dose
+E. Indomethacin $50\text{ mg}$ q8h + azathioprine $100\text{ mg}$ daily for 3 months
+
+::: {.callout-tip title="Answer & Rationale — Question 2" collapse="true"}
+**Correct Answer: C.** Based on the ICAP trial and ESC guidelines, first-line therapy combines full-dose NSAID + PPI with **weight-adjusted colchicine for 3 months** without a loading dose [@imazio_2013_icap; @esc_2025_imps]. Because his body weight is $< 70\text{ kg}$, the correct colchicine dose is **$0.5\text{ mg}$ once daily** (not twice daily, D). Early steroids (A) increase recurrence risk; omitting colchicine (B) more than doubles recurrence rates.
+:::
+
+**Question 3.** A 45-year-old Indonesian man with newly diagnosed HIV (CD4 count $68\text{ cells}/\mu\text{L}$, not yet on ART) undergoes pericardiocentesis for a large tuberculous pericardial effusion (lymphocytic exudate, ADA $76\text{ U/L}$, Xpert MTB/RIF positive, rifampicin-sensitive). Based on the IMPI trial, which medical regimen is most appropriate?
+A. 2RHZE/4RH for 6 months plus high-dose prednisolone for 6 weeks to lower all-cause mortality
+B. 2RHZE/4RH for 6 months without routine adjunctive prednisolone, plus timely ART coordination
+C. 2RHZE/4RH extended to 12 months plus routine colchicine for 6 months
+D. Prednisolone monotherapy for 4 weeks followed by 2RHZE/4RH once effusion resolves
+E. Immediate surgical pericardiectomy prior to starting anti-TB therapy
+
+::: {.callout-tip title="Answer & Rationale — Question 3" collapse="true"}
+**Correct Answer: B.** In the IMPI trial, adjunctive prednisolone did not reduce all-cause mortality or the primary composite outcome, and significantly **increased HIV-associated malignancies (chiefly Kaposi sarcoma)** in HIV-infected patients [@mayosi_2014_impi]. Therefore, 6-month standard OAT (2RHZE/4RH) without routine corticosteroids is recommended in HIV-positive TB pericarditis (whereas adjunctive prednisolone is considered selectively in HIV-negative patients to reduce constrictive progression) [@esc_2025_imps].
+:::
+
+**Question 4.** A 58-year-old woman undergoes successful ultrasound-guided pericardiocentesis for a subacute tuberculous pericardial effusion ($850\text{ mL}$ drained in stages). Simultaneous catheterization measurements confirm intrapericardial pressure fell from $+18\text{ mmHg}$ to $+1\text{ mmHg}$. However, right atrial pressure only fell from $19\text{ mmHg}$ to $15\text{ mmHg}$, and the RA tracing now displays a newly prominent steep $y$ descent with a dip-and-plateau RV waveform. What is the diagnosis?
+A. Low-pressure cardiac tamponade
+B. Pericardial decompression syndrome
+C. Effusive--constrictive pericarditis
+D. Restrictive cardiomyopathy from cardiac amyloidosis
+E. Iatrogenic RV perforation with recurrent hemopericardium
+
+::: {.callout-tip title="Answer & Rationale — Question 4" collapse="true"}
+**Correct Answer: C.** **Effusive--constrictive pericarditis (ECP)** is hemodynamically defined by failure of right atrial pressure to fall by $\ge 50\%$ or to $< 10\text{ mmHg}$ despite lowering intrapericardial pressure to near $0\text{ mmHg}$ via fluid removal, uncovering underlying visceral epicardial constriction (steep $y$ descent and dip-and-plateau physiology) [@sagrista_sauleda_2004; @esc_2025_imps].
+:::
+
+**Question 5.** Which echocardiographic and hemodynamic combination most reliably confirms **constrictive pericarditis** rather than **restrictive cardiomyopathy**?
+A. Medial $e' = 4.2\text{ cm/s}$, lateral $e' = 6.8\text{ cm/s}$, mitral respiratory variation $8\%$, concordant LV/RV systolic pressures
+B. Medial $e' = 13.0\text{ cm/s}$, lateral $e' = 8.2\text{ cm/s}$, mitral respiratory variation $31\%$, discordant LV/RV systolic pressures
+C. Biatrial severe dilation, PASP $65\text{ mmHg}$, LVEDP $28\text{ mmHg}$, RVEDP $15\text{ mmHg}$
+D. Absent $y$ descent on JVP, RA systolic collapse, RV diastolic collapse, pulsus paradoxus $24\text{ mmHg}$
+E. Global apical sparing on longitudinal strain with diffuse subendocardial LGE on CMR
+
+::: {.callout-tip title="Answer & Rationale — Question 5" collapse="true"}
+**Correct Answer: B.** Preserved/augmented medial $e'$ ($\ge 8\text{--}9\text{ cm/s}$) exceeding lateral $e'$ (**annulus reversus**), mitral $E$-wave respiratory variation $> 25\%$, and **inspiratory LV/RV systolic discordance** are pathognomonic for constrictive pericarditis [@welch_2014]. Options A, C, and E describe restrictive cardiomyopathy (especially cardiac amyloidosis in E), while D describes cardiac tamponade.
+:::
+
+**Question 6.** A 49-year-old man with idiopathic recurrent pericarditis has had four documented inflammatory flares (hs-CRP $42\text{--}75\text{ mg/L}$, diffuse pericardial LGE on CMR) over 14 months despite full adherence to ibuprofen, colchicine $0.5\text{ mg}$ BID, and prednisone, relapsing every time prednisone drops below $12.5\text{ mg/day}$. Latent TB screening is negative. Which targeted therapy provides the strongest randomized trial evidence for sustained remission and steroid withdrawal?
+A. High-dose intravenous furosemide and spironolactone
+B. Interleukin-1 receptor antagonist / IL-1 trap (anakinra or rilonacept)
+C. Methotrexate plus high-dose oral dexamethasone
+D. Prophylactic pericardial window
+E. Long-term therapeutic apixaban
+
+::: {.callout-tip title="Answer & Rationale — Question 6" collapse="true"}
+**Correct Answer: B.** In the AIRTRIP and RHAPSODY randomized withdrawal trials, IL-1 blockade (**anakinra** and **rilonacept**) reduced recurrent pericarditis flares by $> 80\text{--}96\%$ in colchicine-resistant, corticosteroid-dependent patients with an inflammatory phenotype (elevated CRP/CMR LGE), enabling safe corticosteroid discontinuation [@brucato_2016_airtrip; @klein_2021_rhapsody; @esc_2025_imps].
+:::
+
+**Question 7.** A 29-year-old competitive marathon runner presents with acute chest pain 10 days after a viral gastroenteritis. hs-cTnI is $640\text{ ng/L}$, hs-CRP is $28\text{ mg/L}$, coronary CT angiography is completely normal, and TTE shows LVEF $55\%$ with mild inferolateral hypokinesis. CMR confirms regional T2 hyperintensity and subepicardial lateral LGE (meeting 2018 Revised Lake Louise Criteria). Which recommendation is essential prior to discharge?
+A. Start ibuprofen $800\text{ mg}$ q8h for 4 weeks and clear him for marathon training once pain resolves
+B. Perform urgent endomyocardial biopsy and start cyclosporine plus prednisone
+C. Restrict moderate-to-vigorous and competitive exercise for at least 3--6 months with repeat clinical, biomarker, Holter, and imaging re-evaluation before return to play
+D. Implant a primary-prevention ICD immediately before discharge
+E. Initiate empiric acyclovir and lifelong dual antiplatelet therapy
+
+::: {.callout-tip title="Answer & Rationale — Question 7" collapse="true"}
+**Correct Answer: C.** In acute viral myocarditis confirmed by CMR (Revised Lake Louise Criteria) with stable hemodynamics, strict **abstinence from competitive/vigorous sports for at least 3--6 months** is mandatory to prevent exercise-triggered malignant ventricular arrhythmias, followed by structured reassessment (hs-cTn, TTE, Holter/exercise test, and repeat CMR) [@drazner_2024; @esc_2025_imps]. High-dose NSAIDs (A) are avoided in myocardial injury; routine EMB/immunosuppression (B) and immediate ICD (D) are not indicated in stable uncomplicated acute viral myocarditis.
+:::
+
+**Question 8.** A 66-year-old woman receiving nivolumab plus ipilimumab for metastatic melanoma presents 4 weeks after Cycle 1 with fatigue, diplopia, new left bundle branch block, hs-cTnT $420\text{ ng/L}$, and CK $2,900\text{ U/L}$. TTE shows LVEF $58\%$ and no regional wall motion abnormality. Which is the single most critical immediate step?
+A. Continue nivolumab alone (stop ipilimumab) and repeat troponin in 7 days
+B. Administer IV methylprednisolone $1,000\text{ mg/day}$ immediately, permanently discontinue both ICIs, and admit to CCU/ICU telemetry
+C. Defer corticosteroids until endomyocardial biopsy confirms lymphocytic myocarditis
+D. Treat with ibuprofen $600\text{ mg}$ q8h plus colchicine $0.5\text{ mg}$ OD
+E. Start pyridostigmine alone since normal LVEF excludes clinically significant myocarditis
+
+::: {.callout-tip title="Answer & Rationale — Question 8" collapse="true"}
+**Correct Answer: B.** Combination CTLA-4 + PD-1 blockade carries the highest risk of fulminant **ICI myocarditis--myositis--myasthenia overlap**, which frequently presents with preserved LVEF yet rapidly progresses to lethal complete heart block or respiratory failure [@mahmood_2018; @drazner_2024]. Immediate permanent ICI discontinuation, CCU telemetry, and **empirical pulse IV methylprednisolone $1,000\text{ mg/day}$** without waiting for EMB/CMR are life-saving.
+:::
+
+**Question 9.** A 19-year-old unvaccinated male on a tropical ward is admitted on Day 4 of severe pharyngeal diphtheria with bull-neck edema and grayish tonsillar pseudomembrane. He receives penicillin G and Diphtheria Antitoxin (DAT). On Day 7, his ECG transitions from normal sinus rhythm to Mobitz Type II second-degree AV block with new right bundle branch block and hs-cTnI $1,850\text{ ng/L}$. Which intervention has the highest immediate priority?
+A. High-dose ibuprofen and colchicine to reduce epicardial inflammation
+B. Urgent placement of a temporary transvenous pacemaker (or immediate standby readiness in CCU) alongside continuous telemetry
+C. Aggressive $3\text{ L}$ crystalloid resuscitation to wash out diphtheria exotoxin
+D. Immediate surgical pericardiectomy
+E. Routine initiation of high-dose beta-blocker for myocardial protection
+
+::: {.callout-tip title="Answer & Rationale — Question 9" collapse="true"}
+**Correct Answer: B.** Diphtheria exotoxin directly damages the His--Purkinje conduction system; progression to Mobitz Type II AV block and bundle branch block heralds imminent **complete AV block and sudden asystole** [@who_diphtheria_2024]. Urgent CCU telemetry and **temporary transvenous pacing** (with avoidance of AV-nodal blockers such as beta-blockers, E) are critical while supporting systemic perfusion.
+:::
+
+### Core Textbooks & International Guidelines Reference Table
+
+| Reference / Guideline | Organization / Authors | Primary Scope & Utility in This Chapter |
+| :--- | :--- | :--- |
+| **2025 ESC Guidelines for the Management of Myocarditis and Pericarditis** (`@esc_2025_imps`) | European Society of Cardiology | Unified **IMPS** taxonomy, diagnostic certainty tiers, high-risk triage, stepwise anti-IL-1 therapy, and TB pericarditis recommendations |
+| **2015 ESC Guidelines for Pericardial Diseases** (`@adler_2015`) | European Society of Cardiology (Adler et al.) | Foundational diagnostic criteria, colchicine/NSAID regimens, pericardiocentesis, and constrictive pericarditis management |
+| **2024 ACC Expert Consensus Decision Pathway on Myocarditis** (`@drazner_2024`) | American College of Cardiology (Drazner et al.) | Four-stage myocarditis model (Stages A--D), CMR-first workup, EMB triggers, ICI myocarditis management, and return-to-sport guidance |
+| **2018 Revised Lake Louise Criteria** (`@ferreira_2018`) | JACC Consensus Panel (Ferreira et al.) | Parametric T2-edema and T1/ECV/LGE non-invasive CMR diagnostic standard for acute myocardial inflammation |
+| **2014 ESC Position Statement on Cardiac Tamponade Triage** (`@ristic_2014`) | ESC Working Group (Ristić et al.) | Quantitative Tamponade Triage Score ($\ge 6$ points), stabilization principles, and contraindications to needle drainage |
+| **Pathophysiology of Heart Disease** (`@lilly_2021`) | Leonard S. Lilly (7th ed.) | Mechanistic framework for pericardial pressure--volume compliance, ventricular interdependence, pulsus paradoxus, and Kussmaul physiology |
+| **Harrison's Principles of Internal Medicine** & **Evidence-Based Physical Diagnosis** (`@harrison_2022`; `@mcgee_2018`; `@roy_2007`) | Loscalzo et al.; McGee; Roy et al. | Internal medicine diagnostic integration and quantitative likelihood ratios for bedside tamponade and constriction signs |
+
+: Core textbooks and international practice guidelines anchoring pericardial and myocardial disease management. {#tbl-core-references .striped .hover tbl-colwidths="[30,24,46]"}
+
+::: {.callout-tip title="Mastery Strategy: Dual Coding & Spaced Repetition"}
+To lock pericardial and myocardial hemodynamics into long-term ward recall, pair **visual dual coding** with **active spaced retrieval**:
+
+- **Day 1 (Sketch from Memory):** Redraw @fig-pericardial-pv-curve (acute glass bottle vs. chronic stretched balloon) and @fig-constriction-discordance (opposing LV/RV pistons + square-root dip) on a blank sheet without looking, annotating why Kussmaul sign and steep $y$ descent separate constriction from tamponade.
+- **Day 3 (Bedside Drill):** Practice calculating the **ESC Tamponade Triage Score**, **Tygerberg TB Score**, **$\%\Delta E$**, and **weight-adjusted colchicine threshold ($70\text{ kg}$)** on real ward echocardiograms and effusion fluid reports.
+- **Day 14 & Day 30 (Interleaved Recall):** Re-attempt all 9 SBA questions and mentally rehearse the **4 Pre-Action Callout questions** before every ED shift—especially the lethal traps of Type A aortic dissection tamponade, empirical steroids in TB-endemic effusions, and preserved-LVEF ICI 3M overlap.
+:::
