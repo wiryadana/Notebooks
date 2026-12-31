@@ -1,0 +1,821 @@
+# Sleep-Disordered Breathing: Obstructive Sleep Apnea (OSA), Central Sleep Apnea (CSA), and Obesity Hypoventilation Syndrome (OHS) {#sec-sleep-ohs}
+
+::: {.callout-note title="Four Strategic Bedside Questions Before Acting"}
+Before ordering nocturnal oxygen, prescribing a sleeping aid, or selecting a positive airway pressure (PAP) device for a snoring, obese, or heart-failure patient, pause and answer four high-stakes safety questions:
+
+1. **Have you screened for daytime hypercapnia before labeling an obese snorer as "simple OSA"?** If an obese patient presents with dyspnea, peripheral edema, daytime somnolence, or a venous serum bicarbonate ($\text{HCO}_3^-$) $\ge 27$ mEq/L, obtain a **daytime room-air arterial blood gas (ABG)** to confirm or exclude **Obesity Hypoventilation Syndrome (OHS)** and immediately cap supplemental oxygen at **$\text{SpO}_2$ 88--92%** rather than targeting $> 96\%$.
+2. **In an acutely decompensated obese patient with respiratory acidosis in the ED, is BiPAP (NIV) already on the face?** Placing an acutely hypercapnic OHS patient on a 15 L/min non-rebreather mask without ventilatory assistance precipitates hyperoxic $\text{CO}_2$ narcosis within 1--2 hours; **bilevel noninvasive ventilation (BiPAP)** plus carefully titrated oxygen (88--92%) is the immediate lifesaving intervention.
+3. **In a patient with HFrEF (LVEF $\le 45\%$) and Cheyne--Stokes central sleep apnea (CSA), have you confirmed that Adaptive Servo-Ventilation (ASV) is strictly withheld?** In the landmark SERVE-HF trial, ASV increased cardiovascular mortality by 34% in LVEF $\le 45\%$ with predominant CSA; optimize **4-pillar GDMT** first and never reflexively prescribe ASV.
+4. **On the inpatient ward, have you audited and discontinued nocturnal sedatives and opioids?** Prescribing alprazolam, diazepam, zolpidem, or unmonitored parenteral opioids to a heavy snorer complaining of "insomnia" or postoperative pain removes pharyngeal dilator tone and hypoxic arousal reflexes, creating a preventable pathway to nocturnal respiratory arrest.
+:::
+
+Sleep is not a passive interlude of physiological rest; it is a nightly stress test of the upper airway, the medullary respiratory rhythm generator, and the mechanical reserves of the chest wall. During wakefulness, cortical behavioral inputs maintain brisk pharyngeal dilator muscle tone and compensate effortlessly for anatomic crowding or thoracic mass loading. The moment sleep ensues, wakefulness drive vanishes, leaving ventilation entirely dependent on metabolic chemoreception, upper airway geometry, and the integrity of neuromuscular and cardiopulmonary feedback loops [@harrison_2022; @javaheri_2017]. When any link in this chain fails, the patient enters the spectrum of **sleep-disordered breathing (SDB)**---spanning recurrent mechanical collapse of the pharynx in **obstructive sleep apnea (OSA)**, unstable central ventilatory oscillation in **central sleep apnea (CSA)**, and chronic diurnal alveolar hypoventilation in **obesity hypoventilation syndrome (OHS)**.
+
+For the internist, pulmonologist, cardiologist, and emergency physician, SDB is never merely a disorder of noisy sleep. Untreated OSA drives resistant hypertension, recurrent atrial fibrillation, heart failure progression, stroke, and fatal drowsy-driving collisions; CSA signals unstable hemodynamics and heightened mortality in reduced-ejection-fraction heart failure; and unrecognized OHS carries an ominous burden of pulmonary hypertension, cor pulmonale, intensive care unit (ICU) admission, and iatrogenic hyperoxic coma [@gottlieb_2020; @mokhlesi_2019; @humbert_2022]. Disorders of primary neuromuscular respiratory failure (Guillain--Barr\'e syndrome, myasthenia gravis, amyotrophic lateral sclerosis), diaphragmatic paralysis, and structural chest wall deformities (kyphoscoliosis) represent distinct non-obese hypoventilation syndromes addressed separately in the dedicated neuromuscular and chest wall chapter (`respirology/neuromuscular_chestwall_diaphragm.qmd`), while acute exacerbation of chronic obstructive pulmonary disease (AECOPD) NIV mechanics (`respirology/acute_respiratory_failure_oxygen_niv.qmd`), comprehensive obesity pharmacotherapy (`endocrinology/dyslipidemia_obesity_metabolic.qmd`), and baseline oropharyngeal Mallampati examination (`mouth_exam.qmd`) are cross-referenced where clinically pertinent.
+
+---
+
+## Physiological Foundations of Upper Airway Collapsibility ($P_{\text{crit}}$), Loop Gain, and Hypercapnic Resetting in OHS {#sec-sleep-phys}
+
+Understanding why one patient develops eucapnic OSA, another exhibits waxing-and-waning Cheyne--Stokes CSA, and a third deteriorates into daytime hypercapnic OHS requires tracing the exact mechanical and neurochemical forces operating across the airway and brainstem during sleep.
+
+### Upper Airway Collapsibility ($P_{\text{crit}}$) and Asian Craniofacial Vulnerability in OSA
+
+Unlike the rigid cartilaginous rings of the trachea, the human pharynx is a collapsible muscular tube spanning from the posterior nasal choanae to the larynx. Its patency during inspiration depends on an uneasy equilibrium between **collapsing forces**---negative intraluminal inspiratory suction generated by the diaphragm plus extraluminal tissue pressure from parapharyngeal fat pads and mucosal edema---and **dilating forces**, principally tonic and phasic contraction of the **genioglossus** and tensor palatini muscles along with caudal tracheal tug generated by lung inflation [@gottlieb_2020; @javaheri_2017].
+
+Physiologists quantify this balance using the **pharyngeal critical closing pressure ($P_{\text{crit}}$)**, defined as the intraluminal airway pressure below which the passive pharynx collapses. In a healthy adult, $P_{\text{crit}}$ is strongly negative ($< -5$ $\text{cmH}_2\text{O}$), meaning substantial suction is required to narrow the lumen. In OSA, anatomic crowding shifts $P_{\text{crit}}$ toward or above atmospheric pressure ($\ge 0$ $\text{cmH}_2\text{O}$). During wakefulness, heightened reflex activity of the genioglossus holds this vulnerable tube open; once non-rapid eye movement (NREM) sleep begins---and especially during rapid eye movement (REM) sleep when skeletal muscle atonia peaks---pharyngeal dilator tone plunges, the airway snaps shut, and airflow ceases despite vigorous, paradoxical thoracoabdominal inspiratory efforts [@gottlieb_2020]. Contemporary sleep physiology recognizes four interacting OSA endotypes (**PALM**): impaired **P**haryngeal anatomy (high $P_{\text{crit}}$), **A**rousal threshold that is too low (premature cortical awakening destabilizing sleep), **L**oop gain that is too high (ventilatory overshoot), and blunted pharyngeal dilator **M**uscle responsiveness.
+
+A pivotal epidemiological truth in **Indonesia and across East and Southeast Asia** is that severe OSA routinely occurs at body mass indices that Western clinicians consider merely overweight. Compared with Caucasian counterparts matched for severity of OSA, Asian patients exhibit a **narrower maxillomandibular bony enclosure, shorter anterior cranial base, relative retrognathia, and a more inferiorly positioned hyoid bone** [@lee_2008; @sutherland_2012]. Because soft tissue is packed inside a tighter skeletal box, even modest parapharyngeal fat deposition elevates extraluminal pressure and pushes $P_{\text{crit}}$ across the collapse threshold. Consequently, Indonesian adults frequently present with **moderate-to-severe OSA at a BMI of only 25--29 kg/m^2^**, underscoring why Western screening cutoffs (BMI $> 35$ kg/m^2^) miss substantial disease unless clinicians apply **Asian-modified BMI thresholds ($> 27.5\text{--}30$ kg/m^2^)** alongside neck circumference and oropharyngeal crowding assessment [@mallampati_1985; @samsoon_1987; @brodsky_1989].
+
+### The Cardiometabolic Cascade of Obstructive Apnea
+
+Each obstructive event sets off a repeating triad of mechanical, autonomic, and vascular injury that persists well into waking hours [@javaheri_2017; @gottlieb_2020]:
+
+1. **Intermittent Hypoxia--Reoxygenation and Persistent Sympathetic Overdrive:** Cyclical dips in arterial oxygen stimulate peripheral carotid body chemoreceptors, triggering explosive sympathetic norepinephrine surges at apnea termination. Unlike continuous hypoxia, intermittent hypoxia--reoxygenation behaves like repeated ischemia--reperfusion injury, generating reactive oxygen species, activating NF-$\kappa$B inflammatory cascades, depleting endothelial nitric oxide, and upregulating the renin--angiotensin--aldosterone system (RAAS). Over months, chemoreflex resetting sustains daytime sympathetic tone, blunts nocturnal blood pressure dipping, and produces **resistant hypertension** requiring three or more antihypertensives.
+2. **Extreme Negative Intrathoracic Pressure Swings (The Nocturnal Mueller Maneuver):** Repeated inspiratory struggles against an occluded pharynx generate intrathoracic pressures plunging to $-40$ to $-60$ $\text{cmH}_2\text{O}$. Across the thin-walled atria and left ventricle, these swings sharply elevate **left ventricular transmural pressure** (increasing effective afterload), augment venous return into the right ventricle (causing leftward septal shift and impaired left ventricular filling), and mechanically stretch the left atrium. Chronic atrial stretch, combined with autonomic surges, drives **atrial electrical and structural remodeling**, directly explaining why untreated OSA triggers **atrial fibrillation (AF)** and sharply increases AF recurrence after electrical cardioversion or catheter ablation [@javaheri_2017].
+3. **Pulmonary Vasoconstriction, Thrombogenesis, and Cerebrovascular Risk:** Repetitive hypoxic pulmonary vasoconstriction elevates nocturnal pulmonary artery pressures, while sympathetic activation, platelet hyperaggregability, and endothelial dysfunction accelerate coronary atherosclerosis, heart failure decompensation, and ischemic stroke.
+
+### High Loop Gain and the Apneic Threshold in Central Sleep Apnea (CSA)
+
+Whereas OSA is a failure of pharyngeal mechanics with *preserved* respiratory effort, **central sleep apnea (CSA)** is a disorder of brainstem ventilatory rhythmogenesis characterized by transient *cessation* of both airflow and thoracoabdominal effort [@javaheri_2017]. CSA arises via two opposing neurochemical pathways:
+
+* **Hyperventilation-Driven (High Loop Gain) CSA:** The dominant mechanism in **heart failure with reduced ejection fraction (HFrEF)** with **Cheyne--Stokes respiration (CSR)** and in **high-altitude periodic breathing**. In engineering terms, **loop gain** quantifies the stability of the negative-feedback ventilatory control system ($\text{Loop Gain} = \text{Controller Gain} \times \text{Plant Gain}$, modulated by **circulatory mixing delay**). In HFrEF, pulmonary venous congestion stimulates vagal J-receptors, inducing chronic hyperventilation that drives baseline $\text{PaCO}_2$ dangerously close to the **hypocapnic apneic threshold** (narrowing the $\text{CO}_2$ reserve). Heightened chemosensitivity (*high controller gain*) causes any brief arousal or dip in oxygenation to elicit an exaggerated hyperpneic overshoot that washes $\text{PaCO}_2$ below the apneic threshold, shutting off medullary output. Because low cardiac output prolongs the lung-to-chemoreceptor **circulation time**, the rising $\text{PaCO}_2$ arrives late at the brainstem, provoking another excessive hyperpneic surge and locking the patient into self-sustaining crescendo--decrescendo cycles [@javaheri_2017].
+* **Hypoventilation-Driven (Depressed Drive) CSA:** Observed in **chronic opioid use** (via direct $\mu$-opioid receptor inhibition of the pre-B\"otzinger complex in the medulla, producing ataxic Biot-like breathing and blunted $\text{CO}_2$/$\text{O}_2$ chemosensitivity) and brainstem pathology.
+
+### Three-Hit Pathophysiology and Renal Bicarbonate Resetting in OHS
+
+Obesity alone does not guarantee hypercapnia; more than two-thirds of individuals with severe obesity (BMI $\ge 40$ kg/m^2^) remain eucapnic by tripling neural respiratory drive to overcome thoracic loading [@mokhlesi_2008]. **Obesity Hypoventilation Syndrome (OHS)** emerges when an obese individual transitions from "can't breathe" mechanical loading into a maladaptive state of blunted ventilatory compensation driven by four converging mechanisms [@mokhlesi_2008; @mokhlesi_2019]:
+
+1. **Severe Mechanical Load and Basal Atelectasis:** Excess adipose tissue over the chest wall and abdomen reduces total respiratory system compliance, slashes **expiratory reserve volume (ERV)** and **functional residual capacity (FRC)** below closing volume, promotes dependent small-airway closure and ventilation--perfusion ($V/Q$) mismatch, and increases the oxygen cost of breathing up to tenfold. Supine posture and REM-sleep intercostal atonia magnify this load catastrophically.
+2. **Blunted Central Chemoreceptor Responsiveness and Leptin Resistance:** Patients with OHS exhibit markedly attenuated ventilatory responses to both hypercapnia and hypoxia. Circulating **leptin**---an adipokine that normally stimulates medullary ventilation---is elevated in obesity, yet impaired blood--brain barrier transport creates **central leptin resistance**, stripping away a key compensatory respiratory stimulant [@mokhlesi_2008].
+3. **Sleep-Disordered Breathing and Incomplete Inter-Apneic $\text{CO}_2$ Clearance:** Roughly **90% of OHS patients have coexistent OSA** (and $\ge 70\%$ have severe OSA with AHI $\ge 30$ events/hr), while the remaining ~10% exhibit pure non-obstructive sleep hypoventilation [@mokhlesi_2008; @mokhlesi_2019]. When obstructive apneas are prolonged and inter-apneic recovery intervals are too short to exhale accumulated $\text{CO}_2$, nocturnal $\text{PaCO}_2$ ratchets upward hour by hour.
+4. **Slow Renal Bicarbonate Buffering (The Daytime Spillover Trap):** To defend arterial pH against nightly respiratory acidosis, the kidneys retain bicarbonate ($\text{HCO}_3^-$). Because renal bicarbonate excretion has a much slower time constant than pulmonary $\text{CO}_2$ elimination, elevated plasma and cerebrospinal fluid $\text{HCO}_3^-$ persists into the next morning. Higher CSF $\text{HCO}_3^-$ buffers hydrogen ion changes for any given increment in $\text{PaCO}_2$, progressively blunting medullary chemoreceptor drive during wakefulness and locking in **chronic daytime hypercapnia ($\text{PaCO}_2 > 45$ mmHg)** [@mokhlesi_2008]. Crucially, this same renal buffering makes **venous serum $\text{HCO}_3^- \ge 27$ mEq/L** an extraordinarily sensitive bedside screening marker for OHS.
+
+```{r}
+#| label: fig-ohs-screening-phenotypes
+#| fig-cap: "Screening accuracy of venous serum bicarbonate (>= 27 mEq/L) for Obesity Hypoventilation Syndrome (Panel A, modeled at 10% pre-test prevalence consistent with ATS 2019 low-to-moderate risk cohorts) and phenotypic distribution of sleep-disordered breathing in OHS (Panel B)."
+#| fig-width: 9.2
+#| fig-height: 4.3
+
+par(mfrow = c(1, 2), mar = c(4.6, 4.4, 3.6, 1.2), oma = c(0.4, 0, 1.6, 0), bg = "white")
+
+# Panel A: Diagnostic metrics of venous HCO3- >= 27 mEq/L (Sens 92%, Spec 70%, Prev 10% -> NPV 98.7%, PPV 25.4%)
+metrics_vals <- c(92.0, 98.7, 70.0, 25.4)
+metrics_labs <- c("Sensitivity", "NPV\n(Rule-Out)", "Specificity", "PPV\n(10% Prev)")
+cols_a <- c("#1f4e79", "#1b7f5c", "#5b7c99", "#c05621")
+
+bp1 <- barplot(
+  metrics_vals,
+  names.arg = metrics_labs,
+  ylim = c(0, 114),
+  col = cols_a,
+  border = NA,
+  ylab = "Percentage (%)",
+  main = "A. Venous HCO3- >= 27 mEq/L Screening",
+  cex.main = 0.98,
+  cex.names = 0.84,
+  cex.axis = 0.85,
+  las = 1
+)
+abline(h = c(25, 50, 75, 100), col = "gray88", lty = 3)
+barplot(metrics_vals, col = cols_a, border = NA, add = TRUE, axes = FALSE)
+text(bp1, metrics_vals + 4.5, labels = paste0(sprintf("%.1f", metrics_vals), "%"),
+     cex = 0.84, font = 2, col = "gray15")
+text(mean(bp1[1:2]), 108, labels = "HCO3- < 27 excludes OHS", cex = 0.78, font = 3, col = "#1b7f5c")
+text(bp1[4], 42, labels = "ABG required\nto confirm", cex = 0.74, font = 3, col = "#c05621")
+
+# Panel B: OHS SDB Phenotype Distribution & First-Line PAP Modality
+pheno_vals <- c(70, 20, 10)
+pheno_labs <- c("OHS + Severe OSA\n(AHI >= 30)", "OHS + Mild-Mod OSA\n(AHI 5-29)", "Pure Sleep\nHypoventilation")
+cols_b <- c("#1f4e79", "#2e86ab", "#b91c1c")
+
+bp2 <- barplot(
+  pheno_vals,
+  names.arg = pheno_labs,
+  ylim = c(0, 92),
+  col = cols_b,
+  border = NA,
+  ylab = "Proportion of OHS Patients (%)",
+  main = "B. OHS Phenotypes & First-Line PAP",
+  cex.main = 0.98,
+  cex.names = 0.80,
+  cex.axis = 0.85,
+  las = 1
+)
+abline(h = c(20, 40, 60, 80), col = "gray88", lty = 3)
+barplot(pheno_vals, col = cols_b, border = NA, add = TRUE, axes = FALSE)
+text(bp2, pheno_vals + 4.0, labels = paste0("~", pheno_vals, "%"),
+     cex = 0.88, font = 2, col = "gray15")
+text(bp2[1], 36, labels = "CPAP 1st-Line\n(Pickwick Trial)", cex = 0.78, font = 2, col = "white")
+text(bp2[2], 10, labels = "CPAP or BiPAP", cex = 0.72, font = 2, col = "white")
+text(bp2[3], 24, labels = "BiPAP (NIV)\n1st-Line", cex = 0.75, font = 2, col = "#b91c1c")
+
+mtext("OHS Screening Performance (ATS 2019) and Therapeutic Phenotype Stratification",
+      outer = TRUE, cex = 1.05, font = 2, col = "gray10")
+par(mfrow = c(1, 1))
+```
+
+In parallel, understanding the **dose--response relationship of CPAP adherence** resolves one of the most frequently misunderstood controversies in modern internal medicine. Because pharyngeal collapse resumes the instant positive pressure is removed, partial-night CPAP usage leaves late-night **REM sleep**---when upper airway hypotonia and hypoxemia are deepest---completely unprotected. As shown in @fig-cpap-adherence-curve, symptomatic daytime sleepiness (Epworth Sleepiness Scale) improves progressively up to 6--7 hours/night, whereas measurable reductions in resistant blood pressure and potential cardiovascular event protection require sustained nightly exposure of **$\ge 4$ hours/night** (and ideally 6--7 hours/night). This explains why the landmark **SAVE trial** (`@mcevoy_2016`), in which average CPAP usage stalled at **3.3 hours/night**, showed neutral cardiovascular outcomes in its intention-to-treat analysis despite clear improvements in sleepiness, mood, and quality of life.
+
+```{r}
+#| label: fig-cpap-adherence-curve
+#| fig-cap: "Conceptual CPAP adherence dose-response curves illustrating nightly hours of use versus relative attainment of clinical benefits (Epworth Sleepiness Scale improvement, blood pressure reduction, and observational/per-protocol cardiovascular risk reduction). Note the SAVE trial mean adherence (3.3 h/night) falling below the 4-hour clinical adequacy threshold."
+#| fig-width: 8.6
+#| fig-height: 4.5
+
+par(mar = c(4.6, 4.6, 3.4, 1.5), bg = "white")
+
+hrs <- seq(0, 8, by = 0.1)
+# Smooth logistic dose-response trajectories (% of maximal achievable benefit)
+ess_benefit <- 100 / (1 + exp(-1.15 * (hrs - 3.0)))
+bp_benefit  <- 100 / (1 + exp(-1.25 * (hrs - 4.1)))
+cv_benefit  <- 100 / (1 + exp(-1.40 * (hrs - 4.7)))
+
+# Normalize so 0 h = 0%
+ess_benefit <- (ess_benefit - ess_benefit[1]) / (max(ess_benefit) - ess_benefit[1]) * 96
+bp_benefit  <- (bp_benefit  - bp_benefit[1])  / (max(bp_benefit)  - bp_benefit[1])  * 92
+cv_benefit  <- (cv_benefit  - cv_benefit[1])  / (max(cv_benefit)  - cv_benefit[1])  * 88
+
+plot(
+  hrs, ess_benefit,
+  type = "n",
+  xlim = c(0, 8),
+  ylim = c(0, 108),
+  xlab = "Mean Nightly CPAP Adherence (Hours / Night)",
+  ylab = "Relative Clinical Benefit (% of Maximal Effect)",
+  main = "CPAP Nightly Adherence Dose-Response Curve",
+  las = 1,
+  cex.lab = 0.95,
+  cex.axis = 0.88,
+  cex.main = 1.05
+)
+
+# Shaded optimal target zone (6-7.5 h)
+polygon(c(6.0, 7.5, 7.5, 6.0), c(0, 0, 108, 108),
+        col = rgb(0.11, 0.50, 0.36, 0.12), border = NA)
+text(6.75, 103, "Optimal Target\n(6-7 h/night)", cex = 0.78, font = 2, col = "#1b7f5c")
+
+abline(h = seq(20, 100, by = 20), col = "gray90", lty = 3)
+abline(v = 3.3, col = "#b91c1c", lty = 2, lwd = 1.8)
+abline(v = 4.0, col = "#1f4e79", lty = 2, lwd = 1.8)
+
+lines(hrs, ess_benefit, col = "#1b7f5c", lwd = 2.8)
+lines(hrs, bp_benefit,  col = "#d97706", lwd = 2.8, lty = 1)
+lines(hrs, cv_benefit,  col = "#1f4e79", lwd = 2.8, lty = 4)
+
+text(3.15, 90, "SAVE Mean\n(3.3 h/night:\nNeutral ITT)", adj = 1, cex = 0.76, font = 2, col = "#b91c1c")
+text(4.12, 16, "Adequacy Gate\n(>= 4 h/night,\n>= 70% nights)", adj = 0, cex = 0.76, font = 2, col = "#1f4e79")
+
+legend(
+  "topleft",
+  legend = c(
+    "Sleepiness Relief (ESS Reduction)",
+    "Blood Pressure Lowering (Resistant HTN)",
+    "CV Risk Attenuation (Per-Protocol Data)"
+  ),
+  col = c("#1b7f5c", "#d97706", "#1f4e79"),
+  lwd = 2.8,
+  lty = c(1, 1, 4),
+  bty = "n",
+  cex = 0.80
+)
+```
+
+---
+
+## Clinical Presentation, Bedside Screening, Reporting Templates, and Diagnostic Workflow {#sec-sleep-clinical}
+
+### Recognizing SDB Across Outpatient, Ward, and Emergency Settings
+
+The clinical presentation of OSA extends far beyond the classic caricature of an obese middle-aged man who snores loudly. Bed partners report **habitual crescendo snoring punctuated by silent apneic pauses and explosive choking or gasping arousals**, while patients describe **unrefreshing sleep, morning occipital or frontal headaches, nocturia** (driven by atrial natriuretic peptide release from atrial stretch during negative intrathoracic pressure swings), **dry mouth, neurocognitive slowing, and excessive daytime sleepiness (EDS)** [@gottlieb_2020; @harrison_2022]. Notably, women and older adults frequently present with **sleep-maintenance insomnia, fatigue, or mood disturbance** rather than frank somnolence---a presentation that tragically invites empirical benzodiazepine prescriptions if SDB is not questioned first.
+
+By contrast, **CSA** rarely features loud obstructive snoring; patients instead describe **paroxysmal nocturnal dyspnea, fragmented sleep, witnessed quiet respiratory pauses, and waking fatigue** in the context of known HFrEF, atrial fibrillation, prior stroke, or chronic opioid therapy. **OHS** shares the nocturnal symptoms of OSA but announces itself clinically through **daytime exertional dyspnea, facial plethora, resting awake hypoxemia ($\text{SpO}_2 < 94\%$ on room air), lower-extremity pitting edema, accentuated pulmonic second heart sound ($P_2$), and secondary erythrocytosis** [@mokhlesi_2008; @mokhlesi_2019].
+
+### Bedside Screening Tools and Indonesian Resource-Tiered Triage
+
+Two validated questionnaires anchor outpatient screening:
+
+* **STOP-BANG Questionnaire (0--8 points):** Assesses **S**noring, **T**iredness, **O**bserved apneas, high blood **P**ressure, **B**MI ($> 35$ kg/m^2^ Western standard; **adapt to $> 27.5\text{--}30$ kg/m^2^ in Indonesian/Asian patients**), **A**ge ($> 50$ years), **N**eck circumference ($> 40$ cm; or $> 43$ cm men / $> 41$ cm women), and male **G**ender [@chung_2016]. A score of **0--2** indicates low risk, **3--4** intermediate risk, and **5--8** (or $\ge 2$ of STOP plus male sex, high BMI, or thick neck) high risk for moderate-to-severe OSA (sensitivity $> 90\%$).
+* **Epworth Sleepiness Scale (ESS, 0--24 points):** Quantifies subjective propensity to doze across eight sedentary situations (each scored 0--3) [@johns_1991]. A score **$> 10$** defines clinically significant excessive daytime sleepiness; however, a normal ESS ($\le 10$) **never excludes severe OSA** in patients with resistant hypertension, recurrent AF, or HFrEF.
+
+In **Indonesia**, attended in-laboratory Type 1 polysomnography (PSG) is concentrated in tertiary academic and private hospitals in major urban hubs (such as Jakarta, Surabaya, Bandung, Yogyakarta, Semarang, Medan, Makassar, and Denpasar), and **home CPAP or BiPAP machines are generally not covered routinely under national health insurance (BPJS Kesehatan)**, requiring substantial out-of-pocket expenditure. A pragmatic **tiered diagnostic strategy** prevents both diagnostic paralysis in district hospitals (*RS daerah*) and wasteful testing:
+
+1. **Tier 1 (District Clinic / Primary-Secondary Hospital):** Administer Asian-modified **STOP-BANG + ESS**, perform cardiovascular audit (resistant HTN, AF, HF) and upper airway inspection (retrognathia, Mallampati III--IV, tonsillar hypertrophy, nasal obstruction), and draw **venous serum $\text{HCO}_3^-$** (electrolyte panel) in all obese patients ($\text{BMI} \ge 30$ kg/m^2^).
+2. **Tier 2 (Hypercapnia & Hypoxemia Triage):** If venous $\text{HCO}_3^- \ge 27$ mEq/L, awake $\text{SpO}_2 < 94\%$, or signs of cor pulmonale are present, obtain a **daytime room-air ABG** immediately to establish OHS. Where PSG is unavailable locally, **continuous overnight pulse oximetry** (recording $\ge 6$ hours) documenting a repetitive "sawtooth" desaturation pattern (ODI $\ge 15$/hr) or prolonged baseline nocturnal hypoxemia ($\text{SpO}_2 < 88\%$ for $> 5$ min) serves as a low-cost risk-stratification bridge.
+3. **Tier 3 (Prioritized Referral & Zero-Cost Interventions):** Prioritize formal referral for **Type 1 PSG and PAP initiation** to highest-risk groups (**confirmed OHS, resistant hypertension, recurrent AF, COPD--OSA overlap, and sleepy commercial bus/truck/ride-hailing drivers**). Simultaneously launch high-impact, zero-cost interventions immediately at the district clinic: structured **weight reduction, lateral sleep positioning, strict abstinence from evening alcohol/sedatives/smoking, and intranasal corticosteroids for allergic rhinitis**.
+
+```{mermaid}
+%%| label: fig-tiered-indonesia-sdb
+%%| fig-cap: "Tiered Indonesian clinical workflow for suspected OSA and OHS integrating Asian-modified STOP-BANG, venous bicarbonate screening, daytime ABG confirmation, and PSG versus HSAT allocation."
+flowchart LR
+    A["Suspected SDB<br/>Snoring, EDS, Resistant HTN,<br/>AF, or Obesity"] --> B["Tier 1 Bedside Screen<br/>Asian STOP-BANG + ESS<br/>Check Venous HCO3- if Obese"]
+    B --> C{"OHS Red Flags?<br/>HCO3- >= 27 mEq/L,<br/>Awake SpO2 < 94%, Edema"}
+    C -- "Yes" --> D["Daytime Room-Air ABG<br/>Confirm PaCO2 > 45 mmHg<br/>Target SpO2 88-92%"]
+    C -- "No (HCO3- < 27)" --> E{"HSAT Exclusion?<br/>HFrEF, Severe COPD,<br/>Opioids, Stroke, NMD"}
+    D --> F["In-Lab Type 1 PSG<br/>+ CO2 Monitoring<br/>CPAP if AHI >= 30 else BiPAP"]
+    E -- "Yes (Comorbid)" --> F
+    E -- "No (Uncomplicated<br/>High-Risk OSA)" --> G["HSAT Type 3 or<br/>In-Lab PSG<br/>(PSG if HSAT Negative)"]
+    G --> H["Confirmed OSA<br/>CPAP 1st-Line + Weight Loss<br/>Audit Adherence >= 4 h"]
+```
+
+### Standardized Clinical Documentation Templates
+
+Consistent documentation ensures that cardiovascular risk, OHS hypercapnia safeguards, and objective CPAP telemetry are never overlooked during clinic handoffs or acute admissions.
+
+::: {.panel-tabset}
+
+#### Outpatient OSA Screening & Sleep Study Order
+
+```text
+OUTPATIENT SLEEP-DISORDERED BREATHING CONSULT NOTE
+Patient: [Age/Sex], BMI [__] kg/m^2 (Asian BMI cutoff >= 27.5 applied), Neck [__] cm
+Chief Complaint: Habitual snoring / witnessed apneas / unrefreshing sleep / EDS
+Screening Scores: STOP-BANG [__/8] | Epworth Sleepiness Scale (ESS) [__/24]
+Occupational Safety: Commercial driver / heavy machinery? [Yes/No -> Counseled]
+
+Cardiometabolic & Comorbidity Audit:
+- Resistant HTN (>= 3 drugs): [Y/N] | Atrial Fibrillation: [Y/N] | HFrEF (LVEF __%): [Y/N]
+- COPD / Asthma: [Y/N] | Chronic Opioids / Sedatives: [Y/N] | Stroke / NMD: [Y/N]
+
+Physical Exam & Screening Labs:
+- Oropharynx: Modified Mallampati Class [I-IV], tonsils [0-4+], retrognathia [Y/N], nasal patency
+- Awake Room-Air SpO2: [__]% | Venous HCO3- (if BMI >= 30): [__] mEq/L
+- TSH / Ferritin (if RLS symptoms): [__]
+
+Diagnostic Plan:
+- Modality Selected: [In-Lab Type 1 PSG / HSAT Type 3]
+- Rationale: [Uncomplicated high-risk OSA -> HSAT eligible] OR
+  [HFrEF / severe COPD / suspected OHS / chronic opioids -> HSAT CONTRAINDICATED; In-Lab PSG]
+- Immediate Measures: Weight loss counseling, lateral sleep positioning, strict stop of evening
+  alcohol/benzodiazepines/sedatives, intranasal fluticasone for allergic rhinitis.
+```
+
+#### Suspected OHS Outpatient Consult Note
+
+```text
+OBESITY HYPOVENTILATION SYNDROME (OHS) EVALUATION NOTE
+Patient: [Age/Sex], BMI [__] kg/m^2 (>= 30), Neck [__] cm
+Pre-Test Probability of OHS: [Low-Moderate <20% / High >=20%]
+Clinical Red Flags: Severe EDS (ESS __), exertional dyspnea, facial plethora,
+  bilateral leg edema, loud P2, secondary erythrocytosis (Hb __ g/dL, Hct __%)
+
+Screening & Confirmatory Gas Exchange:
+- Venous Serum HCO3-: [__] mEq/L (Threshold >= 27 mEq/L triggers ABG)
+- Awake Room-Air ABG: pH [__] | PaCO2 [__] mmHg (>45 confirms) | PaO2 [__] mmHg | HCO3- [__]
+- Exclusion Workup: Spirometry (FEV1/FVC __, rule out severe COPD), CXR, TSH, neuromuscular exam
+
+Sleep Study & PAP Modality Plan (ATS 2019 / Pickwick):
+- Order In-Lab Type 1 PSG with transcutaneous CO2 (TcCO2) monitoring (HSAT contraindicated)
+- If Stable OHS + Severe OSA (AHI >= 30): Initiate CPAP first-line; reassess ABG in 4-12 wk
+- If Stable OHS without Severe OSA (AHI < 30) or CPAP failure: Initiate BiPAP-ST (NIV)
+- NEVER prescribe standalone home oxygen (LTOT) without PAP!
+- Definitve Metabolic Plan: Target 25-30% sustained weight loss (bariatric surgery / incretin eval).
+```
+
+#### Acute Decompensated OHS ED/ICU NIV Note
+
+```text
+ACUTE-ON-CHRONIC HYPERCAPNIC RESPIRATORY FAILURE (OHS) - ED/ICU NOTE
+Presentation: BMI [__] kg/m^2, somnolence / dyspnea / peripheral edema
+Initial ABG (Room Air / O2 __ L/min): pH [__] | PaCO2 [__] mmHg | PaO2 [__] | HCO3- [__]
+Acute-on-Chronic Assessment: Chronic baseline PaCO2 est. [__] mmHg + acute rise [__] mmHg
+Precipitant Screen: Infection / HF overload / Sedatives-Opioids / Iatrogenic high-flow O2
+
+Immediate Resuscitation & Ventilation Protocol:
+1. OXYGEN SAFETY CAP: Titrate supplemental O2 strictly to SpO2 88-92% (STOP NRM 15 L/min!).
+2. IMMEDIATE NIV (BiPAP-ST): Full-face/oronasal mask; initial EPAP 6-8 cmH2O (up-titrate to
+   abolish upper airway collapse), IPAP 14-18 cmH2O (maintain PS >= 8-10 cmH2O), backup RR 12-14.
+3. REASSESSMENT: Repeat ABG + GCS + RR at 1-2 hours. Intubation threshold: worsening acidemia
+   (pH < 7.25), refractory encephalopathy/airway compromise, or hemodynamic collapse (use
+   ramped positioning, NIV pre-oxygenation, and video laryngoscopy).
+4. DISCHARGE BRIDGE (ATS 2019): Discharge on empiric home NIV + arrange formal sleep-lab
+   PSG/PAP titration within 2-3 months; audit/stop all sedatives and opioids.
+```
+
+#### CPAP Adherence Download & Residual EDS Audit Note
+
+```text
+CPAP TELEMETRY AUDIT & RESIDUAL SLEEPINESS TROUBLESHOOTING NOTE
+30-Day Device Download Summary:
+- Usage >= 4 h/night: [__]/30 nights ([__]%; target >= 70% / >= 21 nights)
+- Mean Usage (All Days / Days Used): [__] h / [__] h (optimal 6-7 h/night)
+- Pressure Delivered (Fixed / 95th-percentile APAP): [__] cmH2O
+- Unintentional Mask Leak (95th percentile): [__] L/min (Flag if > 24 L/min)
+- Residual AHI: [__] events/hr (Target < 5) | Breakdown: OAI [__] | CAI [__] | HI [__]
+
+Systematic Root-Cause Audit:
+1. Adherence / Comfort Barriers: Mask fit, dry mucosa (add heated humidifier), nasal congestion
+   (add intranasal steroid), claustrophobia (switch to nasal pillows), pressure intolerance (EPR).
+2. High Residual AHI (> 5-10/hr): Correct mask leak first -> if OAI high, raise min pressure;
+   if CAI >= 5/hr newly emerged post-CPAP, consider TECSA (recheck leak/pressure; observe 1-3 mo).
+3. Residual EDS (ESS > 10 despite adherent, effective CPAP): Exclude insufficient sleep (<7 h),
+   shift work, depression, hypothyroidism, sedating drugs, anemia/RLS (check ferritin < 75 ng/mL).
+   If truly refractory primary residual EDS -> Consider modafinil / armodafinil / solriamfetol.
+```
+
+:::
+
+---
+
+## Comparative Phenotypes: OSA vs. CSA vs. OHS vs. COPD--OSA Overlap {#sec-sleep-matrix}
+
+Distinguishing among the four major adult SDB syndromes hinges on integrating body habitus, daytime gas exchange, polysomnographic thoracoabdominal effort belts, and cardiac comorbidities. Misclassifying OHS as eucapnic OSA leads to dangerous oxygen prescribing, while misclassifying HFrEF-associated CSA as simple OSA risks inappropriate device escalation.
+
+| Disorder Phenotype | BMI & Awake $\text{PaCO}_2$ | Venous $\text{HCO}_3^-$ & PSG Effort | Cor Pulmonale & CV Risk | Preferred PAP Modality | Critical Safety Rule |
+|---|---|---|---|---|---|
+| **Obstructive Sleep Apnea (OSA)** | Often elevated (Asian BMI 25--29+ kg/m^2^); awake $\text{PaCO}_2$ normal (35--45 mmHg) | $\text{HCO}_3^-$ normal (22--26 mEq/L); **paradoxical thoracoabdominal effort PRESENT** during apnea | Resistant HTN, AF recurrence, stroke, CAD, mild--moderate PH | **CPAP / APAP** first-line (MAD if mild--moderate & CPAP-intolerant) | Stop nocturnal benzodiazepines and opioids; counsel sleepy drivers |
+| **CSA: HFrEF / Cheyne--Stokes (CSR)** | Variable (often normal or lean); awake $\text{PaCO}_2$ low-normal ($< 38$ mmHg) | $\text{HCO}_3^-$ normal/low; **effort ABSENT** with crescendo--decrescendo cycle (~45--90 s) | High HF hospitalization and 2$\times$ mortality risk | **Optimize 4-pillar GDMT + CRT**; trial CPAP if mixed OSA or nocturnal $\text{O}_2$ | **ASV STRICTLY CONTRAINDICATED** if LVEF $\le 45\%$ & CSA-predominant (SERVE-HF)^a^ |
+| **CSA: Chronic Opioid / High-Altitude** | Variable; opioid users may have mild hypercapnia; altitude has hypocapnia | **Effort ABSENT**; opioids show ataxic/irregular pauses; altitude shows periodic breathing | Risk of nocturnal respiratory arrest (opioids) | **Opioids:** taper drug + **BiPAP-ST** or ASV (if LVEF $> 45\%$); **Altitude:** descent / acetazolamide | Never co-prescribe benzodiazepines with chronic opioids |
+| **Obesity Hypoventilation Syndrome (OHS)** | **BMI $\ge 30$ kg/m^2^** (often $> 40$); **awake $\text{PaCO}_2 > 45$ mmHg** | **$\text{HCO}_3^- \ge 27$ mEq/L** (often 30--36); ~90% obstructive events, ~10% pure REM hypoventilation | **Very high** Group 3 PH (>50%), RV failure, ICU admission, early death | **Stable + AHI $\ge 30$:** **CPAP 1st-line** (Pickwick); **Acute or AHI $< 30$:** **BiPAP-ST (NIV)** | **Target $\text{SpO}_2$ 88--92%**; NEVER standalone LTOT without PAP |
+| **COPD--OSA Overlap Syndrome** | Overweight/obese smoker with $\text{FEV}_1/\text{FVC} < 0.70$; variable $\text{PaCO}_2$ | Elevated $\text{HCO}_3^-$ if hypercapnic; obstructive apneas + prolonged REM desaturation | **Compounded** severe nocturnal hypoxemia, cor pulmonale, AECOPD mortality | **CPAP** (or **BiPAP** if persistent daytime $\text{PaCO}_2 > 52$ mmHg) + GOLD inhalers | HSAT contraindicated; target $\text{SpO}_2$ 88--92% during exacerbations |
+
+: Master comparative classification matrix of adult sleep-disordered breathing syndromes and obesity hypoventilation syndrome [@gottlieb_2020; @mokhlesi_2019; @javaheri_2017; @marin_2010]. {#tbl-sdb-classification .striped .hover tbl-colwidths="[16,17,18,16,18,15]"}
+
+^a^ See @sec-sleep-evidence for nuance comparing older-generation ASV harm in SERVE-HF [@cowie_2015] versus newer-generation neutral mortality in ADVENT-HF [@bradley_2024].
+
+---
+
+## Diagnostic Modalities and Non-CPAP Therapeutic Options {#sec-sleep-diagnostics}
+
+### Selecting the Right Sleep Study: Type 1 PSG vs. Type 3 HSAT vs. Overnight Oximetry
+
+The diagnostic gold standard for all SDB is attended, in-laboratory **Type 1 polysomnography (PSG)**, which simultaneously records electroencephalography (EEG), electro-oculography (EOG), chin and limb electromyography (EMG), oronasal thermal and nasal pressure airflow, thoracoabdominal respiratory inductance plethysmography belts, pulse oximetry, and single-lead ECG (plus transcutaneous $\text{CO}_2$ [$\text{TcCO}_2$] when hypoventilation is suspected) [@kapur_2017; @troester_2023]. Because Type 1 PSG measures true total sleep time (TST) via EEG, it accurately detects both cortical arousals and REM-specific pathology.
+
+Crucially, clinicians must understand the **AASM hypopnea scoring dichotomy**: AASM **Rule 1A (recommended)** scores a hypopnea when airflow drops $\ge 30\%$ for $\ge 10$ seconds accompanied by either a **$\ge 3\%$ oxygen desaturation OR an EEG cortical arousal**, whereas **Rule 1B (acceptable/legacy payer rule)** requires a **$\ge 4\%$ desaturation** and ignores arousal-only events [@berry_2012; @troester_2023]. Because conventional **Type 3 Home Sleep Apnea Testing (HSAT)** lacks EEG channels, it cannot detect cortical arousals, uses total *recording* time rather than true *sleep* time as its denominator (systematically **underestimating AHI**), and cannot quantify nocturnal hypercapnia [@kapur_2017]. Therefore, HSAT is strictly reserved for **uncomplicated adults with a high pre-test probability of moderate-to-severe OSA**, and any negative or technically inadequate HSAT in a symptomatic patient **mandates follow-up in-lab Type 1 PSG**.
+
+| Diagnostic Modality | Channels Recorded | Primary Indications | Contraindications & Blind Spots | Indonesian Access & Clinical Role |
+|---|---|---|---|---|
+| **In-Lab PSG (Type 1, Attended)** | Full EEG, EOG, EMG, nasal pressure & thermistor, chest/abdomen belts, $\text{SpO}_2$, ECG (+/- $\text{TcCO}_2$) | Gold standard for all SDB; **mandatory** for suspected CSA, OHS, COPD overlap, HFrEF, opioids, NMD, or negative HSAT | High cost, first-night laboratory effect, waiting lists | Concentrated in tertiary referral hospitals (mostly major cities); prioritize complex/high-risk cases |
+| **Home Sleep Apnea Test (HSAT, Type 3)** | Airflow, thoracoabdominal effort, pulse oximetry, heart rate (4--7 channels; **no EEG**) | **Uncomplicated** adults with high pre-test probability of moderate-to-severe OSA (high STOP-BANG, loud snoring, EDS) | **CONTRAINDICATED** in HFrEF, moderate--severe COPD, suspected OHS, chronic opioids, stroke, NMD, severe insomnia; underestimates AHI | Growing availability in private sleep clinics/pulmonology centers; lower cost than Type 1 PSG |
+| **Overnight Continuous Pulse Oximetry** | Continuous $\text{SpO}_2$ and pulse rate only (single/dual channel) | Pragmatic triage in resource-limited clinics; detects sawtooth desaturation (ODI) and sustained nocturnal hypoxemia | **Cannot** distinguish OSA vs. CSA vs. hypoventilation; normal $\text{SpO}_2$ does **not** exclude OSA or early hypercapnia | Widely available and affordable across Indonesian district hospitals (*RS daerah*) as a referral prioritization bridge |
+
+: Comparison of sleep-disordered breathing diagnostic modalities, contraindications to HSAT, and pragmatic deployment in Indonesia [@kapur_2017; @troester_2023; @mokhlesi_2019]. {#tbl-diagnostic-modalities .striped .hover tbl-colwidths="[16,22,22,22,18]"}
+
+### Non-CPAP Therapeutic Modalities for OSA
+
+Although CPAP remains the benchmark first-line therapy for moderate-to-severe OSA, long-term intolerance affects 20--40% of patients. Internists must master evidence-based alternatives and adjuncts tailored to disease severity, craniofacial anatomy, and metabolic comorbidity.
+
+| Non-CPAP Modality | Mechanism & Expected AHI Impact | Target Patient Profile | Limitations & Contraindications | Indonesian Practicality |
+|---|---|---|---|---|
+| **Weight Loss & Tirzepatide** | Reduces parapharyngeal fat & abdominal load; 10--15% weight loss cuts AHI ~30--50%; **tirzepatide** cut AHI **50--59%** (SURMOUNT-OSA 2024) | All overweight/obese OSA patients; **tirzepatide** FDA-approved for moderate--severe OSA with obesity | Weight regain causes OSA recurrence; GI side effects; high drug cost; residual OSA often persists | Lifestyle diet/exercise universally accessible; tirzepatide/semaglutide out-of-pocket & expensive |
+| **Mandibular Advancement Device (MAD)** | Custom titratable oral appliance protrudes mandible, enlarging retroglossal space; cuts AHI ~40--60% | **Mild-to-moderate OSA** or severe OSA patients truly intolerant of CPAP [@ramar_2015] | Less effective than CPAP in severe OSA/morbid obesity; TMJ pain, dental shifting, edentulism | Available via trained prosthodontists/sleep dentists in major Indonesian cities; moderate out-of-pocket cost |
+| **Positional Therapy** | Prevents supine sleep (vibrotactile strap, backpack/pillow barrier) where gravity drops tongue base posteriorly | **Supine-predominant OSA** (supine AHI $\ge 2\times$ non-supine AHI) | Minimal benefit in severe non-positional OSA or OHS; long-term adherence variable | Virtually free (bolster/lateral sleep training); excellent immediate adjunct in district clinics |
+| **Upper Airway Surgery (UPPP / MMA)** | Soft-tissue remodeling (modified UPPP) or skeletal expansion (**maxillomandibular advancement [MMA]**; AHI drop ~80%) | Marked **tonsillar hypertrophy** (first-line if obstructing), nasal septal deviation aiding CPAP tolerance, or CPAP-refractory retrognathia (MMA) | Traditional UPPP has modest cure rate (~40%), may silence snoring while apneas persist; MMA is major surgery | ENT nasal/tonsillar surgery widely available (BPJS-covered if structural obstruction); MMA limited to tertiary maxillofacial centers |
+| **Hypoglossal Nerve Stimulation (HGNS)** | Implantable pulse generator stimulates CN XII during inspiration, protruding genioglossus | Moderate--severe OSA (AHI 15--65 or up to 100), CPAP-intolerant, **BMI $< 32\text{--}35$ kg/m^2^**, no complete concentric palatal collapse on DISE | Invasive; requires drug-induced sleep endoscopy (DISE); contraindicated in severe obesity or CSA | Not routinely available in Indonesia; high cost (medical tourism / specialized international centers) |
+| **Wake-Promoting Agents** | Dopamine/norepinephrine reuptake inhibition or H3 antagonism (modafinil, armodafinil, solriamfetol, pitolisant) | **Residual EDS** despite verified adherent ($\ge 4$ h/night) and effective (AHI $< 5$) CPAP therapy | **NEVER treats airway obstruction**; monitor BP/HR (especially solriamfetol); drug interactions | Modafinil/armodafinil limited availability & specialty-restricted; solriamfetol/pitolisant rarely stocked locally |
+
+: Evidence-based non-CPAP and adjunctive therapies for adult obstructive sleep apnea [@gottlieb_2020; @ramar_2015; @malhotra_2024; @maski_2021]. {#tbl-noncpap-osa .striped .hover tbl-colwidths="[18,22,22,20,18]"}
+
+---
+
+## Quantitative Sleep Medicine & OHS Assessment: Four Worked Bedside Equations {#sec-sleep-quant}
+
+Quantitative fluency prevents two common errors: mistaking mild laboratory counts for benign disease in a symptomatic cardiac patient, and failing to recognize acute-on-chronic decompensation hidden inside a "moderately elevated" $\text{PaCO}_2$.
+
+### Equation 1: Apnea--Hypopnea Index (AHI) and Oxygen Desaturation Index (ODI)
+
+$$\text{AHI} = \frac{\text{Total Apneas} + \text{Total Hypopneas}}{\text{Total Sleep Time (hours)}}$$
+
+$$\text{ODI}_{3\%} = \frac{\text{Total Desaturation Events} \ge 3\%}{\text{Total Sleep Time (hours)}}$$
+
+Adult OSA severity thresholds are strictly standardized: **Normal** $< 5$ events/hr, **Mild** 5--14.9 events/hr, **Moderate** 15--29.9 events/hr, and **Severe** $\ge 30$ events/hr [@kapur_2017; @gottlieb_2020].
+
+> **Worked Example 1 (PSG Severity Grading):** A 54-year-old man completes an attended Type 1 PSG with a total sleep time (TST) of **6.5 hours**. Scoring reveals **98 obstructive apneas**, **110 hypopneas** (AASM Rule 1A, $\ge 3\%$ desaturation or arousal), and **195 desaturation dips $\ge 3\%$** (nadir $\text{SpO}_2$ 76%).
+>
+> 1. Total respiratory events $= 98 + 110 = 208\text{ events}$.
+> 2. $\text{AHI} = \frac{208}{6.5} = \mathbf{32.0\text{ events/hr}} \implies$ **Severe OSA** ($\ge 30$ events/hr).
+> 3. $\text{ODI}_{3\%} = \frac{195}{6.5} = \mathbf{30.0\text{ events/hr}}$ (confirming substantial intermittent hypoxic burden).
+> 4. **Clinical Action:** Immediate indication for **first-line CPAP therapy**, regardless of subjective ESS score.
+
+### Equation 2: STOP-BANG (Asian BMI Modification) and Epworth Sleepiness Scale Audit
+
+$$\text{STOP-BANG} = S + T + O + P + B + A + N + G \quad (\text{range } 0\text{--}8)$$
+
+> **Worked Example 2 (Asian Craniofacial & BMI Risk Audit):** A 52-year-old Indonesian male accountant presents with loud snoring, daytime fatigue, partner-witnessed apneas, and hypertension on amlodipine + candesartan. His BMI is **29.5 kg/m^2^** and neck circumference is **42 cm**. His Epworth Sleepiness Scale (ESS) totals **15/24** (nodding off while reading, watching TV, sitting after lunch, and stopped in Jakarta traffic).
+>
+> 1. **Component Audit:** Snoring (+1), Tired (+1), Observed apneas (+1), high blood Pressure (+1), Age 52 $> 50$ (+1), Neck 42 $> 40$ cm (+1), Male Gender (+1).
+> 2. **BMI Scoring Nuance:** Under the Western cutoff ($\text{BMI} > 35$ kg/m^2^), BMI 29.5 scores **0**, giving **STOP-BANG = 7/8**. Applying the **Asian BMI modification** ($\ge 27.5$ kg/m^2^ for Asian obesity risk), BMI 29.5 scores **+1**, raising the score to **8/8** (whereas a strict $> 30$ kg/m^2^ cutoff keeps it at **7/8**).
+> 3. **ESS Interpretation:** **15/24** ($> 10$) confirms **pathological excessive daytime sleepiness**.
+> 4. **Clinical Action:** Very high pre-test probability ($> 85\%$) of moderate-to-severe OSA despite a non-morbid BMI. Because he has no HFrEF, severe COPD, or opioid use, check venous $\text{HCO}_3^-$ (if borderline obese) and proceed to **Type 1 PSG or HSAT**, plus mandatory **drowsy-driving counseling** immediately.
+
+### Equation 3: OHS Chronic Hypercapnic Compensation vs. Acute-on-Chronic Acidosis
+
+In chronic respiratory acidosis (established OHS), renal bicarbonate retention raises serum $\text{HCO}_3^-$ by approximately **3.5--4.0 mEq/L for every 10 mmHg rise in $\text{PaCO}_2$ above 40 mmHg** [@berend_2014]:
+
+$$\text{Expected Chronic } \text{HCO}_3^- \approx 24 + 0.4 \times (\text{Baseline } \text{PaCO}_2 - 40)$$
+
+Inverting this relationship at the ED bedside estimates the patient's pre-illness baseline $\text{PaCO}_2$ from their measured serum $\text{HCO}_3^-$ (assuming no concurrent metabolic alkalosis from loop diuretics):
+
+$$\text{Estimated Baseline } \text{PaCO}_2 \approx 40 + \left(\frac{\text{Measured } \text{HCO}_3^- - 24}{4.0}\right) \times 10$$
+
+> **Worked Example 3 (ED Acute-on-Chronic OHS Decompensation):** A 58-year-old woman with BMI 41 kg/m^2^ arrives in the ED drowsy and dyspneic after 3 days of viral bronchitis. Room-air ABG shows **pH 7.26**, **$\text{PaCO}_2$ 72 mmHg**, **$\text{PaO}_2$ 51 mmHg**, and **$\text{HCO}_3^-$ 31 mEq/L**.
+>
+> 1. **Bicarbonate increment above normal:** $\Delta \text{HCO}_3^- = 31 - 24 = +7\text{ mEq/L}$.
+> 2. **Estimated chronic baseline $\text{PaCO}_2$:** $40 + (7 / 4.0) \times 10 = 40 + 17.5 = \mathbf{57.5\text{ mmHg}}$ ($\approx 57\text{--}58$ mmHg), confirming pre-existing chronic OHS!
+> 3. **Acute hypercapnic surge:** $72 - 57.5 = \mathbf{+14.5\text{ mmHg}}$ above her chronic baseline.
+> 4. **Acidemia verification:** An acute $\text{PaCO}_2$ rise of $+15$ mmHg lowers arterial pH by $\approx 0.08 \times (15/10) = 0.12$ units below a chronically compensated pH of ~7.38, predicting **pH 7.26** (matching the Henderson--Hasselbalch value $6.1 + \log_{10}[31 / (0.03 \times 72)] = 7.26$ exactly!).
+> 5. **Clinical Action:** **Acute-on-chronic hypercapnic respiratory failure**---initiate **BiPAP-ST immediately** with supplemental oxygen titrated strictly to **$\text{SpO}_2$ 88--92%**, and recheck ABG in 1--2 hours.
+
+### Equation 4: CPAP Adherence Compliance and Residual AHI Audit
+
+$$\text{Adherence Rate (\%)} = \frac{\text{Nights with Usage } \ge 4\text{ hours}}{\text{Total Monitored Nights}} \times 100\%$$
+
+Standard clinical and payer adequacy requires **$\ge 4$ hours/night on $\ge 70\%$ of nights** (at least **21 of 30 nights**) combined with a **residual AHI $< 5$ events/hr** and acceptable unintentional mask leak [@patil_2019].
+
+> **Worked Example 4 (30-Day CPAP Download Troubleshooting):** Six weeks after starting APAP (6--16 $\text{cmH}_2\text{O}$) for severe OSA (baseline AHI 44/hr), a patient still feels fatigued. His 30-day device download shows: **24/30 nights with $\ge 4$ hours**, mean nightly use **5.8 hours**, 95th-percentile unintentional leak **38 L/min** (high; acceptable $< 24$ L/min), and **residual AHI 12.4 events/hr** (obstructive apnea index 2.2/hr, **central apnea index 8.6/hr**, hypopnea index 1.6/hr).
+>
+> 1. **Compliance Rate:** $(24 / 30) \times 100\% = \mathbf{80\%}$ (**meets** the $\ge 70\%$ adherence benchmark).
+> 2. **Efficacy Failure:** Residual AHI **12.4/hr** exceeds the $< 5$/hr target, driven predominantly by **central events (CAI 8.6/hr)** alongside **excessive mask leak (38 L/min)**.
+> 3. **Mechanistic Diagnosis:** High mask leak flushes anatomical dead space and causes frequent micro-arousals, precipitating **leak-induced / treatment-emergent central sleep apnea (TECSA)**.
+> 4. **Clinical Action:** Do **NOT** immediately buy an expensive BiPAP-ST or ASV machine! First refit the mask (or add a chin strap / switch nasal-to-oronasal interface), cap maximum APAP pressure (e.g., 12 $\text{cmH}_2\text{O}$) to prevent pressure-driven leak and $\text{CO}_2$ washout, and re-audit telemetry in 4--8 weeks.
+
+---
+
+## Evidence-Based Acute Emergency vs. Long-Term Management Protocols {#sec-sleep-management}
+
+### Obstructive Sleep Apnea (OSA): From CPAP Initiation to Tirzepatide and Residual EDS
+
+**Continuous Positive Airway Pressure (CPAP)** acts as a pneumatic splint, elevating intraluminal pharyngeal pressure above $P_{\text{crit}}$ throughout inspiration and expiration. Under AASM guidelines, PAP therapy is indicated for all adults with **AHI $\ge 15$ events/hr** (even if minimally symptomatic) and for those with **AHI 5--14.9 events/hr** accompanied by daytime sleepiness, impaired sleep-related quality of life, resistant hypertension, atrial fibrillation, ischemic heart disease, or prior stroke [@patil_2019; @gottlieb_2020]. For uncomplicated OSA, **auto-titrating PAP (APAP, e.g., 5--15 $\text{cmH}_2\text{O}$)** initiated at home produces equivalent adherence and AHI control to attended in-lab manual CPAP titration while saving laboratory costs.
+
+Long-term CPAP success is won or lost in the **first 2 weeks**. Clinicians should proactively pair device initiation with four adherence interventions: (1) **interface customization** (nasal pillows or nasal masks are generally better tolerated and require lower pressure than full-face oronasal masks unless severe mouth breathing persists), (2) **heated humidification** to eliminate mucosal dryness and rebound nasal congestion, (3) **expiratory pressure relief (EPR)** to ease breathing out against high pressure, and (4) **early 2--4 week telemetry review**.
+
+Disease-modifying weight reduction should be pursued aggressively in every overweight or obese patient. Sustaining **10--15% weight loss** substantially lowers AHI and blood pressure. In the landmark **SURMOUNT-OSA** phase 3 trials (2024), the dual GIP/GLP-1 receptor agonist **tirzepatide** (10--15 mg weekly for 52 weeks) reduced AHI by **25--29 events/hr (a 50--59% relative reduction)** in obese adults with moderate-to-severe OSA---both with and without concurrent PAP---achieving remission or mild non-sleepy disease in nearly half of treated patients alongside marked drops in hypoxic burden, hsCRP, and systolic blood pressure [@malhotra_2024]. For CPAP-intolerant patients with mild-to-moderate OSA, a **custom, titratable mandibular advancement device (MAD)** is the preferred mechanical alternative [@ramar_2015].
+
+When a patient exhibits **residual excessive daytime sleepiness (residual EDS; ESS $> 10$)** despite objectively confirmed CPAP adherence ($\ge 4$ hours/night on $\ge 70\%$ of nights), minimal mask leak, and residual AHI $< 5$/hr, systematically exclude reversible mimics: chronic insufficient sleep ($< 7$ hours/night), circadian shift work, depression, hypothyroidism, iron deficiency or restless legs syndrome, and sedating co-medications. Only after those causes are excluded should clinicians add FDA-approved wakefulness-promoting pharmacotherapy---**modafinil** (100--200 mg once every morning), **armodafinil** (150 mg every morning), **solriamfetol** (37.5--150 mg every morning; monitor BP/HR closely), or **pitolisant**---while emphasizing that these agents **never substitute for CPAP** [@maski_2021].
+
+### Central Sleep Apnea (CSA): Subtype-Directed Therapy and the SERVE-HF Red Line
+
+Management of CSA is strictly governed by the underlying etiology and left ventricular ejection fraction [@javaheri_2017]:
+
+1. **CSA in HFrEF (LVEF $\le 45\%$) with Cheyne--Stokes Respiration:**
+   * **Foundation (First-Line):** Aggressive optimization of **4-pillar guideline-directed medical therapy (GDMT)**---ARNI/ACEi, evidence-based beta-blocker, MRA, and SGLT2 inhibitor---combined with **diuretic decongestion** (lowering pulmonary capillary wedge pressure silences vagal J-receptor hyperventilation!) and **cardiac resynchronization therapy (CRT)** when QRS criteria are met [@mcdonagh_2021; @mcdonagh_2023]. Optimal cardiac therapy alone often markedly attenuates CSR.
+   * **Adjunctive Respiratory Options:** If symptomatic CSR persists despite maximal GDMT, consider **nocturnal low-flow supplemental oxygen** (2--3 L/min, which blunts hypoxic chemoreflex overshoot and reduces CAI) or a **careful CPAP trial** (particularly when obstructive events coexist). **Transvenous phrenic nerve stimulation (remed\=e System)** is an FDA-approved non-mask option in specialized centers that reduces CAI from median 23 to 1 event/hr over 5 years, though unavailable in Indonesia.
+   * **ABSOLUTE SAFETY RULE:** **Do NOT prescribe Adaptive Servo-Ventilation (ASV) in patients with HFrEF (LVEF $\le 45\%$) and predominant CSA**, based on the 34% increase in cardiovascular mortality in **SERVE-HF** [@cowie_2015]. (See @sec-sleep-evidence for the contemporary nuance introduced by **ADVENT-HF 2024** [@bradley_2024].)
+2. **Opioid-Induced CSA:** Taper, rotate, or discontinue the offending opioid (and eliminate co-prescribed benzodiazepines). If chronic opioid analgesia is unavoidable (e.g., palliative malignancy), **BiPAP-ST** (bilevel PAP with a mandatory backup respiratory rate) or **ASV** (safe when LVEF $> 45\%$!) is superior to CPAP, which frequently fails to resolve opioid-induced central pauses.
+3. **High-Altitude CSA:** Rapid descent resolves periodic breathing; when ascent is required, **acetazolamide** (125--250 mg twice daily) induces mild metabolic acidosis, stimulating baseline ventilation and widening the $\text{CO}_2$ reserve above the apneic threshold.
+
+### Obesity Hypoventilation Syndrome (OHS): Acute Decompensation vs. Stable Outpatient Care (ATS 2019)
+
+Management of OHS diverges sharply between the unstable hospital presentation and the stable ambulatory clinic [@mokhlesi_2019]:
+
+* **Acute Decompensated OHS (ED / ICU Emergency Protocol):**
+  1. **Target Oxygen Strictly at $\text{SpO}_2$ 88--92%:** Hyperoxia worsens $\text{PaCO}_2$ in OHS via three synergistic mechanisms: (a) **reversal of hypoxic pulmonary vasoconstriction**, increasing alveolar dead space ($V_D/V_T$); (b) the **Haldane effect** (oxygenated hemoglobin binds less $\text{CO}_2$, displacing $\text{CO}_2$ into plasma); and (c) **blunting of peripheral hypoxic ventilatory drive**.
+  2. **Immediate BiPAP-ST (NIV):** Apply an oronasal mask in a semi-recumbent ($30\text{--}45^\circ$) position. Start **EPAP at 6--8 $\text{cmH}_2\text{O}$** (titrate upward by 2 $\text{cmH}_2\text{O}$ to abolish upper airway obstruction and snoring) and **IPAP at 14--18 $\text{cmH}_2\text{O}$** (maintaining a pressure support gap $\text{IPAP} - \text{EPAP} \ge 8\text{--}10$ $\text{cmH}_2\text{O}$, often requiring IPAP 18--22 $\text{cmH}_2\text{O}$ in severe obesity) with a backup rate of 12--14 breaths/min [@mokhlesi_2008].
+  3. **1--2 Hour Safety Check:** Reassess mental status, respiratory rate, and ABG at 1--2 hours. If severe acidemia ($\text{pH} < 7.25$) worsens, encephalopathy deepens, or hemodynamics fail, proceed to **endotracheal intubation** using ramped positioning, NIV pre-oxygenation (obesity slashes FRC and safe apnea time!), and **video laryngoscopy**.
+  4. **Discharge Bridge (ATS 2019):** Hospitalized patients with suspected OHS should be **discharged on empiric home NIV (BiPAP)** rather than discharged untreated, with formal outpatient PSG and PAP titration scheduled within **2--3 months** [@mokhlesi_2019].
+* **Stable Ambulatory OHS (The Pickwick Paradigm):**
+  * **OHS + Severe OSA (AHI $\ge 30$ events/hr; $> 70\%$ of OHS patients):** Initiate **CPAP as first-line therapy** rather than BiPAP [@mokhlesi_2019; @masa_2019]. In the multicenter **Pickwick trial**, CPAP matched NIV over 3 years for hospitalization days, daytime $\text{PaCO}_2$ reduction, cardiovascular events, and survival---at a fraction of the cost and technical complexity, a crucial advantage for out-of-pocket patients in Indonesia! Re-evaluate ABG and adherence at 1--3 months; **escalate to BiPAP-ST** if $\text{PaCO}_2$ fails to fall $< 45$ mmHg (or remains $> 50$ mmHg) or sustained nocturnal desaturation persists despite adherent CPAP.
+  * **OHS without Severe OSA (AHI $< 30$ or pure sleep hypoventilation):** Initiate **BiPAP-ST (NIV)** directly as first-line therapy [@mokhlesi_2019].
+* **Definitive Curative Weight Reduction:** ATS 2019 recommends weight-loss interventions achieving **25--30% sustained total body weight reduction** to achieve true physiological resolution of OHS [@mokhlesi_2019]. **Bariatric surgery** (sleeve gastrectomy or Roux-en-Y gastric bypass) most consistently meets this target, while high-potency incretins (tirzepatide) offer an emerging pharmacologic bridge. Critically, **perioperative PAP therapy** before and immediately after extubation prevents postoperative respiratory failure and pulmonary embolism without increasing gastrointestinal anastomotic leak risk [@mokhlesi_2008].
+
+### COPD--OSA Overlap Syndrome
+
+When COPD and OSA coexist (**Overlap Syndrome**), baseline airflow limitation and hyperinflation compound obstructive apneas, producing **profound nocturnal hypoxemia** (especially in REM sleep) and accelerating **Group 3 pulmonary hypertension**, cor pulmonale, severe AECOPD hospitalizations, and mortality [@marin_2010; @humbert_2022]. Landmark prospective cohort data demonstrated that **CPAP therapy** in overlap syndrome completely neutralizes excess mortality and slashes severe COPD exacerbations [@marin_2010]. When persistent daytime hypercapnia ($\text{PaCO}_2 > 52$ mmHg) coexists despite optimized GOLD bronchodilator therapy, **home BiPAP (high-intensity NIV)** is preferred over CPAP alone.
+
+---
+
+## Complex Clinical Syndromes, Special Populations, and Indonesian Ward/Clinic Pitfalls {#sec-sleep-pitfalls}
+
+### Drowsy Driving and Occupational Fitness
+
+Untreated OSA increases the risk of motor vehicle crashes **2- to 7-fold**. In Indonesia---where inter-city bus drivers (*sopir bus AKAP*), logistics truck operators, and long-shift online ride-hailing drivers frequently work extended nocturnal hours---explicitly questioning daytime microsleeps is a public-health imperative. Clinicians must document direct **drowsy-driving counseling** at the initial visit: patients with severe EDS (ESS $> 10$) or prior near-miss/fall-asleep crashes must abstain from driving until effective PAP therapy is established and objective adherence plus symptom resolution are confirmed.
+
+### Treatment-Emergent Central Sleep Apnea (TECSA)
+
+Approximately **5--15%** of OSA patients develop new central apneas ($\text{CAI} \ge 5$/hr, comprising $\ge 50\%$ of residual events) upon starting CPAP, a phenomenon termed **Treatment-Emergent Central Sleep Apnea (TECSA)** (formerly complex sleep apnea). Relieving upper airway obstruction abruptly restores alveolar ventilation, washing $\text{PaCO}_2$ below the hypocapnic apneic threshold; excessive CPAP pressure, mask leaks, and sleep-fragmenting arousals exacerbate this overshoot. Crucially, **more than 70% of TECSA cases resolve spontaneously within 1--3 months** of continued CPAP as central chemoreceptors reset. **Avoid premature panic-switching to an expensive ASV device**: first fix mask leaks, lower excessive pressure settings, rule out occult HFrEF or opioid use, and re-audit telemetry at 8--12 weeks; escalate to BiPAP-ST or ASV (only if LVEF $> 45\%$) solely if symptomatic TECSA persists.
+
+### Comorbid Restless Legs Syndrome (RLS) and Pregnancy Nuances
+
+Up to 20--30% of OSA patients suffer from comorbid **Restless Legs Syndrome (RLS / Willis--Ekbom disease)**---diagnosed clinically by an evening urge to move the legs relieved transiently by movement and worsened by rest [@allen_2014]. Unrecognized RLS mimics CPAP intolerance and causes persistent daytime fatigue despite normal residual AHI. Always check **serum ferritin and transferrin saturation**: brain iron deficiency drives RLS even without overt anemia, and iron supplementation is indicated whenever **ferritin $< 75$ ng/mL** (or transferrin saturation $< 20\%$).
+
+In **pregnancy**, elevated progesterone drives a 40--50% surge in minute ventilation, lowering normal awake maternal $\text{PaCO}_2$ to **28--32 mmHg**. Consequently, an obese pregnant woman with an awake $\text{PaCO}_2$ of **40 mmHg** already has **relative hypercapnia** and impending decompensated hypoventilation---never dismiss a "normal" non-pregnant $\text{PaCO}_2$ of 40--42 mmHg in late gestation! Furthermore, gestational OSA and upper airway edema amplify the risk of preeclampsia and gestational hypertension and respond safely to nasal CPAP.
+
+### Four Fatal Inpatient & Outpatient Pitfalls in Indonesian Practice
+
+::: {.callout-warning title="High-Mortality Traps in Indonesian EDs, Wards, and Clinics"}
+1. **The 15 L/min NRM Hyperoxic Coma Trap in OHS:** An obese patient (BMI 39 kg/m^2^) arrives in the ED with dyspnea and $\text{SpO}_2$ 84%. Well-meaning triage staff immediately apply a **non-rebreather mask at 15 L/min** to push $\text{SpO}_2$ to 99%. Within 1--2 hours, the Haldane effect, reversed hypoxic pulmonary vasoconstriction, and blunted hypoxic drive push $\text{PaCO}_2$ from 58 to 84 mmHg, plunging the patient into **hypercapnic coma** requiring emergent intubation. **Rule:** Always cap oxygen at **$\text{SpO}_2$ 88--92%** and initiate **BiPAP** immediately!
+2. **Ward Sedatives for "Insomnia" or Pain in Undiagnosed OSA:** A large-bodied inpatient snoring loudly on the internal medicine or surgical ward complains of fragmented sleep or postoperative pain and receives **alprazolam, diazepam, zolpidem, or unmonitored morphine**. These agents depress genioglossus activity and blunt hypoxic cortical arousal, converting routine obstructive apneas into prolonged asphyxia and nocturnal cardiac arrest.
+3. **Standalone Home Oxygen (LTOT) Without PAP in OHS:** Because home oxygen concentrators are cheaper and more widely rented across Indonesia than BiPAP/CPAP machines, discharged OHS patients are sometimes sent home on **nocturnal oxygen alone**. Standalone oxygen removes hypoxic ventilatory stimulus without splinting the airway or augmenting tidal volume, worsening nocturnal hypercapnia and increasing mortality.
+4. **Ordering HSAT in HFrEF, Severe COPD, or OHS:** Sending a patient with LVEF 30%, GOLD Grade 4 COPD, or suspected OHS for an unattended Type 3 home test frequently produces false-negative or misclassified results (missing central apneas and hypoventilation) and delays lifesaving NIV or GDMT optimization.
+:::
+
+---
+
+## Device & Pharmacotherapy Reference, Monitoring Protocol, and Master Mnemonics {#sec-sleep-pharma}
+
+### Comprehensive Device and Pharmacotherapy Matrix (with Indonesian Reality)
+
+| Device / Agent | Primary Clinical Indication | Mechanism & Typical Settings / Dose | Key Safety & Contraindications | Indonesian Cost & Access Reality |
+|---|---|---|---|---|
+| **CPAP / APAP** | First-line for moderate--severe OSA (AHI $\ge 15$), symptomatic mild OSA, **stable OHS + severe OSA** (Pickwick), COPD--OSA overlap | Continuous pneumatic airway splint; fixed 5--15 $\text{cmH}_2\text{O}$ or APAP 5--15 $\text{cmH}_2\text{O}$ + heated humidifier | Mask pressure sores, aerophagia, dry mucosa; check for TECSA if residual CAI rises | **Not routinely BPJS-covered**; out-of-pocket ~IDR 7--20 million; rent-to-try programs growing in major cities |
+| **BiPAP-S / BiPAP-ST (NIV)** | **Acute decompensated OHS** (ED/ICU), stable OHS without severe OSA, CPAP-refractory OHS, opioid CSA, hypercapnic overlap | Independent IPAP (14--22 $\text{cmH}_2\text{O}$) and EPAP (6--10 $\text{cmH}_2\text{O}$); PS $\ge 8\text{--}10$ + backup RR (ST mode) | Avoid in uncooperative/obtunded airway; monitor leak & patient--ventilator asynchrony | **Hospital ICU/HCU BiPAP covered by BPJS**; home BiPAP-ST out-of-pocket (~IDR 20--45+ million) |
+| **Adaptive Servo-Ventilation (ASV)** | Persistent symptomatic **non-HFrEF CSA** (LVEF $> 45\%$), refractory TECSA, opioid CSA (LVEF preserved) | Dynamic breath-by-breath variable pressure support dampening hyperpnea and supporting apnea | **RED FLAG: STRICTLY CONTRAINDICATED in HFrEF LVEF $\le 45\%$ with predominant CSA (SERVE-HF +34% CV death!)** | Rare & expensive out-of-pocket (~IDR 40--65+ million); specialist sleep center prescription only |
+| **Custom Titratable MAD** | Mild-to-moderate OSA or CPAP-intolerant OSA | Protrudes mandible 50--75% max range, widening retroglossal lumen | Edentulism, severe TMJ disorder, severe obesity/OHS (insufficient efficacy) | Available via trained sleep dentists/prosthodontists in major cities; ~IDR 3--10 million out-of-pocket |
+| **Tirzepatide** (Semaglutide adjunct) | Obese moderate--severe OSA (FDA-approved 2024; SURMOUNT-OSA); adjunctive weight loss in OHS | Dual GIP/GLP-1 RA; 2.5 mg SC weekly, titrated up to 10--15 mg weekly (cuts AHI 50--59%) | GI nausea/vomiting, gallstones, pancreatitis caution; contraindicated in MTC/MEN2 | Self-pay / private clinics only; high monthly out-of-pocket cost (not BPJS-covered for OSA/obesity) |
+| **Acetazolamide** | High-altitude CSA; selected non-HFrEF idiopathic CSA (short-term adjunct) | Carbonic anhydrase inhibitor $\to$ mild metabolic acidosis stimulating respiratory drive | Metabolic acidosis, hypokalemia, paresthesias, sulfa allergy; avoid in advanced CKD/cirrhosis | Widely available & inexpensive generic (250 mg tablets) across Indonesia |
+| **Modafinil / Armodafinil / Solriamfetol** | **Residual EDS** despite verified adherent ($\ge 4$ h/night) & effective (AHI $< 5$) CPAP | Modafinil 100--200 mg QAM; armodafinil 150 mg QAM; solriamfetol 37.5--150 mg QAM | **Never treats apnea**; raises BP/HR (check BP before solriamfetol); CYP3A4 OCP induction (modafinil) | Limited availability in Indonesia; specialty-prescribed & out-of-pocket |
+| **Intranasal Fluticasone / Mometasone** | Allergic rhinitis / nasal congestion impairing CPAP mask tolerance | Topical corticosteroid reducing turbinate mucosal edema (1--2 sprays/nostril daily) | Minimal systemic absorption; epistaxis if aimed toward nasal septum | Widely available & affordable (often BPJS/generic accessible) |
+| **CONTRAINDICATED: Benzodiazepines, Z-Drugs, Opioids, Alcohol** | **AVOID** in suspected or confirmed OSA, OHS, and COPD overlap | Depress genioglossus tone, blunt hypoxic/hypercapnic chemoreflexes, delay cortical arousal | Precipitate fatal nocturnal respiratory arrest, severe desaturation, and $\text{CO}_2$ narcosis | Ubiquitous in wards & clinics---require **active medication reconciliation and deprescribing** |
+
+: Comprehensive device, pharmacotherapy, and high-risk drug avoidance matrix for sleep-disordered breathing and OHS with Indonesian access context [@patil_2019; @mokhlesi_2019; @cowie_2015; @malhotra_2024; @maski_2021]. {#tbl-device-pharma .striped .hover tbl-colwidths="[18,20,22,20,20]"}
+
+### Longitudinal Monitoring Protocol
+
+| Clinical Scenario | Follow-Up Timing | Key Clinical & Objective Metrics | Target Therapeutic Thresholds | Trigger for Escalation / Re-Evaluation |
+|---|---|---|---|---|
+| **Acute Decompensated OHS (ED/ICU)** | **1--2 hours** post-NIV start, then q4--6h until stable | ABG (pH, $\text{PaCO}_2$), GCS, RR, $\text{SpO}_2$, mask leak, hemodynamics | Rising pH ($> 7.30$), falling $\text{PaCO}_2$, RR $< 25$/min, **$\text{SpO}_2$ 88--92%** | Worsening acidemia ($\text{pH} < 7.25$), obtundation, or shock $\to$ **intubate** |
+| **New CPAP Initiation (OSA)** | **2--4 weeks**, then at 3 months & annually | 30-day device download (hours/night, % nights $\ge 4$ h, leak, residual AHI), ESS, BP | $\ge 4$ h/night on $\ge 70\%$ nights; **residual AHI $< 5$/hr**; leak $< 24$ L/min; ESS $\le 10$ | High leak $\to$ refit mask; residual CAI $\ge 5$ $\to$ TECSA audit; ESS $> 10$ despite good CPAP $\to$ residual EDS workup |
+| **Stable OHS Started on CPAP (Pickwick)** | **4--12 weeks** post-initiation | Objective CPAP download + **repeat daytime ABG** (or venous $\text{HCO}_3^-$ + $\text{SpO}_2$), weight | Normalized daytime **$\text{PaCO}_2 < 45$ mmHg**, $\text{HCO}_3^- < 27$ mEq/L, resolved edema/EDS | Persistent $\text{PaCO}_2 > 45\text{--}50$ mmHg or nocturnal $\text{SpO}_2 < 90\%$ despite adherent CPAP $\to$ **switch to BiPAP-ST** |
+| **Hospitalized OHS Discharged on NIV** | **2--3 months** post-discharge | Outpatient Type 1 PSG + PAP titration + daytime ABG + echocardiography (if PH suspected) | Confirm persistent OHS vs. eucapnic OSA; evaluate step-down from BiPAP to CPAP if normocapnic | Ongoing severe hypoventilation $\to$ continue home BiPAP-ST + refer for **25--30% weight-loss** program |
+| **HFrEF with CSA / CSR** | Every 4--8 weeks during GDMT titration | NYHA class, volume status, LVEF (echo at 3--6 mo), NT-proBNP, sleep symptoms | Maximally tolerated **4-pillar GDMT**, euvolemia, improved sleep continuity | Persistent symptomatic CSA after GDMT/CRT $\to$ nocturnal $\text{O}_2$ / sleep-cardiology MDT (**no ASV if LVEF $\le 45\%$**) |
+
+: Structured monitoring schedule and escalation thresholds across acute and chronic sleep-disordered breathing syndromes [@mokhlesi_2019; @patil_2019; @masa_2019]. {#tbl-monitoring-protocol .striped .hover tbl-colwidths="[18,14,24,22,22]"}
+
+### Five Master Dual-Coding Mnemonics
+
+::: {.callout-tip title="Five Visual Mnemonics for Sleep-Disordered Breathing & OHS"}
+
+1. **Visual Mnemonic --- "STOP-BANG-ASIA" (Indonesian OSA Screening Radar):** Picture a red traffic **STOP** sign hanging above a **narrow Asian archway** (tight maxillomandibular enclosure): **S**noring, **T**ired, **O**bserved apnea, **P**ressure (HTN), **B**MI (**$> 27.5\text{--}30$** in Asia, not just $> 35$!), **A**ge $> 50$, **N**eck $> 40$ cm, **G**ender male. High score = stop driving drowsy, screen for OHS!
+2. **Visual Mnemonic --- "NO-HSAT-CHONS" (Absolute Contraindications to Home Sleep Testing):** Imagine a red padlock sealing a portable home-test box labeled **CHONS**: **C**OPD (moderate--severe), **H**eart failure (HFrEF/NYHA III--IV), **O**HS / chronic **O**pioids, **N**euromuscular weakness, **S**troke (or severe insomnia/parasomnia). If any **CHONS** letter is present, send directly to **In-Lab Type 1 PSG**!
+3. **Visual Mnemonic --- "27--45--88--30" (The Four Golden Numbers of OHS):** Picture a four-dial dashboard on an ICU BiPAP monitor: **$\text{HCO}_3^- \ge 27$** mEq/L (screening gate), **$\text{PaCO}_2 > 45$** mmHg (daytime ABG confirmation), **$\text{SpO}_2$ 88--92%** (strict acute oxygen ceiling preventing $\text{CO}_2$ coma), and **25--30%** sustained weight loss (curative target) plus **AHI $\ge 30$** (CPAP-first Pickwick gate).
+4. **Visual Mnemonic --- "SERVE-45 = NO-ASV" (The HFrEF Central Apnea Red Line):** Picture a failing left ventricle stamped with **EF $\le 45\%$** standing in front of an ASV ventilator crossed out with a bold crimson X (**SERVE-HF**: +34% CV death). Instead, connect four green pillars (**ARNI/ACEi, Beta-blocker, MRA, SGLT2i**) straight into the heart!
+5. **Visual Mnemonic --- "LEAK-LOOP-TIME" (Solving Residual Sleepiness & High AHI on CPAP):** Imagine inspecting a scuba mask before diving: first seal the **LEAK** (unintentional mask leak $> 24$ L/min), check the **LOOP** (excessive pressure causing TECSA---give 1--3 months to adapt), and audit **TIME** ($\ge 4$ h/night on $\ge 70\%$ nights + $\ge 7$ h total sleep + exclude depression/TSH/RLS ferritin $< 75$) before ever writing for modafinil or solriamfetol!
+:::
+
+---
+
+## Landmark Trials, Key Controversies, and Master Clinical Algorithms {#sec-sleep-evidence}
+
+### Landmark Trials and Clinical Practice Guidelines
+
+| Trial / Guideline | Population & Design | Core Intervention | Principal Findings | Practice-Changing Takeaway |
+|---|---|---|---|---|
+| **ATS 2019 OHS Guideline** [@mokhlesi_2019] | Multidisciplinary GRADE evidence synthesis for adult OHS | Screening ($\text{HCO}_3^-$), PAP selection, hospital discharge NIV, weight loss | $\text{HCO}_3^- < 27$ rules out OHS (if $< 20\%$ risk); CPAP 1st-line if severe OSA; discharge hospitalized OHS on NIV; 25--30% weight loss | Global standard of care for OHS screening, CPAP-first stable therapy, and acute NIV discharge bridging |
+| **Pickwick Trial** [@masa_2019] | 221 stable OHS patients with severe OSA (AHI $\ge 30$); multicenter RCT (3 yr) | Long-term **CPAP vs. NIV (BiPAP)** | Identical hospitalization days/patient-year (1.63 vs. 1.44), $\text{PaCO}_2$ drop, CV events, and survival; CPAP much cheaper | Established **CPAP as first-line therapy** in stable OHS + severe OSA ($> 70\%$ of OHS), saving major costs |
+| **SURMOUNT-OSA** [@malhotra_2024] | 469 obese adults with moderate--severe OSA (Trial 1 no PAP; Trial 2 on PAP); 52-wk RCTs | **Tirzepatide** (10--15 mg SC weekly) vs. placebo | AHI dropped **--25.3 to --29.3 events/hr** (~50--59% reduction); 43--50% reached remission/mild non-sleepy OSA; lower hypoxic burden & SBP | First FDA-approved pharmacotherapy for obese moderate--severe OSA; transforms metabolic-sleep care |
+| **SAVE Trial** [@mcevoy_2016] | 2,717 adults with moderate--severe OSA + established CVD/stroke; RCT (3.7 yr) | **CPAP + usual care** vs. usual care alone | **Neutral** primary CV composite (HR 1.10; $P = 0.34$), **but mean CPAP use was only 3.3 h/night**; strong ESS/QoL benefit | CPAP relieves symptoms robustly, but poor adherence ($< 4$ h/night) fails to confer secondary CV protection |
+| **SERVE-HF Trial** [@cowie_2015] | 1,325 HFrEF patients (LVEF $\le 45\%$, NYHA II--IV) with predominant CSA; RCT | **ASV (older algorithm)** + GDMT vs. GDMT alone | Neutral primary composite (HR 1.13), but **increased all-cause (HR 1.28) and CV mortality (HR 1.34; $P = 0.006$)** | Created the **strict contraindication** to ASV in HFrEF LVEF $\le 45\%$ with predominant CSA |
+| **ADVENT-HF Trial** [@bradley_2024] | 731 HFrEF patients (LVEF $\le 45\%$) with OSA or CSA; multicenter RCT | **Newer-generation ASV** (lower default PS) + GDMT vs. GDMT alone | **Neutral** primary CV/mortality composite (HR 0.95) and **no excess mortality harm**; improved sleep quality, ESS, and QoL | Demonstrated newer low-PS ASV algorithms did not replicate SERVE-HF harm; still awaits guideline re-evaluation |
+| **AASM OSA Diagnostic & PAP Guidelines** [@kapur_2017; @patil_2019] | Adult OSA diagnostic testing (2017) & PAP therapy (2019) guidelines | PSG vs. HSAT rules; CPAP/APAP initiation & behavioral adherence | Defined strict HSAT exclusions; endorsed APAP = manual titration for uncomplicated OSA; mandated early adherence support | Backbone of daily diagnostic triage and structured CPAP management |
+
+: Landmark clinical trials and guidelines governing modern OSA, CSA, and OHS practice. {#tbl-landmark-trials .striped .hover tbl-colwidths="[18,20,20,22,20]"}
+
+### Four Active Clinical Controversies
+
+1. **Does CPAP Prevent Major Cardiovascular Events If Actually Worn $\ge 4$ Hours/Night?** Intention-to-treat analyses of SAVE [@mcevoy_2016], RICCADSA, and ISAACC failed to show secondary cardiovascular event reduction, largely because enrolled patients were non-sleepy and averaged only 2.8--3.3 hours of nightly use (leaving REM sleep untreated). Yet individual-patient-data meta-analyses and propensity-matched SAVE analyses consistently show a significant reduction in major adverse cardiovascular events and stroke among patients achieving **$\ge 4$ hours/night** adherence. Clinicians should therefore prescribe CPAP primarily for **symptom relief, blood pressure control, AF management, and driving safety**, while coaching patients toward $\ge 6$ hours/night to maximize plausible vascular protection.
+2. **Reconciling SERVE-HF (Harm) vs. ADVENT-HF 2024 (Neutral/Safe) in HFrEF CSA:** Why did SERVE-HF increase cardiovascular death by 34% while ADVENT-HF showed zero mortality harm and improved sleep quality? Three leading hypotheses explain the divergence: (a) **device algorithm differences** (SERVE-HF delivered a higher mandatory minimum pressure support of 3 $\text{cmH}_2\text{O}$ and higher minute ventilation, risking alkalosis, hypokalemia, and reduced cardiac output via excess intrathoracic pressure in severe HFrEF, whereas ADVENT-HF used lower default pressure support and dynamic EPAP); (b) **patient selection** (SERVE-HF had higher proportions of advanced NYHA III--IV patients with very low LVEF $< 30\%$ and antiarrhythmic use); and (c) **modern GDMT background**. Until updated society guidelines formally revise safety warnings, **avoid routine ASV in HFrEF LVEF $\le 45\%$ with predominant CSA**, reserving any consideration strictly for specialized cardio-sleep centers.
+3. **Can Tirzepatide Replace CPAP in Obese Moderate-to-Severe OSA?** While **SURMOUNT-OSA** [@malhotra_2024] showed a dramatic 50--59% AHI drop, **roughly half of patients still had residual clinically significant OSA (AHI $\ge 15$ or symptomatic AHI $\ge 5$)** after 52 weeks, and weight regain promptly occurs if incretin therapy is stopped. In practice, tirzepatide is best viewed as a **transformative disease-modifying partner** to CPAP---not an automatic immediate replacement---requiring repeat sleep testing before safely discontinuing PAP after major weight loss.
+4. **Pragmatic Overnight Oximetry in Resource-Limited LMIC Settings:** While Western guidelines dismiss standalone overnight pulse oximetry as insufficient to diagnose OSA, in Indonesian district hospitals (*RS daerah*) without PSG access, combining **Asian STOP-BANG + venous $\text{HCO}_3^-$ + continuous overnight oximetry** provides a highly practical, affordable triage filter to identify severe hypoxic burden and OHS rapidly and justify tertiary referral.
+
+### Four Master Clinical Algorithms
+
+```{mermaid}
+%%| label: fig-algo-osa-ohs-gate
+%%| fig-cap: "Algorithm 1: Master OSA and OHS screening gate combining Asian-modified STOP-BANG, venous bicarbonate threshold, and PSG versus HSAT eligibility."
+flowchart LR
+    A["Adult Suspected SDB<br/>Snoring, EDS, Resistant HTN,<br/>AF, or BMI >= 27.5 Asia"] --> B["STOP-BANG + ESS<br/>+ Venous HCO3- if Obese"]
+    B --> C{"HCO3- >= 27 mEq/L<br/>or High OHS Risk?"}
+    C -- "Yes" --> D["Daytime Room-Air ABG<br/>Confirm PaCO2 > 45 mmHg"]
+    C -- "No (HCO3- < 27)" --> E{"Any CHONS Exclusion?<br/>COPD, HFrEF, Opioids,<br/>NMD, Stroke"}
+    D --> F["In-Lab Type 1 PSG<br/>+ TcCO2 Monitoring"]
+    E -- "Yes" --> F
+    E -- "No (High-Risk OSA)" --> G["HSAT Type 3<br/>(If Negative -> Do PSG)"]
+```
+
+```{mermaid}
+%%| label: fig-algo-osa-ladder
+%%| fig-cap: "Algorithm 2: Obstructive sleep apnea (OSA) long-term management ladder, adherence telemetry audit, and residual daytime sleepiness troubleshooting."
+flowchart LR
+    A["Confirmed OSA<br/>AHI >= 15 or AHI 5-14<br/>with EDS / HTN / AF / CVD"] --> B["First-Line CPAP / APAP<br/>+ Weight Loss / Tirzepatide<br/>+ Stop Evening Sedatives"]
+    B --> C{"2-4 Week Telemetry<br/>Use >= 4h >= 70% Nights<br/>and Residual AHI < 5?"}
+    C -- "No (Intolerant / Leak)" --> D["Fix Mask, Humidifier,<br/>Allergic Rhinitis, Pressure<br/>If Failed -> MAD / Surgery"]
+    C -- "Yes (Effective CPAP)" --> E{"Residual EDS?<br/>ESS > 10"}
+    E -- "No" --> F["Continue CPAP<br/>Annual Review & Weight Check"]
+    E -- "Yes" --> G["Exclude Short Sleep, RLS,<br/>TSH, Depression -> Trial<br/>Modafinil / Solriamfetol"]
+```
+
+```{mermaid}
+%%| label: fig-algo-ohs-pathway
+%%| fig-cap: "Algorithm 3: Obesity Hypoventilation Syndrome (OHS) emergency acute-on-chronic BiPAP pathway versus stable ambulatory Pickwick CPAP-first strategy."
+flowchart LR
+    A["Suspected or Confirmed OHS<br/>BMI >= 30 + Awake PaCO2 > 45<br/>Other Causes Excluded"] --> B{"Clinical Stability?"}
+    B -- "Acute Decompensation<br/>Acidemia pH < 7.35 / Somnolent" --> C["ED/ICU Immediate BiPAP-ST<br/>Cap SpO2 Strictly 88-92%<br/>Recheck ABG in 1-2 Hours"]
+    C --> D["Discharge on Empiric NIV<br/>Schedule Sleep-Lab PSG<br/>Within 2-3 Months"]
+    B -- "Stable Ambulatory" --> E{"Coexistent Severe OSA?<br/>AHI >= 30 (>70% Cases)"}
+    E -- "Yes (Pickwick)" --> F["CPAP First-Line<br/>Recheck ABG at 4-12 Wk<br/>Switch to BiPAP if PaCO2 High"]
+    E -- "No (AHI < 30)" --> G["BiPAP-ST (NIV) First-Line<br/>+ Target 25-30% Weight Loss<br/>(Bariatric / Incretin)"]
+```
+
+```{mermaid}
+%%| label: fig-algo-csa-servehf
+%%| fig-cap: "Algorithm 4: Central Sleep Apnea (CSA) subtype-directed management pathway highlighting the SERVE-HF contraindication to ASV in HFrEF LVEF <= 45%."
+flowchart LR
+    A["Confirmed CSA on PSG<br/>CAI >= 5/hr & >= 50% Central<br/>Absent Effort on Belts"] --> B{"Underlying Etiology<br/>& LVEF Assessment"}
+    B -- "HFrEF (LVEF <= 45%)<br/>Cheyne-Stokes CSR" --> C["Optimize 4-Pillar GDMT<br/>Decongest + Evaluate CRT<br/>STRICTLY NO ASV (SERVE-HF)"]
+    C --> D["Persistent Symptoms?<br/>Trial Nocturnal O2 or CPAP<br/>Cardio-Sleep MDT"]
+    B -- "Chronic Opioid Use" --> E["Taper / Stop Opioids<br/>No Benzodiazepines<br/>BiPAP-ST or ASV if EF > 45%"]
+    B -- "Post-CPAP (TECSA)<br/>or High Altitude" --> F["TECSA: Fix Leak, Wait 1-3 Mo<br/>Altitude: Descent or<br/>Acetazolamide 125-250 mg BID"]
+```
+
+---
+
+## Clinical Synthesis & Mastery {#sec-sleep-mastery}
+
+### Five High-Yield Clinical Cases (Clinic, ED, and Inpatient Ward)
+
+::: {.callout-note collapse="true" title="Case 1: Resistant Hypertension and Recurrent AF in a Non-Morbidly Obese Indonesian Man"}
+**Vignette:** A 47-year-old Balinese male hotel manager (BMI **27.8 kg/m^2^**, neck circumference 41 cm) is referred for resistant hypertension (office BP 156/94 mmHg despite telmisartan 80 mg, amlodipine 10 mg, hydrochlorothiazide 25 mg, and spironolactone 25 mg) and **recurrent paroxysmal atrial fibrillation** 3 months after successful electrical cardioversion. His wife reports loud snoring and breathing pauses; his ESS is **16/24**. Venous $\text{HCO}_3^-$ is 24 mEq/L, awake $\text{SpO}_2$ is 98%, and LVEF is 62%.
+
+**Clinical Synthesis:** Despite a BMI of only 27.8 kg/m^2^ (below Western obesity cutoffs), **Asian craniofacial geometry** (narrow maxillomandibular enclosure) predisposes Indonesian adults to severe pharyngeal collapsibility ($P_{\text{crit}}$ elevation). His Asian-modified STOP-BANG is **7/8** (or 8/8 with Asian BMI $\ge 27.5$ cutoff) with pathological EDS (ESS 16). Normal venous $\text{HCO}_3^-$ (24 mEq/L) excludes OHS.
+
+**Optimal Management:** Order diagnostic sleep testing (**Type 1 PSG or HSAT**; no CHONS exclusions exist) and initiate **first-line CPAP** once severe OSA is confirmed. Treating OSA attenuates nocturnal sympathetic surges and negative intrathoracic atrial stretch, improving blood pressure control, relieving severe sleepiness, and lowering AF recurrence risk. Counsel him immediately regarding drowsy-driving safety and avoid evening alcohol or sedatives.
+:::
+
+::: {.callout-note collapse="true" title="Case 2: Stable Ambulatory OHS with Severe OSA --- The Pickwick Strategy"}
+**Vignette:** A 54-year-old woman with BMI **38 kg/m^2^** presents to the internal medicine clinic with progressive daytime somnolence (ESS 18), exertional dyspnea, morning headaches, and bilateral pitting ankle edema. Room-air $\text{SpO}_2$ is 91%, hemoglobin is 16.4 g/dL, and venous serum **$\text{HCO}_3^-$ is 34 mEq/L**. Daytime room-air ABG confirms **pH 7.36, $\text{PaCO}_2$ 55 mmHg, $\text{PaO}_2$ 60 mmHg**. Spirometry shows mild restriction ($\text{FEV}_1/\text{FVC}$ 0.81), and TSH is normal. Attended Type 1 PSG reveals **AHI 48 events/hr** (predominantly obstructive) with $\text{SpO}_2$ nadir 68%. Her family asks if they should rent a home oxygen concentrator or buy an expensive BiPAP machine.
+
+**Clinical Synthesis:** She fulfills the complete **ATS 2019 OHS diagnostic triad** (BMI $\ge 30$, daytime $\text{PaCO}_2 > 45$ mmHg, SDB, with COPD/thyroid/neuromuscular causes excluded) plus signs of early cor pulmonale. Her coexistent OSA is **severe (AHI 48 $\ge 30$)**.
+
+**Optimal Management:** (1) **Reject standalone home oxygen**---unassisted oxygen worsens nocturnal $\text{CO}_2$ retention; (2) Following the **Pickwick trial** and **ATS 2019**, initiate **CPAP as first-line therapy** (equally effective as BiPAP in stable OHS with AHI $\ge 30$ and far more affordable out-of-pocket in Indonesia); (3) Reassess adherence and repeat daytime ABG in **4--12 weeks**, escalating to BiPAP-ST only if $\text{PaCO}_2$ fails to normalize or hypoxemia persists; (4) Initiate a multidisciplinary **25--30% weight-loss** plan (bariatric surgery evaluation and/or high-potency incretin therapy).
+:::
+
+::: {.callout-note collapse="true" title="Case 3: Iatrogenic Hyperoxic Coma in an Indonesian ED"}
+**Vignette:** A 61-year-old man (BMI 43 kg/m^2^, known heavy snorer with bilateral leg edema) arrives at a district hospital ED with 2 days of productive cough and dyspnea. Triage $\text{SpO}_2$ is **83%** on room air; he is alert (GCS 15) and tachypneic (RR 26/min). A junior officer immediately places him on a **non-rebreather mask (NRM) at 15 L/min**, raising $\text{SpO}_2$ to 99%. One hour later, the nurse calls because the patient is barely rousable (GCS 10) with shallow respirations (RR 10/min). Repeat ABG reveals **pH 7.21, $\text{PaCO}_2$ 82 mmHg, $\text{PaO}_2$ 145 mmHg, $\text{HCO}_3^-$ 32 mEq/L**.
+
+**Clinical Synthesis:** Elevated $\text{HCO}_3^-$ (32 mEq/L) reveals underlying chronic OHS (estimated baseline $\text{PaCO}_2 \approx 60$ mmHg). Uncontrolled high-flow hyperoxia ($\text{PaO}_2$ 145 mmHg) abolished hypoxic pulmonary vasoconstriction (worsening dead space), triggered the Haldane effect, and blunted his remaining hypoxic drive, precipitating **acute hyperoxic $\text{CO}_2$ narcosis**.
+
+**Optimal Management:** Immediately **remove the 15 L/min NRM**, step down supplemental oxygen to strictly target **$\text{SpO}_2$ 88--92%**, and place him on **BiPAP-ST (NIV)** (e.g., IPAP 18 $\text{cmH}_2\text{O}$, EPAP 8 $\text{cmH}_2\text{O}$, backup RR 14/min) with close airway monitoring and repeat ABG in 1 hour (if GCS deteriorates further or airway protection fails, proceed to ramped video-laryngoscopy intubation). Upon stabilization and recovery, discharge on **empiric home NIV** pending formal sleep-lab PSG/titration within 2--3 months.
+:::
+
+::: {.callout-note collapse="true" title="Case 4: HFrEF with Cheyne--Stokes CSA --- Blocking a Dangerous ASV Order"}
+**Vignette:** A 63-year-old man with ischemic cardiomyopathy (**LVEF 26%**, NYHA class III, QRS 148 ms with LBBB) complains of waking gasps and fragmented sleep. Attended Type 1 PSG demonstrates classic crescendo--decrescendo **Cheyne--Stokes respiration** with AHI 38 events/hr (**CAI 32/hr**, OAI 4/hr, minimal snoring). His current medications are furosemide 40 mg and ramipril 2.5 mg daily (no beta-blocker, MRA, or SGLT2i). A resident proposes ordering an **Adaptive Servo-Ventilation (ASV)** device to eliminate the central apneas.
+
+**Clinical Synthesis:** This patient has **HFrEF (LVEF $\le 45\%$) with predominant CSA (CAI 32/38 = 84%)** driven by high loop gain, pulmonary congestion, and prolonged circulation time, while receiving severely sub-optimal heart failure therapy.
+
+**Optimal Management:** **Strictly reject the ASV order**---in **SERVE-HF**, ASV increased cardiovascular mortality by 34% in this exact phenotype! Immediately optimize **4-pillar GDMT** (transition ramipril to sacubitril/valsartan, add bisoprolol/carvedilol, spironolactone, and dapagliflozin/empagliflozin), achieve euvolemia with diuretics, and refer for **cardiac resynchronization therapy (CRT-D)** given LVEF $\le 35\%$ and LBBB with QRS 148 ms. Re-evaluate sleep symptoms after 3--6 months of optimal HF therapy; if symptomatic CSA persists, consider nocturnal low-flow oxygen.
+:::
+
+::: {.callout-note collapse="true" title="Case 5: Persistent Daytime Sleepiness Despite Adherent, Effective CPAP"}
+**Vignette:** A 49-year-old female teacher diagnosed with severe OSA (baseline AHI 39/hr) returns 4 months after starting CPAP. Her 30-day device download confirms **90% adherence (27/30 nights $\ge 4$ hours)**, average use **6.5 hours/night**, minimal leak (8 L/min), and **residual AHI 2.1 events/hr**. Her snoring and morning headaches resolved completely, yet her **ESS remains 14/24** and she still struggles to stay awake during afternoon grading. She sleeps 7.5 hours nightly on a regular schedule, takes no sedating drugs, has normal TSH, Hb 13.1 g/dL, ferritin 98 ng/mL, no RLS symptoms, and a negative PHQ-9 depression screen. BP is 124/78 mmHg.
+
+**Clinical Synthesis:** She meets strict diagnostic criteria for **residual excessive daytime sleepiness (residual EDS)** in treated OSA---having systematically ruled out suboptimal adherence, high mask leak, inadequately treated apnea, insufficient sleep duration, depression, hypothyroidism, anemia, and RLS.
+
+**Optimal Management:** Continue her highly effective CPAP nightly (never stop PAP!) and initiate a targeted **wakefulness-promoting agent** such as **modafinil** (100--200 mg once every morning), **armodafinil** (150 mg every morning), or **solriamfetol** (starting 37.5--75 mg every morning), with follow-up of ESS score and blood pressure in 4--6 weeks.
+:::
+
+### Ten-Domain Sleep-Disordered Breathing & OHS Safety Checklist
+
+| Domain | Mandatory Bedside Action | Target / Cut-Off | Consequence of Omission |
+|---|---|---|---|
+| **1. Asian Risk Lens** | Apply Asian BMI cutoff alongside neck size & retrognathia on STOP-BANG | Asian BMI **$> 27.5\text{--}30$ kg/m^2^**; neck $> 40$ cm | Missed severe OSA in leaner Indonesian patients |
+| **2. OHS Bicarbonate Screen** | Check venous serum $\text{HCO}_3^-$ in all obese SDB patients | $\text{HCO}_3^- < 27$ excludes; **$\ge 27$ mEq/L $\to$ ABG** | Unrecognized chronic hypercapnia & cor pulmonale |
+| **3. Acute Oxygen Ceiling** | Titrate $\text{O}_2$ carefully in OHS and COPD--OSA overlap | Strict **$\text{SpO}_2$ 88--92%** (no NRM 15 L/min!) | Hyperoxic $\text{CO}_2$ narcosis & emergent intubation |
+| **4. Acute OHS Ventilation** | Start BiPAP-ST early in acidemic/somnolent OHS; recheck ABG | PS $\ge 8\text{--}10$ $\text{cmH}_2\text{O}$; **repeat ABG 1--2 h** | Delayed ventilatory rescue and cardiac arrest |
+| **5. HSAT Exclusion Gate** | Screen for **CHONS** before ordering home sleep testing | Any HFrEF, severe COPD, OHS, opioids, NMD $\to$ **Type 1 PSG** | False-negative tests & missed CSA/hypoventilation |
+| **6. SERVE-HF Red Line** | Verify LVEF on echocardiography before prescribing ASV | **NO ASV if LVEF $\le 45\%$** + predominant CSA | +34% excess cardiovascular mortality |
+| **7. Ward Sedative Audit** | Reconcile and stop nocturnal sedatives in heavy snorers/OHS | Zero benzodiazepines, Z-drugs, or unmonitored opioids | Preventable nocturnal ward respiratory arrest |
+| **8. No Standalone LTOT** | Never discharge OHS on home oxygen without PAP support | Pair $\text{O}_2$ (if needed) with **CPAP or BiPAP** | Progressive nocturnal hypercapnia & higher mortality |
+| **9. CPAP Telemetry Audit** | Inspect objective download before changing machines or adding stimulants | $\ge 4$ h/night ($\ge 70\%$ nights), **AHI $< 5$**, leak $< 24$ L/min | Unnecessary BiPAP/ASV upgrades or unsafe stimulant use |
+| **10. Driving Safety** | Explicitly question microsleeps & document counseling | Driving restriction until adherent, effective PAP | Catastrophic commercial or personal road fatalities |
+
+: Ten-domain clinical safety checklist for outpatient, inpatient, and emergency SDB and OHS care. {#tbl-safety-checklist .striped .hover tbl-colwidths="[20,34,22,24]"}
+
+### Board-Style Single Best Answer (SBA) Questions (ABIM / PAPDI Standard)
+
+::: {.callout-note collapse="true" title="SBA 1: Selecting the Appropriate Diagnostic Sleep Study"}
+**Question:** A 64-year-old man with non-ischemic cardiomyopathy (LVEF 32%, NYHA class III) and chronic atrial fibrillation reports restless sleep, nocturnal awakenings with shortness of breath, and daytime fatigue. His BMI is 27 kg/m^2^ and venous $\text{HCO}_3^-$ is 23 mEq/L. Which diagnostic test is most appropriate?
+
+A. Unattended Type 3 Home Sleep Apnea Test (HSAT)  
+B. Attended in-laboratory Type 1 polysomnography (PSG)  
+C. Overnight finger pulse oximetry alone  
+D. Empirical APAP trial for 30 days without diagnostic testing  
+E. Daytime arterial blood gas followed by spirometry alone  
+
+**Correct Answer: B.**  
+**Rationale:** Significant cardiopulmonary disease---specifically **HFrEF (LVEF 32%)**---is a classic contraindication to Type 3 HSAT (**B** is correct; **A** is incorrect) because these patients have a high prevalence of **central sleep apnea (Cheyne--Stokes respiration)** that requires EEG sleep staging and attended respiratory effort characterization on Type 1 PSG [@kapur_2017]. Overnight oximetry (**C**) cannot differentiate obstructive from central apneas. Empirical APAP (**D**) is inappropriate without confirming OSA vs. CSA. Venous $\text{HCO}_3^-$ of 23 mEq/L excludes OHS, making ABG/spirometry alone (**E**) insufficient to evaluate SDB.
+:::
+
+::: {.callout-note collapse="true" title="SBA 2: Screening for Obesity Hypoventilation Syndrome"}
+**Question:** A 46-year-old man with BMI 35 kg/m^2^ is referred to an outpatient clinic for loud snoring and mild fatigue (ESS 9). He has no dyspnea, no peripheral edema, and an awake room-air $\text{SpO}_2$ of 96%. His clinician estimates a low-to-moderate pre-test probability ($< 20\%$) of OHS. Per the ATS 2019 guideline, what is the best next screening step to exclude OHS?
+
+A. Immediate radial arterial blood gas on room air  
+B. Venous serum bicarbonate ($\text{HCO}_3^-$) measurement  
+C. Reliance on awake room-air $\text{SpO}_2$ of 96% to rule out OHS  
+D. Nocturnal transcutaneous $\text{CO}_2$ monitoring without laboratory testing  
+E. Transthoracic echocardiography to measure tricuspid regurgitation velocity  
+
+**Correct Answer: B.**  
+**Rationale:** In stable obese SDB patients with low-to-moderate pre-test suspicion ($< 20\%$), **venous serum $\text{HCO}_3^-$** (**B**) is the recommended initial screen: a value $< 27$ mEq/L excludes OHS with an NPV $> 98\%$, avoiding painful ABGs in roughly two-thirds of patients [@mokhlesi_2019]. Direct ABG (**A**) is reserved for high pre-test probability ($\ge 20\%$) or venous $\text{HCO}_3^- \ge 27$ mEq/L. Awake $\text{SpO}_2$ alone (**C**) lacks sufficient sensitivity to exclude hypercapnia. $\text{TcCO}_2$ (**D**) and echocardiography (**E**) are not initial OHS exclusion screens.
+:::
+
+::: {.callout-note collapse="true" title="SBA 3: First-Line PAP Modality in Stable OHS with Severe OSA"}
+**Question:** A 55-year-old stable ambulatory woman with BMI 42 kg/m^2^ has confirmed OHS (awake room-air $\text{PaCO}_2$ 52 mmHg, pH 7.37, normal spirometry). Attended Type 1 PSG demonstrates an AHI of 56 events/hr, 94% obstructive. Which long-term PAP modality is recommended as first-line treatment?
+
+A. Bilevel PAP in spontaneous-timed mode (BiPAP-ST)  
+B. Adaptive Servo-Ventilation (ASV)  
+C. Continuous Positive Airway Pressure (CPAP)  
+D. Nocturnal low-flow oxygen 2 L/min via nasal cannula alone  
+E. Mandibular advancement device (MAD)  
+
+**Correct Answer: C.**  
+**Rationale:** Based on the **Pickwick trial** [@masa_2019] and **ATS 2019 OHS guidelines** [@mokhlesi_2019], **CPAP** (**C**) is recommended as **first-line therapy** over NIV/BiPAP (**A**) in stable ambulatory OHS patients who have coexistent **severe OSA (AHI $\ge 30$)**, achieving equivalent long-term gas-exchange and hospitalization outcomes at much lower cost. BiPAP-ST is reserved for acute decompensation, OHS without severe OSA, or CPAP failure. ASV (**B**) is not indicated for obstructive OHS; standalone oxygen (**D**) worsens hypercapnia; and MAD (**E**) is inadequate for OHS.
+:::
+
+::: {.callout-note collapse="true" title="SBA 4: Acute Decompensated OHS Emergency Oxygen and Ventilation"}
+**Question:** A 59-year-old obese man (BMI 44 kg/m^2^) presents to the ED with worsening somnolence and dyspnea. Room-air $\text{SpO}_2$ is 82%, and ABG shows pH 7.25, $\text{PaCO}_2$ 76 mmHg, $\text{PaO}_2$ 48 mmHg, $\text{HCO}_3^-$ 32 mEq/L. He is rousable to voice and hemodynamically stable. What is the most appropriate immediate intervention?
+
+A. Non-rebreather mask at 15 L/min targeting $\text{SpO}_2 > 96\%$  
+B. High-flow nasal cannula at 60 L/min, $\text{FiO}_2$ 1.0  
+C. BiPAP-ST (NIV) with supplemental oxygen titrated to $\text{SpO}_2$ 88--92%  
+D. Intravenous sodium bicarbonate 100 mEq bolus  
+E. CPAP at 8 $\text{cmH}_2\text{O}$ without pressure support  
+
+**Correct Answer: C.**  
+**Rationale:** Acute-on-chronic hypercapnic respiratory acidosis in OHS requires **immediate BiPAP-ST (NIV)** to provide inspiratory pressure support ($\text{IPAP} - \text{EPAP} \ge 8\text{--}10$ $\text{cmH}_2\text{O}$) and augment alveolar ventilation, paired with controlled oxygen targeting **$\text{SpO}_2$ 88--92%** (**C**) [@mokhlesi_2019]. Uncontrolled hyperoxia via NRM (**A**) or $\text{FiO}_2$ 1.0 HFNC (**B**) precipitates severe hypercapnic coma. Sodium bicarbonate (**D**) generates additional $\text{CO}_2$ without clearing it, worsening intracellular acidosis. CPAP alone (**E**) provides no inspiratory ventilatory assistance in acute acidemia.
+:::
+
+::: {.callout-note collapse="true" title="SBA 5: Central Sleep Apnea in HFrEF"}
+**Question:** A 67-year-old man with ischemic HFrEF (LVEF 28%, NYHA III) on optimal 4-pillar GDMT undergoes PSG showing AHI 34 events/hr with central apnea index 29 events/hr and a classic Cheyne--Stokes pattern. Which therapy is strictly **contraindicated** due to demonstrated excess cardiovascular mortality?
+
+A. Nocturnal low-flow supplemental oxygen  
+B. Cardiac resynchronization therapy (if LBBB QRS $\ge 150$ ms)  
+C. Adaptive Servo-Ventilation (ASV)  
+D. Optimization of loop diuretic therapy to relieve pulmonary congestion  
+E. Continuous Positive Airway Pressure (CPAP)  
+
+**Correct Answer: C.**  
+**Rationale:** In the **SERVE-HF trial** [@cowie_2015], **ASV** (**C**) produced a 34% relative increase in cardiovascular mortality in HFrEF patients with LVEF $\le 45\%$ and predominant CSA. Optimizing diuretics (**D**) and CRT (**B**) reduce loop gain and improve cardiac output; nocturnal oxygen (**A**) and CPAP (**E**) are not associated with the SERVE-HF mortality signal.
+:::
+
+::: {.callout-note collapse="true" title="SBA 6: Treatment-Emergent Central Sleep Apnea (TECSA)"}
+**Question:** A 51-year-old man with uncomplicated severe OSA (baseline AHI 46/hr, OAI 35/hr, CAI 1/hr, LVEF 60%) returns 3 weeks after initiating APAP (5--18 $\text{cmH}_2\text{O}$). His telemetry shows usage 5.5 h/night on 85% of nights, 95th-percentile pressure 16.5 $\text{cmH}_2\text{O}$, unintentional leak 42 L/min, and residual AHI 14/hr (CAI 11/hr). He takes no opioids. What is the best next step?
+
+A. Immediately switch to Adaptive Servo-Ventilation (ASV)  
+B. Discontinue PAP therapy permanently due to CPAP failure  
+C. Refit the mask to abolish leak, cap upper pressure limit, and re-evaluate in 1--3 months  
+D. Start modafinil 200 mg daily  
+E. Prescribe zolpidem 10 mg nightly to stabilize sleep architecture  
+
+**Correct Answer: C.**  
+**Rationale:** New central apneas emerging shortly after CPAP initiation represent **TECSA**, often aggravated by **high mask leak (42 L/min)** and excessive upper pressure causing $\text{CO}_2$ washout and arousals. Most TECSA resolves spontaneously within **1--3 months** once leak and excess pressure are corrected (**C**). Premature ASV (**A**) is unnecessary and costly; stopping PAP (**B**) leaves severe OSA untreated; modafinil (**D**) does not treat residual apnea; and zolpidem (**E**) worsens upper airway collapse.
+:::
+
+::: {.callout-note collapse="true" title="SBA 7: Pharmacotherapy for Moderate-to-Severe OSA with Obesity"}
+**Question:** A 48-year-old man with BMI 36 kg/m^2^ and moderate-to-severe OSA (AHI 36/hr) struggles with CPAP tolerance despite mask refitting. Based on the 2024 **SURMOUNT-OSA** phase 3 trials, which pharmacologic agent is FDA-approved to directly reduce AHI and hypoxic burden in obese adults with moderate-to-severe OSA?
+
+A. Modafinil  
+B. Solriamfetol  
+C. Tirzepatide  
+D. Acetazolamide  
+E. Protriptyline  
+
+**Correct Answer: C.**  
+**Rationale:** In **SURMOUNT-OSA** [@malhotra_2024], **tirzepatide** (**C**) achieved a 50--59% reduction in AHI (--25 to --29 events/hr) along with significant reductions in body weight, hypoxic burden, and systolic blood pressure, leading to FDA approval for moderate-to-severe OSA in adults with obesity. Modafinil (**A**) and solriamfetol (**B**) treat residual sleepiness only and do not reduce AHI. Acetazolamide (**D**) is used in high-altitude/central apnea; protriptyline (**E**) is an obsolete, poorly tolerated REM suppressant.
+:::
+
+::: {.callout-note collapse="true" title="SBA 8: Residual Excessive Daytime Sleepiness Audit"}
+**Question:** A 53-year-old man with severe OSA uses CPAP 6.8 hours/night on 93% of nights with leak 6 L/min and residual AHI 1.8 events/hr. He sleeps 7.5 hours nightly, takes no sedating drugs, has normal TSH and CBC, and denies depressive symptoms, yet reports persistent ESS 15/24 and evening leg restlessness relieved by walking. Which laboratory test is most essential before prescribing a wake-promoting stimulant?
+
+A. Serum cortisol  
+B. Serum ferritin and transferrin saturation  
+C. Serum arterial $\text{PaCO}_2$  
+D. Serum vitamin B12  
+E. Overnight urinary metanephrines  
+
+**Correct Answer: B.**  
+**Rationale:** His evening leg restlessness relieved by walking meets clinical criteria for comorbid **Restless Legs Syndrome (RLS)** [@allen_2014], a frequent treatable cause of fragmented sleep and residual daytime sleepiness in CPAP-adherent OSA patients. Measuring **serum ferritin and transferrin saturation** (**B**) is essential because iron replacement is indicated whenever ferritin $< 75$ ng/mL (or TSAT $< 20\%$), even with a normal CBC.
+:::
+
+::: {.callout-note collapse="true" title="SBA 9: COPD--OSA Overlap Syndrome and Definitive OHS Weight-Loss Target"}
+**Question:** A 56-year-old obese woman with confirmed OHS (BMI 45 kg/m^2^, daytime $\text{PaCO}_2$ 54 mmHg, AHI 42/hr) has normalized her $\text{PaCO}_2$ to 41 mmHg on CPAP. She asks how much sustained body weight reduction is generally needed to achieve true physiological resolution of OHS per ATS 2019 guidelines. What is the correct target?
+
+A. 5--10% of total body weight  
+B. 10--15% of total body weight  
+C. 15--20% of total body weight  
+D. 25--30% of total body weight  
+E. Weight loss cannot reverse OHS once daytime hypercapnia develops  
+
+**Correct Answer: D.**  
+**Rationale:** While 10--15% weight loss markedly improves eucapnic OSA, the **ATS 2019 OHS Clinical Practice Guideline** specifies that **25--30% sustained total body weight reduction** (**D**) is typically required to reverse chronic alveolar hypoventilation and resolve OHS---a magnitude most reliably attained via **bariatric surgery** (with perioperative PAP protection) [@mokhlesi_2019].
+:::
+
+### Core Textbooks and Authoritative Guidelines
+
+| Resource / Guideline | Scope & Authority | High-Yield Focus | Primary Clinical Utility |
+|---|---|---|---|
+| **ATS 2019 OHS Clinical Practice Guideline** [@mokhlesi_2019] | Official American Thoracic Society GRADE guideline | Venous $\text{HCO}_3^- < 27$ screen, CPAP-first Pickwick pathway, discharge NIV, 25--30% weight loss | Definitive reference for inpatient & outpatient OHS management |
+| **AASM OSA Diagnostic (2017) & PAP (2019) Guidelines** [@kapur_2017; @patil_2019] | American Academy of Sleep Medicine standards | Type 1 PSG vs. HSAT exclusions, Rule 1A/1B hypopnea scoring, CPAP/APAP adherence | Day-to-day diagnostic selection and CPAP troubleshooting |
+| **Harrison's Principles of Internal Medicine, 21e** [@harrison_2022] | Authoritative internal medicine textbook | Sleep apnea mechanisms, hypoventilation syndromes, cardiopulmonary sequelae | Foundational pathophysiology and board review |
+| **Marino's The ICU Book** [@marino] | Critical care reference | Acute hypercapnic respiratory failure, NIV physiology, oxygen toxicity | Emergency and ICU bedside ventilation management |
+| **ESC/ERS 2022 Pulmonary Hypertension Guidelines** [@humbert_2022] | European cardiology/respirology consensus | Group 3 PH due to hypoxia, OHS, and COPD--OSA overlap | Right-heart failure and pulmonary vascular evaluation |
+
+: Authoritative textbooks and clinical guidelines underpinning this chapter. {#tbl-reference-guide .striped .hover tbl-colwidths="[28,28,24,20]"}
+
+::: {.callout-tip title="Dual Coding & Spaced Repetition Mastery Plan"}
+To lock these sleep medicine and OHS rules into automatic ward reflexes, pair visual diagrams with active recall at **Day 1, Day 7, Day 30, and Day 90**:
+
+* **Day 1 (Visual Recall):** Redraw from memory the **OHS 27--45--88--30 dashboard** and the **SERVE-45 = NO-ASV** block (@fig-algo-ohs-pathway and @fig-algo-csa-servehf).
+* **Day 7 (Quantitative Drill):** Re-solve the **OHS acute-on-chronic $\text{PaCO}_2$ baseline equation** and the **CPAP 30-day download leak/TECSA audit** without peeking at @sec-sleep-quant.
+* **Day 30 (Clinical Application):** During your next outpatient or ED shift, apply **Asian-modified STOP-BANG** to three patients with resistant hypertension or AF, and check **venous $\text{HCO}_3^-$** on every obese patient admitted with dyspnea.
+* **Day 90 (Board Readiness):** Re-test all **9 SBA questions** and audit your ward medication list for the **CHONS** HSAT exclusions and prohibited nocturnal sedatives.
+:::

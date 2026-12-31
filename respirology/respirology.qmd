@@ -1,0 +1,1019 @@
+# Foundations of Respiratory Medicine: Gas Exchange Mechanics, Clinical PFT/ABG Synthesis, and Syndromic Approach to Dyspnea & Chronic Cough {#sec-respirology-foundations}
+
+::: {.callout-note title="Four Strategic Bedside Questions Before Evaluating Any Respiratory Presentation"}
+Before ordering broad imaging panels, prescribing empiric inhalers, or titrating supplemental oxygen, pause at the bedside and answer four high-stakes physiological questions:
+
+1. **In hypoxemia, is the alveolar--arterial ($A\text{--}a$) oxygen gradient normal or widened, and does $\text{PaO}_2$ respond to 100% $\text{FiO}_2$?** A normal $A\text{--}a$ gradient localizes the lesion outside the pulmonary parenchyma to **alveolar hypoventilation** (central respiratory depression, neuromuscular pump failure) or **low inspired $\text{PiO}_2$** (high altitude), where oxygen alone masks rising hypercapnia. Conversely, a widened $A\text{--}a$ gradient proves intrinsic gas-exchange pathology: brisk responsiveness to high $\text{FiO}_2$ signifies $\dot{V}/\dot{Q}$ mismatch, whereas minimal improvement exposes a physiologically significant **right-to-left shunt** that requires recruitment or anatomic correction rather than escalating nasal cannula flow [@west_2021; @marino].
+2. **Does the dyspneic patient harbor a life-threatening central or upper airway obstruction?** Inspiratory stridor, voice change, dyspnea refractory to bronchodilators, or flattening of the inspiratory and/or expiratory limbs on a flow--volume loop demands immediate airway evaluation (e.g., post-intubation tracheal stenosis, compressive multinodular goiter, bilateral vocal fold immobility, or laryngeal edema) before mislabeling the patient as having "difficult-to-treat asthma" [@miller_1973; @gina_2025].
+3. **In an Indonesian patient presenting with cough lasting $\ge$ 2 weeks, have active pulmonary tuberculosis (TB) and angiotensin-converting enzyme (ACE) inhibitors been excluded first?** Unlike Western chronic cough algorithms that wait 8 weeks and pursue upper airway cough syndrome (UACS), asthma, or gastroesophageal reflux disease (GERD) upfront, clinicians in the world's second highest TB-burden nation must obtain a chest radiograph and rapid molecular sputum testing (TCM Xpert MTB/RIF) early, evaluate for post-tuberculosis lung disease (PTLD), and audit medication lists for captopril or other ACE inhibitors before pursuing empiric non-infectious trials [@who_tb_2024; @kemenkes_tb_2020; @allwood_2021].
+4. **When spirometry reveals a reduced FVC with a preserved $\text{FEV}_1/\text{FVC}$ ratio, do you recognize that true restriction cannot be diagnosed without Total Lung Capacity (TLC)?** Spirometry alone can only flag *"possible restriction"* or a nonspecific/PRISm pattern; severe air trapping in chronic obstructive pulmonary disease (COPD) frequently produces "pseudo-restriction" by compressing FVC while TLC remains normal or elevated. Confirming true parenchymal or extrapulmonary restriction requires demonstrating $\text{TLC} < \text{LLN}$ via body plethysmography or gas dilution [@stanojevic_2022].
+:::
+
+Respiratory medicine sits at the intersection of fluid dynamics, alveolar--capillary physics, acid--base chemistry, and bedside clinical syndromics. Every breath requires an intact neural pacemaker in the brainstem, functional peripheral nerves and thoracic bellows muscles, patent conducting airways, elastic alveoli capable of recoiling without collapsing, and a low-pressure pulmonary microvascular bed matched tightly to alveolar ventilation [@west_2021; @harrison_2022]. When any link in this transport chain fails, the patient rarely announces the precise anatomical defect; instead, the brain integrates chemoreceptor, mechanoreceptor, and irritant receptor signals into two universal chief complaints---**dyspnea** and **cough**---accompanied by objective derangements on pulse oximetry, arterial blood gases (ABG), and pulmonary function testing (PFT) [@parshall_2012; @stanojevic_2022].
+
+This bridge chapter establishes the shared physiological and diagnostic architecture for the 17 clinical chapters within the *Respirology/Pulmonology* section. Basic thoracic inspection, percussion, and auscultation techniques are detailed in the *Thoracic Examination* chapter (`thoracic_exam.qmd`), high-resolution computed tomography (HRCT) physics and the full Fleischner Society glossary in *Thoracic Imaging* (`thoracic_imaging.qmd`), point-of-care lung and diaphragm ultrasonography protocols in *Thoracic Ultrasound* (`thoracic_usg.qmd`), spirometer calibration and technical quality-assurance maneuvers in *Respirometry* (`respirometry.qmd`), and comprehensive metabolic acid--base physiology in *Acid--Base Disorders* (`nephrology/acid_base_disorders.qmd`). Here, those disciplines converge into a unified mechanistic synthesis for bedside internal medicine, pulmonology, and acute care practice.
+
+---
+
+## Physiological Foundations of Pulmonary Mechanics, Gas Exchange, and Oxygen Transport {#sec-resp-physiology}
+
+### The Equation of Motion: Elastic Recoil Versus Airway Resistance
+
+Air moves into the lungs only when the respiratory pump generates sufficient pressure ($P_{\text{mus}}$ during spontaneous breathing, or $P_{\text{vent}}$ during mechanical ventilation) to overcome two opposing physical forces: the **elastic recoil** of the lung parenchyma and chest wall, and the **frictional resistance** of gas flowing through the tracheobronchial tree [@west_2021; @marino]. This dynamic equilibrium is formalized by the equation of motion of the respiratory system:
+
+$$P_{\text{aw}} = \frac{V}{C_{\text{rs}}} + \left(R_{\text{aw}} \times \dot{V}\right) + \text{PEEP}_{\text{total}}$$
+
+where $P_{\text{aw}}$ is airway pressure, $V$ is tidal volume above functional residual capacity, $C_{\text{rs}}$ is static compliance of the total respiratory system ($\Delta V / \Delta P$, normally 60--100 mL/cm$\text{H}_2\text{O}$), $R_{\text{aw}}$ is airway resistance (normally 1--3 cm$\text{H}_2\text{O}$/L/s), $\dot{V}$ is airflow rate, and $\text{PEEP}_{\text{total}}$ is end-expiratory alveolar pressure (including intrinsic auto-PEEP when incomplete emptying occurs) [@marino].
+
+Understanding this equation explains the fundamental bifurcation of pulmonary pathology. **Compliance ($C_{\text{rs}}$)** is the reciprocal of elastance (stiffness) and reflects the combined behavior of lung parenchyma ($C_L$) and the chest wall ($C_{\text{cw}}$):
+
+$$\frac{1}{C_{\text{rs}}} = \frac{1}{C_L} + \frac{1}{C_{\text{cw}}}$$
+
+In **interstitial lung disease (ILD)**, pulmonary edema, or acute respiratory distress syndrome (ARDS), collagen deposition or alveolar flooding stiffens the lung ($C_L \downarrow$), forcing the respiratory muscles to generate large transpulmonary pressures for modest tidal volumes; the patient compensates with rapid, shallow breathing to minimize elastic work. Conversely, in **emphysema**, elastolytic destruction of alveolar septa increases lung compliance ($C_L \uparrow$), robbing the parenchyma of the radial traction that normally tethers small airways open during expiration. Because Poiseuille's law dictates that laminar airflow resistance is inversely proportional to the fourth power of airway radius ($R \propto 1/r^4$), even modest bronchospasm, mucosal edema, or dynamic airway collapse dramatically elevates $R_{\text{aw}}$, prolonging the expiratory time constant ($\tau = R_{\text{aw}} \times C_{\text{rs}}$) and driving **dynamic hyperinflation** and air trapping [@west_2021; @broaddus_2022].
+
+### West Zones, Gravitational Perfusion, and Hypoxic Pulmonary Vasoconstriction
+
+Unlike the high-pressure systemic circulation, the pulmonary vascular bed operates at low mean arterial pressure ($\text{mPAP} \approx 14 \pm 3\text{ mmHg}$, with resting pulmonary hypertension now defined as $\text{mPAP} > 20\text{ mmHg}$) [@humbert_2022]. Because pulmonary arterioles are thin-walled and hydrostatic pressure varies vertically by roughly 20--25 $\text{cmH}_2\text{O}$ from lung apex to base in an upright adult, regional blood flow ($\dot{Q}$) is exquisitely sensitive to the interplay among pulmonary arterial pressure ($P_a$), pulmonary venous pressure ($P_v$), and alveolar pressure ($P_A$). John West partitioned the upright lung into three physiological zones [@west_2021]:
+
+- **Zone 1 (Apex, $P_A > P_a > P_v$):** Alveolar pressure exceeds arterial pressure, compressing capillaries and creating alveolar dead space ($\dot{V}/\dot{Q} \to \infty$). Minimal in healthy upright subjects, Zone 1 expands precipitously during **hypovolemic shock** ($P_a \downarrow$) or **excessive positive-pressure ventilation / high PEEP** ($P_A \uparrow$), worsening dead space and hypercapnia.
+- **Zone 2 (Mid-lung, $P_a > P_A > P_v$):** Blood flow behaves like a Starling resistor (waterfall effect), governed strictly by the arterial--alveolar gradient ($P_a - P_A$) rather than downstream venous pressure.
+- **Zone 3 (Base, $P_a > P_v > P_A$):** Both arterial and venous pressures exceed alveolar pressure; capillaries remain continuously distended, and flow is driven by the classic arteriovenous difference ($P_a - P_v$).
+
+Both ventilation ($\dot{V}$) and perfusion ($\dot{Q}$) increase from apex to base due to gravity, yet perfusion increases much more steeply than ventilation. Consequently, the $\dot{V}/\dot{Q}$ ratio falls from roughly $3.0$ at the apex (well ventilated, relatively underperfused---explaining why *Mycobacterium tuberculosis*, an obligate aerobe, favors the oxygen-rich apical segments) to approximately $0.6$ at the base, averaging $0.8$ across the whole lung [@west_2021; @harrison_2022].
+
+To defend systemic oxygenation against localized alveolar hypoxia (such as a mucus-plugged lobe or focal pneumonia), the pulmonary circulation deploys a unique reflex opposite to systemic vasodilation: **hypoxic pulmonary vasoconstriction (HPV)**. Triggered predominantly by low alveolar oxygen tension ($P_A\text{O}_2 < 70\text{ mmHg}$) acting on oxygen-sensitive potassium channels in pulmonary arteriolar smooth muscle, HPV constricts vessels supplying poorly ventilated alveoli and diverts venous blood toward better-ventilated units [@west_2021; @marino]. While protective when focal, **generalized chronic alveolar hypoxia** (as in severe COPD, obstructive sleep apnea/obesity hypoventilation syndrome, or extensive post-TB destroyed lung) triggers global vasoconstriction, medial hypertrophy, and fixed vascular remodeling, culminating in WHO Group 3 pulmonary hypertension and cor pulmonale [@humbert_2022; @allwood_2021]. Conversely, systemic vasodilators (e.g., nitroprusside, dihydropyridine calcium channel blockers, or inhaled nitric oxide given non-selectively) can blunt HPV and paradoxically worsen hypoxemia by re-perfusing poorly ventilated lung regions.
+
+### The Five Pathophysiological Mechanisms of Hypoxemia
+
+Every reduction in arterial oxygen tension ($\text{PaO}_2 < 80\text{ mmHg}$, clinically significant hypoxemia typically $< 60\text{ mmHg}$ at sea level) arises from one or a combination of exactly **five physiological mechanisms** [@west_2021; @harrison_2022]. Mechanistic localization begins with two bedside variables: the **alveolar--arterial ($A\text{--}a$) gradient** and the **$\text{PaO}_2$ response to supplemental oxygen**:
+
+1. **Decreased Inspired Oxygen Tension ($\text{PiO}_2 \downarrow$):** Reduced barometric pressure at high altitude or breathing hypoxic gas mixtures lowers $P_A\text{O}_2$ and $\text{PaO}_2$ proportionally. The alveolar--capillary membrane is intact, so the **$A\text{--}a$ gradient remains normal**, $\text{PaCO}_2$ is typically low (hypoxic ventilatory drive), and supplemental $\text{O}_2$ completely normalizes $\text{PaO}_2$.
+2. **Alveolar Hypoventilation ($\dot{V}_A \downarrow$):** Because alveolar carbon dioxide is inversely proportional to alveolar ventilation ($\text{PaCO}_2 \propto \dot{V}\text{CO}_2 / \dot{V}_A$), any failure of central respiratory drive (opioids, sedatives, brainstem stroke), neuromuscular transmission (Guillain--Barr{\'e} syndrome, myasthenia gravis), or chest wall mechanics causes $\text{PaCO}_2$ to accumulate inside the alveolus, physically displacing oxygen according to the Alveolar Gas Equation. In pure hypoventilation with healthy lungs, the **$A\text{--}a$ gradient is normal**, and supplemental $\text{O}_2$ easily corrects hypoxemia---*dangerously masking progressive hypercapnic acidosis if ventilation is not restored* [@marino].
+3. **Ventilation--Perfusion ($\dot{V}/\dot{Q}$) Mismatch:** The single most common cause of hypoxemia in clinical medicine (COPD, asthma, pneumonia, pulmonary embolism, interstitial edema). Low $\dot{V}/\dot{Q}$ units deliver poorly oxygenated blood into the pulmonary veins. Because of the flat upper plateau of the oxyhemoglobin dissociation curve, high $\dot{V}/\dot{Q}$ units *cannot* compensate by adding extra oxygen content to already saturated hemoglobin. The **$A\text{--}a$ gradient is widened**, yet even modest increases in $\text{FiO}_2$ wash out alveolar nitrogen in low-$\dot{V}/\dot{Q}$ alveoli, raising their local $P_A\text{O}_2$ and producing a **brisk rise in $\text{PaO}_2$** [@west_2021].
+4. **Right-to-Left Shunt ($\dot{V}/\dot{Q} = 0$):** Deoxygenated mixed venous blood bypasses ventilated alveoli entirely---either anatomically (intracardiac ASD/VSD with Eisenmenger physiology, pulmonary arteriovenous malformations, hepatopulmonary syndrome) or physiologically via complete alveolar flooding/collapse (ARDS, lobar consolidation, complete atelectasis). The **$A\text{--}a$ gradient is markedly widened**, and **hypoxemia is characteristically refractory to 100% $\text{FiO}_2$** once the shunt fraction ($\dot{Q}_s/\dot{Q}_t$) exceeds 25--30%, because raising $\text{FiO}_2$ cannot reach unventilated alveoli and adds negligible dissolved oxygen to already saturated blood from normal units [@west_2021; @marino].
+5. **Diffusion Limitation:** Thickening of the alveolar--capillary barrier (pulmonary fibrosis) or shortened capillary transit time (strenuous exercise in severe emphysema or pulmonary hypertension) impairs equilibration before blood exits the 0.75-second capillary transit window. At rest, diffusion limitation rarely causes isolated hypoxemia because equilibration normally completes within 0.25 seconds; however, during exertion, capillary transit time drops to ~0.25 seconds, unmasking profound **exertional desaturation** (widened $A\text{--}a$ gradient, responsive to high $\text{FiO}_2$ because steepening the $P_A\text{O}_2 - P_c\text{O}_2$ gradient accelerates Fick diffusion) [@west_2021].
+
+### Oxyhemoglobin Dissociation Curve, Bohr Effect, and Oxygen Transport
+
+Oxygen travels in arterial blood primarily bound reversibly to hemoglobin (~98%) and only minimally dissolved in plasma (~2%). Cooperative allosteric binding among hemoglobin's four heme subunits produces the signature **sigmoid oxyhemoglobin dissociation curve** (@fig-oxyhb-shunt-vq, Panel A). Its flat upper plateau ($\text{PaO}_2$ 60--100 mmHg, corresponding to $\text{SaO}_2$ 90--98%) serves as a physiological safety buffer: modest declines in alveolar $\text{PO}_2$ barely dent arterial oxygen content. Conversely, its steep descending slope ($\text{PaO}_2$ 20--60 mmHg) acts as a double-edged sword: at the tissue capillary bed ($\text{PO}_2 \approx 40\text{ mmHg}$, $\text{SvO}_2 \approx 75\%$), small drops in tissue $\text{PO}_2$ release large volumes of oxygen to metabolically active cells, whereas at the pulmonary bedside, once $\text{PaO}_2$ falls below 60 mmHg, patients plunge rapidly down the "cliff of desaturation" [@west_2021; @marino].
+
+The curve's position is quantified by **$P_{50}$**---the $\text{PaO}_2$ at which hemoglobin is 50% saturated (normally **26.8--27 mmHg**). Metabolically active peripheral tissues shift the curve **rightward** ($P_{50} \uparrow$, decreased $\text{O}_2$ affinity $\to$ enhanced unloading), governed by the **Bohr effect** and remembered via the classic mnemonic **CADET, face right**: elevated **$\text{CO}_2$**, **Acidemia** ($\text{pH} \downarrow$), **2,3-DPG** (chronic hypoxemia, anemia, altitude), **Exercise**, and elevated **Temperature** (fever). Conversely, **leftward shifts** ($P_{50} \downarrow$, increased $\text{O}_2$ affinity $\to$ impaired tissue unloading despite high $\text{SaO}_2$) occur with alkalemia, hypothermia, depleted 2,3-DPG (banked packed red blood cells), fetal hemoglobin (HbF), **carbon monoxide poisoning (CO-Hb)**, and **methemoglobinemia (Met-Hb)** [@west_2021; @PK_2018].
+
+### Mechanics of the Flow--Volume Loop and Central Airway Localization
+
+Beyond numerical spirometric indices, the graphic **flow--volume loop** plots instantaneous airflow ($\dot{V}$, L/s; expiration positive above the axis, inspiration negative below) against lung volume (TLC on the left, RV on the right) during a maximal forced vital capacity maneuver followed immediately by maximal inspiration [@graham_2019; @stanojevic_2022]. Because the initial peak expiratory flow (PEF) is effort-dependent while the descending expiratory limb from 75% to 25% of FVC is effort-independent (governed by airway resistance and elastic recoil through dynamic compression of intrathoracic airways), characteristic geometric distortions localize pathology from peripheral alveoli to the extrathoracic larynx (@fig-flow-volume-loops) [@miller_1973]:
+
+- **Obstructive Airway Disease:** Reduced PEF and upward concavity ("scooping" or "coving") of the descending expiratory limb reflect premature closure of diseased small airways and loss of elastic recoil, often shifted leftward along the volume axis by hyperinflation.
+- **Restrictive Ventilatory Defect:** Reduced lung volume narrows the horizontal footprint while preserving peak flow relative to volume, producing a tall, narrow "witch's hat" contour with a steep, linear descending expiratory limb.
+- **Central / Upper Airway Obstruction (UAO):** Unlike peripheral airway obstruction, large-airway narrowing creates turbulent, orifice-limited flow plateaus (@fig-flow-volume-loops, bottom row) [@miller_1973]:
+  - **Fixed UAO** (e.g., circumferential post-intubation tracheal stenosis, goiter encasing the trachea): rigid luminal narrowing resists transmural pressure swings equally during both phases, amputating *both* expiratory and inspiratory loops into a symmetrical **"box-like"** plateau.
+  - **Variable Extrathoracic UAO** (e.g., bilateral vocal fold paralysis, laryngeal edema, supraglottic mass): above the thoracic inlet, surrounding tissue pressure approximates atmospheric pressure. During **inspiration**, negative intraluminal airway pressure collapses the compliant lesion inward, **flattening the inspiratory limb** while forced expiration (positive intraluminal pressure) blows the lesion open, preserving the expiratory curve.
+  - **Variable Intrathoracic UAO** (e.g., tracheomalacia, distal tracheal tumor below the thoracic inlet): surrounded by pleural pressure ($P_{\text{pl}}$). During **inspiration**, negative $P_{\text{pl}}$ tethers the airway open (normal inspiratory curve); during **forced expiration**, strongly positive $P_{\text{pl}}$ compresses the lesion inward, **flattening the expiratory limb**.
+
+```{r}
+#| label: fig-flow-volume-loops
+#| fig-cap: "Flow--volume loop archetypes across peripheral ventilatory defects and central/upper airway obstruction (UAO). By ATS/ERS convention, lung volume decreases from Total Lung Capacity (TLC, left) to Residual Volume (RV, right), with expiration plotted positively above the axis and inspiration negatively below. Dotted grey curves indicate the normal reference envelope."
+#| fig-width: 9.5
+#| fig-height: 6.2
+
+par(mfrow = c(2, 3), mar = c(3.8, 3.8, 2.8, 1.0), oma = c(0.6, 0.6, 2.0, 0.4))
+
+# Helper: Normal reference curve (TLC = 6.0 L, RV = 1.2 L)
+v_exp_n1 <- seq(6.0, 5.2, length.out = 30)
+f_exp_n1 <- 8.6 * sin((6.0 - v_exp_n1) / 0.8 * pi / 2)
+v_exp_n2 <- seq(5.2, 1.2, length.out = 80)
+f_exp_n2 <- 8.6 * ((v_exp_n2 - 1.2) / 4.0)^0.92
+v_exp_n  <- c(v_exp_n1, v_exp_n2)
+f_exp_n  <- c(f_exp_n1, f_exp_n2)
+
+v_ins_n  <- seq(1.2, 6.0, length.out = 80)
+f_ins_n  <- -6.0 * sin((v_ins_n - 1.2) / 4.8 * pi)
+
+draw_base <- function(title_txt, show_ref = TRUE) {
+  plot(NA, xlim = c(6.6, 0), ylim = c(-7.5, 10.0),
+       xlab = "Lung Volume (L)", ylab = "Flow (L/s)",
+       main = title_txt, cex.main = 0.98, cex.lab = 0.88, cex.axis = 0.82,
+       bty = "l")
+  abline(h = 0, col = "#6c757d", lwd = 1.1)
+  if (show_ref) {
+    lines(v_exp_n, f_exp_n, col = "#adb5bd", lty = 3, lwd = 1.4)
+    lines(v_ins_n, f_ins_n, col = "#adb5bd", lty = 3, lwd = 1.4)
+  }
+}
+
+# 1. Normal
+draw_base("A. Normal Loop", show_ref = FALSE)
+lines(v_exp_n, f_exp_n, col = "#1d3557", lwd = 2.4)
+lines(v_ins_n, f_ins_n, col = "#457b9d", lwd = 2.4)
+text(5.7, 9.1, "PEF", cex = 0.78, col = "#1d3557", font = 2)
+text(6.1, -1.0, "TLC", cex = 0.75, col = "#495057")
+text(1.1, -1.0, "RV", cex = 0.75, col = "#495057")
+text(2.0, 7.6, "Exp (+)", cex = 0.76, col = "#1d3557")
+text(2.0, -6.5, "Insp (-)", cex = 0.76, col = "#457b9d")
+
+# 2. Obstructive (COPD/Asthma - hyperinflated & scooped)
+draw_base("B. Obstructive (Scooped/Coved)")
+v_ob1 <- seq(6.5, 5.9, length.out = 25)
+f_ob1 <- 3.9 * sin((6.5 - v_ob1) / 0.6 * pi / 2)
+v_ob2 <- seq(5.9, 2.5, length.out = 80)
+f_ob2 <- 3.9 * ((v_ob2 - 2.5) / 3.4)^2.6
+v_ob_i <- seq(2.5, 6.5, length.out = 70)
+f_ob_i <- -4.6 * sin((v_ob_i - 2.5) / 4.0 * pi)
+lines(c(v_ob1, v_ob2), c(f_ob1, f_ob2), col = "#c1121f", lwd = 2.4)
+lines(v_ob_i, f_ob_i, col = "#e63946", lwd = 2.2)
+text(4.3, 5.2, "Concave scooping\n+ air trapping", cex = 0.74, col = "#c1121f", font = 2)
+
+# 3. Restrictive (ILD / Chest wall - narrow witch's hat)
+draw_base("C. Restrictive (Narrowed Volume)")
+v_re1 <- seq(3.7, 3.25, length.out = 25)
+f_re1 <- 6.8 * sin((3.7 - v_re1) / 0.45 * pi / 2)
+v_re2 <- seq(3.25, 0.9, length.out = 70)
+f_re2 <- 6.8 * ((v_re2 - 0.9) / 2.35)^0.95
+v_re_i <- seq(0.9, 3.7, length.out = 70)
+f_re_i <- -4.8 * sin((v_re_i - 0.9) / 2.8 * pi)
+lines(c(v_re1, v_re2), c(f_re1, f_re2), col = "#2a9d8f", lwd = 2.4)
+lines(v_re_i, f_re_i, col = "#264653", lwd = 2.2)
+text(4.8, 7.6, "Low TLC & FVC;\npreserved slope", cex = 0.74, col = "#2a9d8f", font = 2)
+
+# 4. Fixed Upper Airway Obstruction
+draw_base("D. Fixed UAO (Both Flattened)")
+f_fix_e <- pmin(f_exp_n, 2.7)
+f_fix_i <- pmax(f_ins_n, -2.7)
+lines(v_exp_n, f_fix_e, col = "#7209b7", lwd = 2.5)
+lines(v_ins_n, f_fix_i, col = "#7209b7", lwd = 2.5)
+text(3.6, 5.0, "Expiratory plateau", cex = 0.74, col = "#7209b7", font = 2)
+text(3.6, -5.0, "Inspiratory plateau", cex = 0.74, col = "#7209b7", font = 2)
+
+# 5. Variable Extrathoracic UAO (Flat Inspiratory)
+draw_base("E. Variable Extrathoracic UAO")
+f_ext_e <- pmin(f_exp_n * 0.92, 7.8)
+f_ext_i <- pmax(f_ins_n, -2.3)
+lines(v_exp_n, f_ext_e, col = "#e76f51", lwd = 2.4)
+lines(v_ins_n, f_ext_i, col = "#d62828", lwd = 2.6)
+text(3.6, -5.2, "Inspiratory collapse\n(e.g., vocal cord palsy)", cex = 0.74, col = "#d62828", font = 2)
+
+# 6. Variable Intrathoracic UAO (Flat Expiratory)
+draw_base("F. Variable Intrathoracic UAO")
+f_int_e <- pmin(f_exp_n, 2.5)
+f_int_i <- f_ins_n * 0.92
+lines(v_exp_n, f_int_e, col = "#d62828", lwd = 2.6)
+lines(v_ins_n, f_int_i, col = "#457b9d", lwd = 2.4)
+text(3.6, 5.4, "Expiratory plateau\n(e.g., tracheomalacia)", cex = 0.74, col = "#d62828", font = 2)
+
+mtext("Flow--Volume Loop Archetypes Across Ventilatory & Central Airway Disorders",
+      outer = TRUE, cex = 1.1, font = 2, line = 0.3)
+```
+
+```{r}
+#| label: fig-oxyhb-shunt-vq
+#| fig-cap: "Integrated oxygen transport physiology. Panel A depicts the sigmoid oxyhemoglobin dissociation curve (Hill n = 2.7) and Bohr shifts altering P50. Panel B illustrates iso-shunt physiology: V/Q mismatch responds steeply to supplemental FiO2, whereas right-to-left shunts exceeding 30% remain refractory despite 100% FiO2."
+#| fig-width: 9.5
+#| fig-height: 4.5
+
+par(mfrow = c(1, 2), mar = c(4.3, 4.3, 2.8, 1.2), oma = c(0.4, 0.4, 1.6, 0.4))
+
+# Panel A: Oxyhemoglobin Dissociation Curve
+p <- seq(0, 120, length.out = 300)
+hill <- function(po2, p50, n = 2.7) {
+  100 * (po2^n) / (po2^n + p50^n)
+}
+s_norm  <- hill(p, 27)
+s_right <- hill(p, 36)
+s_left  <- hill(p, 19)
+
+plot(p, s_norm, type = "n", xlim = c(0, 120), ylim = c(0, 105),
+     xlab = "Arterial PaO2 (mmHg)", ylab = "Hemoglobin Saturation SaO2 (%)",
+     main = "A. Oxyhemoglobin Dissociation & Bohr Shifts",
+     cex.main = 0.96, cex.lab = 0.9, cex.axis = 0.85, bty = "l")
+
+# Highlight hypoxemic cliff (< 60 mmHg)
+polygon(c(0, 60, 60, 0), c(0, 0, 105, 105), col = rgb(0.9, 0.22, 0.27, 0.08), border = NA)
+abline(v = 60, col = "#c1121f", lty = 2, lwd = 1.1)
+abline(h = 50, col = "#6c757d", lty = 3, lwd = 1.0)
+
+lines(p, s_left,  col = "#2a9d8f", lwd = 2.1, lty = 2)
+lines(p, s_norm,  col = "#1d3557", lwd = 2.6)
+lines(p, s_right, col = "#d62828", lwd = 2.1, lty = 4)
+
+points(c(19, 27, 36), c(50, 50, 50), pch = 19, col = c("#2a9d8f", "#1d3557", "#d62828"), cex = 0.9)
+text(30, 96, "Steep desaturation\ncliff (PaO2 < 60)", cex = 0.74, col = "#c1121f", font = 2)
+text(92, 34, "Right shift (CADET):\nCO2, Acid, 2,3-DPG,\nExercise, Temp", cex = 0.72, col = "#d62828", adj = 0.5)
+text(15, 76, "Left shift:\nCO-Hb, HbF,\nAlkalosis", cex = 0.72, col = "#2a9d8f", adj = 0.5)
+
+legend("bottomright",
+       legend = c("Left shift (P50 = 19)", "Normal (P50 = 27)", "Right shift (P50 = 36)"),
+       col = c("#2a9d8f", "#1d3557", "#d62828"),
+       lty = c(2, 1, 4), lwd = c(2.0, 2.5, 2.0), bty = "n", cex = 0.75)
+
+# Panel B: Shunt vs. V/Q Mismatch Response to FiO2
+fio2 <- seq(0.21, 1.00, length.out = 200)
+# Physiologically calibrated curves (sea level, Hb 14, normal a-v O2 diff)
+pao2_vq   <- 55 + 475 * ((fio2 - 0.21) / 0.79)^1.05
+pao2_s15  <- 56 + 205 * ((fio2 - 0.21) / 0.79)^1.35
+pao2_s30  <- 48 + 47  * ((fio2 - 0.21) / 0.79)^1.25
+pao2_s50  <- 42 + 13  * ((fio2 - 0.21) / 0.79)^1.10
+
+plot(fio2, pao2_vq, type = "n", xlim = c(0.20, 1.02), ylim = c(0, 560),
+     xlab = "Inspired Oxygen Fraction (FiO2)", ylab = "Arterial PaO2 (mmHg)",
+     main = "B. PaO2 Response to FiO2: V/Q Mismatch vs. Shunt",
+     cex.main = 0.96, cex.lab = 0.9, cex.axis = 0.85, bty = "l")
+
+abline(h = 60, col = "#6c757d", lty = 2, lwd = 1.1)
+text(0.36, 76, "PaO2 = 60 mmHg threshold", cex = 0.72, col = "#495057")
+
+lines(fio2, pao2_vq,  col = "#1d3557", lwd = 2.6)
+lines(fio2, pao2_s15, col = "#457b9d", lwd = 2.2, lty = 2)
+lines(fio2, pao2_s30, col = "#f77f00", lwd = 2.2, lty = 4)
+lines(fio2, pao2_s50, col = "#d62828", lwd = 2.6)
+
+text(0.75, 455, "V/Q mismatch\n(O2-responsive)", cex = 0.74, col = "#1d3557", font = 2)
+text(0.84, 155, "15% shunt", cex = 0.72, col = "#457b9d", font = 2)
+text(0.86, 108, "30% shunt", cex = 0.72, col = "#f77f00", font = 2)
+text(0.80, 28,  "50% shunt (O2-refractory)", cex = 0.74, col = "#d62828", font = 2)
+
+legend("topleft",
+       legend = c("V/Q mismatch (0% shunt)", "15% R-to-L shunt",
+                  "30% R-to-L shunt", "50% R-to-L shunt"),
+       col = c("#1d3557", "#457b9d", "#f77f00", "#d62828"),
+       lty = c(1, 2, 4, 1), lwd = c(2.5, 2.1, 2.1, 2.5), bty = "n", cex = 0.74)
+
+mtext("Oxygen Binding Affinity & Mechanistic Differentiation of Hypoxemia",
+      outer = TRUE, cex = 1.1, font = 2, line = 0.2)
+```
+
+---
+
+## Clinical Presentation, Symptom Localization, Reporting Templates, and Diagnostic Workflow {#sec-resp-clinical-workflow}
+
+### Mechanistic Decoding of Dyspnea and Cough
+
+**Dyspnea**---the subjective experience of breathing discomfort composed of qualitatively distinct sensations---arises from **efferent--afferent dissociation** (neuromechanical uncoupling), in which the motor command dispatched from the medullary respiratory centers and motor cortex exceeds the mechanical ventilatory response reported back by chest wall spindles, pulmonary stretch receptors, and peripheral chemoreceptors [@parshall_2012]. Specific descriptors carry meaningful localizing value: *"chest tightness"* aligns with bronchoconstriction (asthma), *"air hunger"* reflects heightened chemoreceptor drive (hypercapnia, acidosis, pulmonary embolism, heart failure), and *"increased work or effort of breathing"* points to elevated mechanical impedance (COPD, severe ILD, neuromuscular weakness).
+
+**Cough** is a coordinated three-phase protective reflex (inspiratory, compressive against a closed glottis, and explosive expulsive) triggered by vagal afferent C-fibers and rapidly adapting mechanoreceptors distributed across the larynx, tracheobronchial tree, pleura, pericardium, distal esophagus, and even the external auditory canal (Arnold's nerve) [@morice_2020; @irwin_2018]. Temporally, cough is classified as **acute (<3 weeks)**, **subacute (3--8 weeks, typically post-infectious airway hyperresponsiveness or pertussis)**, and **chronic (>8 weeks)** [@irwin_2018]. Critically, in Indonesia and other high-burden tuberculosis settings, clinical triage **cannot wait 8 weeks**: any productive or dry cough persisting **$\ge$ 2 weeks**---especially with constitutional symptoms, hemoptysis, household exposure, or diabetes mellitus---triggers immediate **TB-first diagnostic evaluation** (chest radiography and rapid molecular sputum testing via Xpert MTB/RIF) [@who_tb_2024; @kemenkes_tb_2020].
+
+### Structured Clinical Reporting Templates
+
+Standardized documentation forces physiological discipline and eliminates vague chart entries such as "shortness of breath, give $\text{O}_2$" or "chronic cough, likely GERD." Use the four modular consult templates below across emergency, inpatient ward, and outpatient clinic settings.
+
+::: {.panel-tabset}
+
+#### Hypoxemia & $A\text{--}a$ Gradient Consult
+
+```text
+HYPOXEMIA & GAS-EXCHANGE MECHANISTIC CONSULT NOTE
+-------------------------------------------------
+Patient / Setting : [Age/Sex], [ED / Ward / ICU], Sea level (Patm ~760 mmHg)
+Oxygen Support    : [Room Air (FiO2 0.21) / NC __ L/min / Venturi __% / NRM]
+Pulse Oximetry    : SpO2 __% (Perfusion: [Good / Poor]; Co-oximetry needed? [Y/N])
+
+1. ABG / VBG & ACID-BASE SNAPSHOT (Cross-ref: acid_base_disorders.qmd)
+   pH: ____ | PaCO2: ____ mmHg | PaO2: ____ mmHg | HCO3-: ____ mEq/L | SaO2: ____%
+   Hb: ____ g/dL | Lactate: ____ mmol/L | Met-Hb / CO-Hb (if indicated): ____%
+
+2. ALVEOLAR GAS EQUATION & A-a GRADIENT
+   PAO2 = FiO2 x (760 - 47) - (PaCO2 / 0.8) = ____ mmHg
+   Measured A-a Gradient = PAO2 - PaO2 = ____ mmHg
+   Age-Adjusted ULN = (Age / 4) + 4 = ____ mmHg -> [NORMAL / WIDENED]
+   PaO2/FiO2 Ratio = ____ mmHg (Hypoxemic severity index)
+
+3. MECHANISTIC LOCALIZATION
+   [ ] Normal A-a + Elevated PaCO2  -> Pure Alveolar Hypoventilation (check drive/pump)
+   [ ] Widened A-a + O2-Responsive  -> V/Q Mismatch (COPD, PE, early pneumonia, edema)
+   [ ] Widened A-a + O2-Refractory  -> R-to-L Shunt (ARDS, dense consolidation, AVM/PFO)
+   [ ] Exertional Desaturation Only -> Diffusion Limitation / Pulmonary Vascular Disease
+
+4. IMMEDIATE ACTION & STEWARDSHIP PLAN
+   - Target SpO2: [92-96% standard / 88-92% chronic hypercapnia risk]
+   - Ventilatory support escalation: [None / HFNC / NIV / Intubation]
+   - Directed workup: [CXR / Thoracic POCUS / CTPA / Reversal agent / Bronchodilator]
+```
+
+#### ERS/ATS 2022 PFT & DLCO Note
+
+```text
+STRUCTURED PULMONARY FUNCTION TEST (PFT) INTERPRETATION (ERS/ATS 2022)
+----------------------------------------------------------------------
+Reference Set : [GLI Global 2022 Race-Neutral / Local Reference] | Quality Grade: [A/B/C]
+Demographics  : Age __ y | Sex __ | Height __ cm | Weight __ kg (BMI __ kg/m2)
+
+1. SPIROMETRY (Pre-BD -> Post-BD after 400 mcg Salbutamol)
+   - FEV1/FVC : ____ (LLN: ____; z-score: ____) -> [< LLN Obstructive / >= LLN Normal]
+   - FEV1     : ____ L (____% pred; z-score: ____) -> Post-BD: ____ L
+   - FVC      : ____ L (____% pred; z-score: ____) -> Post-BD: ____ L
+   - BDR (2022): Delta FEV1 = ____% pred | Delta FVC = ____% pred -> [Positive >10% / Neg]
+   - Flow-Volume Loop Morphology: [Normal / Scooped / Narrowed / Fixed-Extrathoracic-Intrathoracic UAO]
+
+2. LUNG VOLUMES (Body Plethysmography / Dilution) [Available / Unavailable -> Regional Caveat]
+   - TLC : ____ L (z-score: ____) | RV : ____ L | RV/TLC : ____%
+   - Volume Pattern: [Normal / True Restriction (TLC < LLN) / Hyperinflation / Air Trapping]
+
+3. GAS TRANSFER (Single-Breath DLCO, Hb-Adjusted) [Available / Unavailable -> 6MWT Proxy]
+   - DLCO : ____ mL/min/mmHg (z-score: ____) | VA : ____ L | KCO (DLCO/VA) : ____
+   - Gas Transfer: [Normal / Reduced (Emphysema, ILD, PH) / Elevated (DAH, Asthma, Shunt)]
+
+4. INTEGRATED PHYSIOLOGIC IMPRESSION & SEVERITY (z-score)
+   - Primary Pattern : [Normal / Obstruction / True Restriction / Mixed / PRISm / Possible Restriction]
+   - Severity Grade  : [Mild (-1.65 to -2.5) / Moderate (-2.51 to -4.0) / Severe (< -4.0)]
+   - Clinical Synthesis & Next Step: [Correlate with CXR/HRCT, 6MWT desaturation, TTE]
+```
+
+#### Chronic Dyspnea Evaluation Note
+
+```text
+CHRONIC DYSPNEA (>4 WEEKS) MULTISYSTEM EVALUATION NOTE
+------------------------------------------------------
+Symptom Profile : Onset [Gradual/Episodic] | mMRC Grade [0-4] | Orthopnea/PND [Y/N]
+Exposures       : Tobacco/Kretek [__ pack-yr] | Biomass/Occupational | Prior TB [Y/N]
+Red Flags       : Hemoptysis / Weight loss / Syncope / Stridor / Asymmetric leg edema
+
+1. TIER-1 FOUNDATIONAL SCREEN (Outpatient / Regional Hospital Capable)
+   - Labs  : CBC (Hb ____ g/dL), Creatinine/eGFR, TSH, BNP or NT-proBNP (____)
+   - Heart : 12-Lead ECG [Rhythm, LVH, RV strain, Q-waves]
+   - Lung  : Chest X-Ray [Cardiomegaly, infiltrates, fibrosis, hyperinflation, PTLD scars]
+   - Funct : Pre/Post-BD Spirometry [FEV1/FVC __; FVC __%; Loop __] + Resting/Walk SpO2
+
+2. TIER-2 TARGETED CARDIOPULMONARY WORKUP (Based on Tier-1 Signal)
+   - Suspected HF / PH / Valvular  -> Transthoracic Echocardiogram (LVEF, diastolic, TRV)
+   - Suspected ILD / PTLD / PE     -> Chest HRCT or CTPA + Full PFT (TLC + DLCO)
+   - Suspected Exertional Hypoxia  -> 6-Minute Walk Test (Distance __ m; SpO2 nadir __%)
+
+3. TIER-3 UNEXPLAINED DYSPNEA ESCALATION
+   - Cardiopulmonary Exercise Testing (CPET) to distinguish circulatory vs. ventilatory
+     vs. pulmonary vascular vs. deconditioning/dysfunctional breathing limitation.
+```
+
+#### Chronic Cough (Indonesian TB-First)
+
+```text
+CHRONIC COUGH (>=2-8 WEEKS) INDONESIAN TB-FIRST & STEPWISE NOTE
+---------------------------------------------------------------
+Duration & Character : __ weeks | [Dry / Productive / Hemoptysis] | Nocturnal/Trigger: ____
+TB Risk & History    : Household TB contact [Y/N] | Prior OAT [Y/N] | DM/HIV [Y/N]
+Drug & Irritant Audit: ACE inhibitor (Captopril/Lisinopril/Ramipril)? [Y/N -> STOP]
+                       Active/Passive smoking (Kretek/Vape) or Biomass smoke? [Y/N]
+
+STEP 1 -- MANDATORY INDONESIAN RED-FLAG & TB EXCLUSION (ALL COUGH >= 2 WEEKS)
+  - Chest Radiograph (PA) : [Normal / Apical infiltrate / Cavity / PTLD scar / Mass / Effusion]
+  - Sputum Xpert MTB/RIF  : [MTB Not Detected / MTB Detected + RIF status]
+  - Medication Action     : [Discontinue ACEi -> switch to ARB; reassess at 4 weeks]
+
+STEP 2 -- SEQUENTIAL EMPIRIC DIAGNOSTIC-THERAPEUTIC TRIALS (IF CXR & TB NEGATIVE)
+  1) UACS / Allergic Rhinitis : Intranasal corticosteroid +/- antihistamine (2-4 wk)
+  2) CVA / NAEB               : Spirometry +/- BDR; empiric ICS trial (4-8 wk)
+  3) GERD (Selective Only!)   : Acid suppression ONLY if heartburn/regurgitation present
+
+STEP 3 -- REFRACTORY COUGH (>8 WEEKS DESPITE STEP 1-2)
+  - Chest HRCT (occult bronchiectasis, ILD, endobronchial lesion) +/- Bronchoscopy
+  - Consider Cough Hypersensitivity Syndrome -> Speech therapy / Neuromodulator trial
+```
+
+:::
+
+### Core PFT Interpretive Workflow (ERS/ATS 2022)
+
+The 2022 ERS/ATS technical standard fundamentally modernized pulmonary function interpretation by shifting away from fixed percentage-predicted cutoffs toward statistically rigorous **Lower Limits of Normal (LLN, defined as z-score $-1.645$, the 5th percentile)** and re-anchoring bronchodilator responsiveness to predicted values rather than baseline values [@stanojevic_2022]. In regional Indonesian hospitals where full plethysmography is unavailable, clinicians complete the left-hand spirometry branch at the point of care and recognize precisely when referral for TLC and DLCO is mandatory (@fig-pft-workflow-s2).
+
+```{mermaid}
+%%| label: fig-pft-workflow-s2
+%%| fig-cap: "Core ERS/ATS 2022 pulmonary function interpretive workflow linking spirometry, bronchodilator responsiveness (BDR), lung volumes (TLC), and diffusing capacity (DLCO)."
+flowchart LR
+  A["Quality-Checked Spirometry<br/>Check FEV1/FVC vs. LLN"] --> B{"FEV1/FVC < LLN?"}
+  B -->|"Yes (Obstruction)"| C["Assess BDR >10% Pred<br/>Check FVC & TLC"]
+  B -->|"No (Preserved Ratio)"| D{"FVC < LLN?"}
+  C --> E["TLC Normal or High<br/>Pure Obstruction +/- Air Trapping<br/>Use DLCO for Emphysema vs. Asthma"]
+  C --> F["TLC < LLN<br/>Mixed Ventilatory Defect<br/>(e.g., PTLD, Sarcoid, COPD+ILD)"]
+  D -->|"No"| G["Normal Spirometry<br/>If Dyspneic Check DLCO<br/>(PH, Anemia, Early ILD)"]
+  D -->|"Yes (Possible Restriction)"| H["Measure TLC<br/>TLC < LLN = True Restriction<br/>TLC Normal = PRISm or Nonspecific"]
+```
+
+---
+
+## Pathophysiological Classification, Navigation Map, and Gas-Transfer Differentiation {#sec-resp-classification}
+
+### Navigation Map to the Respirology/Pulmonology Curriculum
+
+To maintain modular clarity across *The Wiryadana's Notebook*, every clinical syndrome introduced physiologically in this chapter maps directly to its dedicated disease-management or procedural chapter in `respirology/` (@tbl-respirology-map).
+
+| Wave / Clinical Domain | Chapter File (`respirology/`) | Primary Physiologic & Clinical Scope | Key Cross-Link From Foundations |
+| :--- | :--- | :--- | :--- |
+| Wave 1: Acute Failure | `acute_respiratory_failure_oxygen_niv.qmd` | Type I/II respiratory failure, HFNC, NIV, ARDS ventilation | $A\text{--}a$ gradient, shunt vs. $\dot{V}/\dot{Q}$, $\text{O}_2$ stewardship |
+| Wave 1: Airway Disease | `asthma_exacerbations.qmd` | GINA dual-track therapy, Type-2 biomarkers, acute severe asthma | Variable obstruction, BDR > 10% pred, normal/high DLCO |
+| Wave 1: Airway Disease | `copd_exacerbations.qmd` | GOLD ABE management, dynamic hyperinflation, acute exacerbations | Fixed obstruction, low DLCO (emphysema), pseudo-restriction |
+| Wave 1: Acute Infection | `pneumonia_lung_abscess.qmd` | CAP/HAP/VAP, aspiration syndromes, lung abscess management | Shunt physiology, lobar consolidation, acute cough |
+| Wave 2: Endemic TB | `pulmonary_tuberculosis.qmd` | Active DS-TB/DR-TB, Xpert MTB/RIF, Indonesian OAT regimens | Indonesian TB-first rule ($\ge$ 2 wk cough), apical West Zone 1 |
+| Wave 2: Sequelae | `post_tuberculosis_lung_disease.qmd` | PTLD phenotypes (obstructive, restrictive, destroyed lung) | Mixed PFT defects, PRISm, secondary Group 3 PH |
+| Wave 2: Suppurative | `bronchiectasis_ntm_aspergillosis.qmd` | Non-CF bronchiectasis, NTM pulmonary disease, CPA/ABPA | Productive chronic cough, fixed airway damage |
+| Wave 2: Pleural Space | `pleural_diseases.qmd` | Light's criteria, TB pleuritis, empyema, pneumothorax | Extrapulmonary restriction, compressive atelectasis |
+| Wave 2: Parenchyma | `interstitial_lung_disease.qmd` | IPF, CTD-ILD, hypersensitivity pneumonitis, sarcoidosis | True restriction ($\text{TLC} < \text{LLN}$), low DLCO, exertional desat |
+| Wave 3: Oncology | `thoracic_oncology_mediastinum.qmd` | Lung cancer staging, solitary nodules, mediastinal masses | Central UAO flow--volume loops, hemoptysis, red-flag cough |
+| Wave 3: Pump & Sleep | `sleep_hypoventilation_chestwall.qmd` | OSA, OHS, neuromuscular weakness, kyphoscoliosis | Normal $A\text{--}a$ hypoventilation, restriction with normal DLCO |
+| Wave 3: Systemic & DAH | `systemic_vasculitis_dah_drug_occupational.qmd` | ANCA vasculitis, DAH, drug-induced lung toxicity, pneumoconiosis | Elevated DLCO in DAH, occupational dyspnea/cough |
+| Wave 3: Vascular & OB | `pulmonary_vascular_obstetric_transplant.qmd` | Pulmonary hypertension, VTE/CTEPH, pregnancy lung physiology | Isolated low DLCO, dead space, right-to-left shunt |
+| Wave 3: Perioperative | `perioperative_pulmonary_medicine.qmd` | Pre-op pulmonary risk stratification, PPC prevention | Functional capacity, spirometry & ABG risk assessment |
+| Wave 4: Procedures | `respirology_bedside_procedures.qmd` | Thoracentesis, chest tubes, ABG puncture, airway adjuncts | Safe bedside diagnostic & therapeutic execution |
+| Wave 4: Therapeutics | `respiratory_pharmacology_inhalers.qmd` | Inhaler devices, bronchodilator/ICS pharmacology, biologics | BDR pharmacology, UACS/CVA/NAEB agents |
+| Wave 4: Special Dosing | `pulmonary_comorbidity_drug_adjustments.qmd` | Drug safety in asthma/COPD/ILD/PH, hepatorenal OAT dosing | Avoiding ACEi cough, non-selective $\beta$-blocker pitfalls |
+
+: Curriculum navigation map linking foundational respiratory physiology to the 17 clinical chapters in the Respirology/Pulmonology section. {#tbl-respirology-map .striped .hover tbl-colwidths="[18,28,30,24]"}
+
+### Comparative Matrix of the Five Mechanisms of Hypoxemia
+
+Distinguishing the five physiological causes of hypoxemia at the bedside requires integrating $\text{PaCO}_2$, the age-adjusted $A\text{--}a$ gradient, and the trajectory of $\text{PaO}_2$ after increasing $\text{FiO}_2$ (@tbl-hypoxemia-mechanisms) [@west_2021; @marino].
+
+| Mechanism | $\text{PaCO}_2$ | $A\text{--}a$ Gradient | Response to 100% $\text{O}_2$ | Classic Clinical Examples |
+| :--- | :--- | :--- | :--- | :--- |
+| Low inspired $\text{PiO}_2$ | Low (compensatory hyperventilation) | Normal | Rapid, complete correction | High altitude, hypoxic gas mixture, fire oxygen depletion |
+| Pure alveolar hypoventilation | **Elevated** (primary driver) | **Normal**^a^ | Rapid correction (caution: masks worsening $\text{PaCO}_2$) | Opioid/benzodiazepine overdose, brainstem stroke, GBS, OHS |
+| $\dot{V}/\dot{Q}$ mismatch | Normal, low, or elevated (late) | **Widened** | **Marked improvement** | COPD, asthma, pulmonary embolism, mild--moderate pneumonia |
+| Right-to-left shunt | Normal or low (unless fatigued) | **Markedly widened** | **Poor / refractory** (if shunt > 25--30%) | Severe ARDS, lobar consolidation, Eisenmenger, PAVM, HPS |
+| Diffusion limitation | Normal or low | **Widened** (especially on exertion) | **Marked improvement** | Fibrotic ILD (IPF, CTD-ILD), severe emphysema during exercise |
+
+: Mechanistic differentiation of the five pathophysiological causes of hypoxemia. ^a^If alveolar hypoventilation coexists with parenchymal lung disease (e.g., opioid overdose plus aspiration pneumonia), the $A\text{--}a$ gradient becomes widened. {#tbl-hypoxemia-mechanisms .striped .hover tbl-colwidths="[19,17,15,21,28]"}
+
+### Clinical Synthesis of Diffusing Capacity (DLCO)
+
+The single-breath diffusing capacity of the lung for carbon monoxide ($\text{DLCO}$, also termed $T_L\text{CO}$) measures the transfer of trace inhaled CO across the alveolar--capillary membrane into pulmonary capillary hemoglobin [@graham_2017]. Because CO binds hemoglobin ~210 times more avidly than oxygen, its uptake is strictly **diffusion-limited** rather than perfusion-limited, serving as an exquisite window into two integrated compartments: the **alveolar--capillary membrane conductance ($D_M$)** and the **pulmonary capillary blood volume ($V_c$) interacting with hemoglobin concentration** [@west_2021; @graham_2017]. Always verify that reported DLCO has been **corrected for hemoglobin** (anemia lowers DLCO by ~7% per 1 g/dL drop in Hb without structural lung injury) and examine the transfer coefficient **$K_{\text{CO}} = \text{DLCO}/V_A$** alongside alveolar volume ($V_A$) [@stanojevic_2022].
+
+- **DLCO in Obstructive Patterns:** Emphysema destroys alveolar septa and their accompanying capillary bed, causing a **low DLCO** ($z < -1.645$). By contrast, uncomplicated asthma and chronic bronchitis preserve the alveolar--capillary surface area, yielding a **normal or mildly elevated DLCO** (driven by increased negative intrathoracic pressure recruiting apical Zone 1 capillaries) [@gina_2025; @stanojevic_2022].
+- **DLCO in Restrictive Patterns:** Intrinsic **parenchymal ILD** thickens and obliterates the alveolar--capillary unit, depressing **DLCO markedly** (often disproportionately to TLC). Conversely, **extrapulmonary restriction** (kyphoscoliosis, morbid obesity, diaphragmatic paralysis, myasthenia gravis) shrinks lung volume without damaging the alveolar membrane itself: **DLCO is normal or only mildly reduced in proportion to low $V_A$**, while **$K_{\text{CO}}$ ($\text{DLCO}/V_A$) is characteristically normal or elevated** (typically > 100% predicted) because the same cardiac output perfuses fewer alveoli [@stanojevic_2022].
+- **Isolated Low DLCO (Normal Spirometry and TLC):** This high-yield pattern narrows the differential sharply to **pulmonary vascular disease** (PAH, CTEPH, recurrent microemboli), **early ILD**, **combined pulmonary fibrosis and emphysema (CPFE)** (where opposing elastic forces pseudo-normalize spirometry and TLC while both processes destroy DLCO!), **uncorrected anemia**, or **carboxyhemoglobinemia** in heavy smokers [@humbert_2022; @stanojevic_2022].
+- **Paradoxically Elevated DLCO (> ULN, $z > +1.645$):** Clinicians frequently overlook causes of a *supranormal* DLCO. Because intra-alveolar extravasated blood binds inhaled CO avidly before it ever enters the circulation, **diffuse alveolar hemorrhage (DAH)** causes an acute, dramatic spike in DLCO (often > 120--140% predicted, rising > 30% above baseline)---a life-saving diagnostic clue even before frank hemoptysis appears [@stanojevic_2022]. Other causes of elevated DLCO include **polycythemia** (excess Hb binding sites), **left-to-right intracardiac shunts** (increased pulmonary capillary blood volume $V_c$), **obesity/supine positioning**, and **well-controlled asthma** (@tbl-dlco-matrix).
+
+| Spirometry & Lung Volume Pattern | DLCO (Hb-Adjusted) | $K_{\text{CO}}$ ($\text{DLCO}/V_A$) | Mechanistic Meaning | High-Yield Clinical Correlates |
+| :--- | :--- | :--- | :--- | :--- |
+| Obstructive ($\text{FEV}_1/\text{FVC} < \text{LLN}$) | Normal or elevated | Normal or elevated | Intact alveolar--capillary bed | Asthma, chronic bronchitis without emphysema |
+| Obstructive ($\text{FEV}_1/\text{FVC} < \text{LLN}$) | **Reduced** | Reduced | Alveolar--capillary destruction | Emphysema, lymphangioleiomyomatosis (LAM) |
+| True Restrictive ($\text{TLC} < \text{LLN}$) | **Reduced** | Reduced or normal | Intrinsic parenchymal injury | IPF, CTD-ILD, fibrotic HP, pneumoconiosis |
+| True Restrictive ($\text{TLC} < \text{LLN}$) | **Normal** (or mild drop) | **Normal or elevated** | Extrapulmonary bellows failure | Kyphoscoliosis, GBS/MG, diaphragm palsy, obesity |
+| Normal Spirometry & TLC | **Isolated low** | Reduced | Vascular bed loss or balanced opposing defects | PAH, CTEPH, early ILD, CPFE^a^, anemia, heavy smoking |
+| Any Pattern (Often Restrictive) | **Markedly elevated** | **Markedly elevated** | Excess hemoglobin or capillary blood volume | **Diffuse alveolar hemorrhage (DAH)**, polycythemia, L-to-R shunt, asthma |
+
+: Integrated DLCO and transfer coefficient ($K_{\text{CO}}$) interpretation matrix across ventilatory phenotypes. ^a^Combined pulmonary fibrosis and emphysema (CPFE) yields deceptively normal spirometry/TLC with severely depressed DLCO. {#tbl-dlco-matrix .striped .hover tbl-colwidths="[22,15,15,21,27]"}
+
+---
+
+## Syndromic Differentiation: Chronic Dyspnea and Chronic Cough Matrices {#sec-resp-syndromic-matrices}
+
+### Multisystem Differentiation of Chronic Dyspnea
+
+Over 85% of chronic dyspnea cases (>4 weeks) stem from five diagnostic domains: **airway disease** (asthma/COPD), **parenchymal lung disease** (ILD/PTLD), **cardiac disease** (HFrEF, HFpEF, ischemia, valvular lesions), **deconditioning/obesity**, and **hematologic/metabolic conditions** [@parshall_2012; @harrison_2022]. Because patients frequently carry overlapping cardiopulmonary comorbidities (e.g., an Indonesian smoker with both COPD and ischemic cardiomyopathy), systematic cross-domain comparison prevents premature diagnostic closure (@tbl-chronic-dyspnea).
+
+| Etiologic Domain | Key Historical & Bedside Clues | First-Line Screening Findings | Confirmatory / Discriminating Test |
+| :--- | :--- | :--- | :--- |
+| Airway Disease (Asthma, COPD, UAO) | Wheeze, chest tightness, variable triggers (asthma) vs. progressive exertional dyspnea + smoking/biomass (COPD); stridor (UAO) | Pre/post-BD spirometry ($\text{FEV}_1/\text{FVC} < \text{LLN}$), scooped or flattened flow--volume loop | Bronchodilator trial, PEF diary, bronchoprovocation, bronchoscopy (UAO) |
+| Parenchymal & Post-TB (ILD, PTLD) | Insidious dry cough, Velcro crackles, clubbing, occupational dust, prior pulmonary TB | CXR reticular/fibrotic/cavitary opacities; restrictive or mixed spirometry; exertional $\text{SpO}_2$ drop | Chest HRCT, full PFT (TLC + DLCO), 6MWT desaturation |
+| Cardiac (HFpEF, HFrEF, Valvular, CAD) | Orthopnea, PND, bendopnea, elevated JVP, S3 gallop, peripheral edema, exertional chest pressure | Elevated BNP/NT-proBNP, abnormal ECG, CXR cardiomegaly/Kerley B lines | Transthoracic echocardiography (LVEF, diastolic indices, valves); stress/coronary workup |
+| Pulmonary Vascular (PAH, CTEPH) | Dyspnea out of proportion to normal lungs, exertional presyncope, loud P2, prior DVT/PE or scleroderma | Clear CXR & normal spirometry; ECG right axis/RV strain; **isolated low DLCO** | TTE (TRV > 2.8 m/s), V/Q scintigraphy (CTEPH), right heart catheterization |
+| Hematologic & Endocrine (Anemia, Thyroid) | Pallor, fatigue, tachycardia, heat intolerance or tremor (thyrotoxicosis), weight gain/cold intolerance | Low Hb, abnormal MCV/ferritin, suppressed or elevated TSH | Peripheral smear, iron studies, free T4; symptom resolution post-correction |
+| Deconditioning, Obesity & Pump Weakness | Sedentary lifestyle, high BMI, orthopnea without pulmonary edema (diaphragm palsy), weak cough | Normal CXR, normal/mildly reduced ERV or PRISm, normal BNP & DLCO | MIP/MEP (respiratory muscle pressures), diaphragm ultrasound, CPET |
+
+: Multisystem differential matrix for chronic dyspnea (>4 weeks) integrating bedside localization with tiered diagnostics. {#tbl-chronic-dyspnea .striped .hover tbl-colwidths="[20,28,26,26]"}
+
+### Etiologic Matrix of Chronic Cough in the Indonesian Clinical Context
+
+Western cough guidelines emphasize the "big three" non-smoking, normal-CXR etiologies---UACS, asthma, and GERD---which together account for ~85--90% of chronic cough in low-TB-incidence countries [@irwin_2018; @morice_2020]. Importing that hierarchy blindly into Indonesian outpatient clinics is clinically hazardous. Indonesia accounts for roughly 10% of the global TB burden, and captopril remains one of the most widely prescribed antihypertensives in primary care (FKTP/Puskesmas) [@who_tb_2024; @kemenkes_tb_2020]. Consequently, Indonesian internists must apply a **TB-first and drug-audit hierarchy** before invoking functional or reflux explanations (@tbl-chronic-cough-id).
+
+| Etiology (Indonesian Priority Order) | Typical Clinical Phenotype | Mandatory Initial Test | First-Line Management & Expected Response |
+| :--- | :--- | :--- | :--- |
+| **1. Pulmonary TB & PTLD** | Cough $\ge$ 2 wk, night sweats, weight loss, hemoptysis, DM/HIV, or prior OAT with residual scarring | **Chest X-Ray + Sputum Xpert MTB/RIF** (do NOT wait 8 wk!) | Standard OAT if active TB; airway clearance, vaccination & rehab if PTLD |
+| **2. ACE Inhibitor Cough** | Dry, hacking, throat-tickling cough; starts days to months after captopril/lisinopril/ramipril (bradykinin buildup) | **Medication audit** (no lab test needed) | **Discontinue ACEi**, switch to ARB (candesartan/valsartan); cough resolves in 1--4 wk^a^ |
+| **3. UACS (Post-Nasal Drip / Rhinosinusitis)** | Frequent throat clearing, nasal congestion, rhinorrhea, posterior pharyngeal cobblestoning | Clinical diagnosis; trial of therapy (sinus CT only if refractory) | Intranasal corticosteroid (fluticasone/budesonide) + 1st- or 2nd-gen antihistamine |
+| **4. Cough-Variant Asthma (CVA)** | Dry nocturnal or cold-air/exercise-triggered cough without overt wheeze; atopic history | Pre/post-BD spirometry; if normal, methacholine challenge or FeNO | Inhaled corticosteroid (ICS) or low-dose ICS--formoterol; improves in 2--6 wk |
+| **5. Non-Asthmatic Eosinophilic Bronchitis (NAEB)** | Chronic cough with **normal spirometry and NO airway hyperresponsiveness** (methacholine negative!) | Induced sputum eosinophils (>3%) or elevated FeNO (>30--50 ppb) | Inhaled corticosteroid (ICS); responds briskly despite negative bronchodilator test |
+| **6. GERD-Related Cough** | Cough worse postprandially, upon lying flat, or with phonation; accompanied by heartburn/regurgitation | Clinical reflux history (24-h pH-impedance only if refractory) | Lifestyle/weight loss; **PPI ONLY if reflux/peptic symptoms present** (avoid blind PPI!) |
+| **7. Bronchiectasis, Lung Cancer & Pertussis** | Daily copious purulent sputum (bronchiectasis); hemoptysis/smoker >40 y (cancer); paroxysmal whoop (pertussis) | Chest HRCT (bronchiectasis/mass), sputum culture, bronchoscopy | Directed airway clearance, oncology staging, or macrolide (early pertussis) |
+
+: Stepwise etiologic matrix for subacute and chronic cough ($\ge$ 2--8 weeks) calibrated to Indonesian epidemiology. ^a^Occasionally up to 8--12 weeks for complete bradykinin receptor desensitization after stopping ACEi. {#tbl-chronic-cough-id .striped .hover tbl-colwidths="[22,28,24,26]"}
+
+---
+
+## Quantitative Respiratory Physiology & Worked Bedside Equations {#sec-resp-quantitative}
+
+Precision in respiratory medicine hinges on mastering four quantitative equations that convert raw ABG and spirometry printouts into immediate therapeutic decisions.
+
+### 1. The Alveolar Gas Equation & Age-Adjusted $A\text{--}a$ Oxygen Gradient
+
+Because alveolar oxygen cannot be measured directly at the bedside, it is calculated from inspired oxygen fraction ($\text{FiO}_2$), barometric pressure ($P_{\text{atm}} = 760\text{ mmHg}$ at sea level), saturated water vapor pressure at 37 $^\circ\text{C}$ ($P_{\text{H}_2\text{O}} = 47\text{ mmHg}$), arterial $\text{PaCO}_2$, and the respiratory exchange quotient ($R \approx 0.8$):
+
+$$P_A\text{O}_2 = \text{FiO}_2 \times \left(P_{\text{atm}} - 47\right) - \frac{\text{PaCO}_2}{0.8}$$
+
+At sea level on room air ($\text{FiO}_2 = 0.21$), this simplifies to the bedside shortcut:
+
+$$P_A\text{O}_2 = 150 - \left(1.25 \times \text{PaCO}_2\right)$$
+
+The **$A\text{--}a$ gradient** is $P_A\text{O}_2 - \text{PaO}_2$. Because physiological $\dot{V}/\dot{Q}$ heterogeneity increases gradually with aging, the upper limit of normal (ULN) on room air is estimated by [@west_2021; @marino]:
+
+$$A\text{--}a_{\text{ULN}} \approx \frac{\text{Age (years)}}{4} + 4\text{ mmHg}$$
+
+**Worked Bedside Comparison (Opioid Overdose vs. Aspiration Pneumonia + Hypoventilation):**
+
+- **Patient A (32-year-old man, intravenous morphine overdose, room air):** $\text{PaO}_2 = 54\text{ mmHg}$, $\text{PaCO}_2 = 68\text{ mmHg}$.
+  - Step 1: $P_A\text{O}_2 = 150 - (1.25 \times 68) = 150 - 85 = 65\text{ mmHg}$.
+  - Step 2: $A\text{--}a\text{ gradient} = 65 - 54 = 11\text{ mmHg}$.
+  - Step 3: Age-adjusted ULN $= (32 / 4) + 4 = 12\text{ mmHg}$.
+  - **Clinical Verdict:** Because $11 \le 12\text{ mmHg}$, the $A\text{--}a$ gradient is **normal**. Hypoxemia is explained *solely* by central alveolar hypoventilation---administer **naloxone** and ventilatory support rather than hunting for pulmonary embolism or pneumonia.
+- **Patient B (64-year-old man, sedative overdose with unwitnessed emesis, room air):** $\text{PaO}_2 = 48\text{ mmHg}$, $\text{PaCO}_2 = 56\text{ mmHg}$.
+  - Step 1: $P_A\text{O}_2 = 150 - (1.25 \times 56) = 150 - 70 = 80\text{ mmHg}$.
+  - Step 2: $A\text{--}a\text{ gradient} = 80 - 48 = 32\text{ mmHg}$.
+  - Step 3: Age-adjusted ULN $= (64 / 4) + 4 = 20\text{ mmHg}$.
+  - **Clinical Verdict:** Because $32 > 20\text{ mmHg}$, the $A\text{--}a$ gradient is **widened**. Reversing sedation alone will NOT normalize gas exchange because a concurrent intrinsic parenchymal defect (aspiration pneumonitis/pneumonia causing $\dot{V}/\dot{Q}$ mismatch or shunt) is present.
+
+### 2. ERS/ATS 2022 Bronchodilator Responsiveness (BDR) Formula
+
+For nearly two decades, clinicians evaluated bronchodilator reversibility using the 2005 ATS/ERS rule ($\ge$ 12% and $\ge$ 200 mL increase *relative to the patient's pre-bronchodilator baseline*). However, dividing by a tiny baseline value artificially inflated percentage gains in patients with severe baseline obstruction (and in smaller-stature individuals). The **2022 ERS/ATS Technical Standard** eliminated this mathematical bias by referencing the change directly against the **predicted value** [@stanojevic_2022]:
+
+$$\text{BDR (\% predicted)} = \frac{\text{Post-BD Value} - \text{Pre-BD Value}}{\text{Predicted Value}} \times 100$$
+
+A **positive bronchodilator response** is now defined as an increase of **$> 10\%$ of the predicted value** in either $\text{FEV}_1$ or FVC [@stanojevic_2022].
+
+**Worked Bedside Comparison (2005 Legacy vs. 2022 ERS/ATS Criteria):**
+
+- **Patient:** 52-year-old Indonesian man with chronic dyspnea. GLI Predicted $\text{FEV}_1 = 3.20\text{ L}$. Pre-BD $\text{FEV}_1 = 1.60\text{ L}$ (50% pred). Fifteen minutes after 400 mcg inhaled salbutamol via spacer, Post-BD $\text{FEV}_1 = 1.85\text{ L}$ ($\Delta\text{FEV}_1 = +0.25\text{ L}$).
+  - *Legacy 2005 calculation:* $(0.25 / 1.60) \times 100 = 15.6\%$ and $+250\text{ mL}$ $\to$ would have been labeled "positive."
+  - *ERS/ATS 2022 calculation:* $(0.25 / 3.20) \times 100 = 7.8\%$ of predicted $\to$ **NEGATIVE BDR** ($\le 10\%$ predicted), reflecting modest airway lability within fixed obstruction rather than robust asthma-range reversibility.
+  - *Threshold required for 2022 positivity in this patient:* $\Delta\text{FEV}_1 > 0.10 \times 3.20\text{ L} = +0.32\text{ L}$ (i.e., Post-BD $\text{FEV}_1 > 1.92\text{ L}$). If his Post-BD $\text{FEV}_1$ reached $1.98\text{ L}$ ($\Delta = +0.38\text{ L}$), $\text{BDR} = (0.38 / 3.20) \times 100 = 11.9\%$ predicted $\to$ **POSITIVE BDR**.
+
+### 3. Arterial Oxygen Content ($Ca\text{O}_2$) and Systemic Oxygen Delivery ($DO_2$)
+
+Pulse oximetry and $\text{PaO}_2$ measure oxygen *tension* and *percentage occupancy* of hemoglobin, not the actual volume of oxygen delivered to mitochondria. Total arterial oxygen content ($Ca\text{O}_2$, in $\text{mL O}_2/\text{dL}$) and global oxygen delivery ($DO_2$, in $\text{mL O}_2/\text{min}$) obey [@marino; @west_2021]:
+
+$$Ca\text{O}_2 = \left(1.34 \times \text{Hb} \times \text{SaO}_2\right) + \left(0.003 \times \text{PaO}_2\right)$$
+
+$$DO_2 = \text{CO} \times Ca\text{O}_2 \times 10$$
+
+where $1.34\text{ mL O}_2/\text{g Hb}$ is Hüfner's binding constant, $\text{SaO}_2$ is expressed as a decimal (e.g., $0.98$), $0.003\text{ mL O}_2/\text{dL/mmHg}$ is plasma solubility, and $\text{CO}$ is cardiac output in L/min.
+
+**Worked Proof: Why Correcting Severe Anemia Outperforms Supranormal Oxygen Therapy:**
+
+Consider a hospitalized patient with gastrointestinal bleeding, $\text{Hb} = 6.0\text{ g/dL}$, $\text{CO} = 5.0\text{ L/min}$, $\text{SaO}_2 = 98\%$ ($0.98$), and $\text{PaO}_2 = 100\text{ mmHg}$ on room air:
+
+1. **Baseline:**
+   $$Ca\text{O}_2 = (1.34 \times 6.0 \times 0.98) + (0.003 \times 100) = 7.88 + 0.30 = 8.18\text{ mL/dL}$$
+   $$DO_2 = 5.0 \times 8.18 \times 10 = 409\text{ mL O}_2/\text{min}$$
+2. **Intervention A (Non-rebreather mask driving $\text{PaO}_2$ from 100 to 300 mmHg, $\text{SaO}_2 = 1.00$, Hb still $6.0\text{ g/dL}$):**
+   $$Ca\text{O}_2 = (1.34 \times 6.0 \times 1.00) + (0.003 \times 300) = 8.04 + 0.90 = 8.94\text{ mL/dL}\quad (+9.3\%)$$
+   $$DO_2 = 5.0 \times 8.94 \times 10 = 447\text{ mL O}_2/\text{min}\quad (+38\text{ mL/min})$$
+3. **Intervention B (Packed RBC transfusion raising Hb from 6.0 to $9.0\text{ g/dL}$ on room air, $\text{PaO}_2 = 100\text{ mmHg}$, $\text{SaO}_2 = 0.98$):**
+   $$Ca\text{O}_2 = (1.34 \times 9.0 \times 0.98) + (0.003 \times 100) = 11.82 + 0.30 = 12.12\text{ mL/dL}\quad (+48.2\%)$$
+   $$DO_2 = 5.0 \times 12.12 \times 10 = 606\text{ mL O}_2/\text{min}\quad (+197\text{ mL/min})$$
+
+Tripling $\text{PaO}_2$ to toxic hyperoxic levels adds less than 10% to systemic oxygen delivery, whereas restoring hemoglobin from 6 to 9 g/dL boosts oxygen delivery by **nearly 50%** (more than five times the gain of high-flow oxygen).
+
+### 4. ERS/ATS 2022 z-Score Severity Grading & Dead Space Fraction Preview
+
+Because lung function variance changes with age and height, percentage of predicted (e.g., "<80% predicted") does not correspond to a uniform statistical percentile across adulthood. ERS/ATS 2022 replaces percent-predicted thresholds with **standardized z-scores**, where **$\text{LLN} = z\text{-score } -1.645$** (the exact 5th percentile) [@stanojevic_2022]:
+
+$$z\text{-score} = \frac{\text{Observed Value} - \text{Predicted Value}}{\text{Residual Standard Deviation (RSD)}}$$
+
+- **Why Fixed $\text{FEV}_1/\text{FVC} < 0.70$ Misclassifies Extremes of Age:** Elastic recoil declines naturally with age, so a healthy 78-year-old non-smoker often has a physiological $\text{FEV}_1/\text{FVC}$ LLN of 0.65; applying GOLD's fixed $< 0.70$ cutoff **over-diagnoses** COPD in older adults. Conversely, a healthy 25-year-old has an LLN of ~0.76; a ratio of 0.72 represents true early airflow obstruction that the fixed 0.70 rule **under-diagnoses** [@stanojevic_2022; @gold_2025].
+- **ERS/ATS 2022 Three-Tier Severity Scale (for $\text{FEV}_1$, TLC, and DLCO):**
+  - **Mild impairment:** $z$-score between **$-1.65$ and $-2.50$**
+  - **Moderate impairment:** $z$-score between **$-2.51$ and $-4.00$**
+  - **Severe impairment:** $z$-score **$< -4.00$**
+
+**Worked Example & Dead Space Fraction (Bohr--Enghoff Preview):**
+
+- **z-Score Grading:** A 46-year-old woman with post-TB scarring has observed $\text{FEV}_1 = 1.48\text{ L}$, predicted $= 2.68\text{ L}$, $\text{RSD} = 0.35\text{ L}$.
+  $$z = \frac{1.48 - 2.68}{0.35} = \frac{-1.20}{0.35} = -3.43 \implies \textbf{Moderate impairment}\ (-2.51\text{ to }-4.00)$$
+- **Bohr--Enghoff Dead Space Fraction ($V_D/V_T$):** Quantifies the proportion of each tidal breath wasted on non-gas-exchanging conducting airways and unperfused alveoli (normal $0.20\text{--}0.35$) [@west_2021; @marino]:
+  $$\frac{V_D}{V_T} = \frac{\text{PaCO}_2 - P_E\text{CO}_2}{\text{PaCO}_2}$$
+  In a patient with submassive pulmonary embolism whose $\text{PaCO}_2 = 48\text{ mmHg}$ and mixed expired $P_E\text{CO}_2 = 20\text{ mmHg}$, $V_D/V_T = (48 - 20)/48 = 0.58$ (58% wasted ventilation), explaining why the patient must nearly double minute ventilation just to prevent hypercapnia.
+
+---
+
+## Diagnostic Stewardship and Foundational Management Principles {#sec-resp-stewardship}
+
+### Stepwise Chronic Cough Stewardship: Avoiding Blind Empiric Polypharmacy
+
+Diagnostic stewardship in chronic cough follows a disciplined **exclude-dangerous-causes-first, treat-sequentially** principle [@irwin_2018; @morice_2020; @kemenkes_tb_2020]:
+
+1. **Step 1 — Mandatory Baseline Audit (Day 1):** Obtain a posteroanterior chest radiograph in *every* adult with cough $\ge$ 2 weeks in Indonesia (and $\ge$ 8 weeks universally), send sputum **Xpert MTB/RIF** whenever TB cannot be clinically excluded, counsel smoking/kretek/vape cessation, and immediately replace any **ACE inhibitor** with an ARB or alternative antihypertensive. Do not start empiric proton pump inhibitors (PPIs) or antihistamines before completing Step 1.
+2. **Step 2 — Sequential Therapeutic Trials (One Variable at a Time):** If the chest radiograph is normal, TB is excluded, and no red flags (hemoptysis, weight loss, hoarseness, dysphagia, smoker > 40 years) exist, address the most prevalent treatable traits sequentially over 2--4 week windows so clinical response actually informs diagnosis:
+   - *First:* **UACS** (intranasal corticosteroid + oral antihistamine).
+   - *Second:* **Cough-variant asthma / NAEB** (pre/post-BD spirometry; if positive or strongly suspected with elevated FeNO/eosinophils, initiate a 4--8 week trial of inhaled corticosteroid).
+   - *Third:* **GERD** (*only* when typical reflux symptoms---heartburn, sour regurgitation---accompany the cough; lifestyle modification plus an 8-week PPI trial). Routine blind PPI prescription for isolated cough without reflux symptoms lacks randomized trial benefit and exposes patients to unnecessary drug risk [@kahrilas_2016; @morice_2020].
+3. **Step 3 — Refractory Chronic Cough Evaluation:** Persistent cough despite Steps 1--2 warrants **chest HRCT** (to uncover occult bronchiectasis, early ILD, or endobronchial lesions), consideration of flexible bronchoscopy, and evaluation for **cough hypersensitivity syndrome** (treated with cough-suppression speech pathology and carefully selected neuromodulators) [@morice_2020; @ryan_2012].
+
+### Tiered Stewardship for Unexplained Chronic Dyspnea
+
+Rather than ordering simultaneous CT pulmonary angiography, full PFTs, and cardiac catheterization on every breathless outpatient, apply a **three-tier diagnostic funnel** that resolves ~75--85% of cases in Tier 1--2 [@parshall_2012]:
+
+- **Tier 1 (High-Value Foundation, Achievable in Indonesian Type C/D Hospitals):** Focused cardiopulmonary history and physical exam (`thoracic_exam.qmd`), CBC (anemia), basic metabolic panel (uremia/acidosis), TSH, 12-lead ECG, chest radiograph, **BNP or NT-proBNP** (high negative predictive value to exclude heart failure) [@wang_2005], resting and walking pulse oximetry, and **pre-/post-bronchodilator spirometry** (inspecting the flow--volume loop!).
+- **Tier 2 (Targeted Phenotyping):** Transthoracic echocardiography (LVEF, diastolic function, valvular disease, TR velocity for PH screening), **full PFT with TLC and DLCO** (referral center), **6-Minute Walk Test (6MWT)** (assessing functional distance and exertional desaturation $\ge$ 4% or nadir < 88%) [@ats_6mwt_2002], and targeted chest HRCT or CTPA when parenchymal/vascular signals emerge.
+- **Tier 3 (Unexplained Dyspnea Resolution):** **Cardiopulmonary exercise testing (CPET)** provides the gold-standard integrative stress test to separate occult circulatory limitation (early anaerobic threshold, low $\text{O}_2$ pulse), ventilatory mechanical limitation (exhausted breathing reserve), pulmonary vascular inefficiency (high $\dot{V}_E/\dot{V}\text{CO}_2$ slope, falling end-tidal $\text{CO}_2$), and deconditioning or dysfunctional breathing [@parshall_2012].
+
+### Oxygen Stewardship: Treating Oxygen as a Dose-Dependent Drug
+
+Supplemental oxygen saves lives in hypoxemia yet inflicts measurable harm when prescribed reflexively to normoxemic patients ("just to keep $\text{SpO}_2$ at 100%") [@siemieniuk_2018; @odriscoll_2017]. Unnecessary hyperoxia ($\text{PaO}_2 > 150\text{--}200\text{ mmHg}$) causes **absorption atelectasis** (washing out alveolar nitrogen that normally stents alveoli open), generates **reactive oxygen species** injuring alveolar epithelium, induces **coronary and cerebral vasoconstriction**, and precipitates acute hypercapnic encephalopathy in patients with chronic $\text{CO}_2$ retention (COPD, OHS, severe chest wall/neuromuscular disease) via three converging mechanisms: (1) **blunting hypoxic pulmonary vasoconstriction (HPV)**, which increases physiologic dead space by re-perfusing poorly ventilated units; (2) the **Haldane effect** (oxygenated hemoglobin releases bound $\text{CO}_2$ into plasma); and (3) modest attenuation of hypoxic respiratory drive [@odriscoll_2017; @marino].
+
+- **Standard Acutely Ill Patients (no hypercapnic risk):** Initiate oxygen when $\text{SpO}_2 < 90\text{--}92\%$ and titrate to a target **$\text{SpO}_2$ 92--96%** (stopping escalation above 96%) [@siemieniuk_2018].
+- **Patients at Risk of Hypercapnic Respiratory Failure (COPD, OHS, kyphoscoliosis, severe PTLD with chronic $\text{CO}_2$ retention):** Target **$\text{SpO}_2$ 88--92%** using controlled oxygen delivery (e.g., Venturi mask or low-flow nasal cannula) while monitoring ABG/VBG closely [@odriscoll_2017]. Detailed HFNC and NIV titration protocols are covered in `respirology/acute_respiratory_failure_oxygen_niv.qmd`.
+
+---
+
+## Complex Clinical Syndromes, Special Populations, and Indonesian Clinic Pitfalls {#sec-resp-complex-pitfalls}
+
+### Pulse Oximetry Dissociation: When the Monitor Lies
+
+Standard two-wavelength pulse oximeters emit red (660 nm) and infrared (940 nm) light to estimate the ratio of oxyhemoglobin to deoxyhemoglobin. Four clinical scenarios break this optical assumption and create life-threatening false readings [@PK_2018; @marino; @sjoding_2020]:
+
+1. **Carbon Monoxide Poisoning (CO-Hb):** Carboxyhemoglobin absorbs 660 nm red light almost identically to oxyhemoglobin. A victim of house fire smoke or an indoor petrol generator during a power outage can harbor lethal CO-Hb levels (30--40%) while displaying a **falsely reassuring $\text{SpO}_2$ of 98--100%** and a normal $\text{PaO}_2$ on standard ABG! Diagnosis requires **multi-wavelength co-oximetry** (measuring fractional $\text{SaO}_2$ and CO-Hb directly).
+2. **Methemoglobinemia (Met-Hb):** Oxidized ferric iron ($\text{Fe}^{3+}$) in heme cannot bind oxygen and absorbs both 660 nm and 940 nm wavelengths equally, driving the red/infrared ratio toward 1.0---which corresponds to a **fixed $\text{SpO}_2$ plateau of ~85%** regardless of how high $\text{PaO}_2$ rises! Classic triggers in Indonesian practice include **dapsone** (leprosy or *Pneumocystis* prophylaxis), topical **benzocaine/lidocaine** during bronchoscopy/endoscopy, and nitrite exposure. Suspect Met-Hb immediately when a cyanotic patient displays **chocolate-brown arterial blood**, $\text{SpO}_2$ stubbornly stuck at ~85%, and a wide **saturation gap** (normal or high $\text{PaO}_2$ on ABG despite low $\text{SpO}_2$).
+3. **Dark Skin Pigmentation (Occult Hypoxemia):** Melanin absorbs light in overlapping spectra; landmark multicenter data demonstrated that Black and darker-skinned patients experience nearly **three-fold higher rates of occult hypoxemia** (true arterial $\text{SaO}_2 < 88\%$ despite $\text{SpO}_2$ reading 92--96%) [@sjoding_2020]. Never dismiss severe dyspnea or tachypnea in darkly pigmented patients solely because $\text{SpO}_2$ reads 92--93%; verify with ABG whenever clinical status diverges from the monitor.
+4. **Low Perfusion, Vasopressors, and Motion Artifact:** Cold extremities, septic shock, high-dose norepinephrine, venous pulsations (severe tricuspid regurgitation), and dark/opaque nail polish degrade pulsatile signal quality; always inspect the **plethysmographic waveform** before trusting any displayed number.
+
+### PRISm (*Preserved Ratio Impaired Spirometry*) and COPD Pseudo-Restriction
+
+**PRISm** is defined spirometrically by a **preserved $\text{FEV}_1/\text{FVC}$ ratio ($\ge$ LLN or $\ge$ 0.70)** accompanied by a **reduced $\text{FEV}_1$ ($<$ LLN or $<$ 80% predicted)** [@wan_2021; @gold_2025]. Affecting 7--12% of adults globally---and highly prevalent in Indonesia among survivors of pulmonary TB, kretek tobacco smokers, and women with lifelong indoor biomass cooking exposure---PRISm is **not benign**. Longitudinal cohort data demonstrate that PRISm independently predicts accelerated progression to overt COPD, cardiovascular mortality, and all-cause death [@wan_2021; @amaral_2015]. Mechanistically, PRISm is heterogeneous: some patients have early small-airway disease with air trapping, others have true mild restriction (obesity, early ILD, post-TB pleural thickening), and roughly one-quarter transition into classic obstructive COPD within 5 years, mandating serial spirometry and aggressive risk-factor modification.
+
+A closely related trap is **pseudo-restriction in severe COPD**. When severe emphysema or small-airway closure traps large volumes of gas behind collapsed airways during forced exhalation, **Residual Volume (RV) balloons**, encroaching upon and shrinking **Forced Vital Capacity (FVC)**. Because both $\text{FEV}_1$ and FVC fall, the $\text{FEV}_1/\text{FVC}$ ratio may appear deceptively normal or borderline on spirometry. Only **body plethysmography** resolves the paradox: true restriction shows $\text{TLC} < \text{LLN}$, whereas COPD pseudo-restriction shows **normal or elevated TLC with a markedly elevated RV/TLC ratio** [@stanojevic_2022].
+
+### Venous Blood Gas (VBG) Versus Arterial Blood Gas (ABG): Evidence-Based Boundaries
+
+Radial arterial puncture is painful, technically demanding in hypotensive patients, and carries rare ischemic risks. A landmark systematic review and meta-analysis clarified exactly what a peripheral VBG can---and cannot---replace [@byrne_2014]:
+
+- **pH:** Peripheral venous pH correlates tightly with arterial pH (mean arterial minus venous difference **+0.03 to +0.04 units**, narrow 95% limits of agreement), making VBG **highly reliable** for monitoring acid--base status in DKA, COPD exacerbations, and metabolic crises [@byrne_2014].
+- **$\text{PCO}_2$:** Venous $\text{PvCO}_2$ averages 4--6 mmHg higher than $\text{PaCO}_2$, but with wide individual variability when hypercapnic or poorly perfused. Crucially, a **$\text{PvCO}_2 < 45\text{ mmHg}$ carries ~98--100% negative predictive value to rule out clinically significant arterial hypercapnia** ($\text{PaCO}_2 > 45\text{ mmHg}$) [@byrne_2014]. Once $\text{PvCO}_2$ exceeds 45 mmHg---or in shock---an arterial sample is needed to measure exact $\text{PaCO}_2$.
+- **$\text{PO}_2$:** Peripheral $\text{PvO}_2$ reflects regional tissue oxygen extraction and **CANNOT replace $\text{PaO}_2$** under any circumstance. Combine VBG (for pH and hypercapnia screening) with reliable **$\text{SpO}_2$** in stable patients, reserving ABG for shock, severe hypoxemia, $A\text{--}a$ gradient calculation, or discordant oximetry [@byrne_2014].
+
+### Maximizing Diagnostics in Indonesian Regional Hospitals & Local Pitfalls
+
+Outside Type A/B tertiary referral hospitals in Indonesia, **body plethysmography (TLC)** and **DLCO** equipment are rarely available. Rather than abandoning physiological reasoning, regional internists should deploy a pragmatic **high-value substitute bundle**:
+
+1. **Portable Pre-/Post-BD Spirometry + Flow--Volume Loop Inspection:** Identifies obstruction, BDR, and central upper airway obstruction directly, while flagging low-FVC/normal-ratio traces accurately as *"possible restriction / PRISm -- confirm TLC if clinical impact"* rather than mislabeling them as definitive restriction.
+2. **Chest Radiograph + 6-Minute Walk Test (6MWT) with Continuous Oximetry:** A patient with "possible restriction" on spirometry who exhibits reticular infiltrates on CXR and a **$\ge$ 4% $\text{SpO}_2$ drop (or nadir < 88%)** during a 6MWT almost certainly has **parenchymal ILD or pulmonary vascular disease** (low-DLCO equivalent!), warranting urgent HRCT/referral; conversely, preserved exertional $\text{SpO}_2$ with a normal CXR points toward extrapulmonary chest wall, obesity, or neuromuscular limitation [@ats_6mwt_2002].
+3. **Audit of Four Classic Indonesian Clinic & Ward Pitfalls:**
+   - *Pitfall 1 (Premature GERD/Allergy Labeling):* Prescribing omeprazole and cetirizine for 6--10 weeks of dry cough without obtaining a chest radiograph and sputum Xpert MTB/RIF---delaying diagnosis of smear-positive pulmonary TB or lung malignancy.
+   - *Pitfall 2 (Unrecognized Captopril Cough):* Adding antitussives or inhalers to an elderly hypertensive patient on captopril (widely dispensed under JKN/BPJS) instead of switching to an ARB.
+   - *Pitfall 3 (Spirometric Over-Calling of Restriction):* Diagnosing "interstitial lung disease" solely from $\text{FVC} = 68\%$ and $\text{FEV}_1/\text{FVC} = 82\%$ without checking CXR, body habitus, or TLC.
+   - *Pitfall 4 (Missed Central Airway Obstruction):* Treating post-ICU intubation patients or patients with large multinodular goiter for "steroid-resistant asthma" while failing to notice inspiratory stridor or a flattened flow--volume loop.
+
+---
+
+## Foundational Respiratory Diagnostic & Symptomatic Adjuncts, Monitoring Protocol, and Master Mnemonics {#sec-resp-pharmacology-mnemonics}
+
+### Diagnostic Agents and Initial Symptomatic Adjuncts (With Indonesian Formulary Reality)
+
+Disease-specific chronic controller regimens for asthma, COPD, TB, and ILD are detailed in their dedicated chapters (`respiratory_pharmacology_inhalers.qmd`, `asthma_exacerbations.qmd`, `copd_exacerbations.qmd`, `pulmonary_tuberculosis.qmd`). @tbl-resp-adjuncts summarizes the core diagnostic challenge agents and initial syndromic adjuncts used during the foundational workup of dyspnea and chronic cough, mapped to **Indonesian National Formulary (Fornas) / BPJS** availability.
+
+| Agent / Modality | Clinical Role & Mechanism | Standard Dosing / Protocol | Key Safety Caveats | Indonesian Formulary (Fornas / BPJS) Reality |
+| :--- | :--- | :--- | :--- | :--- |
+| **Salbutamol (Albuterol)** | BDR spirometry challenge ($\beta_2$-agonist smooth muscle relaxation) | 400 mcg pMDI (4 x 100 mcg via spacer); repeat spirometry at 15 min [@graham_2019] | Tachycardia, tremor, mild hypokalemia; withhold SABA 4--6 h pre-test | Widely available at FKTP & RS (pMDI, nebulizer); covered by BPJS |
+| **Methacholine / Mannitol** | Bronchoprovocation for occult CVA / asthma with normal spirometry | Graded inhalation to $\text{PC}_{20} \le 4\text{--}8\text{ mg/mL}$ (methacholine) | Contraindicated if $\text{FEV}_1 < 60\%$ pred, recent MI/stroke, uncontrolled HTN | **Restricted to select Type A tertiary/academic centers**; use PEF diary or empiric ICS trial in regional RS |
+| **Intranasal Corticosteroid** (Fluticasone, Budesonide, Mometasone) | First-line UACS / allergic rhinitis chronic cough trial | 1--2 sprays/nostril once or twice daily for 2--4 wk | Epistaxis (aim nozzle laterally away from septum); minimal systemic absorption | Fluticasone/budesonide/triamcinolone nasal sprays available at Type B/A RS (Fornas specialist tier) |
+| **Antihistamines** (1st-gen Chlorpheniramine / 2nd-gen Cetirizine, Loratadine) | UACS adjunct; 1st-gen adds anticholinergic drying of non-allergic PND | Cetirizine 10 mg OD (allergic) or CTM 4 mg HS (short non-allergic trial) | 1st-gen causes sedation, urinary retention, delirium in elderly (Beers alert!) | CTM, cetirizine, loratadine universally available at Puskesmas/FKTP & covered by BPJS |
+| **Inhaled Corticosteroid (ICS)** (Budesonide, Fluticasone) | Diagnostic-therapeutic trial for CVA & NAEB | Low--medium dose (e.g., budesonide 200--400 mcg BID) for 4--8 wk | Oral candidiasis & dysphonia (rinse mouth); verify TB excluded first! | Budesonide/fluticasone DPI/pMDI & ICS--formoterol covered by BPJS at specialist referral tier (PRB) |
+| **Neuromodulators & Antitussives** (Dextromethorphan, Codeine, Gabapentin) | Refractory chronic cough / cough hypersensitivity [@morice_2020; @ryan_2012] | Dextromethorphan 15--30 mg q6--8h; Gabapentin titrated 300 mg to 900--1800 mg/day | Sedation, dizziness, renal dose adjustment (gabapentin); constipation/abuse (codeine); avoid suppressing productive bronchiectasis | Dextromethorphan OTC/Fornas; Codeine strictly regulated (narcotic prescription); Gabapentin available (off-label for cough, specialist discretion) |
+| **Medical Oxygen** | Targeted hypoxemia reversal | Nasal cannula (1--6 L/min), Venturi (24--60%), NRM (10--15 L/min) | Avoid hyperoxia ($\text{SpO}_2 > 96\%$); target 88--92% in chronic $\text{CO}_2$ retainers | Universal in hospitals; home $\text{O}_2$ concentrators rarely reimbursed by BPJS (major outpatient barrier) |
+
+: Foundational diagnostic challenge agents and initial syndromic adjuncts for dyspnea and chronic cough, calibrated to Indonesian Fornas/BPJS realities. {#tbl-resp-adjuncts .striped .hover tbl-colwidths="[18,22,20,20,20]"}
+
+### Longitudinal Monitoring Protocol
+
+Effective respiratory stewardship requires closing the diagnostic loop with scheduled objective reassessment rather than open-ended empiric refills:
+
+1. **Acute Hypoxemia / Hypercapnia:** Re-verify $\text{SpO}_2$ and plethysmographic waveform within 5--15 minutes of any $\text{FiO}_2$ change; repeat ABG (or VBG if confirming pH/$\text{CO}_2$ trend) within **30--60 minutes** of initiating controlled oxygen or NIV in hypercapnic patients [@odriscoll_2017].
+2. **Chronic Cough Therapeutic Trials:** Reassess symptom severity at **2--4 weeks** for UACS or ACEi withdrawal, and **4--8 weeks** for ICS trials in suspected CVA/NAEB. **Stop any empiric agent that fails to produce clear clinical benefit** rather than layering sequential drugs indefinitely [@morice_2020].
+3. **Chronic Dyspnea & Structural Lung Disease:** Track **mMRC dyspnea score**, **6MWT distance and $\text{SpO}_2$ nadir** every 3--6 months, and repeat spirometry annually in PRISm, COPD, or post-TB lung disease to detect accelerated $\text{FEV}_1$ decline [@wan_2021; @migliori_2021].
+
+### Dual-Coding Master Mnemonics
+
+::: {.callout-tip title="Five Visual Mnemonics for Rapid Bedside Recall"}
+1. **Visual Mnemonic — "CADET, Face Right!" (Rightward Shift of Oxyhemoglobin Dissociation Curve):** Picture a marching military **CADET** stepping **right** to deliver oxygen supplies directly to hungry frontline muscle troops: **C**$\text{O}_2$ up, **A**cidemia ($\text{pH}$ down), **2,3-D**PG up, **E**xercise, and **T**emperature (fever) up $\implies$ higher $P_{50}$, easier $\text{O}_2$ unloading to tissues.
+2. **Visual Mnemonic — "Hi-Hi / Lo-Lo" vs. "Flat-Line Shunt" (Mechanistic Hypoxemia Triad):** Imagine two ladders beside the $A\text{--}a$ cliff. If the **$A\text{--}a$ gradient is flat/normal**, look *outside* the lung (high altitude or hypoventilation). If the **$A\text{--}a$ gradient is wide**, turn up the $\text{O}_2$ dial: a **climbing $\text{PaO}_2$** means $\dot{V}/\dot{Q}$ mismatch (or diffusion), while a **stubbornly flat $\text{PaO}_2$** exposes a **Right-to-Left Shunt**.
+3. **Visual Mnemonic — "Ex-In, In-Ex" (Variable Upper Airway Obstruction Loops):** Picture a collapsible straw crossing the thoracic inlet. **Ex**trathoracic lesions collapse on **In**spiration (negative airway suction pulls the neck straw shut $\to$ flat *bottom* loop); **In**trathoracic lesions collapse on **Ex**piration (positive pleural squeeze crushes the chest straw $\to$ flat *top* loop); **Fix**ed lesions freeze **both** into a square box.
+4. **Visual Mnemonic — "D-A-P-S" (Causes of Paradoxically Elevated DLCO):** Visualize bright red blood flooding the alveolar sponge and soaking up inhaled CO like a magnet: **D**iffuse Alveolar Hemorrhage (DAH), **A**sthma (mild/apical recruitment), **P**olycythemia, and left-to-right **S**hunts (plus supine/obesity).
+5. **Visual Mnemonic — "T-A-U-C-N-G" (Indonesian Chronic Cough Ladder):** Climb the Indonesian clinic staircase from bottom to top---never skip Step 1! **T**B / PTLD (CXR + Xpert first!) $\to$ **A**CE inhibitor (stop captopril!) $\to$ **U**ACS (nasal steroid) $\to$ **C**VA (spirometry/ICS) $\to$ **N**AEB (ICS despite normal spirometry) $\to$ **G**ERD (PPI *only* if reflux symptoms!).
+:::
+
+---
+
+## Evidence-Based Standards, Key Controversies, and Master Clinical Algorithms {#sec-resp-evidence-algorithms}
+
+### Landmark Technical Standards and Diagnostic Performance
+
+Clinical decisions in foundational respirology rest on international technical standards and systematic diagnostic accuracy reviews summarized in @tbl-resp-evidence.
+
+| Standard / Landmark Study | Clinical Domain | Key Quantitative Finding / Standard | Direct Bedside Impact |
+| :--- | :--- | :--- | :--- |
+| **ERS/ATS 2022 PFT Standard** [@stanojevic_2022] | Spirometry, TLC, DLCO, BDR | Defines abnormality by **LLN ($z < -1.645$)**; BDR = **$> 10\%$ predicted**; 3-tier z-score severity ($-1.65$, $-2.5$, $-4.0$) | Eliminates age/sex bias of fixed % predicted and baseline-inflated BDR errors |
+| **GLI Global 2022 & ATS Race Statement** [@bowerman_2023; @bhakta_2023] | Spirometry Reference Equations | Recommends **race-neutral GLI Global** reference equations across populations | Removes race-based correction factors that historically normalized structural lung disparities |
+| **VBG vs. ABG Meta-Analysis** [@byrne_2014] | Acute Blood Gas Assessment | Venous pH tracks arterial pH within **0.03--0.04 units**; $\text{PvCO}_2 < 45\text{ mmHg}$ excludes hypercapnia (~100% NPV); $\text{PvO}_2$ invalid | Safely reduces painful arterial sticks for pH and $\text{CO}_2$ screening; preserves ABG for $\text{PaO}_2$ |
+| **Lung Auscultation & Airway Exam Reviews** [@bohadana_2014; @straus_2000] | Bedside Physical Diagnosis | Forced expiratory time $\ge 9\text{ s}$ (LR+ 4.1) & early inspiratory crackles/wheeze aid detection, but exam alone misses mild--moderate obstruction | Mandates objective spirometry rather than auscultation alone to confirm airflow limitation |
+| **ERS 2020 & CHEST Chronic Cough Guidelines** [@morice_2020; @irwin_2018; @kahrilas_2016] | Chronic Cough (>8 wk) | Sequential trait-based workup; **negative RCT evidence** for empiric PPI in cough without heartburn; gabapentin/low-dose morphine for RCC | Curbs futile blind PPI prescribing; shifts refractory cough toward neuromodulation |
+| **Fleischner Society 2024 Glossary** [@bankier_2024] | Thoracic Imaging Terminology | Standardizes 100+ CT descriptors (ground-glass, consolidation, honeycombing, air trapping) | Ensures seamless physiologic-radiologic communication (detailed in `thoracic_imaging.qmd`) |
+
+: Core technical standards and diagnostic performance evidence underpinning foundational respiratory medicine. {#tbl-resp-evidence .striped .hover tbl-colwidths="[22,18,32,28]"}
+
+### Four High-Stakes Contemporary Controversies
+
+1. **Obstructive Threshold — $\text{FEV}_1/\text{FVC} < \text{LLN}$ (ERS/ATS) Versus Fixed Ratio $< 0.70$ (GOLD):** GOLD 2025 retains the post-bronchodilator fixed ratio $< 0.70$ for its global simplicity in primary care and its alignment with historical clinical trial enrollment [@gold_2025]. ERS/ATS 2022 strongly favors the statistically grounded **LLN ($z < -1.645$)** to prevent over-diagnosing healthy elderly adults and under-diagnosing young adults [@stanojevic_2022]. *Pragmatic reconciliation:* When a patient falls into the **discordant zone** (e.g., an asymptomatic 76-year-old with $\text{FEV}_1/\text{FVC} = 0.68$ but $\text{LLN} = 0.64$, or a symptomatic 30-year-old smoker with $\text{FEV}_1/\text{FVC} = 0.72$ but $\text{LLN} = 0.76$), never treat a number in isolation---integrate symptom burden, smoking/TB exposure, DLCO/HRCT emphysema, and longitudinal trajectory.
+2. **Elimination of Race Correction in Spirometry (GLI Global 2022):** Historical spirometry applied race-specific scaling factors (typically lowering predicted FVC/$\text{FEV}_1$ by 10--15% for Black and Southeast Asian populations), implicitly treating socioeconomic, nutritional, and environmental lung-growth disparities as immutable genetic differences. In 2023, the ATS formally endorsed **race-neutral GLI Global equations** [@bowerman_2023; @bhakta_2023]. While promoting health equity and earlier recognition of restrictive disease, transitioning to race-neutral equations increases the proportion of Southeast Asian and Black adults classified with low FVC/PRISm, requiring careful clinical correlation before excluding patients from surgical resection or employment eligibility.
+3. **Empiric Proton Pump Inhibitors in Chronic Cough Without Reflux Symptoms:** Historically, clinicians routinely prescribed 8--12 weeks of high-dose PPIs for unexplained chronic cough. Subsequent randomized controlled trials and meta-analyses demonstrated **no statistically significant benefit over placebo** when patients lacked classic peptic symptoms (heartburn, regurgitation) or objective acid exposure [@kahrilas_2016; @morice_2020]. Current ERS and CHEST guidelines explicitly recommend **against** routine empiric PPIs in non-reflux chronic cough, reserving acid suppression strictly for patients with concomitant reflux symptoms.
+4. **Neuromodulators in Refractory Chronic Cough (RCC):** When structural, infectious, inflammatory, and drug causes have been exhaustively excluded, persistent cough often reflects **central and peripheral vagal hypersensitivity**. Randomized trials demonstrate significant cough-specific quality-of-life gains with **gabapentin** [@ryan_2012] and **low-dose slow-release morphine** (5--10 mg twice daily) [@morice_2020], alongside non-pharmacologic speech pathology therapy; newer P2X3 receptor antagonists (gefapixant) reduce cough frequency modestly at the expense of frequent dysgeusia and remain unavailable in Indonesia. Careful titration, sedation counseling, and periodic reassessment for weaning are mandatory.
+
+### Four Master Bedside Algorithms
+
+The four algorithms below synthesize every major physiological and diagnostic workflow in this chapter into rapid bedside reference pathways (@fig-alg-hypoxemia through @fig-alg-chronic-dyspnea).
+
+```{mermaid}
+%%| label: fig-alg-hypoxemia
+%%| fig-cap: "Algorithm 1 -- Mechanistic localization of hypoxemia using the alveolar--arterial (A--a) oxygen gradient, PaCO2, and PaO2 responsiveness to supplemental 100% FiO2."
+flowchart LR
+  H1["Confirmed Hypoxemia<br/>PaO2 < 60 or SpO2 < 90%<br/>Verify Waveform & Co-Ox"] --> H2["Compute PAO2 & A--a<br/>Compare vs. Age/4 + 4"]
+  H2 -->|"Normal A--a Gradient"| H3{"PaCO2 Elevated?"}
+  H2 -->|"Widened A--a Gradient"| H4["Trial High FiO2<br/>Observe PaO2 Rise"]
+  H3 -->|"Yes (PaCO2 > 45)"| H5["Alveolar Hypoventilation<br/>Check Drive, Nerves, Pump<br/>Restore Ventilation!"]
+  H3 -->|"No (PaCO2 Low/Norm)"| H6["Low Inspired PiO2<br/>High Altitude or<br/>Hypoxic Gas Mixture"]
+  H4 -->|"Brisk PaO2 Rise"| H7["V/Q Mismatch or Diffusion<br/>COPD, Asthma, PE, ILD<br/>Early Pneumonia/Edema"]
+  H4 -->|"Minimal / Refractory"| H8["Right-to-Left Shunt<br/>ARDS, Lobar Consolidation<br/>PFO/AVM, HPS -> Recruit/PEEP"]
+```
+
+```{mermaid}
+%%| label: fig-alg-pft-dlco
+%%| fig-cap: "Algorithm 2 -- Comprehensive ERS/ATS 2022 PFT, lung volume (TLC), and Hb-adjusted DLCO etiologic differentiation tree."
+flowchart LR
+  P1["Spirometry Pattern<br/>Check FEV1/FVC vs. LLN"] --> P2["Obstructive<br/>FEV1/FVC < LLN"]
+  P1 --> P3["Preserved Ratio<br/>FVC < LLN"]
+  P1 --> P4["Normal Spirometry<br/>FEV1/FVC & FVC >= LLN"]
+  P2 --> P5["Check TLC & DLCO<br/>High/Norm DLCO = Asthma<br/>Low DLCO = Emphysema<br/>Low TLC = Mixed Defect"]
+  P3 --> P6{"TLC < LLN?"}
+  P6 -->|"Yes (True Restriction)"| P7["Check DLCO & KCO<br/>Low DLCO = Parenchymal ILD<br/>Norm DLCO + High KCO = Chest Wall/NM<br/>High DLCO = Acute DAH"]
+  P6 -->|"No (TLC >= LLN)"| P8["PRISm or Pseudo-Restriction<br/>Check RV/TLC for Air Trapping<br/>Follow Serial Spirometry"]
+  P4 --> P9["Check DLCO if Dyspneic<br/>Isolated Low DLCO = PH, CTEPH,<br/>Early ILD, CPFE, or Anemia"]
+```
+
+```{mermaid}
+%%| label: fig-alg-chronic-cough
+%%| fig-cap: "Algorithm 3 -- Indonesian TB-first and stepwise diagnostic-therapeutic pathway for persistent and chronic cough (>= 2--8 weeks)."
+flowchart LR
+  C1["Adult Cough >= 2 Weeks<br/>(Indonesian Setting)"] --> C2["Mandatory Step 1 Audit<br/>CXR + Sputum Xpert MTB/RIF<br/>Stop ACEi & Smoking"]
+  C2 -->|"TB Pos or Abn CXR"| C3["Directed Management<br/>OAT if Active TB<br/>HRCT/Bronch if Mass/PTLD"]
+  C2 -->|"TB Neg & Norm CXR<br/>ACEi Stopped"| C4["Step 2 Sequential Trials<br/>1. UACS -> Nasal Steroid<br/>2. CVA/NAEB -> Spiro + ICS"]
+  C4 -->|"Resolved"| C5["Confirm Trait Diagnosis<br/>Maintain Minimal Effective Tx"]
+  C4 -->|"Persistent > 8 Weeks"| C6["Reflux Symptoms Present?<br/>Yes -> Selective PPI Trial<br/>No -> Skip PPI! Do HRCT<br/>Consider RCC / Gabapentin"]
+```
+
+```{mermaid}
+%%| label: fig-alg-chronic-dyspnea
+%%| fig-cap: "Algorithm 4 -- Tiered cardiopulmonary and systemic diagnostic pathway for chronic dyspnea (> 4 weeks)."
+flowchart LR
+  D1["Chronic Dyspnea > 4 Wk<br/>History, Exam & mMRC"] --> D2["Tier 1 Foundational Panel<br/>CBC, TSH, ECG, CXR, BNP<br/>Spirometry + Walk SpO2"]
+  D2 -->|"Abnormal Signal"| D3["Tier 2 Directed Workup<br/>Heart -> Echo (TTE)<br/>Lung -> HRCT + TLC/DLCO<br/>Vascular -> TTE + V/Q Scan"]
+  D2 -->|"All Tier 1 Normal"| D4["Tier 2 Functional Screen<br/>6MWT Desaturation Check<br/>Full PFT + DLCO + TTE"]
+  D3 --> D5["Targeted Therapy<br/>Cross-Ref Subspecialty<br/>Chapter in Curriculum"]
+  D4 -->|"Still Unexplained"| D6["Tier 3 Gold Standard<br/>CPET to Separate Cardiac,<br/>Ventilatory, Vascular, or<br/>Deconditioning Limits"]
+```
+
+---
+
+## Clinical Synthesis and Mastery {#sec-resp-mastery}
+
+### Five Applied Clinical Cases (ED, Clinic, and Inpatient Ward)
+
+Work through each scenario independently before opening the mechanistic analysis.
+
+::: {.callout-tip collapse="true" title="Case 1: The Drowsy Post-Operative Patient on Room Air (ED / Ward)"}
+**Vignette:** A 32-year-old man (otherwise healthy) becomes somnolent 2 hours after receiving repeated intravenous morphine boluses for post-appendectomy pain. Respiratory rate is 7 breaths/min, chest auscultation is clear bilaterally, and $\text{SpO}_2$ is 86% on room air at sea level. ABG reveals: pH 7.24, $\text{PaCO}_2$ 68 mmHg, $\text{PaO}_2$ 54 mmHg, $\text{HCO}_3^-$ 28 mEq/L.
+
+**Mechanistic Analysis:**
+1. Calculate $P_A\text{O}_2 = 150 - (1.25 \times 68) = 150 - 85 = 65\text{ mmHg}$.
+2. Calculate $A\text{--}a\text{ gradient} = 65 - 54 = 11\text{ mmHg}$.
+3. Compare against age-adjusted ULN $= (32 / 4) + 4 = 12\text{ mmHg}$.
+4. **Synthesis:** The $A\text{--}a$ gradient is **normal** ($11 \le 12\text{ mmHg}$) alongside acute uncompensated respiratory acidosis ($\text{PaCO}_2 = 68\text{ mmHg}$). This proves **pure alveolar hypoventilation** from opioid-induced medullary depression with intact lung parenchyma.
+5. **Pitfall Avoided:** Simply placing the patient on a 4 L/min nasal cannula would raise $\text{SpO}_2$ to 99% while allowing $\text{PaCO}_2$ to climb toward lethal hypercapnic arrest. Definitive management is **intravenous naloxone** (titrated to restore respiratory rate) plus close airway/ventilatory monitoring.
+:::
+
+::: {.callout-tip collapse="true" title="Case 2: Progressive Dyspnea With Restriction and a Surprising DLCO (Outpatient Clinic)"}
+**Vignette:** A 58-year-old woman presents with 6 months of progressive exertional dyspnea and orthopnea that worsens abruptly whenever she lies supine or wades into chest-deep water. Chest radiograph shows low lung volumes with clear parenchyma and no interstitial markings. Full PFTs reveal: FVC 58% predicted ($z = -3.1$), $\text{FEV}_1/\text{FVC}$ 84% ($z = +0.8$), TLC 61% predicted ($z = -2.9$), and **Hb-adjusted DLCO 92% predicted ($z = -0.5$)** with $K_{\text{CO}}$ 138% predicted.
+
+**Mechanistic Analysis:**
+1. **Ventilatory Pattern:** Preserved $\text{FEV}_1/\text{FVC}$ with $\text{TLC} < \text{LLN}$ confirms a **moderate true restrictive ventilatory defect**.
+2. **DLCO Discrimination:** Because **DLCO is completely normal (92%)** and $K_{\text{CO}}$ is elevated (138%), the alveolar--capillary membrane is structurally intact---effectively **excluding parenchymal ILD** (which would depress DLCO markedly).
+3. **Synthesis:** True restriction + normal DLCO + supine/immersion orthopnea localizes the lesion to **extrapulmonary bellows restriction**, specifically **bilateral diaphragmatic weakness / neuromuscular disease** (e.g., myasthenia gravis, motor neuron disease, or phrenic neuropathy) or severe chest wall deformity.
+4. **Next Step:** Measure **supine versus upright FVC** (a drop > 15--20% supine is diagnostic of diaphragm weakness), obtain **MIP/MEP**, perform diaphragm ultrasonography (`thoracic_usg.qmd`), and initiate neuromuscular evaluation rather than empirically starting antifibrotics or systemic steroids for "ILD."
+:::
+
+::: {.callout-tip collapse="true" title="Case 3: 'New-Onset Severe Asthma' Refractory to Salbutamol Two Months After ICU Discharge"}
+**Vignette:** A 45-year-old man who required 14 days of endotracheal intubation in the ICU 2 months ago for dengue shock syndrome with ARDS returns to the pulmonology clinic with progressive exertional dyspnea and "wheezing" unresponsive to high-dose budesonide--formoterol and nebulized salbutamol. Office spirometry shows $\text{FEV}_1/\text{FVC} = 0.74$, severely reduced PEF (36% predicted), and a flow--volume loop that is **abruptly flattened into horizontal plateaus on BOTH expiration and inspiration**.
+
+**Mechanistic Analysis:**
+1. **Loop Localization:** Symmetrical truncation of both the expiratory and inspiratory limbs ("box-like" flow--volume loop) is the pathognomonic signature of **fixed upper/central airway obstruction** [@miller_1973].
+2. **Clinical Synthesis:** Combined with prolonged endotracheal intubation 2 months earlier, the diagnosis is **post-intubation tracheal stenosis** (cuff-induced circumferential mucosal ischemia and cicatricial scarring). The "wheeze" heard by prior clinicians was actually central **stridor / monophonic large-airway noise**.
+3. **Critical Action:** Stop escalating asthma medications immediately! Obtain a **dedicated neck/chest CT with virtual airway reconstruction** and arrange urgent **interventional pulmonology / ENT flexible bronchoscopy** for bronchoscopic dilation, laser/cryotherapy, or surgical tracheal resection.
+:::
+
+::: {.callout-tip collapse="true" title="Case 4: Ten Weeks of Dry Cough Treated Blindly as GERD in an Indonesian Outpatient"}
+**Vignette:** A 42-year-old Indonesian man presents for a third clinic visit with a 10-week persistent dry cough and mild afternoon fatigue. At prior clinics he was prescribed omeprazole 20 mg BID and cetirizine 10 mg daily for 8 weeks without any imaging. On detailed audit, he has been taking **captopril 25 mg TID** for hypertension for 4 months, and his older brother recently started anti-TB therapy in the same household.
+
+**Mechanistic Analysis:**
+1. **Dual Indonesian Stewardship Failures:** First, in a high-TB-burden setting with a household TB contact and 10 weeks of cough, empiric GERD/UACS therapy without a **chest radiograph and sputum Xpert MTB/RIF** violates the Indonesian TB-first golden rule [@kemenkes_tb_2020]. Second, the patient lacked reflux symptoms (making empiric PPI non-evidence-based [@kahrilas_2016]) while taking an unflagged **ACE inhibitor (captopril)**---a premier reversible cause of chronic dry cough.
+2. **Immediate Action Plan:** (a) Order **PA chest radiograph** and **sputum Xpert MTB/RIF** today (using induced sputum if non-productive); (b) **Discontinue captopril immediately** and substitute an ARB (e.g., candesartan or valsartan); (c) Stop futile omeprazole/cetirizine; (d) If active TB is ruled out, reassess cough at 4 weeks post-ACEi withdrawal before pursuing spirometry for CVA/NAEB.
+:::
+
+::: {.callout-tip collapse="true" title="Case 5: Hemoptysis, Restrictive Physiology, and a 'Supranormal' DLCO of 135%"}
+**Vignette:** A 34-year-old woman with systemic lupus erythematosus (SLE) presents with 4 days of worsening dyspnea, mild blood-streaked sputum, and a drop in hemoglobin from 11.4 to 8.6 g/dL. Chest imaging shows bilateral patchy perihilar ground-glass opacities. Bedside spirometry and PFTs obtained before bronchoscopy reveal a mild restrictive defect (TLC 74% predicted) with an **Hb-adjusted DLCO of 135% predicted** (compared to 88% six months ago).
+
+**Mechanistic Analysis:**
+1. **Physiological Paradox Solved:** Normally, alveolar filling and restriction depress gas transfer. Here, however, **extravasated red blood cells pooled inside the alveolar spaces** expose vast quantities of free intra-alveolar hemoglobin directly to inhaled carbon monoxide during the 10-second single-breath hold. Because CO binds this stagnant alveolar hemoglobin avidly, measured CO uptake surges artificially, driving **DLCO $> 120\%$ predicted** (or $> 30\%$ rise over baseline) [@stanojevic_2022].
+2. **Clinical Verdict:** Falling hemoglobin + bilateral ground-glass opacities + acutely elevated DLCO in an SLE patient confirms **diffuse alveolar hemorrhage (DAH)** until proven otherwise---a pulmonary--rheumatologic emergency requiring urgent bronchoalveolar lavage (progressively bloodier aliquots + hemosiderin-laden macrophages), high-dose pulse methylprednisolone, and rapid exclusion of infectious mimics (`systemic_vasculitis_dah_drug_occupational.qmd`).
+:::
+
+### 10-Domain Respiratory Physiology & Diagnostic Safety Checklist
+
+| Domain | Verification Item | Consequence of Omission |
+| :--- | :--- | :--- |
+| **1. Airway First** | Exclude stridor, vocal change, and flattened flow--volume loops before diagnosing asthma | Missed tracheal stenosis or compressive goiter leading to sudden asphyxiation |
+| **2. Oximetry Integrity** | Inspect plethysmographic waveform; consider CO-Hb (99% false) or Met-Hb (85% fixed) | Delayed recognition of lethal dyshemoglobinemia or occult hypoxemia in dark skin |
+| **3. $A\text{--}a$ Calculation** | Compute $P_A\text{O}_2$ and age-adjusted $A\text{--}a$ gradient on every hypoxemic ABG | Treating pure hypoventilation with oxygen alone while $\text{PaCO}_2$ climbs |
+| **4. Shunt Recognition** | Test $\text{PaO}_2$ responsiveness to high $\text{FiO}_2$ when hypoxemia persists | Futile nasal cannula escalation instead of PEEP/recruitment or anatomic shunt workup |
+| **5. Oxygen Stewardship** | Prescribe explicit $\text{SpO}_2$ targets (92--96% standard; 88--92% $\text{CO}_2$-retention risk) | Hyperoxic absorption atelectasis or acute hypercapnic coma in COPD/OHS |
+| **6. VBG Boundaries** | Use VBG for pH and $\text{PvCO}_2 < 45$ rule-out; NEVER use $\text{PvO}_2$ as $\text{PaO}_2$ | Catastrophic underestimation of hypoxemia or miscalculated $A\text{--}a$ gradient |
+| **7. ERS/ATS 2022 PFTs** | Apply LLN ($z < -1.645$), BDR $> 10\%$ predicted, and require TLC for true restriction | Misclassifying elderly normal lungs as COPD or COPD air trapping as ILD |
+| **8. DLCO Integration** | Correct DLCO for Hb; compare $K_{\text{CO}}$; recognize isolated low vs. elevated (DAH) DLCO | Missing early PAH/CTEPH, extrapulmonary neuromuscular weakness, or acute DAH |
+| **9. Indonesian TB-First** | Order CXR + Xpert MTB/RIF for all cough $\ge$ 2 wk and audit captopril/ACEi early | Ongoing household TB transmission and months of futile empiric PPI/antihistamine use |
+| **10. Regional Pragmatism** | Pair portable spirometry with CXR + 6MWT exertional oximetry when TLC/DLCO unavailable | Failure to triage occult fibrotic ILD or Group 3 PH to tertiary referral centers |
+
+: Ten-domain clinical physiology and diagnostic safety checklist for respiratory evaluations. {#tbl-resp-safety-checklist .striped .hover tbl-colwidths="[20,44,36]"}
+
+### Board-Style Single Best Answer (SBA) Self-Assessment (ABIM / PAPDI Level)
+
+::: {.callout-note collapse="true" title="Question 1 — Alveolar Gas Equation & Mixed Hypoxemia Mechanism"}
+A 68-year-old woman with severe COPD and chronic pain is brought to the ED with somnolence after taking extra tramadol and clonazepam. On room air at sea level, her ABG shows: pH 7.26, $\text{PaCO}_2$ 64 mmHg, $\text{PaO}_2$ 42 mmHg, $\text{HCO}_3^-$ 28 mEq/L. Which physiological mechanism best explains her hypoxemia?
+
+- **A.** Pure alveolar hypoventilation with normal lung parenchyma
+- **B.** Alveolar hypoventilation combined with intrinsic $\dot{V}/\dot{Q}$ mismatch or shunt
+- **C.** Low inspired oxygen tension ($\text{PiO}_2$) alone
+- **D.** Pure diffusion limitation without ventilatory failure
+- **E.** Methemoglobinemia causing optical saturation artifact
+
+**Answer: B**
+
+- **B (Correct):** On room air at sea level, $P_A\text{O}_2 = 150 - (1.25 \times 64) = 150 - 80 = 70\text{ mmHg}$. Measured $A\text{--}a\text{ gradient} = 70 - 42 = 28\text{ mmHg}$. Her age-adjusted ULN is $(68 / 4) + 4 = 21\text{ mmHg}$. Because the $A\text{--}a$ gradient is **widened** ($28 > 21\text{ mmHg}$) alongside marked hypercapnia ($\text{PaCO}_2 = 64\text{ mmHg}$), she has *both* acute alveolar hypoventilation AND underlying intrinsic gas-exchange impairment ($\dot{V}/\dot{Q}$ mismatch from COPD or aspiration).
+- **A (Incorrect):** Pure hypoventilation produces a *normal* age-adjusted $A\text{--}a$ gradient ($\le 21\text{ mmHg}$).
+- **C (Incorrect):** Sea-level room air has normal $\text{PiO}_2$ (~150 mmHg), and low $\text{PiO}_2$ causes respiratory alkalosis (low $\text{PaCO}_2$), not hypercapnia.
+- **D (Incorrect):** Diffusion limitation does not explain a $\text{PaCO}_2$ of 64 mmHg because $\text{CO}_2$ diffuses ~20 times faster than $\text{O}_2$.
+- **E (Incorrect):** Methemoglobinemia alters pulse oximetry ($\text{SpO}_2$ ~85%) while typically preserving arterial $\text{PaO}_2$ on ABG.
+:::
+
+::: {.callout-note collapse="true" title="Question 2 — ERS/ATS 2022 Bronchodilator Responsiveness (BDR) Calculation"}
+A 55-year-old man undergoes spirometry. His GLI predicted $\text{FEV}_1$ is 3.00 L. Pre-bronchodilator $\text{FEV}_1$ is 1.50 L, and post-bronchodilator $\text{FEV}_1$ after 400 mcg salbutamol is 1.74 L ($\Delta\text{FEV}_1 = +240\text{ mL}$). According to the 2022 ERS/ATS technical standard, how should his bronchodilator responsiveness be interpreted?
+
+- **A.** Positive BDR, because $\text{FEV}_1$ increased by 16% and $> 200\text{ mL}$ from baseline
+- **B.** Negative BDR, because $\Delta\text{FEV}_1$ is only 8.0% of the predicted value ($\le 10\%$ predicted)
+- **C.** Positive BDR, because any absolute gain $> 200\text{ mL}$ confirms asthma
+- **D.** Indeterminate until TLC is measured by body plethysmography
+- **E.** Positive BDR only if FVC simultaneously decreases by $> 10\%$
+
+**Answer: B**
+
+- **B (Correct):** Under the ERS/ATS 2022 standard [@stanojevic_2022], BDR is calculated relative to the **predicted value**: $(1.74 - 1.50) / 3.00 \times 100 = 0.24 / 3.00 \times 100 = 8.0\%$. Because this is $\le 10\%$ of predicted, BDR is **negative**.
+- **A (Incorrect):** Reflects the retired 2005 ATS/ERS baseline-referenced formula ($0.24 / 1.50 = 16\%$), which ERS/ATS 2022 replaced precisely because severely low baseline values artificially inflate percent change.
+- **C (Incorrect):** Absolute volume change alone without referencing predicted size is no longer a valid standalone criterion, nor does positive BDR alone differentiate asthma from COPD.
+- **D (Incorrect):** BDR is a spirometric index independent of TLC measurement.
+- **E (Incorrect):** Positive BDR requires an *increase* ($> 10\%$ predicted) in either $\text{FEV}_1$ or FVC, not a decrease.
+:::
+
+::: {.callout-note collapse="true" title="Question 3 — Flow--Volume Loop Localization of Central Airway Obstruction"}
+A 50-year-old woman develops progressive inspiratory stridor and dyspnea 3 days after total thyroidectomy for a large multinodular goiter. Spirometry demonstrates a normal expiratory curve (PEF 92% predicted) but a sharply truncated, flat horizontal plateau across the entire inspiratory loop. What is the most likely anatomic lesion?
+
+- **A.** Peripheral small-airway bronchoconstriction (acute asthma)
+- **B.** Variable intrathoracic tracheal obstruction (tracheomalacia)
+- **C.** Variable extrathoracic upper airway obstruction (bilateral recurrent laryngeal nerve injury)
+- **D.** Fixed upper airway obstruction (circumferential tracheal stenosis)
+- **E.** Parenchymal interstitial lung disease
+
+**Answer: C**
+
+- **C (Correct):** Flattening of *only* the inspiratory limb with a preserved expiratory limb defines **variable extrathoracic UAO** [@miller_1973]. During inspiration, sub-atmospheric intraluminal pressure draws the flaccid paralyzed vocal folds (post-thyroidectomy bilateral recurrent laryngeal nerve injury) inward; during expiration, positive airway pressure pushes them open.
+- **A (Incorrect):** Asthma causes upward concavity (scooping) of the descending *expiratory* limb.
+- **B (Incorrect):** Variable *intrathoracic* obstruction flattens the *expiratory* limb (positive pleural compression) while sparing inspiration.
+- **D (Incorrect):** Fixed UAO flattens *both* inspiratory and expiratory limbs symmetrically into a box.
+- **E (Incorrect):** ILD narrows the entire volume footprint ("witch's hat") without producing inspiratory plateau truncation.
+:::
+
+::: {.callout-note collapse="true" title="Question 4 — Oxygen Delivery ($DO_2$) Quantitative Physiology"}
+A hospitalized patient with chronic kidney disease and occult GI bleeding has Hb 6.5 g/dL, cardiac output 5.0 L/min, $\text{SaO}_2$ 97%, and $\text{PaO}_2$ 95 mmHg on room air. Which single intervention produces the greatest increase in systemic arterial oxygen content ($Ca\text{O}_2$) and delivery ($DO_2$)?
+
+- **A.** Applying a non-rebreather mask to raise $\text{PaO}_2$ to 350 mmHg ($\text{SaO}_2$ 100%)
+- **B.** Transfusing packed red blood cells to raise hemoglobin from 6.5 to 9.0 g/dL
+- **C.** Administering sodium bicarbonate to shift the oxyhemoglobin curve leftward
+- **D.** Administering inhaled salbutamol to reduce airway resistance
+- **E.** Increasing respiratory rate to lower $\text{PaCO}_2$ from 40 to 28 mmHg
+
+**Answer: B**
+
+- **B (Correct):** Hemoglobin-bound oxygen accounts for ~98% of $Ca\text{O}_2 = (1.34 \times \text{Hb} \times \text{SaO}_2) + (0.003 \times \text{PaO}_2)$. Raising Hb from 6.5 to 9.0 g/dL increases $Ca\text{O}_2$ from $8.73$ to $11.98\text{ mL/dL}$ (+37% increase in $DO_2$).
+- **A (Incorrect):** Raising $\text{PaO}_2$ from 95 to 350 mmHg only increases dissolved $\text{O}_2$ from $0.29$ to $1.05\text{ mL/dL}$ and $\text{SaO}_2$ by 3%, yielding a modest ~12% gain while exposing the patient to hyperoxic toxicity.
+- **C (Incorrect):** Shifting the curve leftward impairs oxygen *unloading* at peripheral tissues without meaningfully raising already near-maximal arterial saturation.
+- **D & E (Incorrect):** Neither bronchodilation nor hyperventilation increases hemoglobin mass or oxygen content substantially when $\text{SaO}_2$ is already 97%.
+:::
+
+::: {.callout-note collapse="true" title="Question 5 — Pulse Oximetry Dissociation (Methemoglobinemia)"}
+Ten minutes after receiving topical benzocaine spray for flexible bronchoscopy, a 39-year-old man becomes acutely dyspneic and slate-gray cyanotic. His $\text{SpO}_2$ drops to 85% and fails to rise despite 15 L/min oxygen via non-rebreather mask. Arterial blood appears dark chocolate-brown, and standard ABG reports: pH 7.46, $\text{PaCO}_2$ 31 mmHg, $\text{PaO}_2$ 290 mmHg. What is the definitive diagnostic test and first-line antidote?
+
+- **A.** CT pulmonary angiography and intravenous heparin
+- **B.** Multi-wavelength co-oximetry and intravenous methylene blue
+- **C.** Repeat ABG on room air and hyperbaric oxygen therapy
+- **D.** Bronchoalveolar lavage and pulse methylprednisolone
+- **E.** Transthoracic bubble echocardiography and surgical closure
+
+**Answer: B**
+
+- **B (Correct):** Benzocaine-induced **methemoglobinemia** classically produces cyanosis unresponsive to oxygen, chocolate-brown blood, a fixed $\text{SpO}_2$ plateau at ~85%, and a wide **saturation gap** (normal/high $\text{PaO}_2$ of 290 mmHg on ABG despite low $\text{SpO}_2$). **Co-oximetry** confirms elevated Met-Hb%, and **intravenous methylene blue** (1--2 mg/kg) reduces $\text{Fe}^{3+}$ back to $\text{Fe}^{2+}$ (check G6PD status when possible).
+- **A & E (Incorrect):** Both PE and anatomic right-to-left shunt cause low arterial $\text{PaO}_2$, not a $\text{PaO}_2$ of 290 mmHg.
+- **C (Incorrect):** Hyperbaric oxygen is used for severe carbon monoxide poisoning (where $\text{SpO}_2$ reads falsely *high* ~99%, not 85%).
+- **D (Incorrect):** Treats DAH, which does not present abruptly 10 minutes after topical benzocaine with chocolate-brown blood and $\text{PaO}_2$ 290 mmHg.
+:::
+
+::: {.callout-note collapse="true" title="Question 6 — Isolated Low DLCO With Preserved Spirometry and Lung Volumes"}
+A 47-year-old woman with limited cutaneous systemic sclerosis (scleroderma) reports 8 months of progressive exertional dyspnea. Full PFTs reveal: $\text{FEV}_1/\text{FVC}$ 79% (normal), $\text{FEV}_1$ 94% predicted, FVC 92% predicted, TLC 91% predicted, and Hb-adjusted **DLCO 46% predicted ($z = -3.8$)**. Chest HRCT shows no pulmonary fibrosis or emphysema. Which diagnosis is most strongly suggested?
+
+- **A.** Extrapulmonary chest wall restriction from skin tightening
+- **B.** Early pulmonary arterial hypertension (WHO Group 1 PAH)
+- **C.** Uncomplicated cough-variant asthma
+- **D.** Diffuse alveolar hemorrhage
+- **E.** Preserved Ratio Impaired Spirometry (PRISm)
+
+**Answer: B**
+
+- **B (Correct):** **Isolated severely reduced DLCO** in the setting of normal spirometry, normal TLC, normal hemoglobin, and clear parenchyma on HRCT is the hallmark physiological signature of **pulmonary vascular disease**---particularly Group 1 PAH in systemic sclerosis (or CTEPH) [@humbert_2022; @stanojevic_2022].
+- **A (Incorrect):** Chest wall skin restriction reduces TLC while keeping DLCO normal or proportional to volume (high $K_{\text{CO}}$).
+- **C & D (Incorrect):** Both asthma and DAH are associated with *normal or elevated* DLCO, not 46% predicted.
+- **E (Incorrect):** PRISm requires reduced $\text{FEV}_1 < \text{LLN}$ with preserved $\text{FEV}_1/\text{FVC}$, whereas her $\text{FEV}_1$ is 94% predicted.
+:::
+
+::: {.callout-note collapse="true" title="Question 7 — Chronic Cough Stewardship in Indonesia"}
+A 54-year-old Indonesian man with type 2 diabetes mellitus presents to a Type C regional hospital with a 5-week dry cough and occasional scant sputum. He has no heartburn or nasal congestion and takes metformin and captopril. Physical exam is unremarkable. What is the single most appropriate initial management step?
+
+- **A.** Initiate an 8-week empiric trial of high-dose omeprazole for silent GERD
+- **B.** Obtain a chest radiograph and sputum Xpert MTB/RIF while discontinuing captopril in favor of an ARB
+- **C.** Prescribe low-dose budesonide--formoterol and reassess in 3 months
+- **D.** Defer chest radiography until cough duration exceeds 8 weeks per international chronic cough definitions
+- **E.** Initiate oral gabapentin 300 mg TID for cough hypersensitivity syndrome
+
+**Answer: B**
+
+- **B (Correct):** In Indonesia, any cough $\ge$ 2 weeks---especially in a diabetic patient (a major TB risk factor)---mandates immediate **chest radiography and sputum Xpert MTB/RIF** to exclude pulmonary TB [@kemenkes_tb_2020; @who_tb_2024], alongside immediate **discontinuation of captopril (ACEi)** and switching to an ARB.
+- **A (Incorrect):** Empiric PPIs show no benefit over placebo in chronic cough without reflux symptoms [@kahrilas_2016] and dangerously delay TB exclusion.
+- **C (Incorrect):** Starting ICS before ruling out active TB can mask or worsen tuberculous infection.
+- **D (Incorrect):** Waiting 8 weeks before TB screening in an endemic country with diabetes is an unsafe importation of low-TB Western timelines.
+- **E (Incorrect):** Gabapentin is reserved strictly for *refractory* chronic cough after all common and structural etiologies have been systematically excluded [@morice_2020].
+:::
+
+::: {.callout-note collapse="true" title="Question 8 — Peripheral VBG Versus ABG Evidence-Based Utility"}
+A 66-year-old man with known COPD presents with increased dyspnea and wheezing. His $\text{SpO}_2$ is 90% on 2 L/min nasal cannula with a crisp plethysmographic waveform, blood pressure is 132/78 mmHg, and peripheral perfusion is warm. A peripheral venous blood gas (VBG) shows: pH 7.38, $\text{PvCO}_2$ 41 mmHg, $\text{PvO}_2$ 38 mmHg, $\text{HCO}_3^-$ 24 mEq/L. Which interpretation is most accurate?
+
+- **A.** The patient has severe arterial hypoxemia requiring immediate intubation because $\text{PvO}_2$ is 38 mmHg
+- **B.** Arterial hypercapnia ($\text{PaCO}_2 > 45\text{ mmHg}$) is reliably excluded and arterial pH is approximately 7.41--7.42
+- **C.** The venous pH cannot be interpreted because venous and arterial pH typically differ by > 0.20 units
+- **D.** An arterial $A\text{--}a$ gradient can be accurately calculated by substituting $\text{PvO}_2$ for $\text{PaO}_2$
+- **E.** Immediate arterial puncture is mandatory despite hemodynamic stability and normal $\text{PvCO}_2$
+
+**Answer: B**
+
+- **B (Correct):** Per Byrne et al. [@byrne_2014], peripheral venous pH tracks arterial pH closely (arterial pH is ~0.03--0.04 units higher, so ~7.41--7.42 here), and a **$\text{PvCO}_2 < 45\text{ mmHg}$ carries ~98--100% negative predictive value to rule out arterial hypercapnia**. Combined with reliable $\text{SpO}_2$ 90% (on target 88--92% for COPD), an invasive ABG is unnecessary.
+- **A & D (Incorrect):** $\text{PvO}_2$ of 38 mmHg is a normal venous oxygen tension reflecting tissue extraction and *cannot* be equated to $\text{PaO}_2$ or used to calculate the $A\text{--}a$ gradient.
+- **C (Incorrect):** Venous and arterial pH differ by only ~0.03--0.04 units in non-shock states.
+- **E (Incorrect):** Routine ABG adds pain without altering management when VBG rules out hypercapnia/acidemia and pulse oximetry is reliable.
+:::
+
+::: {.callout-note collapse="true" title="Question 9 — Pseudo-Restriction Versus True Restriction on Regional Spirometry"}
+A 63-year-old male kretek smoker (40 pack-years) undergoes portable spirometry at a regional Indonesian hospital without body plethysmography. Results show: $\text{FEV}_1/\text{FVC} = 0.72$ (LLN 0.67), $\text{FEV}_1 = 64\%$ predicted ($z = -2.3$), $\text{FVC} = 66\%$ predicted ($z = -2.2$). Chest radiograph reveals hyperinflated lung fields with flattened hemidiaphragms and no interstitial opacities. What is the most accurate physiological interpretation?
+
+- **A.** Confirmed severe interstitial lung disease requiring immediate antifibrotic therapy
+- **B.** Possible restriction / PRISm pattern; severe air trapping (pseudo-restriction) from COPD cannot be excluded without TLC measurement
+- **C.** Normal age-adjusted lung function requiring no follow-up
+- **D.** Fixed upper airway obstruction requiring emergent tracheostomy
+- **E.** Isolated neuromuscular respiratory failure
+
+**Answer: B**
+
+- **B (Correct):** Reduced FVC and $\text{FEV}_1$ with a preserved $\text{FEV}_1/\text{FVC}$ ratio above LLN represents a **PRISm / possible restriction** pattern on spirometry [@stanojevic_2022; @wan_2021]. In a heavy smoker with radiographic hyperinflation and flattened diaphragms, **air trapping (elevated RV compressing FVC = pseudo-restriction)** is far more likely than true parenchymal restriction; confirming true restriction requires **$\text{TLC} < \text{LLN}$** via plethysmography.
+- **A (Incorrect):** Spirometry alone NEVER confirms true restriction or ILD, and his CXR shows hyperinflation rather than fibrosis.
+- **C (Incorrect):** Both $\text{FEV}_1$ ($z = -2.3$) and FVC ($z = -2.2$) are well below LLN ($-1.645$); PRISm carries elevated cardiopulmonary mortality and warrants smoking cessation and follow-up.
+- **D & E (Incorrect):** Neither matches radiographic hyperinflation and heavy smoking exposure without flow--volume plateau or supine orthopnea.
+:::
+
+### Core Textbooks and Foundational Guidelines
+
+| Reference | Domain & Role | Why It Belongs on Your Shelf |
+| :--- | :--- | :--- |
+| *West's Respiratory Physiology: The Essentials*, 11th ed. [@west_2021] | Core Gas-Exchange Physics | Gold-standard mechanistic exposition of West zones, $\dot{V}/\dot{Q}$ mismatch, shunt, and diffusion |
+| *Murray & Nadel's Textbook of Respiratory Medicine*, 7th ed. [@broaddus_2022] | Definitive Pulmonology Reference | Authoritative deep-dive into airway mechanics, PFTs, dyspnea, and pulmonary vascular biology |
+| *Harrison's Principles of Internal Medicine*, 21st ed. [@harrison_2022] | Internal Medicine Integration | Bridges respiratory symptoms (dyspnea, cough, hypoxia) with systemic multisystem medicine |
+| *Marino's The ICU Book*, 4th ed. [@marino] | Critical Care Oxygen Transport | Unmatched clarity on $Ca\text{O}_2$, $DO_2$, $A\text{--}a$ gradients, and bedside respiratory mechanics |
+| **ERS/ATS 2022 PFT Technical Standard** [@stanojevic_2022] | Global PFT Interpretation | Current standard for LLN z-scores, BDR > 10% predicted, TLC, and DLCO reporting |
+| **ERS 2020 & CHEST Chronic Cough Guidelines** [@morice_2020; @irwin_2018] | Chronic Cough Evidence | Stepwise treatable-trait algorithms and negative RCT audit of blind PPI therapy |
+| **WHO Global TB Report 2024 & PNPK TB Kemenkes RI** [@who_tb_2024; @kemenkes_tb_2020] | Indonesian Epidemiologic Anchor | Defines the mandatory $\ge$ 2-week TB-first screening standard in high-burden settings |
+
+: Essential textbooks and clinical standards supporting foundational respiratory medicine. {#tbl-resp-references .striped .hover tbl-colwidths="[30,26,44]"}
+
+::: {.callout-important title="Dual Coding & Spaced Repetition Mastery Plan"}
+To convert passive reading into rapid bedside pattern recognition during ward rounds and PAPDI/ABIM board examinations, pair **visual dual coding** with **spaced active recall**:
+
+- **Day 1 (Sketch From Memory):** On a blank sheet, redraw @fig-flow-volume-loops (all 6 loop shapes) and @fig-oxyhb-shunt-vq (Bohr right/left shifts + V/Q vs. 30--50% shunt curves) without looking, labeling why *Ex-In* and *In-Ex* behave oppositely.
+- **Day 3 (Bedside Math Drill):** Calculate $P_A\text{O}_2$, age-adjusted $A\text{--}a$ gradient, ERS/ATS 2022 BDR (% predicted), and $Ca\text{O}_2$ on three real ward ABGs/spirometries until each takes under 60 seconds.
+- **Day 7 (DLCO & Indonesian Cough Audit):** Recite the DLCO matrix (emphysema vs. asthma, parenchymal vs. extrapulmonary restriction, isolated low DLCO, and **D-A-P-S** high DLCO) and audit every chronic cough patient in clinic against the **T-A-U-C-N-G** Indonesian staircase.
+- **Day 30 (Clinical Synthesis):** Re-attempt all 5 clinical cases and 9 board-style SBAs under timed conditions (90 seconds per question), cross-linking weak domains directly into the Wave 1--4 clinical chapters listed in @tbl-respirology-map.
+:::

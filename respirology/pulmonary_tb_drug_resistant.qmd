@@ -1,0 +1,823 @@
+# Drug-Resistant Pulmonary Tuberculosis (RR/MDR-TB, Pre-XDR, and XDR-TB): Molecular Resistance Diagnostics, All-Oral BPaLM/BPaL Regimens, and Active Drug-Safety Monitoring (aDSM) {#sec-dr-tb}
+
+::: {.callout-note appearance="simple"}
+## Four Critical Bedside Questions Before Initiating or Monitoring DR-TB Therapy
+
+1. **Has rapid fluoroquinolone drug susceptibility testing (Xpert MTB/XDR or Second-Line LPA) been dispatched to distinguish BPaLM from BPaL?** Never delay empiric BPaLM initiation while awaiting second-line molecular results in a patient with rifampicin-resistant TB (RR-TB); however, the sputum specimen for fluoroquinolone susceptibility must be sent *before* the first dose so that moxifloxacin can be dropped immediately (converting BPaLM to BPaL) if *gyrA*/*gyrB* resistance is detected [@who_drtb_2025; @who_handbook_2025].
+2. **Does the patient harbor an absolute exclusion to 6-month BPaLM/BPaL?** Screen explicitly for **pregnancy or breastfeeding**, **age under 14 years**, **severe extrapulmonary involvement** (central nervous system/meningeal, osteoarticular, or disseminated miliary disease), or **prior exposure exceeding 1 month** to bedaquiline, pretomanid, delamanid, or linezolid without confirmed susceptibility. Any single exclusion pivots therapy to the 6-month BDLLfxC, 9-month endTB/all-oral, or 18--20-month individualized regimen [@who_drtb_2025; @saukkonen_2025_ats].
+3. **Is the baseline Active TB Drug-Safety Monitoring (aDSM) bundle documented prior to Day 1?** Record a 12-lead ECG calculating **Fridericia-corrected QT (QTcF)**---never Bazett (QTcB) in tachycardic patients---alongside serum potassium ($\text{K}^+$), magnesium ($\text{Mg}^{2+}$), calcium ($\text{Ca}^{2+}$), complete blood count (CBC), liver transaminases, creatinine, visual acuity, and Ishihara color-vision plates before prescribing bedaquiline, moxifloxacin, clofazimine, or linezolid [@who_handbook_2025; @rautaharju_2009].
+4. **In people living with HIV (PLHIV) co-infected with DR-TB, is antiretroviral therapy (ART) free of efavirenz and zidovudine?** Efavirenz potently induces hepatic CYP3A4 and cuts steady-state bedaquiline exposure by roughly 50%, risking functional resistance and treatment failure; transition immediately to a **dolutegravir-based regimen (TLD)** and avoid zidovudine to prevent synergistic bone marrow suppression with linezolid [@svensson_2013_bdq_efv; @who_handbook_2025].
+:::
+
+## Physiological & Molecular Foundations of Mycobacterial Drug Resistance and Second-Line Toxicodynamics {#sec-dr-tb-pathophys}
+
+Unlike most Gram-negative pathogens that acquire multidrug resistance horizontally through conjugative plasmids or transposons, *Mycobacterium tuberculosis* evolves resistance exclusively through spontaneous chromosomal point mutations, insertions, or deletions selected under the pressure of suboptimal drug exposure [@harrison_2022; @who_catalogue_2023]. In a cavitary pulmonary lesion harboring $10^7$ to $10^9$ actively replicating bacilli, spontaneous mutations conferring resistance to rifampicin occur at a frequency of approximately $10^{-8}$ and to isoniazid at $10^{-6}$. When a patient receives functional monotherapy---whether through erratic adherence, gastrointestinal malabsorption, drug-drug interactions, or prescribing a single new agent onto a failing regimen---susceptible bacilli are eliminated while preexisting mutant subpopulations expand unchecked. Over the past decade, the clinical paradigm of drug-resistant tuberculosis (DR-TB) has undergone a historic revolution: toxic 18--24-month regimens anchored by painful daily aminoglycoside injections (kanamycin or capreomycin, which inflicted irreversible sensorineural deafness on up to one-quarter of treated patients) have been replaced by potent, **all-oral 6-month and 9-month regimens** built around novel diarylquinolines, nitroimidazoles, and oxazolidinones [@nyangwa_2022; @who_drtb_2022; @who_drtb_2025]. Mastery of modern DR-TB care requires tracing both the molecular lesions that disable antimycobacterial drugs and the off-target host cellular machinery that drives second-line toxicity.
+
+### Genetic Architecture of First- and Second-Line Resistance
+
+Each core antimycobacterial drug targets a vital housekeeping pathway within the tubercle bacillus, and the exact locus of chromosomal mutation dictates both the magnitude of phenotypic resistance (minimum inhibitory concentration, MIC) and clinically decisive patterns of cross-resistance [@who_catalogue_2023].
+
+* **Rifampicin (*rpoB* RRDR):** Rifampicin arrests transcription by binding the $\beta$-subunit of bacterial DNA-dependent RNA polymerase, encoded by *rpoB*. More than 95% of rifampicin-resistant isolates harbor missense mutations clustered within an 81-base-pair hotspot known as the **rifampicin resistance-determining region (RRDR)** (canonical *M. tuberculosis* codons 426--452, historically numbered 507--533 in *E. coli* coordinates), most famously **S450L (S531L)**, H445Y/D, and D435V [@who_catalogue_2023]. Conformational distortion of the binding pocket collapses rifampicin affinity across the entire rifamycin class. Because *rpoB* mutations impose an initial fitness cost, clinical MDR strains frequently co-evolve compensatory mutations in *rpoA* or *rpoC* that restore transcriptional velocity and community transmissibility.
+* **Isoniazid (*katG* vs. *inhA* Promoter):** Isoniazid is a prodrug that requires oxidative activation by the mycobacterial catalase-peroxidase enzyme (**KatG**) before forming an isonicotinoyl-NAD adduct that inhibits enoyl-acyl carrier protein reductase (**InhA**), halting mycolic acid cell-wall synthesis. Mutations in **katG** (predominantly **S315T**) narrow the heme-access channel enough to abolish isoniazid activation while preserving sufficient catalase activity to shield the bacillus from host macrophage oxidative bursts; the result is **high-level isoniazid resistance** that cannot be overcome by dose escalation [@who_catalogue_2023]. By contrast, mutations in the **inhA promoter** (most commonly **C-15T**) drive massive overexpression of the target enzyme InhA, titrating out the activated drug. This produces **low-level isoniazid resistance**---potentially overcome by high-dose isoniazid in selected older 9-month regimens---but crucially confers **cross-resistance to ethionamide and prothionamide**, structural thioamide analogues that share the exact same InhA target [@who_handbook_2025].
+* **Fluoroquinolones (*gyrA* and *gyrB* QRDR):** Third- and fourth-generation fluoroquinolones (levofloxacin and moxifloxacin) trap mycobacterial **DNA gyrase** (a heterotetramer encoded by *gyrA* and *gyrB*) in cleavage complexes, generating lethal double-stranded DNA breaks. Point mutations within the **quinolone resistance-determining region (QRDR)** of *gyrA* (especially codons **A90V** and **D94G/N/A**) prevent drug-enzyme stabilization. Single low-level mutations (e.g., A90V) may still retain partial susceptibility to high-dose moxifloxacin in salvage settings, whereas D94G or double *gyrA* mutations confer high-level pan-fluoroquinolone resistance that defines **Pre-XDR-TB** [@who_drtb_def_2021; @who_catalogue_2023]. Note that prior empirical fluoroquinolone prescriptions for undiagnosed "community-acquired pneumonia" in high-TB-burden settings like Indonesia accelerate *gyrA* selection and delay TB diagnosis [@chen_2011_fq].
+* **Bedaquiline and Clofazimine (*Rv0678* Efflux vs. *atpE* Target):** Bedaquiline exhibits dual bactericidal and sterilizing activity by binding the c-subunit of mycobacterial **F$_1$F$_0$ ATP synthase** (encoded by *atpE*), collapsing intracellular ATP generation even in metabolically dormant bacilli residing inside hypoxic caseating granulomas. Although high-level target mutations in *atpE* occur rarely in clinical practice, the predominant real-world driver of bedaquiline resistance is loss-of-function mutation in **Rv0678** (*mmpR5*), a transcriptional repressor of the **MmpL5/MmpS5 efflux pump** [@ismail_2021_rv0678]. When *Rv0678* is inactivated by frameshifts or point mutations, constitutive overexpression of the MmpL5 pump actively extrudes both **bedaquiline and clofazimine**, elevating MICs 4- to 16-fold and creating clinically devastating **bedaquiline--clofazimine cross-resistance** [@ismail_2021_rv0678; @who_catalogue_2023]. Alarmingly, *Rv0678* variants can emerge de novo during non-adherence or exist at baseline in patients previously exposed to clofazimine.
+* **Linezolid (*rrl* and *rplC*) and Nitroimidazoles (*ddn*, *fgd1*, *fbiA--D*):** Linezolid resistance remains uncommon globally but arises through target-site substitutions in the 23S ribosomal RNA gene (*rrl*, e.g., G2576T) or the 50S ribosomal protein L3 gene (*rplC*, T460C). Pretomanid and delamanid are bicyclic nitroimidazole prodrugs activated by the deazaflavin (F$_{420}$)-dependent nitroreductase **Ddn**; mutations disrupting *ddn* or F$_{420}$ cofactor synthesis (*fgd1*, *fbiA--D*) abolish prodrug activation and confer partial cross-resistance between pretomanid and delamanid [@who_catalogue_2023; @who_handbook_2025].
+
+### Pharmacodynamics and Host Toxicodynamics of Core Second-Line Agents
+
+Understanding why second-line antituberculosis drugs injure specific host organs allows clinicians to anticipate, grade, and reverse toxicity before permanent disability or fatal arrhythmia occurs.
+
+* **Bedaquiline Pharmacokinetics and the 5.5-Month Tail:** Bedaquiline is exquisitely lipophilic, distributes extensively into pulmonary macrophages and tissues, and undergoes hepatic oxidation via **CYP3A4** to its $N$-monodesmethyl metabolite (**M2**). Although M2 possesses roughly five-fold weaker antimycobacterial activity than the parent drug, it is a potent blocker of cardiac **hERG ($I_{Kr}$) potassium channels**. Because bedaquiline and M2 release slowly from peripheral tissue compartments, both exhibit an extraordinary **terminal elimination half-life of approximately 5.5 months** [@who_drtb_2022; @who_handbook_2025]. Two profound bedside consequences follow: first, **QTcF prolongation persists for weeks to months after bedaquiline is stopped**; second, if a patient abandons companion drugs early while bedaquiline lingers alone at sub-inhibitory concentrations, the bacillus experiences months of **functional monotherapy** that ruthlessly selects for *Rv0678* resistance.
+* **Pretomanid and Delamanid Dual-Phase Bactericidal Action:** Activated nitroimidazoles kill *M. tuberculosis* through two complementary mechanisms. Under aerobic conditions, they block the oxidation of hydroxymycolates to ketomycolates, dismantling the waxy mycobacterial cell envelope. Under hypoxic, non-replicating conditions inside necrotic cavities, intracellular reduction of the nitro group releases **reactive nitrogen species (nitric oxide, NO)**, poisoning bacterial respiratory enzymes and eradicating persister bacilli that ordinarily require 18 months of therapy to clear [@conradie_2020_nixtb; @who_handbook_2025].
+* **Linezolid Mitochondrial Ribosome Inhibition:** Linezolid binds the bacterial 50S ribosomal subunit to block assembly of the functional 70S initiation complex. Because human mitochondria evolved from ancestral endosymbiotic bacteria, **human mitochondrial ribosomes (mitoribosomes)** share close structural homology with prokaryotic 50S subunits. Prolonged linezolid exposure (>2--4 weeks) inhibits mitochondrial synthesis of cytochrome $c$ oxidase (Complex IV) and other oxidative phosphorylation subunits. Tissues with relentless metabolic turnover or high ATP demand fail first: **bone marrow erythroid/megakaryocytic precursors** (producing sideroblastic-like anemia, thrombocytopenia, and leukopenia), **long peripheral sensory axons and retinal ganglion cells of the optic nerve** (producing painful stocking-glove peripheral neuropathy and potentially irreversible toxic optic neuropathy), and **systemic aerobic metabolism** (precipitating high-anion-gap **lactic acidosis**) [@conradie_2022_zenix; @lan_2020_ipd]. Additionally, linezolid is a weak, reversible non-selective **monoamine oxidase (MAO) inhibitor**, risking serotonin syndrome if co-prescribed with selective serotonin reuptake inhibitors (SSRIs) or tramadol.
+* **Cardiac hERG ($I_{Kr}$) Channel Blockade and Torsades de Pointes:** Bedaquiline (via M2), moxifloxacin (the strongest QT-prolonging fluoroquinolone, adding ~10--20 ms), clofazimine, and delamanid all bind the inner pore of the cardiac **human ether-a-go-go-related gene (hERG)** voltage-gated potassium channel, which conducts the rapid delayed rectifier current ($I_{Kr}$) responsible for Phase 3 ventricular repolarization [@dooley_2021_deliberate; @rautaharju_2009]. When multiple QT-prolonging drugs stack atop **hypokalemia, hypomagnesemia, hypothyroidism, or non-TB culprits** (ondansetron, domperidone, azole antifungals, haloperidol), action potential duration lengthens excessively. L-type calcium channels recover from inactivation prematurely during the prolonged plateau, triggering **early afterdepolarizations (EADs)** that ignite polymorphic ventricular tachycardia (**torsades de pointes, TdP**). Detailed ECG measurement physics is covered in the Electrocardiography chapter [@rautaharju_2009]; here, our focus is bedside **QTcF risk stratification** under active DR-TB therapy.
+
+```{r}
+#| label: fig-zenix-tradeoff
+#| fig-cap: "Linezolid Efficacy versus Mitochondrial Toxicity Trade-Off in the ZeNix Trial (Conradie et al., NEJM 2022). Reducing linezolid from the legacy Nix-TB dose of 1,200 mg daily to 600 mg daily for 26 weeks preserves ~91% favorable treatment outcomes while slashing myelosuppression from 22% to 2% and lowering peripheral neuropathy from 38% to 24%, establishing 600 mg daily as the WHO BPaLM/BPaL standard."
+#| fig-width: 9.2
+#| fig-height: 4.5
+#| out-width: "100%"
+
+op <- par(no.readonly = TRUE)
+par(mfrow = c(1, 2), mar = c(5.8, 4.5, 3.6, 1.2), oma = c(0.4, 0.2, 2.2, 0.2),
+    family = "sans", bg = "white")
+
+arms <- c("1200 mg\n26 wk", "1200 mg\n9 wk", "600 mg\n26 wk*", "600 mg\n9 wk")
+favorable <- c(93, 89, 91, 84)
+neuropathy <- c(38, 24, 24, 13)
+myelo <- c(22, 17, 2, 7)
+
+# Panel A: Favorable Treatment Outcomes
+cols_a <- c("#94A3B8", "#94A3B8", "#0F766E", "#64748B")
+bp1 <- barplot(favorable, names.arg = arms, ylim = c(0, 110),
+               col = cols_a, border = c("#475569", "#475569", "#134E4A", "#475569"),
+               lwd = c(1, 1, 2.2, 1),
+               ylab = "Favorable Outcome (%)",
+               main = "A. Cure / Favorable Status (Week 78)",
+               cex.names = 0.86, cex.axis = 0.9, cex.main = 1.0, las = 1)
+abline(h = 90, lty = 2, col = "#DC2626", lwd = 1.4)
+text(x = bp1[1] - 0.35, y = 94, labels = "90% benchmark", col = "#DC2626",
+     cex = 0.78, adj = c(0, 0), font = 3)
+text(x = bp1, y = favorable + 3.5, labels = paste0(favorable, "%"),
+     cex = 0.9, font = 2, col = c("#334155", "#334155", "#0F766E", "#334155"))
+mtext("*WHO BPaLM/BPaL optimal starting dose", side = 1, line = 4.2,
+      cex = 0.78, col = "#0F766E", font = 2)
+
+# Panel B: Key Mitochondrial Toxicities
+tox_mat <- rbind(neuropathy, myelo)
+bp2 <- barplot(tox_mat, beside = TRUE, names.arg = arms, ylim = c(0, 48),
+               col = c("#D97706", "#B91C1C"), border = c("#92400E", "#7F1D1D"),
+               ylab = "Incidence of Adverse Event (%)",
+               main = "B. Linezolid Mitochondrial Toxicity",
+               cex.names = 0.86, cex.axis = 0.9, cex.main = 1.0, las = 1)
+text(x = bp2[1, ], y = neuropathy + 2.0, labels = paste0(neuropathy, "%"),
+     cex = 0.8, font = 2, col = "#92400E")
+text(x = bp2[2, ], y = myelo + 2.0, labels = paste0(myelo, "%"),
+     cex = 0.8, font = 2, col = "#991B1B")
+legend("topright", legend = c("Peripheral neuropathy", "Myelosuppression"),
+       fill = c("#D97706", "#B91C1C"), border = c("#92400E", "#7F1D1D"),
+       bty = "n", cex = 0.82)
+rect(xleft = bp2[1, 3] - 0.6, ybottom = 0, xright = bp2[2, 3] + 0.6, ytop = 31,
+     border = "#0F766E", lty = 2, lwd = 1.8)
+text(x = mean(bp2[, 3]), y = 33.5, labels = "Optimal\nbalance",
+     col = "#0F766E", cex = 0.76, font = 2)
+
+mtext("ZeNix Trial: Linezolid Dose-Duration Optimization in BPaL-Based Regimens",
+      outer = TRUE, cex = 1.08, font = 2, col = "#1E293B")
+par(op)
+```
+
+```{r}
+#| label: fig-qtcf-zones
+#| fig-cap: "QTcF (Fridericia) Safety Zones and Dynamic Clinical Trajectories During Bedaquiline/Moxifloxacin/Clofazimine Therapy. Typical BPaLM therapy induces a modest +15 to +25 ms rise in QTcF that plateaus safely below 450 ms (solid blue curve). Acute hypokalemia/hypomagnesemia compounded by non-TB QT-prolonging drugs such as IV ondansetron can abruptly breach the 500 ms torsades de pointes threshold (dashed crimson curve), requiring immediate cessation of culprit drugs, aggressive electrolyte repletion, and temporary regimen hold until QTcF normalizes."
+#| fig-width: 9.2
+#| fig-height: 4.8
+#| out-width: "100%"
+
+op <- par(no.readonly = TRUE)
+par(mar = c(4.6, 4.8, 3.2, 13.5), xpd = FALSE, family = "sans", bg = "white")
+
+weeks <- c(0, 2, 4, 6, 7, 8, 12, 16, 20, 26)
+qt_normal <- c(405, 418, 427, 425, 424, 422, 420, 418, 417, 415)
+qt_crisis <- c(415, 432, 444, 534, 472, 435, 428, 426, 425, 422)
+
+plot(weeks, qt_normal, type = "n", xlim = c(0, 26), ylim = c(370, 560),
+     xlab = "Weeks of All-Oral DR-TB Therapy",
+     ylab = "QTcF Interval (ms, Fridericia)",
+     main = "QTcF Safety Thresholds and Bedside aDSM Response Zones",
+     xaxt = "n", yaxt = "n", cex.main = 1.05, cex.lab = 0.95)
+
+# Safety zone horizontal bands
+rect(-1, 360, 28, 450, col = "#DCFCE7", border = NA)
+rect(-1, 450, 28, 480, col = "#FEF9C3", border = NA)
+rect(-1, 480, 28, 500, col = "#FFEDD5", border = NA)
+rect(-1, 500, 28, 570, col = "#FEE2E2", border = NA)
+
+abline(h = c(450, 480, 500), col = c("#15803D", "#CA8A04", "#DC2626"),
+       lty = c(2, 2, 1), lwd = c(1.2, 1.3, 1.8))
+
+axis(1, at = c(0, 2, 4, 6, 8, 12, 16, 20, 26), cex.axis = 0.88)
+axis(2, at = seq(380, 560, by = 20), las = 1, cex.axis = 0.88)
+box(col = "#475569")
+
+# Trajectories
+lines(weeks, qt_normal, col = "#1D4ED8", lwd = 2.6, type = "o", pch = 16, cex = 0.85)
+lines(weeks, qt_crisis, col = "#991B1B", lwd = 2.4, lty = 2, type = "o", pch = 17, cex = 0.9)
+
+# Crisis annotation
+points(6, 534, pch = 21, bg = "#DC2626", col = "white", cex = 1.5, lwd = 1.5)
+text(6.6, 540, labels = "Wk 6 hit: Vomiting + IV ondansetron\nK+ 3.1, Mg2+ 1.5 -> QTcF 534 ms",
+     adj = c(0, 0.5), cex = 0.78, font = 2, col = "#7F1D1D")
+arrows(6.4, 534, 6.2, 534, length = 0.06, col = "#7F1D1D", lwd = 1.3)
+
+text(8.5, 456, labels = "Hold BPaLM + replete K+/Mg2+\n-> Safe resume once QTcF < 500 ms",
+     adj = c(0, 0.5), cex = 0.76, col = "#92400E", font = 3)
+text(14, 405, labels = "Expected BPaLM plateau\n(+15 to +25 ms from baseline)",
+     adj = c(0, 0.5), cex = 0.78, col = "#1E3A8A", font = 2)
+
+# Right-margin zone legend
+par(xpd = TRUE)
+rect(27.0, 502, 35.8, 558, col = "#FEE2E2", border = "#DC2626", lwd = 1.2)
+text(27.4, 530, labels = "RED (> 500 ms)\nSTOP QT drugs now\nTelemetry + K+/Mg2+",
+     adj = c(0, 0.5), cex = 0.72, font = 2, col = "#991B1B")
+
+rect(27.0, 476, 35.8, 500, col = "#FFEDD5", border = "#EA580C", lwd = 1.0)
+text(27.4, 488, labels = "ORANGE (481-500 ms\nor Delta > 60 ms)\nStop non-TB QT drugs",
+     adj = c(0, 0.5), cex = 0.69, font = 2, col = "#9A3412")
+
+rect(27.0, 448, 35.8, 474, col = "#FEF9C3", border = "#CA8A04", lwd = 1.0)
+text(27.4, 461, labels = "YELLOW (450-480 ms)\nCheck K+/Mg2+/Ca2+\nWeekly ECG",
+     adj = c(0, 0.5), cex = 0.70, font = 2, col = "#854D0E")
+
+rect(27.0, 385, 35.8, 444, col = "#DCFCE7", border = "#15803D", lwd = 1.0)
+text(27.4, 415, labels = "GREEN (< 450 ms)\nSafe zone\nRoutine ECG at\nWk 2, 12, 24\n(or monthly on Mfx)",
+     adj = c(0, 0.5), cex = 0.70, font = 2, col = "#166534")
+
+par(op)
+```
+
+---
+
+## Clinical Presentation, Diagnostic Triage, Reporting Templates, and aDSM Workflow {#sec-dr-tb-triage}
+
+Clinically and radiographically, drug-resistant pulmonary tuberculosis is indistinguishable from drug-susceptible disease: patients present with chronic productive cough, hemoptysis, constitutional wasting, night sweats, and upper-lobe cavitary infiltrates. Relying on clinical deterioration after months of failed first-line therapy to "suspect" MDR-TB is an outdated practice that amplifies resistance and fuels community transmission. Instead, **universal rapid molecular drug susceptibility testing (DST)** at the time of TB diagnosis is mandatory [@who_drtb_2025; @who_handbook_2025]. High-risk clinical triggers that elevate pretest probability for DR-TB to 18--50% include prior TB treatment failure, relapse, or loss to follow-up; household or occupational exposure to a confirmed DR-TB index case; persistent smear or culture positivity at Month 2 of first-line therapy; and residence or incarceration in high-burden congregate settings. Note that in previously treated patients, **Xpert MTB/RIF Ultra** can yield false-positive *M. tuberculosis* detection for up to 2--5 years from dead bacilli, requiring clinical correlation and culture confirmation when a "trace" or low-load result contradicts clinical improvement [@theron_2016].
+
+### Rapid Molecular Diagnostic Cascade and Indonesian Specimen Referral Reality
+
+Under Indonesia's Ministry of Health (*Kementerian Kesehatan RI*) national TB-RO program, the diagnostic gateway begins at district hospitals (*RSUD*) and primary health centers (*Puskesmas*) equipped with **Tes Cepat Molekuler (TCM) Xpert MTB/RIF Ultra**, which delivers *M. tuberculosis* detection and *rpoB* rifampicin resistance status within 2 hours [@kemenkes_tbro_2024]. Once rifampicin resistance is detected, the patient is referred to a designated **DR-TB Referral Hospital (*RS Rujukan TB-RO / Fasyankes MTPTRO*)**, and two baseline sputum specimens must be collected *prior* to starting second-line therapy:
+
+1. **Immediate Molecular Second-Line Profiling (Xpert MTB/XDR or Second-Line LPA):** Xpert MTB/XDR (cartridge-based, <90 minutes) or Genotype MTBDR*sl* line probe assay (2--3 days with batching at provincial reference laboratories) rapidly determines susceptibility to **fluoroquinolones (*gyrA*/*gyrB*)**, isoniazid (*katG*/*inhA*), ethionamide, and second-line injectables [@who_handbook_2025]. Because Xpert MTB/XDR cartridges and LPA platforms in Indonesia remain concentrated at provincial reference laboratories (*Balai Besar Laboratorium Kesehatan / BBLK* or tertiary teaching hospitals), specimens travel via national courier networks (*SITB specimen transport*). **Crucial programmatic rule:** Clinicians at *RS Rujukan TB-RO* must **not delay BPaLM initiation** while awaiting provincial LPA/Xpert XDR results, provided the specimen has been dispatched and the patient has no BPaLM exclusions. If fluoroquinolone resistance returns later, moxifloxacin is stopped immediately and the regimen continues seamlessly as **BPaL** [@who_handbook_2025; @kemenkes_tbro_2024].
+2. **Liquid Culture (MGIT 960), Phenotypic DST (pDST), and Targeted Next-Generation Sequencing (tNGS):** A paired sputum specimen is inoculated into liquid mycobacterial culture (MGIT 960) to establish a viable baseline isolate for **phenotypic DST** (4--8 weeks turnaround) against bedaquiline, linezolid, clofazimine, delamanid, and fluoroquinolones. In 2023--2025, WHO formally endorsed **targeted Next-Generation Sequencing (tNGS)** (e.g., Deeplex Myc-TB, Oxford Nanopore AmPORE-TB) directly from clinical sputum to resolve *rpoB*, *katG*, *inhA*, *gyrA*, *pncA*, *Rv0678*, and *rrl* mutations simultaneously within days, with reflex pDST reserved for indeterminate or borderline *Rv0678* calls [@who_drtb_2025].
+
+### Airborne Infection Control in DR-TB Wards and Clinics
+
+Because infectious aerosols from an untreated or inadequately treated DR-TB patient carry organisms resistant to first-line therapy, strict **airborne precautions** are non-negotiable from triage onward. Patients with confirmed or suspected DR-TB must be triaged into dedicated outdoor-ventilated waiting areas or **airborne infection isolation rooms (AIIR)** providing at least **12 air changes per hour (ACH)** under negative pressure (or high-volume natural cross-ventilation supplemented by upper-room germicidal ultraviolet irradiation in tropical Indonesian wards). All healthcare personnel entering the room must wear a fit-tested **N95 or FFP2 particulate respirator**, while the patient wears a surgical mask during transport or outpatient visits to trap droplet nuclei at the source [@harrison_2022; @kemenkes_tbro_2024]. Effective multidrug therapy reduces infectiousness dramatically within 2--4 weeks, although formal de-isolation in DR-TB should be guided by clinical improvement plus serial smear/culture conversion rather than DS-TB timelines alone.
+
+### Structured Clinical Reporting & aDSM Documentation Templates
+
+::: {.panel-tabset}
+
+#### (a) Initial Eligibility & Baseline aDSM Note
+
+```text
+DR-TB INITIAL ELIGIBILITY & BASELINE aDSM NOTE
+========================================================================
+Patient / SITB ID : [Name, Age/Sex, Weight __ kg, BMI __ kg/m2]
+Bacteriology      : TCM Xpert MTB/RIF Ultra = MTB Detected, Rif RESISTANT
+                    Baseline sputum sent for: [ ] Xpert MTB/XDR  [ ] LPA-2
+                    [ ] MGIT Culture + pDST (BDQ/LZD/FQ/CFZ)
+Resistance Class  : [ ] RR/MDR-TB (FQ pending)  [ ] FQ-Susceptible MDR-TB
+                    [ ] Pre-XDR-TB (FQ-R)       [ ] XDR-TB (FQ-R + BDQ/LZD-R)
+
+BPaLM/BPaL EXCLUSION SCREEN (Any YES -> Pivots to BDLLfxC / 9-Mo / 18-20 Mo)
+- Pregnant or breastfeeding? (hCG test verified)         : [ ] No  [ ] Yes
+- Age < 14 years?                                        : [ ] No  [ ] Yes
+- CNS (meningitis), osteoarticular, or miliary/dissem TB?: [ ] No  [ ] Yes
+- >1 month prior BDQ, Pa, DLM, or LZD without S-DST?     : [ ] No  [ ] Yes
+
+BASELINE aDSM SAFETY BUNDLE (Required Prior to Dose 1)
+- 12-Lead ECG    : HR ___ bpm | QT ___ ms | RR ___ s | QTcF ___ ms (Fridericia)
+- Electrolytes   : K+ ___ mEq/L | Mg2+ ___ mg/dL | Ca2+ ___ mg/dL | Alb ___ g/dL
+- Hematology     : Hb ___ g/dL | WBC ___ /uL | ANC ___ /uL | Plt ___ /uL
+- Hepatic/Renal  : AST ___ | ALT ___ | T-Bil ___ | Cr ___ mg/dL | eGFR ___
+- Metabolic/ID   : HbA1c ___ % | HIV ___ (if +: ART = TLD; NO EFV, NO AZT)
+                   HBsAg ___ | Anti-HCV ___ | TSH ___ (if Eto/PAS planned)
+- Neuro/Ophthal  : Brief Peripheral Neuropathy Screen (BPNS) = Grade ___
+                   Snellen visual acuity ___ | Ishihara color plates ___/___
+
+SELECTED REGIMEN & PLAN
+- Regimen        : [ ] BPaLM (26 wk)  [ ] BPaL (26-39 wk)  [ ] 6-mo BDLLfxC
+                   [ ] 9-mo endTB (BLMZ/BLLfxCZ)  [ ] 18-20 mo Individualized
+- Food & DOT     : Administer BDQ + Pa with meals; daily VDOT/DOT; N95 IPC
+- Follow-up      : Repeat ECG + K+/Mg2+ + CBC at Week 2; monthly sputum culture.
+```
+
+#### (b) Monthly Culture & Linezolid Audit Note
+
+```text
+MONTHLY DR-TB SPUTUM CULTURE & LINEZOLID TOXICITY AUDIT NOTE
+========================================================================
+Treatment Month / Week : Month ___ (Week ___) of [BPaLM / BPaL / 9-Mo / Long]
+Adherence & Interruptions: Missed doses this month = ___ days
+                           Cumulative interruption = ___ days (BPaLM max <28 d)
+
+MICROBIOLOGICAL RESPONSE
+- Sputum AFB Smear     : Month 0 [ ] | M1 [ ] | M2 [ ] | M3 [ ] | M4 [ ]
+- Sputum MGIT Culture  : Month 0 [ ] | M1 [ ] | M2 [ ] | M3 [ ] | M4 [ ]
+- Culture Conversion?  : [ ] Yes (Date: _____)  [ ] No -> If M4+ on BPaL,
+                         plan extension to 39 weeks & send repeat pDST/tNGS!
+
+LINEZOLID MITOCHONDRIAL SAFETY AUDIT (Current dose: [ ] 600 mg  [ ] 300 mg)
+- CBC Trend            : Baseline Hb ___ -> Current Hb ___ g/dL (Delta ___)
+                         Plt ___ /uL | ANC ___ /uL
+- Peripheral Neuropathy: Distal numbness/burning/tingling? Grade [0/1/2/3/4]
+- Optic Nerve Screen   : Blurred vision / central scotoma / Ishihara drop?
+                         [ ] Normal  [ ] Abnormal -> STOP LZD PERMANENTLY + Eye consult
+- Lactic Acidosis Check: Unexplained nausea, tachypnea, abdominal pain?
+                         [ ] No  [ ] Yes -> Check VBG + Serum Lactate STAT
+
+CARDIAC & OTHER aDSM
+- QTcF (Fridericia)    : ___ ms (Delta from baseline: ___ ms) | K+ ___ | Mg2+ ___
+- Action Taken         : [ ] Continue full regimen  [ ] Reduce LZD to 300 mg/d
+                         [ ] Hold LZD (drug holiday) [ ] Escalate to Consilium
+```
+
+#### (c) QTcF Crisis Management Note
+
+```text
+aDSM EMERGENCY NOTE: QTcF PROLONGATION (>480 / >500 ms)
+========================================================================
+Trigger Event    : [ ] QTcF > 500 ms  [ ] QTcF 481-500 ms  [ ] Delta QTcF > 60 ms
+ECG Verification : Lead II / V5 manual caliper check (30 min repeat confirmed)
+                   ECG #1: HR ___ | QT ___ ms | QTcF ___ ms (Fridericia)
+                   ECG #2: HR ___ | QT ___ ms | QTcF ___ ms (Fridericia)
+Symptoms         : [ ] Asymptomatic  [ ] Palpitations / Presyncope / Syncope
+                   [ ] Torsades de Pointes -> ACLS + IV MgSO4 2 g STAT!
+
+REVERSIBLE CULPRIT AUDIT
+- Serum K+       : ___ mEq/L  (Target > 4.0 mEq/L)  -> Repletion: _________
+- Serum Mg2+     : ___ mg/dL  (Target > 2.0 mg/dL)  -> Repletion: _________
+- Ionized Ca2+   : ___ mg/dL  (Target normal)       -> Repletion: _________
+- TSH            : ___ mIU/L  (Rule out hypothyroidism)
+- Non-TB QT Drugs STOPPED IMMEDIATELY:
+  [ ] Ondansetron  [ ] Domperidone  [ ] Haloperidol/Risperidone
+  [ ] Azole antifungals  [ ] Macrolides  [ ] Amitriptyline/TCAs
+
+DR-TB REGIMEN ACTION (Strict Rule: Never leave BDQ/Pa as monotherapy!)
+- If QTcF > 500 ms (confirmed):
+  [ ] On BPaLM: HOLD ENTIRE BPaLM regimen (max 14 consecutive days);
+      replete K+/Mg2+; repeat ECG daily until QTcF < 500 ms (ideally < 480 ms).
+  [ ] On Long Regimen: Hold Mfx, Cfz, BDQ/DLM; keep LZD + Cs active if viable.
+- Telemetry      : [ ] Continuous cardiac monitoring until QTcF < 500 ms
+- Rechallenge    : Resume once K+ > 4.0, Mg2+ > 2.0, QTcF < 500 ms; if recurrent
+                   QTcF > 500 ms, transition to QT-sparing individualized regimen.
+```
+
+#### (d) Treatment Failure & Surgical Consult Note
+
+```text
+DR-TB TREATMENT FAILURE / ESCALATION & THORACIC SURGERY CONSULT NOTE
+========================================================================
+Failure Trigger  : [ ] Culture positive or reverted positive at/after Month 4
+                   [ ] Acquired resistance on repeat pDST/tNGS (e.g., Rv0678/rrl)
+                   [ ] Intolerance forcing permanent stop of >=2 core drugs
+                   [ ] BPaLM interruption >14 consecutive or >28 cumulative days
+
+NEW REGIMEN RECONSTRUCTION (TB Consilium / TAK Review)
+- Repeat Diagnostics   : Send MGIT pDST + tNGS (BDQ, LZD, CFZ, DLM, FQ, PZA)
+- Salvage Architecture : >= 4 likely effective drugs from WHO Groups A -> B -> C
+                         Proposed drugs: 1.______ 2.______ 3.______ 4.______ 5.______
+                         (NEVER add a single new drug to a failing regimen!)
+
+ADJUNCTIVE THORACIC SURGERY EVALUATION
+- Chest CT Anatomy     : [ ] Localized unilateral thick-walled cavity / destroyed lobe
+                         [ ] Extensive bilateral disease (poor surgical candidate)
+- Cardiopulmonary Res. : FEV1 ___ L (___% pred) | DLCO ___% | SpO2 ___% | Echo PAP ___
+- Optimal Timing       : After >= 2-4 months of effective salvage chemotherapy
+                         to minimize bronchopleural fistula & empyema risk.
+- Procedure Proposed   : [ ] Elective lobectomy / wedge resection (preferred)
+                         [ ] Pneumonectomy (avoid unless salvageable lung absent)
+```
+
+:::
+
+### Clinical Triage & WHO 2024/2025 DR-TB Regimen Pathway
+
+```{mermaid}
+flowchart LR
+    A["Confirmed RR/MDR-TB<br/>(Xpert MTB/RIF Ultra)<br/>Send FQ-DST + Culture"] --> B{"Eligible for<br/>BPaLM / BPaL?<br/>Age >= 14, Non-Pregnant,<br/>No CNS/Bone/Miliary"}
+    B -- "Yes + FQ-Susceptible<br/>(or FQ Pending)" --> C["Start 6-Month BPaLM<br/>(BDQ + Pa + LZD + Mfx)<br/>26 Weeks All-Oral"]
+    B -- "Yes + FQ-Resistant<br/>(Pre-XDR-TB)" --> D["Start or Switch to<br/>6-Month BPaL<br/>(Drop Mfx; 26-39 Wk)"]
+    B -- "No: Pregnant, Age < 14,<br/>or Pretomanid Unavailable" --> E{"FQ-Susceptible<br/>and Non-CNS/Bone?"}
+    E -- "Yes" --> F["6-Mo BDLLfxC or<br/>9-Mo endTB All-Oral<br/>(BLMZ / BLLfxCZ / BDLLfxZ)"]
+    E -- "No: CNS, Bone, Miliary,<br/>XDR-TB, or Core Intolerance" --> G["18-20 Month Individualized<br/>Regimen (>= 4 Effective<br/>Group A + B + C Drugs)"]
+    C --> H{"Late FQ-DST Shows<br/>gyrA/gyrB Resistance?"}
+    H -- "Yes" --> D
+    H -- "No" --> I["Complete 26 Wk BPaLM<br/>Monthly Culture + aDSM"]
+```
+
+---
+
+## WHO Resistance Definitions and Second-Line Drug Classification (Groups A, B, and C) {#sec-dr-tb-classification}
+
+In 2021, the World Health Organization fundamentally revised the operational definitions of **Pre-XDR-TB** and **XDR-TB** to retire obsolete references to injectable aminoglycosides (kanamycin, capreomycin) and align diagnostic taxonomy with modern all-oral Group A therapy [@who_drtb_def_2021]. Defining Pre-XDR-TB explicitly around fluoroquinolone resistance captures the single strongest molecular predictor of failure in fluoroquinolone-anchored short regimens, while anchoring XDR-TB to additional resistance against **bedaquiline or linezolid** immediately flags patients whose disease threatens the backbone of contemporary cure (@tbl-who-definitions).
+
+| Resistance Category | Abbreviation | WHO Operational Definition (2021--2025) | Core Therapeutic & Programmatic Implication |
+| :--- | :--- | :--- | :--- |
+| **Isoniazid-Resistant, Rifampicin-Susceptible TB** | **Hr-TB** | Resistance to isoniazid (*katG* or *inhA*) with documented susceptibility to rifampicin. | Treat with **6-month (H)RZE-Levofloxacin** (drop INH if separate tablets available; avoid moxifloxacin due to RIF interaction); aDSM not mandatory [@who_handbook_2025]. |
+| **Rifampicin-Resistant TB** | **RR-TB** | Resistance to rifampicin (*rpoB* RRDR or phenotypic), with or without resistance to other first-line drugs. | Clinically managed identically to MDR-TB; triggers urgent second-line FQ testing and **BPaLM** eligibility screening. |
+| **Multidrug-Resistant TB** | **MDR-TB** | Concurrent resistance to at least both **rifampicin and isoniazid**. | Preferred first-line therapy is **6-month all-oral BPaLM** (or 6-mo BDLLfxC / 9-mo endTB if ineligible for pretomanid). |
+| **Pre-Extensively Drug-Resistant TB** | **Pre-XDR-TB** | Meets MDR/RR-TB criteria **plus** resistance to **any fluoroquinolone** (levofloxacin or moxifloxacin). | Contraindicates FQ-dependent 9-month regimens; preferred regimen is **6-month BPaL** (drop moxifloxacin) or 6-mo BDLC / individualized regimen if pregnant or <14 yr [@who_drtb_def_2021; @who_drtb_2025]. |
+| **Extensively Drug-Resistant TB** | **XDR-TB** | Meets MDR/RR-TB criteria **plus** resistance to **any fluoroquinolone** **AND** at least **one additional Group A drug** (bedaquiline or linezolid). | Disqualifies standardized BPaLM/BPaL; mandates **18--20-month individualized salvage regimen** ($\ge 4$ effective drugs), TB Consilium review, and evaluation for adjunctive surgery [@who_drtb_def_2021; @who_drtb_2025]. |
+
+: Official WHO Operational Definitions of Drug-Resistant Tuberculosis (2021--2025) and Therapeutic Implications. {#tbl-who-definitions .striped .hover tbl-colwidths="[22,12,33,33]"}
+
+When constructing individualized longer regimens for patients ineligible for standardized 6-month or 9-month courses, WHO ranks second-line agents into three hierarchical priority tiers (**Groups A, B, and C**) based on individual patient data (IPD) meta-analyses of mortality reduction, cure rates, and tolerability (@tbl-who-groups) [@who_drtb_2022; @who_drtb_2025]. The guiding principle is straightforward: **include all three Group A agents and at least one Group B agent** so the regimen starts with **at least four effective medicines** (and retains at least three effective agents if bedaquiline is stopped at 6 months), stepping down to Group C only to replace unavailable, resisted, or intolerable Group A/B drugs.
+
+| WHO Tier | Member Agents | Mechanistic Role & Potency | Key Toxicities & Mandatory Safeguards | Construction Priority in 18--20 Mo Regimen |
+| :--- | :--- | :--- | :--- | :--- |
+| **Group A** *(Include ALL 3 unless contraindicated)* | **Levofloxacin** or **Moxifloxacin**; **Bedaquiline**; **Linezolid** | Highest bactericidal and sterilizing potency; strongest mortality reduction in IPD meta-analyses. | FQ: QTcF (Mfx > Lfx), tendinopathy, dysglycemia. BDQ: QTcF (5.5-mo $t_{1/2}$), CYP3A4 DDIs, hepatotoxicity. LZD: myelosuppression, peripheral/optic neuropathy, lactic acidosis. | Backbone of every individualized regimen. Prefer **levofloxacin** over moxifloxacin when stacked with BDQ + clofazimine to minimize additive QTcF prolongation. |
+| **Group B** *(Add 1 or BOTH)* | **Clofazimine**; **Cycloserine** (or Terizidone) | Essential companion agents that protect Group A drugs against acquired resistance; clofazimine provides sterilizing activity. | Cfz: reddish-brown skin pigmentation, QTcF prolongation, *Rv0678* cross-resistance with BDQ. Cs: psychosis, depression, suicidality, seizures. | Add **both** Group B agents if only 1--2 Group A drugs are usable. Always co-prescribe **pyridoxine 50 mg per 250 mg cycloserine**. |
+| **Group C** *(Add to complete $\ge 4$ effective drugs)* | **Ethambutol**; **Delamanid**; **Pyrazinamide**; **Imipenem-cilastatin** or **Meropenem**^a^; **Amikacin** (or Streptomycin); **Ethionamide** (or Prothionamide); **PAS** | Supplemental oral and parenteral agents used when Group A + B cannot supply $\ge 4$ effective medicines. | Dlm: mild QTcF prolongation (safe in pregnancy/children). Carbapenems: IV access required, seizures. Amikacin: irreversible ototoxicity & nephrotoxicity. Eto/PAS: severe GI distress, hypothyroidism, hepatotoxicity. | Prioritize **delamanid** (especially in pregnancy/children or BDQ resistance) and **meropenem + amoxicillin-clavulanate** (for XDR-TB/TBM). Reserve **amikacin** strictly as last resort with confirmed DST and monthly audiometry. |
+
+: WHO Hierarchical Classification of Second-Line Antituberculosis Drugs (Groups A, B, and C) for Longer Individualized Regimens. ^a^Carbapenems must always be co-administered with oral **amoxicillin-clavulanate** (as a source of clavulanic acid to inhibit *M. tuberculosis* $\beta$-lactamase BlaC), and the pair counts as **one single effective agent**. {#tbl-who-groups .striped .hover tbl-colwidths="[14,22,20,22,22]"}
+
+---
+
+## Comparative Architecture of Modern DR-TB Regimens {#sec-dr-tb-regimens}
+
+Between 2022 and 2025, randomized clinical trials (**TB-PRACTECAL**, **ZeNix**, **BEAT-Tuberculosis**, and **endTB**) shattered the historic dogma that multidrug-resistant tuberculosis requires 18 to 24 months of therapy [@nyangwa_2022; @conradie_2022_zenix; @guglielmetti_2025_endtb; @who_drtb_2025]. Clinicians now navigate four distinct all-oral therapeutic architectures, each tailored to specific resistance profiles, physiological states, and anatomical disease burdens (@tbl-regimen-compare).
+
+| Regimen Architecture | Drug Composition & Duration | Eligible Population | Absolute Exclusions | Indonesian Programmatic Reality & Trade-Offs |
+| :--- | :--- | :--- | :--- | :--- |
+| **6-Month BPaLM** *(WHO First Choice)* | **Bedaquiline** + **Pretomanid** 200 mg + **Linezolid** 600 mg + **Moxifloxacin** 400 mg for **26 weeks** (no routine extension). | MDR/RR-TB aged $\ge 14$ yr; pulmonary or non-severe EPTB; HIV-positive or negative; FQ-susceptible (or FQ-DST pending). | Pregnancy/breastfeeding; age $< 14$ yr; CNS, osteoarticular, or miliary TB; $> 1$ mo prior BDQ/Pa/DLM/LZD without S-DST; confirmed FQ-R (drop Mfx $\to$ BPaL). | Adopted nationwide at *RS Rujukan TB-RO* [@kemenkes_tbro_2024]; 89% cure rate in TB-PRACTECAL; lowest pill burden; watch for additive BDQ + Mfx QTcF prolongation and LZD toxicity. |
+| **6-Month BPaL** *(Pre-XDR Standard)* | **Bedaquiline** + **Pretomanid** 200 mg + **Linezolid** 600 mg for **26 weeks** (extend to **39 weeks** if Month 4 culture remains positive). | **Pre-XDR-TB** (MDR/RR-TB + FQ resistance) or FQ intolerance; aged $\ge 14$ yr; pulmonary or non-severe EPTB. | Same exclusions as BPaLM, plus resistance or severe intolerance to BDQ, Pa, or LZD. | Lifesaving 6-month cure for Pre-XDR-TB (~91% success in ZeNix); lower QTcF risk than BPaLM (no Mfx), but requires strict adherence because only 3 active drugs protect against *Rv0678*. |
+| **6-Mo BDLLfxC & 9-Mo All-Oral (endTB / Modified 9-Mo)** | **6-mo BDLLfxC** (BDQ + DLM + LZD + Lfx and/or Cfz); **9-mo endTB** (preferred order: **9BLMZ** > **9BLLfxCZ** > **9BDLLfxZ**); or legacy 9-mo BDQ+Lfx+Cfz+Z+E+Hh+LZD(2m). | **Pregnant/breastfeeding women**, **children/adolescents $< 14$ yr**, adults where pretomanid is unavailable/contraindicated; FQ-S (BDLC variant works for Pre-XDR). | CNS, osteoarticular, or disseminated multiorgan TB; $> 1$ mo prior exposure to core drugs without S-DST; XDR-TB (BDQ or LZD resistance). | Pivotal bridge in Indonesia for **pregnant women and pediatric DR-TB** excluded from BPaLM; 9BLMZ is low-cost and high-efficacy (89% in endTB), whereas delamanid supply (BDLLfxC/BDLLfxZ) remains higher-cost and centralized [@who_drtb_2025; @guglielmetti_2025_endtb]. |
+| **18--20 Month Individualized Longer Regimen** | **$\ge 4$ effective drugs** initially (all 3 Group A + $\ge 1$ Group B, supplemented by Group C); $\ge 3$ drugs after BDQ completes (or extend BDQ beyond 6 mo). | **XDR-TB**; **DR-TB meningitis/CNS, spinal/osteoarticular, or miliary TB**; failed/intolerant to 6- or 9-mo regimens; BDQ/Pa/LZD resistance. | None (customized to pDST/tNGS, comorbidities, and pregnancy status). | High pill burden, lower completion (~60--65%), and intensive aDSM workload; requires formal **TB Consilium (*Tim Ahli Klinis / TAK*)** sign-off and robust psychosocial support in Indonesia. |
+
+: Head-to-Head Comparison of the Four Modern WHO All-Oral DR-TB Regimen Architectures (2024--2025). Abbreviations: BDQ, bedaquiline; Cfz, clofazimine; DLM, delamanid; E, ethambutol; Hh, high-dose isoniazid; Lfx, levofloxacin; LZD, linezolid; Mfx, moxifloxacin; Pa, pretomanid; Z, pyrazinamide. {#tbl-regimen-compare .striped .hover tbl-colwidths="[16,22,20,20,22]"}
+
+---
+
+## Quantitative DR-TB & aDSM Assessment: Four Worked Bedside Calculations {#sec-dr-tb-equations}
+
+Managing DR-TB at the bedside demands quantitative rigor: a miscalculated QTc formula can falsely terminate curative bedaquiline, while an improperly handled missed-dose window or uncounted active drug can quietly breed XDR-TB.
+
+### 1. Fridericia (QTcF) vs. Bazett (QTcB) Discordance in Tachycardic DR-TB Patients
+
+Patients with active cavitary DR-TB frequently present with sinus tachycardia (heart rate 95--120 bpm) driven by systemic inflammation, fever, anemia, and cachexia. The ubiquitous automated ECG **Bazett formula** ($QTcB = QT / \sqrt{RR}$) severely **overcorrects** the QT interval at heart rates above 80 bpm, creating false alarms exceeding 500 ms. WHO aDSM protocols strictly mandate the **Fridericia cube-root correction** ($QTcF$) [@who_handbook_2025; @rautaharju_2009]:
+
+$$RR\text{ (s)} = \frac{60}{\text{HR (bpm)}}, \qquad QTcF = \frac{QT}{\sqrt[3]{RR}}, \qquad QTcB = \frac{QT}{\sqrt{RR}}$$
+
+**Worked Bedside Example:** A 34-year-old man on Week 4 of BPaLM presents to an Indonesian TB-RO clinic with sinus tachycardia (HR 105 bpm) and a manually measured QT interval of 385 ms in Lead II. The automated ECG printout flags "Critical QTcB = 509 ms" and a junior clinician proposes permanently stopping bedaquiline.
+
+1. **Compute $RR$ interval:** $RR = 60 / 105 = 0.5714\text{ s}$.
+2. **Verify erroneous Bazett QTcB:** $\sqrt{0.5714} = 0.7559 \implies QTcB = 385 / 0.7559 = 509.3\text{ ms} \approx 509\text{ ms}$ (false red-zone trigger!).
+3. **Compute valid Fridericia QTcF:** $\sqrt[3]{0.5714} = (0.5714)^{1/3} = 0.8298 \implies QTcF = 385 / 0.8298 = 464.0\text{ ms} \approx 464\text{ ms}$.
+4. **Clinical Decision:** A **QTcF of 464 ms** lies squarely in the **Yellow Borderline Zone (450--480 ms)**, not the critical >500 ms danger zone. **Do NOT stop BPaLM.** Instead, check and replete serum $\text{K}^+$ (>4.0 mEq/L) and $\text{Mg}^{2+}$ (>2.0 mg/dL), review non-TB medications, treat the fever/anemia driving tachycardia, and repeat the ECG in 1 week.
+
+### 2. Bedaquiline Loading-to-Maintenance Schedule and Missed-Dose Reloading Audit
+
+Bedaquiline requires a two-week high-dose loading phase to saturate its vast tissue volume of distribution rapidly and achieve therapeutic bactericidal concentrations inside cavitary walls, followed by thrice-weekly maintenance dosing taken **with food** (which doubles oral bioavailability) [@who_handbook_2025].
+
+$$\text{Standard Loading (Weeks 1--2): } 400\text{ mg once daily} \times 14\text{ days} = 5{,}600\text{ mg}$$
+
+$$\text{Standard Maintenance (Weeks 3--26): } 200\text{ mg } 3\times/\text{week (minimum 48 h apart)} \times 24\text{ weeks} = 14{,}400\text{ mg}$$
+
+*(Note: WHO also endorses an alternative daily dosing schedule---200 mg daily for 8 weeks followed by 100 mg daily for 18 weeks---which achieves equivalent exposure and simplifies adherence when national supplies permit [@who_handbook_2025].)*
+
+**Worked Missed-Dose Reloading Audit:** A 46-year-old man on an individualized bedaquiline-containing regimen misses **18 consecutive days** during Week 9 (maintenance phase) due to travel. How should bedaquiline be resumed, and how would the rule differ if he were on standardized BPaLM?
+
+1. **Interruptions during Loading (Weeks 1--2):** Do not make up missed loading doses; simply continue daily loading until the scheduled end of Week 2, then transition to maintenance (unless interruption exceeds 14 days, which requires restarting the full 14-day load).
+2. **Interruptions during Maintenance (Weeks 3--26) on Individualized Regimen:**
+   * If interruption is **$\le 14$ consecutive days**: resume 200 mg three times weekly immediately without reloading.
+   * Because this patient's interruption is **18 consecutive days ($> 14$ days and $\le 8$ weeks)**: administer a **reloading dose of 400 mg once daily for 7 days**, then resume 200 mg three times weekly and add missed days at the end of therapy. (If interruption exceeds 8 consecutive weeks, assess for acquired resistance and restart the full 14-day loading phase if bedaquiline remains active.)
+3. **Critical BPaLM/BPaL Exception:** Under WHO BPaLM/BPaL programmatic rules, if the entire regimen is interrupted for **$> 14$ consecutive days** (or **$> 28$ cumulative non-consecutive days**), standardized BPaLM/BPaL should be **discontinued** and the patient evaluated for re-initiation or transition to a longer individualized regimen, whereas interruptions of 8--14 consecutive days are made up at the end of the 26-week course [@who_handbook_2025].
+
+### 3. Linezolid Toxicity Dose-Modification Protocol (BPaLM/BPaL 9-Week Rule)
+
+In both ZeNix and TB-PRACTECAL, maintaining full-dose linezolid (**600 mg once daily**) during the initial **9 weeks** was critical to suppress rapidly dividing bacilli and prevent acquired bedaquiline resistance; thereafter, dose reduction to **300 mg once daily** or temporary interruption preserved high cure rates while resolving mitochondrial injury [@conradie_2022_zenix; @who_handbook_2025].
+
+**Worked Bedside Decision:** A 52-year-old woman on **Week 10 of BPaLM** reports progressive tingling and burning pain across both soles interfering with walking (**Grade 2 peripheral neuropathy**). Her baseline hemoglobin was 12.0 g/dL; today's CBC shows **Hb 8.2 g/dL** ($\Delta\text{Hb} = -3.8\text{ g/dL}$), platelets 135,000/$\mu$L, and ANC 1,600/$\mu$L. Visual acuity and Ishihara plates are normal; serum lactate is 1.4 mmol/L.
+
+1. **Verify Timing Threshold:** Patient is at **Week 10 ($\ge 9$ weeks of 600 mg/day completed)**. Dose modification is now bacteriologically permissible without compromising regimen sterilization.
+2. **Grade Toxicity & Rule Out Emergencies:** Hb 8.2 g/dL (Grade 2 anemia, approaching Grade 3 threshold $< 8.0\text{ g/dL}$) + Grade 2 symptomatic neuropathy; optic neuritis and lactic acidosis are excluded.
+3. **Execute Dose Modification:** Reduce linezolid immediately from **600 mg daily to 300 mg daily** (or initiate a brief **7--14-day drug holiday** if Hb falls $< 8.0\text{ g/dL}$, platelets $< 75{,}000/\mu\text{L}$, or ANC $< 1{,}000/\mu\text{L}$), while **continuing bedaquiline, pretomanid, and moxifloxacin uninterrupted** (WHO permits permanent linezolid discontinuation or interruption up to 8 cumulative weeks *only* after completing $\ge 9$ weeks at 600 mg/day in BPaLM/BPaL) [@who_handbook_2025].
+4. **Monitor Recovery:** Check CBC weekly until Hb stabilizes above 9.5--10.0 g/dL, prescribe gabapentin or pregabalin (avoid amitriptyline due to QTcF prolongation and carbamazepine due to CYP3A4 bedaquiline induction!), and monitor Ishihara color vision monthly.
+
+### 4. Individualized Long-Regimen Effective-Drug Counting (WHO Group A + B + C Rule)
+
+When constructing an 18--20-month individualized regimen, every included drug must be scored as **1 effective agent** (likely active based on DST and <1 month prior exposure) or **0** (resistant, cross-resistant, or contraindicated). The WHO threshold requires **$\ge 4$ effective drugs** at regimen start [@who_drtb_2022; @who_drtb_2025].
+
+**Worked Bedside Construction:** A 28-year-old woman at **24 weeks' gestation** is diagnosed with cavitary **Pre-XDR pulmonary TB** (Xpert MTB/RIF: Rif-R; Xpert MTB/XDR: INH-R via *katG* S315T and FQ-R via *gyrA* D94G). Construct a pregnancy-safe regimen meeting the WHO $\ge 4$ effective-drug rule.
+
+1. **Identify Contraindicated / Ineffective Agents (Score = 0):**
+   * *Levofloxacin / Moxifloxacin:* Resistant (*gyrA* D94G) $\to$ **0**.
+   * *Pretomanid (BPaL):* Excluded in pregnancy due to insufficient reproductive safety data $\to$ **0**.
+   * *Amikacin / Streptomycin:* Contraindicated in pregnancy (fetal CN VIII irreversible ototoxicity) $\to$ **0**.
+   * *Ethionamide / Prothionamide:* Contraindicated in pregnancy (teratogenicity & severe maternal nausea/hypothyroidism) $\to$ **0**.
+2. **Count Remaining Effective Pregnancy-Safe Agents (Groups A $\to$ B $\to$ C):**
+   * **Group A (2 active):** **Bedaquiline** (1) + **Linezolid** (2).
+   * **Group B (2 active):** **Clofazimine** (3) + **Cycloserine** (4) — *co-prescribe pyridoxine 100--150 mg/day (50 mg per 250 mg cycloserine)*.
+   * **Group C Reinforcement (1 active):** **Delamanid** (5) — included to provide a 5th pregnancy-safe bactericidal agent so that $\ge 4$ effective drugs remain active if gestational anemia forces temporary linezolid reduction or interruption.
+3. **Final Tally & Verification:** **5 effective drugs** (Bedaquiline + Linezolid + Clofazimine + Cycloserine + Delamanid) — exceeds the WHO minimum of 4 effective agents, completely avoids teratogens/ototoxins, and requires monthly QTcF monitoring because bedaquiline, clofazimine, and delamanid are co-administered. *(Programmatic note: Under WHO 2024/2025 guidance, where delamanid and rapid pDST are available and disease is non-CNS/non-osteomiliary, the **6-month BDLC** variant of BDLLfxC also represents an emerging pregnancy-eligible shorter option [@who_drtb_2025].)*
+
+---
+
+## Evidence-Based DR-TB Regimen Execution, aDSM Protocols, and Adjunctive Surgery {#sec-dr-tb-management}
+
+### Executing 6-Month BPaLM and BPaL (WHO 2022/2024/2025)
+
+For eligible adults and adolescents aged $\ge 14$ years with pulmonary MDR/RR-TB, **BPaLM** is the unequivocal first-line standard of care: **bedaquiline** (400 mg daily for 2 weeks, then 200 mg three times weekly for 24 weeks), **pretomanid** (200 mg once daily), **linezolid** (600 mg once daily), and **moxifloxacin** (400 mg once daily) administered **7 days per week with food** for **26 weeks (6 months)** [@nyangwa_2022; @who_drtb_2025; @who_handbook_2025]. Substituting levofloxacin for moxifloxacin within BPaLM is **not recommended** due to lack of randomized efficacy data.
+
+Three operational rules govern BPaLM/BPaL execution at the bedside:
+
+1. **Immediate Moxifloxacin Drop for Pre-XDR:** If baseline or delayed molecular/phenotypic DST reveals fluoroquinolone resistance, **stop moxifloxacin immediately** and continue **BPaL** without restarting the treatment clock (the start date remains Day 1 of BPaLM because three effective agents were active throughout) [@who_handbook_2025]. Keeping an inactive fluoroquinolone adds QTcF and tendinopathy toxicity with zero antimycobacterial benefit.
+2. **All-or-Nothing Interruption Rule for Bedaquiline and Pretomanid:** Neither bedaquiline nor pretomanid can be paused individually during BPaLM/BPaL. If severe hepatotoxicity (ALT $> 5\times$ ULN asymptomatic or $> 3\times$ ULN with jaundice/symptoms) or confirmed QTcF $> 500\text{ ms}$ forces drug withdrawal, **hold the entire BPaLM/BPaL regimen** (for up to 14 consecutive days) while correcting the underlying trigger [@who_handbook_2025]. If bedaquiline or pretomanid cannot be safely reintroduced within 14 consecutive days, abandon BPaLM and transition to a longer individualized regimen.
+3. **Extension Rule for BPaL (Not BPaLM):** Standardized BPaLM finishes at 26 weeks without routine extension. In contrast, for patients on **3-drug BPaL** whose **Month 4 sputum culture remains positive** (or reverts positive between Months 4 and 6), extend BPaL from 26 weeks to **39 weeks (9 months)** while urgently dispatching repeat pDST/tNGS for bedaquiline, pretomanid, and linezolid to exclude acquired resistance [@who_handbook_2025].
+
+### Executing 6-Month BDLLfxC, 9-Month endTB All-Oral, and 18--20-Month Individualized Regimens
+
+When a patient is excluded from BPaLM/BPaL—most frequently in **pregnancy, breastfeeding, or age $< 14$ years**—two shorter evidence-based pathways avoid defaulting prematurely to 18--20 months of therapy [@who_drtb_2025]:
+
+* **6-Month BDLLfxC (BEAT-Tuberculosis Regimen):** Comprises bedaquiline, delamanid, linezolid, plus levofloxacin (for FQ-susceptible MDR/RR-TB) or clofazimine (for FQ-resistant Pre-XDR-TB, yielding **BDLC**), or both when FQ status is unknown. Approved by WHO in 2024/2025, BDLLfxC is the **only 6-month regimen eligible for children $< 14$ years and pregnant or breastfeeding women**, provided CNS, osteoarticular, and disseminated multiorgan TB are excluded [@who_drtb_2025; @who_handbook_2025].
+* **9-Month Modified All-Oral Regimens (endTB Trial):** Endorsed by WHO in 2024/2025 for FQ-susceptible MDR/RR-TB across adults, children, PLHIV, and pregnant/breastfeeding women (excluding CNS/bone/miliary TB). WHO ranks the three efficacious endTB regimens in preference order based on balance of benefit, pill burden, and cost: **9BLMZ** (bedaquiline, linezolid, moxifloxacin, pyrazinamide; 89% favorable outcome) > **9BLLfxCZ** (bedaquiline, linezolid, levofloxacin, clofazimine, pyrazinamide; 89%) > **9BDLLfxZ** (bedaquiline, delamanid, linezolid, levofloxacin, pyrazinamide; 85%) [@guglielmetti_2025_endtb; @who_drtb_2025]. In settings still deploying the legacy WHO 9-month bedaquiline-based regimen (`4-6 Bdq(6m)-Lfx-Cfz-Z-E-Hh-Eto / 5 Lfx-Cfz-Z-E`), replacing 4 months of ethionamide with **2 months of linezolid** renders the regimen usable in pregnancy [@who_handbook_2025].
+* **18--20-Month Individualized Longer Regimens:** Reserved for **XDR-TB**, **DR-TB meningitis (CNS)**, **osteoarticular/spinal DR-TB**, **miliary/disseminated multiorgan DR-TB**, and patients with intolerance or resistance to core drugs of shorter regimens. Build with $\ge 4$ effective drugs from Groups A $\to$ B $\to$ C; for **DR-TB meningitis**, prioritize agents with superior cerebrospinal fluid (CSF) penetration: **levofloxacin/moxifloxacin, linezolid, cycloserine, ethionamide, pyrazinamide, and meropenem + clavulanate** (noting that bedaquiline and clofazimine exhibit poor CSF penetration) [@who_handbook_2025; @saukkonen_2025_ats]. Treatment duration is typically 18--20 months total (and at least 15--17 months after sputum culture conversion).
+
+### Active TB Drug-Safety Monitoring (aDSM) Toxicity Protocols
+
+Active TB Drug-Safety Monitoring and Management (**aDSM**) is a mandatory clinical and pharmacovigilance framework requiring proactive laboratory, electrocardiographic, and symptom surveillance to detect and manage serious adverse events early [@who_handbook_2025].
+
+* **QTcF Prolongation ($> 500\text{ ms}$ or $\Delta > 60\text{ ms}$):**
+  * **450--480 ms (Yellow):** Continue DR-TB drugs; check serum $\text{K}^+$, $\text{Mg}^{2+}$, $\text{Ca}^{2+}$, and TSH; replete electrolytes to strict targets ($\text{K}^+ > 4.0\text{ mEq/L}$, $\text{Mg}^{2+} > 2.0\text{ mg/dL}$); repeat ECG weekly.
+  * **481--500 ms or $\Delta > 60\text{ ms}$ from baseline (Orange):** Repeat ECG within 24--48 hours; **discontinue all non-TB QT-prolonging drugs immediately** (ondansetron, domperidone, metoclopramide if feasible, haloperidol, azole antifungals, macrolides, tricyclic antidepressants); aggressively replete electrolytes; consider substituting levofloxacin for moxifloxacin in non-BPaLM regimens.
+  * **$> 500\text{ ms}$ confirmed on repeat ECG 30 minutes apart, OR any ventricular arrhythmia/syncope (Red):** **STOP QT-prolonging agents immediately** (on BPaLM, hold the entire regimen; on longer regimens, hold moxifloxacin, clofazimine, bedaquiline, and delamanid). Place on continuous telemetry, administer IV magnesium sulfate (2 g IV over 10--15 min if symptomatic/TdP) and IV/oral potassium to achieve $\text{K}^+ > 4.0\text{ mEq/L}$ and $\text{Mg}^{2+} > 2.0\text{ mg/dL}$. Once QTcF falls safely below 500 ms (ideally $< 480\text{ ms}$) and electrolytes normalize, rechallenge carefully (reintroducing bedaquiline first if in a longer regimen, or resuming BPaLM if an acute reversible trigger like gastroenteritis + ondansetron was eliminated).
+* **Linezolid Toxicities (Myelosuppression, Neuropathy, Optic Neuritis, Lactic Acidosis):**
+  * **Hematologic:** Hold linezolid immediately if **Hb $< 8.0\text{ g/dL}$**, **platelets $< 75{,}000/\mu\text{L}$**, or **ANC $< 1{,}000/\mu\text{L}$** (or Grade 3--4 drop); rule out GI bleeding or nutritional deficiency, transfuse if symptomatic, and reintroduce at **300 mg/day** once counts recover.
+  * **Peripheral Neuropathy:** Screen monthly with the Brief Peripheral Neuropathy Screen (BPNS). For Grade 1 (mild distal tingling), continue 600 mg with close observation; for **Grade 2** (moderate pain/sensory loss after Week 9), reduce to **300 mg/day** and treat symptomatically with gabapentin or pregabalin; for **Grade 3--4** (motor weakness or disabling pain), **stop linezolid permanently**.
+  * **Optic Neuritis (Ophthalmic Emergency):** Any decrease in visual acuity, central scotoma, or loss of red-green discrimination on **Ishihara plates** mandates **immediate, permanent discontinuation of linezolid** and urgent ophthalmology referral; delaying withdrawal leads to irreversible optic nerve atrophy.
+  * **Lactic Acidosis:** Unexplained nausea, vomiting, abdominal pain, or Kussmaul tachypnea warrants an urgent venous blood gas and serum lactate; **stop linezolid permanently** if symptomatic hyperlactatemia develops.
+* **Cycloserine / Terizidone Neuropsychiatric Toxicity:** Because cycloserine acts as a partial NMDA receptor agonist and interferes with pyridoxal-5'-phosphate (vitamin B6) synthesis of GABA, it provokes insomnia, anxiety, severe depression, suicidal ideation, acute psychosis, and tonic-clonic seizures. **Co-prescribe pyridoxine 50 mg for every 250 mg of cycloserine** (typically **100--150 mg daily**, avoiding excessive doses $> 200\text{ mg/day}$ that paradoxically cause neuropathy) [@who_handbook_2025]. Screen at every visit for mood changes and suicidality; if psychosis or seizures occur, hold cycloserine immediately, manage acutely (note: haloperidol/risperidone prolong QTcF—prefer benzodiazepines or olanzapine with ECG monitoring if co-administered with bedaquiline), and discontinue permanently if severe.
+* **Hepatotoxicity & Clofazimine Toxicity:** Drug-induced liver injury (DILI) mechanisms and first-line rechallenge protocols are detailed in the Gastroenterohepatology DILI chapter; in DR-TB, hepatotoxicity is driven primarily by **pyrazinamide, bedaquiline, pretomanid, ethionamide, and PAS**. Hold the entire BPaLM regimen (or hepatotoxic agents in longer regimens) if ALT $> 5\times$ ULN (asymptomatic) or $> 3\times$ ULN with nausea/jaundice/bilirubin $> 2\times$ ULN. For **clofazimine**, proactively counsel patients before Day 1 that bronze-reddish to dark mahogany **skin hyperpigmentation** and ichthyosis occur in >75% of patients, are completely benign, and fade slowly over 6--18 months after completion—preventing stigma-driven treatment abandonment.
+
+### Adjunctive Thoracic Surgery in DR-TB
+
+Even with potent all-oral chemotherapy, thick-walled fibrocavitary lesions harboring necrotic caseum and poor antibiotic penetration can act as sanctuaries for drug-resistant persisters. WHO conditionally recommends **elective partial lung resection (lobectomy or wedge resection)** alongside an effective DR-TB regimen for carefully selected patients who exhibit: (1) **localized unilateral cavitary disease or a destroyed lobe** with persistent sputum culture positivity after 4--6 months of optimal therapy; (2) **XDR-TB** with high predicted risk of relapse or treatment failure; or (3) recurrent **life-threatening hemoptysis** refractory to bronchial artery embolization [@who_drtb_2022; @who_drtb_2025]. Surgery should be timed after at least 2--4 months of effective chemotherapy to minimize bronchial stump dehiscence and empyema, and **pneumonectomy should be avoided** whenever possible because it carries markedly higher perioperative mortality and post-TB pulmonary hypertension risk [@allwood_2021].
+
+---
+
+## Complex Clinical Syndromes, Special Populations, and Indonesian DR-TB Clinic Pitfalls {#sec-dr-tb-special}
+
+### DR-TB in Pregnancy and Breastfeeding
+
+Untreated DR-TB during pregnancy carries far greater maternal mortality, stillbirth, and congenital/neonatal transmission risk than second-line chemotherapy itself: **never delay DR-TB treatment until after delivery**. Because pretomanid lacks adequate human teratogenicity and lactation safety data, **BPaLM and BPaL are currently excluded in pregnancy and breastfeeding** [@who_drtb_2025; @who_handbook_2025]. Likewise, **aminoglycosides (amikacin/streptomycin)** must never be used (irreversible fetal eighth-nerve deafness), and **ethionamide/prothionamide** are contraindicated (animal teratogenicity, severe maternal vomiting, and fetal hypothyroidism). Safe, WHO-supported building blocks in pregnancy include **bedaquiline, delamanid, linezolid, levofloxacin, clofazimine, cycloserine (with pyridoxine), and pyrazinamide**. Depending on fluoroquinolone susceptibility and national availability, pregnant patients should receive either **6-month BDLLfxC/BDLC**, **9-month endTB (BLLfxCZ or BDLLfxZ; or legacy 9-month with linezolid replacing ethionamide)**, or an **18--20-month individualized regimen** containing $\ge 4$ pregnancy-safe agents [@who_drtb_2025]. Counsel lactating mothers on clofazimine that harmless, reversible mild skin darkening may occur in breastfed infants.
+
+### DR-TB--HIV Co-Infection and Critical Antiretroviral Drug-Drug Interactions
+
+Co-managing HIV and DR-TB demands meticulous coordination of CYP3A4 metabolism and overlapping organ toxicities [@who_handbook_2025]:
+
+* **Bedaquiline + Efavirenz (Absolute Contraindication):** Efavirenz is a potent hepatic CYP3A4 inducer that accelerates bedaquiline clearance and cuts steady-state bedaquiline exposure by approximately **50%** [@svensson_2013_bdq_efv]. Co-prescribing efavirenz with BPaLM or any bedaquiline regimen invites subtherapeutic drug levels, microbiological failure, and *Rv0678* resistance. **Switch immediately to a dolutegravir-based regimen (TDF + 3TC + DTG, "TLD")**, which has no clinically significant CYP3A4 interaction with bedaquiline, pretomanid, delamanid, or linezolid.
+* **Bedaquiline + Boosted Protease Inhibitors (Lopinavir/ritonavir, Darunavir/ritonavir):** Ritonavir powerfully *inhibits* CYP3A4, raising bedaquiline AUC 2- to 3-fold and increasing cumulative M2-driven QTcF prolongation; avoid boosted PIs unless no integrase-inhibitor alternative exists, in which case weekly-to-biweekly QTcF surveillance is mandatory.
+* **Linezolid + Zidovudine (AZT):** Avoid co-administration due to synergistic, potentially life-threatening bone marrow suppression (severe anemia and neutropenia).
+* **Timing of ART Initiation:** Initiate ART within **2 weeks** of starting DR-TB therapy regardless of CD4 count (for DR-TB meningitis, defer ART to 4--8 weeks to reduce fatal CNS immune reconstitution inflammatory syndrome, IRIS).
+
+### Emerging Bedaquiline Resistance (*Rv0678*) and the "Functional Monotherapy" Hazard
+
+Global rollout of bedaquiline without universal rapid bedaquiline DST has already revealed rising primary and acquired *Rv0678* resistance (exceeding 5--10% in some high-burden cohorts) [@ismail_2021_rv0678]. Because bedaquiline persists in human tissues with a **5.5-month terminal half-life** while companion oral drugs clear within 12--48 hours, any selective discontinuation of linezolid, pretomanid, or fluoroquinolones---or irregular treatment abandonment---leaves tubercle bacilli bathed in falling, sub-inhibitory bedaquiline concentrations for months. This **functional monotherapy tail** selectively breeds *Rv0678* efflux-pump mutants that simultaneously wipe out both **bedaquiline and clofazimine**. Preventing this catastrophe requires strict adherence support (video-observed therapy / VDOT), respecting the BPaLM "all-or-nothing" interruption rule, and expanding provincial access to tNGS and phenotypic bedaquiline DST.
+
+### Four Fatal DR-TB Clinic Pitfalls in Indonesian Practice
+
+1. **Prescribing BPaLM to Pregnant Women or Patients with CNS/Miliary DR-TB:** In busy Indonesian *RS Rujukan TB-RO* clinics where BPaLM has become the reflex default for every Rif-resistant Xpert result, failing to obtain a baseline urine $\beta$-hCG in women of childbearing age or overlooking subtle meningeal/vertebral/miliary spread exposes fetuses to unvalidated pretomanid and leaves CNS bacilli undertreated (bedaquiline penetrates CSF poorly).
+2. **Using Automated QTcB (Bazett) Instead of QTcF (Fridericia)---Or Neglecting Electrolytes When QTcF Exceeds 500 ms:** In tachycardic Indonesian TB patients (HR 100--120 bpm), machine-printed QTcB routinely overreads QT by 40--60 ms, causing clinicians to stop curative bedaquiline prematurely; conversely, when true QTcF exceeds 500 ms during acute vomiting or diarrhea, clinicians sometimes hold drugs while forgetting to check and aggressively replace **$\text{K}^+$ and $\text{Mg}^{2+}$** or failing to notice that the emergency department just administered **IV ondansetron or oral domperidone**.
+3. **Continuing Full-Dose Linezolid 600 mg/day Despite Falling Hemoglobin or Emerging Neuropathy/Visual Blur:** Without scheduled monthly CBCs, foot neuropathy exams, and Ishihara testing, silent mitochondrial toxicity escalates from reversible Grade 2 anemia or tingling into transfusion-dependent pancytopenia, permanent disabling polyneuropathy, or **irreversible blindness from optic neuritis**.
+4. **Monitoring DR-TB Only with Sputum AFB Smears Instead of Monthly Cultures (and Overlooking Cycloserine Pyridoxine or HIV-Efavirenz Switches):** Smear microscopy cannot distinguish viable replicating bacilli from dead acid-fast debris and fails to yield isolates for repeat DST if treatment fails. Monthly **sputum liquid culture (MGIT)** is non-negotiable for defining cure, detecting Month 4 non-conversion on BPaL (triggering extension to 39 weeks), and catching early treatment failure [@who_handbook_2025; @kemenkes_tbro_2024].
+
+---
+
+## DR-TB Pharmacotherapy, aDSM Monitoring Schedule, and Dual-Coding Master Mnemonics {#sec-dr-tb-pharm}
+
+### Comprehensive DR-TB Pharmacotherapy & Indonesian Program Availability
+
+| Drug (Abbrev.) | WHO Group | Adult Standard Dose (Oral Unless Noted) | Major aDSM Toxicities & Key DDIs | Mandatory aDSM Monitoring | Indonesian TB-RO Program Status |
+| :--- | :--- | :--- | :--- | :--- | :--- |
+| **Bedaquiline (BDQ)** | Group A | 400 mg daily $\times$ 2 wk, then 200 mg 3$\times$/wk $\times$ 24 wk **with food** (or 200 mg daily $\times$ 8 wk $\to$ 100 mg daily). | QTcF prolongation ($t_{1/2} \approx 5.5\text{ mo}$); hepatotoxicity; CYP3A4 substrate (**contraindicated with EFV**; elevated by LPV/r & azoles); *Rv0678* cross-R with Cfz. | Baseline ECG (QTcF), Wk 2, then monthly (with Mfx/Cfz) or Wk 12/24; monthly LFTs; $\text{K}^+$/$\text{Mg}^{2+}$. | Core national program drug at *RS Rujukan TB-RO* (free via Kemenkes/GDF). |
+| **Pretomanid (Pa)** | BPaLM / BPaL Core | 200 mg once daily **with food** for 26 wk (39 wk if BPaL extended). | Hepatotoxicity; mild reversible creatinine elevation (inhibits tubular secretion, not true GFR drop); **excluded in pregnancy/lactation & $< 14$ yr**. | Baseline & monthly LFTs, creatinine; mandatory baseline urine $\beta$-hCG. | Programmatic supply dedicated for BPaLM/BPaL at designated TB-RO hospitals. |
+| **Linezolid (LZD)** | Group A | 600 mg once daily (reduce to 300 mg daily for toxicity after $\ge 9$ wk on BPaLM/BPaL). | **Myelosuppression** (anemia/thrombocytopenia), **peripheral neuropathy**, **optic neuritis** (STOP permanently), **lactic acidosis**; MAOI (**serotonin syndrome** with SSRIs); avoid AZT. | Baseline CBC, Wk 2, then monthly (weekly if Hb dropping); monthly BPNS neuropathy + Snellen/Ishihara; lactate if symptomatic. | Widely stocked in national TB-RO program; generic 600 mg tablets available. |
+| **Moxifloxacin (Mfx)** | Group A | 400 mg once daily (high-dose 600--800 mg only in select salvage non-BPaLM regimens). | Strongest FQ **QTcF prolongation** (+10--20 ms); tendinopathy/Achilles rupture (esp. with steroids); dysglycemia; separate from antacids/$\text{Fe}^{2+}$/$\text{Ca}^{2+}$ by 2--4 h. | Monthly ECG (QTcF) when combined with BDQ/Cfz; symptom screen for tendon pain; glucose in diabetics. | Standard component of BPaLM & 9BLMZ; widely available in program. |
+| **Levofloxacin (Lfx)** | Group A | 750--1,000 mg once daily (weight-banded: 750 mg $< 46\text{ kg}$; 1,000 mg $\ge 46\text{ kg}$). | Milder QTcF risk than Mfx (preferred with BDQ + Cfz or in pregnancy); tendinopathy; CNS agitation; adjust to 3$\times$/wk if $\text{CrCl} < 30\text{ mL/min}$. | Baseline & periodic ECG if stacked with QT drugs; renal function; tendon/glucose checks. | Standard backbone for 9-mo/long regimens, Hr-TB, & MDR-TB TPT (6-mo contacts). |
+| **Clofazimine (Cfz)** | Group B | 100 mg once daily **with food**. | **Reddish-brown/black skin hyperpigmentation** (>75%), ichthyosis; additive QTcF prolongation; rare crystal enteropathy; *Rv0678* cross-R with BDQ. | Monthly ECG (QTcF); proactive psychosocial skin counseling; monitor abdominal pain. | Widely available in national TB-RO program (50 mg & 100 mg capsules). |
+| **Cycloserine (Cs)** | Group B | 500--750 mg daily (10--15 mg/kg/d, max 1,000 mg; divided or once daily). | **Depression, suicidality, psychosis**, anxiety, seizures, peripheral neuropathy; renally cleared (adjust if $\text{CrCl} < 30\text{ mL/min}$). | Monthly psychiatric/PHQ-9 & suicidality screen; **MANDATORY pyridoxine 50 mg per 250 mg Cs** (100--150 mg/d). | Standard Group B agent in Indonesian individualized longer regimens. |
+| **Delamanid (Dlm)** | Group C | 100 mg twice daily **with food** for 24 wk (or longer if needed). | Mild-to-moderate QTcF prolongation (albumin-dependent; risk higher if albumin $< 2.8\text{ g/dL}$); GI upset; **safe in pregnancy & children**. | Monthly ECG (QTcF), baseline & periodic serum albumin, $\text{K}^+$/$\text{Mg}^{2+}$. | Available via national program for pregnancy, pediatrics ($< 14$ yr), BDLLfxC, & XDR-TB; centralized allocation. |
+| **Pyrazinamide (Z)** | Group C | 1,000--2,000 mg once daily (20--30 mg/kg/d; 3$\times$/wk if $\text{CrCl} < 30\text{ mL/min}$). | Hepatotoxicity (highest among oral companion drugs); hyperuricemia/gout; arthralgia; confirm susceptibility if possible (high PZA resistance in MDR-TB). | Baseline & monthly LFTs; clinical gout/joint monitoring. | Universal program availability; included in 9-mo endTB regimens (BLMZ/BLLfxCZ). |
+| **Ethambutol (E)** | Group C | 800--1,200 mg once daily (15--25 mg/kg/d; 3$\times$/wk if $\text{CrCl} < 30\text{ mL/min}$). | Dose-dependent retrobulbar **optic neuritis** (additive risk with linezolid!). | Monthly Snellen visual acuity & Ishihara color vision; renal function. | Universal availability; lower priority in modern regimens unless DST confirms susceptibility. |
+| **Meropenem + Amox-Clav** | Group C | Meropenem 1 g IV q8h (or q12h) **PLUS** oral amoxicillin-clavulanate 500/125 mg 30 min prior to each dose. | Seizures, hypersensitivity, *C. difficile* diarrhea, catheter/PICC-line sepsis; clavulanate inhibits mycobacterial BlaC $\beta$-lactamase (pair counts as 1 drug). | CBC, renal function, LFTs, IV access site surveillance. | Reserved for **XDR-TB & DR-TB meningitis** at tertiary referral hospitals; requires inpatient/OPAT IV infrastructure. |
+| **Ethionamide (Eto)** | Group C | 500--750 mg daily (15--20 mg/kg/d, split dosing improves tolerance). | Severe nausea/vomiting, metallic taste, **hypothyroidism**, hepatotoxicity, gynecomastia; **contraindicated in pregnancy**; *inhA* cross-R with INH. | Baseline & every 3-month **TSH**; monthly LFTs; avoid if *inhA* promoter mutation detected. | Programmatically available; progressively phased out in favor of linezolid-based regimens. |
+| **Amikacin (Am)** | Group C | 15 mg/kg/day IM/IV (max 1 g; 3$\times$/wk after initial phase; strictly last resort). | **Irreversible sensorineural hearing loss** (ototoxicity), vestibular toxicity, nephrotoxicity, $\text{K}^+$/$\text{Mg}^{2+}$ wasting; **contraindicated in pregnancy**. | Baseline & **monthly audiometry**; weekly-to-monthly Cr, $\text{K}^+$, $\text{Mg}^{2+}$; stop at earliest high-frequency hearing drop. | Restricted strictly to salvage XDR-TB when no oral alternative exists and DST confirms susceptibility. |
+| **PAS** | Group C | 4 g twice daily (8 g/day) with acidic food/juice. | Intractable diarrhea, GI intolerance, **hypothyroidism** (synergistic with Eto), sodium overload, hepatotoxicity. | TSH every 3 months; electrolytes; LFTs. | Last-resort salvage agent at tertiary TB-RO centers. |
+| **Pyridoxine (Vit B6)** | Adjunct | **50 mg per 250 mg cycloserine** (100--150 mg/d) or 50 mg/d with high-dose INH. | Generally safe; **do not exceed 200 mg/day** chronically (paradoxical sensory neuropathy). | Clinical neuropathy check. | Essential inexpensive adjunct; must never be omitted from cycloserine prescriptions! |
+
+: Comprehensive DR-TB Pharmacotherapy, aDSM Safety Monitoring, and Indonesian National Program Status. {#tbl-drtb-pharm .striped .hover tbl-colwidths="[14,10,18,22,18,18]"}
+
+### Standardized aDSM & Bacteriological Monitoring Schedule
+
+| Assessment Parameter | Baseline (Day 0) | Week 2 | Monthly (Months 1--6) | Extended Phase (Months 7--20) | Clinical Action Trigger |
+| :--- | :--- | :--- | :--- | :--- | :--- |
+| **Sputum AFB Smear & Liquid Culture (MGIT)** | Required (2 specimens + DST) | --- | **Every month** | Every month until conversion, then q1--2 mo | Month 4 culture positive on BPaL $\to$ extend to 39 wk + repeat pDST/tNGS. |
+| **12-Lead ECG (Manual QTcF Fridericia)** | Required | **Required** | **Monthly** on BPaLM / BDQ+Cfz / BDQ+DLM (Wk 2, 12, 24 on BPaL alone) | Monthly while on $\ge 2$ QT drugs | QTcF 481--500 ms or $\Delta > 60\text{ ms}$ $\to$ stop non-TB QT drugs; **$> 500\text{ ms}$ $\to$ STOP QT TB drugs**. |
+| **CBC (Hb, WBC, ANC, Platelets)** | Required | **Required** (on LZD) | **Every month** (weekly if Hb declining) | Monthly while on LZD | Hb $< 8.0\text{ g/dL}$ or Plt $< 75{,}000/\mu\text{L}$ $\to$ hold LZD, reintroduce at 300 mg/d. |
+| **Electrolytes ($\text{K}^+, \text{Mg}^{2+}, \text{Ca}^{2+}$) & Cr** | Required | **Required** | Monthly (and **STAT** with any vomiting/diarrhea or QTcF rise) | Monthly while on QT drugs / Amikacin | Keep $\text{K}^+ > 4.0\text{ mEq/L}$ & $\text{Mg}^{2+} > 2.0\text{ mg/dL}$ at all times. |
+| **Liver Panel (AST, ALT, Bilirubin)** | Required | If symptomatic | **Every month** (esp. BPaLM, Z, Eto) | Monthly | ALT $> 5\times$ ULN or $> 3\times$ ULN + symptoms $\to$ hold entire BPaLM / hepatotoxins. |
+| **Neuropathy (BPNS) & Ophthalmic (Snellen/Ishihara)** | Required | Symptom check | **Every month** (on LZD or EMB) | Monthly while on LZD/EMB | Grade 2 neuropathy ($\ge$ Wk 9) $\to$ LZD 300 mg; **any optic neuritis $\to$ STOP LZD permanently**. |
+| **Psychiatric Screen (PHQ-9) / TSH / Audiometry** | Required (per drug) | --- | Psychiatric monthly (Cs); Audiometry monthly (Am) | TSH q3 mo (Eto/PAS); PHQ-9 monthly (Cs) | Suicidality/psychosis $\to$ hold Cs; TSH $> 10\text{ mIU/L}$ $\to$ levothyroxine; hearing drop $\to$ stop Am. |
+
+: Standardized Active TB Drug-Safety Monitoring (aDSM) and Microbiological Surveillance Schedule [@who_handbook_2025; @kemenkes_tbro_2024]. {#tbl-adsm-schedule .striped .hover tbl-colwidths="[22,13,11,18,16,20]"}
+
+### Dual-Coding Master Mnemonics
+
+::: {.callout-tip}
+## Five Visual Mnemonics for DR-TB Diagnostics, Regimens, and aDSM Mastery
+
+1. **Visual Mnemonic --- "B-P-a-L-M = 4 Doors Locked Out" (BPaLM Exclusions):** Picture a 6-month express train with **4 red padlocks** blocking entry: **B**aby (**P**regnancy/breastfeeding or age $< 14$ yr), **P**rior exposure ($> 1$ month BDQ/Pa/DLM/LZD without S-DST), **a**natomic sanctuary (**CNS/meningitis, bone/spine, miliary**), and **L**ost susceptibility (confirmed resistance to BDQ/Pa/LZD; if only FQ is lost, uncouple the **M** car and ride **BPaL**!).
+2. **Visual Mnemonic --- "F-A-T-S" for Group A & B Drug Building:** Imagine stacking bricks from the ground up: **Group A** = **F**luoroquinolone (Lfx/Mfx) + **A**TP-synthase blocker (Bedaquiline) + **T**ranslation blocker (Linezolid); **Group B** = **S**kin-tanning Clofazimine + **S**eizure/psychosis-prone Cycloserine. Stack all 3 A's + $\ge 1$ B to hit the **4-drug safety floor**.
+3. **Visual Mnemonic --- "Fridericia Cools the Fever; Bazett Burns the Bridge":** Picture a tachycardic TB patient (HR 110) standing over a bridge labeled "500 ms": **B**azett uses a square root that inflates fast heart rates and **B**urns the bedaquiline bridge prematurely, whereas **F**ridericia uses a cube root (**3** = **F**ree of heart-rate bias) to reveal the true QTcF.
+4. **Visual Mnemonic --- "LZD = 4 Mitochondrial M's" (Linezolid Toxicity):** Visualize linezolid jamming human mitochondrial power plants: **M**arrow suppression (anemia/thrombocytopenia), **M**yelin/axon burning (stocking-glove neuropathy), **M**acula/optic nerve loss (Ishihara failure = permanent STOP!), and **M**etabolic lactic acidosis.
+5. **Visual Mnemonic --- "Rv0678 = Twin-Door Efflux Gate" (BDQ--CFZ Cross-Resistance):** Imagine a single rusty lock (**Rv0678**) guarding a giant revolving pump (**MmpL5**). Once bedaquiline's 5.5-month tail leaves it acting alone and breaks that lock, the revolving pump throws **both Bedaquiline AND Clofazimine** out of the mycobacterial cell simultaneously.
+:::
+
+---
+
+## Landmark Trials, Key Controversies, and Algorithmic Pathways {#sec-dr-tb-evidence}
+
+### Landmark Clinical Trials Reshaping DR-TB Care
+
+| Trial / Guideline | Design & Population | Core Intervention vs. Comparator | Primary Efficacy & Safety Finding | Practice-Changing Impact |
+| :--- | :--- | :--- | :--- | :--- |
+| **Nix-TB** [@conradie_2020_nixtb] | Open-label, single-arm (South Africa, $N = 109$); XDR-TB & intolerant/non-responsive MDR-TB. | **BPaL** (BDQ + Pa 200 mg + **LZD 1,200 mg** daily) for 26 wk (extended to 39 wk if M4+). | **90% favorable outcome** at 6 mo post-treatment; however, **81% peripheral neuropathy** and **48% myelosuppression** due to 1,200 mg LZD. | Proved 6-month all-oral cure of XDR-TB is achievable, but highlighted urgent need to reduce linezolid dose. |
+| **ZeNix** [@conradie_2022_zenix] | Partially blinded RCT ($N = 181$); Pre-XDR, XDR, or failed MDR-TB. | 4 **BPaL** arms varying LZD: 1,200 mg (26 or 9 wk) vs. **600 mg (26 or 9 wk)**. | **600 mg $\times$ 26 wk** achieved **91% favorable outcome** (vs. 93% with 1,200 mg), while cutting myelosuppression from **22% to 2%** and neuropathy from **38% to 24%**. | Established **linezolid 600 mg daily for 26 weeks** as the global WHO BPaLM/BPaL dosing standard. |
+| **TB-PRACTECAL** [@nyangwa_2022] | Open-label, phase 2--3 RCT ($N = 552$, stopped early for efficacy); pulmonary RR/MDR-TB. | 24-wk **BPaLM** vs. BPaLC vs. BPaL vs. WHO 9--20-mo Standard of Care (SoC). | **BPaLM: 89% favorable outcome** vs. **52% SoC** (risk difference $-37\%$ unfavorable); Grade $\ge 3$ AEs **19% vs. 59%** with SoC! | Propelled WHO (2022--2025) to crown **6-month BPaLM** as first-line therapy for MDR/RR-TB worldwide. |
+| **endTB Trial** [@guglielmetti_2025_endtb] | Phase 3 open-label RCT ($N = 754$, 7 countries); FQ-susceptible RR/MDR-TB (included adolescents & pregnant patients). | Five 9-month all-oral regimens vs. WHO SoC (18--20 mo). | Three regimens non-inferior/superior to SoC (81%): **9BLMZ (89%)**, **9BLLfxCZ (89%)**, and **9BDLLfxZ (85%)** with lower toxicity than legacy regimens. | Directly underpinned WHO 2024/2025 endorsement of **9-month endTB regimens** for patients ineligible for BPaLM. |
+| **STREAM Stage 2** [@goodall_2022_stream2] | Phase 3 RCT ($N = 588$); FQ-susceptible RR/MDR-TB. | 9-month all-oral BDQ regimen vs. 9-month injectable (kanamycin) control. | All-oral BDQ regimen superior (**83% vs. 71%** favorable) with drastically less severe ototoxicity (**2% vs. 9%**). | Sealed the global retirement of injectable kanamycin/amikacin from routine MDR-TB care. |
+| **DELIBERATE** [@dooley_2021_deliberate] | Open-label RCT ($N = 84$); MDR-TB on non-clofazimine background (Lfx, baseline QTcF $< 450\text{ ms}$). | BDQ alone vs. DLM alone vs. **BDQ + DLM combined** for 24 wk. | Mean QTcF rise was modest and additive, not synergistic: **+12.3 ms (BDQ)**, **+8.6 ms (DLM)**, **+20.7 ms (BDQ + DLM)**; **zero** Grade 3/4 QTcF $> 500\text{ ms}$ events. | Confirmed **co-administration of bedaquiline + delamanid** is cardiologically safe under routine ECG monitoring (enabling BDLLfxC & salvage regimens). |
+| **V-QUIN & TB-CHAMP (2024)** [@fox_2024_vquin; @seddon_2024_tbchamp] | Two double-blind placebo-controlled RCTs in Vietnam ($N = 2{,}041$, mainly adults) and South Africa ($N = 922$, children). | **6 months of daily levofloxacin** vs. placebo for household contacts of MDR-TB patients. | Meta-analysis of both trials showed **~60% relative reduction in incident MDR-TB** (V-QUIN IRR 0.55; TB-CHAMP HR 0.44) with favorable safety. | Prompted WHO 2024/2025 strong recommendation for **6-month levofloxacin TPT** in MDR-TB household contacts! |
+
+: Landmark Randomized Controlled Trials and Clinical Guidelines Defining Contemporary DR-TB Management. {#tbl-drtb-trials .striped .hover tbl-colwidths="[16,18,20,24,22]"}
+
+### Contemporary Controversies and Evolving Frontiers
+
+1. **Pretomanid Safety in Pregnancy and Children Under 14 Years:** Although BPaLM transformed adult DR-TB care, reproductive toxicology signals (testicular atrophy in rodent models at high exposures, though human sperm parameters in the PaSEM trial showed no clinically meaningful decline) and absent gestational pharmacokinetics currently keep pregnant women and children $< 14$ years excluded from pretomanid. Ongoing pediatric (IMPAACT 2034) and pregnancy pharmacokinetic studies will clarify whether BPaLM can eventually expand, while **6-month BDLLfxC** and **9-month endTB** bridge the gap today [@who_drtb_2025].
+2. **Optimal Linezolid De-Escalation Strategy (600 $\to$ 300 mg vs. 9-Week Cap vs. TDM):** While WHO recommends starting at 600 mg/day and stepping down to 300 mg/day only upon toxicity (ideally after Week 9), TB-PRACTECAL routinely stepped down linezolid from 600 mg to 300 mg after Week 16. In tertiary centers with access to therapeutic drug monitoring (TDM), maintaining a **linezolid trough ($C_{\min}$) below 2 mg/L** minimizes mitochondrial toxicity while preserving $f\text{AUC}/\text{MIC} > 100$---a precision approach not yet widely available in Indonesian public hospitals [@saukkonen_2025_ats].
+3. **Escalating Threat of Primary and Acquired Bedaquiline Resistance (*Rv0678*):** Expanding BPaLM without paired rapid molecular or phenotypic bedaquiline DST risks blind deployment in regions where baseline *Rv0678* variants exceed 5--10% [@ismail_2021_rv0678]. Furthermore, because *Rv0678* mutations display variable phenotypic MIC shifts (some hovering near the critical concentration), integrating **tNGS** with reflex MGIT pDST and accelerating clinical pipelines for next-generation diarylquinolines (**TBAJ-876**, **TBAJ-587**, with minimal hERG blockade) and safer oxazolidinones (**sutezolid**, **delpazolid**) represent urgent global priorities.
+4. **Scaling MDR-TB Preventive Therapy (TPT) for Household Contacts:** Following the landmark 2024 **V-QUIN** and **TB-CHAMP** trials demonstrating ~60% reduction in progression to MDR-TB with **6 months of daily levofloxacin** [@fox_2024_vquin; @seddon_2024_tbchamp], national programs including Indonesia face the operational challenge of ruling out active TB reliably before prescribing levofloxacin TPT so that incipient active disease is never inadvertently exposed to fluoroquinolone monotherapy.
+
+### Four Bedside Clinical Algorithms
+
+#### Algorithm 1: DR-TB Molecular Diagnostic Cascade
+
+```{mermaid}
+flowchart LR
+    D1["Presumptive TB /<br/>High-Risk Retreatment<br/>Sputum Xpert MTB/RIF Ultra"] --> D2{"MTB Detected and<br/>Rifampicin Resistant?"}
+    D2 -- "No: Rif-Susceptible" --> D3["DS-TB Pathway<br/>(Check INH if High Risk;<br/>See DS-TB Chapter)"]
+    D2 -- "Yes: RR-TB Confirmed" --> D4["Collect 2 Sputum Samples<br/>BEFORE First Dose<br/>Start Empiric BPaLM if Eligible"]
+    D4 --> D5["Rapid Molecular 2nd-Line<br/>Xpert MTB/XDR or LPA-2<br/>(gyrA/gyrB, katG/inhA)"]
+    D4 --> D6["Provincial / National Ref Lab<br/>MGIT Culture + pDST / tNGS<br/>(BDQ, LZD, CFZ, DLM, FQ)"]
+    D5 --> D7["FQ-S: Continue BPaLM<br/>FQ-R: Drop Mfx -> BPaL"]
+    D6 --> D8["Any BDQ/Pa/LZD-R or<br/>Indeterminate Rv0678<br/>-> Pivot to Individualized"]
+```
+
+#### Algorithm 2: WHO 2024/2025 DR-TB Regimen Selector
+
+```{mermaid}
+flowchart LR
+    R1["Confirmed MDR/RR-TB<br/>Baseline aDSM + hCG +<br/>Site Assessment"] --> R2{"Age >= 14, Non-Pregnant,<br/>Non-CNS/Bone/Miliary,<br/>< 1 mo Prior BDQ/Pa/LZD?"}
+    R2 -- "Yes" --> R3{"Fluoroquinolone<br/>Susceptibility?"}
+    R3 -- "FQ-S or Pending" --> R4["6-Month BPaLM<br/>BDQ + Pa + LZD 600 + Mfx<br/>(26 Wk Total)"]
+    R3 -- "FQ-R (Pre-XDR)" --> R5["6-Month BPaL<br/>BDQ + Pa + LZD 600<br/>(26 Wk; 39 Wk if M4+)"]
+    R2 -- "No: Pregnant, Age < 14,<br/>or Pa Unavailable" --> R6{"Non-CNS/Bone/Miliary<br/>and BDQ/LZD Active?"}
+    R6 -- "Yes" --> R7["6-Mo BDLLfxC / BDLC<br/>or 9-Mo endTB (FQ-S)<br/>(BLMZ / BLLfxCZ / BDLLfxZ)"]
+    R6 -- "No: CNS, Bone, Miliary,<br/>or XDR-TB" --> R8["18-20 Mo Individualized<br/>>= 4 Effective Drugs<br/>(Group A + B + C; Consilium)"]
+```
+
+#### Algorithm 3: aDSM QTcF Prolongation Emergency Management
+
+```{mermaid}
+flowchart LR
+    Q1["12-Lead ECG on DR-TB<br/>Calculate Manual QTcF<br/>(Fridericia, NOT Bazett)"] --> Q2{"QTcF Value<br/>or Change?"}
+    Q2 -- "Under 450 ms" --> Q3["Green Zone<br/>Continue Regimen<br/>Routine ECG Schedule"]
+    Q2 -- "450 to 480 ms" --> Q4["Yellow Zone<br/>Replete K+ > 4.0, Mg2+ > 2.0<br/>Repeat ECG Weekly"]
+    Q2 -- "481 to 500 ms or<br/>Delta above 60 ms" --> Q5["Orange Zone<br/>STOP Non-TB QT Drugs<br/>Replete K+/Mg2+; ECG 24-48 h"]
+    Q2 -- "Above 500 ms (Confirm 30m)<br/>or Syncope / TdP" --> Q6["RED EMERGENCY<br/>HOLD QT Drugs / Full BPaLM<br/>Telemetry + IV MgSO4/K+"]
+    Q6 --> Q7{"QTcF Returns<br/>Under 500 ms?"}
+    Q7 -- "Yes (Within 14 d)" --> Q8["Resume Regimen Closely<br/>Avoid Non-TB Culprits"]
+    Q7 -- "No / Recurrent > 500 ms" --> Q9["Switch to QT-Sparing<br/>Individualized Regimen"]
+```
+
+#### Algorithm 4: Linezolid Mitochondrial & Cycloserine Neuropsychiatric Safety Protocol
+
+```{mermaid}
+flowchart LR
+    L1["Monthly aDSM Audit<br/>CBC + BPNS + Ishihara +<br/>PHQ-9 / Psych Screen"] --> L2{"Optic Neuritis<br/>or Lactic Acidosis?"}
+    L2 -- "Yes" --> L3["STOP Linezolid<br/>PERMANENTLY<br/>Urgent Eye / VBG Care"]
+    L2 -- "No" --> L4{"Hb < 8.0, Plt < 75k,<br/>or Grade 2 Neuropathy?"}
+    L4 -- "Yes (Week >= 9)" --> L5["Hold LZD (7-14 d if Severe)<br/>or Step Down to 300 mg/d<br/>Weekly CBC + Gabapentin"]
+    L4 -- "Yes (Week < 9)" --> L6["Urgent Consilium Review<br/>Supportive Care; Switch<br/>Regimen if LZD Unusable"]
+    L1 --> L7{"On Cycloserine:<br/>Psychosis, Suicidality,<br/>or Seizures?"}
+    L7 -- "Yes" --> L8["HOLD Cycloserine Immediately<br/>Ensure Pyridoxine 100-150 mg<br/>Safe Psych Care (Watch QTcF)"]
+    L7 -- "No" --> L9["Continue with Mandatory<br/>Pyridoxine 50 mg / 250 mg Cs"]
+```
+
+---
+
+## Clinical Synthesis & Mastery {#sec-dr-tb-mastery}
+
+### Five High-Yield DR-TB Ward & Clinic Cases
+
+::: {.callout-note collapse="true"}
+## Case 1: Relapsed Cavitary Pulmonary TB with Rifampicin Resistance — Confirming BPaLM Eligibility
+
+**Vignette:** A 41-year-old Indonesian construction worker who completed Category 1 DS-TB treatment 18 months ago presents to an *RSUD* with 6 weeks of productive cough, hemoptysis, and 6 kg weight loss. Chest radiograph shows a 4 cm thick-walled right upper-lobe cavity. Sputum TCM Xpert MTB/RIF Ultra detects *M. tuberculosis* with **rifampicin resistance**. He is referred to the provincial *RS Rujukan TB-RO*, where rapid Xpert MTB/XDR returns **isoniazid-resistant (*katG* S315T)** and **fluoroquinolone-susceptible (*gyrA/gyrB* wild-type)**. He has no prior exposure to second-line drugs, no headache or bone pain, negative HIV serology, normal CBC/LFTs/electrolytes, and a baseline ECG showing HR 86 bpm with **QTcF 412 ms**.
+
+**Clinical Synthesis & Action:** This patient has bacteriologically confirmed **fluoroquinolone-susceptible MDR-TB** with zero exclusions to standardized short-course therapy (age $\ge 14$, male/non-pregnant, localized pulmonary disease without CNS/osteoarticular/miliary involvement, no prior BDQ/Pa/LZD exposure). Initiate **6-month all-oral BPaLM** (bedaquiline 400 mg daily $\times$ 2 wk then 200 mg 3$\times$/wk $\times$ 24 wk + pretomanid 200 mg daily + linezolid 600 mg daily + moxifloxacin 400 mg daily, all taken with meals) for **26 weeks**. Dispatch baseline MGIT culture + pDST, institute N95 airborne precautions, schedule Week 2 ECG/CBC/electrolytes and monthly sputum cultures, and screen his household contacts for active TB (offering **6-month levofloxacin TPT** if active disease is excluded).
+:::
+
+::: {.callout-note collapse="true"}
+## Case 2: Week 6 BPaLM Emergency — Acute QTcF 534 ms After IV Ondansetron in the ED
+
+**Vignette:** A 49-year-old man on Week 6 of BPaLM for MDR-TB presents to an emergency department after 2 days of acute viral gastroenteritis with intractable vomiting and watery diarrhea. The triage physician administers **ondansetron 8 mg IV** for nausea. An hour later, routine telemetry triggers an alarm; a 12-lead ECG reveals sinus rhythm at **HR 100 bpm** and a manual QT interval of **450 ms** in Lead II. Repeat ECG 30 minutes later is identical. Serum labs return $\text{K}^+ = 3.1\text{ mEq/L}$, $\text{Mg}^{2+} = 1.5\text{ mg/dL}$, and normal creatinine. He has no syncope or arrhythmia yet.
+
+**Clinical Synthesis & Action:** First, compute Fridericia QTcF: $RR = 60 / 100 = 0.600\text{ s}$; $\sqrt[3]{0.600} = 0.8434 \implies QTcF = 450 / 0.8434 = \mathbf{534\text{ ms}}$ (**Red Emergency Zone**, $> 500\text{ ms}$!). Three reversible insults converged on his cardiac hERG channels: bedaquiline + moxifloxacin baseline load, GI loss causing hypokalemia/hypomagnesemia, and iatrogenic **IV ondansetron**. Immediate actions: (1) **Discontinue ondansetron immediately** (never prescribe domperidone or haloperidol either); (2) **Hold the entire BPaLM regimen** (do not pause moxifloxacin or bedaquiline alone, which would leave suboptimal therapy); (3) Place on **continuous cardiac telemetry** and administer **IV magnesium sulfate (2 g IV) plus aggressive IV/oral potassium** targeting $\text{K}^+ > 4.0\text{ mEq/L}$ and $\text{Mg}^{2+} > 2.0\text{ mg/dL}$; (4) Repeat daily ECGs. Once QTcF falls reliably below 500 ms (typically within 3--7 days after electrolyte restoration and ondansetron washout), **resume full BPaLM** and add the missed days at the end of the 26-week course (safe as long as interruption stays $\le 14$ consecutive days).
+:::
+
+::: {.callout-note collapse="true"}
+## Case 3: Week 14 BPaL Mitochondrial Toxicity — Painful Neuropathy and Dropping Hemoglobin
+
+**Vignette:** A 55-year-old woman with Pre-XDR pulmonary TB (FQ-resistant) is at **Week 14 of 6-month BPaL** (bedaquiline, pretomanid, linezolid 600 mg/day). Her Month 2 and Month 3 sputum cultures have already converted to negative. At her Month 3.5 clinic audit, she reports progressive burning numbness in both feet up to the ankles that disturbs sleep (**Grade 2 peripheral neuropathy**). Her hemoglobin has fallen steadily from **11.8 g/dL at baseline to 7.9 g/dL** (MCV 94 fL, reticulocytes low, platelets 118,000/$\mu$L, ANC 1,500/$\mu$L). Snellen acuity and Ishihara color plates remain normal (14/14); serum lactate is 1.6 mmol/L.
+
+**Clinical Synthesis & Action:** This is classic cumulative **linezolid-induced mitochondrial ribosome inhibition** manifesting simultaneously as Grade 3 anemia ($\text{Hb} < 8.0\text{ g/dL}$) and Grade 2 sensory neuropathy. Because she has successfully completed **$> 9$ weeks at full 600 mg/day** and achieved early sputum culture conversion, linezolid modification is both necessary and bacteriologically safe. Actions: (1) Initiate a **linezolid drug holiday (hold linezolid for 7--14 days)** while **continuing bedaquiline and pretomanid** without interruption; (2) Monitor CBC weekly and evaluate nutritional iron/folate/B12 stores (transfuse only if hemodynamically or symptomatically indicated); (3) Treat neuropathic pain with **gabapentin or pregabalin** (avoid amitriptyline due to QTcF prolongation and carbamazepine due to CYP3A4 bedaquiline induction); (4) Once Hb rises $> 9.0\text{--}9.5\text{ g/dL}$ and symptoms stabilize, **reintroduce linezolid at 300 mg once daily** (or discontinue permanently if severe neuropathy progresses, as she is well past Week 9 and culture-negative). Maintain monthly Ishihara testing because optic neuritis would mandate permanent withdrawal.
+:::
+
+::: {.callout-note collapse="true"}
+## Case 4: Second-Trimester Pregnancy with Pre-XDR Pulmonary TB
+
+**Vignette:** A 26-year-old woman at **22 weeks' gestation** presents with productive cough, fever, and left upper-lobe cavitary infiltrate. Sputum TCM Xpert MTB/RIF detects *M. tuberculosis* with rifampicin resistance, and provincial Xpert MTB/XDR confirms **high-level isoniazid resistance (*katG* S315T) and fluoroquinolone resistance (*gyrA* D94G)**—establishing **Pre-XDR-TB**. Baseline QTcF is 408 ms; CBC, LFTs, renal function, and electrolytes are normal; HIV is negative.
+
+**Clinical Synthesis & Action:** Therapy must begin **immediately**—delaying until postpartum endangers both mother and fetus. **BPaL is contraindicated** because pretomanid is excluded during pregnancy; **amikacin** (fetal ototoxicity) and **ethionamide** (teratogenicity) are strictly forbidden; and fluoroquinolones are ineffective (*gyrA* D94G). Construct a pregnancy-safe regimen containing $\ge 4$ effective drugs from WHO Groups A, B, and C: **Bedaquiline + Linezolid + Clofazimine + Cycloserine (plus pyridoxine 100--150 mg/day) + Delamanid** (5 pregnancy-safe effective agents in an individualized 18--20-month regimen; alternatively, where national program guidelines support WHO 2024/2025 short-course Pre-XDR pregnancy pathways and disease is non-CNS/non-disseminated, **6-month BDLC** [bedaquiline + delamanid + linezolid + clofazimine] is an endorsed option). Institute **monthly QTcF monitoring** (BDQ + Cfz + DLM stack), monthly CBC/Ishihara (LZD, especially given dilutional anemia of pregnancy), monthly psychiatric screening (Cs), and obstetric ultrasound surveillance.
+:::
+
+::: {.callout-note collapse="true"}
+## Case 5: HIV--DR-TB Co-Infection on Efavirenz-Based ART Starting BPaLM
+
+**Vignette:** A 38-year-old man living with HIV (CD4 count 185 cells/$\mu$L, virally suppressed on **tenofovir disoproxil fumarate [TDF] + lamivudine [3TC] + efavirenz [EFV]** for 3 years) is newly diagnosed with pulmonary RR-TB by Xpert MTB/RIF Ultra. Second-line LPA is dispatched; he has no CNS, bone, or miliary disease and meets criteria for **6-month BPaLM**. His baseline QTcF is 418 ms, Hb is 12.6 g/dL, and LFTs are normal.
+
+**Clinical Synthesis & Action:** Starting BPaLM while continuing **efavirenz** is a critical pharmacological error: efavirenz potently induces hepatic CYP3A4, cutting steady-state **bedaquiline plasma concentrations by ~50%** and precipitating microbiological failure and acquired *Rv0678* resistance. Immediately **switch ART from TDF/3TC/EFV to TDF/3TC/Dolutegravir (TLD)**—standard first-line ART under Indonesia's national HIV program—before or concurrently with Day 1 of BPaLM. Do **not** switch to zidovudine (synergistic myelosuppression with linezolid) or ritonavir-boosted lopinavir (CYP3A4 inhibition spikes bedaquiline exposure 2--3-fold and worsens QTcF prolongation). Monitor for immune reconstitution inflammatory syndrome (IRIS) if ART was recently started, perform full monthly aDSM surveillance, and drop moxifloxacin to BPaL if the pending LPA shows fluoroquinolone resistance.
+:::
+
+### Ten-Domain DR-TB & aDSM Safety Checklist
+
+1. **Universal Rapid Molecular Entry:** Confirm *rpoB* Rif-resistance via TCM Xpert MTB/RIF Ultra and dispatch paired sputum for **Xpert MTB/XDR or LPA-2 + MGIT culture/pDST (or tNGS)** *before* Dose 1.
+2. **Zero Delay to Effective Therapy:** Start empiric **BPaLM** immediately in eligible patients rather than waiting weeks for provincial LPA/pDST, then drop moxifloxacin ($\to$ BPaL) if FQ resistance returns.
+3. **Strict BPaLM Exclusion Audit:** Document negative **urine $\beta$-hCG**, age $\ge 14$ yr, absence of CNS/osteoarticular/miliary TB, and $< 1$ month prior exposure to BDQ/Pa/DLM/LZD.
+4. **Fridericia-Only QTc Governance:** Calculate **QTcF** manually in Lead II or V5; never stop bedaquiline based on an automated Bazett QTcB in a tachycardic patient.
+5. **Electrolyte & Non-TB Drug Firewall:** Maintain **$\text{K}^+ > 4.0\text{ mEq/L}$** and **$\text{Mg}^{2+} > 2.0\text{ mg/dL}$**; ban routine **ondansetron, domperidone, haloperidol, and azoles** in patients taking BDQ/Mfx/Cfz.
+6. **Linezolid 9-Week & Optic Nerve Vigilance:** Preserve 600 mg/day during Weeks 1--9 if tolerated; step down to 300 mg/day (or brief holiday) for Grade 2 neuropathy or Hb $< 8.0\text{ g/dL}$; **stop permanently for any optic neuritis or lactic acidosis**.
+7. **Cycloserine Neuroprotection:** Never write cycloserine without **pyridoxine 50 mg per 250 mg cycloserine** (100--150 mg/day) and monthly depression/suicidality screening.
+8. **HIV--DR-TB ART Compatibility:** Mandate **dolutegravir (TLD)**; eliminate **efavirenz** (cuts BDQ 50%), avoid boosted PIs (triples BDQ/QTc risk), and avoid **zidovudine** (marrow toxicity with LZD).
+9. **Monthly Sputum Culture Conversion Tracking:** Track monthly **liquid cultures (MGIT)**—not smears alone—to verify conversion, trigger 39-week extension on BPaL if Month 4 remains positive, and catch early failure.
+10. **Airborne IPC & Household Contact Protection:** Enforce N95 respirators, 12 ACH ventilation, psychosocial adherence support (VDOT + clofazimine pigmentation counseling), and **6-month levofloxacin TPT** for eligible MDR-TB household contacts.
+
+### Nine Board-Style Single-Best-Answer (SBA) Questions (ABIM / PAPDI Standard)
+
+::: {.callout-tip collapse="true"}
+## Question 1: WHO 2021--2025 Resistance Taxonomy
+A 39-year-old man with cavitary pulmonary TB has sputum testing showing resistance to rifampicin (*rpoB* S450L), isoniazid (*katG* S315T), levofloxacin/moxifloxacin (*gyrA* D94G), and bedaquiline (*Rv0678* frameshift confirmed by MGIT pDST). Linezolid and amikacin remain susceptible. How is this isolate classified under the current WHO DR-TB definitions?
+
+A. Multidrug-resistant TB (MDR-TB)  
+B. Pre-extensively drug-resistant TB (Pre-XDR-TB)  
+C. Extensively drug-resistant TB (XDR-TB)  
+D. Poly-resistant TB  
+E. Rifampicin-monoresistant TB (RR-TB)
+
+**Correct Answer: C.** Under the revised WHO 2021--2025 definitions, **XDR-TB** is defined as MDR/RR-TB plus resistance to **any fluoroquinolone** AND at least **one additional Group A drug (bedaquiline or linezolid)** [@who_drtb_def_2021]. Amikacin susceptibility is no longer part of the XDR-TB definition (retiring the obsolete 2006 injectable-based criterion). *Option A* lacks the second-line resistance descriptors; *Option B* (Pre-XDR-TB) applies only when fluoroquinolone resistance is present *without* bedaquiline or linezolid resistance; *Options D and E* are incorrect because rifampicin and isoniazid are both resistant.
+:::
+
+::: {.callout-tip collapse="true"}
+## Question 2: Molecular Cross-Resistance Mechanics
+A molecular line probe assay (LPA) on an MDR-TB isolate detects wild-type *katG* but reveals an isolated **C-15T mutation in the *inhA* promoter region**. Which additional second-line drug is rendered ineffective by cross-resistance from this exact mutation?
+
+A. Bedaquiline  
+B. Clofazimine  
+C. Cycloserine  
+D. Ethionamide  
+E. Pretomanid
+
+**Correct Answer: D.** Mutations in the ***inhA* promoter (C-15T)** cause overexpression of the mycolic acid synthesis enzyme InhA, conferring low-level isoniazid resistance and direct **cross-resistance to ethionamide and prothionamide**, which share the identical InhA target [@who_handbook_2025]. *Options A and B* (bedaquiline and clofazimine) share efflux-mediated cross-resistance via ***Rv0678*** (MmpL5 overexpression), not *inhA*; *Option C* (cycloserine) inhibits alanine racemase/D-Ala-D-Ala ligase; *Option E* (pretomanid) shares partial activation-pathway cross-resistance with delamanid (*ddn*/F$_{420}$).
+:::
+
+::: {.callout-tip collapse="true"}
+## Question 3: Delayed Fluoroquinolone Resistance During BPaLM
+A 32-year-old non-pregnant woman with newly diagnosed pulmonary RR-TB started empiric **BPaLM** 3 weeks ago while awaiting provincial reference laboratory testing. Today, her baseline Xpert MTB/XDR report returns demonstrating a high-confidence ***gyrA* D94G mutation** (fluoroquinolone resistance). She is tolerating all medications well with a QTcF of 428 ms. What is the single best next management step?
+
+A. Stop BPaLM and switch to an 18--20-month individualized regimen immediately  
+B. Substitute levofloxacin 1,000 mg daily for moxifloxacin  
+C. Stop moxifloxacin immediately and continue BPaL, counting Day 1 from when BPaLM began  
+D. Continue all four drugs of BPaLM because moxifloxacin adds synergy even when *gyrA* is mutated  
+E. Add clofazimine and cycloserine to BPaLM to compensate for fluoroquinolone resistance
+
+**Correct Answer: C.** When fluoroquinolone resistance is detected after empiric BPaLM initiation, WHO guidelines direct clinicians to **drop moxifloxacin immediately and continue 3-drug BPaL**, retaining the original BPaLM start date because bedaquiline, pretomanid, and linezolid remained active from Day 1 [@who_handbook_2025]. *Option A* is unnecessary because BPaL achieves ~91% cure in Pre-XDR-TB; *Option B* fails because *gyrA* D94G confers cross-resistance to levofloxacin; *Option D* adds QTcF toxicity without efficacy; *Option E* creates an unvalidated, overly toxic regimen with overlapping QTcF risk.
+:::
+
+::: {.callout-tip collapse="true"}
+## Question 4: QTcF vs. QTcB Bedside Calculation
+A 44-year-old man on Week 4 of BPaLM has a resting heart rate of 105 bpm ($RR = 0.571\text{ s}$) and a manually measured QT interval of 385 ms. His electrolytes are normal ($\text{K}^+ = 4.2\text{ mEq/L}$, $\text{Mg}^{2+} = 2.1\text{ mg/dL}$). The ECG machine prints "QTc = 509 ms." Which action is most appropriate?
+
+A. Permanently discontinue bedaquiline and switch to an 18-month regimen  
+B. Hold the entire BPaLM regimen and admit to the ICU for IV magnesium sulfate  
+C. Calculate Fridericia QTcF (464 ms), continue BPaLM, investigate tachycardia, and repeat ECG in 1 week  
+D. Stop moxifloxacin permanently and continue BPaL for 39 weeks  
+E. Administer oral propranolol solely to force the automated QTcB below 480 ms
+
+**Correct Answer: C.** The automated printout used **Bazett's formula** ($385 / \sqrt{0.571} = 509\text{ ms}$), which severely overcorrects QT during tachycardia. Using the mandatory **Fridericia formula**, $QTcF = 385 / \sqrt[3]{0.571} = \mathbf{464\text{ ms}}$ (Yellow Borderline Zone, 450--480 ms) [@who_handbook_2025; @rautaharju_2009]. BPaLM should be continued safely with weekly ECG monitoring and evaluation of the cause of tachycardia. *Options A, B, and D* represent premature disruption of curative therapy driven by Bazett artifact; *Option E* does not address the underlying etiology and can provoke bradycardia-dependent QT prolongation.
+:::
+
+::: {.callout-tip collapse="true"}
+## Question 5: Ophthalmic Emergency on Linezolid
+A 50-year-old man on Week 16 of BPaL for Pre-XDR-TB complains of painless, progressive blurring of central vision in both eyes over the past 10 days. On examination, Snellen visual acuity has declined from 20/20 to 20/60 bilaterally, and he misidentifies 6 of 14 **Ishihara color-vision plates**. CBC shows Hb 11.2 g/dL. What is the mandatory immediate action?
+
+A. Reduce linezolid from 600 mg daily to 300 mg daily and recheck vision in 4 weeks  
+B. Add high-dose pyridoxine 150 mg daily and continue linezolid 600 mg daily  
+C. Stop linezolid permanently and refer urgently to ophthalmology  
+D. Hold bedaquiline and pretomanid while continuing linezolid monotherapy  
+E. Reassure the patient that color-vision changes are a benign clofazimine-like pigment effect
+
+**Correct Answer: C.** Decreased visual acuity with loss of red-green color discrimination on Ishihara testing is the hallmark of **linezolid-induced toxic optic neuropathy** (mitochondrial injury to papillomacular retinal ganglion fibers). Unlike Grade 2 peripheral neuropathy or anemia, **optic neuritis requires immediate, permanent discontinuation of linezolid** to prevent irreversible blindness [@who_handbook_2025; @conradie_2022_zenix]. Because the patient has already completed 16 weeks ($> 9$ weeks) of full-dose linezolid, bedaquiline and pretomanid may be continued to finish the course (or evaluated by Consilium depending on culture conversion). *Options A, B, and E* risk permanent blindness; *Option D* worsens toxicity and destroys regimen integrity.
+:::
+
+::: {.callout-tip collapse="true"}
+## Question 6: HIV--DR-TB Antiretroviral Interaction
+A 35-year-old woman with HIV (on TDF + 3TC + efavirenz) is diagnosed with FQ-susceptible MDR-TB and is eligible for 6-month BPaLM. Which adjustment to her antiretroviral regimen is required before initiating bedaquiline?
+
+A. Double the bedaquiline dose to 800 mg daily while continuing efavirenz  
+B. Switch efavirenz to dolutegravir (TDF + 3TC + DTG)  
+C. Switch efavirenz to ritonavir-boosted lopinavir (LPV/r)  
+D. Switch tenofovir to zidovudine (AZT) while keeping efavirenz  
+E. Hold all ART for 6 months until BPaLM is completed
+
+**Correct Answer: B.** Efavirenz strongly induces CYP3A4, cutting steady-state **bedaquiline levels by ~50%** and risking treatment failure and *Rv0678* resistance [@svensson_2013_bdq_efv; @who_handbook_2025]. Switching to **dolutegravir (TLD)** eliminates CYP3A4 induction cleanly. *Option A* is unvalidated and increases toxic M2 metabolite accumulation; *Option C* (boosted PIs) inhibits CYP3A4, elevating bedaquiline AUC 2--3-fold and heightening QTcF risk; *Option D* leaves efavirenz in place and adds zidovudine myelosuppression atop linezolid; *Option E* sharply increases HIV-TB mortality.
+:::
+
+::: {.callout-tip collapse="true"}
+## Question 7: Pregnancy-Safe DR-TB Regimen Selection
+A 27-year-old woman at 18 weeks' gestation has pulmonary MDR-TB with confirmed **fluoroquinolone susceptibility** (no CNS, bone, or miliary disease). Which regimen is **contraindicated** during pregnancy?
+
+A. 6-month BDLLfxC (bedaquiline, delamanid, linezolid, levofloxacin)  
+B. 9-month endTB regimen BLLfxCZ (bedaquiline, linezolid, levofloxacin, clofazimine, pyrazinamide)  
+C. 6-month BPaLM (bedaquiline, pretomanid, linezolid, moxifloxacin)  
+D. 18-month individualized regimen of bedaquiline, levofloxacin, linezolid, clofazimine, and cycloserine  
+E. Legacy 9-month all-oral regimen substituting 2 months of linezolid in place of ethionamide
+
+**Correct Answer: C.** **BPaLM (and BPaL)** are currently excluded in pregnant and breastfeeding women because **pretomanid** lacks sufficient human reproductive safety data [@who_drtb_2025; @who_handbook_2025]. *Options A, B, D, and E* are all WHO-endorsed pregnancy-eligible options (avoiding pretomanid, ethionamide, and aminoglycosides).
+:::
+
+::: {.callout-tip collapse="true"}
+## Question 8: Cycloserine Neuropsychiatric Prophylaxis & Bedaquiline Tail
+A 47-year-old man on an 18-month individualized regimen for XDR-TB (bedaquiline, clofazimine, cycloserine 750 mg/day, delamanid, meropenem + amoxicillin-clavulanate) develops acute auditory hallucinations and paranoia at Month 2. Review of his chart shows no adjunctive vitamin was prescribed. Which pair of statements is most accurate?
+
+A. Delamanid is the primary culprit; prescribe vitamin B12 1,000 mcg IM weekly  
+B. Cycloserine is the primary culprit; hold cycloserine and ensure **pyridoxine 150 mg/day** (50 mg per 250 mg Cs)  
+C. Clofazimine is the primary culprit; prescribe haloperidol 10 mg IV STAT without checking ECG  
+D. Meropenem is the primary culprit; discontinue amoxicillin-clavulanate while continuing meropenem alone  
+E. Bedaquiline is the primary culprit; stop bedaquiline and expect complete tissue clearance within 48 hours
+
+**Correct Answer: B.** **Cycloserine** inhibits pyridoxal-phosphate-dependent GABA synthesis and acts as a partial NMDA agonist, precipitating acute psychosis, depression, and seizures; every 250 mg of cycloserine mandates **50 mg of pyridoxine** (750 mg Cs $\to$ 150 mg/day pyridoxine) [@who_handbook_2025]. *Option C* is dangerous because high-dose IV haloperidol atop bedaquiline + clofazimine + delamanid risks TdP; *Option D* renders meropenem ineffective against *M. tuberculosis* BlaC $\beta$-lactamase; *Option E* is wrong because bedaquiline's terminal half-life is **~5.5 months**, not 48 hours.
+:::
+
+::: {.callout-tip collapse="true"}
+## Question 9: MDR-TB Household Contact Preventive Therapy (TPT)
+A 30-year-old asymptomatic HIV-negative woman lives in the same house as her husband, who was just diagnosed with smear-positive, fluoroquinolone-susceptible MDR pulmonary TB. Her chest radiograph is completely normal, she has no cough or weight loss, and her IGRA is positive. Based on the 2024 V-QUIN and TB-CHAMP trials and WHO 2024/2025 guidance, what is the recommended preventive therapy?
+
+A. 3HP (weekly isoniazid + rifapentine for 3 months)  
+B. 4R (daily rifampicin for 4 months)  
+C. Daily **levofloxacin for 6 months**  
+D. Daily moxifloxacin + bedaquiline for 6 months  
+E. No TPT is effective for MDR-TB contacts; observe with annual chest X-rays only
+
+**Correct Answer: C.** The landmark 2024 **V-QUIN** and **TB-CHAMP** randomized trials demonstrated that **6 months of daily levofloxacin** reduces the risk of developing active MDR-TB among exposed household contacts by approximately **60%** with a favorable safety profile [@fox_2024_vquin; @seddon_2024_tbchamp; @who_drtb_2025]. *Options A and B* (rifamycin/INH TPT) are ineffective against MDR-TB strains; *Option D* exposes an asymptomatic contact to unnecessary multi-drug toxicity; *Option E* is outdated following the 2024 trial evidence.
+:::
+
+### Primary Guidelines & Authoritative References
+
+| Reference Source | Clinical Scope & High-Yield Utility | Citation |
+| :--- | :--- | :--- |
+| **WHO Consolidated Guidelines on Tuberculosis: Module 4 (2022 & 2025 Updates)** | Normative global recommendations for BPaLM, BPaL, 6-month BDLLfxC, 9-month endTB regimens, 18--20-month individualized regimens, and MDR-TB TPT. | [@who_drtb_2022; @who_drtb_2025] |
+| **WHO Operational Handbook on Tuberculosis: Module 4 (2025)** | Bedside dosing tables, BPaLM interruption/extension rules, QTcF & linezolid aDSM protocols, pregnancy/HIV management, and drug monographs. | [@who_handbook_2025] |
+| **ATS/CDC/ERS/IDSA 2025 Clinical Practice Guideline Update** | Joint North American/European recommendations on BPaLM/BPaL (26-week duration), TDM concepts, and individualized salvage care. | [@saukkonen_2025_ats] |
+| **WHO Catalogue of Mutations in *M. tuberculosis* Complex (2nd Ed., 2023)** | Definitive molecular confidence-tier reference linking *rpoB*, *katG*, *inhA*, *gyrA*, *Rv0678*, and *rrl* variants to phenotypic resistance. | [@who_catalogue_2023] |
+| **Kemenkes RI Petunjuk Teknis Penatalaksanaan TB-RO di Indonesia (2024)** | National Indonesian implementation framework for BPaLM/BPaL, specimen referral networks (SITB), *Tim Ahli Klinis (TAK)* Consilium, and programmatic aDSM. | [@kemenkes_tbro_2024] |
+| **Harrison's Principles of Internal Medicine (21st Ed.)** | Core pathophysiologic reference for mycobacterial biology, airborne infection control, and systemic TB syndromes. | [@harrison_2022] |
+
+: Key Authoritative Guidelines and Textbooks for Drug-Resistant Tuberculosis Mastery. {#tbl-drtb-refs .striped .hover tbl-colwidths="[34,48,18]"}
+
+::: {.callout-note appearance="minimal"}
+## Dual Coding & Spaced Repetition Strategy
+To lock DR-TB decision-making into long-term clinical memory, pair visual encoding (**@fig-zenix-tradeoff**, **@fig-qtcf-zones**, and the four `{mermaid}` algorithms) with active recall across spaced intervals (**Day 1, Day 3, Day 7, Day 21, and Day 60**). On each review cycle, rehearse three rapid bedside drills without notes: (1) compute **QTcF vs. QTcB** from a tachycardic ECG strip; (2) recite the **4 BPaLM exclusions** and pivot cleanly to a **pregnancy-safe 4--5-drug Pre-XDR regimen**; and (3) walk through the exact **Week 9 linezolid rule** (step-down vs. permanent stop for optic neuritis) and the **efavirenz $\to$ dolutegravir (TLD)** switch in HIV--DR-TB co-infection.
+:::
