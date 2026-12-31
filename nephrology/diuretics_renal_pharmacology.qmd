@@ -194,8 +194,7 @@ legend("topleft",
 #| fig-width: 8.2
 #| fig-height: 6.2
 
-op <- par(mfrow = c(2, 1), mar = c(3.6, 4.6, 2.8, 1.2), family = "sans")
-on.exit(par(op))
+par(mfrow = c(2, 1), mar = c(3.6, 4.6, 2.8, 1.2), family = "sans")
 
 labs_6h <- rep(c("0-6h\n(Loop)", "6-12h", "12-18h", "18-24h"), 3)
 cols_bar <- rep(c("#1f5a99", "#e67e22", "#e67e22", "#e67e22"), 3)
