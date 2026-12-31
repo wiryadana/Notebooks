@@ -1,0 +1,849 @@
+# Perioperative Risk Assessment and Management in Gastroenterohepatology: Cirrhosis Surgical Risk (VOCAL-Penn & Mayo), Periendoscopic Antithrombotics, GLP-1 RAs, and IBD Optimization {#sec-perioperative-gi-hep}
+
+::: {.callout-note title="Four Strategic Questions Before Signing Surgical Clearance ('ACC Operasi')"}
+Before signing a preoperative internal medicine clearance sheet for any patient with chronic liver disease, gastrointestinal pathology, or active antithrombotic/incretin therapy, the consulting internist must resolve four non-negotiable questions:
+
+1. **Does the patient harbor an absolute contraindication to elective surgery?** Active acute viral or alcoholic hepatitis, acute liver failure (ALF), decompensated Child--Pugh Class C cirrhosis, severe hepatopulmonary syndrome ($\text{PaO}_2 < 50$--$60\text{ mmHg}$), or moderate-to-severe portopulmonary hypertension ($\text{mPAP} > 35$--$45\text{ mmHg}$) confer prohibitive operative mortality and mandate cancellation or deferral of elective procedures.
+2. **What is the quantified 30-day and 90-day mortality risk for shared decision-making?** Generic liver scores (MELD, Child--Pugh) ignore operative stress. Calculating the **VOCAL-Penn Cirrhosis Surgical Risk Score** alongside MELD-Na translates abstract hepatic dysfunction into concrete, procedure-specific mortality and decompensation probabilities for the surgeon, anesthesiologist, and family.
+3. **Is the patient taking a high-stakes perioperative GI or metabolic medication requiring precision timing?** Direct oral anticoagulants (DOACs), P2Y12 inhibitors, dual antiplatelet therapy (DAPT), glucagon-like peptide-1 receptor agonists (GLP-1 RAs / dual GIP--GLP-1 RAs), and chronic systemic corticosteroids ($\ge 20\text{ mg/day}$ prednisone equivalent) each carry distinct aspiration, bleeding, thrombotic, or anastomotic-leak hazards that cannot be managed by reflexive "stop everything" orders.
+4. **Must an unsafe reflex transfusion or medication-hold request be formally declined?** In Indonesian ward consultations, routine requests to infuse 4--6 units of fresh frozen plasma (FFP) to "correct" a cirrhotic INR of 1.8--2.0, or to stop secondary-prevention aspirin 80 mg before diagnostic endoscopy or minor surgery, directly increase portal pressure, transfusion-associated circulatory overload (TACO), and fatal coronary stent thrombosis without reducing surgical bleeding [@northup_2021; @abraham_2022].
+:::
+
+## Physiological Foundations of Surgical Stress on Hepatic Blood Flow, Anesthetic Hemodynamics, and Anastomotic Healing {#sec-periop-gi-physiology}
+
+The perioperative period subjects the hepatosplanchnic axis to an abrupt, compounded ischemic and inflammatory insult. Under resting physiological conditions, the liver receives approximately 25% of total cardiac output via a dual blood supply: 70--75% low-pressure, nutrient-rich venous blood from the portal vein and 25--30% high-pressure, oxygen-rich arterial blood from the hepatic artery. In a healthy liver, any transient drop in portal venous inflow triggers immediate compensatory vasodilation of the hepatic artery---a homeostatic mechanism mediated by local adenosine accumulation known as the **hepatic arterial buffer response (HABR)**. When general anesthesia is induced, systemic vascular resistance falls, positive-pressure mechanical ventilation elevates intrathoracic and hepatic venous pressures, and surgical splanchnic traction or laparoscopic carbon dioxide pneumoperitoneum (typically 12--15 mmHg) compresses mesenteric venous return. Collectively, these intraoperative forces reduce total hepatic blood flow by **30--50%**, even in the absence of overt systemic hypotension [@friedman_2010; @northup_2019].
+
+In the cirrhotic liver, this hemodynamic reserve is critically exhausted. Architectural distortion by fibrous septa and regenerative nodules, combined with endothelial dysfunction and diminished intrahepatic nitric oxide bioavailability, blunts or abolishes the HABR. Simultaneously, systemic splanchnic vasodilation creates a baseline hyperdynamic state characterized by low mean arterial pressure and tenuous renal perfusion. Consequently, even modest intraoperative hypotension, hemorrhage, or high-pressure pneumoperitoneum precipitates centrilobular hepatocellular ischemia, rapid postoperative hepatic decompensation, acute-on-chronic liver failure (ACLF), and hepatorenal syndrome--acute kidney injury (HRS-AKI) within 48--72 hours [@easl_2018; @northup_2019]. Furthermore, while cirrhosis produces a state of **rebalanced hemostasis**---in which reduced hepatic synthesis of procoagulant factors is offset by decreased natural anticoagulants and elevated von Willebrand factor---this equilibrium is fragile (detailed mechanisms of cirrhosis hemostasis are covered in the cirrhosis and bedside procedure chapters). Surgical tissue trauma, portal venous collateral engorgement, bacterial endotoxemia, and iatrogenic volume expansion from unnecessary FFP infusions rapidly tip this balance toward either venous-pressure-driven oozing or splanchnic/systemic thrombosis [@northup_2021; @o_leary_2019].
+
+Beyond hepatobiliary hemodynamics, two additional physiological domains govern modern gastroenterology consultations: **incretin-mediated gastric dysmotility** and **anastomotic tissue healing**. Glucagon-like peptide-1 receptor agonists (GLP-1 RAs, such as semaglutide, liraglutide, and dulaglutide) and dual GIP--GLP-1 RAs (tirzepatide) delay gastric emptying by activating central vagal afferent nuclei and inhibitory nitrergic myenteric neurons, suppressing antral contractions while increasing pyloric tone. Although continuous exposure to long-acting weekly agents induces partial **tachyphylaxis** over weeks to months, delayed solid-phase gastric emptying persists substantially during initial dose escalation, at higher obesity-dosing tiers, and in patients with concurrent diabetic autonomic neuropathy [@kindel_2024]. As a result, standard 6--8 hour preoperative fasting windows frequently fail to clear solid meals, creating a hidden reservoir of particulate gastric content poised for silent regurgitation and severe chemical pneumonitis during anesthetic induction or deep endoscopic sedation.
+
+Finally, in patients with inflammatory bowel disease (IBD) undergoing intestinal resection, successful anastomotic healing depends on an orderly cascade of early macrophage recruitment, fibroblast proliferation, collagen synthesis, and neoangiogenesis. Systemic glucocorticoids at supraphysiologic doses ($\ge 20\text{ mg/day}$ prednisone equivalent) directly inhibit transforming growth factor-$\beta$ (TGF-$\beta$) signaling, impair collagen cross-linking, and suppress neutrophil chemotaxis, sharply increasing anastomotic dehiscence and intra-abdominal sepsis. When compounded by severe protein-calorie malnutrition (serum albumin $< 3.0\text{ g/dL}$ and sarcopenia), the intestinal wall lacks the amino acid substrate required for tensile strength, doubling postoperative septic morbidity [@weimann_2021_espen; @cohen_2022_puccini]. Conversely, targeted biologic blockade of TNF-$\alpha$, $\alpha_4\beta_7$ integrin, or IL-12/23 does not independently impair collagen maturation once corticosteroid exposure and nutritional deficits are accounted for [@cohen_2022_puccini].
+
+```{r}
+#| label: fig-meld-surgical-mortality
+#| fig-cap: "Estimated 30-day postoperative mortality across MELD scores in patients with cirrhosis undergoing elective versus emergent abdominal surgery, illustrating low-risk (green), intermediate-risk (amber), and prohibitive-risk (red) surgical zones."
+#| fig-width: 7.5
+#| fig-height: 4.8
+
+op <- par(mar = c(4.6, 4.6, 3.2, 1.5), bg = "white")
+
+meld <- seq(6, 30, by = 0.5)
+# Representative clinical mortality curves anchored to Northup (2005), Teh (2007), and AGA (2019)
+mort_elective <- pmin(85, 3.5 + 0.045 * (meld - 6)^2.25 + 0.55 * (meld - 6))
+mort_emergent <- pmin(92, 12.0 + 0.085 * (meld - 6)^2.15 + 1.35 * (meld - 6))
+
+plot(meld, mort_emergent, type = "n",
+     xlim = c(6, 30), ylim = c(0, 95),
+     xlab = "Model for End-Stage Liver Disease (MELD) Score",
+     ylab = "Estimated 30-Day Postoperative Mortality (%)",
+     main = "Cirrhosis 30-Day Postoperative Mortality: Elective vs. Emergent Surgery",
+     cex.main = 1.05, cex.lab = 0.95, cex.axis = 0.9, las = 1)
+
+# Risk zones
+rect(6, 0, 10, 95, col = rgb(0.85, 0.96, 0.85, 0.6), border = NA)
+rect(10, 0, 15, 95, col = rgb(1.0, 0.95, 0.78, 0.6), border = NA)
+rect(15, 0, 30, 95, col = rgb(0.99, 0.86, 0.86, 0.55), border = NA)
+
+abline(h = seq(10, 90, by = 10), col = "grey85", lty = 3)
+abline(v = c(10, 15, 20), col = c("#2e7d32", "#ef6c00", "#c62828"), lty = 2, lwd = 1.3)
+
+lines(meld, mort_elective, col = "#1565c0", lwd = 2.8)
+lines(meld, mort_emergent, col = "#b71c1c", lwd = 2.8, lty = 1)
+
+# Zone labels
+text(8, 89, "Low Risk\n(MELD <10)", cex = 0.78, font = 2, col = "#1b5e20")
+text(12.5, 89, "Intermediate\n(10-15)", cex = 0.78, font = 2, col = "#e65100")
+text(22.5, 89, "High / Prohibitive Risk\n(MELD >15-20 / CTP C)", cex = 0.78, font = 2, col = "#b71c1c")
+
+# Reference annotations
+points(c(8, 12, 18, 24),
+       c(mort_elective[meld == 8], mort_elective[meld == 12],
+         mort_elective[meld == 18], mort_elective[meld == 24]),
+       pch = 19, col = "#1565c0", cex = 0.9)
+points(c(8, 12, 18, 24),
+       c(mort_emergent[meld == 8], mort_emergent[meld == 12],
+         mort_emergent[meld == 18], mort_emergent[meld == 24]),
+       pch = 17, col = "#b71c1c", cex = 0.9)
+
+legend("bottomright",
+       legend = c("Emergent Abdominal Surgery", "Elective Abdominal Surgery",
+                  "Rule-of-Thumb: +1%/MELD (8-20), +2%/MELD (>20)"),
+       col = c("#b71c1c", "#1565c0", "transparent"),
+       lwd = c(2.8, 2.8, 0), pch = c(17, 19, NA),
+       bg = "white", cex = 0.8, box.col = "grey70")
+
+par(op)
+```
+
+```{r}
+#| label: fig-antithrombotic-timeline
+#| fig-cap: "Pre-procedural antithrombotic hold and resumption windows (Day -5 to Day +3) for high-bleeding-risk versus low-bleeding-risk GI endoscopic procedures, stratified by renal function for dabigatran."
+#| fig-width: 7.8
+#| fig-height: 5.0
+
+op <- par(mar = c(4.4, 11.8, 3.4, 1.4), bg = "white")
+
+agents <- c(
+  "Aspirin (2nd Prev)",
+  "Clopidogrel / Ticagrelor",
+  "Apixaban / Rivaroxaban",
+  "Dabigatran (CrCl >=50)",
+  "Dabigatran (CrCl 30-49)",
+  "Warfarin (High Risk)",
+  "DOAC (Low-Risk Scope)"
+)
+n <- length(agents)
+y_pos <- rev(seq_len(n))
+
+plot(0, 0, type = "n", xlim = c(-5.5, 3.5), ylim = c(0.4, n + 0.7),
+     xaxt = "n", yaxt = "n", xlab = "Days Relative to Endoscopic Procedure (Day 0)",
+     ylab = "",
+     main = "Periendoscopic Antithrombotic Hold & Resumption Timeline (ACG-CAG / ESGE)",
+     cex.main = 1.0, cex.lab = 0.92)
+
+axis(1, at = -5:3, labels = c("D-5", "D-4", "D-3", "D-2", "D-1", "D0", "D+1", "D+2", "D+3"), cex.axis = 0.85)
+axis(2, at = y_pos, labels = agents, las = 1, cex.axis = 0.84, tick = FALSE)
+
+abline(v = -5:3, col = "grey90", lty = 3)
+abline(v = 0, col = "#b71c1c", lwd = 2, lty = 2)
+
+# Helper to draw active vs held bars
+draw_bar <- function(y, hold_start, hold_end, resume_day, label_hold = "HOLD") {
+  # Active before hold
+  if (hold_start > -5.5) {
+    rect(-5.4, y - 0.25, hold_start, y + 0.25, col = "#1976d2", border = "#0d47a1")
+  }
+  # Hold window
+  if (!is.na(hold_start)) {
+    rect(hold_start, y - 0.25, hold_end, y + 0.25, col = "#ffcdd2", border = "#c62828")
+    text((hold_start + hold_end) / 2, y, label_hold, cex = 0.72, font = 2, col = "#b71c1c")
+  }
+  # Resume
+  rect(resume_day, y - 0.25, 3.4, y + 0.25, col = "#2e7d32", border = "#1b5e20")
+}
+
+# 1. Aspirin secondary prevention: continue throughout
+rect(-5.4, y_pos[1] - 0.25, 3.4, y_pos[1] + 0.25, col = "#1976d2", border = "#0d47a1")
+text(-1.0, y_pos[1], "CONTINUE (Do NOT stop for routine EGD/colonoscopy)", cex = 0.72, font = 2, col = "white")
+
+# 2. Clopidogrel / Ticagrelor (High-risk): hold D-5 to D0, resume D+1 to D+2
+draw_bar(y_pos[2], -5, 1, 1, "HOLD 5d (7d Prasugrel)")
+
+# 3. Apixaban / Rivaroxaban (High-risk): hold D-2 to D+1, resume D+1 to D+2
+draw_bar(y_pos[3], -2, 1.5, 1.5, "HOLD >=48h (No Bridge)")
+
+# 4. Dabigatran CrCl >=50: hold D-2 to D+1.5
+draw_bar(y_pos[4], -2, 1.5, 1.5, "HOLD 48h (No Bridge)")
+
+# 5. Dabigatran CrCl 30-49: hold D-4 to D+1.5
+draw_bar(y_pos[5], -4, 1.5, 1.5, "HOLD 72-96h (3-4d)")
+
+# 6. Warfarin High-Risk: hold D-5 to D0, resume evening D0
+draw_bar(y_pos[6], -5, 0.3, 0.3, "HOLD 5d (INR <1.5)")
+
+# 7. DOAC Low-Risk Scope: omit AM dose D0 only
+draw_bar(y_pos[7], -0.25, 0.35, 0.35, "AM")
+
+legend("bottomleft", inset = c(0.01, -0.02), horiz = TRUE, xpd = TRUE,
+       legend = c("Continue / Active", "Hold Window", "Resume (Once Hemostasis)"),
+       fill = c("#1976d2", "#ffcdd2", "#2e7d32"),
+       border = c("#0d47a1", "#c62828", "#1b5e20"),
+       cex = 0.75, bty = "n")
+
+par(op)
+```
+
+## Preoperative Consultation, Risk Communication, Reporting Templates, and Clearance Workflow {#sec-periop-gi-consult}
+
+An effective internal medicine perioperative consultation never reads simply *"ACC operasi, toleransi sedang."* Instead, it functions as a structured risk-mitigation contract between internal medicine, surgery, and anesthesiology. In Indonesian referral and regional hospitals, the single highest-yield intervention of the internist is **uncovering occult cirrhosis before the patient enters the operating theater**. Patients with chronic hepatitis B virus (HBV) infection or metabolic dysfunction-associated steatotic liver disease (MASLD) frequently present for elective cholecystectomy, umbilical hernia repair, or orthopedic arthroplasty with normal electrocardiograms and chest radiographs, yet harbor platelet counts $< 150{,}000/\mu\text{L}$, an elevated FIB-4 index ($> 2.67$), and subtle splenomegaly or nodular liver margins on abdominal ultrasound. Catching these stigmata preoperatively prevents catastrophic postoperative ACLF.
+
+::: {.panel-tabset}
+
+### Cirrhosis Clearance Consult Note
+
+```text
+========================================================================
+INTERNAL MEDICINE / HEPATOLOGY PREOPERATIVE CONSULTATION NOTE
+========================================================================
+Patient / MRN : [Name, Age/Sex, MRN]
+Proposed Surgery : [e.g., Laparoscopic Cholecystectomy / Open Hernia]
+Urgency          : [Elective / Urgent / Emergent]
+Liver Etiology   : [HBV / HCV / Alcohol / MASLD / Autoimmune]
+
+1. ABSOLUTE CONTRAINDICATIONS SCREEN (Elective Surgery):
+   - Acute viral or alcoholic hepatitis (AST/ALT >3x ULN): [No / Yes]
+   - Acute liver failure (ALF) / Active ACLF             : [No / Yes]
+   - Child-Pugh Class C or MELD >20                      : [No / Yes]
+   - Severe HPS (PaO2 <60) or PoPH (mPAP >35-45 mmHg)    : [No / Yes]
+
+2. QUANTITATIVE HEPATIC SURGICAL RISK SCORES:
+   - Child-Pugh Score : [X] points (Class [A/B/C])
+   - MELD / MELD-Na   : [X] / [X]
+   - VOCAL-Penn Inputs: Age [X], Alb [X], TBil [X], Plt [X], ASA [2/3/4],
+                        Surgery Category [X], Emergency [Y/N], MASLD [Y/N],
+                        BMI >=30 [Y/N]
+   - VOCAL-Penn Output: 30-d Mortality [X]%, 90-d Mortality [X]%,
+                        90-d Hepatic Decompensation [X]%
+   - CSPH Status      : [Present / Absent] (Plt <150k, varices, ascites)
+
+3. PREOPERATIVE OPTIMIZATION & GUARDRAILS:
+   - Ascites  : [Controlled / Perform LVP + Albumin 8 g/L pre-op]
+   - HE       : [Grade 0; continue lactulose; avoid benzodiazepines]
+   - Coag/Plt : [INR X -> DO NOT transfuse FFP for cirrhotic INR!
+                 Give Vit K 10 mg IV x 3d if cholestatic/malnourished.
+                 Target Plt >=50,000/uL for major surgery.]
+   - Meds     : [Continue TDF/entecavir; continue NSBB unless MAP <65;
+                 hold diuretics AM of surgery; strict NSAID avoidance.]
+   - Clear?   : [OPTIMIZED FOR SURGERY / DEFER ELECTIVE / NON-OPERATIVE]
+========================================================================
+```
+
+### Periendoscopic Antithrombotic Order
+
+```text
+========================================================================
+PERIENDOSCOPIC ANTITHROMBOTIC HOLD & RESUMPTION ORDER (ACG-CAG / ESGE)
+========================================================================
+Planned Procedure : [e.g., Colonoscopy + Large Polypectomy / ERCP + ES]
+Bleeding Risk     : [Low Risk (<1%) / High Risk (>=1-2%) / Ultra-High]
+Thrombotic Risk   : [Low (e.g., AF CHA2DS2-VASc <=4) / High (Mechanical
+                     mitral valve, recent VTE <3 mo, DES <6 mo)]
+Renal Function    : Cr [X] mg/dL | Cockcroft-Gault CrCl [X] mL/min
+
+AGENT-SPECIFIC TIMELINE:
+- Aspirin 80-100 mg (2nd prevention): [CONTINUE throughout procedure]
+- P2Y12 Inhibitor [Clopidogrel/Ticagrelor/Prasugrel]:
+  [Continue if Low-Risk] / [Hold 5d (7d prasugrel) if High-Risk;
+   Cardiology clearance obtained if DES <6-12 mo]
+- Warfarin (Baseline INR [X]):
+  [Continue if Low-Risk (confirm therapeutic)] /
+  [Hold 5 days pre-op; check INR Day -1 -> target <1.5;
+   LMWH bridging ONLY if High Thrombotic Risk: start D-3, last dose 24h pre]
+- DOAC [Apixaban / Rivaroxaban / Dabigatran]:
+  [Omit AM dose Day 0 if Low-Risk] /
+  [High-Risk: Hold >=48h (Dabigatran CrCl 30-49: hold 72-96h);
+   NO HEPARIN BRIDGING!]
+
+POST-PROCEDURE RESUMPTION PLAN (MANDATORY):
+- Confirmed endoscopic hemostasis by endoscopist: [Yes / No]
+- Resume Anticoagulant / P2Y12 on: [Day +1 / Day +2 (48-72h if ultra-high)]
+- Patient written discharge calendar provided: [Yes]
+========================================================================
+```
+
+### IBD & GLP-1 RA Optimization Note
+
+```text
+========================================================================
+IBD & GLP-1 RA PERIOPERATIVE OPTIMIZATION & GASTRIC POCUS NOTE
+========================================================================
+1. GLP-1 RA / DUAL GIP-GLP-1 RA ASPIRATION TRIAGE (2024 MULTISOCIETY):
+   - Agent & Regimen   : [Semaglutide / Tirzepatide / Liraglutide, Dose]
+   - Phase             : [Escalation (<4-8 wk) / Stable Maintenance]
+   - Active GI Symptoms: [Nausea / Vomiting / Bloating / Reflux: Y/N]
+   - Action            : [24-hour clear liquid diet pre-procedure;
+                          Consider holding 1 weekly dose if high-risk]
+   - Gastric Antrum POCUS (Right Lateral Decubitus):
+     Antral appearance : [Empty / Clear fluid <1.5 mL/kg / Solid or >1.5 mL/kg]
+     Airway Plan       : [Standard sedation / Defer elective / RSI + ETT]
+
+2. IBD SURGICAL OPTIMIZATION (CROHN'S / ULCERATIVE COLITIS):
+   - Biologic / Small Molecule: [Infliximab / Vedolizumab / Ustekinumab / JAKi]
+     -> Per PUCCINI trial: DO NOT delay necessary surgery for biologic washout.
+   - Corticosteroids   : Current [Prednisone X mg/day for X weeks]
+     -> Target pre-op wean <20 mg/day; if HPA suppressed (>=20 mg >3 wk):
+        STRESS-DOSE: Hydrocortisone 100 mg IV at induction, then 50 mg IV q8h
+        x 24-48h, then taper to maintenance.
+   - Nutrition / Anemia: Albumin [X] g/dL, BMI [X], Hb [X] g/dL
+     -> If severe malnutrition: defer elective 7-14d for ONS/EEN + IV iron.
+   - Post-Op VTE Prophylaxis: Mechanical + LMWH (extended post-discharge).
+========================================================================
+```
+
+### Post-Op Jaundice Consult Note
+
+```text
+========================================================================
+POSTOPERATIVE JAUNDICE & HEPATIC DECOMPENSATION CONSULT NOTE
+========================================================================
+Post-Op Day (POD) : [POD X] | Index Operation: [Procedure & Duration]
+Intra-Op Events   : [Hypotension/MAP <60? Blood loss? Units PRBC? Drugs?]
+
+1. BIOCHEMICAL PATTERN (R-FACTOR & BILIRUBIN FRACTION):
+   - Total Bilirubin : [X] mg/dL (Direct [X] / Indirect [X])
+   - AST / ALT       : [X] / [X] U/L | ALP / GGT : [X] / [X] U/L
+   - INR / Albumin   : [X] / [X] g/dL | Lactate / Cr : [X] / [X]
+   - Hemolysis Panel : [Hb drop, LDH, reticulocytes, haptoglobin]
+
+2. PRIMARY WORKING PHENOTYPE:
+   [ ] Pigment Overload (Indirect > Direct; post-transfusion/hematoma)
+   [ ] Benign Post-Op Intrahepatic Cholestasis (Direct bil high, mild AST/ALP)
+   [ ] Hepatocellular Injury (Ischemic hepatitis vs. DILI vs. HBV flare)
+   [ ] Extrahepatic Obstruction / Bile Leak (ALP/GGT high; CBD/biloma on US)
+   [ ] Post-Op Cirrhotic Decompensation / ACLF / HRS-AKI
+
+3. IMMEDIATE ACTION PLAN:
+   - Imaging : [Bedside RUQ Ultrasound +/- Doppler; MRCP/ERCP if dilated]
+   - Drugs   : [Stop hepatotoxins, NSAIDs, nephrotoxins; check HBV serology]
+   - Support : [Albumin + terlipressin/norepinephrine if HRS-AKI; lactulose]
+========================================================================
+```
+
+:::
+
+```{mermaid}
+%%| label: fig-cld-clearance-workflow
+%%| fig-cap: "Four-gate preoperative clearance workflow for patients with suspected or confirmed chronic liver disease."
+flowchart LR
+  A["Gate 1: Screen & Exclude<br/>Occult cirrhosis (Plt <150k, US)<br/>Rule out acute hepatitis / ALF /<br/>CTP C / severe HPS or PoPH"] --> B{"Absolute<br/>Contraindication?"}
+  B -->|"Yes (Elective)"| C["Cancel / Defer Surgery<br/>Treat acute liver injury<br/>Consider non-operative or<br/>transplant-first pathway"]
+  B -->|"No (or Life-Saving<br/>Emergent)"| D["Gate 2: Quantify Risk<br/>Compute VOCAL-Penn Score<br/>plus MELD-Na & CTP Class<br/>Assess CSPH & frailty"]
+  D --> E{"Risk Tier &<br/>90-Day Mortality"}
+  E -->|"Low (MELD <10,<br/>CTP A, no CSPH)"| F["Gate 3: Standard Prep<br/>Avoid FFP for INR<br/>Continue HBV meds & NSBB<br/>Proceed with ERAS"]
+  E -->|"Intermediate<br/>(MELD 10-15, CTP B)"| G["Gate 3: Optimize<br/>Control ascites/HE & nutrition<br/>Vit K / Plt >=50k if major<br/>High-volume center"]
+  E -->|"High (MELD >15,<br/>90-d Mort >=15%)"| H["Gate 4: Multidisciplinary<br/>Shared decision-making<br/>Non-operative / percutaneous<br/>or Transplant evaluation"]
+```
+
+## Cirrhosis Surgical Risk Models, Contraindications, and Endoscopic Bleeding Matrices {#sec-periop-risk-matrices}
+
+Accurate surgical risk stratification in cirrhosis requires moving beyond legacy staging tools. While Child--Turcotte--Pugh (CTP) and MELD remain indispensable for staging chronic liver disease and organ allocation, both return the exact same score whether a cirrhotic patient is scheduled for a low-stress laparoscopic inguinal hernia repair or a high-stress emergent open colectomy. The **VOCAL-Penn Cirrhosis Surgical Risk Score**---derived from 4,712 operations across 128 Veterans Affairs centers and externally validated in independent academic cohorts---directly resolves this blind spot by combining liver synthetic/portal hypertension markers (albumin, total bilirubin, platelet count) with age, ASA physical status, MASLD etiology, obesity ($\text{BMI} \ge 30\text{ kg/m}^2$), surgical urgency, and six specific anatomic surgical categories [@mahmud_2021; @mahmud_2021_ext]. In head-to-head validation, VOCAL-Penn achieves superior discrimination and calibration, whereas the older Mayo Risk Score systematically overestimates postoperative mortality in contemporary surgical cohorts, potentially denying survivable operations to appropriately selected patients [@mahmud_2021; @mahmud_2021_ext].
+
+| Risk Model | Input Variables | 30-Day / 90-Day C-Statistic | Decision Thresholds | Key Strengths & Limitations |
+| :--- | :--- | :--- | :--- | :--- |
+| **VOCAL-Penn Score** [@mahmud_2021] | Age, albumin, bilirubin, platelets, ASA class, surgery category (6 types), emergency status, MASLD, $\text{BMI} \ge 30$ | **0.859** (30-d derivation); **0.82--0.89** (external validation) | Estimates exact 30-, 90-, 180-d mortality & 90-d decompensation; $\ge 15\%$ 90-d risk prompts transplant/non-op review | Best overall discrimination & calibration; requires online calculator; slightly lower accuracy in isolated hernia or non-CSPH cohorts |
+| **Mayo Post-Op Risk Score** [@teh_2007] | Age, bilirubin, creatinine, INR, ASA class, etiology (alcoholic/cholestatic vs. viral/other) | **0.766** (derivation comparison); **0.79--0.84** (external) | Quantitative 7-, 30-, 90-d, 1-yr, and 5-yr mortality | Well-known legacy benchmark; **systematically overestimates mortality** (poor calibration slope ~0.41) in modern practice |
+| **MELD / MELD-Na** [@northup_2005] | Bilirubin, creatinine, INR (plus serum sodium) | **0.67--0.75** (30-d); **0.78--0.79** (90-d) | $< 10$: low risk (~5--10%); $10$--$15$: intermediate (~15--25%); $> 15$--$20$: high/prohibitive | Objective and universally available at bedside; ignores surgical category, urgency, and non-hepatic comorbidities |
+| **Child--Turcotte--Pugh (CTP)** [@friedman_2010] | Bilirubin, albumin, INR, ascites, hepatic encephalopathy | **0.682** (30-d) | Class A (~10%), Class B (~30%), Class C (~75--82% abdominal surgery mortality) | Intuitive bedside summary & drug-dosing anchor; subjective grading of ascites/HE and coarse ceiling effect |
+
+: Comparative Performance of Cirrhosis Surgical Risk Prediction Models {#tbl-cirrhosis-risk-models .striped .hover tbl-colwidths="[16,24,18,20,22]"}
+
+Before calculating any numeric score, the clinician must screen for conditions that render elective surgery categorically unsafe. Active necroinflammatory liver injury---whether acute viral hepatitis (HAV, HBV, HEV) or severe alcoholic hepatitis---carries extreme perioperative mortality driven by rapid progression to fulminant failure when splanchnic perfusion drops during anesthesia [@friedman_2010; @northup_2019].
+
+| Category | Clinical Condition | Pathophysiological Mechanism of Perioperative Failure | Recommended Action for Elective Surgery |
+| :--- | :--- | :--- | :--- |
+| **Absolute** | Acute viral hepatitis or acute alcoholic hepatitis (AST/ALT $> 3\times$ ULN or acute jaundice) | Massive hepatocyte necrosis compounded by 30--50% anesthetic reduction in hepatic blood flow | **Cancel / defer** until complete biochemical resolution ($\ge 4$--$12$ weeks abstinence for alcohol) |
+| **Absolute** | Acute liver failure (ALF) or active ACLF | Multi-organ failure, cerebral edema, and vasoplegic shock | **Absolute contraindication** (except liver transplantation) |
+| **Absolute** | Decompensated Child--Pugh Class C cirrhosis or MELD $> 20$ | 30-day abdominal mortality 50--82%; high risk of refractory HRS-AKI and sepsis | **Avoid elective surgery**; pursue non-operative management or liver transplant first |
+| **Absolute** | Severe portopulmonary hypertension ($\text{mPAP} > 35$--$45\text{ mmHg}$) or severe HPS ($\text{PaO}_2 < 50$--$60\text{ mmHg}$) | Acute right ventricular failure during positive-pressure ventilation / fluid shifts; refractory hypoxemia | **Defer elective surgery**; initiate pulmonary vasodilator therapy (PoPH) and refer to transplant center |
+| **Relative / Optimize** | Child--Pugh Class B (MELD 10--15), uncontrolled ascites, overt HE, or CSPH (HVPG $> 16\text{ mmHg}$, LSM $\ge 25\text{ kPa}$) | Wound dehiscence, ascitic leak, postoperative delirium, and portal bleeding | **Defer 1--4 weeks** to optimize ascites (LVP/diuretics), HE, nutrition, and platelet count ($\ge 50{,}000/\mu\text{L}$) |
+| **Relative / Optimize** | Severe thrombocytopenia ($< 50{,}000/\mu\text{L}$) or severe malnutrition (albumin $< 3.0\text{ g/dL}$) | Surgical-site bleeding and anastomotic/wound breakdown | Optimize with oral TPO-RA (if available/elective) or targeted platelet transfusion; 7--14 d nutritional prehabilitation |
+
+: Absolute Versus Relative Contraindications to Elective Surgery in Liver Disease {#tbl-liver-contraindications .striped .hover tbl-colwidths="[14,26,30,30]"}
+
+In the endoscopy suite, bleeding risk is dictated primarily by whether mucosal integrity is breached beyond superficial pinch biopsy or whether thermal/deep submucosal resection is performed. Following the **ACG--CAG 2022** [@abraham_2022] and **BSG--ESGE 2021** [@veitch_2021] guidelines, procedures are divided into low-bleeding-risk ($< 1\%$ delayed bleeding) and high-bleeding-risk ($\ge 1$--$2\%$, or anatomically inaccessible bleeding) categories.
+
+| Risk Tier | Representative Endoscopic Procedures | Aspirin (2nd Prev) | P2Y12 Inhibitor (Clopidogrel/Ticagrelor) | Warfarin / DOAC Strategy |
+| :--- | :--- | :--- | :--- | :--- |
+| **Low Bleeding Risk** ($< 1\%$) | Diagnostic EGD, colonoscopy, flexible sigmoidoscopy $\pm$ mucosal biopsy; ERCP with biliary/pancreatic stenting *without* sphincterotomy; diagnostic EUS *without* FNA; capsule endoscopy; enteral stent without dilation | **Continue** | **Continue** (monotherapy or DAPT) | **Warfarin:** continue (confirm INR in therapeutic range). **DOAC:** omit morning dose on Day 0 (ESGE) or continue (ACG-CAG) |
+| **High Bleeding Risk** ($\ge 1$--$2\%$) | Polypectomy (especially $\ge 1\text{ cm}$), ERCP with biliary/pancreatic sphincterotomy, EUS-FNA/FNB, PEG/PEJ placement, esophageal variceal ligation (EVL)^a^, pneumatic/bougie dilation, thermal ablation (APC/RFA), ampullectomy | **Continue** (do not stop for secondary CV prevention) | **Hold 5 days** (7 days prasugrel); if DAPT with DES $< 6$--$12$ mo, defer elective or liaise with cardiology | **Warfarin:** hold 5 days (INR $< 1.5$); bridge LMWH *only* if high thrombotic risk. **DOAC:** hold $\ge 48\text{ h}$ (dabigatran CrCl 30--49: 72--96 h); **no heparin bridging** |
+| **Ultra-High Bleeding Risk** | Endoscopic submucosal dissection (ESD), large-lesion EMR ($\ge 2\text{ cm}$), POEM, large duodenal polypectomy | Individualize (consider 5--7 d hold *only* if low CV risk; continue if high CV risk) | **Hold 5--7 days** (mandatory cardiology consult if recent stent) | **Warfarin:** hold 5 days (bridge if high thrombotic risk). **DOAC:** hold 48--72 h (dabigatran CrCl 30--49: up to 96--120 h); resume at 48--72 h |
+
+: Periendoscopic Bleeding Risk Stratification and Antithrombotic Management Matrix [@abraham_2022; @veitch_2021] {#tbl-endoscopy-bleeding-risk .striped .hover tbl-colwidths="[16,32,14,18,20]"}
+
+^a^Note: Elective esophageal variceal ligation (EVL) carries a delayed post-banding ulcer bleeding risk (days 7--14); while aspirin is generally continued, anticoagulants and P2Y12 inhibitors are held per high-risk protocols unless active bleeding dictates emergent banding.
+
+## Postoperative Jaundice Phenotypes and Perioperative GI--IBD Medication Matrix {#sec-postop-jaundice-meds}
+
+Postoperative hyperbilirubinemia occurs in 1--20% of major abdominal and cardiac operations and frequently triggers urgent hepatology consultations. Rather than reflexively attributing jaundice to "anesthetic toxicity," the internist should classify the presentation into one of four mechanistic phenotypes based on **postoperative day (POD) of onset, bilirubin fractionation (indirect vs. direct), aminotransferase magnitude, and biliary ductal caliber** on bedside ultrasound.
+
+| Phenotype | Typical Onset & Clinical Context | Bilirubin & Enzyme Pattern | Key Pathophysiology | Diagnostic Confirmation & Management |
+| :--- | :--- | :--- | :--- | :--- |
+| **1. Pigment Overload** | **POD 1--3**; massive PRBC transfusion, resorption of large retroperitoneal/pelvic hematoma, prosthetic valve hemolysis, or G6PD crisis | **Indirect (unconjugated) predominant** (TBil 3--10 mg/dL); AST/ALT normal or mild; ALP normal; INR normal | Breakdown of senescent transfused RBCs (~250 mg bilirubin/unit PRBC) or extravasated blood exceeds hepatic glucuronidation | Check reticulocytes, LDH, haptoglobin, peripheral smear, Coombs; **supportive observation** (self-limited over 5--7 days) |
+| **2. Benign Postoperative Intrahepatic Cholestasis** | **POD 2--10**; prolonged major cardiac (CPB), vascular, or abdominal surgery with hypotension, sepsis, or large transfusions | **Direct (conjugated) predominant** (TBil often 5--20 mg/dL); AST/ALT $< 3\times$ ULN; ALP normal to $2\times$ ULN; preserved INR | Cytokine- and hypoxia-mediated downregulation of canalicular bile salt export pumps (BSEP/MRP2) without biliary obstruction | Exclude obstruction via RUQ ultrasound (nondilated ducts) and sepsis; **reassurance & supportive care** (resolves over 1--3 weeks) |
+| **3. Hepatocellular Injury** | **Ischemic:** POD 1--2 (steep peak); **DILI/Volatile anesthetic:** POD 5--14; **HBV flare:** weeks post-steroid/chemo | **Marked AST/ALT elevation** ($> 10$--$50\times$ ULN in ischemic hepatitis; rapid LDH spike); rising INR indicates synthetic failure | Centrilobular necrosis from hypoperfusion ("shock liver"), idiosyncratic antibiotic/anesthetic DILI (amoxicillin-clavulanate, cefazolin, halothane/sevoflurane), or viral reactivation | Review anesthesia MAP log & drug chart; check HBsAg/anti-HBc/HBV DNA; stop offending drug; N-acetylcysteine if ALF/severe DILI; supportive ICU care |
+| **4. Extrahepatic Biliary Obstruction / Bile Leak** | **POD 3--14**; post-cholecystectomy, gastrectomy, pancreaticoduodenectomy, or hepatic resection | **Direct predominant** with **ALP & GGT $> 3\times$ ULN**; fever/RUQ pain if cholangitis or biloma | Retained CBD stone, accidental bile duct ligation/stricture, or cystic duct stump / Luschka duct bile leak | **Urgent RUQ US / CT abdomen** (dilated CBD or fluid collection) $\to$ **MRCP / ERCP** with biliary stenting or percutaneous biloma drainage |
+
+: Differential Diagnosis of the Four Postoperative Jaundice Phenotypes {#tbl-postop-jaundice .striped .hover tbl-colwidths="[16,20,22,20,22]"}
+
+In parallel, patients with IBD, chronic liver disease, or metabolic disorders present on complex chronic regimens. Interrupting the wrong agent provokes disease flares or adrenal crisis, whereas continuing the wrong agent causes surgical sepsis or aspiration.
+
+| Medication Class | Specific Agents | Preoperative Action | Postoperative Resumption & Clinical Rationale |
+| :--- | :--- | :--- | :--- |
+| **5-Aminosalicylates** | Mesalamine, sulfasalazine | **Continue** (omit AM dose on Day 0) | Resume once tolerating oral intake; zero infection or leak risk |
+| **Immunomodulators** | Azathioprine, 6-MP, methotrexate | **Continue** (check CBC/LFTs; hold only if leukopenic or active sepsis) | Resume when oral intake resumes; does not increase surgical site infection |
+| **Anti-TNF Biologics** | Infliximab, adalimumab, golimumab | **Do NOT delay necessary surgery** for washout (PUCCINI trial [@cohen_2022_puccini]); schedule elective near trough if feasible | Resume 2--4 weeks post-op once wound healing confirmed and sepsis excluded |
+| **Non-TNF Biologics & JAKi** | Vedolizumab, ustekinumab, risankizumab, tofacitinib, upadacitinib | **Continue** (or schedule elective near end of interval); JAKi may be held 3--7 d if high VTE/infection risk | Resume 2--4 weeks post-op (or 7--14 d for oral JAKi) once no septic complications |
+| **Systemic Corticosteroids** | Prednisone, methylprednisolone | **Wean to $< 20\text{ mg/day}$** pre-op if feasible; if $\ge 20\text{ mg/day} > 3\text{ wk}$, give **IV hydrocortisone stress-dose** [@woodcock_2020_steroids] | Taper rapidly post-op to baseline or off; highest driver of anastomotic leak & SSI |
+| **GLP-1 / Dual GIP--GLP-1 RAs** | Semaglutide, tirzepatide, liraglutide, dulaglutide | **24-hour clear liquid diet**; hold 1 weekly dose if high aspiration risk (dose escalation/active GI symptoms) + **gastric POCUS** [@kindel_2024] | Resume once normal oral intake restored and post-op ileus resolved |
+| **Acid Suppression & Hepatology Core** | PPIs, TDF/entecavir, UDCA, lactulose | **Continue** (switch PPI to IV if NPO; never stop HBV antivirals!) | Resume oral route immediately post-op; stopping HBV antivirals risks fatal flare |
+| **Portal Hypertension Agents** | NSBB (propranolol, carvedilol), spironolactone, furosemide | **NSBB:** continue unless MAP $< 65\text{ mmHg}$ or AKI. **Diuretics:** hold morning of surgery | Restart cautiously once euvolemic, normotensive, and Cr stable |
+
+: Perioperative Management of IBD, Gastrointestinal, and Hepatology Medications {#tbl-ibd-gi-meds .striped .hover tbl-colwidths="[18,22,30,30]"}
+
+## Quantitative Perioperative GI--Hepatology Assessment and Worked Bedside Calculations {#sec-periop-worked-calculations}
+
+Clinical judgment in perioperative medicine must be anchored by reproducible arithmetic. The following four worked calculations represent the most frequently tested and clinically consequential bedside computations during internal medicine surgical consults.
+
+### Calculation 1: MELD-Based Surgical Mortality Rule-of-Thumb and VOCAL-Penn Domain Audit
+
+**Clinical Scenario:** A 61-year-old man with HBV-related cirrhosis (non-MASLD, BMI $24\text{ kg/m}^2$, ASA Class III) has total bilirubin $2.4\text{ mg/dL}$, serum creatinine $1.3\text{ mg/dL}$, INR $1.5$, serum sodium $134\text{ mEq/L}$, albumin $3.0\text{ g/dL}$, and platelets $88{,}000/\mu\text{L}$. The surgical team asks for clearance for an **elective laparoscopic cholecystectomy** versus the counterfactual scenario of an **emergent open laparotomy** for perforated cholecystitis.
+
+**Step-by-Step Verification:**
+
+1. **Compute standard MELD score:**
+   $$\text{MELD} = 9.57 \times \ln(\text{Cr}) + 3.78 \times \ln(\text{TBil}) + 11.2 \times \ln(\text{INR}) + 6.43$$
+   $$\text{MELD} = 9.57 \times \ln(1.3) + 3.78 \times \ln(2.4) + 11.2 \times \ln(1.5) + 6.43$$
+   $$\text{MELD} = (9.57 \times 0.262) + (3.78 \times 0.875) + (11.2 \times 0.405) + 6.43 = 2.51 + 3.31 + 4.54 + 6.43 = 16.79 \approx 17$$
+
+2. **Apply the MELD Surgical Mortality Rule-of-Thumb [@northup_2005; @teh_2007]:**
+   - Baseline 30-day mortality at MELD 8 is approximately 5%.
+   - Between MELD 8 and 20, each $+1$ point adds approximately **+1% absolute mortality**; above MELD 20, each $+1$ point adds approximately **+2%**.
+   - Estimated generic 30-day mortality at MELD 17:
+     $$\text{Estimated 30-Day Mortality} \approx 5\% + (17 - 8) \times 1\% = 14\% \text{ (range } 15\text{--}25\% \text{ for abdominal surgery)}$$
+
+3. **Contrast with VOCAL-Penn Domain Audit [@mahmud_2021]:**
+   - MELD gives the *identical* value (17) regardless of operative approach.
+   - Entering the 9 VOCAL-Penn domains (Age 61, Albumin 3.0, TBil 2.4, Plt 88k, ASA III, non-MASLD, BMI $< 30$):
+     - **Elective Laparoscopic Abdominal Surgery:** Predicted 30-day mortality is substantially lower (~3--6%), though 90-day decompensation risk remains elevated (~15--20%).
+     - **Emergent Open Abdominal Laparotomy:** Switching the procedure category to open abdominal + emergency flag escalates predicted 30-day mortality to **> 25--35%** and 90-day mortality to **> 40%**.
+   - **Clinical Verdict:** MELD 17 places the patient in a high-risk zone requiring optimization and careful surgical-approach selection; VOCAL-Penn quantifies the massive survival advantage of minimally invasive elective management over emergent open laparotomy.
+
+### Calculation 2: Periendoscopic DOAC Renal-Stratified Hold Calculation
+
+**Clinical Scenario:** A 72-year-old man (weight $64\text{ kg}$, serum creatinine $1.5\text{ mg/dL}$) with non-valvular atrial fibrillation ($\text{CHA}_2\text{DS}_2\text{-VASc} = 4$) is scheduled for **colonoscopy with resection of a 1.8 cm pedunculated polyp** (high-bleeding-risk procedure). Compare the exact pre-procedural hold duration if he takes **dabigatran 110 mg BID** versus **apixaban 5 mg BID**.
+
+**Step-by-Step Verification:**
+
+1. **Calculate Cockcroft--Gault Creatinine Clearance (CrCl):**
+   $$\text{CrCl} = \frac{(140 - \text{Age}) \times \text{Weight (kg)}}{72 \times \text{SCr (mg/dL)}} = \frac{(140 - 72) \times 64}{72 \times 1.5} = \frac{68 \times 64}{108} = \frac{4352}{108} = 40.3\text{ mL/min}$$
+
+2. **Stratify Renal-Dependent Elimination [@abraham_2022; @veitch_2021]:**
+   - **Dabigatran** is ~80% renally excreted; at $\text{CrCl } 30\text{--}49\text{ mL/min}$, its elimination half-life doubles to ~18--20 hours. To achieve $< 5\%$ residual anticoagulant activity (4--5 half-lives) for a high-bleeding-risk procedure, **hold dabigatran for 4 full days (96 hours = 8 missed doses)** before Day 0 (last dose taken evening of Day $-5$).
+   - **Apixaban** is only ~27% renally excreted (half-life ~12 hours even at CrCl 40 mL/min). For a high-bleeding-risk procedure, **hold apixaban for 2--3 days (48--72 hours = 4--6 missed doses)** before Day 0 (last dose taken evening of Day $-3$).
+
+3. **Bridging & Resumption Decision:**
+   - **Heparin/LMWH bridging is strictly contraindicated** for DOAC interruptions (increases major bleeding without reducing thromboembolism).
+   - Once endoscopic hemostasis is confirmed, resume full-dose DOAC at **24--48 hours post-procedure** (48--72 hours if delayed bleeding risk is unusually high).
+
+### Calculation 3: ESPEN Preoperative Severe Malnutrition Audit and Nutrition Window
+
+**Clinical Scenario:** A 38-year-old woman with stricturing ileal Crohn's disease (height $1.60\text{ m}$, usual weight $54\text{ kg}$, current weight $45\text{ kg}$ after 5 months of obstructive symptoms, serum albumin $2.6\text{ g/dL}$, CRP $12\text{ mg/L}$) is scheduled for semi-elective ileocecal resection next week.
+
+**Step-by-Step Verification:**
+
+1. **Compute Percentage Unintentional Weight Loss and BMI:**
+   $$\text{Weight Loss (\%)} = \frac{54 - 45}{54} \times 100\% = \frac{9}{54} \times 100\% = 16.7\% \text{ in 5 months}$$
+   $$\text{BMI} = \frac{45}{(1.60)^2} = \frac{45}{2.56} = 17.6\text{ kg/m}^2$$
+
+2. **Audit Against ESPEN Severe Surgical Nutritional Risk Criteria [@weimann_2021_espen]:**
+   Severe nutritional risk is met if **at least one** of the following is present:
+   - Weight loss $> 10\text{--}15\%$ within 6 months $\to$ **MET ($16.7\%$)**
+   - $\text{BMI} < 18.5\text{ kg/m}^2$ $\to$ **MET ($17.6\text{ kg/m}^2$)**
+   - Subjective Global Assessment (SGA) Grade C or NRS-2002 $> 5$ $\to$ **MET**
+   - Serum albumin $< 3.0\text{ g/dL}$ (without severe hepatic/renal failure) $\to$ **MET ($2.6\text{ g/dL}$)**
+
+3. **Calculate Daily Prehabilitation Targets and Deferral Window:**
+   - **Action:** **Defer semi-elective resection for 7--14 days** (up to 2--4 weeks if tolerating exclusive or partial enteral nutrition [EEN/PEN]) [@weimann_2021_espen].
+   - **Energy target ($30\text{ kcal/kg/day}$):** $30 \times 45 = 1{,}350\text{ kcal/day}$ (titrate gradually over 3--4 days with thiamine and phosphate/potassium monitoring to prevent refeeding syndrome [@da_silva_2020]).
+   - **Protein target ($1.2\text{--}1.5\text{ g/kg/day}$):** $1.5 \times 45 = 67.5\text{ g protein/day}$ via high-protein oral nutritional supplements (ONS) or polymeric enteral formula.
+
+### Calculation 4: Perioperative Glucocorticoid Stress-Dose Calculation for IBD / AIH
+
+**Clinical Scenario:** A 34-year-old man with fistulizing Crohn's disease has been taking **prednisone 40 mg/day for 8 weeks** (unable to taper below 25 mg/day due to flare) and now requires **open ileocecal resection** (major abdominal surgical stress).
+
+**Step-by-Step Verification:**
+
+1. **Assess Hypothalamic--Pituitary--Adrenal (HPA) Axis Suppression [@woodcock_2020_steroids]:**
+   - Suppression is presumed whenever a patient receives $\ge 5\text{ mg/day}$ prednisone equivalent for $\ge 4$ weeks (and definitively at $\ge 20\text{ mg/day}$ for $> 3$ weeks).
+   - **Status:** HPA axis is **suppressed**; patient is at high risk of perioperative adrenal crisis (refractory intraoperative hypotension and hyponatremia).
+
+2. **Convert Baseline Steroid and Prescribe Stress-Dose Regimen (Major Surgery):**
+   - Equivalent potency: $5\text{ mg prednisone} \approx 20\text{ mg hydrocortisone}$ ($1:4$ ratio).
+   - **Induction Dose:** **Hydrocortisone 100 mg IV** at anesthetic induction.
+   - **Maintenance Intra-Op / Early Post-Op (24--48 hours):** **Hydrocortisone 50 mg IV every 8 hours** (total $150\text{ mg/day}$) or continuous infusion **200 mg IV over 24 hours** [@woodcock_2020_steroids].
+   - **Post-Op Taper:** Once hemodynamically stable and tolerating enteral intake (typically POD 2--3), reduce hydrocortisone by 50% (e.g., 25 mg IV q8h for 24 h) and transition back to oral prednisone at a structured weaning schedule (e.g., 20 mg/day, tapering by 5 mg/week as clinically tolerated).
+
+## Evidence-Based Preoperative Optimization, Intraoperative Guardrails, and Postoperative Rescue Protocols {#sec-periop-optimization-rescue}
+
+### Preoperative Cirrhosis Optimization and Intraoperative Guardrails
+
+Once absolute contraindications are excluded and risk is quantified via VOCAL-Penn, the internist executes a targeted prehabilitation bundle designed to protect portal hemodynamics and synthetic reserve [@northup_2019; @easl_2018]:
+
+- **Strict Ascites Control:** Tense or moderate ascites before abdominal or hernia surgery dramatically increases intra-abdominal pressure, impairs diaphragmatic excursion, and causes fascial dehiscence and ascitic fluid leaks. Optimize spironolactone/furosemide preoperatively; if ascites persists prior to abdominal incision, perform **preoperative large-volume paracentesis (LVP)** accompanied by **intravenous albumin $8\text{ g/L}$ of ascitic fluid removed** (or $6\text{--}8\text{ g/L}$ for $> 5\text{ L}$) to prevent paracentesis-induced circulatory dysfunction (PICD) [@easl_2018].
+- **Electrolytes and Hepatic Encephalopathy (HE):** Correct hypokalemia (which increases renal ammoniagenesis) and avoid rapid sodium swings ($< 6\text{--}8\text{ mEq/L}$ per 24 h). Ensure overt HE is resolved to West Haven Grade 0 using lactulose (targeting 2--3 soft stools/day) plus rifaximin if recurrent.
+- **Evidence-Based Hemostasis (Stop Chasing INR!):** Routine prophylactic FFP transfusion to normalize cirrhotic INR **does not reduce surgical bleeding** and actively harms patients by expanding plasma volume, raising portal venous pressure, and triggering TACO [@northup_2021; @o_leary_2019]. Instead:
+  1. Administer **vitamin K 10 mg IV once daily for 3 days** *only* if cholestasis, biliary obstruction, or severe malnutrition is present (limited utility in pure hepatocellular failure).
+  2. For major surgery or high-bleeding-risk procedures, target a **platelet count $\ge 50{,}000/\mu\text{L}$** (or $\ge 100{,}000/\mu\text{L}$ for neurosurgery/ophthalmic surgery). Where available for elective procedures, oral thrombopoietin receptor agonists (avatrombopag or lusutrombopag, initiated 8--13 days pre-procedure) avoid transfusion volume overload; in resource-constrained Indonesian hospitals, targeted apheresis/pooled platelet transfusion immediately pre-incision remains the pragmatic alternative.
+  3. Maintain **fibrinogen $> 100\text{--}120\text{ mg/dL}$** (cryoprecipitate if actively bleeding or severely hypofibrinogenemic) and avoid permissive volume overload.
+- **Medication Continuity & Intraoperative Guardrails:** Continue HBV nucleos(t)ide analogues (tenofovir, entecavir) without interruption. Continue non-selective beta-blockers (NSBBs) unless MAP $< 65\text{ mmHg}$ or acute kidney injury develops. Communicate clear intraoperative guardrails to anesthesiology: maintain **MAP $\ge 65\text{ mmHg}$** (preferring norepinephrine over excessive crystalloid boluses), use balanced crystalloids cautiously to avoid portal congestion, favor **isoflurane/desflurane/sevoflurane** (avoid halothane) and **cisatracurium/atracurium** (Hoffmann elimination, independent of hepatic clearance), and strictly avoid **NSAIDs, metamizole, benzodiazepines, and aminoglycosides**.
+
+### Perioperative Management of GLP-1 Receptor Agonists (2024 Multisociety Guidance)
+
+Following widespread reports of retained solid gastric food during elective anesthesia and upper endoscopy despite standard fasting, a 2024 multisociety consensus (ASA, AGA, ASGE, ASMBS, and SAGES) established a unified, risk-stratified framework replacing blanket cancellations [@kindel_2024]:
+
+1. **Stratify Aspiration Risk Preoperatively:** High-risk features include being in the **dose-escalation phase** (typically first 4--8 weeks or recent dose increase), **higher weekly doses** (e.g., obesity-indicated semaglutide 2.4 mg or tirzepatide 10--15 mg), **active GI symptoms** (nausea, vomiting, abdominal bloating, early satiety, reflux), or **comorbid gastroparesis/autonomic neuropathy**.
+2. **Low-Risk / Maintenance-Phase Patients (Asymptomatic):** Most patients may **continue their GLP-1 RA** without interruption, paired with a **24-hour clear liquid diet** prior to the procedure (especially for upper endoscopy or general anesthesia) to eliminate solid gastric residue while preserving glycemic stability [@kindel_2024].
+3. **High-Risk Patients (Escalation Phase or Active GI Symptoms):** Implement a **24-hour clear liquid diet** AND consider holding daily agents on the day of surgery or holding **weekly agents for 7 days** prior to elective major surgery (balancing hyperglycemia risk with anesthesiology and endocrinology).
+4. **Point-of-Care Gastric Ultrasound (Gastric POCUS) as Bedside Arbiter:** On the morning of surgery or endoscopy, scan the gastric antrum in the **right lateral decubitus (RLD)** position using a curvilinear probe (2--5 MHz) [@perlas_2016]:
+   - **Empty antrum (Grade 0)** or **minimal clear fluid ($< 1.5\text{ mL/kg}$):** Safe to proceed with standard sedation or anesthesia.
+   - **Solid/particulate food** ("frosted glass" or heterogeneous echogenic content) or **clear fluid $> 1.5\text{ mL/kg}$:** **Defer elective procedure**; if emergent, secure the airway via **rapid-sequence induction (RSI) with endotracheal intubation**.
+
+### Preoperative IBD Optimization and Postoperative ERAS Protocols
+
+For patients with Crohn's disease or ulcerative colitis undergoing intestinal surgery, four modifiable targets drive anastomotic integrity: (1) **corticosteroid weaning** to $< 20\text{ mg/day}$ prednisone equivalent (with IV hydrocortisone stress-dosing when HPA suppression exists), (2) **uninterrupted surgical scheduling despite biologic exposure**---grounded in the landmark prospective **PUCCINI** cohort demonstrating that anti-TNF exposure or detectable serum drug levels do *not* independently increase surgical site infections or anastomotic leaks [@cohen_2022_puccini], (3) **preoperative anemia correction** using intravenous iron (ferric carboxymaltose or iron sucrose) targeting $\text{Hb} \ge 12\text{ g/dL}$ (women) or $\ge 13\text{ g/dL}$ (men) rather than allogeneic PRBC transfusion, and (4) **percutaneous abscess drainage plus 2--6 weeks of antibiotics and nutritional rehabilitation** in penetrating Crohn's disease to allow phlegmon cooling and avoid unplanned stomas. Because active IBD confers a threefold higher postoperative venous thromboembolism (VTE) risk, initiate early mechanical plus pharmacologic LMWH prophylaxis and continue **extended post-discharge VTE prophylaxis** (up to 28 days) after major IBD resections.
+
+Postoperatively, **Enhanced Recovery After Surgery (ERAS)** protocols markedly reduce postoperative ileus and hospital length of stay across colorectal and hepatobiliary surgery [@gustafsson_2019_eras]:
+
+- **Early Oral Intake & Mobilization:** Initiate clear liquids within 4--6 hours and advance to soft oral diet within **24 hours** post-op (unless strict surgical contraindication), coupled with ambulation on POD 0--1 and sugar-free **gum chewing** (sham feeding stimulates cephalic-vagal motility).
+- **Opioid-Sparing Multimodal Analgesia:** Minimize systemic opioids (the primary iatrogenic driver of postoperative ileus and cirrhotic encephalopathy). Combine scheduled **paracetamol** (capped at $\le 2\text{ g/day}$ in cirrhosis), regional analgesia (transversus abdominis plane [TAP] block or thoracic epidural *only* after verifying normal coagulation and antithrombotic hold intervals [@horlocker_2018]), and short-course NSAIDs *only* in non-cirrhotic, euvolemic patients with normal renal function.
+- **Peripherally Acting $\mu$-Opioid Receptor Antagonists (Alvimopan):** Where available, alvimopan (12 mg PO pre-op, then BID post-op up to 7 days) accelerates bowel recovery after open bowel resection; in Indonesian hospitals where alvimopan is unavailable, strict opioid minimization, avoidance of routine nasogastric decompression, zero-balance fluid therapy (preventing bowel wall edema), and early mobilization achieve comparable ileus prevention.
+
+## Complex Clinical Scenarios, Special Populations, and Indonesian Ward/OR Pitfalls {#sec-periop-pitfalls}
+
+### High-Stakes Clinical Scenarios
+
+- **Cholecystectomy in Cirrhosis:** Gallstones occur twice as frequently in cirrhosis due to chronic hemolysis and altered bile salt composition, yet cholecystectomy carries a notoriously high hemorrhagic risk because dilated portal venous collaterals traverse the gallbladder bed (cystic fossa). In **CTP Class A and well-compensated Class B**, laparoscopic cholecystectomy at an experienced center is generally feasible; however, if dense portal collaterals or severe fibrosis obscure the hepatocystic triangle, surgeons should convert early to **laparoscopic subtotal cholecystectomy** rather than risking catastrophic liver-bed hemorrhage. In **CTP Class C or refractory ascites**, elective cholecystectomy is contraindicated; acute calculous cholecystitis should be managed conservatively with IV antibiotics, or via endoscopic transpapillary/EUS-guided gallbladder drainage or cautious percutaneous cholecystostomy only if critically ill and failing medical therapy.
+- **Emergent Surgery in Acute Alcoholic Hepatitis:** Patients presenting with right upper quadrant pain, fever, leukocytosis, and jaundice from acute alcoholic hepatitis are frequently misdiagnosed as having acute cholecystitis or ascending cholangitis and rushed to laparotomy. Operative mortality in acute alcoholic hepatitis exceeds **50--80%**. Always screen alcohol history, AST:ALT ratio ($> 2:1$), and biliary ductal caliber on ultrasound before clearing any jaundiced patient for urgent abdominal exploration.
+- **Rebound Thrombosis After Unplanned Antithrombotic Interruption:** Holding warfarin, DOACs, or clopidogrel without documenting an explicit post-procedure **resumption date** is a leading cause of preventable perioperative ischemic stroke and coronary stent thrombosis. Every hold order must contain a paired resumption order contingent on endoscopist/surgeon confirmation of hemostasis.
+- **Silent Aspiration in Semaglutide/Tirzepatide Users:** Urban Indonesian patients increasingly obtain semaglutide or tirzepatide via private endocrine clinics or out-of-pocket wellness prescriptions and often omit them from hospital medication lists because they view them as "slimming injections" rather than chronic medications. Actively asking *"Apakah Bapak/Ibu menggunakan suntikan mingguan untuk diabetes atau penurunan berat badan?"* prevents unexpected intraoperative regurgitation.
+
+::: {.callout-warning title="Classic Indonesian 'ACC Operasi' Pitfalls and Regional Hospital Adaptations"}
+1. **The "Normal ECG & CXR" Blind Spot in Occult HBV Cirrhosis:** Clearing a 58-year-old HBsAg-positive patient with platelets $92{,}000/\mu\text{L}$, albumin $2.7\text{ g/dL}$, and subtle ascites for elective cholecystectomy or orthopedic plating without calculating Child--Pugh, MELD, and VOCAL-Penn frequently ends in fatal postoperative ACLF and HRS-AKI within 72 hours.
+2. **Reflexive FFP Transfusion for Cirrhotic INR:** Ordering *"FFP 4 kolf pra-operasi bila INR $> 1.5$"* remains widespread across Indonesian surgical wards. Politely but firmly decline this order in writing, citing AASLD/AGA guidance [@northup_2021; @o_leary_2019]: FFP fails to correct thrombin generation, elevates portal pressure, and precipitates TACO.
+3. **Stopping Secondary-Prevention Aspirin 80 mg Before Routine Endoscopy:** Stopping aspirin in a patient with prior myocardial infarction or coronary stenting before diagnostic EGD, colonoscopy, or minor hernia repair invites catastrophic stent thrombosis. Continue aspirin throughout.
+4. **Operating on Steroid-Dependent, Malnourished Crohn's Patients Without Prehabilitation:** Rushing a patient on prednisone 40 mg/day with albumin 2.3 g/dL straight to primary ileocecal anastomosis---while unnecessarily delaying surgery for an infliximab infusion---inverts the actual evidence base [@cohen_2022_puccini; @weimann_2021_espen].
+5. **Pragmatic BPJS & Regional Hospital Adaptations:** Most Indonesian Type B/C hospitals lack thromboelastography (TEG/ROTEM), preoperative TIPS, oral TPO-RAs (avatrombopag), and alvimopan. Compensate systematically by using free web-based **VOCAL-Penn/MELD** calculators, correcting cholestatic coagulopathy with **IV vitamin K**, reserving **platelet transfusions** strictly for $< 50{,}000/\mu\text{L}$ in major surgery, performing **bedside gastric antrum POCUS** (using any standard abdominal curvilinear probe) for GLP-1 RA users, and enforcing **opioid-sparing ERAS** protocols.
+:::
+
+## Perioperative GI--Hepatology Master Medication Table, Monitoring Protocol, and Visual Mnemonics {#sec-periop-master-table}
+
+| Agent / Class | Pre-Op Decision | Exact Timing / Dose Rule | Post-Op Resumption | Indonesian Formulary / BPJS Reality |
+| :--- | :--- | :--- | :--- | :--- |
+| **Aspirin (80--100 mg, 2nd prev)** | **Continue** | Do NOT hold for routine GI endoscopy or low/mod-risk surgery | Uninterrupted | Widely available (Aspilet/Miniaspi, BPJS); never stop reflexively |
+| **Clopidogrel** | **Hold** (high-risk) | Continue for low-risk scope; hold **5 days** for high-risk scope/surgery | Resume 24--48 h post-hemostasis | BPJS standard; liaise with cardiology if DES $< 6$--$12$ mo |
+| **Ticagrelor / Prasugrel** | **Hold** (high-risk) | Hold **5 days** (ticagrelor) or **7 days** (prasugrel) for high-risk procedures | Resume 24--48 h post-hemostasis | Ticagrelor on BPJS (post-ACS); high bleeding risk if not held |
+| **Warfarin** | **Hold** (high-risk) | Hold **5 days** pre-op; confirm INR $< 1.5$; bridge LMWH *only* if high TE risk | Evening of procedure (usual dose) | BPJS standard (Simarc/Notisil); check INR Day $-1$ |
+| **Rivaroxaban / Apixaban** | **Hold** (high-risk) | Low-risk: omit AM D0. High-risk: hold **$\ge 48\text{ h}$**; **NO heparin bridge** | Resume 24--48 h (72 h if ultra-high) | Rivaroxaban/apixaban available (restricted BPJS/out-of-pocket) |
+| **Dabigatran** | **Hold** (renal-based) | High-risk: **48 h** ($\text{CrCl} \ge 50$); **72--96 h** (CrCl 30--49); **NO bridge** | Resume 24--48 h post-hemostasis | Check Cockcroft--Gault CrCl before every hold order |
+| **GLP-1 RA (Weekly: Semaglutide, Tirzepatide, Dulaglutide)** | **Individualize + Liquid Diet** | 24-h clear liquid diet; hold **1 weekly dose (7 d)** if escalation/GI symptoms + POCUS | Resume once normal oral intake & no ileus | Usually out-of-pocket (Ozempic/Mounjaro); actively screen history! |
+| **GLP-1 RA (Daily: Liraglutide, Oral Semaglutide)** | **Individualize / Hold Day 0** | 24-h clear liquid diet; hold on morning of procedure if high aspiration risk | Resume POD 1 once tolerating diet | Actively screen diabetic/obesity patients pre-anesthesia |
+| **PPIs (Omeprazole, Pantoprazole, Lansoprazole)** | **Continue** | Take AM dose with sip of water; convert to IV pantoprazole/omeprazole if NPO | Resume PO once diet advanced | BPJS staple; prevents stress ulceration in ICU/steroid patients |
+| **HBV Antivirals (TDF, TAF, Entecavir)** | **Continue** | **NEVER interrupt**; administer on Day 0 with sip of water | Resume POD 1 (or via NGT if NPO) | BPJS chronic program; interruption triggers fatal HBV flare |
+| **UDCA (Ursodeoxycholic Acid)** | **Continue** | Omit AM dose Day 0 if strict NPO | Resume once tolerating PO | BPJS available for PBC/cholestatic liver disease |
+| **NSBB (Propranolol, Carvedilol)** | **Continue (cautious)** | Continue on Day 0 unless SBP $< 90\text{ mmHg}$, MAP $< 65$, or AKI | Restart once MAP $\ge 65$ & Cr stable | BPJS staple; abrupt stop risks rebound portal pressure/tachycardia |
+| **Spironolactone / Furosemide** | **Hold Day 0** | Hold morning of surgery to prevent intraoperative hypotension/AKI | Restart once euvolemic & Cr stable | Monitor daily weight, $\text{Na}^+$, $\text{K}^+$, and Cr post-op |
+| **Lactulose / Rifaximin** | **Continue** | Continue up to night before surgery (hold only if bowel prep conflicts) | Resume early post-op (or enema if NPO) | Lactulose BPJS; rifaximin often out-of-pocket |
+| **Prednisone / Methylprednisolone** | **Wean / Stress-Dose** | Wean $< 20\text{ mg/d}$ pre-op; if $\ge 20\text{ mg/d} > 3\text{ wk}$ $\to$ IV hydrocortisone stress-dose | Taper back to baseline over 2--3 d | Hydrocortisone IV 100 mg widely available in BPJS/OR |
+| **Azathioprine / 6-MP** | **Continue** | Omit Day 0 if NPO; verify no leukopenia pre-op | Resume once tolerating PO | BPJS available for IBD and autoimmune hepatitis |
+| **Anti-TNF (Infliximab) / Vedolizumab** | **Continue (No Washout)** | Do NOT delay necessary IBD surgery (PUCCINI [@cohen_2022_puccini]) | Resume 2--4 wk post-op once healed | Limited BPJS/tertiary centers; coordinate with IBD team |
+| **Vitamin K (Phytomenadione)** | **Selective Pre-Op** | **10 mg IV $\times$ 3 days** *only* if cholestasis/malnutrition (not pure cirrhosis INR) | Stop after 3-day course | Inexpensive, universally available across Indonesian RSUD |
+| **IV Iron (Iron Sucrose / FCM)** | **Pre-Op Optimize** | Replete iron-deficiency anemia 2--4 weeks before elective IBD/GI cancer surgery | Reassess Hb at 4 weeks | Iron sucrose (Venofer) widely available; FCM at tertiary centers |
+| **Analgesics (Paracetamol / Fentanyl)** | **Adjust in Cirrhosis** | Paracetamol $\le 2\text{ g/day}$ in cirrhosis; fentanyl preferred over morphine/meperidine | Multimodal ERAS; **zero NSAIDs** in cirrhosis | Avoid ketorolac/metamizole in cirrhosis (triggers HRS-AKI/bleed) |
+
+: Master Perioperative GI--Hepatology Medication Hold, Continue, and Adjustment Table {#tbl-periop-master-meds .striped .hover tbl-colwidths="[18,14,26,20,22]"}
+
+### Structured Postoperative Monitoring Protocol (First 72 Hours)
+
+For every patient with cirrhosis (CTP A/B or urgent C) or complex IBD undergoing major surgery, enforce a 72-hour surveillance bundle: (1) **daily renal and electrolyte panel** (serum Cr, $\text{Na}^+$, $\text{K}^+$) to catch Stage 1 AKI or HRS-AKI before oliguria ensues; (2) **daily liver synthetic & cholestatic panel** (TBil, direct bilirubin, AST, ALT, ALP, INR, albumin) on POD 1 and POD 3; (3) **twice-daily neurological and asterixis checks** for early postoperative hepatic encephalopathy (avoiding sedatives/benzodiazepines); (4) **strict intake--output and wound/drain inspection** for ascitic leak or bilious output; and (5) **low threshold for diagnostic paracentesis** if fever, leukocytosis, abdominal pain, or unexplained AKI/HE emerges (ruling out postoperative spontaneous bacterial peritonitis).
+
+### Five Dual-Coding Master Visual Mnemonics
+
+- **Visual Mnemonic 1 — "A-B-C-H-P" (Absolute Contraindications to Elective Surgery in Liver Disease):** Picture a bright red operating-room stop sign with five bolts: **A**cute viral/alcoholic hepatitis, **B**rain/liver failure (**A**LF/ACLF), **C**hild--Pugh Class C (or MELD $> 20$), **H**ypoxemic severe HPS ($\text{PaO}_2 < 60$), and **P**ortopulmonary hypertension ($\text{mPAP} > 35$--$45\text{ mmHg}$). If any single bolt is present, the OR door stays locked for elective cases.
+- **Visual Mnemonic 2 — "V-O-C-A-L" (Why VOCAL-Penn Beats MELD/Mayo):** Picture a megaphone announcing surgical risk: **V**ariables include **O**peration type (6 categories + emergency), **C**alibration beats Mayo (no overestimation), **A**lbumin--Bilirubin--Platelets (plus Age/ASA/MASLD/BMI), and **L**iver decompensation at 90 days predicted alongside mortality.
+- **Visual Mnemonic 3 — "2-4-5, No Bridge for DOACs" (High-Risk Periendoscopic Antithrombotic Hold):** Picture a countdown clock on the endoscopy tower: **2** days ($\ge 48\text{ h}$) for Xa inhibitors & dabigatran ($\text{CrCl} \ge 50$), **4** days (72--96 h) for dabigatran at $\text{CrCl } 30\text{--}49$, **5** days for warfarin (INR $< 1.5$) & clopidogrel/ticagrelor (7 d prasugrel), **Aspirin stays ON**, and **NO heparin bridge** for DOACs.
+- **Visual Mnemonic 4 — "CLEAR-POCUS" (2024 GLP-1 RA Aspiration Defense):** Picture a stomach with an ultrasound probe resting on the right flank: **C**lear liquid diet 24 hours pre-op, **L**ook for GI symptoms/dose escalation, **E**mpty antrum or $< 1.5\text{ mL/kg}$ fluid $\to$ proceed, **A**spirate risk if solid/full $\to$ defer elective or **R**SI intubation with **POCUS** guidance.
+- **Visual Mnemonic 5 — "PUCCINI Loves Biologics, Hates Prednisone" (IBD Pre-Op Rule):** Picture an opera stage where the surgeon waves a green flag at anti-TNF/vedolizumab (**do not delay surgery for biologic washout**) while waving a giant red flag at **Prednisone $\ge 20\text{ mg/day}$** (wean pre-op + give IV hydrocortisone stress-dose + optimize albumin $> 3.0\text{ g/dL}$).
+
+## Landmark Evidence, Key Controversies, and Algorithmic Pathways {#sec-periop-evidence-algorithms}
+
+| Landmark Study / Guideline | Design & Population | Core Findings | Direct Clinical Impact |
+| :--- | :--- | :--- | :--- |
+| **VOCAL-Penn Derivation & Validation** [@mahmud_2021; @mahmud_2021_ext] | Retrospective derivation ($n = 4{,}712$ VA surgeries) & 2-center external validation ($n = 855$) | 30-d C-statistic **0.859** vs. Mayo (0.766), MELD-Na (0.752), CTP (0.682); superior calibration & Brier score | Preferred modern calculator for predicting 30-/90-/180-d mortality and 90-d decompensation in cirrhosis |
+| **Mayo Post-Op Cirrhosis Score** [@teh_2007] | Cohort of 772 cirrhotic patients undergoing digestive, orthopedic, & cardiac surgery | Age, ASA class, and MELD independently predicted mortality (+1% per MELD point 8--20) | Established quantitative MELD--mortality relationship, though overestimates risk in contemporary practice |
+| **AGA Clinical Practice Update on Cirrhosis Surgery** [@northup_2019] | Expert clinical practice review & best-practice advice statements | Emphasizes CSPH assessment, preoperative ascites/HE/nutrition control, and avoidance of elective surgery in CTP C | Standard bedside roadmap for prehabilitation and multidisciplinary surgical clearance |
+| **PUCCINI Trial** [@cohen_2022_puccini] | Prospective multicenter cohort ($n = 947$ IBD surgeries) with preoperative serum anti-TNF drug levels | Neither anti-TNF exposure nor detectable serum drug levels increased infectious complications or SSI | Ended unnecessary 4--8 week surgical delays for anti-TNF washout; shifted focus to steroids & nutrition |
+| **Multisociety GLP-1 RA Guidance (2024)** [@kindel_2024] | Joint ASA, AGA, ASGE, ASMBS, and SAGES clinical practice guidance | Endorses individualized continuation + 24-h clear liquid diet for most; hold/POCUS for high-risk symptomatic/escalation patients | Replaced rigid blanket cancellations with symptom- and POCUS-guided aspiration prevention |
+| **ACG--CAG 2022 & BSG--ESGE 2021** [@abraham_2022; @veitch_2021] | Evidence-based periendoscopic antithrombotic guidelines | Continue aspirin for secondary prevention; renal-stratified DOAC holds without heparin bridging; strict bridging criteria for warfarin | Standardized endoscopy hold windows and dramatically reduced bridging-induced GI bleeding |
+
+: Landmark Studies and Guidelines Governing Perioperative GI and Hepatology Care {#tbl-periop-landmark-evidence .striped .hover tbl-colwidths="[22,22,28,28]"}
+
+### Active Clinical Controversies
+
+1. **Preoperative TIPS in Cirrhosis with CSPH:** Small observational series suggest that placing a transjugular intrahepatic portosystemic shunt (TIPS) 4--6 weeks prior to major abdominal surgery in cirrhotic patients with clinically significant portal hypertension (CSPH) can decompress mesenteric varices and reduce intraoperative blood loss. However, multicenter comparative studies show **no consistent survival advantage** over optimal medical management, while TIPS itself carries risks of refractory post-TIPS encephalopathy and liver failure. Consequently, preoperative TIPS is *not* routinely recommended and should be reserved selectively for patients at tertiary centers who already have a standard TIPS indication (e.g., refractory ascites or recurrent variceal hemorrhage) [@northup_2019].
+2. **GLP-1 RA Continuation + 24-Hour Liquid Diet vs. Mandatory 7-Day Hold:** The 2023 ASA guidance initially advised holding all weekly GLP-1 RAs for 7 days prior to elective procedures, triggering widespread surgical cancellations and rebound hyperglycemia. The 2024 Multisociety Consensus shifted toward continuing therapy with a 24-hour clear liquid diet for stable, asymptomatic patients while reserving holds and gastric POCUS for high-risk patients [@kindel_2024]. Because semaglutide's half-life is ~7 days, holding a single weekly dose only reduces serum levels by 50%, underscoring why **dietary modification and bedside gastric POCUS** are more reliable than arbitrary hold durations alone.
+3. **Empiric Platelet/Fibrinogen Thresholds vs. Viscoelastic Testing (TEG/ROTEM):** Randomized trials demonstrate that TEG/ROTEM-guided transfusion reduces blood product exposure in cirrhosis without increasing bleeding. Yet most global and Indonesian hospitals lack 24/7 viscoelastic testing, leaving clinicians reliant on empiric safety floors (platelets $\ge 50{,}000/\mu\text{L}$ for major surgery, fibrinogen $> 100\text{--}120\text{ mg/dL}$, and strict avoidance of INR-driven FFP) [@northup_2021].
+4. **Timing of Anticoagulation Resumption After Major GI Resection:** While endoscopic guidelines favor restarting DOACs within 24--48 hours after hemostasis [@abraham_2022], major open colorectal or hepatobiliary resections carry delayed anastomotic or staple-line bleeding risks through POD 5--7. In high-thrombotic-risk surgical patients, a stepped approach---initiating prophylactic-dose LMWH at 24 hours and escalating to full-dose DOAC/warfarin at 48--72 hours once drain output is non-hemorrhagic and hemoglobin is stable---balances competing hazards.
+
+```{mermaid}
+%%| label: fig-alg-cirrhosis-clearance
+%%| fig-cap: "Algorithm 1: Preoperative cirrhosis surgical clearance integrating absolute contraindications, VOCAL-Penn/MELD risk scoring, and targeted optimization."
+flowchart LR
+  A["Suspected / Known Cirrhosis<br/>Scheduled for Surgery"] --> B{"Acute Hepatitis / ALF /<br/>CTP C / Severe HPS-PoPH?"}
+  B -->|"Yes"| C["Cancel Elective Surgery<br/>Non-operative or<br/>Transplant-first pathway"]
+  B -->|"No"| D["Calculate VOCAL-Penn<br/>plus MELD-Na & CTP<br/>Check CSPH & Ascites"]
+  D --> E{"90-Day Mortality<br/>& MELD Tier"}
+  E -->|"MELD <10 / Low Risk"| F["Proceed with ERAS<br/>No FFP for INR<br/>Continue HBV meds"]
+  E -->|"MELD 10-15 / Mod Risk"| G["Pre-Op Optimize 1-2 wk<br/>LVP + Albumin, Vit K<br/>Plt >=50k if major"]
+  E -->|"MELD >15 / >=15% Risk"| H["Multidisciplinary Review<br/>Shared Decision-Making<br/>High-Volume / Transplant Ctr"]
+```
+
+```{mermaid}
+%%| label: fig-alg-antithrombotic
+%%| fig-cap: "Algorithm 2: Periendoscopic antithrombotic management stratified by procedural bleeding risk, thrombotic risk, and renal function."
+flowchart LR
+  A["Antithrombotic Patient<br/>Scheduled for GI Endoscopy"] --> B{"Procedural<br/>Bleeding Risk?"}
+  B -->|"Low Risk (<1%)<br/>Diagnostic / Biopsy"| C["Continue Aspirin & P2Y12<br/>Continue Warfarin (in range)<br/>Omit AM DOAC on Day 0"]
+  B -->|"High Risk (>=1-2%)<br/>Polypectomy / ERCP-ES"| D["Continue Aspirin (2nd Prev)<br/>Hold P2Y12 5d (7d Prasugrel)<br/>Cardiology if DES <6-12m"]
+  D --> E{"Anticoagulant<br/>Class?"}
+  E -->|"Warfarin"| F["Hold 5d (INR <1.5)<br/>LMWH Bridge ONLY if<br/>High Thrombotic Risk"]
+  E -->|"DOAC"| G["NO Heparin Bridging<br/>Hold >=48h (Dabigatran<br/>CrCl 30-49: Hold 72-96h)"]
+  F --> H["Confirm Hemostasis<br/>Resume Warfarin D0 PM<br/>DOAC/P2Y12 at 24-48h"]
+  G --> H
+```
+
+```{mermaid}
+%%| label: fig-alg-glp1-pocus
+%%| fig-cap: "Algorithm 3: Perioperative GLP-1 RA aspiration risk triage and point-of-care gastric antrum ultrasound pathway (2024 Multisociety Guidance)."
+flowchart LR
+  A["Patient on GLP-1 RA /<br/>Dual GIP-GLP-1 RA<br/>for Anesthesia or EGD"] --> B{"High Aspiration Risk?<br/>Escalation phase, high dose,<br/>active N/V/bloating?"}
+  B -->|"No (Stable<br/>Asymptomatic)"| C["Continue GLP-1 RA<br/>24-Hour Clear Liquid Diet<br/>Standard Fasting"]
+  B -->|"Yes (High Risk)"| D["24-Hour Clear Liquid Diet<br/>Consider 7-d Weekly Hold<br/>Perform Gastric POCUS"]
+  D --> E{"Antral POCUS<br/>in RLD Position"}
+  E -->|"Empty or Clear<br/>Fluid <1.5 mL/kg"| F["Proceed with Standard<br/>Sedation / Anesthesia"]
+  E -->|"Solid Content or<br/>Fluid >1.5 mL/kg"| G["Defer Elective Case<br/>If Urgent: RSI with<br/>Endotracheal Intubation"]
+```
+
+```{mermaid}
+%%| label: fig-alg-postop-jaundice
+%%| fig-cap: "Algorithm 4: Diagnostic triage algorithm for postoperative jaundice and hepatic decompensation."
+flowchart LR
+  A["Postoperative Jaundice<br/>Check TBil/DBil, AST/ALT,<br/>ALP/GGT, INR, CBC"] --> B{"Predominant<br/>Bilirubin Fraction?"}
+  B -->|"Indirect > Direct<br/>Normal AST/ALP/INR"| C["Pigment Overload<br/>Transfusion / Hematoma /<br/>Hemolysis -> Observe"]
+  B -->|"Direct > Indirect"| D{"AST/ALT >10x ULN<br/>or Rising INR?"}
+  D -->|"Yes"| E["Hepatocellular Injury<br/>Ischemic / DILI / HBV Flare<br/>or ACLF -> ICU Support"]
+  D -->|"No (Mild AST/ALT)"| F{"RUQ Ultrasound<br/>Biliary Dilatation?"}
+  F -->|"Dilated Ducts /<br/>Fluid Collection"| G["Extrahepatic Obstruction<br/>or Bile Leak -> MRCP /<br/>ERCP / Percutaneous Drain"]
+  F -->|"Nondilated Ducts"| H["Benign Post-Op Cholestasis<br/>or Sepsis-Induced -> Treat<br/>Sepsis & Supportive Care"]
+```
+
+## Clinical Synthesis and Mastery {#sec-periop-mastery}
+
+### Five Ward and Operating-Room Consultation Cases
+
+::: {.callout-tip collapse="true" title="Case 1: The 'Simple Elective Cholecystectomy' in Child--Pugh C HBV Cirrhosis"}
+**Vignette:** A 59-year-old Indonesian man with chronic HBV cirrhosis (on tenofovir) is referred by general surgery for preoperative clearance ("ACC operasi") for an **elective laparoscopic cholecystectomy** due to two mild episodes of biliary colic over the past 6 months. Physical examination reveals moderate ascites, mild scleral icterus, and palmar erythema (no asterixis). Labs: TBil $3.8\text{ mg/dL}$, albumin $2.5\text{ g/dL}$, INR $2.1$, creatinine $1.4\text{ mg/dL}$, sodium $131\text{ mEq/L}$, platelets $62{,}000/\mu\text{L}$. The surgical resident also asks whether to order 4 units of FFP preoperatively to normalize the INR.
+
+**Clinical Analysis & Resolution:**
+- **Severity Staging:** Child--Pugh score = 11 points (**Class C**: TBil 3, Alb 3, INR 2, Ascites 2, HE 1); MELD-Na = 22.
+- **Decision:** **Refuse elective surgical clearance.** Child--Pugh Class C cirrhosis is an **absolute contraindication** to elective abdominal surgery, with 30-day postoperative mortality approaching 75--82% and catastrophic risk of postoperative ACLF and HRS-AKI. Furthermore, the gallbladder bed in cirrhosis with portal hypertension carries extreme hemorrhagic risk.
+- **Management:** Recommend conservative medical management (low-fat diet, antispasmodics, optimizing ascites/diuretics, continuing tenofovir) and liver transplant evaluation if feasible. If severe acute cholecystitis later develops and fails antibiotics, consider non-surgical biliary decompression rather than open cholecystectomy. Formally decline prophylactic FFP transfusion [@northup_2019; @northup_2021].
+:::
+
+::: {.callout-tip collapse="true" title="Case 2: The Hidden Semaglutide Risk Before Elective Endoscopy and Laparoscopy"}
+**Vignette:** A 48-year-old woman with obesity ($\text{BMI } 33\text{ kg/m}^2$) and type 2 diabetes is scheduled for elective sedated EGD and laparoscopic ventral hernia repair tomorrow morning. During medication reconciliation, she mentions she uses subcutaneous **semaglutide 1.0 mg weekly** purchased from a private clinic; she escalated from 0.5 mg to 1.0 mg two weeks ago and has had persistent postprandial bloating and mild nausea. She took her last injection 3 days ago and ate a normal dinner tonight.
+
+**Clinical Analysis & Resolution:**
+- **Risk Stratification:** She carries **multiple high-risk features** for retained solid gastric contents under the 2024 Multisociety Guidance [@kindel_2024]: recent dose escalation, active upper GI symptoms (bloating/nausea), and lack of a 24-hour clear liquid diet.
+- **Decision:** **Defer the elective procedure** (or, if proceeding were unavoidable, perform pre-induction **gastric antrum POCUS** in the right lateral decubitus position; if solid food or $> 1.5\text{ mL/kg}$ fluid is visualized, cancel elective case).
+- **Rescheduling Plan:** Reschedule with mandatory **24-hour clear liquid diet** prior to the procedure and consider holding 1 weekly dose (7 days) before the rescheduled date once GI symptoms stabilize, coordinating glycemic monitoring with internal medicine.
+:::
+
+::: {.callout-tip collapse="true" title="Case 3: Preoperative Crohn's Disease on High-Dose Prednisone and Infliximab"}
+**Vignette:** A 34-year-old man with stricturing ileal Crohn's disease is scheduled for semi-elective ileocecal resection in 10 days. He has been on **prednisone 40 mg/day for 2 months** and received an **infliximab infusion 2 weeks ago**. He has lost 12% of his body weight over 4 months ($\text{BMI } 17.8\text{ kg/m}^2$); serum albumin is $2.4\text{ g/dL}$, hemoglobin is $9.4\text{ g/dL}$ (ferritin $14\text{ ng/mL}$). The surgical team asks to delay surgery for 8 weeks so infliximab can "wash out" while keeping prednisone at 40 mg/day.
+
+**Clinical Analysis & Resolution:**
+- **Evidence Correction:** Per the prospective **PUCCINI trial** [@cohen_2022_puccini], anti-TNF exposure (infliximab) does **not** independently increase postoperative surgical site infection or anastomotic leak. Conversely, **prednisone $\ge 20\text{ mg/day}$** and **severe malnutrition (albumin $2.4\text{ g/dL}$)** are the true drivers of anastomotic dehiscence and sepsis.
+- **Optimization Plan:** Do **not** delay surgery for infliximab washout. Instead, defer the semi-elective resection by **10--14 days** specifically to: (1) aggressively **wean prednisone** toward $< 20\text{ mg/day}$ as tolerated, (2) initiate intensive **enteral nutritional rehabilitation (ONS/EEN)** targeting $30\text{ kcal/kg/day}$ and $1.5\text{ g/kg/day}$ protein [@weimann_2021_espen], and (3) administer **intravenous iron** for iron-deficiency anemia.
+- **Intraoperative Guardrail:** Because his HPA axis is suppressed ($> 3$ weeks on $\ge 20\text{ mg/day}$ prednisone), order **hydrocortisone 100 mg IV at induction**, followed by **50 mg IV q8h for 24--48 hours**, then taper.
+:::
+
+::: {.callout-tip collapse="true" title="Case 4: Recent Coronary Drug-Eluting Stent (DES) on DAPT Needing Colonoscopy"}
+**Vignette:** A 66-year-old man underwent percutaneous coronary intervention with a **drug-eluting stent (DES) 5 months ago** for NSTEMI and is on dual antiplatelet therapy (**aspirin 80 mg + clopidogrel 75 mg daily**). He is referred for an elective screening colonoscopy after a positive fecal immunochemical test (FIT).
+
+**Clinical Analysis & Resolution:**
+- **Thrombotic vs. Bleeding Balance:** Within 6 months of DES placement for ACS, interrupting both antiplatelets---or stopping P2Y12 prematurely---carries a high risk of fatal stent thrombosis.
+- **Action Plan [@abraham_2022; @veitch_2021]:**
+  1. If purely elective/non-urgent, **defer colonoscopy until $> 6$ months post-DES** (ideally 6--12 months post-ACS) in consultation with cardiology.
+  2. If diagnostic evaluation cannot wait (e.g., alarm symptoms/suspected malignancy), perform **diagnostic colonoscopy (with cold biopsy or cold snare for tiny $< 5\text{ mm}$ polyps) while continuing BOTH aspirin and clopidogrel**.
+  3. If a large polyp ($\ge 1\text{ cm}$) requiring high-bleeding-risk polypectomy is found, **continue aspirin 80 mg**, liaise with cardiology for a temporary **5-day clopidogrel hold**, and resume clopidogrel within **24--48 hours** post-hemostasis.
+:::
+
+::: {.callout-tip collapse="true" title="Case 5: Postoperative Day 3 Jaundice After Coronary Artery Bypass Grafting"}
+**Vignette:** A 55-year-old man with no prior liver disease develops scleral icterus on **POD 3 after prolonged CABG** complicated by intraoperative bleeding requiring **6 units of PRBC transfusion**. He is afebrile, hemodynamically stable, and alert with a soft abdomen. Labs: TBil $6.2\text{ mg/dL}$ (direct $1.8\text{ mg/dL}$, indirect $4.4\text{ mg/dL}$), AST $65\text{ U/L}$, ALT $58\text{ U/L}$, ALP $115\text{ U/L}$, INR $1.1$, creatinine $1.0\text{ mg/dL}$. Bedside RUQ ultrasound shows a normal liver parenchyma and nondilated biliary ducts (CBD 4 mm).
+
+**Clinical Analysis & Resolution:**
+- **Phenotype Identification:** Predominantly **unconjugated (indirect) hyperbilirubinemia** ($4.4/6.2 = 71\%$) with near-normal aminotransferases, normal ALP, preserved synthetic function (INR 1.1), and nondilated ducts following 6 units of PRBC transfusion is classic for **postoperative pigment overload** (accelerated breakdown of stored RBCs + minor benign postoperative intrahepatic cholestasis).
+- **Management:** Exclude ongoing active hemolysis or occult sepsis, avoid unnecessary ERCP or hepatotoxic medications, and provide **reassurance and supportive observation**; bilirubin will normalize spontaneously over 5--10 days.
+:::
+
+### Ten-Domain Perioperative GI and Hepatology Safety Checklist
+
+1. **Occult Cirrhosis Screen:** Verify platelets, AST/ALT, albumin, bilirubin, INR, and prior abdominal imaging in every middle-aged/older patient with HBV, HCV, alcohol use, or metabolic syndrome.
+2. **Absolute Contraindication Gate:** Confirm absence of acute viral/alcoholic hepatitis, ALF/ACLF, CTP Class C, severe HPS, and moderate-to-severe PoPH before clearing elective surgery.
+3. **VOCAL-Penn & MELD-Na Documentation:** Record numeric 30-day/90-day mortality and 90-day decompensation probabilities in the chart for shared decision-making.
+4. **Cirrhosis Prehabilitation:** Control ascites (LVP + albumin $8\text{ g/L}$ if needed), resolve HE to Grade 0, correct $\text{K}^+/\text{Na}^+$, and give IV vitamin K if cholestatic/malnourished.
+5. **Hemostasis Guardrail:** Decline prophylactic FFP for cirrhotic INR; target platelets $\ge 50{,}000/\mu\text{L}$ only for major/high-risk surgery.
+6. **Antithrombotic Hold + Resume Pair:** Match bleeding risk (low vs. high) and renal function (CrCl for dabigatran); keep secondary-prevention aspirin ON; forbid DOAC heparin bridging; write an explicit resumption date.
+7. **GLP-1 RA Aspiration Screen:** Actively ask about weekly/daily incretin injections; prescribe 24-hour clear liquid diet; perform bedside gastric antrum POCUS if high risk.
+8. **IBD Steroid & Nutrition Audit:** Wean prednisone $< 20\text{ mg/day}$ (order IV hydrocortisone stress-dose if HPA suppressed); defer elective surgery 7--14 days for severe malnutrition; never delay necessary surgery for anti-TNF washout.
+9. **Intraoperative & ERAS Handoff:** Specify MAP $\ge 65\text{ mmHg}$, zero NSAIDs/benzodiazepines in cirrhosis, early 24-hour feeding, opioid-sparing analgesia, and extended VTE prophylaxis in IBD.
+10. **72-Hour Post-Op Surveillance:** Monitor daily Cr/electrolytes, POD 1/3 LFTs/INR, encephalopathy signs, and low-threshold RUQ ultrasound or paracentesis for fever or jaundice.
+
+### Nine Board-Style Single Best Answer (SBA) Questions (ABIM / PAPDI)
+
+**Question 1.** A 62-year-old man with compensated MASLD cirrhosis ($\text{BMI } 32\text{ kg/m}^2$, ASA Class III, albumin $3.4\text{ g/dL}$, TBil $1.4\text{ mg/dL}$, platelets $118{,}000/\mu\text{L}$, INR $1.2$, creatinine $0.9\text{ mg/dL}$) is evaluated for an elective laparoscopic cholecystectomy. Which risk-prediction instrument provides the best overall discrimination and calibration for estimating his 30-day and 90-day postoperative mortality?
+
+- A. Child--Turcotte--Pugh (CTP) score
+- B. MELD-Na score
+- C. Mayo Post-Operative Cirrhosis Risk Score
+- D. VOCAL-Penn Cirrhosis Surgical Risk Score
+- E. Albumin--Bilirubin (ALBI) grade
+
+::: {.callout-note collapse="true" title="Answer & Rationale — Question 1"}
+**Correct Answer: D (VOCAL-Penn Cirrhosis Surgical Risk Score)**
+
+- **D is correct:** VOCAL-Penn integrates liver synthetic/portal markers (albumin, bilirubin, platelets) with age, ASA class, MASLD etiology, obesity ($\text{BMI} \ge 30$), surgical urgency, and six specific anatomic procedure categories, achieving the highest 30-day C-statistic (0.859) and superior calibration [@mahmud_2021; @mahmud_2021_ext].
+- **A & B are incorrect:** CTP and MELD-Na stage baseline liver severity but ignore surgical category and urgency.
+- **C is incorrect:** The Mayo Post-Operative Risk Score systematically overestimates mortality in contemporary cohorts (poor calibration slope ~0.41).
+- **E is incorrect:** ALBI is validated primarily for hepatocellular carcinoma hepatectomy rather than general non-hepatic surgical risk.
+:::
+
+**Question 2.** A 54-year-old man with Child--Pugh Class B cirrhosis (MELD 13, INR 1.9, platelets $78{,}000/\mu\text{L}$, fibrinogen $195\text{ mg/dL}$) is scheduled for an elective umbilical hernia repair after successful ascites control. The surgical resident asks you to order 4 units of fresh frozen plasma (FFP) immediately pre-incision to bring the INR below 1.5. What is the most appropriate recommendation?
+
+- A. Order 4 units of FFP 2 hours prior to incision and recheck INR
+- B. Order 4-factor prothrombin complex concentrate (4F-PCC) to avoid volume overload
+- C. Decline prophylactic FFP and proceed without INR-directed plasma transfusion
+- D. Transfuse 1 unit of apheresis platelets to reach $> 100{,}000/\mu\text{L}$
+- E. Cancel surgery permanently because INR $> 1.8$ is an absolute contraindication
+
+::: {.callout-note collapse="true" title="Answer & Rationale — Question 2"}
+**Correct Answer: C (Decline prophylactic FFP and proceed without INR-directed plasma transfusion)**
+
+- **C is correct:** In cirrhosis, INR reflects only procoagulant factor reduction and does not predict procedural bleeding due to rebalanced hemostasis. Prophylactic FFP does not reduce bleeding, raises portal venous pressure, and increases TACO [@northup_2021; @o_leary_2019].
+- **A & B are incorrect:** Neither FFP nor 4F-PCC is indicated for prophylactic INR correction in non-bleeding cirrhotic patients; 4F-PCC also carries thrombotic risk.
+- **D is incorrect:** Platelets are $78{,}000/\mu\text{L}$, well above the $\ge 50{,}000/\mu\text{L}$ threshold for major abdominal surgery.
+- **E is incorrect:** An isolated INR of 1.9 in compensated/optimized CTP B cirrhosis is not an absolute contraindication.
+:::
+
+**Question 3.** A 70-year-old woman with non-valvular atrial fibrillation ($\text{CHA}_2\text{DS}_2\text{-VASc} = 4$) taking **dabigatran 110 mg BID** is scheduled for an elective ERCP with biliary sphincterotomy for choledocholithiasis. Her serum creatinine is $1.4\text{ mg/dL}$ and her Cockcroft--Gault CrCl is $38\text{ mL/min}$. What is the optimal periendoscopic anticoagulation strategy?
+
+- A. Omit only the morning dose on the day of ERCP
+- B. Hold dabigatran for 48 hours pre-procedure without heparin bridging
+- C. Hold dabigatran for 72--96 hours (3--4 days) pre-procedure without heparin bridging
+- D. Hold dabigatran for 5 days pre-procedure and bridge with therapeutic enoxaparin
+- E. Continue dabigatran uninterrupted because ERCP sphincterotomy is low-bleeding-risk
+
+::: {.callout-note collapse="true" title="Answer & Rationale — Question 3"}
+**Correct Answer: C (Hold dabigatran for 72--96 hours [3--4 days] pre-procedure without heparin bridging)**
+
+- **C is correct:** ERCP with sphincterotomy is a high-bleeding-risk procedure. Because dabigatran is ~80% renally cleared, moderate renal impairment ($\text{CrCl } 30\text{--}49\text{ mL/min}$) requires a **72--96 hour (3--4 day)** hold, and **heparin bridging is not indicated** for DOACs [@abraham_2022; @veitch_2021].
+- **A & E are incorrect:** ERCP sphincterotomy is high-risk, not low-risk; omitting only the morning dose risks severe post-sphincterotomy hemorrhage.
+- **B is incorrect:** A 48-hour hold applies only when $\text{CrCl} \ge 50\text{ mL/min}$ (or for Factor Xa inhibitors).
+- **D is incorrect:** Therapeutic LMWH bridging during DOAC interruption increases major bleeding without reducing stroke.
+:::
+
+**Question 4.** A 64-year-old man with a history of NSTEMI and drug-eluting stent placement 18 months ago takes **aspirin 80 mg daily** as monotherapy. He is scheduled for a diagnostic EGD with gastric antral biopsies for chronic dyspepsia. How should his aspirin be managed?
+
+- A. Hold aspirin for 7 days before EGD and resume on Day +2
+- B. Hold aspirin for 5 days before EGD and bridge with LMWH
+- C. Continue aspirin uninterrupted throughout the procedure
+- D. Switch aspirin to clopidogrel 5 days before EGD
+- E. Hold aspirin on the morning of EGD only
+
+::: {.callout-note collapse="true" title="Answer & Rationale — Question 4"}
+**Correct Answer: C (Continue aspirin uninterrupted throughout the procedure)**
+
+- **C is correct:** Aspirin for secondary cardiovascular prevention must **never** be discontinued for diagnostic endoscopy with mucosal biopsy (low bleeding risk) or even most high-bleeding-risk endoscopic procedures [@abraham_2022; @veitch_2021].
+- **A, B, & E are incorrect:** Stopping secondary-prevention aspirin increases acute coronary syndrome and stent thrombosis risk; LMWH does not substitute for antiplatelet therapy.
+- **D is incorrect:** Switching to clopidogrel offers no hemostatic advantage and increases bleeding risk.
+:::
+
+**Question 5.** A 51-year-old woman with type 2 diabetes taking subcutaneous **semaglutide 2.4 mg weekly** (dose increased 3 weeks ago; experiencing daily postprandial nausea and bloating) presents on the morning of an elective laparoscopic cholecystectomy. She fasted for 10 hours from solids but did not follow a 24-hour clear liquid diet and took her last dose 4 days ago. Bedside gastric antrum POCUS in the right lateral decubitus position reveals heterogeneous solid particulate matter filling the antrum. What is the safest next step?
+
+- A. Proceed with standard intravenous propofol sedation because she fasted $> 8$ hours
+- B. Administer IV metoclopramide 10 mg and proceed after 30 minutes
+- C. Postpone the elective surgery due to high pulmonary aspiration risk
+- D. Insert a 14-Fr nasogastric tube to suction solid food and proceed electively
+- E. Proceed with general anesthesia using a supraglottic laryngeal mask airway (LMA)
+
+::: {.callout-note collapse="true" title="Answer & Rationale — Question 5"}
+**Correct Answer: C (Postpone the elective surgery due to high pulmonary aspiration risk)**
+
+- **C is correct:** Per the 2024 Multisociety Guidance [@kindel_2024], solid gastric contents visualized on pre-induction gastric POCUS in a symptomatic GLP-1 RA user indicate a full stomach and high aspiration risk; **elective procedures must be deferred**.
+- **A & E are incorrect:** Standard 8-hour fasting does not guarantee an empty stomach on GLP-1 RAs, and an LMA does not protect the airway against regurgitation.
+- **B & D are incorrect:** Metoclopramide does not reliably clear solid food within 30 minutes, and blind NGT suction cannot reliably evacuate solid particulate matter.
+:::
+
+**Question 6.** A 31-year-old man with penetrating ileal Crohn's disease has been taking **prednisone 35 mg/day for 6 weeks** and **infliximab every 8 weeks** (last dose 3 weeks ago). He has an albumin of $2.5\text{ g/dL}$ and is scheduled for semi-elective ileocecal resection. Which factor is the strongest independent modifiable predictor of postoperative anastomotic leak and intra-abdominal sepsis?
+
+- A. Detectable serum infliximab trough level at the time of surgery
+- B. Concurrent use of oral mesalamine 3 g/day
+- C. High-dose systemic corticosteroid exposure ($\ge 20\text{ mg/day}$ prednisone) and severe hypoalbuminemia
+- D. Preoperative intravenous iron infusion
+- E. Initiation of postoperative LMWH VTE prophylaxis
+
+::: {.callout-note collapse="true" title="Answer & Rationale — Question 6"}
+**Correct Answer: C (High-dose systemic corticosteroid exposure [$\ge 20\text{ mg/day}$ prednisone] and severe hypoalbuminemia)**
+
+- **C is correct:** Systemic steroids $\ge 20\text{ mg/day}$ impair collagen synthesis and immune defense, while albumin $< 3.0\text{ g/dL}$ reflects severe malnutrition/inflammation—both sharply increase anastomotic dehiscence and intra-abdominal sepsis [@weimann_2021_espen].
+- **A is incorrect:** The prospective PUCCINI trial confirmed that anti-TNF exposure and serum drug levels do *not* independently increase postoperative infections [@cohen_2022_puccini].
+- **B, D, & E are incorrect:** Mesalamine, IV iron optimization, and VTE prophylaxis are safe and/or beneficial.
+:::
+
+**Question 7.** A 45-year-old man with heavy daily alcohol use presents with 4 days of RUQ pain, fever ($38.2\,^\circ\text{C}$), WBC $16{,}500/\mu\text{L}$, TBil $7.8\text{ mg/dL}$, AST $210\text{ U/L}$, ALT $78\text{ U/L}$, and INR $1.7$. Abdominal ultrasound shows steatotic hepatomegaly, a mildly thickened gallbladder wall (4 mm) *without* gallstones, pericholecystic fluid, or biliary ductal dilatation. Surgery requests urgent clearance for diagnostic laparotomy for "acalculous cholecystitis." What is the best course of action?
+
+- A. Clear for emergent open cholecystectomy after giving 4 units of FFP
+- B. Decline elective/urgent laparotomy; diagnose acute alcoholic hepatitis and treat medically
+- C. Proceed with immediate laparoscopic cholecystectomy using low-pressure pneumoperitoneum
+- D. Perform urgent ERCP with biliary sphincterotomy
+- E. Administer vitamin K and clear for surgery in 24 hours
+
+::: {.callout-note collapse="true" title="Answer & Rationale — Question 7"}
+**Correct Answer: B (Decline elective/urgent laparotomy; diagnose acute alcoholic hepatitis and treat medically)**
+
+- **B is correct:** Fever, leukocytosis, jaundice, AST:ALT $> 2:1$ (with AST $< 300\text{ U/L}$), and absence of gallstones or ductal dilatation are classic for **acute alcoholic hepatitis** (thickened gallbladder wall is secondary to hypoalbuminemia/liver inflammation). Unnecessary abdominal surgery in acute alcoholic hepatitis carries **50--80% mortality** [@friedman_2010; @northup_2019].
+- **A, C, & E are incorrect:** Operating on acute alcoholic hepatitis is an absolute contraindication.
+- **D is incorrect:** There is no biliary ductal dilatation or choledocholithiasis to warrant ERCP.
+:::
+
+**Question 8.** A 58-year-old man develops progressive jaundice on POD 5 following a prolonged open abdominal aortic aneurysm repair complicated by transient intraoperative hypotension (MAP 52 mmHg for 25 minutes) and 4 units of PRBC transfusion. Labs show TBil $11.4\text{ mg/dL}$ (direct $8.9\text{ mg/dL}$), AST $72\text{ U/L}$, ALT $64\text{ U/L}$, ALP $140\text{ U/L}$, and INR $1.1$. He is afebrile, hemodynamically stable, and RUQ ultrasound shows nondilated intrahepatic and extrahepatic bile ducts. What is the most likely diagnosis?
+
+- A. Acute ischemic hepatitis ("shock liver")
+- B. Extrahepatic biliary obstruction from retained common bile duct stone
+- C. Benign postoperative intrahepatic cholestasis
+- D. Volatile anesthetic-induced fulminant hepatic failure
+- E. Acute cholecystitis with Mirizzi syndrome
+
+::: {.callout-note collapse="true" title="Answer & Rationale — Question 8"}
+**Correct Answer: C (Benign postoperative intrahepatic cholestasis)**
+
+- **C is correct:** Conjugated hyperbilirubinemia peaking POD 2--10 after major surgery with hypotension/transfusion, accompanied by only minimal AST/ALT/ALP elevations, preserved INR, and nondilated bile ducts, defines **benign postoperative intrahepatic cholestasis**, which resolves spontaneously with supportive care.
+- **A & D are incorrect:** Ischemic hepatitis and fulminant anesthetic DILI cause massive aminotransferase elevations ($> 10$--$50\times$ ULN) and coagulopathy.
+- **B & E are incorrect:** Ultrasound excludes biliary ductal dilatation and gallstone obstruction.
+:::
+
+**Question 9.** Which postoperative intervention is a core evidence-based component of Enhanced Recovery After Surgery (ERAS) protocols to prevent postoperative ileus in a patient with Child--Pugh Class A cirrhosis undergoing laparoscopic right hemicolectomy?
+
+- A. Routine nasogastric tube decompression until flatus returns on POD 4
+- B. Scheduled intravenous ketorolac 30 mg q6h to eliminate opioids
+- C. Liberal normal saline infusion ($4\text{ L/day}$) to maintain high urine output
+- D. Early oral feeding within 24 hours, early ambulation, gum chewing, and opioid-sparing multimodal analgesia (paracetamol $\le 2\text{ g/day}$ + regional block)
+- E. Prophylactic oral metoclopramide plus erythromycin for 7 days
+
+::: {.callout-note collapse="true" title="Answer & Rationale — Question 9"}
+**Correct Answer: D (Early oral feeding within 24 hours, early ambulation, gum chewing, and opioid-sparing multimodal analgesia)**
+
+- **D is correct:** Early enteral nutrition, early mobilization, sham feeding (gum chewing), and opioid-sparing analgesia (capping paracetamol at $\le 2\text{ g/day}$ in cirrhosis) form the backbone of ERAS ileus prevention [@gustafsson_2019_eras].
+- **A is incorrect:** Routine NGT decompression *prolongs* ileus and increases pulmonary complications.
+- **B is incorrect:** NSAIDs (ketorolac) are strictly contraindicated in cirrhosis due to severe HRS-AKI and GI bleeding risk.
+- **C is incorrect:** Excess crystalloid causes intestinal wall edema, prolonging ileus and worsening portal congestion.
+- **E is incorrect:** Routine prokinetics have not demonstrated consistent benefit for preventing postoperative ileus.
+:::
+
+### Core Textbook and Guideline Reference Matrix
+
+| Reference | Scope & Key Contribution to This Chapter |
+| :--- | :--- |
+| **Mahmud et al. (2021)** [@mahmud_2021; @mahmud_2021_ext] | Derivation and independent external validation of the **VOCAL-Penn Cirrhosis Surgical Risk Score** |
+| **Northup et al. (2019 & 2021)** [@northup_2019; @northup_2021] | AGA surgical risk in cirrhosis update & AASLD procedural bleeding/hemostasis guidance (rebalanced hemostasis, no FFP for INR) |
+| **Abraham et al. (2022) & Veitch et al. (2021)** [@abraham_2022; @veitch_2021] | ACG--CAG and BSG--ESGE periendoscopic antithrombotic risk stratification, renal DOAC holds, and bridging rules |
+| **Kindel et al. (2024)** [@kindel_2024] | Multisociety (ASA/AGA/ASGE/ASMBS/SAGES) perioperative GLP-1 RA guidance & gastric POCUS triage |
+| **Cohen et al. (2022, PUCCINI)** [@cohen_2022_puccini] | Prospective proof that preoperative anti-TNF therapy does not increase postoperative IBD surgical infections |
+| **Weimann et al. (2021) & Gustafsson et al. (2019)** [@weimann_2021_espen; @gustafsson_2019_eras] | ESPEN clinical nutrition in surgery (7--14 d prehabilitation) and ERAS colorectal perioperative recovery guidelines |
+| **Harrison's Principles of Internal Medicine (21e)** [@harrison_2022] | Foundational hepatobiliary, hemostatic, and perioperative internal medicine pathophysiology |
+
+: Core References and Evidence Guidelines for Perioperative Gastroenterohepatology {#tbl-periop-references .striped .hover tbl-colwidths="[34,66]"}
+
+::: {.callout-tip title="Dual Coding & Spaced Repetition Strategy"}
+To lock perioperative GI--hepatology rules into rapid bedside recall during *jaga* consult shifts, pair each quantitative threshold with its visual anchor (**A-B-C-H-P** stop sign, **2-4-5 No-Bridge** endoscopy clock, and **CLEAR-POCUS** gastric antrum scan) and review the four worked calculations at **Day 1, Day 7, Day 21, and Day 60**. During real ward consults, practice entering every cirrhotic surgical candidate into the VOCAL-Penn calculator alongside MELD-Na until procedure-specific risk communication becomes automatic.
+:::

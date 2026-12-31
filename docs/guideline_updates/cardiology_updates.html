@@ -7,7 +7,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
 
 
-<title>105&nbsp; Cardiology Guideline Updates – The Wiryadana's Notebook</title>
+<title>130&nbsp; Cardiology Guideline Updates – The Wiryadana's Notebook</title>
 <style>
 /* Default styles provided by pandoc.
 ** See https://pandoc.org/MANUAL.html#variables-for-html for config info.
@@ -26,7 +26,26 @@ ul.task-list li input[type="checkbox"] {
   margin: 0 0.8em 0.2em -1em; /* quarto-specific, see https://github.com/quarto-dev/quarto-cli/issues/4556 */ 
   vertical-align: middle;
 }
-</style>
+/* CSS for citations */
+div.csl-bib-body { }
+div.csl-entry {
+  clear: both;
+}
+.hanging-indent div.csl-entry {
+  margin-left:2em;
+  text-indent:-2em;
+}
+div.csl-left-margin {
+  min-width:2em;
+  float:left;
+}
+div.csl-right-inline {
+  margin-left:2em;
+  padding-left:1em;
+}
+div.csl-indent {
+  margin-left: 2em;
+}</style>
 
 
 <script src="../site_libs/quarto-nav/quarto-nav.js"></script>
@@ -81,6 +100,35 @@ ul.task-list li input[type="checkbox"] {
 }</script>
 <meta name="referrer" content="strict-origin-when-cross-origin">
 
+  <script src="https://cdnjs.cloudflare.com/polyfill/v3/polyfill.min.js?features=es6"></script>
+  <script defer="" src="https://cdn.jsdelivr.net/npm/mathjax@4/tex-chtml.js" type="text/javascript"></script>
+
+<script type="text/javascript">
+const typesetMath = (el) => {
+  if (window.MathJax) {
+    // MathJax Typeset
+    window.MathJax.typeset([el]);
+  } else if (window.katex) {
+    // KaTeX Render
+    var mathElements = el.getElementsByClassName("math");
+    var macros = [];
+    for (var i = 0; i < mathElements.length; i++) {
+      var texText = mathElements[i].firstChild;
+      if (mathElements[i].tagName == "SPAN" && texText && texText.data) {
+        window.katex.render(texText.data, mathElements[i], {
+          displayMode: mathElements[i].classList.contains('display'),
+          throwOnError: false,
+          macros: macros,
+          fleqn: false
+        });
+      }
+    }
+  }
+}
+window.Quarto = {
+  typesetMath
+};
+</script>
 
 <link rel="stylesheet" href="../styles.css">
 </head>
@@ -256,7 +304,7 @@ ul.task-list li input[type="checkbox"] {
       <button type="button" class="quarto-btn-toggle btn" data-bs-toggle="collapse" role="button" data-bs-target=".quarto-sidebar-collapse-item" aria-controls="quarto-sidebar" aria-expanded="false" aria-label="Toggle sidebar navigation" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">
         <i class="bi bi-layout-text-sidebar-reverse"></i>
       </button>
-        <nav class="quarto-page-breadcrumbs" aria-label="breadcrumb"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="../guideline_updates/kdigo.html">Major Guideline Updates</a></li><li class="breadcrumb-item"><a href="../guideline_updates/cardiology_updates.html"><span class="chapter-number">105</span>&nbsp; <span class="chapter-title">Cardiology Guideline Updates</span></a></li></ol></nav>
+        <nav class="quarto-page-breadcrumbs" aria-label="breadcrumb"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="../guideline_updates/kdigo.html">Major Guideline Updates</a></li><li class="breadcrumb-item"><a href="../guideline_updates/cardiology_updates.html"><span class="chapter-number">130</span>&nbsp; <span class="chapter-title">Cardiology Guideline Updates</span></a></li></ol></nav>
         <a class="flex-grow-1" role="navigation" data-bs-toggle="collapse" data-bs-target=".quarto-sidebar-collapse-item" aria-controls="quarto-sidebar" aria-expanded="false" aria-label="Toggle sidebar navigation" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">      
         </a>
       <button type="button" class="btn quarto-search-button" aria-label="Search" onclick="window.quartoOpenSearch();">
@@ -962,14 +1010,164 @@ ul.task-list li input[type="checkbox"] {
       <ul id="quarto-sidebar-section-13" class="collapse list-unstyled sidebar-section depth1 show">  
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
-  <a href="../gastroenterology_hepatology.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text"><span class="chapter-number">85</span>&nbsp; <span class="chapter-title">Gastroenterology &amp; Hepatology</span></span></a>
+  <a href="../gastroenterohepatology/gastroenterology.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">85</span>&nbsp; <span class="chapter-title">Foundations of Luminal Gastroenterology: GI Motility, Enteric Hormones, Mucosal Immunity, and Syndromic Diagnostic Approach</span></span></a>
   </div>
 </li>
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
-  <a href="../upper_gi_bleeding.html" class="sidebar-item-text sidebar-link">
+  <a href="../gastroenterohepatology/upper_gi_bleeding.html" class="sidebar-item-text sidebar-link">
  <span class="menu-text"><span class="chapter-number">86</span>&nbsp; <span class="chapter-title">Upper Gastrointestinal Bleeding</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../gastroenterohepatology/hepatobiliary_foundations.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">87</span>&nbsp; <span class="chapter-title">Foundations of Hepatopancreatobiliary Medicine: Hepatic Zonation, Bilirubin Dynamics, Liver Chemistry Interpretation, and Non-Invasive Fibrosis Triage</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../gastroenterohepatology/cirrhosis_portal_hypertension.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">88</span>&nbsp; <span class="chapter-title">Cirrhosis and Portal Hypertension Complications: Ascites, SBP, Hepatic Encephalopathy, ACLF, and Rebalanced Hemostasis</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../gastroenterohepatology/viral_hepatitis_alf.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">89</span>&nbsp; <span class="chapter-title">Target Bab (Gelombang 1 — Bridge Chapter 1: Luminal GI)</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../gastroenterohepatology/pancreatitis_disorders.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">90</span>&nbsp; <span class="chapter-title">Target Bab (Gelombang 1 — Bridge Chapter 1: Luminal GI)</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../gastroenterohepatology/biliary_tract_disorders.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">91</span>&nbsp; <span class="chapter-title">Biliary Tract Disorders and Chronic Cholestatic Liver Diseases: Gallstones, Acute Cholecystitis, Acute Cholangitis, PBC, and PSC</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../gastroenterohepatology/intra_abdominal_abscesses.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">92</span>&nbsp; <span class="chapter-title">Intra-Abdominal Abscesses and Complicated Intra-Abdominal Infections: Hepatic (Pyogenic, Amebic, Melioidosis), Splenic, Subphrenic, and Retroperitoneal Abscesses</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../gastroenterohepatology/dili_alcoholic_masld_autoimmune_liver.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">93</span>&nbsp; <span class="chapter-title">Drug-Induced Liver Injury (OAT/Jamu/APAP), Alcohol-Associated Liver Disease, MASLD/MASH, Autoimmune Hepatitis, and Metabolic Liver Diseases</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../gastroenterohepatology/peptic_ulcer_dyspepsia_hpylori.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">94</span>&nbsp; <span class="chapter-title">Dyspepsia, Peptic Ulcer Disease, NSAID/Jamu Gastropathy, and Helicobacter pylori Management</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../gastroenterohepatology/diarrhea_malabsorption_ibs.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">95</span>&nbsp; <span class="chapter-title">Acute &amp; Chronic Diarrhea, Clostridioides difficile Infection, Malabsorption Syndromes, and Disorders of Gut--Brain Interaction (IBS)</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../gastroenterohepatology/ibd_intestinal_tb.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">96</span>&nbsp; <span class="chapter-title">Inflammatory Bowel Disease (Ulcerative Colitis &amp; Crohn Disease) and Differential Diagnosis with Intestinal Tuberculosis</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../gastroenterohepatology/lower_gi_bleeding_anorectal_ischemia.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">97</span>&nbsp; <span class="chapter-title">Lower Gastrointestinal Bleeding, Benign Anorectal Disorders, Mesenteric Ischemia, Ischemic Colitis, and Bowel Obstruction</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../gastroenterohepatology/esophageal_disorders.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">98</span>&nbsp; <span class="chapter-title">Esophageal Disorders: GERD, Barrett Esophagus, Eosinophilic Esophagitis, Motility Disorders (Achalasia), and Infectious/Caustic Esophagitis</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../gastroenterohepatology/gi_hepatobiliary_oncology.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">99</span>&nbsp; <span class="chapter-title">Gastrointestinal and Hepatobiliary Oncology Essentials for the Internist: HCC (BCLC), Cholangiocarcinoma, Pancreatic, Gastric, and Colorectal Cancer</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../gastroenterohepatology/peritoneum_mesentery_retroperitoneum.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">100</span>&nbsp; <span class="chapter-title">Peritoneal, Mesenteric, Lymph Node, and Retroperitoneal Disorders: TB Peritonitis, Carcinomatosis, Retroperitoneal Fibrosis, and Intra-Abdominal Lymphadenopathy</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../gastroenterohepatology/spleen_disorders.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">101</span>&nbsp; <span class="chapter-title">Disorders of the Spleen for the Internist: Splenomegaly, Hypersplenism, Splenic Infarction/Rupture, Vascular Lesions, and Asplenia/OPSI Prevention</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../gastroenterohepatology/abdominal_wall_hernias.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">102</span>&nbsp; <span class="chapter-title">Abdominal Wall, Musculofascial, and Hernia Disorders for the Internist: Strangulation Triage, Cirrhotic Hernias (Flood Syndrome), Rectus Sheath Hematoma, and Chronic Abdominal Wall Pain</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../gastroenterohepatology/pancreatic_cysts_structural.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">103</span>&nbsp; <span class="chapter-title">Pancreatic Cystic Lesions, Congenital/Structural Anomalies, and Pancreatic Duct Disruption Syndromes</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../gastroenterohepatology/vascular_benign_obstetric_transplant_liver.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">104</span>&nbsp; <span class="chapter-title">Vascular &amp; Benign Liver Disorders, Obstetric Hepatology, and Liver Transplantation Essentials for the Internist</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../gastroenterohepatology/special_luminal_postsurgical_immunocompromised_gi.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">105</span>&nbsp; <span class="chapter-title">Uncomplicated Diverticulitis, Short Bowel Syndrome, Post-Surgical GI Complications, Immunocompromised Enterocolitis, and GI Foreign Bodies</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../gastroenterohepatology/systemic_diseases_gi_liver.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">106</span>&nbsp; <span class="chapter-title">Systemic, Autoimmune-Vasculitic, and Infiltrative Diseases of the Gastrointestinal Tract and Liver</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../gastroenterohepatology/perioperative_gi_hepatology.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">107</span>&nbsp; <span class="chapter-title">Perioperative Risk Assessment and Management in Gastroenterohepatology: Cirrhosis Surgical Risk (VOCAL-Penn &amp; Mayo), Periendoscopic Antithrombotics, GLP-1 RAs, and IBD Optimization</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../gastroenterohepatology/functional_motility_vomiting_gi.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">108</span>&nbsp; <span class="chapter-title">need update - Chronic Non-Obstructive Vomiting Syndromes, Non-Diabetic Gastroparesis, Small Bowel Dysmotility (CIPO), and Other Disorders of Gut–Brain Interaction</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../gastroenterohepatology/gi_hepatology_bedside_procedures.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">109</span>&nbsp; <span class="chapter-title">Bedside Gastroenterohepatology Procedures for the Internist: Paracentesis, Enteric Tubes, Variceal Balloon Tamponade, Anorectal Procedures, ACNES Block, and Ultrasound-Guided Hepatic Interventions</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../gastroenterohepatology/gi_hepatology_pharmacology.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">110</span>&nbsp; <span class="chapter-title">Clinical Pharmacology of Gastrointestinal and Hepatobiliary Drugs: Mechanisms, Pharmacogenetics, Adverse Effects, and Formulary Stewardship</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../gastroenterohepatology/hepatic_gi_drug_dosing_adjustments.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">111</span>&nbsp; <span class="chapter-title">Drug Dosing Adjustments in Hepatic and Gastrointestinal Comorbidities: Cirrhosis Pharmacokinetics, Anti-TB Regimens in Liver Disease, Post-Bariatric/SBS Absorption, and Enteral Tube Administration</span></span></a>
   </div>
 </li>
       </ul>
@@ -986,79 +1184,79 @@ ul.task-list li input[type="checkbox"] {
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
   <a href="../endocrinology/endocrine_metabolism.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text"><span class="chapter-number">87</span>&nbsp; <span class="chapter-title">Foundations of Endocrinology: Hormone Signaling, Feedback Axes, Dynamic Testing, and Assay Pitfalls</span></span></a>
+ <span class="menu-text"><span class="chapter-number">112</span>&nbsp; <span class="chapter-title">Foundations of Endocrinology: Hormone Signaling, Feedback Axes, Dynamic Testing, and Assay Pitfalls</span></span></a>
   </div>
 </li>
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
   <a href="../endocrinology/diabetes_outpatient.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text"><span class="chapter-number">88</span>&nbsp; <span class="chapter-title">Diabetes Mellitus: Pathophysiology, Classification (T1DM, T2DM, LADA, MODY), and Outpatient Management</span></span></a>
+ <span class="menu-text"><span class="chapter-number">113</span>&nbsp; <span class="chapter-title">Diabetes Mellitus: Pathophysiology, Classification (T1DM, T2DM, LADA, MODY), and Outpatient Management</span></span></a>
   </div>
 </li>
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
   <a href="../endocrinology/hyperglycemic_crises_inpatient.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text"><span class="chapter-number">89</span>&nbsp; <span class="chapter-title">Hyperglycemic Crises (DKA, HHS, eDKA), Inpatient Glycemic Control, and Hypoglycemia</span></span></a>
+ <span class="menu-text"><span class="chapter-number">114</span>&nbsp; <span class="chapter-title">Hyperglycemic Crises (DKA, HHS, eDKA), Inpatient Glycemic Control, and Hypoglycemia</span></span></a>
   </div>
 </li>
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
   <a href="../endocrinology/thyroid_function_emergencies.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text"><span class="chapter-number">90</span>&nbsp; <span class="chapter-title">Thyroid Dysfunction &amp; Emergencies: Hypothyroidism, Myxedema Coma, Thyrotoxicosis, Thyroid Storm, and ICU Thyroidology</span></span></a>
+ <span class="menu-text"><span class="chapter-number">115</span>&nbsp; <span class="chapter-title">Thyroid Dysfunction &amp; Emergencies: Hypothyroidism, Myxedema Coma, Thyrotoxicosis, Thyroid Storm, and ICU Thyroidology</span></span></a>
   </div>
 </li>
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
   <a href="../endocrinology/diabetic_complications.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text"><span class="chapter-number">91</span>&nbsp; <span class="chapter-title">Chronic Complications of Diabetes: Retinopathy, Neuropathy, Autonomic/Gastroparesis, and Diabetic Foot Management</span></span></a>
+ <span class="menu-text"><span class="chapter-number">116</span>&nbsp; <span class="chapter-title">Chronic Complications of Diabetes: Retinopathy, Neuropathy, Autonomic/Gastroparesis, and Diabetic Foot Management</span></span></a>
   </div>
 </li>
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
   <a href="../endocrinology/dyslipidemia_obesity_metabolic.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text"><span class="chapter-number">92</span>&nbsp; <span class="chapter-title">Dyslipidemia, Obesity Medicine, and Cardiometabolic Syndrome (MASLD Interface)</span></span></a>
+ <span class="menu-text"><span class="chapter-number">117</span>&nbsp; <span class="chapter-title">Dyslipidemia, Obesity Medicine, and Cardiometabolic Syndrome (MASLD Interface)</span></span></a>
   </div>
 </li>
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
   <a href="../endocrinology/thyroid_nodules_cancer.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text"><span class="chapter-number">93</span>&nbsp; <span class="chapter-title">Thyroid Nodules, Goiter, and Thyroid Cancer Essentials for the Internist</span></span></a>
+ <span class="menu-text"><span class="chapter-number">118</span>&nbsp; <span class="chapter-title">Thyroid Nodules, Goiter, and Thyroid Cancer Essentials for the Internist</span></span></a>
   </div>
 </li>
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
   <a href="../endocrinology/adrenal_disorders.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text"><span class="chapter-number">94</span>&nbsp; <span class="chapter-title">Adrenal Disorders: Adrenal Insufficiency, Cushing Syndrome, Adrenal Incidentaloma, and Pheochromocytoma</span></span></a>
+ <span class="menu-text"><span class="chapter-number">119</span>&nbsp; <span class="chapter-title">Adrenal Disorders: Adrenal Insufficiency, Cushing Syndrome, Adrenal Incidentaloma, and Pheochromocytoma</span></span></a>
   </div>
 </li>
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
   <a href="../endocrinology/pituitary_neuroendocrine.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text"><span class="chapter-number">95</span>&nbsp; <span class="chapter-title">Pituitary and Hypothalamic Disorders: Adenomas, Pituitary Apoplexy, and Hypopituitarism</span></span></a>
+ <span class="menu-text"><span class="chapter-number">120</span>&nbsp; <span class="chapter-title">Pituitary and Hypothalamic Disorders: Adenomas, Pituitary Apoplexy, and Hypopituitarism</span></span></a>
   </div>
 </li>
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
   <a href="../endocrinology/osteoporosis_metabolic_bone.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text"><span class="chapter-number">96</span>&nbsp; <span class="chapter-title">Osteoporosis, Glucocorticoid-Induced Bone Loss (GIOP), Osteomalacia, Paget Disease, and Chronic Parathyroid Management</span></span></a>
+ <span class="menu-text"><span class="chapter-number">121</span>&nbsp; <span class="chapter-title">Osteoporosis, Glucocorticoid-Induced Bone Loss (GIOP), Osteomalacia, Paget Disease, and Chronic Parathyroid Management</span></span></a>
   </div>
 </li>
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
   <a href="../endocrinology/reproductive_gonadal.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text"><span class="chapter-number">97</span>&nbsp; <span class="chapter-title">Gonadal and Reproductive Endocrinology for Internal Medicine</span></span></a>
+ <span class="menu-text"><span class="chapter-number">122</span>&nbsp; <span class="chapter-title">Gonadal and Reproductive Endocrinology for Internal Medicine</span></span></a>
   </div>
 </li>
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
   <a href="../endocrinology/nets_men_aps.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text"><span class="chapter-number">98</span>&nbsp; <span class="chapter-title">Neuroendocrine Tumors (NETs/Carcinoid), Multiple Endocrine Neoplasia (MEN 1/2), and Autoimmune Polyglandular Syndromes (APS)</span></span></a>
+ <span class="menu-text"><span class="chapter-number">123</span>&nbsp; <span class="chapter-title">Neuroendocrine Tumors (NETs/Carcinoid), Multiple Endocrine Neoplasia (MEN 1/2), and Autoimmune Polyglandular Syndromes (APS)</span></span></a>
   </div>
 </li>
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
   <a href="../endocrinology/endocrine_pregnancy.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text"><span class="chapter-number">99</span>&nbsp; <span class="chapter-title">Endocrine Disorders in Pregnancy: Gestational Diabetes (GDM), Thyroid in Pregnancy, and Pituitary/Adrenal Pregnancy Care</span></span></a>
+ <span class="menu-text"><span class="chapter-number">124</span>&nbsp; <span class="chapter-title">Endocrine Disorders in Pregnancy: Gestational Diabetes (GDM), Thyroid in Pregnancy, and Pituitary/Adrenal Pregnancy Care</span></span></a>
   </div>
 </li>
       </ul>
@@ -1075,7 +1273,7 @@ ul.task-list li input[type="checkbox"] {
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
   <a href="../psychosomatic.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text"><span class="chapter-number">100</span>&nbsp; <span class="chapter-title">Psychosomatic Medicine</span></span></a>
+ <span class="menu-text"><span class="chapter-number">125</span>&nbsp; <span class="chapter-title">Psychosomatic Medicine</span></span></a>
   </div>
 </li>
       </ul>
@@ -1092,7 +1290,7 @@ ul.task-list li input[type="checkbox"] {
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
   <a href="../geriatry.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text"><span class="chapter-number">101</span>&nbsp; <span class="chapter-title">Geriatry</span></span></a>
+ <span class="menu-text"><span class="chapter-number">126</span>&nbsp; <span class="chapter-title">Geriatry</span></span></a>
   </div>
 </li>
       </ul>
@@ -1109,31 +1307,31 @@ ul.task-list li input[type="checkbox"] {
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
   <a href="../guideline_updates/kdigo.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text"><span class="chapter-number">102</span>&nbsp; <span class="chapter-title">KDIGO</span></span></a>
+ <span class="menu-text"><span class="chapter-number">127</span>&nbsp; <span class="chapter-title">KDIGO</span></span></a>
   </div>
 </li>
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
   <a href="../guideline_updates/tb_hiv_updates.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text"><span class="chapter-number">103</span>&nbsp; <span class="chapter-title">Tuberculosis &amp; HIV Guidelines Updates</span></span></a>
+ <span class="menu-text"><span class="chapter-number">128</span>&nbsp; <span class="chapter-title">Tuberculosis &amp; HIV Guidelines Updates</span></span></a>
   </div>
 </li>
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
   <a href="../guideline_updates/diabetes_ckd_updates.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text"><span class="chapter-number">104</span>&nbsp; <span class="chapter-title">Diabetic Kidney Disease Updates</span></span></a>
+ <span class="menu-text"><span class="chapter-number">129</span>&nbsp; <span class="chapter-title">Diabetic Kidney Disease Updates</span></span></a>
   </div>
 </li>
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
   <a href="../guideline_updates/cardiology_updates.html" class="sidebar-item-text sidebar-link active">
- <span class="menu-text"><span class="chapter-number">105</span>&nbsp; <span class="chapter-title">Cardiology Guideline Updates</span></span></a>
+ <span class="menu-text"><span class="chapter-number">130</span>&nbsp; <span class="chapter-title">Cardiology Guideline Updates</span></span></a>
   </div>
 </li>
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
   <a href="../guideline_updates/general_im_updates.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text"><span class="chapter-number">106</span>&nbsp; <span class="chapter-title">Internal Medicine Guideline Updates</span></span></a>
+ <span class="menu-text"><span class="chapter-number">131</span>&nbsp; <span class="chapter-title">Internal Medicine Guideline Updates</span></span></a>
   </div>
 </li>
       </ul>
@@ -1150,103 +1348,103 @@ ul.task-list li input[type="checkbox"] {
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
   <a href="../clinical_nutrition.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text"><span class="chapter-number">107</span>&nbsp; <span class="chapter-title">Clinical Nutrition</span></span></a>
+ <span class="menu-text"><span class="chapter-number">132</span>&nbsp; <span class="chapter-title">Clinical Nutrition</span></span></a>
   </div>
 </li>
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
   <a href="../surgery.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text"><span class="chapter-number">108</span>&nbsp; <span class="chapter-title">Surgery</span></span></a>
+ <span class="menu-text"><span class="chapter-number">133</span>&nbsp; <span class="chapter-title">Surgery</span></span></a>
   </div>
 </li>
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
   <a href="../neurology.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text"><span class="chapter-number">109</span>&nbsp; <span class="chapter-title">neurology</span></span></a>
+ <span class="menu-text"><span class="chapter-number">134</span>&nbsp; <span class="chapter-title">neurology</span></span></a>
   </div>
 </li>
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
   <a href="../anesthesiology.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text"><span class="chapter-number">110</span>&nbsp; <span class="chapter-title">Perioperative Consultation &amp; Anesthesia</span></span></a>
+ <span class="menu-text"><span class="chapter-number">135</span>&nbsp; <span class="chapter-title">Perioperative Consultation &amp; Anesthesia</span></span></a>
   </div>
 </li>
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
   <a href="../obgyn.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text"><span class="chapter-number">111</span>&nbsp; <span class="chapter-title">Obstetric &amp; Gynecology</span></span></a>
+ <span class="menu-text"><span class="chapter-number">136</span>&nbsp; <span class="chapter-title">Obstetric &amp; Gynecology</span></span></a>
   </div>
 </li>
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
   <a href="../dermatology.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text"><span class="chapter-number">112</span>&nbsp; <span class="chapter-title">Dermato-venereology</span></span></a>
+ <span class="menu-text"><span class="chapter-number">137</span>&nbsp; <span class="chapter-title">Dermato-venereology</span></span></a>
   </div>
 </li>
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
   <a href="../poison_drugs.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text"><span class="chapter-number">113</span>&nbsp; <span class="chapter-title">Poison, Envenomation and Drug Overdose</span></span></a>
+ <span class="menu-text"><span class="chapter-number">138</span>&nbsp; <span class="chapter-title">Poison, Envenomation and Drug Overdose</span></span></a>
   </div>
 </li>
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
   <a href="../enviromental.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text"><span class="chapter-number">114</span>&nbsp; <span class="chapter-title">Disease due to Enviromental Exposure</span></span></a>
+ <span class="menu-text"><span class="chapter-number">139</span>&nbsp; <span class="chapter-title">Disease due to Enviromental Exposure</span></span></a>
   </div>
 </li>
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
   <a href="../travel_medicine.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text"><span class="chapter-number">115</span>&nbsp; <span class="chapter-title">Travel Medicine</span></span></a>
+ <span class="menu-text"><span class="chapter-number">140</span>&nbsp; <span class="chapter-title">Travel Medicine</span></span></a>
   </div>
 </li>
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
   <a href="../radiology.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text"><span class="chapter-number">116</span>&nbsp; <span class="chapter-title">Radiology</span></span></a>
+ <span class="menu-text"><span class="chapter-number">141</span>&nbsp; <span class="chapter-title">Radiology</span></span></a>
   </div>
 </li>
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
   <a href="../anatomical_pathology.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text"><span class="chapter-number">117</span>&nbsp; <span class="chapter-title">Anatomical Pathology</span></span></a>
+ <span class="menu-text"><span class="chapter-number">142</span>&nbsp; <span class="chapter-title">Anatomical Pathology</span></span></a>
   </div>
 </li>
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
   <a href="../clinical_pathology.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text"><span class="chapter-number">118</span>&nbsp; <span class="chapter-title">Clinical Pathology</span></span></a>
+ <span class="menu-text"><span class="chapter-number">143</span>&nbsp; <span class="chapter-title">Clinical Pathology</span></span></a>
   </div>
 </li>
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
   <a href="../clinical_microbiology.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text"><span class="chapter-number">119</span>&nbsp; <span class="chapter-title">Clinical Microbiology</span></span></a>
+ <span class="menu-text"><span class="chapter-number">144</span>&nbsp; <span class="chapter-title">Clinical Microbiology</span></span></a>
   </div>
 </li>
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
   <a href="../ent.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text"><span class="chapter-number">120</span>&nbsp; <span class="chapter-title">Ear, Nose &amp; Throat</span></span></a>
+ <span class="menu-text"><span class="chapter-number">145</span>&nbsp; <span class="chapter-title">Ear, Nose &amp; Throat</span></span></a>
   </div>
 </li>
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
   <a href="../ophtalmology.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text"><span class="chapter-number">121</span>&nbsp; <span class="chapter-title">Ophtalmology</span></span></a>
+ <span class="menu-text"><span class="chapter-number">146</span>&nbsp; <span class="chapter-title">Ophtalmology</span></span></a>
   </div>
 </li>
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
   <a href="../rehabilitation.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text"><span class="chapter-number">122</span>&nbsp; <span class="chapter-title">Rehabilitation &amp; Physical Medicine</span></span></a>
+ <span class="menu-text"><span class="chapter-number">147</span>&nbsp; <span class="chapter-title">Rehabilitation &amp; Physical Medicine</span></span></a>
   </div>
 </li>
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
   <a href="../disaster.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text"><span class="chapter-number">123</span>&nbsp; <span class="chapter-title">Disaster Medicine, Wilderness medicine, Transport Medicine</span></span></a>
+ <span class="menu-text"><span class="chapter-number">148</span>&nbsp; <span class="chapter-title">Disaster Medicine, Wilderness medicine, Transport Medicine</span></span></a>
   </div>
 </li>
       </ul>
@@ -1254,13 +1452,13 @@ ul.task-list li input[type="checkbox"] {
         <li class="sidebar-item">
   <div class="sidebar-item-container"> 
   <a href="../pharmacology.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text"><span class="chapter-number">124</span>&nbsp; <span class="chapter-title">Pharmacology</span></span></a>
+ <span class="menu-text"><span class="chapter-number">149</span>&nbsp; <span class="chapter-title">Pharmacology</span></span></a>
   </div>
 </li>
         <li class="sidebar-item">
   <div class="sidebar-item-container"> 
-  <a href="../medical_procedure.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text"><span class="chapter-number">125</span>&nbsp; <span class="chapter-title">Common Medical Procedures for Internist</span></span></a>
+  <a href="../other_medical_procedure.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">150</span>&nbsp; <span class="chapter-title">Other uncommon Medical Procedures for Internist</span></span></a>
   </div>
 </li>
         <li class="sidebar-item sidebar-item-section">
@@ -1275,13 +1473,13 @@ ul.task-list li input[type="checkbox"] {
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
   <a href="../genomic_medicine.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text"><span class="chapter-number">126</span>&nbsp; <span class="chapter-title">Genomic Medicine</span></span></a>
+ <span class="menu-text"><span class="chapter-number">151</span>&nbsp; <span class="chapter-title">Genomic Medicine</span></span></a>
   </div>
 </li>
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
   <a href="../linux_programming.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text"><span class="chapter-number">127</span>&nbsp; <span class="chapter-title">Linux &amp; Bioinformatic Programs</span></span></a>
+ <span class="menu-text"><span class="chapter-number">152</span>&nbsp; <span class="chapter-title">Linux &amp; Bioinformatic Programs</span></span></a>
   </div>
 </li>
       </ul>
@@ -1298,13 +1496,13 @@ ul.task-list li input[type="checkbox"] {
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
   <a href="../basic_r.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text"><span class="chapter-number">128</span>&nbsp; <span class="chapter-title">Basic R and Base Plot</span></span></a>
+ <span class="menu-text"><span class="chapter-number">153</span>&nbsp; <span class="chapter-title">Basic R and Base Plot</span></span></a>
   </div>
 </li>
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
   <a href="../tidyverse_ggplot.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text"><span class="chapter-number">129</span>&nbsp; <span class="chapter-title">Tidyverse &amp; ggplot2</span></span></a>
+ <span class="menu-text"><span class="chapter-number">154</span>&nbsp; <span class="chapter-title">Tidyverse &amp; ggplot2</span></span></a>
   </div>
 </li>
       </ul>
@@ -1321,37 +1519,37 @@ ul.task-list li input[type="checkbox"] {
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
   <a href="../biomol.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text"><span class="chapter-number">130</span>&nbsp; <span class="chapter-title">Biologi Molekular</span></span></a>
+ <span class="menu-text"><span class="chapter-number">155</span>&nbsp; <span class="chapter-title">Biologi Molekular</span></span></a>
   </div>
 </li>
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
   <a href="../metpen.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text"><span class="chapter-number">131</span>&nbsp; <span class="chapter-title">Metodologi Penelitian</span></span></a>
+ <span class="menu-text"><span class="chapter-number">156</span>&nbsp; <span class="chapter-title">Metodologi Penelitian</span></span></a>
   </div>
 </li>
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
   <a href="../filsum.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text"><span class="chapter-number">132</span>&nbsp; <span class="chapter-title">Filsafat Ilmu</span></span></a>
+ <span class="menu-text"><span class="chapter-number">157</span>&nbsp; <span class="chapter-title">Filsafat Ilmu</span></span></a>
   </div>
 </li>
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
   <a href="../statistik.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text"><span class="chapter-number">133</span>&nbsp; <span class="chapter-title">Statistik Kedokteran Dasar</span></span></a>
+ <span class="menu-text"><span class="chapter-number">158</span>&nbsp; <span class="chapter-title">Statistik Kedokteran Dasar</span></span></a>
   </div>
 </li>
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
   <a href="../ebm.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text"><span class="chapter-number">134</span>&nbsp; <span class="chapter-title">Evidence-based Medicine</span></span></a>
+ <span class="menu-text"><span class="chapter-number">159</span>&nbsp; <span class="chapter-title">Evidence-based Medicine</span></span></a>
   </div>
 </li>
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
   <a href="../tugasmkdu.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text"><span class="chapter-number">135</span>&nbsp; <span class="chapter-title">Tugas MKDU</span></span></a>
+ <span class="menu-text"><span class="chapter-number">160</span>&nbsp; <span class="chapter-title">Tugas MKDU</span></span></a>
   </div>
 </li>
       </ul>
@@ -1367,16 +1565,22 @@ ul.task-list li input[type="checkbox"] {
 </nav>
 <div id="quarto-sidebar-glass" class="quarto-sidebar-collapse-item" data-bs-toggle="collapse" data-bs-target=".quarto-sidebar-collapse-item"></div>
 <!-- margin-sidebar -->
-    <div id="quarto-margin-sidebar" class="sidebar margin-sidebar zindex-bottom">
-        
+    <div id="quarto-margin-sidebar" class="sidebar margin-sidebar">
+        <nav id="TOC" role="doc-toc" class="toc-active">
+    <h2 id="toc-title">Daftar Isi Bab</h2>
+   
+  <ul>
+  <li><a href="#sec-gdu-aha-acc-hbp-2025" id="toc-sec-gdu-aha-acc-hbp-2025" class="nav-link active" data-scroll-target="#sec-gdu-aha-acc-hbp-2025"><span class="header-section-number">130.1</span> [AHA/ACC 2025] High Blood Pressure Prevention, Risk Stratification, and Intensive Targets</a></li>
+  </ul>
+</nav>
     </div>
 <!-- main -->
 <main class="content" id="quarto-document-content">
 
 
-<header id="title-block-header" class="quarto-title-block default"><nav class="quarto-page-breadcrumbs quarto-title-breadcrumbs d-none d-lg-block" aria-label="breadcrumb"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="../guideline_updates/kdigo.html">Major Guideline Updates</a></li><li class="breadcrumb-item"><a href="../guideline_updates/cardiology_updates.html"><span class="chapter-number">105</span>&nbsp; <span class="chapter-title">Cardiology Guideline Updates</span></a></li></ol></nav>
+<header id="title-block-header" class="quarto-title-block default"><nav class="quarto-page-breadcrumbs quarto-title-breadcrumbs d-none d-lg-block" aria-label="breadcrumb"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="../guideline_updates/kdigo.html">Major Guideline Updates</a></li><li class="breadcrumb-item"><a href="../guideline_updates/cardiology_updates.html"><span class="chapter-number">130</span>&nbsp; <span class="chapter-title">Cardiology Guideline Updates</span></a></li></ol></nav>
 <div class="quarto-title">
-<h1 class="title"><span class="chapter-number">105</span>&nbsp; <span class="chapter-title">Cardiology Guideline Updates</span></h1>
+<h1 class="title"><span class="chapter-number">130</span>&nbsp; <span class="chapter-title">Cardiology Guideline Updates</span></h1>
 </div>
 
 
@@ -1393,8 +1597,72 @@ ul.task-list li input[type="checkbox"] {
 </header>
 
 
+<section id="sec-gdu-aha-acc-hbp-2025" class="level2" data-number="130.1">
+<h2 data-number="130.1" class="anchored" data-anchor-id="sec-gdu-aha-acc-hbp-2025"><span class="header-section-number">130.1</span> [AHA/ACC 2025] High Blood Pressure Prevention, Risk Stratification, and Intensive Targets</h2>
+<p>For nearly eight years, the 2017 ACC/AHA hypertension guideline anchored clinical decision-making around a diagnostic threshold of 130/80 mm Hg while relying on the Pooled Cohort Equations (PCE) to determine which patients with Stage 1 hypertension warranted immediate pharmacotherapy. Yet two major limitations gradually eroded that framework in everyday internal medicine practice. First, the PCE estimated only 10-year atherosclerotic cardiovascular disease (ASCVD) risk, omitting heart failure and failing to integrate kidney and metabolic dysfunction—even though chronic kidney disease (CKD) and diabetes mellitus profoundly accelerate vascular stiffness and hypertensive end-organ injury. Second, clinicians remained uncertain about how aggressively to lower systolic blood pressure (SBP) in patients with type 2 diabetes mellitus, because the older ACCORD BP trial had not clearly replicated the cardiovascular mortality benefit seen in <strong>SPRINT</strong>.</p>
+<p>In August 2025, the <strong>2025 AHA/ACC Multi-Society Guideline for the Prevention, Detection, Evaluation, and Management of High Blood Pressure in Adults</strong> <span class="citation" data-cites="aha_acc_hbp_2025">(<a href="../references.html#ref-aha_acc_hbp_2025" role="doc-biblioref">AHA/ACC/AANP/AAPA/ABC/ACCP/ACPM/AGS/AMA/ASPC/NMA/PCNA/SGIM Writing Committee 2025</a>)</span> resolved these gaps through three mechanistic and evidence-driven shifts. First, while retaining the 2017 BP categories (normal <span class="math inline">\(&lt;\)</span> 120/80 mm Hg; elevated 120–129/<span class="math inline">\(&lt;\)</span> 80 mm Hg; Stage 1 hypertension 130–139 or 80–89 mm Hg; Stage 2 hypertension <span class="math inline">\(\ge\)</span> 140 or <span class="math inline">\(\ge\)</span> 90 mm Hg), the guideline replaces the PCE with the <strong>AHA PREVENT</strong> (Predicting Risk of Cardiovascular Disease Events) equations. Because PREVENT incorporates kidney function and metabolic health to estimate 10-year <em>total</em> cardiovascular disease risk (including heart failure), a <strong>PREVENT 10-year risk <span class="math inline">\(\ge\)</span> 7.5%</strong> now triggers immediate antihypertensive pharmacotherapy in Stage 1 hypertension, alongside established CVD, diabetes, or CKD. Crucially, for adults with Stage 1 hypertension at lower risk (PREVENT <span class="math inline">\(&lt;\)</span> 7.5%), the guideline closes a longstanding therapeutic loophole: if average BP remains <span class="math inline">\(\ge\)</span> 130/80 mm Hg after an initial 3-to-6-month trial of lifestyle modification, initiating BP-lowering medication is now a Class 1 recommendation (<a href="#tbl-gdu-aha-acc-hbp-2025" class="quarto-xref">Table&nbsp;<span>130.1</span></a> and <span class="quarto-unresolved-ref">?fig-gdu-aha-acc-hbp-2025</span>).</p>
+<p>Second, the 2025 update strengthens the mandate for <strong>intensive systolic blood pressure control</strong>. Anchored by the landmark <strong>BPROAD</strong> trial (in patients with type 2 diabetes) and the <strong>ESPRIT</strong> trial (in high-cardiovascular-risk adults, nearly 40% of whom had diabetes), the guideline recommends a general treatment goal of <span class="math inline">\(&lt;\)</span> 130/80 mm Hg for high-risk adults while explicitly encouraging an <strong>SBP <span class="math inline">\(&lt;\)</span> 120 mm Hg</strong> when tolerated. Importantly, the writing committee also emphasizes achieving SBP <span class="math inline">\(&lt;\)</span> 130 mm Hg to reduce the risk of <strong>cognitive impairment and dementia</strong>, reinforcing that microvascular cerebral autoregulation benefits directly from sustained pressure unloading. Concerns over a putative J-curve at lower diastolic pressures are addressed pragmatically: no rigid lower diastolic BP floor is mandated for de-escalating therapy; instead, clinicians should individualize intensification around orthostatic symptoms, frailty, fall risk, and serial renal function. Third, the guideline broadens diagnostic vigilance by suggesting that clinicians consider screening for <strong>primary aldosteronism</strong> in adults with Stage 2 hypertension—not merely those with resistant hypertension or overt hypokalemia—and endorses <strong>potassium-based salt substitutes</strong> (Class 2a) as a scalable dietary intervention for patients without advanced CKD or hyperkalemia-inducing medications.</p>
+<p>Translating these recommendations into Indonesian internal medicine wards and outpatient clinics requires deliberate <strong>BPJS Kesehatan</strong> and resource-aware pragmatism. While the guideline gives a Class 1 preference to <strong>single-pill combinations (SPCs)</strong> when initiating two first-line agents for Stage 2 hypertension (thiazide-type diuretics, calcium channel blockers, ACE inhibitors, or ARBs), fixed-dose SPCs are not uniformly reimbursed across all tiers of the <em>Formularium Nasional</em> (Fornas). When SPCs are unavailable, clinicians should still initiate dual therapy from day one using affordable generic free-pill combinations (such as amlodipine paired with candesartan, lisinopril, or hydrochlorothiazide) while actively counseling patients on pill-burden adherence and encouraging <strong>home blood pressure monitoring (HBPM)</strong> to confirm out-of-office control. Similarly, because plasma aldosterone-to-renin ratio (ARR) assays remain restricted to tertiary referral centers in Indonesia, clinicians should prioritize ARR testing in Stage 2 patients with early-onset hypertension, spontaneous or diuretic-induced hypokalemia, or resistant BP, while exercising strict caution before recommending potassium-based salt substitutes in patients whose baseline eGFR and serum potassium have not been verified.</p>
+<div id="tbl-gdu-aha-acc-hbp-2025" class="quarto-float quarto-figure quarto-figure-center anchored" data-tbl-colwidths="[22,25,26,27]">
+<figure class="quarto-float quarto-float-tbl figure">
+<figcaption class="quarto-float-caption-top quarto-float-caption quarto-float-tbl" id="tbl-gdu-aha-acc-hbp-2025-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+Table&nbsp;130.1: Comparison of the 2017 ACC/AHA and 2025 AHA/ACC Multi-Society High Blood Pressure Guidelines <span class="citation" data-cites="aha_acc_hbp_2025">(<a href="../references.html#ref-aha_acc_hbp_2025" role="doc-biblioref">AHA/ACC/AANP/AAPA/ABC/ACCP/ACPM/AGS/AMA/ASPC/NMA/PCNA/SGIM Writing Committee 2025</a>)</span>.
+</figcaption>
+<div aria-describedby="tbl-gdu-aha-acc-hbp-2025-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<table class="caption-top table">
+<colgroup>
+<col style="width: 22%">
+<col style="width: 25%">
+<col style="width: 26%">
+<col style="width: 27%">
+</colgroup>
+<thead>
+<tr class="header">
+<th>Clinical Domain</th>
+<th>Previous Standard (2017 ACC/AHA)</th>
+<th>Updated Recommendation (2025 AHA/ACC)</th>
+<th>Evidence Anchor &amp; Bedside Implication</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Stage 1 HTN (130–139/80–89 mm Hg) risk stratification</td>
+<td>Immediate medication if clinical CVD, diabetes, CKD, or PCE 10-year ASCVD risk <span class="math inline">\(\ge\)</span> 10%</td>
+<td>Immediate medication if clinical CVD, diabetes, CKD, or <strong>PREVENT</strong> 10-year total CVD risk <span class="math inline">\(\ge\)</span> 7.5%</td>
+<td>PREVENT integrates kidney and metabolic risk (including heart failure) for more precise early treatment</td>
+</tr>
+<tr class="even">
+<td>Low-risk Stage 1 HTN after lifestyle trial</td>
+<td>Lifestyle modification and reassessment; medication threshold remained <span class="math inline">\(\ge\)</span> 140/90 mm Hg</td>
+<td>Initiate medication if BP remains <span class="math inline">\(\ge\)</span> 130/80 mm Hg after 3–6 months of lifestyle therapy (Class 1)</td>
+<td>Eliminates prolonged untreated Stage 1 hypertension when lifestyle measures alone fail</td>
+</tr>
+<tr class="odd">
+<td>Intensive BP target in high-risk adults (including T2D)</td>
+<td>Target <span class="math inline">\(&lt;\)</span> 130/80 mm Hg; uncertainty regarding SBP <span class="math inline">\(&lt;\)</span> 120 mm Hg in diabetes</td>
+<td>Target <span class="math inline">\(&lt;\)</span> 130/80 mm Hg, with <strong>SBP <span class="math inline">\(&lt;\)</span> 120 mm Hg encouraged</strong> if tolerated (Class 1)</td>
+<td>Backed by <strong>BPROAD</strong>, <strong>ESPRIT</strong>, and <strong>SPRINT</strong>; also targets SBP <span class="math inline">\(&lt;\)</span> 130 mm Hg for dementia prevention</td>
+</tr>
+<tr class="even">
+<td>Stage 2 HTN (<span class="math inline">\(\ge\)</span> 140/90 mm Hg) workup and initial therapy</td>
+<td>Two first-line drugs if <span class="math inline">\(&gt;\)</span> 20/10 mm Hg above goal; PA screening mainly for resistant HTN/hypokalemia</td>
+<td>Two first-line drugs preferably as a <strong>single-pill combination</strong> (Class 1); consider <strong>primary aldosteronism</strong> screening</td>
+<td>Accelerates BP control and adherence; captures underdiagnosed secondary hypertension earlier</td>
+</tr>
+</tbody>
+</table>
+</div>
+</figure>
+</div>
+<p>%%| label: fig-gdu-aha-acc-hbp-2025 %%| fig-cap: “Updated adult hypertension initiation and intensification pathway integrating the AHA PREVENT risk threshold and intensive systolic targets from the 2025 AHA/ACC guideline.” flowchart LR A[“Confirmed BP at least 130/80 mm Hg”] –&gt; B[“Classify BP Stage”] B –&gt;|“130 to 139 or 80 to 89 mm Hg”| C[“Stage 1 HTN Assess Risk”] B –&gt;|“At least 140 or 90 mm Hg”| D[“Stage 2 HTN”] C –&gt;|“CVD, Diabetes, CKD, or PREVENT at least 7.5 percent”| E[“Start 1 First-Line Drug plus Lifestyle”] C –&gt;|“PREVENT below 7.5 percent”| F[“Lifestyle Trial for 3 to 6 Months”] F –&gt;|“BP remains at least 130/80 mm Hg”| E D –&gt; G[“Start 2 First-Line Drugs Prefer Single-Pill Combo”] D –&gt; H[“Consider Primary Aldosteronism Screening”] E –&gt; I[“Target Below 130/80 mm Hg Encourage SBP Below 120 if High Risk and Tolerated”] G –&gt; I</p>
 
 
+<div id="refs" class="references csl-bib-body hanging-indent" role="list" style="display: none">
+<div id="ref-aha_acc_hbp_2025" class="csl-entry" role="listitem">
+AHA/ACC/AANP/AAPA/ABC/ACCP/ACPM/AGS/AMA/ASPC/NMA/PCNA/SGIM Writing Committee. 2025. <span>“2025 <span>AHA/ACC/AANP/AAPA/ABC/ACCP/ACPM/AGS/AMA/ASPC/NMA/PCNA/SGIM</span> Guideline for the Prevention, Detection, Evaluation, and Management of High Blood Pressure in Adults: A Report of the American College of Cardiology/American Heart Association Joint Committee on Clinical Practice Guidelines.”</span> <em>Circulation</em>. <a href="https://pubmed.ncbi.nlm.nih.gov/40815242/">https://pubmed.ncbi.nlm.nih.gov/40815242/</a>.
+</div>
+</div>
+</section>
 
 </main> <!-- /main -->
 <script id="quarto-html-after-body" type="application/javascript">
@@ -1813,12 +2081,12 @@ ul.task-list li input[type="checkbox"] {
 <nav class="page-navigation">
   <div class="nav-page nav-page-previous">
       <a href="../guideline_updates/diabetes_ckd_updates.html" class="pagination-link" aria-label="Diabetic Kidney Disease Updates">
-        <i class="bi bi-arrow-left-short"></i> <span class="nav-page-text"><span class="chapter-number">104</span>&nbsp; <span class="chapter-title">Diabetic Kidney Disease Updates</span></span>
+        <i class="bi bi-arrow-left-short"></i> <span class="nav-page-text"><span class="chapter-number">129</span>&nbsp; <span class="chapter-title">Diabetic Kidney Disease Updates</span></span>
       </a>          
   </div>
   <div class="nav-page nav-page-next">
       <a href="../guideline_updates/general_im_updates.html" class="pagination-link" aria-label="Internal Medicine Guideline Updates">
-        <span class="nav-page-text"><span class="chapter-number">106</span>&nbsp; <span class="chapter-title">Internal Medicine Guideline Updates</span></span> <i class="bi bi-arrow-right-short"></i>
+        <span class="nav-page-text"><span class="chapter-number">131</span>&nbsp; <span class="chapter-title">Internal Medicine Guideline Updates</span></span> <i class="bi bi-arrow-right-short"></i>
       </a>
   </div>
 </nav>

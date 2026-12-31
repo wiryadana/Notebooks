@@ -1,0 +1,469 @@
+# need update - Chronic Non-Obstructive Vomiting Syndromes, Non-Diabetic Gastroparesis, Small Bowel Dysmotility (CIPO), and Other Disorders of Gut--Brain Interaction {#sec-functional-motility-gi}
+
+::: {.callout-note appearance="important"}
+## Four Strategic & Emergency Questions Before Labeling a Disorder "Functional"
+
+1. **Structural, Metabolic, Central, & Paraneoplastic Exclusion:** Have mechanical gastric outlet or small bowel obstruction (EGD and CT/MR enterography), pregnancy ($\beta$-hCG), raised intracranial pressure or posterior fossa lesions, endocrine/metabolic crises (DKA, adrenal crisis, thyrotoxicosis, hypercalcemia), and paraneoplastic enteric neuropathy (**anti-Hu / ANNA-1** in older smokers with subacute CIPO) been excluded before assigning a Disorders of Gut--Brain Interaction (DGBI) or primary motility label?
+2. **Culprit Medication & Substance Audit:** Are chronic opioids, GLP-1 receptor agonists, anticholinergics, or heavy cannabis exposure driving the vomiting or dysmotility phenotype---and has unnecessary exploratory laparotomy been actively prevented in diffuse small bowel dilatation without a transition point?
+3. **Surgery-Avoidance in Pseudo-Obstruction:** In suspected Chronic Intestinal Pseudo-Obstruction (CIPO) presenting with dilated loops lacking a mechanical cut-off, has the ward team halted repeated laparotomies that generate dense adhesions, resections, and irreversible short bowel syndrome?
+4. **Electrocardiographic & Electrolyte Safety:** Before administering domperidone, ondansetron, haloperidol, or erythromycin for refractory vomiting, have 12-lead ECG **QTc** (Fridericia) and serum $\text{K}^+$ and $\text{Mg}^{2+}$ been verified and corrected?
+:::
+
+## Physiological Foundations of Emesis Neurocircuitry, Gastric Accommodation/Emptying, and Small Bowel MMC Control
+
+The expulsion of gastric contents is an orchestrated brainstem-enteric motor program rather than a passive overflow. Visceral mechanoreceptors and chemoreceptors along the upper gastrointestinal tract transmit signals through vagal and splanchnic afferents to the nucleus tractus solitarius (NTS), which integrates inputs from the vestibular apparatus, limbic cortex, and the area postrema (chemoreceptor trigger zone, rich in $\text{D}_2$, $5\text{-HT}_3$, and $\text{NK}_1$ receptors). When this central pattern generator fires, coordinated retroperistalsis, pyloric relaxation, lower esophageal sphincter opening, and forceful co-contraction of the diaphragm and abdominal wall expel luminal contents. In **rumination syndrome**, by contrast, the classic emetic prodrome and retching reflex are absent; instead, a learned or conditioned postprandial Valsalva-like abdominal wall contraction raises intragastric pressure above lower esophageal sphincter resistance within 10--30 minutes of eating, effortlessly returning undigested food into the pharynx.
+
+Endocannabinoid signaling adds a striking mechanistic paradox to episodic emesis. Under physiological conditions, cannabinoid $\text{CB}_1$ receptors on vagal afferents and brainstem circuits dampen nausea. With chronic, high-potency $\Delta^9$-tetrahydrocannabinol exposure, however, $\text{CB}_1$ receptor desensitization, downregulation, and peripheral enteric dysregulation invert this balance into **Cannabinoid Hyperemesis Syndrome (CHS)**, producing stereotypical cyclic vomiting accompanied by compulsive hot-water bathing. Thermal stimulation and topical capsaicin activate **TRPV1** (transient receptor potential vanilloid-1) nociceptors in dermal and splanchnic pathways, inducing heterologous desensitization of emetogenic signaling and temporarily interrupting the vomiting surge---yet only sustained cannabis cessation restores baseline neuroenteric homeostasis.
+
+Downstream, gastric emptying and interdigestive clearance depend on the **interstitial cells of Cajal (ICC)**, myenteric nitrergic and cholinergic neurons, and resident muscularis macrophages. Loss of ICC networks, depletion of anti-inflammatory $\text{CD206}^+$ macrophages, and impaired nitrergic pyloric relaxation produce delayed solid trituration in **non-diabetic gastroparesis** (idiopathic, post-viral, post-vagotomy, connective tissue, or drug-induced), sharing a continuous neuromuscular spectrum with functional dyspepsia (cross-referenced to `peptic_ulcer_dyspepsia_hpylori.qmd` for Rome IV PDS/EPS and `endocrinology/diabetic_complications.qmd` for diabetic autonomic neuropathy). In the fasting small intestine, the **migrating motor complex (MMC)** sweeps debris and bacteria aborally; failure of Phase III propagation from neuropathic, myopathic, or mesenchymopathic injury yields **CIPO**. In systemic sclerosis, **low-dose bedtime octreotide (50 mcg SC)** at least two hours after dinner can trigger ectopic Phase III-like MMC activity, whereas daytime dosing delays emptying. At the rostral end of the axis, chronic nociceptive input and sustained $\mu$-opioid exposure trigger central sensitization, glial microglial activation, and descending pain facilitation, driving **Centrally Mediated Abdominal Pain Syndrome (CAPS)** and paradoxical hyperalgesia in **Narcotic Bowel Syndrome (NBS)**.
+
+```{r}
+#| label: fig-ges-curves
+#| fig-cap: "4-Hour Gastric Emptying Scintigraphy (GES) Retention Curves: Normal vs. Mild, Moderate, and Severe Gastroparesis, with Rapid/Dumping Reference."
+#| fig-width: 8.2
+#| fig-height: 4.8
+
+hours <- c(0, 1, 2, 4)
+normal_ges <- c(100, 52, 26, 5)
+mild_ges <- c(100, 74, 54, 13)
+mod_ges <- c(100, 84, 68, 26)
+sev_ges <- c(100, 93, 82, 46)
+rapid_ges <- c(100, 22, 9, 2)
+
+par(mar = c(4.8, 5.0, 3.6, 2.0), bg = "white")
+plot(hours, mod_ges, type = "n", xlim = c(0, 4.2), ylim = c(0, 105),
+     xlab = "Time After Radiolabeled Solid Meal (hours)",
+     ylab = "Gastric Meal Retention (%)",
+     main = "4-Hour Solid-Phase GES Retention Thresholds",
+     axes = FALSE, col.main = "#1b365d", font.main = 2)
+axis(1, at = c(0, 1, 2, 4), labels = c("0 h", "1 h", "2 h", "4 h"))
+axis(2, at = seq(0, 100, by = 20), las = 1)
+box(bty = "l")
+grid(nx = NA, ny = NULL, col = "#e5e7eb", lty = "dotted")
+
+rect(0, 0, 4.2, 10, col = rgb(0.18, 0.55, 0.34, 0.10), border = NA)
+abline(h = 10, col = "#2e7d32", lty = 2, lwd = 1.4)
+abline(h = 35, col = "#c62828", lty = 2, lwd = 1.4)
+
+lines(hours, rapid_ges, type = "b", pch = 15, lwd = 2.0, col = "#6a1b9a")
+lines(hours, normal_ges, type = "b", pch = 16, lwd = 2.4, col = "#2e7d32")
+lines(hours, mild_ges, type = "b", pch = 17, lwd = 2.2, col = "#ef6c00")
+lines(hours, mod_ges, type = "b", pch = 18, lwd = 2.4, col = "#d84315")
+lines(hours, sev_ges, type = "b", pch = 19, lwd = 2.6, col = "#8e0000")
+
+text(4.05, 12.5, "4-h cutoff: >10% delayed", adj = 1, cex = 0.8, col = "#2e7d32", font = 2)
+text(4.05, 37.5, "Severe threshold: >35% at 4 h", adj = 1, cex = 0.8, col = "#8e0000", font = 2)
+
+legend("topright",
+       legend = c("Rapid / Dumping (<30% at 1 h)",
+                  "Normal (<=10% at 4 h)",
+                  "Mild GP (11--15% at 4 h)",
+                  "Moderate GP (16--35% at 4 h)",
+                  "Severe GP (>35% at 4 h)"),
+       col = c("#6a1b9a", "#2e7d32", "#ef6c00", "#d84315", "#8e0000"),
+       pch = c(15, 16, 17, 18, 19), lwd = 2.2, bty = "n", cex = 0.82)
+```
+
+```{r}
+#| label: fig-cvs-phases
+#| fig-cap: "Cyclic Vomiting Syndrome (CVS) 4-Phase Temporal Architecture and Targeted Intervention Windows."
+#| fig-width: 8.4
+#| fig-height: 4.5
+
+t <- seq(0, 120, by = 0.5)
+intensity <- numeric(length(t))
+for (i in seq_along(t)) {
+  x <- t[i]
+  if (x < 35) {
+    intensity[i] <- 0.8 + 0.2 * sin(x / 5)
+  } else if (x < 45) {
+    intensity[i] <- 1.0 + (x - 35) * 0.45
+  } else if (x < 85) {
+    intensity[i] <- 5.5 + 3.5 * exp(-((x - 65) / 16)^2) + 0.6 * sin(x * 1.4)
+  } else if (x < 105) {
+    intensity[i] <- 9.0 - (x - 85) * 0.38
+  } else {
+    intensity[i] <- 1.4 - (x - 105) * 0.03
+  }
+}
+intensity <- pmax(intensity, 0.5)
+
+par(mar = c(5.2, 5.0, 3.6, 1.5), bg = "white")
+plot(t, intensity, type = "l", lwd = 2.8, col = "#1b365d",
+     xlim = c(0, 120), ylim = c(0, 11.2),
+     xlab = "Temporal Cycle Progression (Schematic Hours / Days)",
+     ylab = "Emetic & Autonomic Intensity (0--10)",
+     main = "CVS Four-Phase Architecture & Therapeutic Windows",
+     axes = FALSE, col.main = "#1b365d", font.main = 2)
+axis(1, at = c(0, 35, 45, 85, 105, 120),
+     labels = c("Start", "Prodrome", "Emetic\nOnset", "Peak", "Recovery", "Baseline"))
+axis(2, at = c(0, 2, 5, 8, 10), las = 1)
+box(bty = "l")
+
+rect(0, 10.1, 35, 11.1, col = "#e3f2fd", border = "#1565c0")
+rect(35, 10.1, 45, 11.1, col = "#fff8e1", border = "#f9a825")
+rect(45, 10.1, 85, 11.1, col = "#ffebee", border = "#c62828")
+rect(85, 10.1, 120, 11.1, col = "#e8f5e9", border = "#2e7d32")
+
+text(17.5, 10.6, "Inter-Episodic\nProphylaxis (TCA)", cex = 0.72, font = 2, col = "#0d47a1")
+text(40, 10.6, "Abortive\nWindow", cex = 0.72, font = 2, col = "#e65100")
+text(65, 10.6, "ED Rescue: Fluids + Haloperidol\n+ Lorazepam (Avoid Opioids)", cex = 0.72, font = 2, col = "#b71c1c")
+text(102.5, 10.6, "Recovery & Refeeding\n(Low-Fat Liquids)", cex = 0.72, font = 2, col = "#1b5e20")
+
+abline(v = c(35, 45, 85, 105), lty = 3, col = "#757575")
+```
+
+## Clinical Presentation, Differential Triage, Reporting Templates, and Diagnostic Workflow
+
+In Indonesian hospital wards and emergency departments, neurogastroenterology diagnosis must remain pragmatic because 4-hour solid-phase gastric emptying scintigraphy (GES), wireless motility capsules, and antroduodenal manometry are concentrated in a handful of tertiary centers. Every patient with chronic vomiting or sub-occlusive distension therefore begins with an organic safety net: upper endoscopy (excluding pyloric stenosis, ulcer, or gastric malignancy), abdominal CT or ultrasound (excluding mechanical obstruction, mass, or superior mesenteric artery compression), pregnancy testing, thyroid and adrenal screening, electrolytes/calcium, and a targeted medication/substance reconciliation (opioids, GLP-1 receptor agonists, anticholinergics, cannabis). Once obstruction is excluded, temporal pattern separates episodic syndromes (CVS, CHS) from continuous nausea/vomiting (CNVS, gastroparesis) and effortless postprandial regurgitation (rumination).
+
+```{mermaid}
+%%| label: fig-vomiting-diff
+%%| fig-cap: "Differentiation of Chronic Non-Obstructive Vomiting and Regurgitation Syndromes After Organic Exclusion."
+flowchart LR
+  A["Chronic Vomiting / Regurgitation<br/>EGD + CT Normal, Labs Clear"] --> B{"Effortless Post-Meal<br/>Regurgitation?"}
+  B -->|"Yes, no nausea"| C["Rumination Syndrome<br/>Diaphragmatic Breathing"]
+  B -->|"No, true emesis"| D{"Stereotypical Episodic<br/>With Well Intervals?"}
+  D -->|"Yes"| E{"Heavy Cannabis +<br/>Hot Bath Relief?"}
+  E -->|"Yes"| F["CHS<br/>Haloperidol + Capsaicin"]
+  E -->|"No"| G["CVS<br/>Triptan / TCA Prophylaxis"]
+  D -->|"No, continuous"| H["Gastroparesis / CNVS<br/>4-h GES or Clinical Trial"]
+```
+
+::: {.panel-tabset}
+### Chronic Vomiting Triage & ED Rescue
+- **Phenotype:** Episodic vs. continuous; prodromal aura; cannabis exposure and compulsive hot-water bathing duration.
+- **Safety Gate:** $\beta$-hCG, glucose/ketones, cortisol/TSH, calcium, 12-lead ECG (QTcF), $\text{K}^+/\text{Mg}^{2+}$.
+- **ED Action:** Dextrose-containing isotonic resuscitation + electrolyte repletion; if CHS, prioritize IV haloperidol and topical capsaicin over repeated ondansetron; if CVS prodrome, abort with sumatriptan or antiemetic/sedation; avoid routine opioids.
+
+### Gastroparesis Evaluation & Safety Note
+- **Etiology Audit:** Idiopathic, post-viral, post-surgical/vagotomy, connective tissue disease, or drug-induced (GLP-1 receptor agonists, opioids, anticholinergics).
+- **Symptom Metric:** Baseline Gastroparesis Cardinal Symptom Index (GCSI, 0--5) and nutritional/micronutrient screen (albumin, $\text{B}_{12}$, vitamin D).
+- **Testing & Drug Check:** 4-hour solid GES (when available; washout 48--72 h for prokinetics/opioids/anticholinergics, longer per local protocol for GLP-1 RAs); metoclopramide capped at $\le 12$ weeks; domperidone gated by QTcF.
+
+### CIPO Decompression & Paraneoplastic Note
+- **Radiology Rule-Out:** Dilated small bowel loops with air-fluid levels but **no mechanical transition point**; exclude volvulus and ischemia.
+- **Surgery Guardrail:** Explicit **NO exploratory laparotomy** for resection/bypass; restrict surgery to venting/feeding access if refractory.
+- **Etiology & Complications:** Screen scleroderma, amyloidosis, hypothyroidism, MNGIE, and **anti-Hu (ANNA-1) + chest CT** in smokers; manage SIBO, NGT decompression, and low-dose bedtime octreotide (scleroderma).
+
+### CAPS / NBS Weaning & Neuromodulator Note
+- **Validation:** Continuous abdominal pain disproportionate to structural findings, or worsening pain after opioid escalation (NBS hyperalgesia).
+- **Plan:** Empathetic neurobiological explanation; structured inpatient opioid taper (10--33%/day) with clonidine autonomic support and PEG bowel regimen; initiate TCA or SNRI plus CBT/gut-directed hypnotherapy.
+:::
+
+## Pathophysiological Classification, Syndromic Differentiation, and Comparative Matrices
+
+### Gold-Standard Differentiation of Chronic Vomiting and Regurgitation Syndromes
+
+Distinguishing true delayed gastric emptying from behavioral regurgitation and cannabinoid-driven cyclic emesis prevents both futile prokinetic escalation and missed behavioral cures.
+
+| Syndrome | Temporal & Meal Link | Nausea / Retching | Hot Bath Behavior | Key Test / Clue | First-Line Therapy |
+| :--- | :--- | :--- | :--- | :--- | :--- |
+| Gastroparesis (non-diabetic) | Postprandial fullness, early satiety, late emesis | Frequent nausea; variable emesis | Uncommon | 4-h GES (>10% at 4 h); EGD rules out GOO^a^ | Small low-fat meals; stop drugs; metoclopramide $\le 12$ wk |
+| Cyclic Vomiting Syndrome (CVS) | Stereotypical bouts (<7 d) with asymptomatic gaps | Intense prodrome & emetic retching | Occasional (less consistent) | Rome IV temporal pattern; normal inter-bout EGD | Abortive triptan/sedation; TCA prophylaxis |
+| Cannabinoid Hyperemesis (CHS) | Stereotypical cyclic bouts in heavy cannabis users | Prominent nausea, retching, pain | **Compulsive** prolonged hot showers | Cannabis history; relief with abstinence | Stop cannabis; haloperidol IV + capsaicin cream |
+| Rumination Syndrome | Effortless return 10--30 min post-meal; stops with buffering | **Absent**; no retching | Absent | Clinical history; impedance manometry | **Diaphragmatic breathing** post-meal |
+| CNVS / Bulimia Spectrum | Persistent nausea/vomiting $\ge 1$/wk; eating disorders vary | Continuous nausea/vomiting | Uncommon | Rome IV exclusion of self-induced purging | Neuromodulators; CBT; psychiatric co-management |
+
+: Comparative differentiation of five chronic vomiting and regurgitation syndromes. {#tbl-vomiting-diff .striped .hover tbl-colwidths="[18,19,15,15,16,17]"}
+
+^a^ GOO denotes gastric outlet obstruction; confirm glycemic control and medication washout before scintigraphy.
+
+### CIPO, Mechanical Obstruction, Narcotic Bowel Syndrome, CAPS, and Dyssynergia
+
+Ward teams frequently conflate pseudo-obstruction with adhesive small bowel obstruction, exposing patients with CIPO or CAPS to repeated laparotomies that worsen adhesions and short bowel risk.
+
+| Entity | Core Clinical & Radiologic Profile | Role of Surgery | Definitive Management |
+| :--- | :--- | :--- | :--- |
+| CIPO (primary or secondary)^a^ | Chronic/recurrent distension, bilious emesis; dilated loops **without** transition point | **Contraindicated** for resection/bypass; venting/feeding only | NGT decompression; SIBO rotation; octreotide 50 mcg SC QHS (scleroderma) |
+| Mechanical SBO | Acute colicky pain, obstipation; discrete transition point & proximal collapse | **Indicated** for strangulation, ischemia, or fixed obstruction | Surgical adhesiolysis/relief after resuscitation |
+| Narcotic Bowel Syndrome (NBS) | Chronic abdominal pain escalating with opioid dose; paradoxical hyperalgesia | **Avoid** for pain control | Structured opioid detox + clonidine + TCA/SNRI + PEG |
+| CAPS | Continuous, diffuse centrally amplified pain; minimal correlation with motility | **Avoid** diagnostic/therapeutic laparotomy | Empathetic validation; TCA/SNRI; CBT / gut hypnotherapy |
+| Abdominophrenic Dyssynergia | Objective visible bloating; abdominal wall relaxation + paradoxical diaphragm descent | **No surgical role** | Diaphragmatic biofeedback physiotherapy |
+
+: Differentiation of CIPO, mechanical obstruction, opioid-induced hyperalgesia, and pain/bloating DGBIs. {#tbl-cipo-caps-diff .striped .hover tbl-colwidths="[22,30,20,28]"}
+
+^a^ Secondary CIPO includes systemic sclerosis, amyloidosis, hypothyroidism, mitochondrial MNGIE, and paraneoplastic anti-Hu neuropathy.
+
+## Quantitative Neurogastroenterology and Four Worked Bedside Equations
+
+### 1. 4-Hour Gastric Emptying Scintigraphy (GES) Severity Audit and Pre-Test Washout
+
+A 2-hour scan alone misclassifies both normal variants and mild delays; solid-phase retention at 4 hours is the validated diagnostic anchor. Patients should ideally maintain blood glucose $< 200\text{--}275\text{ mg/dL}$ during testing (hyperglycemia slows emptying).
+
+- **Threshold Rule:** Normal $\le 10\%$ retention at 4 hours; mild delay $> 10\text{--}15\%$; moderate delay $> 15\text{--}35\%$; severe delay $> 35\%$ (rapid emptying often flagged by low 1-hour retention).
+- **Washout Verification:** Stop prokinetics, opioids, and anticholinergics for 48--72 hours before testing; coordinate GLP-1 receptor agonist holds with endocrinology/nuclear medicine (per local safety protocol, as delayed emptying can persist after cessation).
+- **Worked Audit:** A 4-hour GES shows 38% solid retention with glucose 168 mg/dL after a 72-hour prokinetic/opioid hold $\to$ **severe gastroparesis**, justifying aggressive nutritional support and specialist escalation.
+
+### 2. Gastroparesis Cardinal Symptom Index (GCSI) Scoring
+
+The GCSI averages three subscales (each scored 0--5 over the prior two weeks): nausea/vomiting/retching, postprandial fullness/early satiety, and bloating/visible distension.
+
+$$\text{GCSI} = \frac{\bar{S}_{\text{nausea/vomiting}} + \bar{S}_{\text{fullness/satiety}} + \bar{S}_{\text{bloating}}}{3}$$
+
+- **Worked Audit:** Subscale means are $3.2$ (nausea/vomiting), $3.8$ (fullness/early satiety), and $2.9$ (bloating). $\text{GCSI} = (3.2 + 3.8 + 2.9)/3 = 3.30$, establishing severe baseline burden for tracking prokinetic or dietary response.
+
+### 3. QTc Fridericia Multi-Drug Safety Audit
+
+Because vomiting induces hypokalemia and hypomagnesemia while tachycardia distorts Bazett's formula, Fridericia correction is preferred before stacking antiemetics or macrolides (see `electrocardiography.qmd` and `rautaharju_2009`).
+
+$$\text{QTcF} = \frac{\text{QT}}{\sqrt[3]{\text{RR}}}$$
+
+- **Worked Audit:** Tachycardic vomiter with $\text{HR} = 96\text{ bpm}$ ($\text{RR} = 60/96 = 0.625\text{ s}$, $\sqrt[3]{0.625} \approx 0.855$) and measured $\text{QT} = 405\text{ ms}$ yields $\text{QTcF} = 405 / 0.855 \approx 474\text{ ms}$. **Action:** Do **not** add domperidone, IV haloperidol, or erythromycin; discontinue any QT-prolonging co-medication (e.g., ondansetron/fluoroquinolones) and replete $\text{K}^+$ and $\text{Mg}^{2+}$ first.
+
+### 4. Narcotic Bowel Syndrome (NBS) Structured Opioid Detoxification Schedule
+
+Reversing opioid-induced hyperalgesia requires transparent taper schedules rather than abrupt unbuffered abandonment in severe cases.
+
+$$\text{Daily Step-Down} = \text{OME}_{\text{baseline}} \times (0.10\text{ to }0.33)\text{ per day}$$
+
+- **Worked Audit:** Baseline oral morphine equivalent (OME) is $120\text{ mg/day}$. A 20% daily inpatient reduction removes $\approx 24\text{ mg/day}$ (roughly 5--10 days depending on tolerance), paired with **clonidine 0.1 mg every 8 hours** (BP-monitored) for autonomic withdrawal, **duloxetine or amitriptyline** for central pain, and osmotic PEG to prevent rebound impaction.
+
+## Evidence-Based Acute Rescue vs. Long-Term Neuromodulator and Motility Protocols
+
+### Cyclic Vomiting Syndrome and Cannabinoid Hyperemesis Syndrome
+
+Acute **CVS** rescue in the emergency department combines a dark, quiet environment, dextrose-containing crystalloids with $\text{K}^+/\text{Mg}^{2+}$ repletion, and layered antiemetic/sedative therapy: IV ondansetron (with QTc awareness), IV lorazepam to break central cycling, or IV haloperidol; sumatriptan or aprepitant may abort attacks during the prodrome when available. Between episodes, **amitriptyline (25--100 mg at bedtime)** is a cornerstone prophylactic agent, with topiramate or CoQ10/riboflavin as alternatives. For **CHS**, emergency care favors **IV/IM haloperidol (2.5--5 mg)** and **topical capsaicin (0.075--0.1%)** applied thinly to the abdomen over repeated ondansetron alone, while definitive cure depends on complete cannabis cessation.
+
+### Rumination Syndrome
+
+Management hinges on diagnostic reattribution and behavioral retraining rather than acid suppression or prokinetics. Clinicians should explain that postprandial regurgitation reflects an involuntary abdominal-diaphragmatic pressure reflex, not refractory GERD or gastric outlet blockage. **Diaphragmatic breathing** performed for 15--30 minutes immediately after meals abolishes the abdominal strain reflex; baclofen is an adjunct for refractory cases.
+
+### Non-Diabetic Gastroparesis
+
+Foundational care stops offending agents (GLP-1 receptor agonists, opioids, anticholinergics) and shifts nutrition to 4--6 small, low-fat, low-fiber meals, advancing to homogenized or liquid diets during flares. **Metoclopramide (5--10 mg 30 minutes before meals)** is restricted to $\le 12$ weeks with vigilance for dystonia and tardive dyskinesia. **Domperidone (10 mg three times daily)** requires baseline and serial QTc monitoring. **IV erythromycin (3 mg/kg every 8 hours)** is reserved for short inpatient flares because rapid tachyphylaxis limits durability. Mirtazapine is valuable when nausea coexists with weight loss. Refractory cases with confirmed moderate-to-severe delay may be evaluated for **G-POEM** or jejunal feeding (NJT/PEJ), while chronic opioids remain contraindicated.
+
+### CIPO, CAPS, Narcotic Bowel Syndrome, and Abdominophrenic Dyssynergia
+
+In **CIPO**, avoid unnecessary laparotomy, decompress with NGT during flares, rotate antibiotics for SIBO, support nutrition enterally or parenterally, and consider **prucalopride**, **pyridostigmine**, or **bedtime octreotide (50 mcg SC)** in scleroderma. In **CAPS** and **NBS**, validate pain as neurobiologically real, taper opioids systematically, and initiate **amitriptyline/nortriptyline** or **duloxetine/venlafaxine** alongside CBT or gut-directed hypnotherapy. For **abdominophrenic dyssynergia**, biofeedback diaphragmatic physiotherapy targets the paradoxical descent directly.
+
+## Complex Clinical Syndromes, Special Populations, and Indonesian Ward/Clinic Pitfalls
+
+Subacute, progressive **CIPO** accompanied by sensory neuropathy in an older smoker mandates evaluation for **paraneoplastic enteric neuropathy (anti-Hu / ANNA-1)** and chest CT for small cell lung cancer. Profound weight loss with postprandial epigastric vomiting can also mask **superior mesenteric artery syndrome (SMAS)**---vascular compression of the third duodenum mimicking gastroparesis---requiring CT angiography and nutritional restoration. In the pelvis, brief nocturnal lancinating rectal spasms (<30 minutes) characterize **proctalgia fugax** (inhaled salbutamol or diltiazem when severe), whereas persistent aching pelvic floor tenderness points to **levator ani syndrome** amenable to biofeedback.
+
+Four ward pitfalls recur in Indonesian practice: (1) subjecting CIPO or CAPS patients to repeated exploratory laparotomies that produce dense adhesions and short bowel failure; (2) escalating tramadol, morphine, or fentanyl for chronic functional pain, precipitating **NBS** and worsening stasis; (3) stacking domperidone, ondansetron, and fluoroquinolones without checking QTcF or electrolytes; and (4) diagnosing gastroparesis without EGD to exclude pyloric stenosis or gastric cancer, or continuing metoclopramide for a year in older adults until irreversible tardive dyskinesia develops.
+
+## Neurogastroenterology, Antiemetic, and Neuromodulator Pharmacotherapy Table and Master Mnemonics
+
+Because aprepitant, prucalopride, medical-grade capsaicin cream, and G-POEM are scarce or outside routine BPJS (JKN/Fornas) coverage in Indonesia, ward regimens rely on accessible generics with strict safety gating.
+
+| Agent | Receptor / Pathway | Typical Role & Dosing | Key Hazard | BPJS / Formulary Reality |
+| :--- | :--- | :--- | :--- | :--- |
+| Metoclopramide | $\text{D}_2$ antagonist / $5\text{-HT}_4$ agonist | GP prokinetic: 5--10 mg 30 min AC ($\le 12$ wk) | EPS, tardive dyskinesia, QTc | Widely available; enforce 12-wk cap |
+| Domperidone | Peripheral $\text{D}_2$ antagonist | GP/nausea: 10 mg TID (QTcF gated) | QTc prolongation, arrhythmias | Variable; ECG/electrolyte check mandatory |
+| Erythromycin | Motilin agonist | Acute GP/CIPO flare: IV 3 mg/kg q8h | Tachyphylaxis, GI cramps, QTc | Available; short inpatient use only |
+| Prucalopride | Selective $5\text{-HT}_4$ agonist | Refractory GP/CIPO motility | Headache, diarrhea, mood shift | Limited / non-routine BPJS access |
+| Octreotide | Somatostatin analogue | Scleroderma CIPO: 50 mcg SC QHS | Daytime slows transit; gallstones | Tertiary/specialist access |
+| Pyridostigmine | Cholinesterase inhibitor | CIPO / dysmotility adjunct | Cholinergic cramps, bradycardia | Specialist / restricted access |
+| Ondansetron | $5\text{-HT}_3$ antagonist | Rescue nausea; slower in CHS | Constipation, QTc prolongation | Widely available; mind QTc stacking |
+| Haloperidol | $\text{D}_2$ antagonist | CHS/CVS rescue: 2.5--5 mg IV/IM | EPS, akathisia, QTc | Widely available in ED/psychiatry |
+| Lorazepam | $\text{GABA}_\text{A}$ modulator | CVS acute sedation / cycle break | Sedation, dependence, delirium | Controlled / hospital stock |
+| Sumatriptan | $5\text{-HT}_{1\text{B/1D}}$ agonist | CVS prodrome abortive | Vasospasm / chest tightness | Limited / out-of-pocket in many centers |
+| Aprepitant | $\text{NK}_1$ antagonist | Refractory CVS / GP nausea | CYP3A4 interactions, cost | Rarely accessible in BPJS |
+| Capsaicin cream | TRPV1 agonist | CHS abdomen: 0.075--0.1% thin layer | Local burning; ocular transfer | OTC/compounded variability |
+| Amitriptyline / Nortriptyline | TCA (monoamine / anticholinergic) | CVS prophylaxis; CAPS/NBS pain | Anticholinergic load, QTc, sedation | Amitriptyline broadly accessible |
+| Duloxetine / Venlafaxine | SNRI | CAPS / NBS central analgesia | Hypertension, nausea, discontinuation | Selective/specialist availability |
+| Mirtazapine | $\alpha_2$ / $5\text{-HT}_2$/$5\text{-HT}_3$ / $\text{H}_1$ | Nausea + weight loss / anorexia | Somnolence, weight gain | Specialist / restricted access |
+| Baclofen | $\text{GABA}_\text{B}$ agonist | Refractory rumination adjunct | Sedation, dizziness, withdrawal taper | Limited / specialist access |
+| Topiramate | Voltage-gated channels / GABA | CVS prophylaxis alternative | Cognitive slowing, nephrolithiasis | Specialist / restricted access |
+| Clonidine | Central $\alpha_2$ agonist | NBS detox autonomic support | Hypotension, rebound hypertension | Hospital/specialist availability |
+
+: Neurogastroenterology pharmacotherapy, safety hazards, and Indonesian formulary context. {#tbl-pharm-motility .striped .hover tbl-colwidths="[18,18,22,20,22]"}
+
+> **Visual Mnemonic 1 (CVS Four Phases):** **I-P-E-R** --- *Inter-episodic* (prevent with TCA), *Prodrome* (abort early), *Emetic* (hydrate + sedate/haloperidol), *Recovery* (refeed gently).
+
+> **Visual Mnemonic 2 (CHS Rescue):** **HOT-STOP** --- *Hot-bath clue*, *Off cannabis*, *TRPV1 capsaicin*, *Sedate/Haloperidol*, *QTc check*.
+
+> **Visual Mnemonic 3 (Rumination vs. Emesis):** **NO-R-E-T** --- *No nausea*, *No retching*, *Effortless*, *Timing* (10--30 min post-meal $\to$ diaphragm breath).
+
+> **Visual Mnemonic 4 (CIPO Surgery Guardrail):** **NO-CUT** --- *No transition point* $\to$ *No laparotomy*, *Observe/decompress*, *Treat SIBO*, *Octreotide QHS (scleroderma)*.
+
+> **Visual Mnemonic 5 (NBS Paradox):** **MORE-PAIN** --- *Morphine escalates*, *Opioid receptors sensitize*, *Rebound constipation*, *Encourage taper + SNRI/TCA*.
+
+## Landmark Guidelines, Key Controversies, and Management Algorithms
+
+Evidence from the ACG 2022 gastroparesis guideline, ANMS/CVSA cyclic vomiting consensus, AGA 2024 clinical practice update on CHS, the HaVOC randomized comparison of haloperidol versus ondansetron in CHS, G-POEM sham-controlled evidence (Martinek 2022), and Rome IV DGBI/CAPS frameworks anchors current practice. Four debates remain active in neurogastroenterology: (1) modest correlation between 4-hour GES delay and symptom severity across the gastroparesis--functional dyspepsia spectrum; (2) regulatory QTc restrictions on domperidone versus pragmatic Asian use with ECG/electrolyte gating; (3) durability and patient selection for G-POEM in refractory gastroparesis; and (4) whether dual neuromodulator augmentation improves refractory CAPS without compounding adverse effects.
+
+```{mermaid}
+%%| label: fig-gp-pathway
+%%| fig-cap: "Stepwise Management of Non-Diabetic Gastroparesis With Drug Cessation and QTc Safety Gating."
+flowchart LR
+  A["Confirmed Non-Diabetic GP<br/>EGD Clear + 4-h GES Delayed"] --> B["Stop Opioids / GLP-1 RAs<br/>Small Low-Fat Meals"]
+  B --> C{"Symptoms Controlled?"}
+  C -->|"Yes"| D["Dietitian Follow-Up<br/>& Micronutrient Audit"]
+  C -->|"No"| E["QTcF + K/Mg Check<br/>Metoclopramide <=12 wk"]
+  E --> F{"Refractory Moderate-Severe<br/>GCSI Elevated?"}
+  F -->|"Yes"| G["Jejunal Feeding / G-POEM<br/>Multidisciplinary Board"]
+```
+
+```{mermaid}
+%%| label: fig-cipo-pathway
+%%| fig-cap: "CIPO Rule-Out of Mechanical Obstruction and Paraneoplastic Etiology With Surgery Avoidance."
+flowchart LR
+  A["Dilated Small Bowel<br/>No Cut-Off on CT"] --> B["Exclude Volvulus, Ischemia,<br/>& Mechanical Obstruction"]
+  B --> C["Screen Secondary Causes<br/>Scleroderma, TSH, Anti-Hu"]
+  C --> D["NGT Decompression +<br/>SIBO Antibiotic Rotation"]
+  D --> E["Nutrition + Motility<br/>Octreotide QHS if Scleroderma"]
+```
+
+```{mermaid}
+%%| label: fig-caps-nbs-pathway
+%%| fig-cap: "CAPS and Narcotic Bowel Syndrome Detoxification and Neuromodulator Pathway."
+flowchart LR
+  A["Chronic Refractory Pain<br/>On Escalating Opioids"] --> B["Validate Pain + Explain<br/>Opioid Hyperalgesia"]
+  B --> C["Inpatient OME Taper<br/>10--33%/d + Clonidine"]
+  C --> D["Start TCA or SNRI +<br/>PEG Bowel Regimen"]
+  D --> E["CBT / Gut Hypnotherapy<br/>& Relapse Prevention"]
+```
+
+## Clinical Synthesis and Mastery
+
+::: {.callout-tip collapse="true"}
+### Case 1: Recurrent ED Vomiting With Compulsive Hot Showers
+A 25-year-old man presents for his fifth ED visit with intractable vomiting refractory to ondansetron, reporting relief only during prolonged hot showers and daily cannabis use. **Synthesis:** Cannabinoid Hyperemesis Syndrome. Prioritize IV haloperidol and topical capsaicin after QTcF check, hydrate with dextrose-containing fluids, and counsel on complete cannabis cessation.
+:::
+
+::: {.callout-tip collapse="true"}
+### Case 2: Effortless Postprandial Regurgitation Without Nausea
+A 22-year-old brings up undigested food 15 minutes after every meal without nausea or retching; EGD and emptying studies are normal. **Synthesis:** Rumination syndrome. Teach postprandial diaphragmatic breathing rather than escalating PPIs or prokinetics.
+:::
+
+::: {.callout-tip collapse="true"}
+### Case 3: Systemic Sclerosis With Diffuse Small Bowel Dilatation
+A 44-year-old woman with systemic sclerosis develops chronic distension and bilious vomiting; CT shows diffuse small bowel dilatation without a transition point. **Synthesis:** Scleroderma-associated CIPO. Prevent laparotomy, decompress with NGT, treat SIBO, optimize nutrition, and consider low-dose bedtime octreotide.
+:::
+
+::: {.callout-tip collapse="true"}
+### Case 4: Subacute CIPO and Sensory Neuropathy in a Heavy Smoker
+A 63-year-old heavy smoker develops subacute pseudo-obstruction and distal sensory loss over four months. **Synthesis:** Paraneoplastic enteric neuropathy. Obtain chest CT to evaluate for small cell lung cancer and test for anti-Hu (ANNA-1) antibodies alongside supportive decompression.
+:::
+
+::: {.callout-tip collapse="true"}
+### Case 5: Worsening Abdominal Pain After Opioid Escalation
+A 41-year-old woman with three years of abdominal pain experiences worsening hyperalgesia each time ED tramadol or morphine is increased. **Synthesis:** Narcotic Bowel Syndrome. Execute a structured opioid taper with clonidine autonomic support, initiate a TCA or SNRI plus PEG, and integrate CBT.
+:::
+
+### Ten-Domain Functional Vomiting, Gastroparesis, and CIPO Safety Checklist
+
+1. Mechanical obstruction excluded via EGD and cross-sectional imaging.
+2. Pregnancy, endocrine/metabolic crises, and CNS red flags ruled out.
+3. Culprit drugs (opioids, GLP-1 RAs, anticholinergics) and cannabis reconciled.
+4. Paraneoplastic anti-Hu and chest CT considered in subacute older-smoker CIPO.
+5. 12-lead ECG QTcF, $\text{K}^+$, and $\text{Mg}^{2+}$ checked before QT-active therapy.
+6. Metoclopramide restricted to $\le 12$ weeks with EPS/tardive surveillance.
+7. Unnecessary laparotomy actively blocked in CIPO and CAPS.
+8. Diaphragmatic breathing initiated for rumination and dyssynergia.
+9. SIBO and fat-soluble micronutrient deficiencies (albumin, $\text{B}_{12}$, vitamin D) addressed.
+10. Empathetic neurobiological framing and longitudinal follow-up documented.
+
+### Board-Style Single-Best-Answer Review Questions
+
+::: {.callout-note collapse="true"}
+### Question 1: Which test is the preferred diagnostic standard to confirm delayed solid gastric emptying?
+- **A.** 2-hour gastric emptying scintigraphy alone
+- **B.** 4-hour solid-phase gastric emptying scintigraphy
+- **C.** Supine abdominal plain radiograph
+- **D.** Empirical serum gastrin level
+
+**Answer: B.** Four-hour solid-phase scintigraphy with proper glycemic and medication washout provides the validated retention threshold (>10% at 4 hours).
+:::
+
+::: {.callout-note collapse="true"}
+### Question 2: Which acute ED regimen is most appropriate for refractory CHS after QTcF verification?
+- **A.** Repeated high-dose ondansetron plus scheduled morphine
+- **B.** IV haloperidol plus topical capsaicin and cannabis cessation counseling
+- **C.** Diagnostic laparoscopy
+- **D.** Long-term oral erythromycin monotherapy
+
+**Answer: B.** Haloperidol and topical TRPV1 capsaicin address refractory CHS episodes far better than opioids or repeated ondansetron; abstinence is definitive.
+:::
+
+::: {.callout-note collapse="true"}
+### Question 3: What is first-line definitive therapy for rumination syndrome?
+- **A.** Nissen fundoplication
+- **B.** Diaphragmatic breathing exercises after meals
+- **C.** High-dose metoclopramide for 6 months
+- **D.** Sumatriptan subcutaneous injection
+
+**Answer: B.** Postprandial diaphragmatic breathing interrupts the abdominal strain reflex; surgery is avoided.
+:::
+
+::: {.callout-note collapse="true"}
+### Question 4: In a patient with scleroderma-related CIPO, how should octreotide be timed if used for motility?
+- **A.** Immediately before breakfast
+- **B.** At bedtime, at least 2 hours after the last meal
+- **C.** Continuous infusion with every solid snack
+- **D.** Co-administered with high-dose opioids
+
+**Answer: B.** Bedtime dosing after meals promotes Phase III-like MMC activity, whereas daytime dosing slows emptying.
+:::
+
+::: {.callout-note collapse="true"}
+### Question 5: A heavy smoker develops subacute CIPO and sensory neuropathy. Which evaluation is highest priority?
+- **A.** Repeat colonoscopy in 5 years
+- **B.** Chest CT and anti-Hu (ANNA-1) antibody testing
+- **C.** Empirical pyloroplasty
+- **D.** Lactose breath test alone
+
+**Answer: B.** Paraneoplastic anti-Hu enteric neuropathy is classically linked to small cell lung cancer.
+:::
+
+::: {.callout-note collapse="true"}
+### Question 6: Which phenomenon explains worsening abdominal pain when chronic opioids are escalated in NBS?
+- **A.** Gastric acid hypersecretion
+- **B.** Opioid-induced central sensitization and hyperalgesia
+- **C.** Acute mesenteric venous thrombosis
+- **D.** Bile acid malabsorption
+
+**Answer: B.** Chronic $\mu$-opioid exposure sensitizes central nociceptive pathways, producing paradoxical pain amplification.
+:::
+
+::: {.callout-note collapse="true"}
+### Question 7: What is the maximum recommended continuous duration for metoclopramide due to tardive dyskinesia risk?
+- **A.** 48 hours
+- **B.** 12 weeks
+- **C.** 6 months
+- **D.** Indefinite if nausea persists
+
+**Answer: B.** Labeling and safety guidance restrict metoclopramide to $\le 12$ weeks to limit irreversible tardive dyskinesia.
+:::
+
+::: {.callout-note collapse="true"}
+### Question 8: A vomiting patient has HR 96 bpm (RR 0.625 s) and QT 405 ms. What is QTcF?
+- **A.** 410 ms
+- **B.** 474 ms
+- **C.** 350 ms
+- **D.** 540 ms
+
+**Answer: B.** $\text{QTcF} = 405 / \sqrt[3]{0.625} \approx 474\text{ ms}$, warranting caution before adding QT-prolonging agents.
+:::
+
+::: {.callout-note collapse="true"}
+### Question 9: Which intervention is preferred over resection for refractory CIPO decompression?
+- **A.** Subtotal small bowel enterectomy
+- **B.** Venting gastrostomy/jejunostomy access when needed
+- **C.** Ileocecal bypass
+- **D.** Routine adhesiolysis
+
+**Answer: B.** Resection or bypass commits patients to short bowel and parenteral nutrition dependence without curing pan-enteric dysmotility.
+:::
+
+### Core Textbooks and Guidelines
+
+| Reference | Key Contribution to Chapter |
+| :--- | :--- |
+| @harrison_2022 | Core internal medicine differential of nausea, vomiting, and motility disorders |
+| @marino | ICU electrolyte, QTc, and nutritional support principles |
+| @PK_2018 | Pre-analytical and metabolic interpretation in vomiting syndromes |
+| @mcgee_2018 | Bedside abdominal and neurological examination framing |
+| @rautaharju_2009 | QT interval measurement and Fridericia correction standards |
+| @tantiphlachiva_2010, @liu_2021, @wald_2014 | Pelvic floor and anorectal evaluation context |
+| @vimonsuntirungsri_2024 | Evidence context on prokinetic use in upper GI settings |
+
+: Core textbook and guideline anchors (avoiding duplicate citations to pre-existing keys). {#tbl-refs-anchor .striped .hover tbl-colwidths="[35,65]"}
+
+::: {.callout-important}
+## Dual Coding & Spaced Repetition
+
+Pair each syndrome with its physiological lever (**CVS** $\leftrightarrow$ prodromal abortive + TCA; **CHS** $\leftrightarrow$ cannabis stop + TRPV1/haloperidol; **Rumination** $\leftrightarrow$ diaphragmatic breath; **CIPO** $\leftrightarrow$ no resection + SIBO/octreotide QHS; **NBS** $\leftrightarrow$ taper + SNRI/TCA). Revisit the GCSI, QTcF, and surgery-avoidance checklists at 24 hours, 7 days, and 30 days during ward rotations.
+:::

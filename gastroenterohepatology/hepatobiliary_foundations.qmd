@@ -1,0 +1,789 @@
+# Foundations of Hepatopancreatobiliary Medicine: Hepatic Zonation, Bilirubin Dynamics, Liver Chemistry Interpretation, and Non-Invasive Fibrosis Triage {#sec-hpb-foundations}
+
+::: {.callout-note title="Four Strategic Bedside Questions Before Acting on Abnormal Liver or Pancreatic Chemistries"}
+Before ordering broad serological panels, prescribing empiric "hepatoprotectors," or attributing jaundice to chronic liver disease, answer four high-stakes triage questions at the bedside:
+
+1. **Is there an immediate hepatopancreatobiliary (HPB) emergency?** Check for **acute liver failure (ALF)**---defined by coagulopathy ($\text{INR} \ge 1.5$) **plus** any degree of hepatic encephalopathy in a patient without preexisting cirrhosis---which mandates immediate intensive care unit (ICU) transfer and transplant-center coordination. Simultaneously screen for **acute ascending cholangitis** (Charcot triad: fever, jaundice, right upper quadrant [RUQ] pain; or Reynolds pentad adding hypotension and altered mental status), which demands urgent antibiotics and biliary decompression.
+2. **What is the dominant biochemical injury pattern, and have extrahepatic mimics been excluded?** Compute the **$R$-factor** ($\text{ALT}/\text{ULN}_{\text{ALT}}$ divided by $\text{ALP}/\text{ULN}_{\text{ALP}}$) to classify injury as hepatocellular ($R \ge 5$), mixed ($2 < R < 5$), or cholestatic ($R \le 2$). Before blaming the liver, confirm that isolated AST/ALT elevation is not coming from skeletal or cardiac muscle (check **creatine kinase [CK]**), that isolated ALP elevation is not from bone or placenta (check **GGT**), and that isolated indirect hyperbilirubinemia is not from hemolysis (check **reticulocytes, LDH, haptoglobin, and peripheral smear**).
+3. **Is an offending drug, anti-tuberculosis regimen, or herbal preparation (*jamu*) actively driving the injury?** Take a meticulous 90-day exposure history covering prescription drugs (especially isoniazid, rifampicin, pyrazinamide, amoxicillin-clavulanate, anticonvulsants, and acetaminophen), over-the-counter analgesics, and traditional herbal tonics. Stopping a hepatotoxin early is often the single most effective life-saving intervention.
+4. **Has right upper quadrant abdominal ultrasonography (USG) been ordered?** In any patient with conjugated hyperbilirubinemia, cholestatic or mixed liver chemistries, or unexplained acute transaminitis, bedside or formal abdominal USG is the mandatory first-line structural gatekeeper to rule out **extrahepatic biliary ductal dilation**, gallstones, hepatic abscesses, or vascular thrombosis.
+:::
+
+## Physiological Foundations of Hepatic Zonation, Bilirubin/Bile Acid Kinetics, and Pancreatic Exocrine Biology {#sec-hpb-physiology}
+
+The hepatopancreatobiliary system functions as an integrated metabolic, detoxifying, secretory, and digestive triad. Unlike luminal gastrointestinal motility and mucosal absorption---covered in the companion foundation chapter (`gastroenterology.qmd`)---the liver, biliary tree, and exocrine pancreas operate as solid parenchymal organs governed by microvascular oxygen gradients, vectorial membrane transporters, and tightly compartmentalized zymogen cascades [@harrison_2022]. Understanding these physiological architectures transforms "liver function tests" from a cryptic grid of numbers into a direct window on cellular pathophysiology.
+
+### Dual Hepatic Blood Supply, the Buffer Response, and Rappaport Metabolic Zonation
+
+Accounting for roughly 2% of adult body weight, the liver receives an extraordinary 25% of total cardiac output through a **dual vascular inflow**: approximately **75% arrives via the portal vein** (low-pressure, nutrient-rich, partially deoxygenated venous blood draining the splanchnic bed and spleen) and **25% arrives via the hepatic artery** (high-pressure, oxygen-rich systemic arterial blood) [@harrison_2022; @lautt_2007_habr]. Although the portal vein delivers three-quarters of total volume, the hepatic artery supplies nearly half of the liver's baseline oxygen demand.
+
+Because the liver cannot directly regulate portal venous inflow---which depends on mesenteric arteriolar tone---it maintains constant total hepatic blood flow through the **hepatic arterial buffer response (HABR)** [@lautt_2007_habr]. Within the microscopic **space of Mall** surrounding the terminal portal venules and hepatic arterioles, adenosine is secreted at a constant basal rate and continuously washed away by portal flow. Whenever portal inflow drops (for example, during hypovolemia or portal vein thrombosis), adenosine washout slows, local adenosine accumulates, and the hepatic arteriole dilates to compensate for 40% to 60% of the lost portal volume. However, in severe septic shock or cardiogenic shock, systemic hypotension and endothelial dysfunction overwhelm the HABR, exposing the downstream hepatic parenchyma to catastrophic ischemia [@marino].
+
+Blood from the portal triad (terminal portal venule, hepatic arteriole, and bile ductule) enters fenestrated **hepatic sinusoids** lined by porous endothelial cells lacking a true basement membrane, flows past the **space of Disse** (which houses vitamin A--storing **hepatic stellate cells [Ito cells]** and resident **Kupffer macrophages**), and exits into the **terminal hepatic venule (central vein)**. This unidirectional perfusion creates a steep oxygen, nutrient, and hormone gradient that organizes the functional unit---the **Rappaport hepatic acinus**---into three distinct metabolic zones [@harrison_2022]:
+
+* **Zone 1 (Periportal):** Surrounding the portal triad, Zone 1 hepatocytes receive the highest oxygen tension ($\text{pO}_2 \approx 65\text{ mmHg}$) and nutrient concentration. Consequently, they specialize in energy-intensive oxidative pathways: mitochondrial $\beta$-oxidation of fatty acids, gluconeogenesis, the urea cycle (ammonia detoxification), cholesterol synthesis, and primary bile acid production. Because of their rich perfusion, Zone 1 cells are the most resilient during shock and the first to regenerate after injury.
+* **Zone 2 (Mid-zonal):** Occupying the transitional corridor between periportal and centrilobular regions, Zone 2 hepatocytes dynamically shift metabolic phenotypes according to fasting or fed states.
+* **Zone 3 (Perivenular / Centrilobular):** Clustering around the central vein at the distal end of the sinusoidal bed, Zone 3 hepatocytes endure the lowest oxygen tension ($\text{pO}_2 \approx 30\text{--}35\text{ mmHg}$). They specialize in glycolysis, lipogenesis, glutamine synthesis, and **Phase I xenobiotic biotransformation via cytochrome P450 (CYP450) enzymes** (notably CYP2E1).
+
+This anatomical division directly explains the classic patterns of bedside hepatology. **Zone 3 is the Achilles' heel of the liver**: because it sits at the hypoxic tail end of the sinusoid *and* houses the highest density of CYP450 enzymes, it suffers the earliest and most severe coagulative necrosis during **ischemic hepatitis ("shock liver")**, **right-sided heart failure (congestive hepatopathy)**, **acetaminophen toxicity** (CYP2E1 conversion to toxic NAPQI), and **alcoholic liver injury**.
+
+### Bilirubin Dynamics and Enterohepatic Bile Acid Homeostasis
+
+Every day, the reticuloendothelial system (primarily splenic and hepatic macrophages) degrades senescent erythrocytes and heme-containing proteins into roughly 250--350 mg of **unconjugated (indirect) bilirubin** [@harrison_2022; @PK_2018]. Because unconjugated bilirubin is lipophilic and toxic to neural membranes, it circulates tightly bound to **serum albumin** and cannot be filtered by the renal glomerulus; therefore, pure unconjugated hyperbilirubinemia *never* causes dark tea-colored urine (acholuric jaundice).
+
+At the sinusoidal (basolateral) membrane of the hepatocyte, bilirubin dissociates from albumin and undergoes carrier-mediated uptake via **organic anion transporting polypeptides (OATP1B1 and OATP1B3)**. Inside the cytosol, glutathione S-transferases (ligandins) shuttle bilirubin to the smooth endoplasmic reticulum, where **uridine diphosphate-glucuronosyltransferase 1A1 (UGT1A1)** conjugates it with one or two glucuronic acid molecules to form water-soluble **conjugated (direct) bilirubin**. Conjugated bilirubin is then actively pumped across the apical canalicular membrane into bile against a steep concentration gradient by the ATP-dependent **multidrug resistance-associated protein 2 (MRP2)**. This canalicular excretion step is the rate-limiting bottleneck of bilirubin clearance, which is why hepatocellular inflammation or sepsis rapidly triggers reflux of conjugated bilirubin into systemic blood, producing bilirubinuria (dark urine) [@harrison_2022].
+
+Once delivered into the distal ileum and colon, anaerobic gut flora expressing $\beta$-glucuronidase deconjugate bilirubin and reduce it to colorless **urobilinogen**. Approximately 80% is oxidized to brown **stercobilin** and excreted in feces (explaining why complete biliary obstruction produces pale, acholic stools); about 18% enters portal enterohepatic recycling; and 2% escapes into systemic circulation for renal excretion as **urobilin**.
+
+Parallel to bilirubin excretion, hepatocytes synthesize **primary bile acids**---cholic acid (CA) and chenodeoxycholic acid (CDCA)---from cholesterol, primarily via the rate-limiting enzyme **cholesterol $7\alpha$-hydroxylase (CYP7A1)** [@chiang_2020_ba]. Conjugated with glycine or taurine to lower their $\text{p}K_a$ and maintain solubility, bile salts are exported into the canaliculus by the **bile salt export pump (BSEP)** alongside phosphatidylcholine (via **MDR3**) and cholesterol (via **ABCG5/G8**) to form mixed micelles that emulsify dietary fats and fat-soluble vitamins (A, D, E, K). Nearly 95% of the 2--5 g bile acid pool is reclaimed in the terminal ileum via the **apical sodium-dependent bile acid transporter (ASBT)** and returned to hepatocytes via the basolateral **$\text{Na}^+$/taurocholate cotransporting polypeptide (NTCP)**, cycling 5--10 times daily. Bile acid homeostasis is tightly governed by the nuclear **farnesoid X receptor (FXR)**: when ileal enterocytes absorb bile acids, FXR induces **fibroblast growth factor 19 (FGF19)**, which travels through the portal vein to bind hepatic **FGFR4/$\beta$-Klotho** and suppress CYP7A1, preventing intracellular accumulation of detergent-like hydrophobic bile acids [@chiang_2020_ba; @beuers_2015_udca].
+
+### True Hepatic Synthetic Function vs. Cellular Injury and Rebalanced Hemostasis
+
+A foundational conceptual error in clinical practice is calling AST, ALT, and ALP "liver function tests." Aminotransferases and alkaline phosphatase measure **cellular injury or canalicular induction**, not organ function; a patient with end-stage Child--Pugh C cirrhosis may have completely normal AST and ALT because few viable hepatocytes remain to leak enzymes [@kwo_2017].
+
+True hepatic synthetic capacity is reflected by **serum albumin** and **prothrombin time / International Normalized Ratio (PT/INR)**, whose starkly different half-lives serve as distinct temporal barometers:
+
+* **Serum Albumin ($t_{1/2} \approx 20\text{ days}$):** Because of its long half-life, albumin remains normal during the first week of acute hepatitis or shock liver. A low albumin ($<3.5\text{ g/dL}$) indicates **chronic** hepatic synthetic failure (cirrhosis), protein-losing states (nephrotic syndrome, protein-losing enteropathy), or systemic inflammation (negative acute-phase reactant).
+* **Coagulation Factors and INR (Factor VII $t_{1/2} \approx 4\text{--}6\text{ hours}$):** The liver synthesizes all coagulation factors *except* Factor VIII (produced by vascular endothelium) and von Willebrand factor (vWF). Because Factor VII has the shortest half-life of any extrinsic-pathway factor, **INR rises within 24 hours** of massive hepatocellular necrosis, making it the premier barometer of **acute** synthetic failure. However, Factors II, VII, IX, and X also require vitamin K--dependent $\gamma$-carboxylation; thus, an elevated INR in a jaundiced patient can reflect either hepatocyte failure *or* cholestatic vitamin K malabsorption (distinguished by the **Koller test** in @sec-hpb-equations).
+
+Crucially, chronic liver disease does **not** render patients "auto-anticoagulated." As the cirrhotic liver produces fewer procoagulant factors (II, V, VII, IX, X, XI), it simultaneously produces fewer endogenous anticoagulants (**protein C, protein S, and antithrombin**) while endothelial activation elevates **Factor VIII and vWF** [@o_leary_2019; @northup_2021]. The result is a fragile **rebalanced hemostasis**: standard PT/INR measures only the procoagulant arm and therefore grossly overestimates procedural bleeding risk while failing to detect the heightened risk of portal vein thrombosis or deep venous thrombosis.
+
+### Pancreatic Exocrine Biology: Zymogen Compartmentalization and Enzyme Clearance
+
+The exocrine pancreas secretes 1.5--2.5 L/day of bicarbonate-rich alkaline fluid (from ductal cells stimulated by secretin) and digestive enzymes (from acinar cells stimulated by cholecystokinin and vagal acetylcholine). To prevent autodigestion of the gland, proteolytic enzymes are synthesized and packaged into apical zymogen granules as inactive proenzymes (**trypsinogen, chymotrypsinogen, proelastase, procarboxypeptidase**) co-stored with **pancreatic secretory trypsin inhibitor (SPINK1)**. Only upon reaching the duodenal brush border does **enteropeptidase (enterokinase)** cleave trypsinogen into active **trypsin**, which then triggers the remaining luminal cascade [@harrison_2022].
+
+At the bedside, interpreting pancreatic enzymes depends on their distinct **tissue distributions and renal clearance kinetics**:
+
+* **Serum Amylase:** Derived roughly 40% from the pancreas and 60% from salivary glands (plus minor contributions from fallopian tubes, lungs, and small intestine). It has a low molecular weight ($\approx 50\text{ kDa}$), is freely filtered by the glomerulus, rises within 2--12 hours of acinar injury, and normalizes rapidly within 3--5 days.
+* **Serum Lipase:** Derived predominantly from pancreatic acinar cells (giving markedly superior specificity over amylase). Although filtered by the glomerulus, lipase is **extensively reabsorbed and metabolized by renal tubular epithelial cells**, yielding a longer serum half-life (remains elevated for 7--14 days after acute pancreatitis). Importantly, because both enzymes rely on glomerular filtration for clearance, **advanced chronic kidney disease (CKD) routinely elevates both amylase and lipase up to 2--3x ULN** without any pancreatic inflammation [@tenner_2024_acg].
+
+```{r}
+#| label: fig-rfactor-landscape
+#| fig-cap: "The R-Factor Biochemical Landscape mapping hepatocellular (R >= 5), mixed (2 < R < 5), and cholestatic (R <= 2) liver injury zones across ALT/ULN and ALP/ULN ratios, illustrating classic clinical clusters including Indonesian tropical presentations."
+#| fig-width: 7.5
+#| fig-height: 5.2
+
+par(mar = c(4.6, 4.8, 3.2, 1.5), family = "sans", bg = "white")
+plot(NA, xlim = c(0, 11), ylim = c(0, 32),
+     xlab = "Alkaline Phosphatase Ratio (ALP / ULN)",
+     ylab = "Alanine Aminotransferase Ratio (ALT / ULN)",
+     main = "R-Factor Biochemical Landscape of Liver Injury",
+     cex.lab = 1.05, cex.main = 1.15, las = 1, bty = "l")
+
+# Shaded injury zones
+# Hepatocellular: R >= 5 (y >= 5x)
+polygon(c(0, 0, 6.4), c(0, 32, 32),
+        col = adjustcolor("#E76F51", alpha.f = 0.16), border = NA)
+# Mixed: 2 < R < 5 (2x < y < 5x)
+polygon(c(0, 6.4, 11, 11), c(0, 32, 32, 22),
+        col = adjustcolor("#E9C46A", alpha.f = 0.22), border = NA)
+# Cholestatic: R <= 2 (y <= 2x)
+polygon(c(0, 11, 11), c(0, 22, 0),
+        col = adjustcolor("#2A9D8F", alpha.f = 0.16), border = NA)
+
+# Reference grid
+abline(h = seq(5, 30, 5), col = "gray88", lty = 3)
+abline(v = seq(2, 10, 2), col = "gray88", lty = 3)
+
+# Boundary lines R = 5 and R = 2
+x_r5 <- seq(0, 6.4, length.out = 100)
+lines(x_r5, 5 * x_r5, col = "#C1121F", lwd = 2.2, lty = 2)
+x_r2 <- seq(0, 11, length.out = 100)
+lines(x_r2, 2 * x_r2, col = "#1D3557", lwd = 2.2, lty = 2)
+
+# Zone labels
+text(2.1, 30.2, "HEPATOCELLULAR (R >= 5)", col = "#9B2226", font = 2, cex = 0.9)
+text(8.4, 28.5, "MIXED\n(2 < R < 5)", col = "#9C6644", font = 2, cex = 0.9)
+text(8.2, 11.5, "CHOLESTATIC (R <= 2)", col = "#1D3557", font = 2, cex = 0.9)
+
+# Boundary annotations
+text(5.2, 24.5, "R = 5", col = "#C1121F", font = 2, srt = 62, cex = 0.85)
+text(9.5, 18.0, "R = 2", col = "#1D3557", font = 2, srt = 35, cex = 0.85)
+
+# Clinical clusters
+pts_x <- c(1.1, 1.8, 1.5, 3.8, 6.8, 8.8, 1.4)
+pts_y <- c(27.5, 19.5, 11.5, 12.0, 3.5, 2.2, 4.2)
+pts_col <- c("#9B2226", "#D62828", "#E76F51", "#B5651D", "#264653", "#2A9D8F", "#6D597A")
+pts_lab <- c("Shock Liver / APAP\n(Extreme Zone 3)",
+             "Acute Viral (HAV/HBV)\n& Severe Dengue",
+             "OAT DILI (INH/PZA)\n& Autoimmune",
+             "Mixed DILI\n(Amox-Clav / Herbals)",
+             "Biliary Obstruction\n& Weil Leptospirosis",
+             "PBC / PSC &\nInfiltrative Disease",
+             "Alcoholic Hepatitis\n(AST/ALT >= 2)")
+
+points(pts_x, pts_y, pch = 19, cex = 1.5, col = pts_col)
+points(pts_x, pts_y, pch = 1, cex = 1.5, col = "black", lwd = 1)
+
+# Non-overlapping label placements
+text(1.4, 27.5, pts_lab[1], pos = 4, cex = 0.78, col = "#222222", font = 1)
+text(2.1, 19.5, pts_lab[2], pos = 4, cex = 0.78, col = "#222222", font = 1)
+text(1.8, 11.5, pts_lab[3], pos = 4, cex = 0.78, col = "#222222", font = 1)
+text(4.1, 12.5, pts_lab[4], pos = 4, cex = 0.78, col = "#222222", font = 1)
+text(6.8, 5.5,  pts_lab[5], pos = 3, cex = 0.78, col = "#222222", font = 1)
+text(8.8, 0.3,  pts_lab[6], pos = 3, cex = 0.78, col = "#222222", font = 1)
+text(1.7, 4.0,  pts_lab[7], pos = 4, cex = 0.78, col = "#222222", font = 1)
+```
+
+```{r}
+#| label: fig-enzyme-kinetics
+#| fig-cap: "Kinetic time-course (Days 0 to 14) differentiating ischemic hepatitis (rapid massive AST/ALT spike with >50% decline by 72 h and extreme LDH), acute viral hepatitis (sustained hepatocellular plateau), and extrahepatic biliary obstruction (progressive ALP and bilirubin climb)."
+#| fig-width: 7.5
+#| fig-height: 4.8
+
+par(mar = c(4.6, 4.8, 3.2, 1.5), family = "sans", bg = "white")
+days <- seq(0, 14, by = 0.25)
+
+# Ischemic hepatitis (Shock liver): rapid spike Day 1-2, rapid exponential washout
+shock_alt <- 55 * exp(-((days - 1.5)^2) / (ifelse(days < 1.5, 0.45, 5.5))) + 1.2
+
+# Acute viral hepatitis: rises Days 1-4, prolonged plateau, slow resolution
+viral_alt <- 28 / (1 + exp(-1.2 * (days - 2.2))) * exp(-0.045 * pmax(0, days - 6)) + 1
+
+# Biliary obstruction: progressive ALP/Bilirubin climb
+biliary_alp <- 1 + 8.5 * (1 - exp(-0.22 * days))
+
+plot(days, shock_alt, type = "l", lwd = 2.8, col = "#C1121F",
+     xlim = c(0, 14), ylim = c(0, 62),
+     xlab = "Time Since Acute Insult or Symptom Onset (Days)",
+     ylab = "Fold Elevation Above Upper Limit of Normal (x ULN)",
+     main = "Temporal Enzyme Kinetics in Acute Hepatobiliary Syndromes",
+     cex.lab = 1.05, cex.main = 1.15, las = 1, bty = "l")
+
+abline(h = seq(10, 60, 10), col = "gray90", lty = 3)
+abline(v = seq(2, 14, 2), col = "gray90", lty = 3)
+
+lines(days, viral_alt, lwd = 2.8, col = "#1D3557", lty = 1)
+lines(days, biliary_alp, lwd = 2.8, col = "#2A9D8F", lty = 2)
+
+# Key kinetic annotations
+points(1.5, 56.2, pch = 19, col = "#C1121F", cex = 1.2)
+text(2.0, 56.5, "Shock Liver Peak (24-48 h)\nAST/ALT >25-50x ULN; LDH >50x ULN\nRapid >50% drop in 48-72 h",
+     pos = 4, cex = 0.78, col = "#9B2226")
+
+points(6.5, 28.2, pch = 19, col = "#1D3557", cex = 1.2)
+text(6.5, 31.0, "Acute Viral Hepatitis (ALT)\nSustained plateau (10-30x ULN)\nALT/LDH > 5",
+     pos = 3, cex = 0.78, col = "#1D3557")
+
+points(11.5, 8.8, pch = 19, col = "#2A9D8F", cex = 1.2)
+text(8.0, 11.8, "Biliary Obstruction (ALP & Direct Bili)\nGradual climb (3-10x ULN)",
+     pos = 4, cex = 0.78, col = "#1F6F64")
+
+legend("topright",
+       legend = c("Ischemic Hepatitis (AST/ALT)",
+                  "Acute Viral Hepatitis (ALT)",
+                  "Biliary Obstruction (ALP / Bilirubin)"),
+       col = c("#C1121F", "#1D3557", "#2A9D8F"),
+       lwd = 2.8, lty = c(1, 1, 2), bty = "n", cex = 0.85)
+```
+
+## Clinical Presentation, Symptom Triage, Reporting Templates, and Diagnostic Workflow {#sec-hpb-workflow}
+
+Patients with hepatopancreatobiliary disease rarely present with an isolated laboratory number; they arrive with symptom constellations---jaundice, pruritus, dark urine, pale stools, epigastric or RUQ pain, fever, or unexplained fatigue---that immediately narrow the anatomical compartment. Scleral icterus becomes clinically visible when serum total bilirubin exceeds **2.5--3.0 mg/dL**, typically appearing beneath the tongue and in the elastin-rich conjunctivae before skin discoloration [@harrison_2022]. **Pruritus** is the hallmark of cholestasis (mediated by autotaxin-generated lysophosphatidic acid and retained bile salts), whereas **severe colicky RUQ pain radiating to the right scapula** points toward biliary obstruction or gallstone passage.
+
+In Indonesian inpatient wards and district hospitals, fever accompanying jaundice or transaminitis must always broaden the differential beyond viral hepatitis and cholangitis to include **severe dengue (dengue-expanded syndrome)**, **icteric leptospirosis (Weil syndrome)**, **severe *Plasmodium falciparum* malaria**, and **enteric (typhoid) hepatitis** [@who_dengue_2009; @haake_2015; @who_malaria_2023]. Structured documentation prevents diagnostic anchoring and ensures that urgent imaging, toxin withdrawal, and synthetic-function surveillance are never overlooked.
+
+::: {.panel-tabset}
+
+### Abnormal Liver Chemistries Consult Note
+```text
+ABNORMAL LIVER CHEMISTRIES — STRUCTURED CONSULTATION NOTE
+1. EMERGENCY TRIAGE:
+   - Encephalopathy (West Haven Grade): [0 / I / II / III / IV]
+   - Synthetic Function: INR [___], Albumin [___] g/dL, Total/Direct Bili [___/___] mg/dL
+   - Acute Liver Failure Criteria (INR >= 1.5 + Encephalopathy, no cirrhosis): [NO / YES -> ICU]
+   - Cholangitis Red Flags (Charcot triad / Reynolds pentad): [ABSENT / PRESENT -> Urgent ERCP]
+
+2. BIOCHEMICAL PATTERN & EXTRAHEPATIC EXCLUSION:
+   - AST [___] U/L, ALT [___] U/L (ULN: [___]), ALP [___] U/L (ULN: [___]), GGT [___] U/L
+   - R-Factor = (ALT/ULN_ALT) / (ALP/ULN_ALP) = [___] -> [Hepatocellular >=5 | Mixed 2-5 | Cholestatic <=2]
+   - De Ritis Ratio (AST/ALT): [___]; ALT/LDH Ratio (if >1,000 U/L): [___]
+   - Extrahepatic Screen: CK [___] U/L (muscle), GGT [___] U/L (confirms hepatic ALP)
+
+3. EXPOSURE & TROPICAL/INFECTIOUS AUDIT:
+   - Drugs (last 90 d): [OAT (INH/RIF/PZA) / Acetaminophen / Antibiotics / Anticonvulsants / None]
+   - Herbals / Jamu / Alcohol (g/day): [___]
+   - Tropical Context (if febrile): [Dengue NS1/IgM | Leptospira | Malaria smear/RDT | Typhoid]
+
+4. DIAGNOSTIC & ACTION PLAN:
+   - Immediate Toxin Withdrawal: [Hold suspected DILI agent; avoid NSAIDs; APAP <=2 g/d or hold]
+   - Imaging: [Abdominal USG ordered to assess biliary dilation, steatosis, cirrhosis, portal vein]
+   - Etiologic Serology: [HBsAg, anti-HBc, anti-HCV, anti-HAV IgM; Iron/TSAT, Ceruloplasmin/AIH if indicated]
+   - Follow-up Labs: [Repeat INR, Bili, AST/ALT in ___ h/days]
+```
+
+### Jaundice Workup & Urgent Biliary Imaging Order
+```text
+JAUNDICE WORKUP & URGENT BILIARY IMAGING REQUEST
+1. HYPERBILIRUBINEMIA FRACTIONATION:
+   - Total Bilirubin: [___] mg/dL | Direct (Conjugated): [___] mg/dL ([___]% of total)
+   - Indirect (Unconjugated): [___] mg/dL | Urine Bilirubin: [Pos/Neg] | Stool Color: [Normal/Acholic]
+   - Classification: [Pre-hepatic Unconjugated (<20% direct) | Hepatocellular/Cholestatic Conjugated]
+
+2. TARGETED LAB TRIAGE:
+   - If Unconjugated: Reticulocyte count [___]%, LDH [___], Haptoglobin [___], Peripheral Smear [___],
+     Malaria smear [___], G6PD [___] (consider Gilbert if hemolysis negative & normal enzymes).
+   - If Conjugated: R-factor [___], GGT [___], INR [___] (If INR >1.5 & cholestatic -> Give Vit K 10 mg IV,
+     recheck INR at 24 h [Koller Test]).
+
+3. ABDOMINAL ULTRASOUND (USG) CLINICAL REQUEST:
+   - Clinical Question: Rule out extrahepatic biliary obstruction (CBD >6-8 mm or >10 mm post-cholecystectomy),
+     intrahepatic ductal dilation, choledocholithiasis, pancreatic head mass, gallbladder wall thickening,
+     or parenchymal cirrhosis/ascites.
+   - Urgency: [STAT (<6 h) if febrile/cholangitis/hypotensive | Urgent (<24-48 h) if painless/stable]
+   - Escalation Pathway: If USG shows dilated ducts or high suspicion of stone/stricture -> [MRCP / ERCP].
+```
+
+### Non-Invasive Fibrosis Triage Note
+```text
+NON-INVASIVE FIBROSIS TRIAGE & CIRRHOSIS SURVEILLANCE NOTE
+1. INDICATION & ETIOLOGY:
+   - Chronic Liver Disease Risk: [MASLD/T2DM/Obesity | Chronic HBV | Chronic HCV | Alcohol | Other]
+   - Age: [___] yr | AST: [___] U/L (ULN: [___]) | ALT: [___] U/L | Platelets: [___] x10^9/L
+
+2. TIER 1 BLOOD-BASED SCORES:
+   - FIB-4 = (Age x AST) / (Platelets x sqrt(ALT)) = [___]
+     * Cutoff (<65 yr): <1.3 Low Risk | 1.3-2.67 Indeterminate | >2.67 High Risk
+     * Cutoff (>=65 yr): <2.0 Low Risk | 2.0-2.67 Indeterminate | >2.67 High Risk
+   - APRI = [(AST/ULN) / Platelets] x 100 = [___] (<0.5 Low | >1.0-1.5 Significant/Cirrhosis Risk)
+
+3. TIER 2 ELASTOGRAPHY (VCTE / FIBROSCAN) & CONFOUNDER AUDIT:
+   - Fasting >=3 hours confirmed? [YES/NO] | ALT <5x ULN? [YES/NO]
+   - Right heart failure / hepatic congestion excluded? [YES/NO] | Extrahepatic cholestasis excluded? [YES/NO]
+   - Result: LSM [___] kPa (IQR/Med [___]%, must be <30%); CAP [___] dB/m
+   - Baveno VII cACLD / CSPH Rule: [<10 kPa rules out cACLD | >15 kPa rules in cACLD | >=25 kPa rules in CSPH]
+
+4. PREVENTIVE & SURVEILLANCE PLAN:
+   - If cACLD / Cirrhosis Confirmed: Q6M Abdominal USG +/- AFP for HCC surveillance; Baveno VII NSBB/EGD triage.
+   - Immunizations Audited: [HAV | HBV | Pneumococcal | Influenza].
+```
+
+### Pancreatic Enzyme & Hepatic Drug Safety Audit
+```text
+ASYMPTOMATIC ELEVATED AMYLASE/LIPASE & HEPATIC MEDICATION AUDIT
+1. PANCREATIC ENZYME INTERPRETATION:
+   - Lipase: [___] U/L ([___]x ULN) | Amylase: [___] U/L ([___]x ULN)
+   - Typical Epigastric Pain Radiating to Back? [YES / NO] -> Acute Pancreatitis requires >=2 of 3 criteria
+     (typical pain, enzymes >=3x ULN, characteristic imaging). DO NOT diagnose pancreatitis on <3x ULN alone.
+   - Non-Pancreatic Confounders: [CKD / Reduced eGFR | DKA | Bowel Ischemia/Perforation | Parotitis |
+     Macroamylasemia (check urine amylase/creatinine clearance ratio <1%)]
+
+2. HEPATIC MEDICATION SAFETY AUDIT (IF CIRRHOSIS / ACUTE INJURY):
+   - Child-Pugh Class: [A / B / C] (Score: [___]) | Active Alcohol Use: [YES / NO]
+   - Analgesics: Acetaminophen capped at <=2 g/day (hold if acute severe hepatitis/ALF); ALL NSAIDs STOPPED.
+   - Sedatives / Opioids: Avoid benzodiazepines & long-acting opioids (encephalopathy risk).
+   - Statins: [CONTINUE if MASLD or compensated Child-Pugh A/B; HOLD if decompensated Child-Pugh C or ALF]
+   - Empiric Hepatoprotectors (Curcumin/Silymarin/UDCA): [Discontinue if no evidence-based indication;
+     prioritize etiologic therapy].
+```
+
+:::
+
+```{mermaid}
+%%| label: fig-hpb-master-workflow
+%%| fig-cap: "Master bedside diagnostic workflow for abnormal liver chemistries and jaundice, integrating emergency triage, R-factor classification, extrahepatic exclusion, and first-line abdominal ultrasonography."
+flowchart LR
+    A["Abnormal Liver Tests<br/>or Jaundice"] --> B["Emergency Screen<br/>ALF or Cholangitis"]
+    B -->|"INR >= 1.5 + HE<br/>or Sepsis"| C["Immediate ICU<br/>or Urgent ERCP"]
+    B -->|"Hemodynamically<br/>Stable"| D["Fractionate Bili<br/>& Compute R-Factor"]
+    D -->|"Unconjugated Bili<br/>Normal Enzymes"| E["Hemolysis Panel<br/>vs Gilbert Syndrome"]
+    D -->|"R >= 5<br/>Hepatocellular"| F["Check CK & Meds<br/>Viral / Tropical / Tox"]
+    D -->|"R <= 2 or Mixed<br/>Cholestatic"| G["Confirm GGT<br/>STAT Abdominal USG"]
+    G -->|"Dilated Ducts"| H["Extrahepatic Block<br/>MRCP or ERCP"]
+    G -->|"Normal Ducts"| I["Intrahepatic Cause<br/>DILI / Sepsis / PBC"]
+```
+
+## Pathophysiological Classification and Syndromic Differentiation {#sec-hpb-classification}
+
+### Navigation Map Across the Hepatopancreatobiliary Curriculum
+
+This foundation chapter establishes universal physiological and laboratory triage rules that feed directly into the dedicated disease chapters of `part: Gastroenterohepatology`:
+
+* **Cirrhosis and Portal Hypertension (`cirrhosis_portal_hypertension.qmd`):** Detailed staging (Child--Pugh, MELD 3.0), ascites/SBP, hepatic encephalopathy, hepatorenal syndrome, and Baveno VII variceal prophylaxis.
+* **Viral Hepatitis and Acute Liver Failure (`viral_hepatitis_alf.qmd`):** Serological decoding of HAV--HEV, HBV/HCV antiviral protocols, and ICU management of ALF (N-acetylcysteine, cerebral edema, transplant criteria).
+* **Pancreatic Disorders (`pancreatitis_disorders.qmd`):** Acute pancreatitis severity scoring, WATERFALL moderate fluid resuscitation [@de_madaria_2022], necrosis management, chronic pancreatitis, and pancreatic neoplasia.
+* **Biliary Tract Disorders (`biliary_tract_disorders.qmd`):** Cholelithiasis, acute cholecystitis, choledocholithiasis, Tokyo Guidelines for acute cholangitis, PBC, and PSC.
+* **Drug-Induced, Alcoholic, Metabolic, and Autoimmune Liver Disease (`dili_alcoholic_masld_autoimmune_liver.qmd`):** RUCAM causality scoring, Indonesian anti-TB DILI rechallenge protocols, severe alcoholic hepatitis, MASLD/MASH pharmacotherapy, Wilson disease, hemochromatosis, and AIH.
+* **Upper GI Bleeding (`upper_gi_bleeding.qmd`) & Structural Diagnostics (`abdominal_exam.qmd`, `abdominal_usg.qmd`, `abdominal_imaging.qmd`, `ercp.qmd`, `eus.qmd`):** Physical examination, acute variceal hemorrhage, and technical procedural imaging.
+
+### Comprehensive Classification of Hyperbilirubinemia
+
+Fractionating total bilirubin into **indirect (unconjugated)** and **direct (conjugated)** fractions immediately localizes the pathophysiological defect along the heme-to-bile axis [@harrison_2022; @PK_2018]:
+
+1. **Predominantly Unconjugated (Indirect) Hyperbilirubinemia (Direct fraction $<20\%$ of total):**
+   * **Overproduction (Pre-hepatic):** Intravascular or extravascular hemolysis (including *Plasmodium falciparum* malaria, G6PD deficiency, autoimmune hemolytic anemia, prosthetic valves), ineffective erythropoiesis (megaloblastic anemia, thalassemia major), or resorption of large hematomas. Serum total bilirubin rarely exceeds **4--5 mg/dL** in pure hemolysis if hepatic conjugation is intact.
+   * **Impaired Hepatic Uptake:** Drugs competing for OATP1B1/1B3 (notably **rifampicin**, probenecid) or portosystemic shunting.
+   * **Impaired Glucuronidation (UGT1A1 Defects):** **Gilbert syndrome** (benign autosomal recessive promoter polymorphism reducing UGT1A1 activity to ~30%; affects 5--10% of the population; total bilirubin fluctuates between 1.5 and 4.0 mg/dL during fasting, febrile illness, dehydration, or stress, with completely normal AST, ALT, ALP, and reticulocytes); **Crigler--Najjar syndrome** Type I (complete UGT1A1 absence; fatal neonatal kernicterus without phototherapy/transplant) and Type II (partial deficiency responsive to phenobarbital induction).
+2. **Predominantly Conjugated (Direct) Hyperbilirubinemia (Direct fraction $>20\text{--}50\%$ of total; bilirubinuria present):**
+   * **Hepatocellular Dysfunction:** Acute or chronic hepatitis (viral, alcoholic, ischemic, DILI, dengue, sepsis) impairing canalicular MRP2 export alongside parenchymal necrosis.
+   * **Intrahepatic Cholestasis (Non-dilated ducts on USG):** Cholestatic DILI (amoxicillin-clavulanate, anabolic steroids, herbal *jamu*), sepsis-associated cholestasis, **icteric leptospirosis (Weil syndrome)**, malarial hepatopathy, primary biliary cholangitis (PBC), intrahepatic cholestasis of pregnancy (ICP), total parenteral nutrition (TPN), and infiltrative malignancies or amyloidosis.
+   * **Extrahepatic Biliary Obstruction (Dilated ducts on USG):** Choledocholithiasis, pancreatic head adenocarcinoma, cholangiocarcinoma, ampullary carcinoma, Mirizzi syndrome, and benign strictures.
+   * **Inherited Canalicular Excretion Defects (Normal AST/ALT/ALP):** **Dubin--Johnson syndrome** (autosomal recessive *MRP2* mutation; black melanin-like pigmented liver on biopsy; total bilirubin 2--5 mg/dL) versus **Rotor syndrome** (autosomal recessive *OATP1B1/1B3* co-deficiency impairing hepatic reuptake; non-pigmented liver; elevated urinary total coproporphyrin).
+
+### Stratification of Transaminase Elevation (Including the Indonesian Tropical Spectrum)
+
+The magnitude of AST/ALT elevation narrows the differential dramatically [@kwo_2017]:
+
+* **Mild-to-Moderate Elevation ($<5\times\text{ULN}$):** MASLD/MASH (typically ALT $>$ AST), chronic HBV or HCV, alcoholic liver disease (AST $>$ ALT, rarely $>300\text{ U/L}$), compensated cirrhosis, celiac disease, thyroid dysfunction, hemochromatosis, Wilson disease, and mild DILI.
+* **Marked Elevation ($5\text{--}15\times\text{ULN}$):** Acute viral hepatitis (early or resolving phase), autoimmune hepatitis flare, idiosyncratic DILI (including **anti-TB OAT: isoniazid, pyrazinamide, rifampicin**), acute biliary obstruction (transient 24--48 h spike from sudden intraductal pressure!), **enteric (typhoid) hepatitis**, and moderate **dengue hepatopathy**.
+* **Extreme Transaminitis ($>15\times\text{ULN}$ or $>1,000\text{ U/L}$):** A concise, high-yield differential governs this medical emergency:
+  1. **Ischemic hepatitis ("shock liver"):** Hypotension, cardiogenic shock, acute heart failure, or severe hypoxemia; rapid rise and rapid fall; **ALT/LDH $<1.5$** [@cassidy_1994_alt_ldh].
+  2. **Acute toxic injury / Acetaminophen overdose:** Zone 3 necrosis with early INR elevation and metabolic acidosis.
+  3. **Acute viral hepatitis (HAV, HBV, HEV) or acute reactivation of chronic HBV:** Sustained plateau; **ALT/LDH $>5$**.
+  4. **Acute common bile duct stone passage:** Sudden severe RUQ pain with transaminases spiking $>1,000\text{ U/L}$ that plunge within 48 hours as biliary ALP/bilirubin rise.
+  5. **Autoimmune hepatitis (acute severe presentation) or acute Budd--Chiari syndrome.**
+  6. **Severe Dengue Hepatitis (*Dengue-Expanded Syndrome*):** A vital Indonesian ward diagnosis! In severe dengue, **AST frequently exceeds ALT** (due to combined hepatocyte necrosis and skeletal/cardiac myocyte injury) and can surge $>1,000\text{--}5,000\text{ U/L}$, signaling high risk for ALF, plasma leakage, and mortality [@who_dengue_2009; @samanta_2015_dengue].
+
+## Comparative Diagnostic Matrices {#sec-hpb-matrices}
+
+Distinguishing cellular injury from synthetic failure, and separating true hepatic enzyme elevation from extrahepatic mimics, is the cornerstone of cost-effective hepatology---especially in Indonesian regional hospitals where specialized autoimmune panels, ceruloplasmin, and MRCP require referral.
+
+: Functional Classification of Routine Hepatopancreatobiliary Laboratory Tests {#tbl-hpb-lab-matrix .striped .hover tbl-colwidths="[18,16,22,22,22]"}
+
+| Test / Marker | Physiological Category | Primary Tissue Source & Half-Life | Key Diagnostic Pattern | Major Extrahepatic Mimics / Confounders |
+|---|---|---|---|---|
+| **ALT (SGPT)** | Hepatocellular injury | Hepatocyte cytosol (highly liver-specific); $t_{1/2} \approx 47\text{ h}$ | Elevated in viral, MASLD, DILI, shock liver; ALT $>$ AST in non-alcoholic injury | Severe rhabdomyolysis, polymyositis, extreme endurance exercise, celiac disease |
+| **AST (SGOT)** | Hepatocellular injury | Liver (cytosol + mitochondria), skeletal muscle, myocardium, RBCs; $t_{1/2} \approx 17\text{ h}$ | AST/ALT $\ge 2$ in alcohol, cirrhosis, dengue, muscle; peaks earlier in ischemia | Myocardial infarction, rhabdomyolysis (check CK), hemolysis, hypothyroidism, **macro-AST** |
+| **ALP** | Cholestasis / canalicular induction | Bile duct epithelium, bone osteoblasts, placenta, intestine; $t_{1/2} \approx 7\text{ d}$ | Rises 1--2 days after biliary obstruction or infiltrative disease (new synthesis) | Bone disease (Paget, metastases, fractures), pregnancy (3rd trimester), adolescent growth |
+| **GGT** | Cholestasis / microsomal induction | Biliary epithelium, kidney, pancreas (absent in bone); $t_{1/2} \approx 3\text{--}4\text{ d}$ | Confirms hepatic origin of elevated ALP; sensitive to alcohol & CYP inducers | Phenytoin, carbamazepine, rifampicin, alcohol (isolated GGT rise without liver disease) |
+| **PT / INR** | **Acute** synthetic function | Hepatic synthesis of Factors II, V, VII, X (Factor VII $t_{1/2} \approx 4\text{--}6\text{ h}$) | Rapid rise in ALF; prognosis in MELD & Child--Pugh | **Cholestatic vitamin K deficiency** (corrects with Koller test), warfarin, DIC |
+| **Albumin** | **Chronic** synthetic function | Exclusive hepatic synthesis; $t_{1/2} \approx 20\text{ d}$ | Low ($<3.5\text{ g/dL}$) indicates cirrhosis or chronic malnutrition | Nephrotic syndrome, protein-losing enteropathy, systemic inflammation/sepsis |
+| **Lipase / Amylase** | Pancreatic acinar injury | Lipase: pancreas (renal tubular reabsorption); Amylase: pancreas + salivary | $\ge 3\times\text{ULN}$ + typical pain diagnoses acute pancreatitis [@tenner_2024_acg] | CKD (eGFR $<30$), DKA, bowel ischemia/perforation, parotitis (amylase), **macroamylasemia** |
+
+Non-invasive liver disease assessment (NILDA) has largely replaced routine liver biopsy for fibrosis staging in MASLD, chronic HBV, and chronic HCV [@easl_2021_nit; @sterling_2024_aasld; @sterling_2024_elastography]. However, **vibration-controlled transient elastography (VCTE / FibroScan)** measures *mechanical stiffness* (in kilopascals, kPa), not collagen directly. Any condition that increases intrahepatic turgor---fluid congestion, inflammation, biliary pressure, or postprandial splanchnic inflow---will falsely inflate stiffness readings into the cirrhotic range.
+
+: Comparative Matrix of Non-Invasive Liver Fibrosis Modalities and False-Positive Confounders {#tbl-fibrosis-modalities .striped .hover tbl-colwidths="[16,20,20,22,22]"}
+
+| Modality | Components / Mechanism | Rule-Out / Rule-In Cutoffs (F3--F4) | Indonesian Access & Cost Reality | Critical Confounders & Pitfalls |
+|---|---|---|---|---|
+| **FIB-4 Index** | Age, AST, ALT, Platelets | $<1.3$ rule-out ($<2.0$ if age $\ge 65$); $>2.67$ high risk [@mcpherson_2017_fib4] | **Universal (Puskesmas to RSUD); free** from routine CBC/LFT | Age extremes ($<35$ yr underestimates; $\ge 65$ yr overestimates), non-hepatic thrombocytopenia (ITP, dengue) |
+| **APRI Score** | AST/ULN, Platelets | $<0.5$ rule-out; $>1.0\text{--}1.5$ significant fibrosis/cirrhosis [@wai_2003_apri] | **Universal; free**; endorsed by WHO for HBV/HCV in LMICs | Acute hepatitis flare (AST spike falsely elevates APRI), dengue thrombocytopenia |
+| **NAFLD Fibrosis Score (NFS)** | Age, BMI, IFG/DM, AST/ALT, Plt, Albumin | $<-1.455$ rule-out; $>0.676$ high risk | Free (requires albumin & BMI); MASLD-specific | Performs poorly in extreme obesity and age $\ge 65$ yr |
+| **ELF Score** | Hyaluronic acid, PIIINP, TIMP-1 | $<7.7$ low risk; $\ge 9.8$ advanced fibrosis; $\ge 11.3$ cirrhosis | Very limited (private tertiary labs only; out-of-pocket) | Systemic fibrotic/inflammatory states (rheumatoid arthritis, renal fibrosis) |
+| **VCTE (FibroScan)** | Shear-wave velocity (50 Hz) -> LSM (kPa) & CAP (dB/m) | Baveno VII: $<10\text{ kPa}$ rules out cACLD; $>15\text{ kPa}$ rules in cACLD; $\ge 25\text{ kPa}$ rules in CSPH [@de_franchis_2022] | Tertiary/provincial hospitals (RSUP/select RSUD); often not fully covered by BPJS | **False-positive stiffness:** non-fasting ($<3\text{ h}$), **right heart failure/hepatic congestion**, **acute hepatitis (ALT $>5\times\text{ULN}$)**, extrahepatic cholestasis, ascites^a^ |
+| **MR Elastography (MRE)** | MRI acoustic shear waves across whole liver | $\ge 3.6\text{ kPa}$ advanced fibrosis (F3); $\ge 4.7\text{ kPa}$ cirrhosis (F4) | Rare (national referral centers only); high cost | Severe hepatic iron overload (hemochromatosis causes signal dropout), claustrophobia |
+
+^a^ Standard VCTE cannot propagate shear waves through perihepatic ascites; severe obesity requires the XL probe to maintain an interquartile range-to-median ratio ($\text{IQR/Med}$) $<30\%$.
+
+## Quantitative HPB Foundations and Four Worked Bedside Equations {#sec-hpb-equations}
+
+Quantitative bedside indices turn qualitative impressions into reproducible clinical decisions. Four core equations anchor daily hepatology practice.
+
+### 1. The $R$-Factor Equation (Pattern Classification)
+
+First formalized by the Council for International Organizations of Medical Sciences (CIOMS) for drug-induced liver injury and now applied universally to abnormal liver chemistries [@chalasani_2021_dili; @kwo_2017], the $R$-factor normalizes ALT and ALP to each laboratory's upper limit of normal (ULN):
+
+$$R = \frac{\text{ALT} / \text{ULN}_{\text{ALT}}}{\text{ALP} / \text{ULN}_{\text{ALP}}}$$
+
+* **$R \ge 5.0$:** Hepatocellular injury.
+* **$2.0 < R < 5.0$:** Mixed hepatocellular--cholestatic injury.
+* **$R \le 2.0$:** Cholestatic injury.
+
+**Worked Bedside Example:** A 52-year-old woman develops jaundice 3 weeks after taking amoxicillin-clavulanate for a dental abscess. Labs show $\text{ALT} = 105\text{ U/L}$ ($\text{ULN} = 35\text{ U/L}$) and $\text{ALP} = 480\text{ U/L}$ ($\text{ULN} = 120\text{ U/L}$).
+
+1. Compute the ALT ratio: $105 / 35 = 3.0$.
+2. Compute the ALP ratio: $480 / 120 = 4.0$.
+3. Divide: $R = 3.0 / 4.0 = 0.75$.
+
+Because $R = 0.75$ ($\le 2.0$), this is a **cholestatic pattern**, mandating immediate abdominal USG to exclude biliary obstruction before diagnosing cholestatic DILI.
+
+### 2. De Ritis Ratio ($\text{AST}/\text{ALT}$) and the $\text{ALT}/\text{LDH}$ Ratio
+
+$$\text{De Ritis Ratio} = \frac{\text{AST}}{\text{ALT}}, \qquad \text{ALT/LDH Ratio} = \frac{\text{ALT (U/L)}}{\text{LDH (U/L)}}$$
+
+In most acute viral hepatitides and MASLD, cytosolic ALT exceeds AST ($\text{AST}/\text{ALT} < 1$). Conversely, an **$\text{AST}/\text{ALT} \ge 2.0$** strongly favors **alcoholic liver disease** through a classic dual biochemical mechanism: alcohol induces **pyridoxal 5'-phosphate (vitamin $\text{B}_6$) deficiency** (which impairs hepatic ALT synthesis far more than AST synthesis) while directly injuring hepatocyte **mitochondria** (releasing mitochondrial AST isoenzymes) [@harrison_2022]. Other key causes of $\text{AST} > \text{ALT}$ include **progression to cirrhosis** (reduced sinusoidal clearance of AST), **severe dengue hepatopathy**, **Wilson disease**, and **skeletal/cardiac muscle injury**.
+
+When transaminases exceed $1,000\text{ U/L}$, the **$\text{ALT}/\text{LDH}$ ratio** rapidly separates **ischemic hepatitis** from **acute viral hepatitis** [@cassidy_1994_alt_ldh]. Because ischemic hypoxia triggers massive release of ubiquitous cytoplasmic LDH from Zone 3 hepatocytes (and often concomitant hypoperfused muscle/myocardium), an **$\text{ALT}/\text{LDH} < 1.5$** strongly supports ischemic ("shock") liver (sensitivity ~94%, specificity ~84%), whereas **$\text{ALT}/\text{LDH} > 5.0$** favors acute viral or toxic hepatitis.
+
+**Worked Bedside Example:** A 67-year-old man with acute decompensated heart failure and transient hypotension (MAP 52 mmHg for 4 hours) develops $\text{AST} = 3,200\text{ U/L}$, $\text{ALT} = 2,400\text{ U/L}$, and $\text{LDH} = 4,800\text{ U/L}$.
+
+1. De Ritis ratio: $3,200 / 2,400 = 1.33$ (AST $>$ ALT, typical in early ischemic necrosis).
+2. $\text{ALT}/\text{LDH}$ ratio: $2,400 / 4,800 = 0.50$.
+
+An $\text{ALT}/\text{LDH}$ of $0.50$ ($<1.5$) confirms **ischemic hepatitis**, directing management toward hemodynamic optimization rather than invasive hepatology workup.
+
+### 3. APRI and FIB-4 Non-Invasive Fibrosis Equations
+
+In resource-variable settings across Indonesia, two free, blood-based scores serve as the Tier 1 gateway to fibrosis triage [@wai_2003_apri; @sterling_2006_fib4; @easl_2021_nit]:
+
+$$\text{APRI} = \frac{\text{AST} / \text{ULN}_{\text{AST}}}{\text{Platelets (}10^9\text{/L)}} \times 100, \qquad \text{FIB-4} = \frac{\text{Age (yr)} \times \text{AST (U/L)}}{\text{Platelets (}10^9\text{/L)} \times \sqrt{\text{ALT (U/L)}}}$$
+
+**Worked Bedside Example:** A 58-year-old man with type 2 diabetes and hepatic steatosis on USG has $\text{AST} = 64\text{ U/L}$ ($\text{ULN} = 40\text{ U/L}$), $\text{ALT} = 64\text{ U/L}$, and platelets $= 120 \times 10^9\text{/L}$ ($120,000/\mu\text{L}$).
+
+1. Compute APRI: $\text{AST}/\text{ULN} = 64 / 40 = 1.60$. Thus, $\text{APRI} = (1.60 / 120) \times 100 = 1.33$ (exceeds the $1.0$ threshold, indicating high probability of significant fibrosis/cirrhosis).
+2. Compute FIB-4: $\sqrt{64} = 8$. Numerator $= 58 \times 64 = 3,712$. Denominator $= 120 \times 8 = 960$. Thus, $\text{FIB-4} = 3,712 / 960 = 3.87$.
+
+Because $\text{FIB-4} = 3.87$ ($>2.67$), this patient is **high risk for advanced fibrosis (F3--F4)** and requires direct hepatology referral for VCTE/FibroScan and cirrhosis evaluation. Remember the **age correction**: in adults aged $\ge 65$ years, raise the FIB-4 rule-out cutoff from **1.3 to 2.0** to prevent excessive false-positive referrals [@mcpherson_2017_fib4].
+
+### 4. The Koller Vitamin K Response Test and SAAG Preview
+
+When a jaundiced patient presents with an elevated INR, administering **10 mg parenteral vitamin $\text{K}_1$ (phytomenadione) IV or SC** and rechecking INR at **24 hours** (the **Koller test**) separates biliary malabsorption from hepatocyte synthetic failure:
+
+$$\text{INR Reduction (\%)} = \frac{\text{INR}_{\text{baseline}} - \text{INR}_{24\text{ h}}}{\text{INR}_{\text{baseline}}} \times 100\%$$
+
+* **Reduction $\ge 30\%$ (or near-normalization):** Indicates **cholestatic vitamin K deficiency** (absence of intestinal bile salts prevented micellar absorption of fat-soluble vitamin K, while hepatocyte synthetic machinery remains intact).
+* **Reduction $<30\%$ (minimal response):** Indicates **true hepatocellular synthetic failure** (cirrhosis or ALF).
+
+**Worked Bedside Example (Koller Test & SAAG Preview):** A 61-year-old man with painless obstructive jaundice from a pancreatic head mass has baseline $\text{INR} = 2.8$. Twenty-four hours after 10 mg IV phytomenadione, $\text{INR} = 1.3$.
+
+1. Compute reduction: $(2.8 - 1.3) / 2.8 \times 100\% = 1.5 / 2.8 \times 100\% = 53.6\%$. Because $53.6\% \ge 30\%$, coagulopathy was caused by **vitamin K malabsorption**, not liver failure.
+2. **SAAG Preview:** If ascites is present, pair serum and ascitic fluid albumin simultaneously: $\text{SAAG} = \text{Albumin}_{\text{serum}} - \text{Albumin}_{\text{ascites}}$ [@runyon_1992_saag]. For $\text{Albumin}_{\text{serum}} = 3.1\text{ g/dL}$ and $\text{Albumin}_{\text{ascites}} = 1.2\text{ g/dL}$, $\text{SAAG} = 1.9\text{ g/dL}$ ($\ge 1.1\text{ g/dL}$ confirms **portal hypertension** with 97% accuracy via Starling hydrostatic forces; full ascitic workup is detailed in `cirrhosis_portal_hypertension.qmd`).
+
+## Principles of Acute HPB Escalation, Hepatic Drug Dosing, and Preventive Hepatology {#sec-hpb-principles}
+
+### Criteria for Immediate Acute HPB Escalation
+
+Four hepatopancreatobiliary emergencies require immediate escalation to ICU-level monitoring, interventional endoscopy, or surgical consultation:
+
+1. **Acute Liver Failure (ALF):** $\text{INR} \ge 1.5$ **plus** any hepatic encephalopathy (even subtle asterixis or sleep-wake inversion) developing within 26 weeks in a patient without preexisting cirrhosis. Requires ICU admission, hourly neurological checks, blood glucose monitoring (Zone 1 gluconeogenesis failure causes lethal hypoglycemia), early N-acetylcysteine, and hepatology/transplant coordination (`viral_hepatitis_alf.qmd`).
+2. **Acute Ascending Cholangitis:** Fever/chills, jaundice, and RUQ pain (Charcot triad), especially with hypotension or confusion (Reynolds pentad). Initiate broad-spectrum biliary-penetrating IV antibiotics immediately and arrange urgent biliary drainage (ERCP or PTBD; `biliary_tract_disorders.qmd`).
+3. **Ruptured Pyogenic or Amebic Liver Abscess:** Acute peritonitis, right pleural effusion/empyema, or pericardial tamponade (left-lobe abscess) requiring emergency drainage and antimicrobials.
+4. **Acute Variceal Hemorrhage:** Hematemesis or melena in known/suspected cirrhosis requiring restrictive transfusion, vasoactive therapy (octreotide/terlipressin), prophylactic antibiotics, and endoscopy within 12 hours (`upper_gi_bleeding.qmd`).
+
+### Hepatic Pharmacokinetics and Safe Prescribing in Liver Disease
+
+Unlike renal failure---where creatinine clearance provides a linear dosing formula---hepatic drug clearance has no single bedside metric. Instead, safe prescribing rests on **hepatic extraction ratio** and **Child--Pugh class** [@lewis_2013_dosing]:
+
+* **High Hepatic Extraction Drugs ($E_H > 0.7$, flow-dependent):** Drugs such as **propranolol, carvedilol, morphine, verapamil, and lidocaine** undergo massive first-pass metabolism in health. In cirrhosis, portosystemic shunting bypasses the liver entirely, causing **oral bioavailability to surge 2- to 5-fold**. Always start at **25--50% of the standard oral dose** and titrate cautiously.
+* **Low Hepatic Extraction Drugs ($E_H < 0.3$, capacity- and protein-binding-dependent):** Drugs such as **warfarin, phenytoin, diazepam, and theophylline** depend on intrinsic CYP450/glucuronidation enzyme mass and free-fraction binding. As Child--Pugh class worsens from A to C, maintenance doses must be reduced or intervals extended. Drugs cleared via **Phase II glucuronidation** (e.g., **lorazepam, oxazepam, temazepam**) are better preserved than Phase I CYP-metabolized benzodiazepines (diazepam, midazolam), though *all* sedatives risk precipitating hepatic encephalopathy.
+
+Two prescribing rules are non-negotiable across every internal medicine ward:
+
+* **The Analgesic Golden Rule:** **Acetaminophen (paracetamol) is the safest first-line analgesic in cirrhosis when capped at $\le 2\text{ g/day}$** (avoiding active heavy alcohol use or acute liver failure). Conversely, **NSAIDs (ibuprofen, diclofenac, ketorolac, meloxicam, mefenamic acid) are strictly CONTRAINDICATED** in cirrhosis because prostaglandin inhibition precipitates renal afferent vasoconstriction (hepatorenal AKI), sodium retention/diuretic resistance, and variceal or peptic GI hemorrhage [@easl_2018; @lewis_2013_dosing].
+* **Statin Safety in Chronic Liver Disease:** Statins are **safe and beneficial** in patients with MASLD, chronic viral hepatitis, and compensated cirrhosis (Child--Pugh A and selected B), reducing cardiovascular mortality and potentially lowering portal hypertension and HCC risk. Mild baseline transaminase elevation ($<3\times\text{ULN}$) is **not** a contraindication to starting or continuing statins. Hold statins only in **decompensated Child--Pugh C cirrhosis** or **acute liver injury/ALF** [@kwo_2017].
+
+### Preventive Hepatology Immunization Bundle
+
+Any patient diagnosed with chronic liver disease (MASLD with fibrosis, chronic HBV/HCV, alcoholic liver disease, PBC/PSC, or cirrhosis) carries heightened mortality from superimposed hepatotropic or respiratory infections. Audit and complete four core vaccinations early (vaccine responsiveness declines as cirrhosis advances):
+
+1. **Hepatitis A Vaccine (HAV):** Two-dose series (0 and 6--12 months) if anti-HAV IgG negative; prevents fatal acute-on-chronic liver failure from superinfection.
+2. **Hepatitis B Vaccine (HBV):** Standard or high-dose recombinant series if HBsAg and anti-HBs negative.
+3. **Pneumococcal Vaccine:** Sequential PCV (PCV15/PCV20) and/or PPSV23 per national adult schedules; cirrhotic patients have impaired reticuloendothelial clearance of encapsulated bacteria.
+4. **Annual Inactivated Influenza Vaccine:** Reduces winter/seasonal decompensation and ICU admissions.
+
+## Complex Clinical Syndromes, Special Populations, and Indonesian Ward Pitfalls {#sec-hpb-pitfalls}
+
+### Pregnancy-Specific Liver Diseases
+
+Evaluating abnormal liver tests in pregnancy requires immediate attention to **gestational trimester** [@tran_2016_pregnancy]:
+
+* **Hyperemesis Gravidarum (1st Trimester):** Intractable vomiting with ketonuria; mild ALT elevation (typically $<200\text{ U/L}$) resolving with rehydration and thiamine.
+* **Intrahepatic Cholestasis of Pregnancy (ICP; late 2nd--3rd Trimester):** Intense nocturnal **palmoplantar pruritus without primary rash**, elevated **fasting serum bile acids ($\ge 10\text{ }\mu\text{mol/L}$; high fetal stillbirth risk if $\ge 100\text{ }\mu\text{mol/L}$)**, and mild-to-moderate ALT elevation. Treated with **ursodeoxycholic acid (UDCA)** and planned delivery at 36--39 weeks.
+* **HELLP Syndrome (3rd Trimester / Postpartum):** **H**emolysis (schistocytes, elevated LDH), **E**levated **L**iver enzymes, and **L**ow **P**latelets ($<100,000/\mu\text{L}$), usually accompanied by preeclampsia/hypertension; risks hepatic subcapsular hematoma and rupture. Definitive treatment is **expedited delivery**.
+* **Acute Fatty Liver of Pregnancy (AFLP; 3rd Trimester):** Mitochondrial $\beta$-oxidation defect (often fetal LCHAD deficiency) causing microvesicular steatosis and **true acute liver failure**: coagulopathy, **severe hypoglycemia**, lactic acidosis, hyperammonemia, and AKI (Swansea criteria). Requires immediate delivery and ICU support.
+
+### ICU Sepsis-Associated Cholestasis and SSC-CIP
+
+In critically ill ICU patients, lipopolysaccharide (endotoxin) and pro-inflammatory cytokines (TNF-$\alpha$, IL-6) transcriptionally downregulate basolateral **NTCP/OATP** and canalicular **BSEP/MRP2** transporters, producing **sepsis-associated cholestasis** (rising direct bilirubin and ALP with normal biliary ducts on USG) [@marino]. A dreaded, under-recognized ICU complication is **secondary sclerosing cholangitis in critically ill patients (SSC-CIP)** [@ruemmele_2009_ssccip]: because the biliary epithelium relies *exclusively* on the hepatic artery (unlike hepatocytes, which enjoy dual portal-arterial perfusion), prolonged shock, high-dose vasopressors, and high PEEP cause **ischemic cholangiopathy** with biliary casts, persistent refractory cholestasis, and rapid progression to biliary cirrhosis within months.
+
+### The Indonesian Tropical Hepatopathy Triad
+
+In Southeast Asian wards, three endemic infections routinely mimic primary hepatobiliary disease:
+
+* **Severe Dengue Hepatopathy (*Dengue-Expanded Syndrome*):** Characterized by fever, hemoconcentration, thrombocytopenia, and marked transaminitis where **AST characteristically exceeds ALT** (often $500\text{--}5,000\text{ U/L}$) [@who_dengue_2009; @samanta_2015_dengue]. Avoid NSAIDs, aspirin, and excessive hepatotoxic acetaminophen dosing; monitor INR and mental status closely for dengue-induced ALF.
+* **Icteric Leptospirosis (Weil Syndrome):** Following floodwater or agricultural exposure, patients develop fever, calf myalgia, conjunctival suffusion, AKI (often with **hypokalemia** from proximal tubular dysfunction), and **strikingly discordant cholestatic jaundice**: total bilirubin surges to **10--30 mg/dL** (predominantly direct), yet **AST and ALT remain only mildly elevated ($<200\text{ U/L}$)** because spirochetes disrupt hepatocyte intercellular junctions and canalicular transport without widespread hepatocellular necrosis [@haake_2015; @daher_2010].
+* **Severe Malarial Hepatopathy (*Plasmodium falciparum*):** Combines **pre-hepatic unconjugated hyperbilirubinemia** (intravascular hemolysis) with **intrahepatic conjugated cholestasis** (cytoadherence of parasitized erythrocytes in sinusoids), producing mixed hyperbilirubinemia with modest transaminitis ($<3\text{--}5\times\text{ULN}$) and thrombocytopenia [@who_malaria_2023; @bhalla_2006_malaria].
+
+### Macro-Enzymes and VCTE False-Positive Confounders
+
+* **Macro-AST and Macroamylasemia:** Circulating AST or amylase binds to polyclonal immunoglobulins (IgG/IgA), forming high-molecular-weight complexes that cannot be cleared by the kidneys or reticuloendothelial system. Suspect **macro-AST** in an asymptomatic patient with isolated, persistent AST elevation (normal ALT, CK, LDH, and USG); confirm via polyethylene glycol (PEG) precipitation. Suspect **macroamylasemia** when serum amylase is persistently elevated with **normal serum lipase** and **low urinary amylase**; confirm by calculating the **amylase-to-creatinine clearance ratio ($\text{ACCR} < 1\%$)** [@PK_2018].
+* **VCTE (FibroScan) Congestion Artifact:** In patients with right-sided heart failure, severe tricuspid regurgitation, or constrictive pericarditis, elevated central venous pressure distends the hepatic sinusoids, driving FibroScan readings to **15--25 kPa** (mimicking F4 cirrhosis) despite normal platelet counts and smooth liver contours on USG [@easl_2021_nit]. Always assess jugular venous pressure and IVC diameter before accepting an elevated kPa score as cirrhosis.
+
+::: {.callout-warning title="Four High-Frequency Indonesian Ward and Clinic Pitfalls"}
+1. **Prescribing "hepatoprotectors" without diagnosing the etiology:** Routinely discharging patients with curcumin (*temulawak*), silymarin, essential phospholipids, or empiric UDCA for "elevated SGOT/SGPT" while missing chronic HBV (HBsAg not checked), choledocholithiasis (USG not ordered), or ongoing OAT/herbal DILI delays curative or life-saving therapy.
+2. **Stopping statins for mild MASLD transaminitis:** Discontinuing atorvastatin or simvastatin in a diabetic patient with $\text{ALT} = 65\text{ U/L}$ from fatty liver exposes the patient to preventable myocardial infarction and stroke---the #1 cause of death in MASLD.
+3. **Delaying abdominal USG in cholestatic jaundice:** Treating conjugated hyperbilirubinemia ($R \le 2$) empirically as "hepatitis" without ruling out extrahepatic ductal obstruction risks progression to fatal ascending cholangitis or missed resectable periampullary malignancy.
+4. **Over-diagnosing acute pancreatitis on mild lipase elevation in CKD or DKA:** A lipase of $1.5\text{--}2.5\times\text{ULN}$ in a dialysis or diabetic ketoacidosis patient *without* characteristic epigastric pain does **not** meet diagnostic criteria for acute pancreatitis and should not trigger unnecessary NPO orders or CT scans [@tenner_2024_acg].
+:::
+
+## Foundational HPB Medications, Hepatic-Safe Analgesics, Hepatotoxins, and Dual-Coding Mnemonics {#sec-hpb-pharmacology}
+
+### Formulary Reality and Evidence Appraisal
+
+In Indonesian clinical practice under BPJS Kesehatan and the National Formulary (*Formularium Nasional* / Fornas), aligning drug selection with both mechanistic evidence and local availability is essential [@kemenkes_fornas_2023]. Notably, while **ursodeoxycholic acid (UDCA)** is a cornerstone disease-modifying agent in **primary biliary cholangitis (PBC)** and **intrahepatic cholestasis of pregnancy (ICP)**---acting via hydrophilic bile-acid displacement and cholangiocyte "bicarbonate umbrella" protection [@beuers_2015_udca]---randomized trials show **no survival or histological benefit** from empiric UDCA in acute viral hepatitis, non-cholestatic MASLD, or decompensated alcoholic cirrhosis. Similarly, rigorous randomized controlled trials (such as the SyNCH trial) demonstrate that **silymarin** and **curcumin** do not significantly alter viral clearance, fibrosis progression, or mortality in chronic liver disease [@fried_2012_silymarin].
+
+: Foundational HPB Medications, Hepatic-Safe Analgesics, and Major Indonesian Hepatotoxins {#tbl-hpb-drugs .striped .hover tbl-colwidths="[18,20,20,22,20]"}
+
+| Agent / Drug Class | Primary HPB Role or Risk Profile | Dosing / Safety Ceiling in Liver Disease | Key Mechanism & Clinical Caveats | BPJS / Fornas Status (Indonesia)^a^ |
+|---|---|---|---|---|
+| **Phytomenadione (Vitamin $\text{K}_1$)** | Reversal of cholestatic coagulopathy; **Koller test** | 10 mg IV (slow infusion) or SC once daily x 1--3 d | Restores $\gamma$-carboxylation of Factors II, VII, IX, X; ineffective in pure hepatocellular failure | **Fornas Covered** (inj. 2 mg/mL, 10 mg/mL; oral tab) |
+| **Acetaminophen (Paracetamol)** | **First-line safe analgesic** in cirrhosis | **Max $\le 2\text{ g/day}$** in cirrhosis; **hold** in ALF or active binge drinking | Avoids prostaglandin-mediated AKI/GI bleed; supratherapeutic doses deplete glutathione -> Zone 3 NAPQI necrosis | **Fornas Covered** (oral, IV) |
+| **NSAIDs (Ibuprofen, Diclofenac, Ketorolac)** | **STRICTLY CONTRAINDICATED** in cirrhosis | Avoid completely in Child--Pugh A--C and portal hypertension | Precipitates HRS/AKI, diuretic-refractory ascites, and variceal/peptic GI hemorrhage [@easl_2018] | Fornas available (do **not** prescribe in cirrhosis) |
+| **Opioids & Benzodiazepines** | High-risk sedatives/analgesics | Avoid benzodiazepines; if opioid unavoidable, use low-dose hydromorphone/fentanyl + laxatives | High hepatic extraction & CNS sensitivity precipitate **hepatic encephalopathy** | Fornas restricted (ICU/palliative) |
+| **Ursodeoxycholic Acid (UDCA)** | Evidence-based in **PBC** & **ICP** | 13--15 mg/kg/day PO in divided doses (PBC); avoid high-dose ($>28\text{ mg/kg/d}$) in PSC | Hydrophilic bile acid; enhances choleresis & bicarbonate umbrella; **no proven benefit** in viral hepatitis or MASLD [@beuers_2015_udca] | **Fornas Covered** (restricted to cholestatic indications) |
+| **Cholestyramine / Rifampicin** | Cholestatic pruritus (1st-line / 2nd-line) | Cholestyramine 4 g PO qd--qid (separate other meds by 4 h); Rifampicin 150--300 mg PO bid | Resin binds intestinal bile salts; rifampicin activates PXR (monitor LFTs for DILI) | Rifampicin **Fornas**; Cholestyramine often out-of-pocket/limited |
+| **Silymarin / Curcumin (*Temulawak*)** | Popular local "hepatoprotectors" | No established disease-modifying dose | Antioxidant/anti-inflammatory in vitro; **no proven mortality or fibrosis benefit** in RCTs [@fried_2012_silymarin]; never replace etiologic workup | **Not in Fornas** (out-of-pocket; avoid wasteful polypharmacy) |
+| **Major Indonesian Hepatotoxins (OAT, Amox-Clav, Anticonvulsants, *Jamu*)** | Leading causes of idiosyncratic DILI | Stop OAT if ALT $>5\times\text{ULN}$ (asymptomatic) or $>3\times\text{ULN}$ with symptoms/jaundice | INH/PZA (hepatocellular); Amox-Clav (cholestatic/mixed, delayed 2--6 wk); unregulated *jamu* often adulterated with steroids/NSAIDs [@fontana_2023_dili] | OAT **Fornas/National Program** (strict baseline & symptom monitoring) |
+
+^a^ Formulary coverage reflects general Indonesian National Formulary (*Fornas*) tiers and may vary by hospital class (RS Tipe A/B/C) and local procurement [@kemenkes_fornas_2023].
+
+### Laboratory Monitoring Protocol
+
+* **Acute Severe Hepatitis / Suspected ALF:** Check **INR, bilirubin, glucose, lactate, and mental status** every 6--12 hours (AST/ALT trend daily; remember falling transaminases with rising INR/bilirubin signals **hepatocyte exhaustion**, not recovery!).
+* **Anti-TB (OAT) Therapy Initiation:** Obtain baseline AST/ALT/bilirubin in high-risk patients (age $>35$, chronic HBV/HCV, HIV, alcohol use, baseline liver disease); educate every patient to stop OAT and return immediately for nausea, vomiting, dark urine, or scleral icterus.
+* **Chronic Liver Disease Surveillance:** Repeat CBC, comprehensive metabolic panel, INR, and calculate FIB-4 every 6--12 months; if cACLD/cirrhosis is established, perform **abdominal USG $\pm$ AFP every 6 months** for hepatocellular carcinoma surveillance.
+
+### Five Dual-Coding Master Mnemonics
+
+* **Visual Mnemonic 1 — "ZONE 3 = 3-Way Vulnerability" (Acinar Geography):** Picture a tiny river flowing from the portal triad (Zone 1, fresh oxygen waterfall) down to the central vein (Zone 3, stagnant swamp with CYP450 chemical factories). **Zone 3** suffers first from **3 insults**: **I**schemia (shock/right heart failure), **T**oxins (acetaminophen/CYP2E1), and **A**lcohol.
+* **Visual Mnemonic 2 — "R-FACTOR 2--5 Traffic Light" (Biochemical Pattern):** Imagine a vertical traffic light on the ALT/ALP slope: **Red (Top, $R \ge 5$)** = Hepatocellular injury; **Amber (Middle, $2 < R < 5$)** = Mixed injury; **Teal/Green (Bottom, $R \le 2$)** = Cholestatic injury (go straight to USG!).
+* **Visual Mnemonic 3 — "ALBUMIN = Annual Album, INR = Instant News Report" (Synthetic Kinetics):** Albumin ($t_{1/2} \approx 20\text{ days}$) is a thick photo album recording **chronic** liver history; INR (Factor VII $t_{1/2} \approx 4\text{--}6\text{ hours}$) is breaking news flashing **acute** synthetic collapse.
+* **Visual Mnemonic 4 — "SHAT-D" for Extreme Transaminitis ($>1,000\text{ U/L}$):** **S**hock liver (ischemia), **H**epatitis (acute viral A/B/E or HBV flare), **A**cetaminophen/toxins, **T**ransient CBD stone passage (or autoimmune/Budd--Chiari), and **D**engue severe hepatopathy (Indonesian ward must-not-miss!).
+* **Visual Mnemonic 5 — "F-I-C-C" for False-Positive VCTE (FibroScan):** Before diagnosing F4 cirrhosis from a high kPa score, audit **F**ood ($<3\text{ h}$ non-fasting), **I**nflammation (acute ALT $>5\times\text{ULN}$), **C**ongestion (right heart failure), and **C**holestasis (extrahepatic obstruction).
+
+## Evidence-Based Diagnostic Performance, Key Controversies, and Algorithmic Pathways {#sec-hpb-evidence}
+
+### Diagnostic Performance of Core HPB Tests
+
+: Evidence-Based Diagnostic Accuracy of Key Hepatopancreatobiliary Tests and Thresholds {#tbl-hpb-accuracy .striped .hover tbl-colwidths="[22,18,18,22,20]"}
+
+| Diagnostic Test / Index | Target Condition | Sensitivity / Specificity | Key Quantitative Cutoff | Clinical Takeaway & Source |
+|---|---|---|---|---|
+| **Updated True Healthy ALT ULN** | Subclinical liver injury (MASLD, HBV, HCV) | Higher sensitivity for early fibrosis than legacy 40--50 U/L cutoffs | **Men: 29--33 U/L**<br/>**Women: 19--25 U/L** | Legacy hospital reference ranges miss significant steatohepatitis and chronic HBV [@prati_2002_alt; @kwo_2017] |
+| **Abdominal USG vs. MRCP** | Choledocholithiasis (CBD stone) | USG: Sens 25--60%, Spec ~95% (Sens >85% for duct dilation); MRCP: Sens ~93%, Spec ~96% | CBD $>6\text{--}8\text{ mm}$ ($>10\text{ mm}$ post-cholecystectomy) | USG is the mandatory first-line screen for *ductal dilation*; proceed to MRCP/EUS if intermediate probability |
+| **FIB-4 Index** | Advanced fibrosis (F3--F4) in MASLD / viral hepatitis | Sens ~75--85% (at $<1.3$), Spec ~90--95% (at $>2.67$); NPV $>90\%$ | $<1.3$ rule-out ($<2.0$ if age $\ge 65$); $>2.67$ rule-in | Best Tier 1 primary-care triage tool; indeterminate zone (1.3--2.67) requires Tier 2 VCTE [@easl_2021_nit; @sterling_2024_aasld] |
+| **VCTE (FibroScan)** | Cirrhosis (F4) & CSPH (Baveno VII) | Sens 85--90%, Spec 85--92% (AUROC 0.88--0.95) | $<10\text{ kPa}$ rules out cACLD; $>15\text{ kPa}$ rules in cACLD; $\ge 25\text{ kPa}$ rules in CSPH | High accuracy *only* when fasting and free of congestion, cholestasis, or ALT $>5\times\text{ULN}$ [@de_franchis_2022; @sterling_2024_elastography] |
+| **ALT / LDH Ratio** | Ischemic hepatitis vs. acute viral hepatitis | Sens ~94%, Spec ~84% | **ALT/LDH $<1.5$** favors ischemic; **$>5.0$** favors viral | Rapid, free bedside discriminator when transaminases exceed $1,000\text{ U/L}$ [@cassidy_1994_alt_ldh] |
+| **Serum Lipase vs. Amylase** | Acute pancreatitis | Lipase: Sens 85--100%, Spec 85--95%; Amylase: Sens 67--83%, Spec 85--90% | $\ge 3\times\text{ULN}$ (plus typical pain or imaging) | **Order lipase alone**; co-ordering amylase adds cost without diagnostic gain [@tenner_2024_acg] |
+
+### Four Active Controversies in Modern Hepatology
+
+1. **Lower Modern ALT Upper Limits of Normal (ACG vs. Local Lab Reference Ranges):** The American College of Gastroenterology endorses true healthy ALT limits of **29--33 U/L for men and 19--25 U/L for women**, based on cohorts excluding undiagnosed MASLD and viral hepatitis [@prati_2002_alt; @kwo_2017]. Most Indonesian hospital laboratories still report ULNs of 40--50 U/L. Critics worry lower thresholds increase healthcare utilization, yet applying sex-specific healthy cutoffs prevents missed chronic HBV flares and progressive MASH.
+2. **Empiric Herbal "Hepatoprotectors" and Off-Label UDCA in Acute Hepatitis:** Despite widespread prescribing of curcumin, silymarin, and UDCA across Southeast Asia to "bring down SGOT/SGPT," high-quality randomized trials demonstrate no improvement in histological resolution, ALF prevention, or survival in non-cholestatic hepatitis [@fried_2012_silymarin; @beuers_2015_udca]. The real harm is **diagnostic complacency**---treating the laboratory number while failing to stop a hepatotoxin or diagnose HBV.
+3. **Non-Invasive Testing (VCTE/MRE) Replacing Liver Biopsy:** Biopsy remains the historical gold standard for grading necroinflammation, diagnosing autoimmune hepatitis overlap, and resolving indeterminate DILI, yet carries sampling error (sampling $1/50,000$ of the liver) and a 0.5--1% major bleeding risk. Modern AASLD and EASL guidelines now endorse sequential **FIB-4 $\to$ VCTE** as definitive for staging fibrosis and CSPH in the vast majority of chronic liver diseases [@easl_2021_nit; @de_franchis_2022].
+4. **Universal Adult Screening for HBV and HCV:** Given Indonesia's intermediate-to-high hepatitis B endemicity and the availability of curative direct-acting antivirals (DAAs) for HCV and effective nucleos(t)ide analogues for HBV, global guidelines increasingly favor **at least once-in-a-lifetime universal HBsAg and anti-HCV screening** for all adults, rather than relying solely on risk-factor questionnaires or abnormal ALT.
+
+### Four Algorithmic Clinical Pathways
+
+```{mermaid}
+%%| label: fig-alg-rfactor
+%%| fig-cap: "Algorithm 1: R-Factor-guided workup of abnormal liver chemistries."
+flowchart LR
+    A["Abnormal ALT/ALP<br/>Calculate R-Factor"] --> B["R >= 5<br/>Hepatocellular"]
+    A --> C["2 < R < 5<br/>Mixed Injury"]
+    A --> D["R <= 2<br/>Cholestatic"]
+    B --> B1["Exclude Muscle CK<br/>Review Drugs/Jamu"] --> B2["Viral Panel HAV-HEV<br/>Tropical / MASLD / AIH"]
+    C --> C1["Abdominal USG<br/>Drug & Toxin Audit"] --> C2["Rule Out Duct Block<br/>Check Viral & DILI"]
+    D --> D1["Confirm GGT<br/>STAT Abdominal USG"] --> D2["Dilated -> MRCP/ERCP<br/>Normal -> DILI/PBC/Sepsis"]
+```
+
+```{mermaid}
+%%| label: fig-alg-jaundice
+%%| fig-cap: "Algorithm 2: Unconjugated versus conjugated hyperbilirubinemia and biliary obstruction triage."
+flowchart LR
+    A["Jaundice<br/>Fractionate Bilirubin"] --> B["Direct < 20%<br/>Unconjugated"]
+    A --> C["Direct >= 20%<br/>Conjugated"]
+    B --> B1["Retic / LDH / Smear<br/>Malaria Screen"] --> B2["Hemolysis Positive -> Treat<br/>Negative -> Gilbert / Drugs"]
+    C --> C1["Abdominal USG<br/>Biliary Tree"] --> C2["Dilated Ducts<br/>MRCP or ERCP"]
+    C1 --> C3["Normal Ducts<br/>Check R-Factor & INR"] --> C4["Viral / DILI / Weil<br/>Sepsis / PBC"]
+```
+
+```{mermaid}
+%%| label: fig-alg-extreme-alt
+%%| fig-cap: "Algorithm 3: Rapid differential triage for extreme transaminitis (>1,000 U/L) incorporating Indonesian tropical causes."
+flowchart LR
+    A["AST or ALT<br/>> 1,000 U/L"] --> B["Check INR + HE<br/>& Blood Glucose"]
+    B -->|"INR >= 1.5 + HE"| C["Acute Liver Failure<br/>ICU + NAC + Transfer"]
+    B -->|"No ALF Yet"| D["Compute ALT/LDH<br/>& Exposure Audit"]
+    D -->|"ALT/LDH < 1.5<br/>Hypotension"| E["Ischemic Hepatitis<br/>Optimize Perfusion"]
+    D -->|"Toxic Exposure<br/>or OAT/APAP"| F["Stop Agent<br/>APAP Level + NAC"]
+    D -->|"ALT/LDH > 5<br/>or Tropical Fever"| G["HAV/HBV/HEV Panel<br/>Dengue NS1/IgM / USG"]
+```
+
+```{mermaid}
+%%| label: fig-alg-fibrosis
+%%| fig-cap: "Algorithm 4: Sequential non-invasive fibrosis triage (FIB-4/APRI to VCTE) with mandatory confounder audit."
+flowchart LR
+    A["Chronic Liver Risk<br/>MASLD / HBV / HCV"] --> B["Calculate FIB-4<br/>or APRI"]
+    B -->|"FIB-4 < 1.3<br/>(< 2.0 if >= 65 yr)"| C["Low Fibrosis Risk<br/>Repeat in 1-3 Yr"]
+    B -->|"FIB-4 1.3-2.67<br/>or > 2.67"| D["Confounder Audit<br/>Fast / No CHF / ALT < 5x"]
+    D -->|"Confounders Absent"| E["Perform VCTE<br/>FibroScan"]
+    E -->|"LSM < 10 kPa"| F["cACLD Ruled Out<br/>Manage Etiology"]
+    E -->|"LSM > 15 kPa"| G["cACLD Confirmed<br/>HCC USG + Baveno VII"]
+```
+
+## Clinical Synthesis and Mastery {#sec-hpb-mastery}
+
+### Five High-Yield Ward, ED, and Clinic Cases
+
+::: {.callout-tip collapse="true" title="Case 1: The Fasting Student with Isolated Indirect Hyperbilirubinemia"}
+**Scenario:** A 23-year-old medical student presents during exam week after 2 days of mild viral upper respiratory symptoms and poor oral intake with subtle scleral icterus. He denies abdominal pain, dark urine, or pale stools. Labs: Total bilirubin $3.6\text{ mg/dL}$, direct bilirubin $0.3\text{ mg/dL}$ (8.3%), AST $21\text{ U/L}$, ALT $19\text{ U/L}$, ALP $72\text{ U/L}$, Hb $14.8\text{ g/dL}$, reticulocytes $0.9\%$, LDH $165\text{ U/L}$, and normal peripheral smear.
+
+**Mechanistic Synthesis & Management:** Predominantly unconjugated hyperbilirubinemia ($<20\%$ direct) with normal hemoglobin, normal reticulocytes, and normal LDH excludes hemolysis. Completely normal aminotransferases and ALP exclude hepatocellular or cholestatic injury. This is classic **Gilbert syndrome**---a benign UGT1A1 promoter polymorphism unmasked by fasting and intercurrent febrile stress. **Action:** Reassure the patient; no abdominal imaging, liver biopsy, or pharmacotherapy is indicated.
+:::
+
+::: {.callout-tip collapse="true" title="Case 2: The Cardiogenic Shock Patient with Sky-High Transaminases"}
+**Scenario:** A 69-year-old man admitted to the CCU for acute anterior STEMI develops 5 hours of hypotension (BP 76/44 mmHg) requiring norepinephrine. Twenty-four hours later, labs show AST $3,400\text{ U/L}$, ALT $2,500\text{ U/L}$, LDH $5,100\text{ U/L}$, ALP $110\text{ U/L}$, total bilirubin $1.6\text{ mg/dL}$, and INR $1.4$ without encephalopathy.
+
+**Mechanistic Synthesis & Management:** The **ALT/LDH ratio is $2,500 / 5,100 = 0.49$ ($<1.5$)**, and AST exceeds ALT early after a documented low-flow state. This is **ischemic hepatitis ("shock liver")** driven by hypoxic Zone 3 centrilobular necrosis compounded by hepatic venous congestion. **Action:** Do not order expensive autoimmune panels or empiric hepatoprotectors; focus entirely on restoring cardiac output and relieving right-sided venous congestion. Transaminases should fall by $>50\%$ within 48--72 hours; monitor INR and glucose closely to ensure progression to ALF does not occur.
+:::
+
+::: {.callout-tip collapse="true" title="Case 3: The Obstructive Jaundice Patient with INR 2.9 (Positive Koller Test)"}
+**Scenario:** A 64-year-old woman presents with 3 weeks of progressive painless jaundice, intense pruritus, dark urine, and pale clay-colored stools. Labs: Total bilirubin $14.8\text{ mg/dL}$, direct bilirubin $12.1\text{ mg/dL}$, ALP $620\text{ U/L}$ (ULN 120), GGT $490\text{ U/L}$, ALT $92\text{ U/L}$ (ULN 35), albumin $3.8\text{ g/dL}$, and **INR $2.9$**. The intern worries about acute liver failure and requests fresh frozen plasma (FFP).
+
+**Mechanistic Synthesis & Management:** Calculate the $R$-factor: $(92/35) / (620/120) = 2.63 / 5.17 = 0.51$ (pure **cholestatic** pattern). Albumin is normal and encephalopathy is absent. Complete biliary obstruction prevents bile salts from reaching the duodenum, halting micellar absorption of fat-soluble vitamin K. **Action:** Administer **10 mg IV phytomenadione (vitamin $\text{K}_1$)** and avoid unnecessary FFP (no active bleeding). At 24 hours, INR drops from $2.9$ to $1.2$ (a **58.6% reduction**, positive **Koller test**), confirming intact hepatocyte synthetic function and allowing safe progression to urgent abdominal USG and MRCP/ERCP.
+:::
+
+::: {.callout-tip collapse="true" title="Case 4: Pseudo-Cirrhosis on FibroScan in Right Heart Failure"}
+**Scenario:** A 44-year-old man with severe rheumatic tricuspid regurgitation, elevated JVP ($+6\text{ cm}$ above sternal angle), and peripheral edema undergoes outpatient VCTE (FibroScan) because of mildly elevated GGT ($115\text{ U/L}$) and ALP ($148\text{ U/L}$). FibroScan reports **LSM $= 18.5\text{ kPa}$** (labeled "F4 Cirrhosis"). However, his platelets are $260 \times 10^9\text{/L}$, albumin is $4.1\text{ g/dL}$, INR is $1.0$, and abdominal USG shows a smooth liver edge with dilated hepatic veins and a non-collapsing IVC ($2.6\text{ cm}$).
+
+**Mechanistic Synthesis & Management:** Applying the **F-I-C-C confounder audit**, severe right-sided venous congestion increases intrahepatic hydrostatic turgor, causing a dramatic **false-positive VCTE elevation** (18.5 kPa mimicking cACLD/F4). His normal platelets and smooth USG surface argue strongly against cirrhosis. **Action:** Do not label the patient cirrhotic or initiate HCC surveillance; optimize loop diuretics and valve management, then reassess liver stiffness only after euvolemic decongestion.
+:::
+
+::: {.callout-tip collapse="true" title="Case 5: Post-Flood Fever with Extreme Jaundice and Mild Transaminitis"}
+**Scenario:** A 36-year-old farmer from rural Java presents 6 days after wading through floodwaters with high fever, severe calf myalgia, bilateral conjunctival suffusion, oliguria, and deep jaundice. Labs: Total bilirubin $15.2\text{ mg/dL}$ (direct $12.8\text{ mg/dL}$), ALT $88\text{ U/L}$, AST $112\text{ U/L}$, ALP $245\text{ U/L}$, creatinine $3.2\text{ mg/dL}$, potassium $3.1\text{ mEq/L}$, and platelets $78,000/\mu\text{L}$. Abdominal USG shows no biliary ductal dilation.
+
+**Mechanistic Synthesis & Management:** The hallmark **bilirubin--transaminase dissociation** (total bilirubin $>15\text{ mg/dL}$ while ALT remains $<200\text{ U/L}$) paired with hypokalemic AKI, conjunctival suffusion, and flood exposure is pathognomonic for **icteric leptospirosis (Weil syndrome)** [@haake_2015; @daher_2010]. **Action:** Start immediate IV **ceftriaxone** (or penicillin G), provide careful renal-protective fluid and potassium replacement, and monitor closely for pulmonary hemorrhage.
+:::
+
+### 10-Domain Bedside HPB and Liver Chemistry Safety Checklist
+
+1. **ALF Screen:** Verified INR ($<1.5$) and mental status (no asterixis/encephalopathy) in every acute hepatitis presentation.
+2. **Cholangitis Screen:** Checked fever, RUQ pain, and hemodynamics to trigger urgent antibiotics and biliary drainage if present.
+3. **Pattern Classification:** Calculated the exact **$R$-factor** ($\ge 5$, $2\text{--}5$, $\le 2$) rather than eyeballing ALT and ALP.
+4. **Extrahepatic Exclusion:** Checked **CK** for isolated AST/ALT, **GGT** for isolated ALP, and **reticulocytes/LDH/smear** for isolated indirect bilirubin.
+5. **Toxin & Tropical Audit:** Completed a 90-day drug/OAT/*jamu*/alcohol history and screened for dengue, leptospirosis, or malaria in febrile Indonesian patients.
+6. **First-Line USG:** Ordered abdominal USG for all conjugated hyperbilirubinemia, cholestatic/mixed injury, or unexplained transaminitis.
+7. **Synthetic Function Distinction:** Separated acute coagulopathy (INR; gave vitamin K Koller test if cholestatic) from chronic failure (albumin).
+8. **Analgesic & Statin Safety:** Stopped all NSAIDs in cirrhosis, capped acetaminophen at $\le 2\text{ g/day}$, and continued statins in MASLD/compensated Child--Pugh A--B.
+9. **Fibrosis Triage & Confounders:** Applied age-adjusted FIB-4/APRI before VCTE and audited F-I-C-C confounders before diagnosing F4 cirrhosis.
+10. **Preventive Bundle & Evidence Stewardship:** Audited HAV/HBV/pneumococcal/influenza vaccines and avoided substituting unproven hepatoprotectors for etiologic therapy.
+
+### Nine Board-Style Single Best Answer (SBA) Questions (ABIM / PAPDI)
+
+::: {.callout-note collapse="true" title="Question 1 — Hepatic Zonation & Ischemic Susceptibility"}
+A 71-year-old man develops acute hypotension (BP 70/40 mmHg) during massive gastrointestinal bleeding. Thirty-six hours later, his AST is $4,100\text{ U/L}$, ALT is $2,900\text{ U/L}$, and LDH is $6,200\text{ U/L}$. Which hepatic acinar zone undergoes the earliest and most severe coagulative necrosis in this condition, and what is the primary physiological explanation?
+
+A. Zone 1 (periportal), due to its high oxygen consumption for gluconeogenesis  
+B. Zone 2 (mid-zonal), due to absence of sinusoidal fenestrations  
+C. Zone 3 (perivenular), due to lowest baseline sinusoidal $\text{pO}_2$ at the distal vascular bed  
+D. Zone 1 (periportal), due to loss of the hepatic arterial buffer response in the portal triad  
+E. Zone 3 (perivenular), due to selective thrombosis of the terminal hepatic venule  
+
+**Correct Answer: C.**  
+*Rationale:* Blood flows unidirectionally from the portal triad (Zone 1) toward the central vein (Zone 3). Zone 3 hepatocytes sit at the hypoxic distal end of the sinusoid ($\text{pO}_2 \approx 30\text{--}35\text{ mmHg}$) and also house the highest density of CYP450 enzymes, making them uniquely vulnerable to ischemic hepatitis, congestive hepatopathy, and acetaminophen toxicity. Zone 1 (A, D) is best oxygenated and most resilient to hypoxia; Zone 2 (B) has normal fenestrated sinusoids; shock liver is a low-flow hypoxic injury rather than primary venular thrombosis (E).
+:::
+
+::: {.callout-note collapse="true" title="Question 2 — R-Factor Calculation & Next Diagnostic Step"}
+A 48-year-old man presents with 10 days of pruritus and dark urine 2 weeks after starting an herbal weight-loss supplement. Labs: ALT $120\text{ U/L}$ (ULN $40\text{ U/L}$), ALP $600\text{ U/L}$ (ULN $120\text{ U/L}$), GGT $410\text{ U/L}$, total bilirubin $6.4\text{ mg/dL}$ (direct $5.2\text{ mg/dL}$). What is the calculated $R$-factor and the most appropriate immediate next step?
+
+A. $R = 0.6$ (cholestatic); order right upper quadrant abdominal ultrasonography  
+B. $R = 0.6$ (cholestatic); start empiric ursodeoxycholic acid and reassure  
+C. $R = 3.0$ (mixed); order immediate liver biopsy  
+D. $R = 5.0$ (hepatocellular); order viral hepatitis panel only  
+E. $R = 0.2$ (cholestatic); proceed directly to ERCP without non-invasive imaging  
+
+**Correct Answer: A.**  
+*Rationale:* $R = (\text{ALT}/\text{ULN}_{\text{ALT}}) / (\text{ALP}/\text{ULN}_{\text{ALP}}) = (120/40) / (600/120) = 3.0 / 5.0 = 0.6$ ($\le 2.0$, cholestatic). Elevated GGT confirms hepatic origin. Even when DILI is suspected, **abdominal USG** is mandatory first to rule out extrahepatic biliary obstruction before attributing cholestasis to a drug (B, E). Liver biopsy (C) and viral-only workup (D) are inappropriate initial steps.
+:::
+
+::: {.callout-note collapse="true" title="Question 3 — Extrahepatic Mimic of Isolated Aminotransferase Elevation"}
+A 29-year-old man undergoes a routine pre-employment health check 24 hours after completing his first marathon. He feels well except for diffuse leg soreness. Labs: AST $245\text{ U/L}$, ALT $88\text{ U/L}$, ALP $68\text{ U/L}$, GGT $22\text{ U/L}$, total bilirubin $0.8\text{ mg/dL}$. Which single test is most appropriate next?
+
+A. Anti-mitochondrial antibody (AMA)  
+B. Serum creatine kinase (CK)  
+C. Vibration-controlled transient elastography (FibroScan)  
+D. Serum ceruloplasmin  
+E. Abdominal CT with triple-phase contrast  
+
+**Correct Answer: B.**  
+*Rationale:* Skeletal muscle contains abundant AST (and smaller amounts of ALT). Strenuous unaccustomed exercise causes subclinical rhabdomyolysis with AST $>$ ALT and normal GGT/bilirubin. Checking **serum CK** immediately confirms an extrahepatic muscular source and prevents unnecessary hepatology workup (A, C, D, E).
+:::
+
+::: {.callout-note collapse="true" title="Question 4 — Koller Vitamin K Test in Obstructive Jaundice"}
+A 59-year-old man with painless obstructive jaundice due to a periampullary mass has an INR of $2.6$, total bilirubin $16.0\text{ mg/dL}$, and albumin $3.9\text{ g/dL}$. He has no bleeding or encephalopathy. Twenty-four hours after 10 mg IV phytomenadione, his INR falls to $1.2$. Which statement best interprets this finding?
+
+A. He has acute liver failure requiring urgent ICU admission  
+B. His baseline coagulopathy was caused by cholestatic vitamin K malabsorption with preserved hepatic synthetic function  
+C. He requires 4 units of FFP before any diagnostic imaging  
+D. He has rebalanced hemostasis from underlying Child--Pugh C cirrhosis  
+E. He has Factor VIII deficiency from splenic sequestration  
+
+**Correct Answer: B.**  
+*Rationale:* A $\ge 30\%$ reduction in INR within 24 hours of parenteral vitamin K (here, $(2.6-1.2)/2.6 = 53.8\%$) is a positive **Koller test**, proving that hepatocyte synthetic machinery is intact and the coagulopathy stemmed from bile-salt deficiency impairing intestinal vitamin K absorption. ALF (A), FFP transfusion (C), cirrhosis (D), and Factor VIII deficiency (E; Factor VIII is endothelial and elevated in liver disease) are incorrect.
+:::
+
+::: {.callout-note collapse="true" title="Question 5 — Age-Adjusted FIB-4 Triage in Older Adults"}
+A 70-year-old woman with type 2 diabetes and steatosis on abdominal USG has AST $32\text{ U/L}$, ALT $36\text{ U/L}$, and platelets $210 \times 10^9\text{/L}$. Her calculated FIB-4 score is $1.78$. How should her fibrosis risk be categorized?
+
+A. High risk for cirrhosis; initiate immediate HCC surveillance  
+B. Indeterminate risk; refer urgently for liver biopsy  
+C. Low risk for advanced fibrosis because the FIB-4 rule-out cutoff increases to $2.0$ for adults aged $\ge 65$ years  
+D. Invalid because platelets are $>150 \times 10^9\text{/L}$  
+E. Confirms clinically significant portal hypertension (CSPH)  
+
+**Correct Answer: C.**  
+*Rationale:* Because age sits in the numerator of the FIB-4 equation, standard cutoffs ($<1.3$) produce high false-positive rates in older adults. Validated guidelines raise the rule-out threshold to **$<2.0$ for patients aged $\ge 65$ years** [@mcpherson_2017_fib4; @easl_2021_nit]. A score of $1.78$ therefore places this 70-year-old in the **low-risk** category (A, B, D, E incorrect).
+:::
+
+::: {.callout-note collapse="true" title="Question 6 — Safe Analgesia and Statin Stewardship in Cirrhosis"}
+A 56-year-old man with compensated Child--Pugh A cirrhosis secondary to MASLD and coronary artery disease complains of chronic knee osteoarthritis pain. His current labs show ALT $58\text{ U/L}$, AST $52\text{ U/L}$, bilirubin $1.1\text{ mg/dL}$, INR $1.1$, and LDL-C $135\text{ mg/dL}$. He takes atorvastatin 40 mg daily. Which management plan is most appropriate?
+
+A. Stop atorvastatin immediately and start ibuprofen 400 mg TID  
+B. Continue atorvastatin and prescribe acetaminophen capped at $\le 2\text{ g/day}$  
+C. Stop atorvastatin and prescribe diclofenac 50 mg BID plus silymarin  
+D. Continue atorvastatin and prescribe acetaminophen 4 g/day plus diazepam at night  
+E. Switch atorvastatin to UDCA and start ketorolac for knee pain  
+
+**Correct Answer: B.**  
+*Rationale:* **Acetaminophen $\le 2\text{ g/day}$** is the safest first-line analgesic in cirrhosis, whereas **NSAIDs** (ibuprofen, diclofenac, ketorolac; A, C, E) are contraindicated due to AKI/HRS and GI bleeding risks. **Statins** are safe and reduce cardiovascular events in MASLD and compensated Child--Pugh A cirrhosis despite mild ALT elevation ($<3\times\text{ULN}$). Acetaminophen 4 g/day and long-acting benzodiazepines (D) risk hepatotoxicity and encephalopathy.
+:::
+
+::: {.callout-note collapse="true" title="Question 7 — Indonesian Tropical Hepatopathy Differentiation"}
+A 41-year-old man presents 5 days after heavy monsoon flooding with fever, severe calf tenderness, conjunctival suffusion, and dark urine. Labs: Total bilirubin $18.4\text{ mg/dL}$ (direct $15.1\text{ mg/dL}$), ALT $94\text{ U/L}$, AST $118\text{ U/L}$, creatinine $3.4\text{ mg/dL}$, potassium $3.0\text{ mEq/L}$. Abdominal USG shows normal intra- and extrahepatic bile ducts. Which diagnosis is most likely?
+
+A. Acute hepatitis A virus infection  
+B. Ischemic hepatitis (shock liver)  
+C. Icteric leptospirosis (Weil syndrome)  
+D. Severe dengue-expanded syndrome  
+E. Acute choledocholithiasis  
+
+**Correct Answer: C.**  
+*Rationale:* **Icteric leptospirosis (Weil syndrome)** classically produces dramatic conjugated hyperbilirubinemia ($10\text{--}30\text{ mg/dL}$) with disproportionately mild transaminitis ($<200\text{ U/L}$), hypokalemic AKI, calf myalgia, and conjunctival suffusion [@haake_2015]. Acute HAV (A), shock liver (B), and severe dengue (D) typically produce markedly higher transaminases ($>500\text{--}1,000\text{ U/L}$); choledocholithiasis (E) is excluded by normal ducts on USG and the systemic infectious triad.
+:::
+
+::: {.callout-note collapse="true" title="Question 8 — Macroamylasemia Recognition"}
+A 50-year-old asymptomatic woman has a serum amylase of $420\text{ U/L}$ (ULN $100\text{ U/L}$) discovered on a routine wellness panel. Serum lipase is $34\text{ U/L}$ (normal), creatinine is $0.8\text{ mg/dL}$, and abdominal USG is normal. Her calculated amylase-to-creatinine clearance ratio (ACCR) is $0.4\%$ (normal $2\text{--}5\%$). What is the diagnosis?
+
+A. Subclinical chronic pancreatitis  
+B. Early acute gallstone pancreatitis  
+C. Macroamylasemia  
+D. Occult pancreatic adenocarcinoma  
+E. Diabetic ketoacidosis  
+
+**Correct Answer: C.**  
+*Rationale:* Persistent isolated hyperamylasemia with **normal serum lipase** and a very low **ACCR ($<1\%$)** confirms **macroamylasemia**, in which amylase binds immunoglobulins to form a large complex that cannot be filtered by the glomerulus. It is completely benign and requires no treatment or further imaging (A, B, D, E).
+:::
+
+::: {.callout-note collapse="true" title="Question 9 — VCTE (FibroScan) False-Positive Confounder"}
+A 53-year-old man with chronic hepatitis B presents during an acute reactivation flare (ALT $420\text{ U/L}$, ULN $35\text{ U/L}$) and undergoes VCTE (FibroScan) on the same day after eating lunch 1 hour earlier. The result is $16.8\text{ kPa}$ (F4 range). His platelets are $235 \times 10^9\text{/L}$ and albumin is $4.3\text{ g/dL}$. What is the best interpretation?
+
+A. Definitive diagnosis of compensated cirrhosis; start non-selective beta-blocker immediately  
+B. False-positive stiffness elevation driven by both acute hepatic necroinflammation (ALT $>5\times\text{ULN}$) and non-fasting state ($<3\text{ h}$)  
+C. False-negative result requiring immediate MR elastography  
+D. Diagnostic of clinically significant portal hypertension (CSPH)  
+E. Indication for urgent transjugular liver biopsy  
+
+**Correct Answer: B.**  
+*Rationale:* VCTE measures mechanical shear-wave stiffness, which is falsely inflated by **postprandial splanchnic hyperemia ($<3\text{ h}$ fasting)** and **acute hepatocellular inflammation (ALT $>5\times\text{ULN}$)** [@easl_2021_nit; @sterling_2024_elastography]. Defer VCTE until the patient has fasted $\ge 3\text{ hours}$ and the acute HBV flare has been controlled with antiviral therapy (A, C, D, E incorrect).
+:::
+
+### Key Textbooks, Guidelines, and Primary References
+
+: Core Reference Textbooks and International/Indonesian Guidelines for HPB Foundations {#tbl-hpb-refs .striped .hover tbl-colwidths="[24,36,20,20]"}
+
+| Source / Society | Title / Scope | Year | Primary Citation |
+|---|---|---|---|
+| **ACG Clinical Guideline** | Evaluation of Abnormal Liver Chemistries (true ALT ULN, $R$-factor, workup) | 2017 | [@kwo_2017] |
+| **EASL Clinical Practice Guidelines** | Non-Invasive Tests for Evaluation of Liver Disease Severity and Prognosis | 2021 | [@easl_2021_nit] |
+| **AASLD Practice Guidelines** | Blood-Based & Imaging-Based Noninvasive Liver Disease Assessment (NILDA) | 2024--2025 | [@sterling_2024_aasld; @sterling_2024_elastography] |
+| **Baveno VII Consensus** | Portal Hypertension, cACLD ($10/15\text{ kPa}$), and CSPH ($25\text{ kPa}$) Criteria | 2022 | [@de_franchis_2022] |
+| **ACG / AASLD DILI Guidance** | Diagnosis and Management of Drug, Herbal, and Dietary Supplement Liver Injury | 2021--2023 | [@chalasani_2021_dili; @fontana_2023_dili] |
+| **ACG Acute Pancreatitis Guideline** | Diagnosis, Lipase vs. Amylase, and Management of Acute Pancreatitis | 2024 | [@tenner_2024_acg] |
+| **Harrison's & Marino's ICU Book** | Hepatic Zonation, Bilirubin Kinetics, and Critical Care Cholestasis | 2014--2022 | [@harrison_2022; @marino] |
+| **WHO & Kemenkes RI** | Dengue, Malaria, Leptospirosis, and Indonesian National Formulary (*Fornas*) | 2009--2023 | [@who_dengue_2009; @who_malaria_2023; @kemenkes_fornas_2023] |
+
+::: {.callout-tip title="Dual Coding & Spaced Repetition Mastery Plan"}
+* **Dual Coding Drill:** Redraw @fig-rfactor-landscape ($R = 2$ and $R = 5$ slopes) and @fig-enzyme-kinetics (shock liver vs. viral vs. biliary curves) from memory on a blank sheet, verbally narrating why Zone 3 necrosis produces $\text{ALT}/\text{LDH} < 1.5$.
+* **Spaced Repetition Schedule (Day 1 $\to$ Day 3 $\to$ Day 7 $\to$ Day 21):** Convert the 4 worked bedside equations (@sec-hpb-equations), the **F-I-C-C** VCTE confounders, the **SHAT-D** extreme transaminitis differential, and the **Weil vs. Dengue vs. Malaria** hepatopathy table into active-recall flashcards before advancing to `cirrhosis_portal_hypertension.qmd` and `viral_hepatitis_alf.qmd`.
+:::
