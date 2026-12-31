@@ -1,0 +1,909 @@
+# Perioperative Hematology: Preoperative Anemia Optimization (PBM), Antithrombotic Interruption & Bridging (CHEST 2022 / PAUSE / BRIDGE), Coagulation Testing Stewardship, and Surgical Hemostasis {#sec-perioperative-hematology}
+
+::: {.callout-note title="Four Strategic Questions Before Signing a Perioperative Hematology Clearance (ACC Operasi)"}
+Before endorsing hematologic clearance for any elective or emergent surgical procedure, the consulting internist must resolve four high-consequence questions that prevent the majority of avoidable perioperative hemorrhages, strokes, and inappropriate blood transfusions:
+
+1. **Does this procedure fall into the *minimal bleeding risk* category (cataract extraction, 1--2 dental extractions, or superficial skin biopsy)?** If yes, **continue therapeutic warfarin or DOACs uninterrupted** with local hemostatic adjuncts (such as 5% tranexamic acid mouthwash) rather than triggering a preventable cardioembolic stroke through unnecessary withdrawal [@douketis_2022_chest].
+2. **For patients with non-valvular atrial fibrillation interrupting a DOAC or low-to-moderate thromboembolic risk warfarin, has routine heparin bridging been strictly eliminated?** Prospective randomized and cohort evidence from **BRIDGE** [@douketis_2015_bridge] and **PAUSE** [@douketis_2019_pause] proves that routine low-molecular-weight heparin (LMWH) bridging increases major surgical hemorrhage two- to threefold without reducing arterial thromboembolism.
+3. **Has preoperative anemia (defined as Hb $<$ 13.0 g/dL in *both* men and non-pregnant women before major surgery) been screened 4--6 weeks ahead of elective surgery for targeted intravenous iron or nutritional repletion?** Reactive eve-of-surgery packed red blood cell (PRBC) transfusion for benign iron deficiency anemia amplifies postoperative infection, circulatory overload, and mortality compared with proactive Patient Blood Management (PBM) [@munoz_2017_pbm; @kietaibl_2023_esaic].
+4. **Have unindicated routine coagulation panels---especially obsolete Duke/Ivy Bleeding Time (BT), Clotting Time (CT), and shotgun PT/aPTT orders---been replaced by a structured bleeding history?** In asymptomatic adults without liver disease, anticoagulant exposure, or prior hemostatic challenge failure, a standardized bleeding history (ISTH-BAT) is far more sensitive and specific than routine coagulation screening [@rodeghiero_2010_bat; @kietaibl_2023_esaic].
+:::
+
+## Physiological Foundations of Surgical Stress Hypercoagulability, Antithrombotic Washout Pharmacokinetics, and Perioperative PBM {#sec-periop-heme-physiology}
+
+The perioperative period subjects human hemostasis to a violent, biphasic tug-of-war. During the first hours of surgical incision, direct mechanical disruption of vascular beds, hypothermia, hemodilution from crystalloid resuscitation, and local release of tissue plasminogen activator (tPA) tilt the circulation toward hemorrhage. Yet beneath this immediate bleeding hazard, tissue trauma simultaneously ignites an intense, sustained prothrombotic cascade that persists for weeks after the skin incision closes. Mastering perioperative hematology requires understanding how surgical physiology interacts with three core domains: postoperative hypercoagulability, the washout kinetics of antithrombotic agents, and oxygen-delivery reserve under the framework of Patient Blood Management (PBM).
+
+### Surgical Tissue Trauma and the Postoperative Hypercoagulable Window
+
+When a scalpel incises fascia, peritoneum, or bone, subendothelial **tissue factor (TF)** is abruptly exposed to circulating Factor VIIa, igniting localized thrombin bursts. Far beyond the operative field, tissue injury liberates interleukin-6 (IL-6) and tumor necrosis factor-alpha, driving a hepatic acute-phase response that markedly elevates plasma **fibrinogen**, **Factor VIII**, and **von Willebrand factor (vWF)** while accelerating megakaryopoiesis and reactive thrombocytosis. Simultaneously, endothelial activation provokes a surge in **plasminogen activator inhibitor-1 (PAI-1)**, inducing a state of **fibrinolytic shutdown** that impairs physiological clearance of nascent microthrombi in the deep venous sinuses of the calf and pelvis [@harrison_2022; @marino].
+
+Compounding this biochemical hypercoagulability, general anesthesia abolishes the calf-muscle venous pump, pneumoperitoneum or retractors compress iliac venous return, and postoperative pain enforces bedrest---completing Virchow's triad. Crucially for the consulting internist, the surge in fibrinogen, platelets, and PAI-1 does not subside at hospital discharge; after major oncologic abdominal, pelvic, or orthopedic surgery, hypercoagulability peaks between postoperative days 5 and 14 and remains elevated for **4 to 6 weeks**, explaining why nearly half of postoperative pulmonary emboli occur after the patient has left the ward [@gould_2012_chest_vte; @falck_ytter_2012_ortho].
+
+### Pharmacokinetics of Antithrombotic Washout and Platelet Regeneration
+
+Safe interruption of chronic antithrombotic therapy hinges on first-order elimination kinetics rather than guesswork. For **Direct Oral Anticoagulants (DOACs)**, plasma drug concentrations decline exponentially according to their terminal elimination half-life ($t_{1/2}$). Achieving residual anticoagulant levels safe for low-to-moderate bleeding risk procedures ($<$ 12.5% residual activity) requires approximately **3 half-lives** (typically 24--36 hours, corresponding to skipping 1 full calendar day), whereas high-bleeding-risk or neuraxial procedures require **4 to 5 half-lives** ($<$ 3--6% residual activity, corresponding to skipping 2 full calendar days for Factor Xa inhibitors) [@douketis_2019_pause; @douketis_2022_chest].
+
+Renal clearance governs the divergence between DOAC classes. **Dabigatran** relies on approximately **80% renal excretion**; its half-life stretches from 12--14 hours in normal renal function to 18--27 hours when creatinine clearance (CrCl) falls between 30 and 49 mL/min, mandating extended preoperative holds of **2 full days** for low-to-moderate risk surgery and **4 full days** for high-risk procedures [@douketis_2019_pause]. Conversely, **apixaban** (~27% renal elimination), **rivaroxaban** (~35% renal elimination), and **edoxaban** (~50% renal elimination) maintain predictable 9--14 hour half-lives down to CrCl 30 mL/min, permitting uniform 1-day (low--moderate risk) and 2-day (high risk) interruption schedules without routine coagulation assays or heparin bridging.
+
+**Warfarin** operates through an entirely different kinetic clock. Because warfarin inhibits hepatic vitamin K epoxide reductase (VKORC1), stopping the drug does not immediately restore clotting; functional hemostasis returns only as the liver synthesizes newly gamma-carboxylated vitamin K-dependent factors (II, VII, IX, X). While Factor VII decays rapidly ($t_{1/2}$ 4--6 hours), **prothrombin (Factor II)** carries a prolonged half-life of **60--72 hours**, explaining why stopping warfarin requires **5 full days** for the International Normalized Ratio (INR) to drift below 1.5, and why restarting warfarin postoperatively requires 4--5 days to re-establish therapeutic anticoagulation [@douketis_2022_chest].
+
+For **antiplatelet agents**, recovery depends on megakaryocyte turnover rather than plasma clearance. **Aspirin** irreversibly acetylates platelet cyclooxygenase-1 (COX-1), while **clopidogrel** and **prasugrel** irreversibly covalently bind the platelet $\text{P2Y}_{12}$ adenosine diphosphate (ADP) receptor. Because platelets are anucleate and cannot resynthesize enzymes, hemostatic recovery tracks the daily bone marrow release of **10--15% newly generated, uninhibited platelets**. Within **5 days** of stopping clopidogrel (and **7 days** after the more potent prasugrel), roughly 50--70% of circulating platelets are fresh and capable of supporting surgical primary hemostasis. **Ticagrelor**, though a potent $\text{P2Y}_{12}$ antagonist, binds *reversibly*; platelet function recovers slightly faster as plasma drug clears, permitting a **3-to-5-day** preoperative hold (typically 3 days for CABG and 3--5 days for noncardiac surgery under CHEST 2022) [@douketis_2022_chest; @kietaibl_2023_esaic].
+
+### Antifibrinolysis and Perioperative Patient Blood Management (PBM)
+
+Surgical tissue trauma liberates endothelial tPA, which converts plasminogen bound to fibrin strands into active **plasmin**, dissolving freshly formed hemostatic plugs and aggravating microvascular oozing. **Tranexamic acid (TXA)** is a synthetic lysine analog that competitively saturates the lysine-binding sites on plasminogen and plasmin, physically preventing plasminogen from anchoring onto fibrin. By stabilizing clot architecture without directly stimulating thrombin generation, TXA reduced life-threatening, major, and critical-organ bleeding by **25%** across broad noncardiac surgeries in the landmark **POISE-3** trial [@devereaux_2022_poise3].
+
+Equally fundamental is optimizing the red cell mass before the first incision. Systemic oxygen delivery ($DO_2$) follows the physiological relation:
+
+$$DO_2 = CO \times \left( 1.34 \times \text{Hb} \times SaO_2 + 0.003 \times PaO_2 \right)$$
+
+Preoperative anemia---affecting up to 30--40% of patients presenting for major abdominal, gynecologic, and orthopedic surgery---erodes physiological reserve before a single drop of surgical blood is lost [@munoz_2017_pbm]. Because women possess a smaller absolute blood volume than men yet experience comparable absolute surgical blood losses, international PBM guidelines define preoperative anemia uniformly as **Hb $<$ 13.0 g/dL for both men and non-pregnant women** scheduled for major surgery with anticipated blood loss $>$ 500 mL [@munoz_2017_pbm; @kietaibl_2023_esaic]. Attempting to rescue neglected preoperative iron deficiency with eve-of-surgery allogeneic PRBC transfusion backfires: banked red cells deliver depleted 2,3-diphosphoglycerate, provoke **transfusion-related immunomodulation (TRIM)** that increases surgical site infections and cancer recurrence, and expose frail patients to **TACO** and **TRALI** [@carson_2023_aabb]. Proactive PBM rests on three pillars: **(1) detecting and treating preoperative anemia and iron deficiency 4--6 weeks pre-op**, **(2) minimizing intraoperative blood loss and coagulopathy**, and **(3) harnessing physiological tolerance to anemia through restrictive transfusion thresholds (Hb 7--8 g/dL)** [@carson_2023; @carson_2023_aabb].
+
+```{r}
+#| label: fig-pause-timeline
+#| fig-cap: "PAUSE Protocol DOAC perioperative interruption and resumption timeline stratified by surgical bleeding risk and creatinine clearance (CrCl). No preoperative or postoperative therapeutic heparin bridging is administered in any stratum. Adapted from PAUSE and CHEST 2022 [@douketis_2019_pause; @douketis_2022_chest]."
+#| fig-width: 8.8
+#| fig-height: 4.8
+
+op <- par(mar = c(4.6, 13.8, 3.4, 1.4), bg = "white", las = 1)
+
+days <- -5:3
+y_labels <- c(
+  "Dabigatran CrCl 30-49\nHigh Bleed Risk",
+  "Dabigatran CrCl 30-49\nLow-Mod Bleed Risk",
+  "Dabigatran CrCl >=50\nHigh Bleed Risk",
+  "Dabigatran CrCl >=50\nLow-Mod Bleed Risk",
+  "Xa Inhibitor (Apix/Riv/Edox)\nHigh Bleed Risk",
+  "Xa Inhibitor (Apix/Riv/Edox)\nLow-Mod Bleed Risk"
+)
+n_rows <- length(y_labels)
+
+plot(NA, xlim = c(-5.6, 3.6), ylim = c(0.4, n_rows + 0.7),
+     xaxt = "n", yaxt = "n", xlab = "", ylab = "", bty = "n")
+
+# Highlight Surgery Day 0
+rect(-0.42, 0.45, 0.42, n_rows + 0.55, col = "#fde2e1", border = "#c92a2a", lwd = 1.4)
+text(0, n_rows + 0.42, "SURGERY\n(Day 0)", col = "#a61e4d", font = 2, cex = 0.78)
+
+# Vertical grid lines
+abline(v = days, col = "#e9ecef", lty = 3)
+
+# Status matrix: "D" = Take DOAC, "H" = Hold (Skip), "S" = Surgery (Hold), "R" = Resume (once hemostasis OK)
+# Rows from bottom (1) to top (6)
+schedule <- list(
+  c("D", "H", "H", "H", "H", "S", "H", "R", "R"), # Row 1: Dabi <50 High (skip -4,-3,-2,-1; restart +2/+3)
+  c("D", "D", "D", "H", "H", "S", "R", "R", "R"), # Row 2: Dabi <50 Low-Mod (skip -2,-1; restart +1)
+  c("D", "D", "D", "H", "H", "S", "H", "R", "R"), # Row 3: Dabi >=50 High (skip -2,-1; restart +2/+3)
+  c("D", "D", "D", "D", "H", "S", "R", "R", "R"), # Row 4: Dabi >=50 Low-Mod (skip -1; restart +1)
+  c("D", "D", "D", "H", "H", "S", "H", "R", "R"), # Row 5: Xa High (skip -2,-1; restart +2/+3)
+  c("D", "D", "D", "D", "H", "S", "R", "R", "R")  # Row 6: Xa Low-Mod (skip -1; restart +1)
+)
+
+col_map <- c(D = "#1c7ed6", H = "#f1f3f5", S = "#e03131", R = "#2b8a3e")
+border_map <- c(D = "#1864ab", H = "#adb5bd", S = "#a61e4d", R = "#2b8a3e")
+txt_map <- c(D = "DOAC", H = "HOLD", S = "OR", R = "START")
+txt_col <- c(D = "white", H = "#495057", S = "white", R = "white")
+
+for (r in 1:n_rows) {
+  row_vals <- schedule[[r]]
+  for (i in seq_along(days)) {
+    st <- row_vals[i]
+    d <- days[i]
+    rect(d - 0.36, r - 0.28, d + 0.36, r + 0.28,
+         col = col_map[st], border = border_map[st], lwd = 1.1)
+    lbl <- txt_map[st]
+    if (st == "R" && d == 2 && (r %in% c(1, 3, 5))) lbl <- "48-72h"
+    if (st == "R" && d == 3 && (r %in% c(1, 3, 5))) lbl <- "DOAC"
+    if (st == "R" && d >= 2 && (r %in% c(2, 4, 6))) lbl <- "DOAC"
+    if (st == "R" && d == 1 && (r %in% c(2, 4, 6))) lbl <- "24h"
+    text(d, r, lbl, col = txt_col[st], font = 2, cex = 0.68)
+  }
+}
+
+axis(1, at = days,
+     labels = c("Day -5", "Day -4", "Day -3", "Day -2", "Day -1", "Day 0", "Day +1", "Day +2", "Day +3"),
+     cex.axis = 0.85, tick = FALSE)
+axis(2, at = 1:n_rows, labels = y_labels, cex.axis = 0.82, tick = FALSE, line = -0.3)
+
+mtext("Perioperative Timeline (NO Heparin Bridging in Any Arm)", side = 1, line = 2.8, font = 2, cex = 0.92)
+title(main = "PAUSE Protocol: Standardized DOAC Hold & Resumption Calendar",
+      cex.main = 1.08, font.main = 2, line = 1.8)
+
+legend("top", inset = c(0, -0.09), xpd = TRUE, horiz = TRUE, bty = "n",
+       legend = c("Regular DOAC", "Hold (Zero Bridge)", "Surgery Day", "Resume Post-Hemostasis"),
+       fill = c("#1c7ed6", "#f1f3f5", "#e03131", "#2b8a3e"),
+       border = c("#1864ab", "#adb5bd", "#a61e4d", "#2b8a3e"),
+       cex = 0.78)
+par(op)
+```
+
+```{r}
+#| label: fig-bridge-tradeoff
+#| fig-cap: "BRIDGE Trial risk-benefit trade-off comparing no bridging versus therapeutic LMWH bridging during perioperative warfarin interruption in non-valvular atrial fibrillation (n = 1,884). Skipping bridging was non-inferior for arterial thromboembolism while cutting major bleeding by more than half [@douketis_2015_bridge]."
+#| fig-width: 8.2
+#| fig-height: 4.5
+
+op <- par(mar = c(4.6, 4.8, 3.6, 1.5), bg = "white")
+
+vals <- rbind(
+  "No Bridging (Placebo)" = c(0.4, 1.3),
+  "LMWH Bridging (Dalteparin)" = c(0.3, 3.2)
+)
+colnames(vals) <- c("Arterial Thromboembolism\n(Stroke / Systemic Embolism)", "Major Bleeding\n(ISTH Criteria)")
+
+bp <- barplot(vals, beside = TRUE, ylim = c(0, 4.2),
+              col = c("#2b8a3e", "#c92a2a"),
+              border = c("#1b4332", "#7f1d1d"),
+              ylab = "30-Day Event Incidence (%)",
+              main = "BRIDGE Trial (NEJM 2015): No Bridging vs. LMWH Bridging in AF",
+              cex.main = 1.05, cex.lab = 0.95, cex.names = 0.92,
+              space = c(0.2, 0.9))
+
+grid(nx = NA, ny = NULL, col = "#dee2e6", lty = 2)
+# Redraw bars cleanly over grid
+barplot(vals, beside = TRUE, add = TRUE,
+        col = c("#2b8a3e", "#c92a2a"),
+        border = c("#1b4332", "#7f1d1d"),
+        axes = FALSE, axisnames = FALSE, space = c(0.2, 0.9))
+
+# Value labels
+text(x = bp, y = vals + 0.16, labels = paste0(sprintf("%.1f", vals), "%"),
+     font = 2, cex = 0.92, col = "#212529")
+
+# Statistical annotations
+text(x = mean(bp[, 1]), y = 1.15,
+     labels = "Non-inferior (P = 0.01)\nRD +0.1% (-0.6% to +0.8%)",
+     cex = 0.80, col = "#343a40", font = 3)
+text(x = mean(bp[, 2]), y = 3.78,
+     labels = "Major Bleed ~2.5x Higher with Bridging\nRR 0.41 for No Bridging (P = 0.005)",
+     cex = 0.82, col = "#a61e4d", font = 2)
+
+legend("topleft", bty = "n",
+       legend = c("No Bridging (n = 950)", "LMWH Bridging (n = 934)"),
+       fill = c("#2b8a3e", "#c92a2a"),
+       border = c("#1b4332", "#7f1d1d"),
+       cex = 0.88)
+par(op)
+```
+
+## Preoperative Consultation, Coagulation Stewardship, Reporting Templates, and Clearance Workflow {#sec-periop-heme-consult}
+
+### Structured Bleeding History Versus Routine Coagulation Testing Stewardship
+
+One of the highest-value interventions an internal medicine consultant can perform in preoperative clinics is dismantling reflexive, non-evidence-based hemostasis panels. Ordering routine **PT/INR, aPTT, and platelet counts** in healthy patients undergoing elective surgery yields an exceptionally high false-positive rate (driven by benign lupus anticoagulants, Factor XII deficiency, or underfilled citrate tubes), triggers costly surgical delays, and fails to detect the most common inherited bleeding disorder---mild **von Willebrand disease (vWD)**---or qualitative platelet defects [@kietaibl_2023_esaic].
+
+Even more egregious in Indonesian hospital practice is the persistent inclusion of **Bleeding Time (BT, Duke earlobe or Ivy forearm lancet incision)** and **Clotting Time (CT, Lee--White tube)** on standardized preoperative clearance sheets. Neither BT nor CT has any validated predictive value for surgical blood loss: BT suffers from operator-dependent incision depth, skin temperature variability, and abysmal reproducibility, while CT remains normal until coagulation factor levels plunge below 1--2% [@kietaibl_2023_esaic; @PK_2018]. **Both Bleeding Time and Clotting Time must be completely abolished from modern preoperative clinical practice.**
+
+Instead, hemostatic screening begins with a **structured bleeding history** modeled on the **ISTH Bleeding Assessment Tool (ISTH-BAT)** [@rodeghiero_2010_bat]:
+
+- **Prior hemostatic challenges:** Unexplained bleeding requiring transfusion, re-operation, or packing after prior surgery, dental extractions, tonsillectomy, or childbirth.
+- **Mucocutaneous bleeding phenotype:** Recurrent spontaneous epistaxis ($>$ 10 min or requiring cautery), heavy menstrual bleeding causing iron deficiency, easy bruising without trauma ($>$ 5 cm), or gingival hemorrhage.
+- **Medication, supplement, and comorbidity audit:** Complete reconciliation of prescription anticoagulants, antiplatelets, NSAIDs, SSRIs, herbal preparations (*jamu*, high-dose *Ginkgo biloba*, garlic, turmeric concentrates), chronic liver disease, uremia, and hematologic malignancies.
+- **Family history:** First-degree relatives with diagnosed bleeding disorders or major operative hemorrhage.
+
+Laboratory coagulation testing (PT/INR, aPTT, fibrinogen) is reserved strictly for patients with a **positive structured bleeding history**, **active anticoagulant exposure**, **known or suspected liver disease**, **malabsorption/severe malnutrition**, **suspected DIC/sepsis**, or **major high-bleeding-risk procedures** (neurosurgery, cardiac surgery, major hepatic/vascular resection) where baseline values anchor intraoperative resuscitation [@kietaibl_2023_esaic]. When incidental preoperative abnormalities surface:
+
+- **Isolated prolonged aPTT** with negative bleeding history: repeat on a properly filled citrate tube (eliminating heparin contamination), then perform a **1:1 immediate and 2-hour incubated mixing study** to distinguish **lupus anticoagulant** (non-bleeding!) or **Factor XII deficiency** (non-bleeding!) from true bleeding hazards (**Factor VIII, IX, XI deficiency** or **acquired hemophilia A**).
+- **Isolated prolonged PT/INR** in a non-anticoagulated patient: assess for **vitamin K deficiency** (antibiotics, cholestasis, NPO status), early **hepatic synthetic dysfunction** (remembering that INR does *not* predict procedural bleeding in stable cirrhosis; see *Perioperative GI & Hepatology* chapter and `@northup_2021`, `@o_leary_2019`), or rare **Factor VII deficiency**.
+- **Incidental thrombocytopenia:** First inspect the **peripheral blood smear** to exclude **EDTA-induced pseudothrombocytopenia** (platelet clumping---recheck in a citrate tube!) before delaying surgery or ordering platelet transfusions.
+
+### Ready-to-Use Preoperative Hematology Consult Templates
+
+::: {.panel-tabset}
+#### PBM Anemia & IV Iron (4 Weeks Pre-Op)
+```text
+HEMATOLOGY / INTERNAL MEDICINE PREOPERATIVE CONSULTATION (PBM PATHWAY)
+Procedure: [e.g., Elective Total Abdominal Hysterectomy / Right Hemicolectomy]
+Scheduled Date: [DD/MM/YYYY] (Lead time: >= 4 weeks)
+
+1. PREOPERATIVE ANEMIA DIAGNOSIS (Target Hb >= 13.0 g/dL for Men & Women)
+   - Baseline Labs: Hb [8.8] g/dL | MCV [70] fL | MCH [22] pg | Retic [0.9]%
+   - Iron Panel: Ferritin [7] ng/mL | TSAT [8]% | CRP [4] mg/L | eGFR [92]
+   - Nutrition: Vitamin B12 [410] pg/mL | Folate [11] ng/mL (Normal)
+   - Etiology: Absolute Iron Deficiency Anemia (IDA) secondary to [menorrhagia/GI loss].
+
+2. TARGETED OPTIMIZATION PLAN (AVOID EVE-OF-SURGERY PRBC TRANSFUSION)
+   - Calculated Total Iron Deficit (Ganzoni / Simplified): ~[1,000] mg elemental iron.
+   - Regimen (BPJS Formulary): Iron Sucrose 200 mg IV in 100 mL 0.9% NaCl over
+     30-60 min, administered twice weekly x 5 doses (total 1,000 mg over 2.5 weeks).
+   - Recheck CBC + reticulocytes at Day 21-28 (expected Hb rise +1.5 to 2.5 g/dL).
+   - Elective benign surgery clearance contingent on Hb optimization (>= 11.5-13 g/dL).
+   - Intraoperative PBM: Consider TXA 1 g IV at induction + 1 g IV at closure (POISE-3);
+     apply restrictive postoperative PRBC trigger (Hb < 7.0 g/dL if stable; < 8.0 g/dL if CAD).
+```
+
+#### CHEST 2022 / PAUSE / BRIDGE Hold Calendar
+```text
+PERIOPERATIVE ANTITHROMBOTIC MANAGEMENT CONSULTATION (CHEST 2022)
+Patient Indication: [e.g., Non-valvular AF, CHA2DS2-VASc 4 / Mechanical Mitral Valve]
+Current Regimen: [e.g., Apixaban 5 mg BID / Warfarin 3 mg OD / Aspirin 80 mg + Clopidogrel 75 mg]
+Renal Function: Cr [1.1] mg/dL | Cockcroft-Gault CrCl [62] mL/min
+Planned Procedure: [Procedure Name] | Scheduled OR Date: [Day 0: DD/MM/YYYY]
+
+1. TWO-AXIS RISK STRATIFICATION
+   - Procedural Bleeding Risk: [Minimal / Low-to-Moderate / High (or Neuraxial)]
+   - Patient Thromboembolic Risk: [Low / Moderate / High]
+   - Heparin Bridging Indicated? [NO (DOAC or Low-Mod Risk Warfarin) / YES (High-Risk Warfarin Only)]
+
+2. EXPLICIT DAY-BY-DAY MEDICATION CALENDAR
+   - [Day -5 / Date]: [Stop Warfarin (if VKA) / Continue DOAC]
+   - [Day -3 / Date]: [If High-Risk VKA Bridge: start Enoxaparin 1 mg/kg SC q12h]
+   - [Day -2 / Date]: [High-Risk Xa Inhibitor: LAST DOSE Day -3 PM; SKIP Day -2]
+   - [Day -1 / Date]: [SKIP DOAC; If VKA Bridge: AM Enoxaparin ONLY (24h pre-op), OMIT PM dose]
+   - [Day  0 / Date]: SURGERY. Check morning INR (<1.5 if VKA). NO routine DOAC level needed.
+   - [Day +1 / Date]: Confirm surgical hemostasis. Restart Low-Mod Risk DOAC at 24h;
+                      Resume Warfarin evening of Day 0 or Day +1.
+   - [Day +2 to +3]:  High-Risk Surgery: Resume DOAC or therapeutic LMWH bridge at 48-72h
+                      once surgical team confirms dry field; prophylactic LMWH allowed at 24h.
+```
+
+#### Emergent Surgery Rapid Reversal Order
+```text
+EMERGENT SURGICAL ANTICOAGULATION REVERSAL ORDER (STAT)
+Active Anticoagulant: [Warfarin / Dabigatran / Apixaban / Rivaroxaban]
+Last Dose Timestamp: [HH:MM, DD/MM/YYYY] | Patient Weight: [70] kg | CrCl: [55] mL/min
+STAT Labs: CBC, PT/INR [4.5], aPTT, Fibrinogen, Type & Crossmatch 2-4 units PRBC.
+
+1. SPECIFIC REVERSAL PROTOCOL
+   [ ] WARFARIN (INR >= 2.0, Emergent OR < 6 hours):
+       - 4-Factor PCC: [25 U/kg if INR 2-4 | 35 U/kg if INR 4-6 | 50 U/kg if INR > 6]
+         Calculated Dose = [2,450] IU IV (max weight 100 kg) over 10-15 min.
+       - PLUS Vitamin K1 (Phytomenadione) 10 mg in 50 mL NS IV slowly over 20-30 min.
+       - Recheck STAT INR 15-30 min post-PCC (Target INR < 1.5 before incision).
+       - (If 4F-PCC unavailable in facility: FFP 15-20 mL/kg IV + Vitamin K1 10 mg IV).
+   [ ] DABIGATRAN (Last dose < 24-48h or prolonged aPTT/TT):
+       - Idarucizumab 5 g IV (two consecutive 2.5 g vials) STAT -> immediate OR clearance.
+       - If last dose < 2-4 hours: Activated charcoal 50 g PO/NGT (if airway protected).
+   [ ] APIXABAN / RIVAROXABAN (Last dose < 24h; Andexanet alfa unavailable in Indonesia):
+       - 4-Factor PCC 50 U/kg IV (max 5,000 U; fixed 2,000 U alternative per local protocol).
+       - Activated charcoal 50 g PO/NGT if last ingestion < 2-4 hours.
+       - Adjunctive Tranexamic Acid 1 g IV bolus at incision.
+```
+
+#### Postoperative Caprini VTE Prophylaxis Note
+```text
+POSTOPERATIVE VTE PROPHYLAXIS & EXTENDED DISCHARGE PLAN
+Procedure: [e.g., Laparoscopic/Open Colorectal Cancer Resection / Total Hip Arthroplasty]
+Caprini Score: [7 points -> HIGH VTE Risk (>= 5)] | Renal Function: CrCl [68] mL/min
+Postoperative Bleeding Status: Hemostasis secured; drain output serosanguinous < 50 mL/6h.
+
+1. INPATIENT MULTIMODAL PROPHYLAXIS
+   - Mechanical: Graduated compression stockings + Intermittent Pneumatic Compression (IPC)
+     initiated immediately in recovery room; early ambulation POD 1.
+   - Pharmacologic: Enoxaparin 40 mg SC q24h started 12-24h post-op (use UFH 5,000 U SC
+     q8-12h if CrCl < 30 mL/min; adjust for BMI >= 40 kg/m2 to enoxaparin 40 mg SC q12h).
+   - Neuraxial Safety (ASRA): Ensure >= 12h after prophylactic LMWH before epidural catheter
+     removal, and wait >= 4h post-removal before next LMWH dose.
+
+2. EXTENDED POST-DISCHARGE PROPHYLAXIS (DO NOT OMIT AT DISCHARGE)
+   - Abdominal/Pelvic Cancer Surgery: Continue Enoxaparin 40 mg SC q24h (or Apixaban 2.5 mg
+     BID / Rivaroxaban 10 mg OD if GI absorption intact) for TOTAL 28 DAYS post-op.
+   - Total Hip / Knee Arthroplasty: 14-35 days (Enoxaparin 40 mg SC OD, Rivaroxaban 10 mg OD,
+     Apixaban 2.5 mg BID, OR EPCAT II: Rivaroxaban 10 mg x 5d then Aspirin 81 mg OD).
+```
+:::
+
+### Perioperative Anticoagulant Clearance Algorithm
+
+The visual decision tree below summarizes the core CHEST 2022 pathway separating uninterrupted minimal-risk procedures from interrupted warfarin (selective bridging gate) and DOAC (strictly non-bridged PAUSE) pathways [@douketis_2022_chest].
+
+```{mermaid}
+%%| label: fig-mermaid-chest-overview
+%%| fig-cap: "CHEST 2022 perioperative anticoagulant decision workflow separating minimal-risk continuation, selective warfarin bridging, and zero-bridging PAUSE DOAC interruption."
+flowchart LR
+    A["Anticoagulated Patient<br/>Scheduled for Surgery"] --> B{"Surgical Bleeding Risk<br/>Category?"}
+    B -->|"Minimal Risk<br/>Cataract, 1-2 Teeth, Skin"| C["CONTINUE Anticoagulant<br/>No Interruption<br/>Local Hemostasis / TXA"]
+    B -->|"Low-Mod or High Risk"| D{"Anticoagulant Class?"}
+    D -->|"Warfarin (VKA)"| E["Stop 5 Days Pre-Op<br/>Check INR Day 0 < 1.5"]
+    D -->|"DOAC (Xa / Dabigatran)"| F["PAUSE Protocol<br/>1-2d Xa or 1-4d Dabi<br/>ZERO Heparin Bridging"]
+    E --> G{"TE Risk Very High?<br/>Mitral Mech / VTE < 3m"}
+    G -->|"Low-Mod Risk (BRIDGE)"| H["NO Heparin Bridging<br/>Resume VKA Day 0-1 PM"]
+    G -->|"Very High Risk Only"| I["Bridge LMWH/UFH<br/>Last LMWH 24h Pre-Op<br/>Restart 24-72h Post-Op"]
+    F --> J["Restart DOAC<br/>24h Low-Mod Risk<br/>48-72h High Risk"]
+```
+
+## Two-Axis Risk Classification and Complete Antithrombotic Interruption Schedules {#sec-periop-heme-classification}
+
+Perioperative antithrombotic decision-making is never one-dimensional. Every recommendation sits at the intersection of two independent axes: the **procedural bleeding risk** (which determines *whether* and *how long* the drug must be held, as well as when it can safely restart) and the **patient's intrinsic thromboembolic risk** (which determines *whether* a high-risk warfarin patient justifies therapeutic heparin bridging). Note that endoscopic gastrointestinal interventions follow specialized gastroenterology rules addressed in the *Perioperative GI & Hepatology* chapter [@abraham_2022], and detailed coronary stent MACE stratification is covered in the *Perioperative Cardiology* chapter.
+
+| Risk Tier | Surgical Bleeding Risk (Examples) | Patient Thromboembolic Risk (Warfarin Bridging Criteria) | Core Management Action (CHEST 2022) |
+| :--- | :--- | :--- | :--- |
+| **Minimal / Low** | **Minimal Bleed Risk:**^a^ Cataract surgery, 1--2 dental extractions/scaling, superficial skin biopsy/excision, pacemaker/ICD generator pocket change. | **Low TE Risk ($<$ 5%/yr):**^b^ Non-valvular AF ($\text{CHA}_2\text{DS}_2$-VASc 1--4, no prior stroke), VTE $>$ 12 months ago without major risk factors, modern bileaflet mechanical aortic valve without AF or prior stroke. | **Minimal Bleed:** Continue VKA/DOAC uninterrupted. **Low TE + Interrupting VKA:** Stop 5 days pre-op; **NO heparin bridging**. |
+| **Low-to-Moderate** | **Low--Moderate Bleed Risk:** Laparoscopic cholecystectomy, inguinal hernia repair, hemorrhoidectomy, arthroscopy, coronary angiography, abdominal hysterectomy, simple breast surgery. | **Moderate TE Risk (5--10%/yr):** Non-valvular AF ($\text{CHA}_2\text{DS}_2$-VASc 5--6 or stroke $>$ 3 months ago), VTE 3--12 months ago, recurrent VTE, active malignancy with VTE, mechanical aortic valve + 1 stroke risk factor. | **VKA:** Stop 5 days pre-op; **avoid routine bridging** in AF (BRIDGE); individualize only if prior off-anticoagulation thrombosis. **DOAC:** Skip 1 day (2 days if Dabigatran CrCl $<$ 50); restart at 24 h. |
+| **High / Critical** | **High Bleed Risk:** Intracranial neurosurgery, spinal surgery, **neuraxial (spinal/epidural) anesthesia**, cardiac/aortic/major vascular surgery, TURP/bladder/renal urologic surgery, major abdominal/thoracic oncologic resection, hepatic/pancreatic surgery, hip/knee arthroplasty. | **High TE Risk ($>$ 10%/yr):**^c^ **Mechanical mitral valve** or older caged-ball/tilting-disc aortic valve; **stroke/TIA or VTE within $<$ 3 months**; AF with $\text{CHA}_2\text{DS}_2$-VASc $\ge$ 7 or rheumatic mitral stenosis; severe thrombophilia (antiphospholipid syndrome, protein C/S/AT deficiency with recent VTE). | **VKA:** Stop 5 days pre-op + **selective LMWH/UFH bridging** (last LMWH 24 h pre-op, half daily dose; restart therapeutic LMWH 48--72 h post-op). **DOAC:** Skip 2 days (4 days if Dabigatran CrCl $<$ 50); **NO bridging**; restart at 48--72 h. |
+
+: Two-axis CHEST 2022 stratification of surgical bleeding risk and patient thromboembolic risk guiding antithrombotic interruption and selective warfarin bridging [@douketis_2022_chest; @douketis_2015_bridge]. ^a^For dental extractions on uninterrupted anticoagulants, prescribe 5% tranexamic acid mouthwash 10 mL four times daily for 2--3 days. ^b^Bileaflet mechanical aortic valves without additional stroke risk factors no longer require routine bridging under CHEST 2022. ^c^Patients with recent VTE or stroke $<$ 3 months should ideally have elective surgery postponed until $>$ 3 months have elapsed. {#tbl-bleeding-te-risk .striped .hover tbl-colwidths="[14,30,30,26]"}
+
+The complete agent-by-agent interruption and resumption matrix below consolidates CHEST 2022 [@douketis_2022_chest], PAUSE [@douketis_2019_pause], POISE-2 [@devereaux_2014_poise2], and ASRA fourth-edition neuraxial anesthesia safety rules [@horlocker_2018].
+
+| Antithrombotic Agent | Low--Mod Bleed Hold | High Bleed Hold | ASRA Neuraxial Hold (Before Block)^a^ | Post-Op Resumption (Hemostasis Secured) | Heparin Bridging? |
+| :--- | :--- | :--- | :--- | :--- | :--- |
+| **Warfarin (VKA)** | 5 days (INR $<$ 1.5) | 5 days (INR $<$ 1.5) | 5 days (normal INR) | Evening Day 0 or Day +1 (takes 4--5d to re-effect) | **High TE risk ONLY** |
+| **Apixaban / Rivaroxaban / Edoxaban** | 1 full day (24--36 h) | 2 full days (48--68 h) | **3 days (72 h)** | 24 h (low--mod); 48--72 h (high risk) | **NEVER** |
+| **Dabigatran (CrCl $\ge$ 50)** | 1 full day (24--36 h) | 2 full days (48--60 h) | **3 days (72 h)** | 24 h (low--mod); 48--72 h (high risk) | **NEVER** |
+| **Dabigatran (CrCl 30--49)** | 2 full days (48--60 h) | **4 full days (96--108 h)** | **4--5 days (96--120 h)** | 24 h (low--mod); 48--72 h (high risk) | **NEVER** |
+| **Aspirin (75--100 mg)** | Continue (2° prev); Stop 7d (1° prev)^b^ | Continue if high CV/stent; Stop 7d if neuro/prostate | **No hold needed** (safe with neuraxial) | Within 24 h once hemostasis assured | **NEVER** |
+| **Clopidogrel** | 5 days | 5 days | **5--7 days** | Within 24--48 h (avoid loading if high bleed) | No LMWH^c^ |
+| **Ticagrelor** | 3--5 days | 3--5 days | **5--7 days** | Within 24--48 h | No LMWH^c^ |
+| **Prasugrel** | 7 days | 7 days | **7--10 days** | Within 24--48 h | No LMWH^c^ |
+| **Cilostazol** | 2 days (48 h) | 2 days (48 h) | **2 days (48 h)** | 24--48 h | **NEVER** |
+
+: Complete perioperative antithrombotic interruption, ASRA neuraxial safety window, and postoperative resumption reference [@douketis_2022_chest; @douketis_2019_pause; @horlocker_2018]. ^a^For continuous epidural catheters, DOACs and P2Y12 inhibitors must NOT be resumed while the catheter remains in situ; verify ASRA catheter-removal intervals before restarting. ^b^In POISE-2, discontinuing aspirin for primary prevention reduced bleeding without increasing myocardial infarction; however, patients with coronary stents or high-risk secondary prevention should continue aspirin unless undergoing closed-space intracranial or transurethral prostate surgery. ^c^Never bridge antiplatelet therapy with LMWH/UFH (heparin does not prevent stent thrombosis and worsens bleeding); urgent DAPT bridging for recent DES requires cardiology-guided IV cangrelor or GP IIb/IIIa inhibitor. {#tbl-antithrombotic-hold .striped .hover tbl-colwidths="[18,16,17,17,19,13]"}
+
+## Safe Preoperative Hematologic Thresholds and Postoperative Caprini VTE Prophylaxis Matrix {#sec-periop-heme-thresholds}
+
+Surgical teams frequently request arbitrary "normal" laboratory cutoffs prior to incision, leading to unnecessary plasma or platelet transfusions. Evidence-based hematologic thresholds distinguish between *optimization targets* (weeks before elective surgery) and *transfusion triggers* (immediately before or during surgery), as summarized below [@kietaibl_2023_esaic; @carson_2023_aabb; @horlocker_2018].
+
+| Parameter | Elective Pre-Op Optimization Target | Minimum Safe Procedural / OR Threshold | Special High-Risk / Closed-Space Threshold | Key Clinical Caveat (Evidence Stewardship) |
+| :--- | :--- | :--- | :--- | :--- |
+| **Hemoglobin (Hb)** | **$\ge$ 13.0 g/dL** (both men & women 4--6 wk pre-op via PBM) | **$\ge$ 7.0 g/dL** (stable non-cardiac); **$\ge$ 8.0 g/dL** (ACS, symptomatic CAD, cardiac/orthopedic) | Individualize if active hemorrhage, lactate rise, or ischemic ECG changes | Never transfuse PRBC to "top up" benign IDA Hb 9 g/dL before elective surgery; optimize with IV iron instead [@munoz_2017_pbm; @carson_2023]. |
+| **Platelet Count** | Diagnose cause if $<$ 150,000/$\mu$L (exclude smear clumping) | **$\ge$ 50,000/$\mu$L** (major non-CNS surgery, CVC placement safe down to $\ge$ 20,000/$\mu$L) | **$\ge$ 100,000/$\mu$L** (neurosurgery, posterior eye); **$\ge$ 70,000--80,000/$\mu$L** (neuraxial block)^a^ | Platelets $>$ 50,000/$\mu$L rarely require transfusion unless active bleeding or concurrent antiplatelet/uremic dysfunction [@kietaibl_2023_esaic]. |
+| **Fibrinogen (Clauss)** | Baseline only if bleeding history or major surgery | **$>$ 150--200 mg/dL** (1.5--2.0 g/L) during active surgical hemorrhage | **$>$ 200 mg/dL** in obstetric hemorrhage or neurosurgery | Fibrinogen is the *first* factor to fall in massive bleeding; replace via cryoprecipitate (1 unit/10 kg) or fibrinogen concentrate [@kietaibl_2023_esaic]. |
+| **PT / INR (Non-Cirrhotic)** | Do NOT order routinely in healthy adults | **INR $\le$ 1.5** (patients on warfarin or true factor deficiency) | **INR $\le$ 1.3--1.4** for neurosurgery or neuraxial anesthesia | Mild INR 1.5--1.8 in **stable cirrhosis** reflects rebalanced hemostasis and does NOT warrant prophylactic FFP [@o_leary_2019; @northup_2021]. |
+| **aPTT (Non-Anticoagulated)** | Do NOT order routinely without bleeding history | Normal or explained by benign non-bleeding cause (LA, FXII deficiency) | Confirm normal intrinsic factors (FVIII, FIX, FXI) if mixing study corrects | Never clear surgery for an unexplained prolonged aPTT without a 0 h / 2 h mixing study to exclude acquired hemophilia A. |
+
+: Evidence-based preoperative hematologic optimization targets versus safe procedural transfusion thresholds [@munoz_2017_pbm; @kietaibl_2023_esaic; @carson_2023_aabb; @horlocker_2018]. ^a^While some society guidelines permit spinal anesthesia at platelets 50,000--70,000/$\mu$L if counts are stable and hemostasis is intact, $\ge$ 70,000--80,000/$\mu$L remains the standard conservative safety threshold for epidural catheter placement. {#tbl-preop-thresholds .striped .hover tbl-colwidths="[16,20,22,20,22]"}
+
+### Postoperative VTE Stratification: Caprini Score and Extended Prophylaxis Matrix
+
+To quantify postoperative venous thromboembolism risk systematically across general, abdominal-pelvic, gynecologic, urologic, and vascular surgery, the **Caprini Risk Assessment Model** aggregates additive risk points [@caprini_2005; @gould_2012_chest_vte]: **1 point each** (age 41--60, minor surgery, BMI $>$ 25, swollen legs, varicose veins, sepsis $<$ 1 mo, COPD, acute MI, CHF, IBD, medical bedrest); **2 points each** (age 61--74, major open or laparoscopic surgery $>$ 45 min, malignancy, confined to bed $>$ 72 h, immobilizing plaster cast, central venous access); **3 points each** (age $\ge$ 75, prior VTE, family history of VTE, thrombophilia such as Factor V Leiden/APS/HIT); and **5 points each** (stroke $<$ 1 mo, elective arthroplasty, hip/pelvis/leg fracture, acute spinal cord injury $<$ 1 mo).
+
+| Caprini Risk Category (Score) | Baseline VTE Risk (Untreated) | Standard Inpatient Prophylaxis Regimen | Duration & Extended Post-Discharge Requirement | Special Adjustments (Renal / Bleeding Risk) |
+| :--- | :--- | :--- | :--- | :--- |
+| **Very Low (0 points)** | $<$ 0.5% | Early, frequent ambulation only. No pharmacologic or mechanical prophylaxis needed. | Until fully ambulatory. | Re-assess if postoperative course complicates with immobilization. |
+| **Low (1--2 points)** | ~1.5% | Mechanical prophylaxis: **Intermittent Pneumatic Compression (IPC)** preferred over elastic stockings alone. | Until ambulatory or hospital discharge. | No routine heparin needed unless clinical status worsens. |
+| **Moderate (3--4 points)** | ~3.0% | **Enoxaparin 40 mg SC q24h** OR **UFH 5,000 U SC q8--12h**, started 12--24 h post-hemostasis (or IPC if high bleed risk). | Inpatient duration (typically 7--10 days or until mobile). | If **CrCl $<$ 30 mL/min**: use **UFH 5,000 U SC q8--12h** (avoid standard enoxaparin accumulation). |
+| **High -- Non-Cancer ($\ge$ 5 points)** | $\ge$ 6.0% | **Combined Pharmacologic (Enoxaparin 40 mg SC q24h or UFH q8h) PLUS Mechanical (IPC)**. | 7--10 days (or until full discharge mobility). | If active bleeding/intracranial surgery: start **IPC immediately**, add LMWH/UFH once hemostasis confirmed (24--72 h). |
+| **High -- Major Abdominal / Pelvic Cancer** | 6--15% | **Combined LMWH (Enoxaparin 40 mg SC q24h) PLUS IPC** initiated 12--24 h post-op. | **EXTENDED 28 DAYS (4 weeks)** post-op (LMWH or apixaban 2.5 mg BID / rivaroxaban 10 mg OD if GI tract intact). | Extended prophylaxis cuts proximal DVT/PE by $>$ 50% without raising major bleeding; frequently forgotten at discharge! |
+| **Major Orthopedic (THR / TKR / Hip Fx)** | 10--40% (asymptomatic); 4--5% symptomatic | **Enoxaparin 40 mg SC q24h**, **Rivaroxaban 10 mg OD**, **Apixaban 2.5 mg BID**, or **Fondaparinux 2.5 mg SC OD** + IPC. | **Minimum 10--14 days** (TKR) and up to **28--35 days** (THR & hip fracture). | **EPCAT II Option:** Rivaroxaban 10 mg OD $\times$ 5 days, then switch to **Aspirin 81 mg OD** for remaining 9d (TKR) or 30d (THR) [@anderson_2018_epcat2]. |
+
+: Postoperative Caprini VTE risk stratification and extended prophylaxis duration matrix across non-orthopedic, oncologic, and orthopedic surgical populations [@caprini_2005; @gould_2012_chest_vte; @falck_ytter_2012_ortho; @anderson_2018_epcat2]. {#tbl-caprini-vte .striped .hover tbl-colwidths="[18,12,24,24,22]"}
+
+## Quantitative Perioperative Hematology: Four Worked Bedside Calculations {#sec-periop-heme-calculations}
+
+Precision in perioperative hematology demands exact calendar math and weight-stratified dosing rather than rough approximations. The four worked bedside calculations below model the exact scenarios encountered daily on Indonesian inpatient surgical consultation rounds.
+
+### Calculation 1: PAUSE Protocol Renal-Stratified DOAC Hold Calendar (Dabigatran vs. Apixaban)
+
+**Clinical Scenario:** Two 70-year-old patients with non-valvular atrial fibrillation ($\text{CHA}_2\text{DS}_2$-VASc = 4) and moderate chronic kidney disease (**Cockcroft--Gault CrCl = 42 mL/min**) are both scheduled for an **open right hemicolectomy** (high bleeding risk) on **Monday morning at 08:00 (Day 0)**. Patient A takes **Dabigatran 110 mg BID**; Patient B takes **Apixaban 5 mg BID**. Construct the exact hold and resumption schedule for both patients.
+
+**Step-by-Step Verification:**
+
+1. **Classify Surgical Bleeding Risk:** Open colectomy carries a **High Bleeding Risk** (major abdominal oncologic/visceral resection).
+2. **Determine Required Full Skip Days (PAUSE Protocol [@douketis_2019_pause]):**
+   - **Patient A (Dabigatran, CrCl 42 mL/min [$<$ 50 mL/min], High Risk):** Because dabigatran is 80% renally cleared, its elimination $t_{1/2}$ lengthens to ~18--24 hours. PAUSE mandates **4 full calendar days off drug** (Days -4, -3, -2, and -1).
+   - **Patient B (Apixaban, CrCl 42 mL/min [$\ge$ 30 mL/min], High Risk):** Because apixaban is only ~27% renally cleared, its $t_{1/2}$ remains ~12 hours. PAUSE mandates **2 full calendar days off drug** (Days -2 and -1).
+3. **Map Exact Calendar Dates (Surgery = Monday 08:00, Day 0):**
+   - **Patient A (Dabigatran):** Skip **Sunday (-1), Saturday (-2), Friday (-3), and Thursday (-4)**. Therefore, the **last dose is Wednesday evening (Day -5 at 20:00)**, yielding a washout window of:
+     $$\text{Washout}_{\text{Dabi}} = 4 \times 24\text{ h} + 12\text{ h} = 108\text{ hours} \approx 4.5\text{--}5.5 \text{ half-lives}$$
+   - **Patient B (Apixaban):** Skip **Sunday (-1) and Saturday (-2)**. Therefore, the **last dose is Friday evening (Day -3 at 20:00)**, yielding a washout window of:
+     $$\text{Washout}_{\text{Apix}} = 2 \times 24\text{ h} + 12\text{ h} = 60\text{ hours} \approx 5.0 \text{ half-lives}$$
+4. **Bridging and Resumption Decision:**
+   - **Preoperative Heparin Bridging:** **NONE** for either patient (strictly contraindicated on DOACs).
+   - **Postoperative Resumption:** After high-bleeding-risk colectomy, resume therapeutic DOAC at **48--72 hours postoperatively (Wednesday or Thursday, Day +2 to Day +3)** once surgical hemostasis and oral absorption are confirmed. If prolonged NPO/ileus prevents oral resumption, administer **prophylactic-dose LMWH (enoxaparin 40 mg SC q24h)** starting 24 h post-op until oral DOAC resumes.
+
+### Calculation 2: Warfarin 5-Day Hold and Selective High-Risk Bridging (Mechanical Mitral Valve)
+
+**Clinical Scenario:** A 58-year-old man (weight **70 kg**, CrCl **78 mL/min**) with a **St. Jude mechanical mitral valve** (target INR 2.5--3.5, currently on warfarin 4 mg nightly, baseline INR 3.0) requires an elective **open radical prostatectomy** (high bleeding risk) on **Monday at 08:00 (Day 0)**. Design his complete CHEST 2022 bridging calendar.
+
+**Step-by-Step Verification:**
+
+1. **Confirm Bridging Eligibility:** A **mechanical mitral valve** sits in the **High Thromboembolic Risk ($>$ 10%/yr)** tier; therapeutic LMWH bridging is indicated [@douketis_2022_chest].
+2. **Warfarin 5-Day Interruption:** To skip 5 full doses (Days -5, -4, -3, -2, -1), the patient takes his **last warfarin dose on Tuesday evening (Day -6)** and holds warfarin on **Wednesday (-5) through Sunday (-1)**.
+3. **Initiating Therapeutic Enoxaparin Bridge:** Warfarin's INR drops below 2.0 approximately 48 hours after cessation. Begin **enoxaparin 1 mg/kg SC q12h** ($1 \times 70 = \mathbf{70\text{ mg SC q12h}}$) on **Friday morning (Day -3)**:
+   - **Friday (Day -3):** 70 mg SC at 08:00 and 20:00.
+   - **Saturday (Day -2):** 70 mg SC at 08:00 and 20:00.
+4. **Critical Day -1 Preoperative Dose Truncation:** Giving a full evening dose of therapeutic enoxaparin 12 hours before surgery leaves residual anti-Xa activity at incision and causes severe hematoma. CHEST 2022 mandates administering **ONLY the morning dose on Day -1 (50% of the total daily dose)** at least **24 hours before incision**:
+   - **Sunday (Day -1):** Give **70 mg SC at 08:00 ONLY**; **OMIT the 20:00 dose**.
+5. **Surgery Day (Day 0) & Postoperative Restart:**
+   - **Monday Morning (Day 0, 06:00):** Check STAT INR. Proceed to surgery if **INR $<$ 1.5** (if INR is 1.5--1.8, consider oral Vitamin K1 1--2 mg the evening prior if checked on Day -1).
+   - **Warfarin Restart:** Resume maintenance warfarin (**4 mg PO**) on **Monday evening (Day 0 PM) or Tuesday (Day +1)** once oral intake is permitted.
+   - **Therapeutic Enoxaparin Restart:** Because radical prostatectomy is a **high-bleeding-risk** operation, **delay therapeutic enoxaparin (70 mg SC q12h) for 48--72 hours postoperatively (Wednesday--Thursday)** until gross hematuria clears and the urologist confirms secure hemostasis (prophylactic IPC is worn continuously; prophylactic-dose LMWH may be used transiently at 24 h if hemostasis is uncertain). Continue therapeutic LMWH until **INR $\ge$ 2.5** (target range for mechanical mitral valve) for at least 24 hours.
+
+### Calculation 3: POISE-3 Perioperative Tranexamic Acid (TXA) Dosing and Absolute Risk Reduction Audit
+
+**Clinical Scenario:** A 66-year-old woman without recent stenting or active thrombosis undergoes an elective **open total hip arthroplasty** (anticipated blood loss 600--800 mL). Evaluate the POISE-3 TXA protocol, its absolute clinical benefit, and its number needed to treat (NNT) [@devereaux_2022_poise3].
+
+**Step-by-Step Verification:**
+
+1. **Standardized POISE-3 Regimen:**
+   - **Bolus 1:** Tranexamic acid **1.0 g IV** administered slowly over 10 minutes immediately at surgical induction/start of surgery.
+   - **Bolus 2:** Tranexamic acid **1.0 g IV** administered slowly over 10 minutes at the end of surgery (wound closure).
+   - **Total Perioperative Dose:** $\mathbf{2.0\text{ g IV}}$ (avoid excessive doses $>$ 100 mg/kg, which provoke GABA-antagonist seizures, particularly in CKD or cardiac surgery).
+2. **Quantifying Efficacy (POISE-3 Trial, $n = 9,535$):**
+   - Composite 30-day bleeding outcome (life-threatening, major, or critical-organ bleeding): **9.1%** (TXA) versus **11.7%** (placebo); Hazard Ratio **0.76** (95% CI 0.67--0.87, $P < 0.001$).
+   - **Absolute Risk Reduction (ARR):**
+     $$\text{ARR} = 11.7\% - 9.1\% = 2.6\% \quad (0.026)$$
+   - **Number Needed to Treat (NNT):**
+     $$\text{NNT} = \frac{1}{\text{ARR}} = \frac{1}{0.026} = 38.46 \approx \mathbf{38\text{ to }39\text{ patients}}$$
+3. **Cardiovascular Safety Audit:**
+   - Composite 30-day cardiovascular outcome (myocardial injury after noncardiac surgery [MINS], nonhemorrhagic stroke, peripheral arterial thrombosis, or symptomatic proximal VTE): **14.2%** (TXA) versus **13.9%** (placebo); HR **1.02** (95% CI 0.92--1.14). Although the upper CI (1.14) technically crossed the strict prespecified non-inferiority margin of 1.125, the absolute risk difference was only **+0.3%**, conferring a highly favorable net clinical benefit (NNT 38 to prevent major bleeding vs. NNH $>$ 300) for patients undergoing major noncardiac surgery without active thromboembolism.
+
+### Calculation 4: Emergent Surgery Warfarin Reversal (Weight- and INR-Stratified 4F-PCC + Vitamin K1 IV)
+
+**Clinical Scenario:** A 65-year-old man (weight **70 kg**) taking warfarin for atrial fibrillation presents to the Emergency Department with **perforated appendicitis and septic shock** requiring emergent laparotomy within 1 hour. His STAT laboratory panel shows **INR = 3.8**, Hb 11.6 g/dL, and platelets 190,000/$\mu$L. Calculate his exact 4-Factor Prothrombin Complex Concentrate (4F-PCC) and Vitamin K1 reversal orders.
+
+**Step-by-Step Verification:**
+
+1. **Identify INR-Stratified 4F-PCC Dosing Bracket [@sarode_2013_pcc; @douketis_2022_chest]:**
+   - INR 2.0 to $<$ 4.0 $\to$ **25 IU Factor IX/kg** (maximum dose 2,500 IU, weight capped at 100 kg).
+   - INR 4.0 to 6.0 $\to$ **35 IU Factor IX/kg** (maximum dose 3,500 IU).
+   - INR $>$ 6.0 $\to$ **50 IU Factor IX/kg** (maximum dose 5,000 IU).
+2. **Calculate Patient-Specific 4F-PCC Dose (INR = 3.8, Weight = 70 kg):**
+   $$\text{4F-PCC Dose} = 25\text{ IU/kg} \times 70\text{ kg} = \mathbf{1,750\text{ IU IV}}$$
+   Infuse intravenously over 10--15 minutes (per product rate limits, typically $\le$ 210 IU/min). Because 4F-PCC delivers pre-formed Factors II, VII, IX, and X (plus Proteins C and S) in minimal volume (~70 mL), it normalizes INR to $<$ 1.5 within **15--30 minutes** without causing TACO.
+3. **Mandatory Co-Administration of Intravenous Vitamin K1:**
+   - Exogenous Factor VII inside 4F-PCC decays with a half-life of only **4--6 hours**, causing dangerous rebound INR elevation if warfarin remains in the circulation.
+   - Administer **Vitamin K1 (phytomenadione) 10 mg diluted in 50 mL 0.9% NaCl via slow IV infusion over 20--30 minutes** (never IV push due to anaphylactoid reaction risk; never SC due to erratic absorption). Endogenous hepatic synthesis restores stable clotting factors by 6--12 hours.
+4. **Verification & Indonesian Resource Contingency:**
+   - Recheck STAT INR **15--30 minutes post-4F-PCC** to verify **INR $<$ 1.5** prior to incision.
+   - If 4F-PCC is out of stock in a district hospital, administer **Fresh Frozen Plasma (FFP) 15--20 mL/kg** ($15 \times 70 = 1,050\text{ mL} \approx 4\text{--}5\text{ units FFP}$) PLUS **Vitamin K1 10 mg slow IV**, monitoring closely for volume overload.
+
+## Evidence-Based Preoperative, Intraoperative, and Postoperative Protocols {#sec-periop-heme-protocols}
+
+### Pillar 1: Preoperative Anemia Optimization (Patient Blood Management)
+
+Effective preoperative PBM transforms anemia from an operative crisis into a solvable outpatient medical condition. Every adult scheduled for major elective surgery with anticipated blood loss $>$ 500 mL (colorectal, gynecologic, orthopedic arthroplasty, spine, cardiac, or major urologic surgery) should undergo a **CBC, serum ferritin, transferrin saturation (TSAT), creatinine, CRP, vitamin $\text{B}_{12}$, and folate** panel **4 to 6 weeks prior to surgery** [@munoz_2017_pbm; @kietaibl_2023_esaic].
+
+- **Diagnostic Thresholds:** Anemia is defined as **Hb $<$ 13.0 g/dL** in both men and non-pregnant women. **Absolute iron deficiency** is diagnosed by **ferritin $<$ 30 ng/mL** (or ferritin $<$ 100 ng/mL with TSAT $<$ 20% in the presence of surgical malignancy, IBD, or inflammation with CRP $>$ 5 mg/L, signifying **functional iron deficiency**).
+- **Selecting Oral Versus Intravenous Iron:**
+  - If lead time is **$\ge$ 6--8 weeks**, anemia is mild, CRP is normal, and no ongoing GI/uterine bleeding exists, initiate **oral elemental iron 40--60 mg every alternate day** (alternate-day dosing prevents hepcidin spikes and doubles fractional gut absorption while halving GI side effects).
+  - If lead time is **2 to 4 weeks**, if the patient has **inflammatory/functional iron deficiency (CRP elevated or malignancy)** where elevated hepcidin blocks gut ferroportin, if there is ongoing blood loss (uterine fibroids, colorectal tumor), or if oral iron failed, administer **Intravenous Iron** directly. Under Indonesian BPJS/Fornas realities, **Iron Sucrose (200 mg IV in 100 mL NS over 30--60 minutes, repeated 2--3 times per week to a total deficit of 1,000 mg calculated via the Ganzoni formula [@ganzoni_1970])** is widely available and cost-effective. Single-dose high-capacity formulations (ferric carboxymaltose or ferric derisomaltose, where available out-of-pocket) allow 1,000 mg repletion in one clinic visit, though ferric carboxymaltose warrants monitoring for transient FGF-23-mediated hypophosphatemia [@wolf_2020].
+- **Selective Erythropoiesis-Stimulating Agents (ESAs):** In anemic patients (Hb 10--13 g/dL) undergoing major elective orthopedic surgery (THR/TKR) or patients refusing allogeneic blood transfusion (e.g., Jehovah's Witnesses), adding short-course **epoetin alfa (e.g., 600 IU/kg SC weekly $\times$ 3--4 doses pre-op)** *strictly co-administered with IV iron* accelerates hemoglobin recovery and cuts transfusions by 30--50% [@kietaibl_2023_esaic]. ESAs carry thrombotic risk and are generally avoided in active solid malignancies unless clearly indicated under oncology supervision; pharmacologic VTE prophylaxis is mandatory postoperatively.
+- **Deferring Benign Elective Surgery:** For non-urgent benign operations (myomectomy, elective joint replacement, hernia repair) in patients with untreated IDA Hb $<$ 10--11 g/dL, the internist should firmly recommend **postponing surgery by 3--4 weeks** to complete IV iron repletion rather than authorizing eve-of-surgery PRBC transfusion [@kietaibl_2023_esaic].
+
+### Pillar 2: Perioperative Antithrombotic and Neuraxial Management
+
+- **Continue on Minimal-Risk Procedures:** Maintain uninterrupted warfarin (verify INR within therapeutic range $\le$ 3.0) or DOACs for cataract surgery, single or dual tooth extractions, periodontal scaling, and superficial dermatologic excisions [@douketis_2022_chest]. Add **5% tranexamic acid mouthwash** (10 mL swish-and-spit for 2 minutes QID $\times$ 2--3 days) after dental extractions.
+- **Apply BRIDGE & PAUSE Rigorously:** Eliminate routine LMWH bridging in non-valvular AF patients on warfarin (unless $\text{CHA}_2\text{DS}_2$-VASc $\ge$ 7, recent stroke/TIA $<$ 3 months, or rheumatic mitral stenosis) and **never bridge DOACs** with heparin [@douketis_2015_bridge; @douketis_2019_pause; @kovacs_2021_periop2].
+- **Coordinate DAPT and Coronary Stents:** Elective noncardiac surgery should be deferred until at least **3--6 months after drug-eluting stent (DES)** placement (and ideally 6--12 months after ACS; see *Perioperative Cardiology* chapter). When urgent surgery cannot wait, **continue low-dose aspirin** throughout the perioperative period whenever anatomically permissible, hold $\text{P2Y}_{12}$ inhibitors strictly per kinetics (clopidogrel 5 days, ticagrelor 3--5 days, prasugrel 7 days), and never substitute LMWH to "protect" a coronary stent (heparin fails to prevent platelet-mediated stent thrombosis) [@douketis_2022_chest].
+- **Enforce ASRA Neuraxial Safety Windows:** Epidural or spinal hematoma causes irreversible paraplegia. Whenever anesthesiology plans spinal or epidural blockade, ASRA intervals override shorter surgical hold rules: **72 hours (3 days)** for apixaban/rivaroxaban/edoxaban, **72--120 hours (3--5 days)** for dabigatran depending on CrCl, **5--7 days** for clopidogrel/ticagrelor, **7--10 days** for prasugrel, **12 hours** after prophylactic enoxaparin, and **24 hours** after therapeutic enoxaparin [@horlocker_2018].
+
+### Pillar 3: Emergent Surgery Reversal and Intraoperative Hemostasis
+
+When a fully anticoagulated patient requires life- or limb-saving surgery within minutes to hours, rapid pharmacologic reversal is executed in parallel with surgical preparation (full molecular pharmacology is detailed in the *Hematology Pharmacology & Antithrombotics* chapter):
+
+- **Warfarin (INR $\ge$ 2.0):** Administer **4F-PCC (25--50 IU/kg IV based on INR) + Vitamin K1 10 mg slow IV** [@sarode_2013_pcc]. Reserve FFP (15--20 mL/kg) solely for facilities lacking 4F-PCC.
+- **Dabigatran:** Administer **idarucizumab 5 g IV** (two rapid 2.5 g boluses), which binds dabigatran with 350-fold greater affinity than thrombin and restores normal clotting within minutes [@pollack_2017_reversead]. If idarucizumab is unavailable, emergent **hemodialysis** removes ~50--60% of dabigatran within 4 hours, and 4F-PCC 50 U/kg may be considered.
+- **Apixaban / Rivaroxaban / Edoxaban:** Because **andexanet alfa** is unavailable across Indonesian hospital formularies and carries high thrombotic risk, administer **4F-PCC 50 IU/kg IV** (or institutional fixed-dose 2,000 IU IV) alongside **oral activated charcoal 50 g** if the last oral dose was ingested within **2--4 hours** [@douketis_2022_chest; @kietaibl_2023_esaic].
+- **Intraoperative Hemostatic Resuscitation:** Maintain core normothermia (**$>$ 36.0 °C**), physiological pH (**$>$ 7.20**), and ionized calcium (**$>$ 1.1 mmol/L**), since hypothermia and acidosis paralyze thrombin generation regardless of factor levels. Administer **TXA 1 g IV at induction + 1 g IV at closure** in major noncardiac surgery per POISE-3 [@devereaux_2022_poise3]. In catastrophic surgical hemorrhage (loss of $>$ 1 blood volume in 24 h or $>$ 50% in 3 h), trigger a **1:1:1 (PRBC : FFP : Platelet) Massive Transfusion Protocol**, then transition swiftly to **goal-directed replacement** guided by **viscoelastic testing (ROTEM/TEG)** where available---treating hyperfibrinolysis first (TXA), clot firmness second (fibrinogen $>$ 150--200 mg/dL via cryoprecipitate, platelets $>$ 50,000/$\mu$L), and thrombin generation third (4F-PCC/FFP) [@kietaibl_2023_esaic]. Once bleeding stabilizes, enforce **single-unit restrictive PRBC transfusion** (**Hb $<$ 7.0 g/dL** in stable patients; **Hb $<$ 8.0 g/dL** in acute coronary syndromes or cardiac surgery) [@carson_2023; @carson_2023_aabb].
+
+### Postoperative VTE Prophylaxis Execution
+
+Initiate **early ambulation** and **intermittent pneumatic compression (IPC)** immediately upon recovery room arrival. Start **enoxaparin 40 mg SC q24h** (or **UFH 5,000 U SC q8--12h** if CrCl $<$ 30 mL/min) **12 to 24 hours postoperatively** once surgical hemostasis is assured. For **major abdominal or pelvic cancer resections**, write the **28-day extended prophylaxis prescription** at discharge (enoxaparin 40 mg SC q24h, or direct oral alternatives apixaban 2.5 mg BID / rivaroxaban 10 mg OD if enteral absorption is reliable). For **total hip or knee arthroplasty**, ensure **14--35 days** of coverage, including the evidence-based **EPCAT II step-down option** (rivaroxaban 10 mg OD for 5 days followed by aspirin 81 mg OD) in low-VTE-risk arthroplasty patients [@anderson_2018_epcat2].
+
+## Complex Clinical Syndromes, Special Populations, and Indonesian Ward/OR Pitfalls {#sec-periop-heme-pitfalls}
+
+### Preoperative Anemia in Chronic Kidney Disease and Malignancy
+
+Patients with Stage 3b--5 **chronic kidney disease (CKD)** or solid-organ **malignancies** present with dual-mechanism anemia: absolute blood loss superimposed on **hepcidin-driven iron sequestration** and blunted endogenous erythropoietin production [@kdigo_anemia_2026]. Oral iron fails almost universally in this population because elevated hepcidin degrades duodenal ferroportin. Intravenous iron (such as **Iron Sucrose 200 mg IV** in divided doses) bypasses intestinal blockade, directly replenishes reticuloendothelial macrophages, and remains effective even when ferritin is 100--300 ng/mL if **TSAT $<$ 20%**. In CKD patients already receiving maintenance ESAs, maintain hemoglobin within the KDIGO target (10--11.5 g/dL) and avoid aggressive ESA escalation above 13 g/dL preoperatively due to heightened stroke and vascular access thrombosis risks [@kdigo_anemia_2026]. In uremic patients (eGFR $<$ 15 mL/min or BUN $>$ 80--100 mg/dL) facing urgent surgery with mucocutaneous oozing, optimize hemodialysis preoperatively and administer **desmopressin (DDAVP) 0.3 $\mu$g/kg IV** 30--60 minutes pre-incision to mobilize endothelial vWF multimers and correct uremic platelet dysfunction [@mannucci_1983].
+
+### Polycythemia Vera and Essential Thrombocythemia Facing Surgery
+
+Myeloproliferative neoplasms (MPNs) pose a treacherous **paradoxical dual hazard** in the operating room: up to 10--15% of poorly controlled patients suffer catastrophic postoperative splanchnic or deep venous thrombosis, while patients with extreme thrombocytosis (**platelets $>$ 1,000,000/$\mu$L**) simultaneously bleed severely due to **acquired von Willebrand syndrome (avWS)** caused by mechanical adsorption and proteolysis of high-molecular-weight vWF multimers onto excess platelet surfaces. **Never clear a patient with uncontrolled Polycythemia Vera (hematocrit $>$ 45%) or extreme Essential Thrombocythemia for elective surgery.** Coordinate with hematology to perform therapeutic **phlebotomy to Hematocrit $<$ 45%** and initiate cytoreduction (**hydroxyurea**) to bring platelets below **400,000--600,000/$\mu$L** (or verify vWF ristocetin cofactor activity $>$ 30--50% if platelets remain elevated), continue low-dose aspirin where appropriate, and institute rigorous postoperative LMWH + IPC prophylaxis.
+
+### Postoperative Bleeding from Residual Heparin Effect, Protamine Overdose, or Hyperfibrinolysis
+
+When diffuse microvascular oozing erupts in the recovery room after vascular, cardiac, or major abdominal surgery, the internist must distinguish surgical bleeding (single bleeding vessel requiring re-exploration) from systemic coagulopathy:
+
+- **Residual Unfractionated Heparin / Heparin Rebound:** Manifests as markedly prolonged aPTT and thrombin time (or ROTEM INTEM CT prolongation that corrects fully in heparinase-treated HEPTEM). Reverse with **protamine sulfate 1 mg IV per 100 IU of UFH** given within the preceding 2--3 hours (max 50 mg slowly over 10 minutes to avoid pulmonary hypertension and anaphylaxis) [@kietaibl_2023_esaic]. Avoid **protamine overdose** ($>$ 1 mg per 100 IU UFH), which paradoxically inhibits platelet aggregation and Factor V activation, prolonging bleeding!
+- **Hyperfibrinolysis:** Characterized by persistent diffuse oozing from venipuncture sites, falling fibrinogen, elevated D-dimer, and clot lysis on viscoelastic testing (ROTEM ML $>$ 15% or TEG LY30 $>$ 3%). Treat promptly with **TXA 1 g IV** and replenish fibrinogen with **cryoprecipitate (1 unit per 10 kg)** to maintain Clauss fibrinogen $>$ 150--200 mg/dL.
+
+::: {.callout-warning title="Five Classic Indonesian Hospital 'ACC Operasi' Pitfalls (Ward & OR Reality)"}
+1. **Ordering Obsolete Bleeding Time (BT) and Clotting Time (CT) on Every Preoperative Form:** Countless Indonesian hospital surgical checklists still mandate Duke/Ivy BT and Lee--White CT alongside routine PT/aPTT for healthy hernia or appendectomy patients. BT and CT have zero predictive value for surgical hemorrhage, waste BPJS laboratory budgets, and trigger false cancellations. **Replace them permanently with a 60-second structured bleeding history.**
+2. **Automatic Therapeutic Enoxaparin Bridging in Low-to-Moderate Risk AF or DOAC Users:** Reflexively prescribing enoxaparin 1 mg/kg SC q12h whenever an AF patient ($\text{CHA}_2\text{DS}_2$-VASc 3--4) stops warfarin or rivaroxaban violates both **BRIDGE** and **PAUSE**, nearly tripling postoperative wound hematomas, re-operations, and hospital stay without preventing a single stroke [@douketis_2015_bridge; @douketis_2019_pause].
+3. **Stopping Warfarin or Apixaban for 5 Days Before Cataract Surgery or 1--2 Tooth Extractions:** Suspending anticoagulation for minimal-bleeding-risk outpatient procedures exposes elderly Indonesian patients to devastating cardioembolic strokes. Keep warfarin (INR $\le$ 3.0) or DOACs uninterrupted and provide 5% TXA mouthwash for dental cases [@douketis_2022_chest].
+4. **Eve-of-Surgery 'Top-Up' PRBC Transfusion for Benign Iron Deficiency Anemia (Hb 9.0 g/dL):** Admitting a uterine fibroid or colon cancer patient the night before surgery and ordering 2 units of PMI PRBC to push Hb above 10 g/dL increases surgical site infections and drains scarce blood bank stocks. Screening 4 weeks earlier allows curative **Iron Sucrose IV (covered by BPJS)** with superior outcomes [@munoz_2017_pbm].
+5. **Forgetting 28-Day Extended VTE Prophylaxis After Major Abdominal/Pelvic Cancer Surgery:** Stopping enoxaparin the morning a colorectal or gynecologic oncology patient is discharged on postoperative day 5 leaves them unprotected during the peak days 7--21 hypercoagulable window. Always verify a full **28-day post-op VTE plan** before discharge [@gould_2012_chest_vte].
+:::
+
+## Perioperative Hematology Pharmacotherapy, Reversal Matrix, Monitoring, and Visual Mnemonics {#sec-periop-heme-pharm}
+
+Managing surgical hemostasis in Indonesia requires pairing international evidence with practical knowledge of **BPJS Nasional (Fornas)** coverage, tertiary versus district hospital stock realities, and contingency reversal protocols.
+
+| Agent (Class) | Perioperative Role & Hold Window | Primary Reversal / Antidote | Indonesian BPJS / Fornas & Hospital Reality |
+| :--- | :--- | :--- | :--- |
+| **Iron Sucrose IV** *(Parenteral Iron)* | Pre-op PBM IDA optimization (200 mg IV 2--3$\times$/wk to 1,000 mg, 2--4 wk pre-op). | Stop infusion if hypersensitivity; supportive care (anaphylaxis rare $<$ 1:200,000). | **Covered by BPJS/Fornas** (hospital outpatient/inpatient); primary IV iron workhorse in Indonesia (FCM mostly out-of-pocket). |
+| **Warfarin** *(VKA)* | Continue minimal risk; **hold 5 days** low--high risk (target INR $<$ 1.5). | **4F-PCC (25--50 U/kg) + Vit K1 10 mg IV**; FFP 15--20 mL/kg if PCC absent. | **Widely available on BPJS**; inexpensive, mainstay for rheumatic mitral valve and mechanical prostheses in Indonesia. |
+| **Enoxaparin** *(LMWH)* | Bridge (high-risk VKA only): **last dose 24 h pre-op (AM only)**. Prophylaxis: 40 mg SC OD (hold 12 h pre-neuraxial). | **Protamine sulfate** (partial ~60% reversal: 1 mg per 1 mg enoxaparin if $<$ 8 h). | **Covered by BPJS** for inpatient VTE prophylaxis/treatment; outpatient 28-day extended supply requires specialist documentation. |
+| **Unfractionated Heparin (UFH)** | IV bridge option (especially CrCl $<$ 30): **hold 4--6 h pre-op**. Prophylaxis: 5,000 U SC q8--12h. | **Protamine sulfate 1 mg IV per 100 IU UFH** given in prior 2--3 h (full reversal). | **Universally available on BPJS** across Type A--C hospitals; essential VTE prophylaxis when CrCl $<$ 30 mL/min. |
+| **Fondaparinux** *(Synthetic Pentasaccharide)* | VTE prophylaxis (2.5 mg SC OD) or HIT alternative; **hold 24--48 h** (36--48 h pre-neuraxial; CrCl-dependent). | No specific antidote; off-label rFVIIa or aPCC in catastrophic bleeding. | **Covered by BPJS** (primarily ACS/VTE); long $t_{1/2}$ (17--21 h) makes it unsuitable for perioperative bridging. |
+| **Apixaban** *(Direct Xa Inhibitor)* | Continue minimal risk; **PAUSE: hold 1d (low--mod), 2d (high), 3d (neuraxial)**. Zero bridging. | **4F-PCC 50 U/kg IV** + charcoal if $<$ 2--4 h (andexanet alfa unavailable locally). | Available in Type A/B centers (selective BPJS/private coverage); safest DOAC profile in moderate CKD (CrCl 30--50). |
+| **Rivaroxaban** *(Direct Xa Inhibitor)* | Continue minimal risk; **PAUSE: hold 1d (low--mod), 2d (high), 3d (neuraxial)**. Ortho VTE prophylaxis 10 mg OD. | **4F-PCC 50 U/kg IV** + charcoal if $<$ 2--4 h (andexanet alfa unavailable locally). | **Widely stocked (BPJS restricted/private)**; convenient once-daily option for extended post-arthroplasty prophylaxis (EPCAT II). |
+| **Dabigatran** *(Direct Thrombin Inhibitor)* | Continue minimal risk; **PAUSE: CrCl $\ge$ 50 hold 1d/2d; CrCl 30--49 hold 2d/4d**; 3--5d neuraxial. Zero bridging. | **Idarucizumab 5 g IV** (specific, instant reversal); emergent **hemodialysis** + charcoal $<$ 2--4 h. | Available in referral hospitals; strictly calculate Cockcroft--Gault CrCl before every surgical clearance! |
+| **Aspirin (75--100 mg)** *(COX-1 Inhibitor)* | Continue for 2° CV prevention / stents; **stop 7d** for 1° prevention (POISE-2) or intracranial/prostate surgery. | Platelet transfusion (1 apheresis / 4--6 random units) + DDAVP if life-threatening bleed. | **Universally available on BPJS**; never stop prematurely in coronary stent patients without cardiology clearance. |
+| **Clopidogrel** *(Irreversible P2Y12)* | **Hold 5 days** pre-op (5--7d neuraxial); defer elective OR if DES $<$ 3--6 mo. | Platelet transfusion if uncontrolled surgical hemorrhage. | **Universally available on BPJS**; verify exact last dose with family (often bundled in cardiac chronic prescriptions). |
+| **Ticagrelor** *(Reversible P2Y12)* | **Hold 3--5 days** pre-op (5--7d neuraxial). | **Platelet transfusion is INEFFECTIVE** if given $<$ 12--24 h after dose (free drug inhibits donor platelets). | Available in cardiac centers / BPJS ACS pathways; avoid futile platelet transfusions in acute ticagrelor bleeding. |
+| **Tranexamic Acid (TXA)** *(Antifibrinolytic)* | **POISE-3: 1 g IV at induction + 1 g IV at closure**; 5% mouthwash for dental procedures. | N/A (stop infusion; renal dose-adjust in severe CKD to prevent seizures). | **Universally available, extremely low-cost on BPJS**; highest-value blood-sparing intervention in Indonesian ORs. |
+| **4-Factor PCC** *(II, VII, IX, X Concentrate)* | Emergent warfarin reversal (**25--50 U/kg IV**) or off-label Xa-inhibitor reversal (**50 U/kg IV**). | N/A (monitor for thromboembolism; resume anticoagulation when safe). | Stocked mainly in **Type A / major Type B referral centers** (limited BPJS access); verify pharmacy stock early, else prepare FFP. |
+| **Vitamin K1 (Phytomenadione) IV** | Mandatory adjunct to 4F-PCC (**10 mg slow IV over 20--30 min**) for durable warfarin reversal (6--12 h onset). | N/A (avoid rapid IV push; high doses induce transient warfarin resistance post-op). | **Universally available on BPJS**; remember IV ampoules must be diluted and infused slowly (never SC!). |
+| **Idarucizumab** *(Anti-Dabigatran Fab)* | Emergent surgery or life-threatening bleed on dabigatran (**5 g IV = 2 $\times$ 2.5 g boluses**). | N/A (complete reversal within 5--15 min; does not cause prothrombotic rebound). | Stocked only in select **tertiary referral hospitals**; if absent, utilize activated charcoal ($<$ 2--4 h) + urgent hemodialysis. |
+| **Protamine Sulfate** *(Heparin Antagonist)* | Reversal of UFH (**1 mg per 100 IU UFH** in last 2--3 h) and partial LMWH reversal. | Avoid overdose ($>$ 1:100 causes paradoxical anticoagulant bleeding); slow IV over 10 min. | **Available in tertiary/cardiac/vascular ORs**; beware anaphylaxis in fish-allergic or prior NPH-insulin-exposed patients. |
+| **Desmopressin (DDAVP)** *(vWF / FVIII Releaser)* | Mild Type 1 vWD, uremic platelet dysfunction, or aspirin-related bleeding (**0.3 $\mu$g/kg IV** in 50 mL NS over 30 min). | Restrict free water 24 h (prevents **hyponatremia/seizures**); tachyphylaxis after 2--3 doses. | Available in referral centers (IV/intranasal); check serum $\text{Na}^+$ before repeat dosing, especially in elderly/CKD patients. |
+
+: Comprehensive perioperative hematology pharmacotherapy, interruption/reversal windows, and Indonesian BPJS/Fornas hospital realities [@douketis_2022_chest; @kietaibl_2023_esaic; @horlocker_2018; @devereaux_2022_poise3]. {#tbl-periop-pharm .striped .hover tbl-colwidths="[17,27,26,30]"}
+
+### Structured Perioperative Monitoring Protocol
+
+- **Preoperative Phase (4--6 Weeks Out & Day 0):** Screen Hb, ferritin, TSAT, B12/folate, creatinine, and structured ISTH-BAT bleeding history 4--6 weeks before major surgery. On Day 0 morning, check **INR only in warfarin users** (confirm $<$ 1.5); do **not** order routine DOAC plasma levels if PAUSE timing was strictly observed [@douketis_2019_pause].
+- **Intraoperative Phase:** Track quantitative blood loss (suction canisters + weighed sponges), core temperature ($>$ 36.0 °C), arterial blood gas (pH, lactate, ionized calcium $>$ 1.1 mmol/L), serial Hb/Hct, and viscoelastic ROTEM/TEG (or Clauss fibrinogen + platelet count) during active hemorrhage.
+- **Postoperative Phase (Hours 6--72 & Discharge):** Inspect surgical drains and wounds every 4--6 hours before restarting anticoagulants. Check POD 1 CBC (apply single-unit restrictive RBC transfusion at Hb $<$ 7--8 g/dL), monitor platelet trends on Days 4--14 in heparin-exposed patients for **Heparin-Induced Thrombocytopenia (HIT)**, verify ASRA catheter-removal timing before resuming LMWH/DOACs, and audit extended 28-day VTE discharge prescriptions in oncology and arthroplasty patients.
+
+### Five Dual-Coding Master Visual Mnemonics
+
+::: {.callout-tip title="Visual Mnemonic 1 --- STOP-BT (Preoperative Coagulation Testing Stewardship)"}
+Picture a giant red stop sign stamped directly over an obsolete earlobe lancet and a glass Lee--White test tube, while a clinician holds a clipboard interviewing the patient:
+
+- **S**tructured bleeding history (ISTH-BAT) first---always outperforms lab screening.
+- **T**argeted PT/aPTT only for positive bleeding history, liver disease, anticoagulants, or major high-risk OR.
+- **O**mit routine PT/aPTT/CBC panels in healthy, asymptomatic low-risk surgery patients.
+- **P**eripheral smear mandatory before treating incidental thrombocytopenia (rule out EDTA clumping!).
+- **B**leeding **T**ime (Duke/Ivy) & Clotting Time: **permanently banished** from preoperative forms.
+:::
+
+::: {.callout-tip title="Visual Mnemonic 2 --- PAUSE '1-2 / 2-4' (Zero-Bridge DOAC Calendar)"}
+Visualize a clean traffic light with a **NO-BRIDGE** sign above a river separating the DOAC shore from the Operating Room:
+
+- **Xa Inhibitors (Apixaban, Rivaroxaban, Edoxaban) & Dabigatran (CrCl $\ge$ 50):** **1** day off for Low--Mod risk, **2** days off for High risk.
+- **Dabigatran with Renal Impairment (CrCl 30--49):** Double it $\to$ **2** days off for Low--Mod risk, **4** days off for High risk!
+- **Restart Clock:** **24 hours** (Low--Mod) vs. **48--72 hours** (High risk) after hemostasis; **0 heparin bridging**!
+:::
+
+::: {.callout-tip title="Visual Mnemonic 3 --- BRIDGE ONLY THE 'BIG 3' (Selective Warfarin Gate)"}
+Imagine a narrow toll bridge that rejects almost all warfarin traffic and lifts its gate only for three armored trucks:
+
+1. **Mechanical Mitral Valve** (or older caged-ball/tilting-disc aortic valve; *not* uncomplicated modern bileaflet AVR!).
+2. **Recent Clot $<$ 3 Months** (acute VTE, ischemic stroke, or TIA within 12 weeks).
+3. **Extreme AF / Thrombophilia** ($\text{CHA}_2\text{DS}_2$-VASc $\ge$ 7, rheumatic mitral stenosis, or severe APS/inherited thrombophilia with prior interruption thrombosis).
+
+Everyone else on warfarin crosses the 5-day hold **without bridging** (BRIDGE trial)!
+:::
+
+::: {.callout-tip title="Visual Mnemonic 4 --- '4-WEEK IRON, NOT EVE-OF-OR BLOOD' (Preoperative PBM)"}
+Picture two surgical timelines: an organized 4-week calendar showing an IV Iron Sucrose drip lifting a red Hb gauge smoothly past **13 g/dL**, contrasted against a chaotic midnight red siren showing a PRBC bag leaking infection and fluid overload:
+
+- **Screen at 4--6 weeks** before major surgery; **Hb $<$ 13 g/dL** triggers workup in *both* men and women.
+- **IV Iron Sucrose** corrects absolute and functional IDA within 2--4 weeks under BPJS.
+- **Postpone benign elective surgery** rather than masking IDA with eve-of-surgery PRBC transfusion.
+:::
+
+::: {.callout-tip title="Visual Mnemonic 5 --- '25-35-50 + K10' (Emergent Warfarin 4F-PCC Reversal)"}
+Visualize a three-step emergency elevator dial labeled by admission INR, paired with a golden Vitamin K safety lock:
+
+- **INR 2--4** $\to$ **25** IU/kg 4F-PCC.
+- **INR 4--6** $\to$ **35** IU/kg 4F-PCC.
+- **INR $>$ 6** $\to$ **50** IU/kg 4F-PCC.
+- **+ K10:** Always pair with **Vitamin K1 10 mg slow IV** (locks INR down after PCC's short-lived FVII fades at 6 hours) and verify INR $<$ 1.5 at 15--30 minutes!
+:::
+
+## Landmark Trials, Key Controversies, and Visual Algorithms {#sec-periop-heme-evidence}
+
+Modern perioperative hematology underwent a complete paradigm reversal between 2014 and 2023. Practices once taught as dogma---automatic heparin bridging, routine preoperative aspirin continuation for primary prevention, and reactive RBC transfusion---were systematically overturned by rigorous randomized trials and prospective cohorts.
+
+| Trial / Guideline (Year) | Population & Design | Primary Intervention vs. Control | Key Quantitative Outcome | Practice-Changing Clinical Takeaway |
+| :--- | :--- | :--- | :--- | :--- |
+| **CHEST 2022 Guideline** [@douketis_2022_chest] | Evidence-based ACCP perioperative antithrombotic guideline (44 PICO questions). | Standardized VKA, DOAC, and antiplatelet interruption/bridging rules. | Strong/conditional GRADE recs across bleeding $\times$ TE risk axes. | Anchors modern "ACC Operasi": continue minimal risk, zero DOAC bridging, selective VKA bridging only. |
+| **BRIDGE Trial** *(NEJM 2015)* [@douketis_2015_bridge] | 1,884 non-valvular AF patients interrupting warfarin for elective surgery (RCT). | Placebo (No Bridging) vs. therapeutic Dalteparin bridging. | ATE: **0.4% vs. 0.3%** (non-inferior, $P=0.01$); Major bleed: **1.3% vs. 3.2%** (RR 0.41, $P=0.005$). | Abolished routine heparin bridging in low-to-moderate risk AF on warfarin (cut major bleeding $>$ 50%). |
+| **PERIOP2 Trial** *(BMJ 2021)* [@kovacs_2021_periop2] | 1,471 warfarin patients (AF or **mechanical heart valves**, 21% valves) post-op RCT. | Postoperative Dalteparin bridging vs. placebo after uniform pre-op bridging. | Major TE: **1.0% vs. 1.2%** ($P=0.64$); Major bleed: **2.0% vs. 1.3%** ($P=0.32$). | Questioned routine postoperative bridging even in many mechanical aortic valve patients; reinforces selective bridging. |
+| **PAUSE Cohort** *(JAMA Intern Med 2019)* [@douketis_2019_pause] | 3,007 AF patients on apixaban, rivaroxaban, or dabigatran for elective surgery. | Simple PK-based 1--2d (Xa) or 1--4d (Dabi) hold; **zero bridging, no routine levels**. | 30-day ATE: **0.16--0.60%**; Major bleed: **0.90--1.85%**; $>$ 98% achieved level $<$ 50 ng/mL. | Validated simple, zero-bridging, lab-free DOAC interruption calendar as global standard of care. |
+| **POISE-2 Trial** *(NEJM 2014)* [@devereaux_2014_poise2] | 10,010 noncardiac surgery patients (excluded recent DES $<$ 1 yr) RCT. | Perioperative Aspirin vs. Placebo (initiation & continuation strata). | Death/MI: **7.0% vs. 7.1%** (HR 0.99, $P=0.92$); Major bleed: **4.6% vs. 3.8%** (HR 1.23, $P=0.04$). | Stop aspirin preoperatively in primary prevention/non-stent low-risk patients; continue in coronary stents. |
+| **POISE-3 Trial** *(NEJM 2022)* [@devereaux_2022_poise3] | 9,535 patients undergoing major noncardiac surgery at bleeding risk (RCT). | **TXA 1 g IV at start + 1 g IV at end** vs. Placebo. | Composite bleed: **9.1% vs. 11.7%** (HR 0.76, $P<0.001$); CV outcome: **14.2% vs. 13.9%** (HR 1.02). | Perioperative TXA cuts major bleeding by 25% (NNT 38) with minimal CV trade-off across broad surgeries. |
+| **PREVENTT Trial** *(Lancet 2020)* [@richards_2020_preventt] | 487 anemic adults (Hb $<$ 12--13) undergoing major open abdominal surgery (RCT). | Single IV Ferric Carboxymaltose 1,000 mg (10--42d pre-op) vs. Placebo. | Primary transfusion/death: **28% vs. 29%** (NS); Pre-op Hb **+0.47 g/dL**; **Readmissions 13% vs. 22%** ($P=0.005$). | IV iron raised Hb and sharply cut hospital readmissions; short median lead time (15d) & non-IDA inclusion diluted intra-op endpoint. |
+| **EPCAT II Trial** *(NEJM 2018)* [@anderson_2018_epcat2] | 3,424 THR/TKR patients after 5 days initial rivaroxaban 10 mg OD (RCT). | Switch to **Aspirin 81 mg OD** vs. continue Rivaroxaban 10 mg OD (9d TKR / 30d THR). | Symptomatic VTE: **0.64% vs. 0.70%** (non-inferior, $P<0.001$); Major bleed: **0.47% vs. 0.29%** ($P=0.42$). | Validates inexpensive, safe aspirin step-down after 5 days of rivaroxaban in low-VTE-risk arthroplasty. |
+| **ASRA 4th Ed. & ESAIC 2022/23** [@horlocker_2018; @kietaibl_2023_esaic] | Multidisciplinary regional anesthesia & European perioperative bleeding guidelines. | Strict neuraxial antithrombotic hold windows; structured bleeding history & PBM. | Eliminates routine BT/PT/aPTT; defines 72--120 h DOAC neuraxial intervals & ROTEM algorithms. | Mandatory legal/safety benchmark whenever spinal or epidural anesthesia is planned alongside antithrombotics. |
+
+: Landmark clinical trials and international guidelines defining contemporary perioperative hematology practice. {#tbl-landmark-trials .striped .hover tbl-colwidths="[18,20,20,21,21]"}
+
+### Four Active Clinical Controversies
+
+1. **Interpreting PREVENTT for Preoperative IV Iron:** Critics occasionally cite **PREVENTT** [@richards_2020_preventt] to question preoperative IV iron because the primary endpoint of perioperative transfusion or death was neutral (28% vs. 29%). However, close methodological dissection reveals two crucial confounders: PREVENTT enrolled *all-cause* anemia without requiring iron deficiency (only ~57% were actually iron deficient), and IV iron was given at a median of only **15 days** before surgery---too brief for full erythropoietic maturation. Despite this, IV iron significantly raised preoperative and postoperative hemoglobin and slashed **8-week hospital readmissions by nearly 40% (13% vs. 22%)**. Consequently, **ESAIC 2022/2023** [@kietaibl_2023_esaic] continues to recommend preoperative IV iron strongly when **true absolute or functional iron deficiency** is confirmed and administered **2 to 4+ weeks** ahead of surgery.
+2. **Bridging Modern Bileaflet Mechanical Aortic Valves:** Historically, every mechanical heart valve triggered reflexive LMWH bridging. Following **PERIOP2** [@kovacs_2021_periop2], **CHEST 2022** [@douketis_2022_chest] pivoted: patients with a **modern bileaflet mechanical aortic valve and NO additional stroke risk factors** (no AF, no prior stroke/TIA, no hypertension/diabetes/CHF/age $>$ 75) are now suggested *against* routine heparin bridging during a 5-day warfarin hold. Bridging remains strongly reserved for **mechanical mitral valves**, older caged-ball/tilting-disc aortic valves, or mechanical aortic valves paired with AF or prior thromboembolism.
+3. **Universal Versus Selective POISE-3 Tranexamic Acid:** While **POISE-3** demonstrated a remarkable 25% reduction in major surgical bleeding, the cardiovascular composite upper 95% confidence interval (1.14) marginally crossed the strict 1.125 non-inferiority margin [@devereaux_2022_poise3]. Most perioperative internists and anesthesiologists endorse routine TXA for moderate-to-high bleeding risk noncardiac surgeries (orthopedic arthroplasty, major spine, open abdominal/gynecologic/urologic resections), while exercising individualized caution in patients with **acute recent thromboembolism ($<$ 3 months), recent coronary stenting, or free-floating intracardiac/venous thrombus**.
+4. **Measuring Preoperative DOAC Drug Levels:** Although calibrated anti-Xa assays (for apixaban/rivaroxaban) and dilute thrombin time (for dabigatran) can quantify residual DOAC concentrations, the **PAUSE** substudy confirmed that adding routine preoperative drug levels did *not* improve bleeding prediction when clinicians adhered to the CrCl- and bleeding-risk-stratified interruption calendar [@douketis_2019_pause]. Routine testing adds delay and cost (and is rarely available in Indonesian hospitals); targeted testing is justified only in **emergent surgery** or **extreme renal/hepatic dysfunction (CrCl $<$ 30 mL/min)** where clearance is unpredictable.
+
+### Four Visual Clinical Algorithms (Outside Tabsets)
+
+```{mermaid}
+%%| label: fig-mermaid-clearance
+%%| fig-cap: "Algorithm 1: Preoperative Hematology Clearance Gate integrating structured bleeding history stewardship and the 4-week PBM anemia pathway."
+flowchart LR
+    A["Elective Major Surgery<br/>4-6 Weeks Pre-Op"] --> B["Structured Bleeding History<br/>ISTH-BAT + Drug Audit<br/>NO Routine BT/CT/PT/aPTT"]
+    B -->|"Negative History<br/>No Anticoagulant/Liver Dx"| C["No Routine Coag Labs<br/>Screen CBC + Iron Panel<br/>B12, Folate, Cr, CRP"]
+    B -->|"Positive Bleeding Hx<br/>or Liver/Anticoagulant"| D["Targeted PT, aPTT, Fib<br/>Workup Mixing Study / vWD<br/>Hematology Co-Management"]
+    C --> E{"Hb < 13.0 g/dL?<br/>Men & Women"}
+    E -->|"No (Hb >= 13.0)"| F["Hematology Cleared<br/>Plan TXA + Caprini VTE"]
+    E -->|"Yes (Anemia)"| G{"Ferritin < 30 or<br/>TSAT < 20%?"}
+    G -->|"Yes (IDA / Functional)"| H["IV Iron Sucrose BPJS<br/>2-4 wk Pre-Op<br/>Defer Benign OR vs PRBC"]
+    G -->|"No (CKD / B12 / Marrow)"| I["Treat B12/Folate or<br/>CKD Workup / Selective ESA"]
+```
+
+```{mermaid}
+%%| label: fig-mermaid-warfarin
+%%| fig-cap: "Algorithm 2: Warfarin perioperative management separating minimal-risk continuation from 5-day interruption and selective high-risk heparin bridging."
+flowchart LR
+    A["Chronic Warfarin Patient<br/>Scheduled for Procedure"] --> B{"Minimal Bleed Risk?<br/>Cataract, 1-2 Teeth, Skin"}
+    B -->|"Yes"| C["CONTINUE Warfarin<br/>Verify INR <= 3.0<br/>Add 5% TXA Mouthwash"]
+    B -->|"No (Low-Mod / High)"| D["Stop Warfarin 5 Days Pre-Op<br/>Last Dose Evening Day -6"]
+    D --> E{"High TE Risk?<br/>Mitral Mech / VTE < 3m<br/>CHA2DS2-VASc >= 7"}
+    E -->|"No (Low-Mod Risk)<br/>BRIDGE & PERIOP2"| F["ZERO Heparin Bridging<br/>Check INR Day 0 < 1.5<br/>Resume VKA Day 0-1 PM"]
+    E -->|"Yes (Very High Risk)"| G["Start LMWH 1 mg/kg q12h<br/>Day -3 when INR < 2.0<br/>Last Dose AM Day -1 (24h)"]
+    G --> H["Check INR Day 0 < 1.5<br/>Resume VKA Day 0-1 PM<br/>Restart LMWH 24-72h Post-Op"]
+```
+
+```{mermaid}
+%%| label: fig-mermaid-doac
+%%| fig-cap: "Algorithm 3: PAUSE protocol for perioperative DOAC interruption and resumption based on drug class, creatinine clearance, and bleeding risk (zero bridging)."
+flowchart LR
+    A["Chronic DOAC Patient<br/>Calculate CrCl (CG)"] --> B{"Minimal Bleed Risk?<br/>Cataract, 1-2 Teeth, Skin"}
+    B -->|"Yes"| C["CONTINUE DOAC<br/>Optional Skip Morning Dose<br/>Local Hemostasis"]
+    B -->|"No"| D{"Agent & Renal Function?"}
+    D -->|"Apix / Riv / Edox<br/>or Dabi CrCl >= 50"| E["Low-Mod: Skip 1 Full Day<br/>High Risk: Skip 2 Full Days<br/>Neuraxial: Skip 3 Days"]
+    D -->|"Dabigatran<br/>CrCl 30-49 mL/min"| F["Low-Mod: Skip 2 Full Days<br/>High Risk: Skip 4 Full Days<br/>Neuraxial: Skip 4-5 Days"]
+    E --> G["ZERO Heparin Bridging<br/>No Routine DOAC Levels"]
+    F --> G
+    G --> H["Restart Once Hemostasis OK<br/>24h Low-Mod Risk<br/>48-72h High Risk"]
+```
+
+```{mermaid}
+%%| label: fig-mermaid-reversal-vte
+%%| fig-cap: "Algorithm 4: Emergent surgical anticoagulation reversal pathway and postoperative Caprini VTE prophylaxis stratification."
+flowchart LR
+    A["Emergent OR < 6 Hours<br/>Active Anticoagulant"] --> B{"Drug Class?"}
+    B -->|"Warfarin (INR >= 2.0)"| C["4F-PCC 25-50 U/kg IV<br/>+ Vit K1 10 mg Slow IV<br/>Check INR < 1.5 in 15-30m"]
+    B -->|"Dabigatran"| D["Idarucizumab 5 g IV<br/>Charcoal if < 2-4h<br/>Dialysis if Drug Absent"]
+    B -->|"Apix / Rivaroxaban"| E["4F-PCC 50 U/kg IV<br/>Charcoal if < 2-4h<br/>+ TXA 1 g IV Intra-Op"]
+    C --> F["Post-Op Hemostasis OK<br/>Score Caprini VTE Risk"]
+    D --> F
+    E --> F
+    F --> G{"Oncology Abd/Pelvic<br/>or THR / TKR?"}
+    G -->|"Standard High Caprini"| H["LMWH or UFH (CrCl < 30)<br/>+ IPC Until Discharge"]
+    G -->|"Cancer or Arthroplasty"| I["Extended VTE Prophylaxis<br/>28d Cancer / 14-35d Ortho<br/>EPCAT II Option"]
+```
+
+## Clinical Synthesis, Mastery Cases, Safety Checklist, and Board Review {#sec-periop-heme-synthesis}
+
+### Five High-Yield Perioperative Consultation Cases
+
+::: {.callout-note collapse="true" title="Case 1: Non-Valvular AF on Warfarin --- Resisting Reflexive Heparin Bridging (BRIDGE)"}
+**Presentation:** A 68-year-old Indonesian man with hypertension, type 2 diabetes, and persistent non-valvular atrial fibrillation ($\text{CHA}_2\text{DS}_2$-VASc = 3; no history of stroke) takes warfarin 3 mg daily (stable INR 2.4). He is scheduled for an elective **laparoscopic right hemicolectomy** for cecal adenocarcinoma. The surgical resident writes a preoperative consult specifically requesting: *"Please start enoxaparin 60 mg SC q12h bridging while warfarin is held."*
+
+**Mechanistic & Evidence Analysis:** The procedure carries **high bleeding risk**, while the patient's thromboembolic risk is **low-to-moderate** ($\text{CHA}_2\text{DS}_2$-VASc 3, annual untreated stroke risk ~3.2%, meaning a 10-day unprotected window carries an absolute stroke risk $<$ 0.1--0.3%). In the randomized **BRIDGE** trial [@douketis_2015_bridge], omitting heparin bridging in non-valvular AF was non-inferior for arterial thromboembolism (0.4% vs. 0.3%) while reducing major perioperative bleeding from **3.2% down to 1.3%**.
+
+**Optimal Management:** Decline therapeutic heparin bridging. Instruct the patient to take his **last warfarin dose on Day -6** (skipping 5 full days: Days -5 through -1), check INR on Day 0 morning (confirm $<$ 1.5), administer **TXA 1 g IV at induction + 1 g IV at closure** per POISE-3, resume maintenance warfarin 3 mg on evening of Day 0 or Day +1, and administer **prophylactic-dose enoxaparin 40 mg SC q24h** (plus IPC) starting 12--24 h post-op until INR $\ge$ 2.0---ensuring total VTE coverage spans at least **28 days** post-cancer surgery.
+:::
+
+::: {.callout-note collapse="true" title="Case 2: Apixaban Before Cataract Extraction and Single Molar Extraction (Minimal Risk)"}
+**Presentation:** A 62-year-old woman with paroxysmal AF ($\text{CHA}_2\text{DS}_2$-VASc = 4) on **apixaban 5 mg BID** (CrCl 68 mL/min) is scheduled for **phacoemulsification cataract surgery** under topical anesthesia next week, followed two weeks later by **extraction of a single fractured lower molar**. Both the ophthalmologist and dentist ask her to stop apixaban for 5 days prior to each procedure.
+
+**Mechanistic & Evidence Analysis:** Stopping apixaban for 5 days (~10 half-lives) creates an unnecessary 6-to-7-day anticoagulant vacuum for procedures classified by **CHEST 2022** as **minimal bleeding risk** [@douketis_2022_chest]. Topical cataract extraction traverses avascular cornea, and 1--2 uncomplicated dental extractions respond reliably to local compression and antifibrinolytic rinse.
+
+**Optimal Management:** **Continue apixaban 5 mg BID uninterrupted** for both cataract surgery and the single molar extraction (if the dentist prefers trough-level timing, skipping only the morning dose on the day of extraction and resuming that evening is acceptable, though uninterrupted therapy is safe). Prescribe **5% tranexamic acid mouthwash** (10 mL swish-and-spit QID for 2--3 days) plus local absorbable gelatin sponge/suturing after tooth extraction.
+:::
+
+::: {.callout-note collapse="true" title="Case 3: Dabigatran in Stage 3b CKD Before High-Risk Urologic Surgery (PAUSE Renal Trap)"}
+**Presentation:** A 71-year-old man (weight 66 kg, serum creatinine 1.65 mg/dL, **Cockcroft--Gault CrCl = 38 mL/min**) with non-valvular AF takes **dabigatran 110 mg BID**. He is scheduled for **transurethral resection of the prostate (TURP)** under **spinal anesthesia** on Monday morning (Day 0).
+
+**Mechanistic & Evidence Analysis:** TURP carries **high procedural bleeding risk** (fibrinolysis-rich urokinase environment in the prostatic fossa), compounded by **neuraxial spinal anesthesia** (ASRA safety window). Because dabigatran is **80% renally excreted**, a CrCl of 38 mL/min prolongs its half-life to ~18--24 hours. Applying the standard 2-day Factor Xa hold would leave hazardous circulating dabigatran at spinal puncture and prostatic resection!
+
+**Optimal Management:** Per **PAUSE** [@douketis_2019_pause] and **ASRA** [@horlocker_2018], hold dabigatran for **4 full calendar days** (Days -4, -3, -2, -1; **last dose Wednesday evening Day -5**, or 5 full days if anesthesiology mandates a 120-hour neuraxial buffer). Administer **ZERO heparin bridging** and do not order routine dabigatran levels. Resume dabigatran **48--72 hours postoperatively** only after gross hematuria clears and continuous bladder irrigation is discontinued; use IPC mechanically in the interim.
+:::
+
+::: {.callout-note collapse="true" title="Case 4: Elective Hysterectomy with Severe IDA --- Proactive BPJS IV Iron vs. Eve-of-OR Transfusion"}
+**Presentation:** A 46-year-old woman with symptomatic uterine leiomyomata and heavy menstrual bleeding is scheduled for an elective **total abdominal hysterectomy** in **5 weeks**. Preoperative clinic labs reveal **Hb 8.8 g/dL, MCV 70 fL, MCH 21.8 pg, platelets 420,000/$\mu$L, serum ferritin 7 ng/mL, TSAT 7%, CRP 3 mg/L, and normal B12/folate**. She is hemodynamically stable with mild exertional fatigue. The gynecology resident proposes admitting her 1 day before surgery to transfuse 2 units of PRBC.
+
+**Mechanistic & Evidence Analysis:** The patient has classic, severe **absolute iron deficiency anemia** (reactive thrombocytosis reflects iron-deficiency megakaryocyte stimulation) with a generous **5-week lead time** before benign elective surgery. Eve-of-surgery PRBC transfusion exposes her to TRIM, alloimmunization, TACO/TRALI, and higher surgical site infection rates without replenishing depleted iron stores [@munoz_2017_pbm; @kietaibl_2023_esaic].
+
+**Optimal Management:** Cancel any plan for preoperative PRBC transfusion. Initiate **Iron Sucrose 200 mg IV** in 100 mL 0.9% NaCl over 30--60 minutes twice weekly for **5 doses (total 1,000 mg elemental iron)** under BPJS outpatient infusion, alongside hormonal/tranexamic acid control of ongoing menorrhagia. Recheck CBC at Week 4 (expected Hb rise to **11.5--12.5 g/dL**), administer **TXA 1 g IV** at surgical induction and closure, and apply a restrictive postoperative transfusion trigger (Hb $<$ 7.0 g/dL).
+:::
+
+::: {.callout-note collapse="true" title="Case 5: Perforated Appendicitis on Warfarin (INR 4.5) Needing Emergent Laparotomy in 1 Hour"}
+**Presentation:** A 65-year-old man (weight **70 kg**) taking warfarin for atrial fibrillation arrives at the ED with generalized peritonitis from **perforated appendicitis**, BP 88/54 mmHg, HR 118 bpm, and fever 38.9 °C. General surgery schedules emergent laparotomy within **60 minutes**. STAT labs show **INR 4.5**, Hb 12.1 g/dL, platelets 165,000/$\mu$L, and normal fibrinogen.
+
+**Mechanistic & Evidence Analysis:** Vitamin K1 alone requires 6--12 hours to reverse warfarin, and FFP requires blood typing, thawing (~45--60 min), and $>$ 1 L infusion volume that risks TACO and incomplete INR correction. Immediate reversal demands **4-Factor PCC** dosed by admission INR bracket (INR 4.0--6.0 $\to$ **35 IU/kg**) paired with IV Vitamin K1 [@sarode_2013_pcc; @douketis_2022_chest].
+
+**Optimal Management:** Order STAT **4F-PCC 2,450 IU IV** ($35\text{ IU/kg} \times 70\text{ kg}$) infused over 10--15 minutes PLUS **Vitamin K1 10 mg diluted in 50 mL NS slow IV over 20--30 minutes**. Recheck STAT INR at **15--30 minutes** to confirm **INR $<$ 1.5** prior to incision (only if 4F-PCC is absent at the hospital, infuse 4--5 units FFP [15--20 mL/kg] + Vitamin K1 10 mg slow IV).
+:::
+
+### Ten-Domain Perioperative Hematology & Antithrombotic Safety Checklist
+
+| Domain | Mandatory Preoperative / Perioperative Verification Checkpoint | Target Action / Standard |
+| :--- | :--- | :--- |
+| **1. Anemia Screening** | CBC + ferritin + TSAT + B12/folate + CRP + Cr obtained **4--6 weeks pre-op**? | Trigger PBM workup if **Hb $<$ 13.0 g/dL** (both men & women). |
+| **2. PBM Optimization** | Targeted IV iron sucrose (or oral alternate-day if $\ge$ 6 wk) initiated? | Avoid eve-of-OR PRBC top-up; defer benign elective surgery if severe IDA. |
+| **3. Coag Stewardship** | Structured ISTH-BAT bleeding history documented? | **Zero** routine Bleeding Time (BT), Clotting Time (CT), or shotgun PT/aPTT. |
+| **4. Minimal Risk Gate** | Cataract, 1--2 dental extractions, or skin biopsy? | **Continue warfarin/DOAC uninterrupted** + local hemostasis / 5% TXA rinse. |
+| **5. Warfarin & BRIDGE** | Warfarin held 5 days; INR checked Day 0 ($<$ 1.5)? | **NO heparin bridging** in low--mod risk AF; bridge *only* high TE risk (AM Day -1 last dose). |
+| **6. DOAC & PAUSE** | Cockcroft--Gault CrCl calculated before setting hold calendar? | **1d/2d** (Xa & Dabi $\ge$ 50) or **2d/4d** (Dabi CrCl 30--49); **ZERO bridging**. |
+| **7. Antiplatelet & Stents** | Aspirin vs. P2Y12 reconciled with DES timing? | Continue aspirin for stents/high CV; hold clopidogrel 5d, ticagrelor 3--5d, prasugrel 7d; **no LMWH bridge**. |
+| **8. ASRA Neuraxial** | Spinal or epidural anesthesia planned? | Enforce strict ASRA holds (DOAC 3--5d, P2Y12 5--10d, LMWH 12--24h, Plt $\ge$ 70--80k). |
+| **9. OR Hemostasis** | POISE-3 TXA ordered; emergent reversal stock verified? | **TXA 1 g IV start + 1 g IV end**; normothermia $>$ 36 °C; 4F-PCC + Vit K1 ready for emergent VKA. |
+| **10. Post-Op VTE** | Caprini score calculated; extended discharge prophylaxis written? | Start IPC + LMWH/UFH 12--24 h post-op; **28 days** abdominal/pelvic cancer, **14--35 days** THR/TKR. |
+
+: Ten-domain perioperative hematology and antithrombotic safety checklist for inpatient surgical clearance ("ACC Operasi"). {#tbl-safety-checklist .striped .hover tbl-colwidths="[20,40,40]"}
+
+### Board-Style Single-Best-Answer (SBA) Questions (ABIM / PAPDI Standard)
+
+#### Question 1
+A 38-year-old healthy man is scheduled for an elective laparoscopic inguinal hernia repair. He denies any personal or family history of abnormal bleeding, underwent uncomplicated wisdom tooth extraction 5 years ago, and takes no medications. His physical examination is normal. Which preoperative hemostasis evaluation is most appropriate?
+
+A. Order Bleeding Time (Duke), Clotting Time, PT/INR, and aPTT  
+B. Order PT/INR and aPTT only  
+C. Order a PFA-100 platelet function assay  
+D. Perform no routine coagulation laboratory tests  
+E. Order plasma fibrinogen and D-dimer  
+
+::: {.callout-tip collapse="true" title="Answer & Rationale --- Question 1"}
+**Correct Answer: D (Perform no routine coagulation laboratory tests)**
+
+- **D is correct:** In healthy adults with a negative structured bleeding history (and prior uncomplicated hemostatic challenge) undergoing low-to-moderate risk elective surgery, international guidelines (ESAIC 2022/2023) strongly recommend *against* routine coagulation screening because false positives exceed true bleeding disorders [@kietaibl_2023_esaic].
+- **A is incorrect:** Duke/Ivy Bleeding Time and Clotting Time have zero validated predictive accuracy for surgical bleeding and must be eliminated from hospital checklists.
+- **B, C, and E are incorrect:** Unselected PT/aPTT, PFA-100, and D-dimer screening add cost, fail to predict operative blood loss, and trigger unnecessary cancellations due to benign lupus anticoagulants or Factor XII deficiency.
+:::
+
+#### Question 2
+A 69-year-old man with non-valvular atrial fibrillation ($\text{CHA}_2\text{DS}_2$-VASc = 4, no prior stroke) on warfarin 3.5 mg daily is scheduled for elective laparoscopic cholecystectomy. His CrCl is 72 mL/min and baseline INR is 2.3. Which perioperative anticoagulation strategy is best supported by randomized trial evidence?
+
+A. Stop warfarin 5 days pre-op and bridge with therapeutic enoxaparin 1 mg/kg SC q12h  
+B. Stop warfarin 5 days pre-op with NO heparin bridging, check INR on surgery morning, and resume warfarin on evening of Day 0 or Day +1  
+C. Continue warfarin uninterrupted through laparoscopic cholecystectomy  
+D. Stop warfarin 2 days pre-op and give oral Vitamin K1 10 mg the night before surgery  
+E. Switch permanently to low-dose aspirin 81 mg for 7 days before surgery  
+
+::: {.callout-tip collapse="true" title="Answer & Rationale --- Question 2"}
+**Correct Answer: B (Stop warfarin 5 days pre-op with NO heparin bridging)**
+
+- **B is correct:** In the **BRIDGE** trial [@douketis_2015_bridge] and **CHEST 2022** [@douketis_2022_chest], omitting heparin bridging in non-valvular AF patients with low-to-moderate thromboembolic risk ($\text{CHA}_2\text{DS}_2$-VASc 1--4 without recent stroke) is non-inferior for stroke prevention while slashing major surgical bleeding from 3.2% to 1.3%.
+- **A is incorrect:** Routine LMWH bridging more than doubles major bleeding without reducing thromboembolism.
+- **C is incorrect:** Laparoscopic cholecystectomy is a low-to-moderate (not minimal) bleeding risk procedure requiring warfarin interruption.
+- **D is incorrect:** High-dose Vitamin K1 10 mg induces prolonged warfarin resistance postoperatively.
+- **E is incorrect:** Aspirin does not substitute for anticoagulation in AF and increases bleeding risk without adequate stroke protection.
+:::
+
+#### Question 3
+A 73-year-old woman with atrial fibrillation and CKD (weight 58 kg, Cockcroft--Gault CrCl = 41 mL/min) taking **dabigatran 110 mg BID** is scheduled for an elective **open lumbar laminectomy** (high bleeding risk) on Friday morning (Day 0). Which interruption and bridging schedule adheres to the PAUSE protocol?
+
+A. Skip 1 full day (Thursday); no heparin bridging  
+B. Skip 2 full days (Wednesday and Thursday); no heparin bridging  
+C. Skip 4 full days (Monday, Tuesday, Wednesday, Thursday; last dose Sunday evening); no heparin bridging  
+D. Skip 4 full days and bridge with therapeutic enoxaparin until 24 hours pre-op  
+E. Continue dabigatran until Thursday evening and give idarucizumab in the operating room  
+
+::: {.callout-tip collapse="true" title="Answer & Rationale --- Question 3"}
+**Correct Answer: C (Skip 4 full days; last dose Sunday evening; no heparin bridging)**
+
+- **C is correct:** Dabigatran is 80% renally excreted. In patients with CrCl 30--49 mL/min undergoing high-bleeding-risk surgery (spinal laminectomy), **PAUSE** and **CHEST 2022** mandate **4 full skip days** before surgery with **zero heparin bridging** [@douketis_2019_pause; @douketis_2022_chest].
+- **A and B are incorrect:** A 1-day or 2-day hold applies to Factor Xa inhibitors or dabigatran with CrCl $\ge$ 50 mL/min; in CrCl 41 mL/min, it leaves hazardous residual dabigatran and risks catastrophic spinal epidural hematoma.
+- **D is incorrect:** Heparin bridging is strictly contraindicated during DOAC interruption.
+- **E is incorrect:** Idarucizumab is reserved for emergent surgery or life-threatening bleeding, never elective surgical clearance.
+:::
+
+#### Question 4
+A 64-year-old man on **rivaroxaban 20 mg daily** for atrial fibrillation ($\text{CHA}_2\text{DS}_2$-VASc = 4, CrCl 75 mL/min) is scheduled for **phacoemulsification cataract extraction** under topical anesthesia. What is the recommended management of his rivaroxaban?
+
+A. Continue rivaroxaban uninterrupted  
+B. Hold rivaroxaban for 2 full days and resume at 48 hours  
+C. Hold rivaroxaban for 5 days and bridge with enoxaparin  
+D. Hold rivaroxaban for 1 full day and check calibrated anti-Xa level before incision  
+E. Switch to warfarin for 2 weeks before eye surgery  
+
+::: {.callout-tip collapse="true" title="Answer & Rationale --- Question 4"}
+**Correct Answer: A (Continue rivaroxaban uninterrupted)**
+
+- **A is correct:** Topical cataract surgery is a **minimal bleeding risk** procedure; **CHEST 2022** recommends continuing DOACs or warfarin uninterrupted to avoid preventable cardioembolic stroke [@douketis_2022_chest].
+- **B, C, D, and E are incorrect:** Prolonged interruption, bridging, routine anti-Xa assays, or switching to warfarin expose the patient to unnecessary thromboembolic and bleeding hazards.
+:::
+
+#### Question 5
+A 54-year-old woman (weight 60 kg) with a **mechanical mitral valve** (on warfarin, target INR 2.5--3.5) is scheduled for elective **open colectomy** (high bleeding risk) on Monday at 08:00. Warfarin is held starting Wednesday (Day -5), and therapeutic enoxaparin 60 mg SC q12h is started on Friday (Day -3). When should her **final preoperative dose** of enoxaparin be administered, and when should **therapeutic enoxaparin** be resumed postoperatively?
+
+A. Final dose Sunday 20:00 (12 h pre-op); resume therapeutic enoxaparin Monday 20:00 (12 h post-op)  
+B. Final dose Sunday 08:00 (24 h pre-op, half total daily dose); resume therapeutic enoxaparin 48--72 hours post-op after hemostasis  
+C. Final dose Friday 20:00 (60 h pre-op); never resume enoxaparin post-op  
+D. Final dose Monday 06:00 (2 h pre-op); resume therapeutic enoxaparin at 6 hours post-op  
+E. Do not bridge a mechanical mitral valve because of the BRIDGE trial  
+
+::: {.callout-tip collapse="true" title="Answer & Rationale --- Question 5"}
+**Correct Answer: B (Final dose Sunday 08:00 [24 h pre-op]; resume therapeutic enoxaparin 48--72 hours post-op)**
+
+- **B is correct:** A mechanical mitral valve is a high-thromboembolic-risk indication for selective warfarin bridging. To prevent intraoperative hemorrhage, **CHEST 2022** mandates giving the last therapeutic LMWH dose **24 hours before surgery** (morning of Day -1 only, omitting the evening dose) and delaying therapeutic-dose LMWH resumption for **48--72 hours** after high-bleeding-risk surgery [@douketis_2022_chest].
+- **A and D are incorrect:** Administering therapeutic LMWH 2--12 hours pre-op or 6--12 hours post-op after open colectomy causes severe surgical hemorrhage.
+- **C and E are incorrect:** BRIDGE excluded mechanical heart valves; mechanical mitral valves carry high valve-thrombosis risk and remain a core indication for selective bridging.
+:::
+
+#### Question 6
+A 49-year-old woman with uterine fibroids is seen in pre-admission clinic 4 weeks before an elective **abdominal myomectomy**. Labs reveal Hb 9.4 g/dL, MCV 72 fL, ferritin 9 ng/mL, TSAT 9%, and normal B12/folate. She feels mildly fatigued on climbing stairs but has normal vital signs. Which preoperative PBM strategy is most appropriate?
+
+A. Proceed with surgery in 4 weeks without iron and transfuse 2 units of PRBC the evening before surgery  
+B. Start oral ferrous sulfate 325 mg TID and proceed regardless of response  
+C. Administer intravenous Iron Sucrose (1,000 mg divided over 2--3 weeks) now and recheck Hb prior to surgery  
+D. Start high-dose subcutaneous epoetin alfa monotherapy without iron  
+E. Clear for surgery immediately since Hb $>$ 9.0 g/dL is acceptable for women  
+
+::: {.callout-tip collapse="true" title="Answer & Rationale --- Question 6"}
+**Correct Answer: C (Administer intravenous Iron Sucrose now and recheck Hb prior to surgery)**
+
+- **C is correct:** Preoperative anemia is defined as **Hb $<$ 13.0 g/dL in both men and women** before major surgery [@munoz_2017_pbm]. With severe IDA and only 4 weeks lead time amidst ongoing menstrual loss, **IV Iron Sucrose** rapidly replenishes iron stores and elevates Hb by 1.5--2.5 g/dL, reducing transfusion requirements [@kietaibl_2023_esaic].
+- **A is incorrect:** Eve-of-surgery PRBC transfusion for benign IDA increases infection and morbidity.
+- **B is incorrect:** TID oral iron induces high hepcidin levels, severe GI intolerance, and inadequate Hb recovery within 4 weeks during ongoing bleeding.
+- **D is incorrect:** ESA without iron repletion causes functional iron deficiency and fails to raise Hb.
+- **E is incorrect:** Sex-specific lower cutoffs (Hb 12 g/dL) do not apply to major surgical PBM because women have smaller baseline blood volumes.
+:::
+
+#### Question 7
+A 67-year-old man (weight 80 kg) on warfarin for atrial fibrillation presents with an incarcerated, strangulated hernia requiring emergent laparotomy within 45 minutes. Admission INR is **5.2**, BP is 105/65 mmHg, and Hb is 12.4 g/dL. Which reversal order is optimal?
+
+A. Vitamin K1 10 mg PO and proceed immediately to surgery  
+B. Fresh frozen plasma 2 units IV only  
+C. 4-Factor PCC **2,800 IU IV (35 IU/kg)** PLUS **Vitamin K1 10 mg slow IV infusion**, recheck INR in 15--30 minutes  
+D. 4-Factor PCC 2,000 IU IV alone without Vitamin K1  
+E. Protamine sulfate 50 mg IV plus tranexamic acid 1 g IV  
+
+::: {.callout-tip collapse="true" title="Answer & Rationale --- Question 7"}
+**Correct Answer: C (4-Factor PCC 2,800 IU IV [35 IU/kg] PLUS Vitamin K1 10 mg slow IV)**
+
+- **C is correct:** For INR 4.0--6.0 requiring emergent reversal, the weight-based 4F-PCC dose is **35 IU/kg** ($35 \times 80 = 2,800\text{ IU}$), normalizing INR within 15--30 minutes [@sarode_2013_pcc]. Co-administering **Vitamin K1 10 mg slow IV** prevents rebound INR elevation once Factor VII from PCC clears at 6 hours.
+- **A is incorrect:** Oral Vitamin K1 requires 12--24 hours to lower INR.
+- **B is incorrect:** Two units of FFP (~450 mL) is severely underdosed (15--20 mL/kg requires 1,200--1,600 mL) and too slow compared with 4F-PCC.
+- **D is incorrect:** Omitting Vitamin K1 leads to dangerous postoperative INR rebound at 6--12 hours.
+- **E is incorrect:** Protamine reverses heparin, not warfarin.
+:::
+
+#### Question 8
+A 61-year-old man with no history of coronary stenting or thromboembolism undergoes an elective **open total knee arthroplasty**. Based on the **POISE-3** trial, which intraoperative pharmacologic intervention most effectively reduces life-threatening and major surgical bleeding?
+
+A. Prophylactic Fresh Frozen Plasma 2 units at skin incision  
+B. Tranexamic acid **1 g IV at start of surgery + 1 g IV at end of surgery**  
+C. Recombinant activated Factor VII (rFVIIa) 90 $\mu$g/kg at wound closure  
+D. Desmopressin 0.3 $\mu$g/kg IV at induction  
+E. Prophylactic platelet transfusion despite platelet count 220,000/$\mu$L  
+
+::: {.callout-tip collapse="true" title="Answer & Rationale --- Question 8"}
+**Correct Answer: B (Tranexamic acid 1 g IV at start + 1 g IV at end of surgery)**
+
+- **B is correct:** In **POISE-3** ($n = 9,535$), TXA 1 g IV at start and 1 g IV at end of noncardiac surgery reduced composite major bleeding from 11.7% to 9.1% (HR 0.76, $P < 0.001$; NNT 38) without significantly increasing clinically meaningful arterial or venous thrombosis [@devereaux_2022_poise3].
+- **A, C, D, and E are incorrect:** Prophylactic FFP, rFVIIa, DDAVP, and platelets in non-coagulopathic patients do not reduce bleeding and markedly increase thrombosis (rFVIIa), hyponatremia (DDAVP), and transfusion reactions (FFP/platelets).
+:::
+
+#### Question 9
+A 66-year-old woman with stage III sigmoid colon adenocarcinoma (CrCl 64 mL/min, Caprini score 8) undergoes an uncomplicated **open sigmoid colectomy**. She receives IPC and enoxaparin 40 mg SC q24h starting 18 hours postoperatively and is ready for hospital discharge on postoperative day 5. What is the optimal post-discharge VTE prophylaxis plan?
+
+A. Stop all VTE prophylaxis at hospital discharge because she is ambulating in the hallway  
+B. Switch to elastic compression stockings alone for 7 days  
+C. Continue pharmacologic VTE prophylaxis (**enoxaparin 40 mg SC q24h**, or apixaban 2.5 mg BID / rivaroxaban 10 mg OD if GI absorption intact) for a **total of 28 days** postoperatively  
+D. Switch to aspirin 81 mg daily for 14 days  
+E. Start therapeutic-dose warfarin (INR 2--3) for 3 months  
+
+::: {.callout-tip collapse="true" title="Answer & Rationale --- Question 9"}
+**Correct Answer: C (Continue pharmacologic VTE prophylaxis for a total of 28 days postoperatively)**
+
+- **C is correct:** Surgical hypercoagulability combined with active abdominal/pelvic malignancy sustains peak VTE risk for 4 weeks post-op. Extended **28-day** pharmacologic prophylaxis (LMWH or direct oral prophylactic alternatives when absorption is assured) reduces symptomatic and proximal VTE by $>$ 50% without increasing major bleeding [@gould_2012_chest_vte].
+- **A and B are incorrect:** Stopping prophylaxis at discharge on POD 5 is a classic Indonesian hospital pitfall that leaves oncology patients exposed during peak post-discharge PE risk.
+- **D is incorrect:** Aspirin monotherapy (EPCAT II) is validated for low-VTE-risk *orthopedic arthroplasty* after 5 days of rivaroxaban, not high-risk abdominal cancer resection.
+- **E is incorrect:** Full therapeutic anticoagulation is indicated only for confirmed VTE, not primary prophylaxis.
+:::
+
+### Core Reference Textbooks and International Guidelines
+
+| Reference Source | Domain & Core Contribution to This Chapter | Citation Key |
+| :--- | :--- | :--- |
+| **CHEST 2022 Perioperative Antithrombotic Guideline** | Definitive 2-axis bleeding $\times$ thromboembolic risk matrix, VKA/DOAC/antiplatelet interruption & selective bridging rules. | `@douketis_2022_chest` |
+| **BRIDGE (NEJM 2015) & PERIOP2 (BMJ 2021)** | Randomized evidence eliminating routine heparin bridging in non-valvular AF and refining mechanical valve bridging. | `@douketis_2015_bridge`, `@kovacs_2021_periop2` |
+| **PAUSE (JAMA Intern Med 2019)** | Standardized renal- and bleeding-risk-stratified DOAC interruption/resumption calendar with zero bridging. | `@douketis_2019_pause` |
+| **POISE-2 (NEJM 2014) & POISE-3 (NEJM 2022)** | Aspirin discontinuation in non-stent primary prevention; perioperative TXA 1 g + 1 g IV reducing surgical bleeding 25%. | `@devereaux_2014_poise2`, `@devereaux_2022_poise3` |
+| **PREVENTT (Lancet 2020) & Munoz PBM Consensus** | Preoperative anemia threshold (Hb $<$ 13 g/dL both sexes), 4--6 week screening, and IV iron optimization. | `@richards_2020_preventt`, `@munoz_2017_pbm` |
+| **ESAIC Severe Perioperative Bleeding Guidelines (2022/23)** | Abolition of routine BT/PT/aPTT screening, structured bleeding history, PBM pillars, and ROTEM/TEG algorithms. | `@kietaibl_2023_esaic` |
+| **ASRA Fourth Edition Neuraxial Guidelines (2018)** | Mandatory antithrombotic discontinuation intervals and catheter-removal safety windows for spinal/epidural blocks. | `@horlocker_2018` |
+| **2023 AABB RBC Transfusion Guidelines & MINT Trial** | Restrictive postoperative RBC thresholds (Hb 7 g/dL stable; 8 g/dL cardiac/ACS) and single-unit transfusion policy. | `@carson_2023_aabb`, `@carson_2023` |
+| **Caprini Score, CHEST VTE Prophylaxis & EPCAT II** | Postoperative VTE scoring, 28-day extended cancer prophylaxis, and 14--35 day arthroplasty regimens. | `@caprini_2005`, `@gould_2012_chest_vte`, `@anderson_2018_epcat2` |
+| **Harrison's 21e, Marino's ICU Book & Clinical Pathology** | Foundational hemostasis physiology, oxygen delivery ($DO_2$), and laboratory stewardship principles. | `@harrison_2022`, `@marino`, `@PK_2018` |
+
+: Core reference textbooks, clinical trials, and international practice guidelines anchoring perioperative hematology. {#tbl-references .striped .hover tbl-colwidths="[30,48,22]"}
+
+::: {.callout-tip title="Dual Coding & Spaced Repetition Strategy for Mastery"}
+To lock perioperative hematology into rapid-recall clinical memory for inpatient surgical clearance ("ACC Operasi") and ABIM/PAPDI board exams, pair **visual recall** with **spaced active retrieval**:
+
+- **Day 1 (Visual Sketching):** Redraw the **PAUSE 1-2 / 2-4 timeline** (@fig-pause-timeline) and the **BRIDGE 0.4% vs. 0.3% / 1.3% vs. 3.2% bar chart** (@fig-bridge-tradeoff) from memory without looking at the text.
+- **Day 3 (Bedside Calendar Drill):** Practice writing two live day-by-day hold calendars on ward rounds---one for a patient with **CrCl 40 mL/min on dabigatran** before high-risk surgery (4 full skip days, zero bridge), and one for a **mechanical mitral valve on warfarin** (last LMWH AM Day -1, restart 48--72 h post-op).
+- **Day 7 (Stewardship Audit):** Audit five consecutive preoperative clearance charts on your ward: flag any obsolete **BT/CT orders**, inappropriate **AF bridging**, or **eve-of-OR PRBC orders for IDA**, and rehearse **Questions 1--9** aloud.
+- **Day 30 (Emergency Recall):** Drill the **25-35-50 + K10** 4F-PCC warfarin reversal formula, **idarucizumab 5 g IV**, **POISE-3 TXA (1 g + 1 g IV)**, and **28-day extended abdominal cancer VTE prophylaxis** until recall takes under 10 seconds.
+:::

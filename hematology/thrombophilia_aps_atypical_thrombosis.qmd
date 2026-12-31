@@ -1,0 +1,885 @@
+# Inherited Thrombophilias, Antiphospholipid Syndrome (APS/CAPS), Cancer-Associated Thrombosis (CAT), and Atypical-Site Venous Thrombosis {#sec-thrombophilia-aps-cat}
+
+::: {.callout-note title="Four Strategic & Emergency Gates Before Testing or Treating Special Thromboses"}
+Before ordering a thrombophilia panel or writing the first anticoagulant order for a complex thrombotic presentation, pause at the bedside and verify four non-negotiable gates:
+
+1. **The Thrombophilia Testing Stewardship Gate (ASH 2023):** Is the patient currently in the **acute phase of thrombosis** or receiving **active anticoagulation (warfarin, heparin, or a DOAC)**---both of which render Protein C, Protein S, Antithrombin, and Lupus Anticoagulant assays **analytically invalid**---or was this VTE provoked by **major surgery or trauma** (in which thrombophilia testing is strictly contraindicated because it does not change duration of therapy)?
+2. **The TRAPS No-DOAC Gate in Antiphospholipid Syndrome:** Does the patient have **triple-positive APS** (LA + aCL + anti-$\beta_2$GPI) or **arterial thrombosis**? If yes, **direct oral anticoagulants (rivaroxaban, apixaban, edoxaban, dabigatran) are strictly contraindicated** due to excess arterial stroke and myocardial infarction; initiate and maintain **warfarin targeting INR 2.0--3.0**.
+3. **The Hemorrhagic CVST Gate:** In a patient with confirmed **cerebral venous sinus thrombosis (CVST)** whose head CT reports **intraparenchymal hemorrhagic infarction**, have you started **full-dose parenteral anticoagulation (LMWH or UFH) immediately** rather than withholding it out of fear of bleeding?
+4. **The Luminal GI/GU Malignancy Gate in CAT:** In a patient with active **unresected luminal gastrointestinal or genitourinary cancer** developing new VTE, have you selected **therapeutic LMWH** (or cautiously evaluated apixaban only if mucosal bleeding risk is low) instead of rivaroxaban or edoxaban, which carry a significantly higher rate of major mucosal hemorrhage?
+:::
+
+General acute deep vein thrombosis (DVT), pulmonary embolism (PE) risk stratification (Wells, Geneva, sPESI), Pulmonary Embolism Response Team (PERT) activation, and systemic thrombolysis are detailed in @sec-pulmonary-hypertension-vte [@konstantinides_2019]. Cirrhotic portal vein thrombosis and hepatologic Budd--Chiari syndrome are covered in the Gastroenterohepatology chapters [@northup_2021], obstetric APS and gestational anticoagulation in the Obstetric Hematology chapter, and thrombocytopenia-adjusted anticoagulation thresholds (platelets $< 50 \times 10^9$/L) in the Hematologic Comorbidity Drug Adjustments chapter. This chapter addresses the four specialized thrombotic domains that define inpatient internal medicine, hematology--oncology, and rheumatology consultation: inherited thrombophilia stewardship, thrombotic and catastrophic antiphospholipid syndrome (APS/CAPS), cancer-associated thrombosis (CAT), and atypical-site venous thrombosis.
+
+---
+
+## 1. Physiological Foundations of Natural Anticoagulant Pathways, Antiphospholipid Endothelial Activation, and Tumor Procoagulants
+
+Hemostasis is not a one-way cascade but a tightly counterbalanced equilibrium between explosive thrombin generation at sites of vascular injury and localized physiological braking systems that preserve fluid blood flow across intact endothelium [@harrison_2022]. Pathologic hypercoagulability emerges whenever congenital defects weaken those physiological brakes, autoimmune antibodies convert quiescent vascular endothelium into a procoagulant surface, malignant cells flood the circulation with tissue factor and platelet-activating ligands, or venous outflow obstruction triggers runaway microvascular congestion.
+
+### The Physiological Brakes: Antithrombin and the Thrombomodulin--Protein C--Protein S Axis
+
+Once tissue factor (TF) and Factor VIIa ignite coagulation and the prothrombinase complex (FXa--FVa) generates a burst of thrombin (FIIa), two endogenous anticoagulant pathways confine fibrin polymerization strictly to the site of injury:
+
+1. **The Antithrombin (AT) Serpin Brake:** Antithrombin is a hepatically synthesized serine protease inhibitor (encoded by *SERPINC1*) that forms irreversible 1:1 covalent stoichiometric complexes with **thrombin (FIIa)** and **Factor Xa** (and to a lesser extent FIXa, FXIa, and FXIIa). In free plasma, AT neutralizes proteases slowly; however, when AT binds pentasaccharide sequences on endothelial **heparan sulfate** proteoglycans---or exogenous unfractionated heparin (UFH) and low-molecular-weight heparin (LMWH)---a conformational hinge opens in its reactive center loop, accelerating protease inactivation by roughly **1,000-fold**. Consequently, hereditary AT deficiency removes the principal direct brake on circulating thrombin and simultaneously blunts the pharmacologic efficacy of heparin, producing bedside **heparin resistance**.
+2. **The Thrombomodulin--Protein C--Protein S Feedback Loop:** As thrombin drifts away from the wound onto intact vascular endothelium, it binds the transmembrane glycoprotein **thrombomodulin (TM)**. Binding to TM strips thrombin of its ability to cleave fibrinogen or activate platelets and instead redirects its catalytic pocket to cleave vitamin K-dependent zymogen **Protein C** (anchored nearby by the endothelial protein C receptor, EPCR) into **Activated Protein C (APC)**. Complexed with its non-enzymatic vitamin K-dependent cofactor **Protein S** (specifically the ~40% free fraction not bound to complement C4b-binding protein), APC proteolytically cleaves and inactivates the two master amplification cofactors of coagulation: **Factor Va** (first at arginine residue **Arg506**) and **Factor VIIIa** [@harrison_2022].
+
+This architecture explains the mechanistic dichotomy of inherited thrombophilias:
+
+* **Loss-of-Function Inhibitor Deficiencies (Antithrombin, Protein C, Protein S):** Heterozygous loss of any brake allows unchecked thrombin amplification, conferring a high relative VTE risk (10- to 50-fold) and, for Protein C/S deficiency, a unique vulnerability to **warfarin-induced skin necrosis**. Because Protein C has a much shorter plasma half-life (~6--8 hours) than prothrombin (~60--72 hours), unbridged warfarin initiation plunges Protein C before prothrombin falls, inducing transient paradoxical microvascular thrombosis.
+* **Gain-of-Function Procoagulant Mutations (*Factor V Leiden* and *Prothrombin G20210A*):** In **Factor V Leiden (FVL)**, a single nucleotide substitution (*F5* c.1691G>A) replaces arginine with glutamine at position 506 (p.Arg506Gln), erasing the primary APC cleavage site and causing **APC resistance**; Factor Va persists on platelet membranes and continues driving thrombin generation. In the **Prothrombin G20210A** mutation (*F2* 3'-untranslated region), altered polyadenylation stabilizes prothrombin mRNA, raising plasma prothrombin concentrations by ~30% and tipping the kinetics of clot propagation toward thrombosis. Crucially for clinicians in Indonesia and Southeast Asia, FVL and Prothrombin G20210A are founder mutations restricted predominantly to populations of European ancestry (5%--8% and 1%--4%, respectively) and are **virtually absent ($< 0.5\%$) in East and Southeast Asian populations**, where natural anticoagulant deficiencies (Protein S, Protein C, Antithrombin), SLE-associated APS, and occult myeloproliferative neoplasms account for the vast majority of true thrombophilias [@angchaisuksiri_2011].
+
+### Pathogenesis of Antiphospholipid Syndrome and the Lupus Anticoagulant Paradox
+
+Antiphospholipid syndrome (APS) is a thrombo-inflammatory autoimmune disease driven by persistent autoantibodies---**Lupus Anticoagulant (LA)**, **anticardiolipin (aCL)**, and **anti-$\beta_2$-glycoprotein I (anti-$\beta_2$GPI)**---that paradoxically target phospholipid-binding plasma proteins rather than naked lipids alone. The central antigenic target is **Domain I of $\beta_2$-glycoprotein I ($\beta_2$GPI)**, a circular plasma protein that unfolds into an open "J-shaped" conformation upon docking onto negatively charged phosphatidylserine exposed on activated endothelial cells, monocytes, platelets, and placental trophoblasts.
+
+When pathogenic IgG anti-$\beta_2$GPI antibodies cross-link cell-bound $\beta_2$GPI, they trigger a **"two-hit" thrombo-inflammatory cascade**:
+
+* **Endothelial and Monocyte Activation:** Receptor engagement (Toll-like receptors TLR2/TLR4, annexin A2, and ApoER2') activates **NF-$\kappa$B** and **p38 MAPK** signaling, inducing de novo **Tissue Factor** expression, E-selectin/VCAM-1 adhesion molecules, and inflammatory cytokines.
+* **Complement Amplification and NETosis:** Antibody--$\beta_2$GPI immune complexes fix classical complement (generating **C5a** and membrane attack complex **C5b-9**), which recruits neutrophils to expel chromatin-rich **neutrophil extracellular traps (NETs)** that scaffold fibrin and activate Factor XII.
+* **Disruption of the Annexin A5 Shield:** Normally, Annexin A5 forms a protective two-dimensional crystal lattice over phosphatidylserine on vascular and syncytiotrophoblast surfaces; anti-$\beta_2$GPI antibodies tear away this shield, exposing procoagulant phospholipid to coagulation complexes.
+
+This cellular mechanism resolves one of the great classical paradoxes of clinical pathology [@PK_2018]: **why does Lupus Anticoagulant prolong the aPTT and dilute Russell viper venom time (dRVVT) in the laboratory test tube while causing life-threatening arterial and venous thrombosis inside the patient?** In the glass cuvette, coagulation assays deliberately supply **rate-limiting concentrations of reagent phospholipids**; anti-phospholipid antibodies bind those scarce phospholipid surfaces and sterically prevent clotting factors from assembling, prolonging the *in vitro* clotting time (which fails to correct on a 1:1 mixing study, yet shortens when excess exogenous hexagonal-phase phospholipid is added!). Inside the living patient, phospholipid membranes are abundant, and the dominant biological effect of those exact antibodies is cellular activation, Tissue Factor induction, complement-mediated microvascular injury, and explosive thrombosis.
+
+### Tumor Procoagulants in Cancer-Associated Thrombosis (CAT)
+
+Malignancy satisfies every arm of Virchow's triad, but its defining signature is **tumor-driven biochemical hypercoagulability**. Adenocarcinomas---especially mucin-secreting **gastric, pancreatic, lung, and gynecologic tumors**---shed **Tissue Factor-positive extracellular vesicles (microparticles)** directly into the systemic circulation, initiating Factor VIIa-dependent thrombin generation far from the primary tumor bed. Tumor cells also express **podoplanin**, a transmembrane sialoglycoprotein that engages the **CLEC-2** receptor on platelets to trigger spontaneous platelet aggregation (a dominant mechanism in primary brain tumors and aggressive solid cancers), alongside **cancer procoagulant** (a cysteine protease that directly activates Factor X) and high-level **IL-6/G-CSF** secretion that drives thrombocytosis, leukocytosis, and neutrophil NET release. Chemotherapy (cisplatin, L-asparaginase), anti-angiogenic agents (bevacizumab), immunomodulatory drugs (thalidomide/lenalidomide + dexamethasone), and indwelling central venous catheters superimpose endothelial injury onto this procoagulant milieu.
+
+### Venous Hypertension and Hemorrhagic Infarction in Cerebral Venous Sinus Thrombosis (CVST)
+
+Unlike arterial ischemic stroke---where occlusion starves downstream tissue of arterial inflow and anticoagulation risks catastrophic hemorrhagic transformation---**cerebral venous sinus thrombosis (CVST)** obstructs **venous outflow** through the superior sagittal, transverse, or sigmoid sinuses. Two simultaneous hemodynamic consequences follow:
+
+1. **Impaired CSF Resorption:** Occlusion of the superior sagittal sinus blocks cerebrospinal fluid drainage across arachnoid villi into the venous circulation, raising **intracranial pressure (ICP)** and causing progressive headache, diplopia (cranial nerve VI palsy), and papilledema.
+2. **Retrograde Venous and Capillary Hypertension:** Back-pressure distends cortical veins and capillaries beyond the blood--brain barrier threshold, producing vasogenic edema, followed by regional perfusion collapse (cytotoxic edema) and **diapedesis of erythrocytes through ruptured venular walls into brain parenchyma**---creating a **venous hemorrhagic infarction** in 30%--40% of CVST patients at presentation [@saposnik_2024].
+
+Recognizing this mechanism is lifesaving: **the parenchymal blood on a CVST CT scan is driven by relentless venous outflow pressure, not systemic coagulopathy.** Withholding heparin allows the sinus thrombus to propagate, driving venous pressure even higher and expanding the hemorrhage. Immediate therapeutic anticoagulation halts clot propagation, promotes endogenous fibrinolytic recanalization, decompresses capillary pressure, and stops further bleeding.
+
+```{r}
+#| label: fig-thrombophilia-interference-matrix
+#| fig-cap: "Thrombophilia Assay Interference Matrix across acute clinical thrombosis and active anticoagulant classes. Ordering Protein C, Protein S, Antithrombin, or Lupus Anticoagulant panels during acute VTE or active anticoagulation generates predictable analytical false positives and false negatives, whereas DNA-based genetic assays remain valid regardless of clinical or pharmacologic state."
+#| fig-width: 9.2
+#| fig-height: 5.4
+
+op <- par(no.readonly = TRUE)
+par(mar = c(5.2, 12.2, 4.0, 1.5), bg = "white", family = "sans")
+
+rows <- c(
+  "Lupus Anticoagulant (LA)",
+  "Protein S (Free Ag / Act.)",
+  "Protein C (Activity)",
+  "Antithrombin (AT Activity)",
+  "Genetic (FVL / PGM / JAK2)"
+)
+cols <- c(
+  "Acute Clot\n(Days 1-14)",
+  "Warfarin\n(VKA)",
+  "UFH / LMWH\n(Therapeutic)",
+  "DOAC\n(FXa / IIa)",
+  "Off AC\n(Post-Washout)"
+)
+
+# Status codes: 1 = Valid (green), 2 = Caution/Assay-dep (amber), 3 = Invalid (red)
+# Matrix rows match bottom-to-top (1 = LA, 5 = Genetic)
+status_mat <- matrix(c(
+  3, 3, 3, 3, 1,  # Row 1: LA
+  3, 3, 2, 3, 1,  # Row 2: Protein S
+  3, 3, 2, 3, 1,  # Row 3: Protein C
+  3, 2, 3, 3, 1,  # Row 4: Antithrombin
+  1, 1, 1, 1, 1   # Row 5: Genetic
+), nrow = 5, byrow = TRUE)
+
+label_mat <- matrix(c(
+  "INVALID\n(CRP / FVIII)", "INVALID\n(INR effect)", "INVALID\n(False Pos)", "INVALID\n(False Pos)", "VALID\n(Confirm >=12w)",
+  "INVALID\n(False Low)",   "INVALID\n(False Low)",  "VALID*\n(Free Ag ok)", "INVALID\n(False High)", "VALID\n(Preferred)",
+  "INVALID\n(False Low)",   "INVALID\n(False Low)",  "VALID*\n(Chrom. ok)",  "INVALID\n(False High)", "VALID\n(Preferred)",
+  "INVALID\n(Consumption)", "CAUTION\n(May rise)",   "INVALID\n(False Low)", "INVALID\n(False High)", "VALID\n(Preferred)",
+  "VALID\n(DNA test)",      "VALID\n(DNA test)",     "VALID\n(DNA test)",    "VALID\n(DNA test)",     "VALID\n(DNA test)"
+), nrow = 5, byrow = TRUE)
+
+fill_cols <- c("#D4EDDA", "#FFF3CD", "#F8D7DA")
+bord_cols <- c("#2E7D32", "#B78103", "#B71C1C")
+text_cols <- c("#1B5E20", "#7A4F01", "#8B0000")
+
+plot(NA, xlim = c(0.5, 5.5), ylim = c(0.5, 5.5),
+     xaxt = "n", yaxt = "n", xlab = "", ylab = "",
+     xaxs = "i", yaxs = "i", bty = "n")
+
+for (r in 1:5) {
+  for (cc in 1:5) {
+    st <- status_mat[r, cc]
+    rect(cc - 0.46, r - 0.44, cc + 0.46, r + 0.44,
+         col = fill_cols[st], border = bord_cols[st], lwd = 1.6)
+    text(cc, r, labels = label_mat[r, cc],
+         col = text_cols[st], cex = 0.78, font = 2)
+  }
+}
+
+axis(3, at = 1:5, labels = cols, tick = FALSE, line = -0.3,
+     cex.axis = 0.85, font = 2, col.axis = "#212529")
+axis(2, at = 1:5, labels = rows, tick = FALSE, las = 1, line = -0.2,
+     cex.axis = 0.85, font = 2, col.axis = "#212529")
+
+title(main = "Thrombophilia Laboratory Interference Matrix",
+      line = 2.6, cex.main = 1.12, font.main = 2, col.main = "#1A252F")
+
+legend("bottom", inset = c(0, -0.26), xpd = TRUE, horiz = TRUE, bty = "n",
+       legend = c("VALID (Reliable Assay)",
+                  "CAUTION / Assay-Dependent (*Chromogenic or Free Ag)",
+                  "INVALID (Do Not Order / False Result)"),
+       fill = fill_cols, border = bord_cols, cex = 0.78, text.col = "#212529")
+
+par(op)
+```
+
+```{r}
+#| label: fig-cat-drug-tradeoff
+#| fig-cap: "Efficacy versus mucosal bleeding trade-off across landmark Cancer-Associated Thrombosis (CAT) randomized trials comparing oral Factor Xa inhibitors against dalteparin (LMWH): CARAVAGGIO (apixaban, 6 months), Hokusai-VTE Cancer (edoxaban, 12 months), and SELECT-D (rivaroxaban, 6 months). All three DOACs match or surpass LMWH for preventing recurrent VTE, but edoxaban and rivaroxaban carry an excess of major gastrointestinal bleeding in luminal GI/GU cancers, whereas apixaban preserved GI bleeding parity with dalteparin."
+#| fig-width: 9.2
+#| fig-height: 5.0
+
+op <- par(no.readonly = TRUE)
+par(mfrow = c(1, 2), mar = c(5.5, 4.4, 3.4, 1.2), oma = c(0, 0, 2.2, 0),
+    bg = "white", family = "sans")
+
+trials <- c("CARAVAGGIO\n(Apixaban,\n6 mo)",
+            "Hokusai-VTE\n(Edoxaban,\n12 mo)",
+            "SELECT-D\n(Rivaroxaban,\n6 mo)")
+
+# Panel A: Recurrent VTE (%)
+vte_mat <- rbind(
+  DOAC = c(5.6, 7.9, 4.0),
+  LMWH = c(7.9, 11.3, 11.0)
+)
+bp1 <- barplot(vte_mat, beside = TRUE, names.arg = trials,
+               ylim = c(0, 14.5), col = c("#1F618D", "#95A5A6"),
+               border = c("#154360", "#5D6D7E"),
+               ylab = "Incidence (%)", cex.names = 0.80, cex.axis = 0.85,
+               main = "A. Recurrent VTE (Lower Is Better)",
+               cex.main = 0.98, font.main = 2)
+abline(h = seq(2, 12, 2), col = "#EAECEE", lty = 3)
+barplot(vte_mat, beside = TRUE, names.arg = trials, add = TRUE,
+        col = c("#1F618D", "#95A5A6"), border = c("#154360", "#5D6D7E"),
+        axes = FALSE, cex.names = 0.80)
+text(bp1, vte_mat + 0.65, labels = sprintf("%.1f%%", vte_mat),
+     cex = 0.78, font = 2, col = "#1B2631")
+legend("topright", legend = c("Oral FXa Inhibitor (DOAC)", "Dalteparin (LMWH)"),
+       fill = c("#1F618D", "#95A5A6"), border = c("#154360", "#5D6D7E"),
+       bty = "n", cex = 0.78)
+
+# Panel B: Major Bleeding (%) with overlaid Major GI Bleeding (%)
+bleed_mat <- rbind(
+  DOAC = c(3.8, 6.9, 6.0),
+  LMWH = c(4.0, 4.0, 4.0)
+)
+gi_mat <- rbind(
+  DOAC = c(1.9, 3.8, 4.0),
+  LMWH = c(1.7, 1.1, 1.5)
+)
+
+bp2 <- barplot(bleed_mat, beside = TRUE, names.arg = trials,
+               ylim = c(0, 9.5), col = c("#F5B7B1", "#D5DBDB"),
+               border = c("#922B21", "#5D6D7E"),
+               ylab = "Incidence (%)", cex.names = 0.80, cex.axis = 0.85,
+               main = "B. Major Bleeding & GI Component",
+               cex.main = 0.98, font.main = 2)
+abline(h = seq(2, 8, 2), col = "#EAECEE", lty = 3)
+barplot(bleed_mat, beside = TRUE, names.arg = trials, add = TRUE,
+        col = c("#F5B7B1", "#D5DBDB"), border = c("#922B21", "#5D6D7E"),
+        axes = FALSE, cex.names = 0.80)
+
+# Overlay darker bars for Major GI bleeding subset
+bar_w <- 0.42
+for (i in 1:2) {
+  for (j in 1:3) {
+    xc <- bp2[i, j]
+    col_gi <- if (i == 1) "#B03A2E" else "#7F8C8D"
+    rect(xc - bar_w, 0, xc + bar_w, gi_mat[i, j], col = col_gi, border = NA)
+  }
+}
+
+text(bp2, bleed_mat + 0.45, labels = sprintf("%.1f%%", bleed_mat),
+     cex = 0.78, font = 2, col = "#1B2631")
+text(bp2, gi_mat / 2, labels = sprintf("GI %.1f%%", gi_mat),
+     cex = 0.66, font = 2, col = "white")
+
+legend("topright",
+       legend = c("DOAC Total Major", "DOAC Major GI", "LMWH Total Major", "LMWH Major GI"),
+       fill = c("#F5B7B1", "#B03A2E", "#D5DBDB", "#7F8C8D"),
+       border = c("#922B21", "#B03A2E", "#5D6D7E", "#7F8C8D"),
+       bty = "n", cex = 0.72)
+
+mtext("Cancer-Associated Thrombosis (CAT): Efficacy vs. Mucosal Bleeding Trade-Off",
+      outer = TRUE, cex = 1.08, font = 2, col = "#1A252F")
+
+par(op)
+```
+
+---
+
+## 2. Clinical Presentation, Testing Stewardship, Reporting Templates, and Emergency Workflow
+
+Recognizing *who* harbors an underlying prothrombotic state---and resisting the reflex to order indiscriminate laboratory panels on every patient with a leg clot---distinguishes disciplined hematology consultation from costly, error-prone medicine. Classic bedside clues pointing toward an inherited thrombophilia, APS, occult malignancy, or myeloproliferative neoplasm include **venous thrombosis before age 40--50 years without a major provoking factor**, **recurrent VTE**, **strong first-degree family history of VTE**, **simultaneous venous and arterial thrombosis**, **livedo racemosa, unexplained thrombocytopenia, or cardiac valve thickening (APS)**, **warfarin-induced skin necrosis or heparin resistance**, and **thrombosis in an unusual vascular bed** (cerebral venous sinuses or splanchnic veins) [@harrison_2022; @middeldorp_2023].
+
+In everyday Indonesian hospital practice, **thrombophilia testing stewardship** is urgently needed. Clinicians frequently check an automated "Hypercoagulable Panel" on hospital day 2 of an acute postoperative DVT while the patient is simultaneously receiving enoxaparin and loading warfarin. That single erroneous order creates three compounding harms: (1) acute thrombus consumption and acute-phase elevation of C4b-binding protein artificially depress Protein S and Antithrombin; (2) warfarin immediately depresses vitamin K-dependent Protein C and Protein S; and (3) heparin or DOACs produce false-positive Lupus Anticoagulant results. As a consequence, patients are permanently mislabeled as having "congenital Protein S deficiency" or "APS," saddled with unnecessary lifelong anticoagulation, and exposed to avoidable bleeding. Furthermore, paying out-of-pocket for *Factor V Leiden* and *Prothrombin G20210A* PCR assays in an ethnically Indonesian patient has a near-zero diagnostic yield ($< 0.5\%$) compared with targeted testing for Protein S, Protein C, Antithrombin, persistent aPL antibodies, and *JAK2* V617F when clinically indicated [@angchaisuksiri_2011; @middeldorp_2023].
+
+::: {.panel-tabset}
+
+### Thrombophilia Stewardship Note (ASH 2023)
+
+```text
+HEMATOLOGY CONSULTATION NOTE --- THROMBOPHILIA TESTING STEWARDSHIP (ASH 2023)
+===========================================================================
+Patient: [Age / Sex] | Index Event: [Proximal DVT / PE / Unusual-Site VTE]
+Provoking Context: [ ] Major surgery/trauma (NO testing)
+                   [ ] Unprovoked (testing rarely alters indefinite AC plan)
+                   [ ] Non-surgical transient / OCP / pregnancy (conditional)
+                   [ ] Unusual site (CVST / SVT) or strong family Hx
+Current Anticoagulant: [Enoxaparin / Warfarin / Apixaban / Rivaroxaban]
+Day Since Acute Thrombosis: Day [X]
+
+STEWARDSHIP AUDIT & ANALYTICAL VALIDITY CHECK:
+1. Acute Clot / Drug Interference: Functional PC, PS, AT, and LA assays are
+   DEFERRED today because active thrombosis and anticoagulation render them
+   analytically invalid (high false-positive rate).
+2. Epidemiologic Targeting (Indonesia/Asia): Routine Factor V Leiden and
+   Prothrombin G20210A PCR are NOT ordered (prevalence <0.5% in Southeast Asia);
+   priority when indicated is Protein S (free Ag), Protein C, Antithrombin,
+   and aPL profile (LA, aCL IgG/IgM, anti-Beta2GPI IgG/IgM).
+
+DEFERRED TESTING WASHOUT CALENDAR (IF TESTING WILL ALTER MANAGEMENT):
+- Complete primary anticoagulation course: [3-6 months]
+- Warfarin washout: Hold warfarin >= 14-28 days (confirm INR <= 1.1) before
+  drawing PC, PS, AT, and LA (bridge with LMWH only if very high risk,
+  holding LMWH >= 24 h before LA/AT draw).
+- DOAC washout: Hold apixaban/rivaroxaban/dabigatran >= 48-96 hours
+  (longer if CrCl < 50 mL/min) before drawing functional assays/LA.
+- Note: Anticardiolipin and anti-Beta2GPI ELISA (IgG/IgM) and JAK2 V617F
+  are unaffected by anticoagulants and may be drawn earlier if warranted.
+```
+
+### APS Warfarin Plan & CAPS ICU Order
+
+```text
+RHEUMATOLOGY / HEMATOLOGY ORDER SET --- APS & CATASTROPHIC APS (CAPS)
+=====================================================================
+[A] THROMBOTIC APS (ACR/EULAR 2023 VERIFICATION & TRAPS SAFETY GATE)
+- Clinical Domain Score: [>= 3 pts; specify VTE / Arterial / Microvascular]
+- Laboratory Domain Score: [>= 3 pts; LA / aCL IgG-IgM / anti-B2GPI IgG-IgM]
+- Persistence Verification: Repeat aPL panel scheduled >= 12 weeks from index
+  date ([Date + 12 weeks]) to confirm persistent positivity.
+- Risk Profile: [ ] Triple-Positive  [ ] Arterial APS  [ ] LA-Positive High-Risk
+- TRAPS SAFETY RULE: DOACs (rivaroxaban/apixaban/edoxaban/dabigatran) are
+  STRICTLY CONTRAINDICATED.
+- Anticoagulation: Warfarin initiated with >= 5-day LMWH/UFH overlap until
+  INR 2.0-3.0 on two consecutive days >= 24 h apart.
+- Baseline PT Check: Pre-warfarin PT/INR = [X.X]. If prolonged due to LA,
+  monitor warfarin using LA-insensitive thromboplastin or chromogenic FX.
+- Adjunctive SLE-APS Care: Hydroxychloroquine <= 5 mg/kg/day; aggressive CVD
+  risk modification (BP, lipids, smoking cessation); avoid estrogen OCPs.
+
+[B] CATASTROPHIC APS (CAPS) EMERGENCY ICU TRIPLE-THERAPY ORDER
+Trigger: >= 3 organs involved in < 7 days + high-titer aPL (+ microthrombosis)
+1. ANTICOAGULATION (IMMEDIATE): IV Unfractionated Heparin bolus + infusion
+   (monitor via anti-Xa 0.3-0.7 IU/mL if baseline aPTT prolonged by LA!).
+2. HIGH-DOSE STEROIDS: IV Methylprednisolone 500-1,000 mg daily x 3-5 days,
+   then transition to oral prednisone 1 mg/kg/day with gradual taper.
+3. PLASMA EXCHANGE (PLEX) OR IVIG (START IMMEDIATELY):
+   - PLEX: 1.0-1.5 plasma volume daily x 5+ sessions (replace with FFP/albumin)
+   - OR IVIG: 0.4 g/kg/day IV x 5 days (total 2 g/kg) if PLEX unavailable.
+4. TREAT PRECIPITANT: Broad-spectrum empiric antibiotics if infection suspected;
+   debride necrotic tissue; avoid abrupt anticoagulation interruption.
+5. REFRACTORY SALVAGE: Consult Hematology/Rheumatology for Rituximab or
+   Eculizumab if multi-organ failure progresses despite Triple Therapy.
+```
+
+### CAT Prophylaxis & Treatment Note
+
+```text
+MEDICAL ONCOLOGY / HEMATOLOGY CONSULT --- CANCER-ASSOCIATED THROMBOSIS (CAT)
+============================================================================
+Malignancy: [Primary Site & Stage] | Luminal GI/GU Tumor Intact? [YES / NO]
+Active Bleeding or Mucosal Ulceration? [YES / NO] | Platelets: [X] x10^9/L
+CrCl (Cockcroft-Gault): [X] mL/min | Strong CYP3A4/P-gp Drugs? [List / NONE]
+
+[1] OUTPATIENT PRIMARY PROPHYLAXIS (IF NO CURRENT VTE):
+- Khorana Score: Site [+0/+1/+2] + Plt >=350k [+1] + Hb <10/ESA [+1]
+                 + WBC >11k [+1] + BMI >=35 [+1] = TOTAL [X]
+- Decision: If Khorana >= 2 AND low bleeding risk (no intact ulcerating GI/GU
+  tumor, Plt > 50k), offer Apixaban 2.5 mg PO BID OR Rivaroxaban 10 mg PO
+  daily (or prophylactic LMWH if luminal GI/drug interaction) for up to 6 mo.
+
+[2] ACUTE & EXTENDED TREATMENT OF CONFIRMED CAT:
+- Intact Luminal GI/GU Tumor, High Bleed Risk, Strong CYP3A4/P-gp Interaction,
+  or Vomiting/Malabsorption:
+  --> Therapeutic LMWH (Enoxaparin 1 mg/kg SC q12h; adjust if CrCl < 30 or
+      Plt < 50k per Comorbidity Drug Adjustments chapter).
+- Non-Luminal GI/GU Malignancy, CrCl >= 30 mL/min, Plt >= 50k, No DDI:
+  --> Apixaban 10 mg PO BID x 7 days -> 5 mg PO BID (CARAVAGGIO; lowest GI
+      bleed profile) OR Rivaroxaban 15 mg PO BID x 21 days -> 20 mg daily.
+- Duration: Minimum 6 months; CONTINUE indefinitely while malignancy remains
+  active or systemic anticancer therapy is ongoing (reassess risk/benefit q3-6m).
+- Breakthrough VTE on DOAC/VKA: Switch to therapeutic LMWH (if on LMWH,
+  escalate dose by 20-25% and verify compliance/heparin resistance).
+```
+
+### CVST & Non-Cirrhotic Splanchnic Note
+
+```text
+NEUROLOGY / HEMATOLOGY CONSULT --- ATYPICAL-SITE VENOUS THROMBOSIS
+==================================================================
+[A] CEREBRAL VENOUS SINUS THROMBOSIS (CVST)
+- Imaging Confirmed: [MRV / CTV] showing occlusion of [SSS / Transverse / Sigmoid]
+- Baseline Parenchymal Hemorrhage on CT? [YES / NO]
+- GOLDEN RULE: Hemorrhagic venous infarction is NOT a contraindication to
+  anticoagulation. Start therapeutic LMWH (Enoxaparin 1 mg/kg SC q12h) NOW
+  (use IV UFH only if emergent craniectomy/neurointervention anticipated).
+- Supportive Care: Treat acute clinical seizures with ASM (no routine
+  prophylaxis if no seizures); monitor ICP/papilledema; stop estrogen OCPs.
+- Transition & Duration: Transition to Warfarin (INR 2.0-3.0) or non-APS DOAC
+  (dabigatran/rivaroxaban) for 3-6 mo (provoked) to 6-12 mo (unprovoked);
+  indefinite if APS or high-risk thrombophilia confirmed.
+
+[B] NON-CIRRHOTIC SPLANCHNIC VEIN THROMBOSIS (PVT / MVT / SVT)
+- Exclude Cirrhosis / Local Intra-abdominal Sepsis / Pancreatitis / GI Cancer.
+- MANDATORY HEMATOLOGIC WORKUP (DRAW BEFORE OR DURING AC):
+  [x] JAK2 V617F mutation (even if Hb/Plt look "normal" due to hemodilution!)
+  [x] CALR / MPL (if JAK2-negative with high MPN suspicion)
+  [x] Flow cytometry FLAER assay for Paroxysmal Nocturnal Hemoglobinuria (PNH)
+  [x] aPL antibodies (aCL / anti-B2GPI ELISA now; LA after washout)
+- Anticoagulation: Therapeutic LMWH (or DOAC if non-cirrhotic, no variceal
+  bleed, non-luminal cancer) for >= 3-6 mo; INDEFINITE if JAK2+ MPN or PNH.
+```
+
+:::
+
+```{mermaid}
+%%| fig-cap: "Emergency and longitudinal evaluation pathway for Antiphospholipid Syndrome (APS) and Catastrophic APS (CAPS), highlighting mandatory 12-week laboratory confirmation, the TRAPS no-DOAC safety gate, and immediate ICU Triple Therapy."
+flowchart LR
+  A["Suspected APS<br/>VTE / Arterial /<br/>Microvascular + aPL"] --> B{"Multi-Organ<br/>Failure >=3 Organs<br/>in <7 Days?"}
+  B -->|"YES - CAPS"| C["ICU TRIPLE THERAPY<br/>IV UFH + Pulse Steroid<br/>+ PLEX or IVIG"]
+  C --> D["Treat Trigger +<br/>Refractory Rituximab<br/>or Eculizumab"]
+  B -->|"NO - Chronic/Acute APS"| E["Confirm Persistent aPL<br/>Repeat >=12 Weeks<br/>Check LA / aCL / B2GPI"]
+  E --> F{"Triple-Positive,<br/>Arterial Event, or<br/>High-Risk LA+?"}
+  F -->|"YES (TRAPS Rule)"| G["WARFARIN MANDATORY<br/>Target INR 2.0-3.0<br/>DOAC Strictly Banned"]
+  F -->|"Single-Pos Venous Only"| H["Warfarin INR 2.0-3.0<br/>Preferred Standard;<br/>DOAC Rare Exception"]
+```
+
+---
+
+## 3. Classification Matrices: Inherited Thrombophilias (Asia vs. West) and ACR/EULAR 2023 APS Criteria
+
+### Epidemiologic Contrast and ASH 2023 Stewardship Across the Five Classic Inherited Thrombophilias
+
+A central error in Indonesian internal medicine training is applying Western thrombophilia algorithms verbatim. In Northern European populations, heterozygous *Factor V Leiden* affects roughly 1 in 20 adults and drives much of the genetic VTE burden. Across Indonesia, Malaysia, Thailand, China, and Japan, however, *Factor V Leiden* and *Prothrombin G20210A* are almost nonexistent, whereas heterozygous deficiencies of **Protein S**, **Protein C**, and **Antithrombin** occur several-fold more frequently among Asian VTE patients [@angchaisuksiri_2011]. Equally critical is the **2023 American Society of Hematology (ASH) Thrombophilia Testing Guideline** paradigm: testing should be performed **only when the result will change clinical management**, never as an automatic reflex after major surgery or trauma, and never while acute clot consumption or anticoagulants confound functional assays [@middeldorp_2023].
+
+| Thrombophilia | Genetic / Molecular Mechanism | Prevalence (Asia/Indonesia vs. West) | Relative VTE Risk (First Event) | Assay & Drug Interference | ASH 2023 Testing & Clinical Role |
+| :--- | :--- | :--- | :--- | :--- | :--- |
+| **Factor V Leiden (FVL)** | *F5* c.1691G>A (p.Arg506Gln); loss of APC cleavage site (APC resistance) | **Asia/ID: $< 0.5\%$**^a^<br>West: 5%--8% (het); ~0.02% (hom) | Het: 3--8x<br>Hom: 11--80x | DNA PCR: **Valid on all AC**; functional APC-R assay distorted by DOAC/LA | **Do NOT test routinely in Indonesia**; het rarely changes VTE duration; hom favors extended AC |
+| **Prothrombin G20210A (PGM)** | *F2* 3'-UTR variant; elevated plasma prothrombin (~30% higher) | **Asia/ID: $< 0.2\%$**^a^<br>West: 1%--4% (het) | Het: 3--4x<br>Compound het with FVL: ~20x | DNA PCR: **Valid on all AC** | **Do NOT test routinely in Indonesia**; isolated het does not mandate indefinite AC after provoked VTE |
+| **Protein C (PC) Deficiency** | *PROC* mutation; impaired cleavage of FVa and FVIIIa | **Asia/ID: 0.3%--0.5%** (up to 4%--8% of Asian VTE) | 10--15x | **Invalid** on warfarin, DOAC, & acute clot; chromogenic ok on heparin | Test **post-washout** only if it alters duration/OCP/family counseling; risk of **warfarin skin necrosis** |
+| **Protein S (PS) Deficiency** | *PROS1* mutation; impaired APC cofactor activity | **Asia/ID: 0.5%--1.5%** (most common Asian inherited defect, up to 10%--15% of VTE) | 10--15x | **Invalid** on warfarin, DOAC, pregnancy, OCP, & acute clot (C4bBP rise) | Measure **Free Protein S antigen** post-washout; beware false low in acute illness, liver disease, & pregnancy |
+| **Antithrombin (AT) Deficiency** | *SERPINC1* mutation; reduced inactivation of FIIa & FXa | **Asia/ID: 0.1%--0.3%** (2%--5% of Asian VTE) | **20--50x** (highest thrombotic potency) | **Invalid** on heparin (false low), DOAC (false high), & acute clot | Highest recurrence risk; may cause **heparin resistance**; favors indefinite AC after unprovoked VTE |
+
+: Comparative epidemiology (Asia/Indonesia vs. West), relative thrombotic risk, analytical interference, and ASH 2023 testing stewardship across the five classic inherited thrombophilias. ^a^Routine FVL and Prothrombin G20210A testing has negligible clinical yield in ethnically Indonesian patients unless European ancestry is present [@angchaisuksiri_2011; @middeldorp_2023]. {#tbl-inherited-thrombophilia .striped .hover tbl-colwidths="[16,18,17,13,17,19]"}
+
+### The 2023 ACR/EULAR Antiphospholipid Syndrome (APS) Classification Criteria
+
+The **2023 ACR/EULAR APS Classification Criteria** replaced the 2006 Revised Sapporo (Sydney) criteria by introducing an entry gate followed by **six weighted clinical domains** and **two weighted laboratory domains** [@barbhaiya_2023]. A patient is classified as having APS only if they fulfill the entry criterion (at least one documented clinical criterion plus at least one positive aPL test within 3 years) **and** accumulate **$\ge 3$ points from clinical domains AND $\ge 3$ points from laboratory domains** (taking only the single highest-weighted item within each domain).
+
+| Domain Category | Specific Domain | Weighted Criteria & Point Allocation | Key Definitions & Clinical Nuances |
+| :--- | :--- | :--- | :--- |
+| **Clinical (Need $\ge 3$ pts total)** | **D1: Macrovascular VTE** | VTE with high-risk VTE profile = **+1 pt**^a^<br>VTE without high-risk VTE profile = **+3 pts** | Imaging-confirmed DVT, PE, CVST, or SVT; unprovoked VTE alone clears the 3-pt clinical bar |
+| **Clinical (Need $\ge 3$ pts total)** | **D2: Macrovascular Arterial** | Arterial thrombosis with high-risk CVD profile = **+2 pts**^b^<br>Arterial thrombosis without high-risk CVD profile = **+4 pts** | Ischemic stroke, MI, or peripheral arterial occlusion; down-weighted if major atherosclerosis present |
+| **Clinical (Need $\ge 3$ pts total)** | **D3: Microvascular** | Suspected (clinical/imaging) = **+2 pts**<br>Established (biopsy/pathology) = **+5 pts** | Livedo racemosa, livedoid vasculopathy, acute/chronic aPL nephropathy, pulmonary hemorrhage, adrenal hemorrhage |
+| **Clinical (Need $\ge 3$ pts total)** | **D4: Obstetric** | $\ge 3$ prefetal/early fetal losses ($< 16$ wk) = **+1 pt**<br>Fetal death (16--34 wk) without severe PEC/PI = **+1 pt**<br>PEC/PI with severe features ($< 34$ wk) = **+3--4 pts** | Intentionally stricter than Sydney criteria to prevent over-classifying nonspecific early miscarriage (detail in Obstetric Hematology) |
+| **Clinical (Need $\ge 3$ pts total)** | **D5 & D6: Cardiac Valve & Hematologic** | Valve thickening = **+2 pts**; vegetation (Libman--Sacks) = **+4 pts**<br>Thrombocytopenia (20--130 $\times 10^9$/L) = **+2 pts** | Newly formalized non-thrombotic APS manifestations previously omitted from Sapporo criteria |
+| **Laboratory (Need $\ge 3$ pts total)** | **D7 (LA) & D8 (aCL / anti-$\beta_2$GPI ELISA)** | **LA:** Single positive = **+1 pt**; **Persistent ($\ge 12$ wk) = +5 pts**<br>**ELISA (IgG/IgM):** Moderate/high IgM only = **+1 pt**; Moderate IgG (40--79 U) = **+4 pts**; High IgG ($\ge 80$ U) single = **+5 pts**; **High IgG BOTH aCL + anti-$\beta_2$GPI = +7 pts** | **Mandatory $\ge 12$-week repeat confirmation**; isolated IgM antibodies alone (+1 pt) CANNOT classify APS! |
+
+: Summary of the 2023 ACR/EULAR Antiphospholipid Syndrome Classification Criteria (specificity 99%, sensitivity 84% vs. 2006 Sydney specificity 86%, sensitivity 99%). ^a^High-risk VTE profile includes active malignancy, major surgery/trauma, or prolonged immobility. ^b^High-risk CVD profile includes $\ge 1$ high-risk factor (severe hypertension, CKD, diabetes with organ damage, severe hyperlipidemia) or $\ge 3$ moderate CVD risk factors [@barbhaiya_2023]. {#tbl-aps-acr-eular-2023 .striped .hover tbl-colwidths="[16,18,34,32]"}
+
+::: {.callout-warning title="Classification Criteria Are Not Rigid Bedside Diagnostic Exclusions"}
+By design, the 2023 ACR/EULAR criteria raised **specificity to 99%** for clinical trial enrollment at the cost of lowering **sensitivity to 84%** [@barbhaiya_2023]. Up to one-quarter of real-world patients previously classified under the 2006 Sydney criteria (for example, those with persistent moderate-titer IgM aPL and unprovoked VTE) fall below the 2023 research threshold. **Never abruptly stop anticoagulation** in an established clinical APS patient solely because they do not meet the 2023 research classification cutoffs; individualize clinical diagnosis and secondary prevention using antibody persistence, clinical phenotype, and bleeding risk.
+:::
+
+---
+
+## 4. Classification Matrices: Cancer-Associated Thrombosis (Khorana Score) and Atypical-Site Venous Thrombosis
+
+### Outpatient Cancer VTE Risk Stratification: The Khorana Score
+
+Venous thromboembolism is the second leading cause of death in ambulatory cancer patients receiving chemotherapy, yet universal anticoagulation causes unacceptable bleeding in low-risk solid tumors. The **Khorana Score** stratifies ambulatory patients starting systemic chemotherapy using five routine baseline parameters [@khorana_2008]. Based on the landmark **AVERT** (apixaban 2.5 mg BID) and **CASSINI** (rivaroxaban 10 mg daily) randomized trials, current ASCO, ASH, and NCCN guidelines use a threshold of **Khorana Score $\ge 2$** (intermediate-to-high risk) to trigger a shared decision-making discussion for outpatient primary thromboprophylaxis---provided there is no high bleeding risk or significant drug interaction [@carrier_2019; @khorana_2019; @key_2023].
+
+| Khorana Risk Variable | Threshold / Category | Points | Clinical Notes & Interpretation |
+| :--- | :--- | :---: | :--- |
+| **Site of Primary Cancer** | **Very high risk:** Stomach (gastric), Pancreas | **+2** | Pancreatic & gastric cancers alone meet the $\ge 2$ prophylaxis threshold; always screen gastric tumors for active mucosal bleeding first |
+| **Site of Primary Cancer** | **High risk:** Lung, Lymphoma, Gynecologic, Bladder, Testicular | **+1** | Multiple myeloma on IMiDs (thalidomide/lenalidomide) + steroids uses separate IMWG/IMPEDE-VTE prophylaxis rules |
+| **Pre-chemotherapy Platelet Count** | $\ge 350 \times 10^9$/L | **+1** | Reflects tumor-driven IL-6/TPO reactive thrombocytosis |
+| **Hemoglobin or ESA Use** | Hemoglobin $< 10$ g/dL **or** use of red cell growth factors (ESA) | **+1** | Assess baseline anemia before cycle 1 of systemic chemotherapy |
+| **Pre-chemotherapy Leukocyte Count** | WBC $> 11 \times 10^9$/L | **+1** | Reflects pro-inflammatory neutrophilia and heightened NETosis |
+| **Body Mass Index (BMI)** | $\ge 35$ kg/m$^2$ | **+1** | Less common in Indonesian oncology cohorts; do not overlook score $\ge 2$ from site + CBC parameters |
+
+: Khorana Risk Score for predicting chemotherapy-associated VTE in ambulatory cancer patients. Score **0** = Low risk (~0.3%--0.8% 2.5-mo VTE; no prophylaxis); Score **1--2** = Intermediate risk (score **$\ge 2$** qualifies for AVERT/CASSINI primary prophylaxis discussion with apixaban 2.5 mg BID, rivaroxaban 10 mg daily, or LMWH if bleeding risk is low); Score **$\ge 3$** = High risk (6.7%--11% 6-mo VTE; strongly consider prophylaxis) [@khorana_2008; @key_2023]. {#tbl-khorana-score .striped .hover tbl-colwidths="[24,30,10,36]"}
+
+### Comparative Matrix of Atypical-Site (Unusual-Site) Venous Thrombosis
+
+When thrombosis strikes outside the deep veins of the legs and pulmonary arteries, the anatomic location itself becomes a powerful diagnostic clue pointing toward specific local mechanical triggers or hidden systemic hematologic diseases.
+
+| Atypical Site | Typical Presentation & Diagnostic Imaging | Mandatory Etiologic Workup | Acute Anticoagulation Rule | Target Duration & Key Caveat |
+| :--- | :--- | :--- | :--- | :--- |
+| **Cerebral Venous Sinus Thrombosis (CVST)** | Subacute progressive headache, seizures (25%--40%), focal deficits, papilledema in young women (OCP, pregnancy, sinusitis, L-asparaginase); **MRV or CTV** | Stop OCP/L-asparaginase; evaluate local ENT infection; deferred thrombophilia & aPL testing if unprovoked | **Immediate therapeutic LMWH** (or UFH if surgery likely) **EVEN IF intraparenchymal hemorrhage is present on CT!** | **3--6 mo** (transient provoked) to **6--12 mo** (unprovoked); indefinite if APS or high-risk thrombophilia; transition to VKA or non-APS DOAC |
+| **Non-Cirrhotic Splanchnic Vein Thrombosis (PVT/MVT/SVT)** | Abdominal pain, portal hypertension, or incidental CT finding without cirrhosis; **contrast multiphase CT/MRI** (exclude local pancreatitis, IBD, GI cancer) | **Mandatory *JAK2* V617F** (occult MPN present in 30%--40%!), *CALR/MPL* if negative, **PNH FLAER flow cytometry**, & aPL | **Therapeutic LMWH** (or DOAC if non-cirrhotic, no variceal bleed, no intact luminal GI cancer); screen varices before extended therapy | **Minimum 3--6 mo**; **INDEFINITE** if *JAK2*+ MPN, PNH, or unprovoked/persistent risk factor [@northup_2021] |
+| **Upper-Extremity DVT (UEDVT) & Paget--Schroetter** | Arm swelling, heaviness, dilated chest wall collaterals; **Duplex USG** (or CT/MR venography if central brachiocephalic/SVC suspected) [@kucher_2011] | Distinguish **catheter-related** (CVC/PICC/port/pacemaker, ~75%) vs. **primary effort thrombosis** (Paget--Schroetter thoracic outlet compression) | Therapeutic LMWH or DOAC (LMWH preferred if active cancer with GI risk); **DO NOT remove CVC/PICC if functional & still needed!** | **Minimum 3 mo** or for entire duration catheter remains in situ; refer acute severe Paget--Schroetter for vascular/thoracic outlet evaluation |
+| **Renal Vein & Retinal Vein Thrombosis (RVT / CRVO)** | **Renal:** Flank pain, hematuria, worsening AKI/PE in severe nephrotic syndrome (esp. membranous nephropathy, albumin $< 2.5$ g/dL). **Retinal:** Painless acute monocular vision loss ("blood-and-thunder" fundus) | **Renal:** Nephrotic workup (PLA2R, UPCR, malignancy/RCC). **Retinal:** HTN, DM, glaucoma, hyperviscosity (myeloma/Waldenstrom), APS (young patients) | **Renal:** Therapeutic anticoagulation (LMWH/VKA/DOAC per GFR). **Retinal:** Ophthalmology anti-VEGF/steroids; **NO routine systemic anticoagulation** unless underlying APS/thrombophilia | **Renal:** Treat while nephrotic syndrome persists (albumin $< 2.5$ g/dL) or $\ge 6$ mo. **Retinal:** Treat systemic vascular risk factors; avoid routine thrombophilia panels in elderly CRVO |
+
+: Diagnostic, etiologic, and therapeutic matrix for the four principal atypical-site venous thromboses encountered in internal medicine [@kucher_2011; @northup_2021; @saposnik_2024]. {#tbl-atypical-site-thrombosis .striped .hover tbl-colwidths="[18,22,22,20,18]"}
+
+---
+
+## 5. Quantitative Thrombophilia & CAT Assessment and Worked Bedside Equations
+
+Bedside precision in complex thrombosis requires executing four routine quantitative checks: calculating outpatient cancer VTE risk, verifying weighted ACR/EULAR APS classification points, recognizing Lupus Anticoagulant interference on warfarin INR monitoring, and mapping an analytically safe thrombophilia washout calendar.
+
+### Equation 1: Khorana Score Calculation for Outpatient Cancer Primary VTE Prophylaxis
+
+**Clinical Scenario:** A 58-year-old Indonesian man with locally advanced, unresectable **gastric adenocarcinoma** is about to initiate first-line systemic chemotherapy in the outpatient oncology clinic. Baseline pre-chemotherapy labs show **hemoglobin 9.4 g/dL**, **WBC 12,200/$\mu$L**, **platelets 310,000/$\mu$L**, and **BMI 24.0 kg/m$^2$**. He has no active hematemesis or melena, and his baseline eGFR is 78 mL/min.
+
+$$\text{Khorana Score} = \text{Site} + \text{Plt} + \text{Hb/ESA} + \text{WBC} + \text{BMI}$$
+
+* **Primary site (gastric adenocarcinoma = very high risk):** $+2$ points
+* **Platelet count ($310 \times 10^9$/L, which is $< 350 \times 10^9$/L):** $0$ points
+* **Hemoglobin ($9.4$ g/dL, which is $< 10.0$ g/dL):** $+1$ point
+* **Leukocyte count ($12.2 \times 10^9$/L, which is $> 11.0 \times 10^9$/L):** $+1$ point
+* **BMI ($24.0$ kg/m$^2$, which is $< 35$ kg/m$^2$):** $0$ points
+
+$$\text{Total Khorana Score} = 2 + 0 + 1 + 1 + 0 = 4 \text{ (High Risk; threshold } \ge 2 \text{)}$$
+
+**Bedside Interpretation:** A Khorana score of **4** places this patient in the **high-risk VTE stratum** ($\ge 2$ per AVERT/CASSINI; $\ge 3$ high-risk stratum with ~7%--11% 6-month VTE incidence) [@carrier_2019; @khorana_2019]. Although apixaban 2.5 mg BID or rivaroxaban 10 mg daily are standard primary prophylaxis options for Khorana $\ge 2$, **do not prescribe an oral DOAC reflexively here**: because the primary gastric tumor is **unresected (intact luminal GI mucosa)**, carefully evaluate endoscopic ulceration/bleeding risk first. If mucosal bleeding risk is significant, choose **prophylactic-dose LMWH** (e.g., enoxaparin 40 mg SC daily) rather than an oral Factor Xa inhibitor, or withhold prophylaxis if active bleeding is present [@key_2023].
+
+### Equation 2: ACR/EULAR 2023 APS Weighted Scoring Verification
+
+**Clinical Scenario:** A 33-year-old woman with systemic lupus erythematosus (SLE) presents with an **unprovoked proximal right femoral--popliteal DVT** (no recent surgery, trauma, immobility, malignancy, or estrogen use). Her coagulation workup demonstrates a **positive Lupus Anticoagulant (dRVVT screen/confirm ratio 1.82)** that remains persistently positive on repeat testing **14 weeks later**, along with high-titer IgG aCL (92 GPL) and IgG anti-$\beta_2$GPI (88 SGU).
+
+$$\text{Classification Gate} \iff \bigl(\text{Clinical Domain Sum} \ge 3\bigr) \;\land\; \bigl(\text{Laboratory Domain Sum} \ge 3\bigr)$$
+
+* **Entry Criterion:** Documented clinical event (DVT) + positive aPL within 3 years $\to$ **Met**.
+* **Clinical Domain Score:** Domain 1 (Macrovascular VTE **without** a high-risk VTE profile) = **$+3$ points** (clears $\ge 3$ threshold).
+* **Laboratory Domain Score:** Domain 7 (Persistent LA confirmed $\ge 12$ weeks apart) = **$+5$ points**; Domain 8 (High-titer IgG $\ge 80$ U for **both** aCL and anti-$\beta_2$GPI) = **$+7$ points**. Taking the sum across distinct laboratory domains (D7 + D8):
+
+$$\text{Laboratory Score} = 5 + 7 = 12 \text{ points } (\ge 3 \text{ threshold cleared})$$
+
+**Bedside Interpretation:** With **3 clinical points** and **12 laboratory points**, the patient unequivocally meets 2023 ACR/EULAR classification for APS [@barbhaiya_2023]. Moreover, positivity across all three assays defines **triple-positive APS**, activating the **TRAPS prohibition against DOACs** and mandating lifelong **warfarin targeting INR 2.0--3.0** [@pengo_2018].
+
+### Equation 3: Warfarin INR Monitoring Trap in Lupus Anticoagulant-Positive APS
+
+**Clinical Scenario:** A 38-year-old man with LA-positive APS has a **pre-warfarin baseline PT/INR of 1.55** (prolonged because the hospital's thromboplastin reagent is sensitive to his strong Lupus Anticoagulant). After 6 days of warfarin 5 mg/day, his automated laboratory INR reads **2.40**. Is he safely therapeutic?
+
+$$\text{INR} = \left(\frac{\text{PT}_{\text{patient}}}{\text{PT}_{\text{normal mean}}}\right)^{\text{ISI}}$$
+
+Because the baseline PT is already shifted upward by **1.55-fold** solely from phospholipid interference by the Lupus Anticoagulant rather than true depletion of vitamin K-dependent Factors II, VII, IX, and X, an observed INR of **2.40** represents a warfarin-attributable shift of only:
+
+$$\text{Approximate True Warfarin Ratio} \approx \frac{2.40}{1.55} \approx 1.55 \quad (\text{SUBTHERAPEUTIC!})$$
+
+**Bedside Action Rule:** Always inspect the **pre-warfarin baseline PT/INR** in every LA-positive APS patient. If baseline PT/INR is **normal ($\le 1.1$)**, standard INR monitoring (target 2.0--3.0) is usually reliable. If baseline PT/INR is **elevated ($> 1.2$)**, a seemingly therapeutic INR of 2.2--2.8 may mask dangerous under-anticoagulation and precipitate recurrent stroke or PE. Switch monitoring immediately to a **Lupus Anticoagulant-insensitive thromboplastin reagent** or a **chromogenic Factor X assay** (which bypasses phospholipid clotting interference; therapeutic range typically **20%--40% Factor X activity**, calibrated locally to correspond to INR 2.0--3.0).
+
+### Equation 4: Safe Deferred Thrombophilia Testing Washout Calendar
+
+**Clinical Scenario:** A 29-year-old Indonesian man completes **3 months (Day 0 to Day 90)** of oral anticoagulation for an unprovoked proximal DVT with a strong family history (two siblings with young-onset DVT). If testing is deemed clinically actionable (for example, to guide family counseling or confirm severe AT/PC/PS deficiency before stopping therapy), when can blood be safely drawn for Protein C, Protein S, Antithrombin, and Lupus Anticoagulant?
+
+$$\text{Safe Draw Day} = \text{End of Primary AC} + \text{Drug-Specific Washout Window}$$
+
+* **If treated with Warfarin (half-life ~36--42 h; vitamin K factor recovery 2--4 weeks):**
+  * Stop warfarin on **Day 90**.
+  * Wait **14--28 days** (confirm INR $\le 1.1$): draw PC, PS (free Ag), AT, and LA on **Day 104 to Day 118**.
+  * *High-recurrence-risk workaround:* If the patient cannot safely remain unanticoagulated for 2--4 weeks, transition from warfarin to **LMWH** for 2--4 weeks (allowing PC and PS to recover), then hold LMWH for **$\ge 24$ hours** (2 doses) prior to phlebotomy for LA and AT.
+* **If treated with a DOAC (apixaban, rivaroxaban, dabigatran; CrCl $\ge 50$ mL/min):**
+  * Stop DOAC on **Day 90**.
+  * Wait **48--96 hours (2--4 days)** (extend to 4--5 days if CrCl 30--50 mL/min or dabigatran): draw functional assays and LA on **Day 92 to Day 94** (or use laboratory DOAC-neutralizing charcoal filters such as DOAC-Stop if validated locally).
+* **Assays Requiring Zero Washout:** **aCL IgG/IgM ELISA**, **anti-$\beta_2$GPI IgG/IgM ELISA**, and DNA tests (**JAK2 V617F**, FVL, PGM) can be drawn **at any time**, even on Day 1 of full anticoagulation.
+
+---
+
+## 6. Evidence-Based Acute Emergency vs. Long-Term Management Protocols
+
+### Inherited Thrombophilias (ASH 2023 Stewardship & Special Scenarios)
+
+The 2023 ASH guidelines codify a decisive shift away from routine thrombophilia panels [@middeldorp_2023]:
+
+* **Strong "Do Not Test" Scenarios:** Do **not** test patients with VTE provoked by **major surgery or major trauma** (3 months of anticoagulation suffices regardless of genetic status) or patients with **unprovoked VTE** in whom **indefinite anticoagulation is already planned** based on unprovoked status and low bleeding risk.
+* **Conditional Testing Scenarios (Where Results Alter Care):** Consider deferred testing (after primary 3--6 months and proper washout) in: (1) VTE provoked by **non-surgical minor transient risk factors** (hospitalization, estrogen OCP, pregnancy/postpartum) if a positive high-risk result would shift the decision toward indefinite anticoagulation; (2) **unusual-site thrombosis** (CVST or non-cirrhotic SVT) where anticoagulation would otherwise be stopped; and (3) **asymptomatic women of reproductive age** with a first-degree relative carrying a **known severe deficiency (Antithrombin, Protein C, or Protein S)** to guide estrogen avoidance and obstetric prophylaxis.
+* **Acute Management Nuance:** Acute DVT/PE management in inherited thrombophilia mirrors standard VTE care (DOACs or LMWH $\to$ VKA), with **two critical exceptions**: (1) in **Protein C or Protein S deficiency**, never initiate warfarin without at least 5 days of parenteral heparin overlap (to prevent skin necrosis); and (2) in **severe Antithrombin deficiency**, watch for **heparin resistance** requiring markedly elevated UFH doses, **purified Antithrombin concentrate**, or a heparin-independent anticoagulant (e.g., DOAC or argatroban/fondaparinux once acute crisis is controlled).
+
+### Antiphospholipid Syndrome (APS) and Catastrophic APS (CAPS)
+
+* **Thrombotic APS (Venous):** Initiate parenteral LMWH/UFH bridged to **warfarin targeting INR 2.0--3.0** indefinitely [@tektonidou_2019]. Do **not** routinely target high-intensity INR 3.0--4.0 for a first venous event: two landmark randomized trials proved that INR 3.0--4.0 provides **no reduction in recurrent thrombosis** while increasing major bleeding [@crowther_2003].
+* **Thrombotic APS (Arterial):** Treat indefinitely with **warfarin targeting INR 2.0--3.0** (often combined with **low-dose aspirin 75--100 mg/day** in patients with additional cardiovascular risk or recurrent events) or selectively **warfarin INR 3.0--4.0** after weighing bleeding risk [@tektonidou_2019].
+* **The TRAPS Absolute Prohibition on DOACs:** In the randomized **TRAPS** trial, rivaroxaban caused a **19% composite rate of thromboembolism/bleeding/death** (driven by **ischemic strokes and myocardial infarctions**) versus **3% with warfarin**, forcing early trial termination [@pengo_2018]. Subsequent trials (including ASTRO-APS with apixaban) confirmed excess arterial strokes on DOACs. **DOACs are strictly contraindicated in triple-positive APS and in all patients with arterial APS.** If a newly referred APS patient arrives on rivaroxaban or apixaban, counsel immediately and transition to warfarin.
+* **Breakthrough Thrombosis Despite Therapeutic Warfarin (INR 2.0--3.0):** First verify compliance, exclude LA-induced false INR elevation (Equation 3), and rule out malignancy. If true warfarin failure occurs, escalate to **warfarin target INR 3.0--4.0**, **add low-dose aspirin (75--100 mg/day)**, or switch to **therapeutic-dose LMWH**; add **hydroxychloroquine** (especially in SLE-APS) and a **statin** for endothelial stabilization [@tektonidou_2019].
+* **Catastrophic APS (CAPS) --- Medical ICU Emergency:** Suspect CAPS whenever **$\ge 3$ organ systems** suffer acute thrombotic injury (renal failure/TMA, stroke/encephalopathy, ARDS/alveolar hemorrhage, bowel ischemia, adrenal infarction, digital necrosis) within **$< 7$ days** in the presence of aPL [@asherson_2003]. Mortality reaches 30%--50% without immediate multimodal therapy. Do **not** wait for biopsy confirmation to start **CAPS Triple Therapy** [@tektonidou_2019]:
+  1. **Therapeutic Anticoagulation:** IV **Unfractionated Heparin** (preferred in unstable ICU patients because it is rapidly reversible if bleeding or biopsy occurs; monitor via **anti-Xa 0.3--0.7 IU/mL** when baseline aPTT is prolonged by LA).
+  2. **High-Dose Glucocorticoids:** **IV Methylprednisolone 500--1,000 mg daily for 3--5 days**, followed by oral prednisone 1 mg/kg/day with slow taper (suppresses NF-$\kappa$B cytokine storm).
+  3. **Therapeutic Plasma Exchange (PLEX) and/or IVIG:** **PLEX** (1.0--1.5 plasma volumes daily for $\ge 5$ days, replacing with FFP/albumin to remove pathogenic aPL, cytokines, and complement) **or IVIG** (0.4 g/kg/day $\times$ 5 days = 2 g/kg total) if PLEX is unavailable or after PLEX completion.
+  4. **Precipitant Eradication & Refractory Salvage:** Aggressively treat precipitating infection (empiric antibiotics) or necrotic tissue; for CAPS progressing despite Triple Therapy, escalate to **rituximab** (anti-CD20 B-cell depletion) or **eculizumab** (anti-C5 complement inhibition).
+
+### Cancer-Associated Thrombosis (CAT)
+
+* **Acute and Long-Term Treatment ($\ge 6$ Months):** Based on CARAVAGGIO, Hokusai-VTE Cancer, and SELECT-D, **oral Factor Xa inhibitors (apixaban, edoxaban, rivaroxaban)** and **LMWH** are both first-line options, vastly superior to warfarin (which has unacceptably high recurrence rates and chaotic INR swings during chemotherapy) [@raskob_2018; @young_2018; @agnelli_2020; @key_2023].
+  * **Preferred DOAC Regimens (Non-Luminal GI/GU Cancer, CrCl $\ge 30$ mL/min, Plt $\ge 50 \times 10^9$/L, No Strong CYP3A4/P-gp Interactions):** **Apixaban** 10 mg PO BID $\times$ 7 days $\to$ 5 mg PO BID (no parenteral lead-in; best GI bleeding profile in CARAVAGGIO), or **Rivaroxaban** 15 mg PO BID $\times$ 21 days $\to$ 20 mg PO daily (no lead-in), or **Edoxaban** 60 mg PO daily (30 mg if CrCl 30--50 mL/min or weight $\le 60$ kg) after $\ge 5$ days of LMWH lead-in.
+  * **Mandatory LMWH Scenarios (Enoxaparin 1 mg/kg SC q12h or Dalteparin 200 IU/kg daily $\times$ 1 mo $\to$ 150 IU/kg daily):** (1) **Unresected luminal GI or GU cancers** (esophageal, gastric, colorectal, bladder/urothelial) or active mucosal ulceration; (2) **Strong CYP3A4/P-gp drug--drug interactions** (e.g., certain tyrosine kinase inhibitors, azoles, carbamazepine, rifampicin); (3) **Severe nausea/vomiting, bowel resection, or malabsorption** impairing oral drug uptake; and (4) **Thrombocytopenia $< 50 \times 10^9$/L** (dose-modified LMWH protocol cross-referenced in the Hematologic Comorbidity Drug Adjustments chapter).
+* **Duration & Extended Therapy:** Continue anticoagulation for at least **6 months**, and **indefinitely as long as the malignancy remains active, metastatic, or under ongoing systemic therapy** (including hormonal/targeted agents) [@lyman_2021; @key_2023]. Beyond 6 months in stable active cancer patients with elevated bleeding risk, emerging evidence (including the API-CAT trial evaluating reduced-dose apixaban 2.5 mg BID vs. 5 mg BID) supports individualized dose reduction to lower clinically relevant bleeding while preserving VTE protection.
+* **Recurrent (Breakthrough) CAT:** If VTE recurs while on a DOAC or warfarin, switch immediately to **full therapeutic LMWH**. If VTE recurs while already adherent to therapeutic LMWH, **increase the LMWH dose by 20%--25%** and verify that heparin-induced thrombocytopenia (HIT) is excluded [@lyman_2021].
+
+### Atypical-Site Venous Thrombosis Protocols
+
+* **Cerebral Venous Sinus Thrombosis (CVST):** Start **therapeutic LMWH (enoxaparin 1 mg/kg SC q12h)** immediately upon MRV/CTV confirmation **even when intraparenchymal, juxtacortical, or subarachnoid hemorrhage is present** [@saposnik_2024]. Reserve IV UFH for patients with severe renal failure (CrCl $< 30$ mL/min) or imminent need for neurosurgical decompression (decompressive hemicraniectomy for malignant venous mass effect). Do **not** administer systemic IV thrombolysis routinely (high fatal ICH rate); reserve endovascular mechanical thrombectomy strictly as rescue for patients deteriorating despite therapeutic anticoagulation. Transition after acute stabilization to **warfarin (INR 2.0--3.0)** or---in non-APS, non-pregnant adults---a **DOAC** (dabigatran 150 mg BID or rivaroxaban 20 mg daily per RE-SPECT CVT and ACTION-CVT) for **3--6 months** (provoked) or **6--12 months** (unprovoked), and indefinitely if APS or high-risk thrombophilia is identified [@ferro_2019; @yaghi_2022].
+* **Non-Cirrhotic Splanchnic Vein Thrombosis (PVT/MVT/SVT):** Start therapeutic **LMWH** immediately (especially if acute mesenteric ischemia is threatened; involve surgery urgently if peritoneal signs or bowel necrosis exist). After acute stabilization and variceal screening, transition to oral therapy (DOAC or warfarin) for **$\ge 3$--6 months**, or **indefinitely** if driven by *JAK2* V617F+ myeloproliferative neoplasm, PNH, or APS [@northup_2021].
+* **Upper-Extremity DVT (Catheter-Related & Paget--Schroetter):** Initiate therapeutic anticoagulation (LMWH or DOAC) for **at least 3 months** (or for the entire duration the catheter remains in place). **Do NOT remove a central venous catheter, PICC, or chemotherapy port** solely because of thrombosis if it remains **functional, properly positioned, uninfected, and still required** for therapy; remove it only if malfunctioning, infected, no longer needed, or if symptoms progress despite anticoagulation (ideally after 3--5 days of anticoagulation if feasible) [@kucher_2011]. In young athletes/manual laborers with acute severe **Paget--Schroetter effort thrombosis** (axillosubclavian compression between clavicle and first rib), start anticoagulation and consult vascular/thoracic surgery early for catheter-directed thrombolysis followed by first-rib resection.
+
+---
+
+## 7. Complex Clinical Syndromes, Special Populations, and Indonesian Ward/Clinic Pitfalls
+
+### Warfarin-Induced Skin Necrosis (WISN)
+
+A dramatic medical emergency typically surfacing on **days 3 to 6 of warfarin initiation**, WISN occurs predominantly in patients with unrecognized heterozygous **Protein C (or Protein S) deficiency** who receive large loading doses of warfarin (e.g., 10 mg/day) without parenteral heparin bridging. Because Factor VII ($t_{1/2}$ ~6 h) and **Protein C ($t_{1/2}$ ~6--8 h)** plummet rapidly while **prothrombin ($t_{1/2}$ ~60--72 h)** and Factor X remain plentiful, the patient enters a transient catastrophic hypercoagulable window. Diffuse dermal microvascular thrombosis erupts across adipose-rich areas---**breasts, thighs, buttocks, and abdomen**---progressing within hours from painful erythematous plaques to hemorrhagic bullae and full-thickness black eschar.
+
+* **Prevention:** Never load warfarin aggressively ($> 5$ mg/day) in suspected thrombophilia; always overlap with therapeutic **LMWH or UFH for at least 5 full days** and until INR is $\ge 2.0$ for two consecutive days.
+* **Emergency Treatment:** Immediately **stop warfarin**, administer **IV Vitamin K** plus **4-factor PCC or FFP** (or purified Protein C concentrate if available) to restore Protein C levels rapidly, and initiate **full-dose IV UFH** (never re-challenge with unbridged warfarin; transition long-term to a DOAC or LMWH).
+
+### Heparin Resistance in Antithrombin Deficiency
+
+If an acute VTE patient requires **$> 35,000$ units/day of IV unfractionated heparin** yet the aPTT refuses to enter the therapeutic range, think of two mechanisms: (1) **pseudo-heparin resistance** from massive acute-phase elevation of **Factor VIII and fibrinogen** (common in sepsis, trauma, and COVID-19, where **anti-Xa activity is actually therapeutic** despite a short aPTT); and (2) **true heparin resistance** from **hereditary or acquired Antithrombin deficiency** (nephrotic syndrome, cirrhosis, L-asparaginase, DIC, or ECMO), where **both aPTT and anti-Xa remain subtherapeutic**. Check an **anti-Xa level** and **AT activity**: if AT is severely depressed ($< 50\%$--60%) in a life-threatening clot, administer **Antithrombin concentrate** or switch to an AT-independent anticoagulant (argatroban/bivalirudin or a DOAC once stabilized).
+
+### Occult Myeloproliferative Neoplasm Masquerading as "Normal-CBC" Splanchnic Thrombosis
+
+Up to **30%--40%** of patients presenting with non-cirrhotic portal, mesenteric, or hepatic vein thrombosis harbor a ***JAK2* V617F-mutated myeloproliferative neoplasm (polycythemia vera or essential thrombocythemia)**---yet nearly half display a **deceptively normal hemoglobin and platelet count** at presentation! Portal hypertension expands plasma volume (hemodilution), splenomegaly sequesters platelets and erythrocytes (hypersplenism), and occult variceal bleeding induces iron deficiency, masking classic erythrocytosis. Consequently, **never omit *JAK2* V617F PCR simply because the CBC looks normal** in non-cirrhotic splanchnic vein thrombosis [@northup_2021].
+
+### High-Frequency Indonesian Hospital & BPJS Clinic Pitfalls
+
+::: {.callout-important title="Four Recurring Pitfalls in Indonesian Wards, Emergency Rooms, and Outpatient Clinics"}
+1. **The Day-2 Acute DVT "Thrombophilia Panel" Trap:** Ordering Protein C, Protein S, Antithrombin, and Lupus Anticoagulant on hospital day 2 while the patient has an acute iliofemoral thrombus and is receiving enoxaparin plus warfarin almost guarantees falsely low Protein S/C/AT and false-positive LA. **Correction:** Cancel premature panels; teach ward teams that acute VTE therapy does not depend on immediate thrombophilia testing, and schedule post-washout testing *only* if results will alter long-term management (ASH 2023).
+2. **Prescribing Rivaroxaban or Apixaban to an SLE Patient with Triple-Positive APS:** Driven by patient desire to avoid monthly INR blood draws at BPJS polyclinics, clinicians sometimes switch SLE-APS patients from warfarin to a DOAC. Months later, the patient returns to the ED with a devastating middle cerebral artery stroke (**TRAPS trial**). **Correction:** Treat triple-positive and arterial APS strictly with **warfarin (INR 2.0--3.0)**, reinforced by dedicated INR clinic follow-up and hydroxychloroquine.
+3. **Withholding Heparin in CVST Because the Head CT Reads "Parietal Intracerebral Hemorrhage":** Radiologists appropriately flag intraparenchymal blood on non-contrast head CT, prompting nervous ED teams to hold anticoagulation as if it were a hypertensive arterial bleed. **Correction:** Once CTV/MRV confirms CVST, recognize venous congestive hemorrhagic infarction and **start therapeutic LMWH immediately**; delaying heparin worsens sinus occlusion and expands the bleed.
+4. **Immediately Pulling a Functioning Chemotherapy Port or CVC After Subclavian DVT:** Discovering a catheter-associated UEDVT often triggers an impulsive order to remove the central line, leaving an oncology patient without venous access for curative chemotherapy and risking clot dislodgement during extraction. **Correction:** Leave any **functional, needed, uninfected** CVC/PICC/port in place and treat with therapeutic anticoagulation for $\ge 3$ months [@kucher_2011].
+:::
+
+---
+
+## 8. Antithrombotic & APS/CAT Pharmacotherapy Table (Indonesian BPJS/Fornas Reality), Monitoring, and Visual Mnemonics
+
+In Indonesia's National Health Insurance (**BPJS Kesehatan**) and National Formulary (**Fornas**) ecosystem, **warfarin**, **unfractionated heparin**, **enoxaparin**, **fondaparinux**, **low-dose aspirin**, **hydroxychloroquine**, and **IV methylprednisolone** are widely accessible across Type A/B referral hospitals, while **rivaroxaban** and **apixaban** are available under specific Fornas indication restrictions (such as non-valvular atrial fibrillation and VTE treatment/prevention). In practical Indonesian oncology care, selecting **oral apixaban (CARAVAGGIO) or rivaroxaban** for **non-luminal GI/GU cancer-associated thrombosis** is often far more sustainable, adherent, and cost-effective over 6--12+ months than prolonged twice-daily outpatient subcutaneous enoxaparin injections, whereas **enoxaparin** remains indispensable for intact luminal GI/GU cancers, severe vomiting, pregnancy, and CAPS/acute CVST.
+
+| Drug / Modality | Regimen & Primary Domain | Contraindications & Safety Traps | Monitoring Protocol | Indonesian BPJS / Fornas Reality |
+| :--- | :--- | :--- | :--- | :--- |
+| **Warfarin (VKA)** | Individualized PO daily (start 2--5 mg; bridge LMWH/UFH $\ge 5$ d); **gold standard for ALL triple-positive & arterial APS** (INR 2.0--3.0) | Teratogenic (weeks 6--12); **WISN** if unbridged in PC/PS deficiency; avoid in active CAT if DOAC/LMWH feasible | INR q2--3d until stable, then q2--4w; check **baseline PT** in LA+ APS (use chromogenic FX if elevated) | **Widely available & fully covered** in BPJS (Fornas Tier 1--3); mainstay of APS care across Indonesia |
+| **Enoxaparin (LMWH)** | **1 mg/kg SC q12h** (or 1.5 mg/kg daily non-cancer); first-line in **acute CVST**, **luminal GI/GU CAT**, pregnancy, & breakthrough CAT | Adjust to 1 mg/kg daily if **CrCl 15--30 mL/min**; avoid if CrCl $< 15$ or HIT; adjust if Plt $< 50$k | Routine anti-Xa unnecessary except severe obesity, pregnancy, CrCl $< 30$, or recurrent CAT (peak 4 h: 0.6--1.0 IU/mL) | **Available in Fornas** (hospital/specialist restriction); high cumulative burden for 6+ mo outpatient self-injection |
+| **Unfractionated Heparin (UFH)** | 80 U/kg IV bolus $\to$ 18 U/kg/h infusion; preferred in **CAPS ICU**, CrCl $< 15$, & CVST needing imminent neurosurgery | Risk of HIT (monitor platelets q2--3d); **heparin resistance** in AT deficiency | aPTT q6h (target 1.5--2.5x control); **MUST use anti-Xa (0.3--0.7 IU/mL)** if baseline aPTT prolonged by LA! | **Universally available** in all Indonesian EDs and ICUs; lowest drug acquisition cost |
+| **Fondaparinux** | 5 mg ($< 50$ kg), 7.5 mg (50--100 kg), or 10 mg ($> 100$ kg) SC daily; synthetic FXa pentasaccharide | **Contraindicated if CrCl $< 30$ mL/min**; long $t_{1/2}$ (~17 h), no specific reversal; useful bridge in HIT | No routine coagulation monitoring; check baseline & periodic renal function and CBC | **Widely stocked in Indonesian hospitals** (often used in ACS/VTE when enoxaparin out of stock) |
+| **Apixaban** | **CAT:** 10 mg BID $\times$ 7 d $\to$ 5 mg BID (prophylaxis Khorana $\ge 2$: 2.5 mg BID); **lowest GI bleed DOAC (CARAVAGGIO)** | **BANNED in triple-positive/arterial APS**; avoid strong dual CYP3A4/P-gp inducers/inhibitors & Plt $< 50$k | Baseline & periodic CBC, CrCl, LFTs; no routine INR/aPTT monitoring | **Available in Fornas** (restricted specialist VTE/AF indications); ideal pragmatic oral CAT agent for non-luminal GI cancer |
+| **Rivaroxaban** | **CAT:** 15 mg BID $\times$ 21 d $\to$ 20 mg daily with food (prophylaxis: 10 mg daily); also option in post-acute non-APS CVST | **BANNED in triple-positive/arterial APS (TRAPS)**; **higher GI/GU bleeding** in intact luminal tumors; avoid CrCl $< 15$ | Baseline & periodic CBC, CrCl, LFTs; emphasize taking 15/20 mg doses with food for full bioavailability | **Widely available in Fornas** (restricted VTE/AF indications); convenient once-daily maintenance for non-luminal GI CAT |
+| **Edoxaban / Dabigatran** | **Edoxaban:** 60 mg daily (after 5 d LMWH; Hokusai CAT). **Dabigatran:** 150 mg BID (after 5 d LMWH; RE-SPECT CVT) | **BANNED in triple-positive/arterial APS**; edoxaban carries higher GI bleed in luminal GI CAT; dabigatran CrCl $< 30$ contraindicated | Baseline & periodic CrCl, CBC, LFTs; dabigatran reversible with idarucizumab | Limited Fornas availability (dabigatran stocked at select centers; edoxaban largely non-BPJS/private) |
+| **Low-Dose Aspirin (LDA) & Hydroxychloroquine (HCQ)** | **LDA:** 75--100 mg/day (asymptomatic high-risk aPL, SLE-aPL primary prophylaxis, or adjunct in arterial APS). **HCQ:** $\le 5$ mg/kg/day (SLE-APS) | LDA alone insufficient for secondary thrombotic APS; HCQ requires baseline/annual retinal screening (after 5 yr) | Monitor GI symptoms/bleeding (LDA); ophthalmology maculopathy screening & baseline G6PD/ECG QTc if indicated (HCQ) | **Both universally available & fully covered** in BPJS; cornerstone adjuncts in Indonesian rheumatology clinics |
+| **IV Methylprednisolone + PLEX / IVIG (+ Rituximab)** | **CAPS Triple Therapy:** Methylprednisolone 500--1,000 mg IV $\times$ 3--5 d + **PLEX** (daily $\times$ 5+ d) or **IVIG** (2 g/kg over 5 d); Rituximab 375 mg/m$^2$ wkly $\times$ 4 (refractory) | Infection flare with steroids/rituximab; hypocalcemia/coagulopathy with PLEX; renal/thrombotic load with rapid IVIG | Daily organ function (creatinine, platelets, LDH, schistocytes, neurology); screen HBV/TB before rituximab | Methylprednisolone & PLEX available at Type A/B referral centers; IVIG & rituximab require hospital committee/BPJS special approval |
+
+: Pharmacotherapy matrix for inherited thrombophilia, APS/CAPS, CAT, and atypical-site venous thrombosis with Indonesian BPJS/Fornas practical context [@tektonidou_2019; @agnelli_2020; @key_2023; @saposnik_2024]. {#tbl-antithrombotic-pharmacotherapy .striped .hover tbl-colwidths="[16,22,22,19,21]"}
+
+### Five Dual-Coding Master Mnemonics
+
+1. **Visual Mnemonic --- "WAIT-No-Panel" (When NOT to Order Thrombophilia Testing):**
+   * **W**arfarin (crashes Protein C & S)
+   * **A**cute Clot (consumes AT, PC, PS; elevates C4bBP & CRP)
+   * **I**njectable Heparin / DOACs (corrupts LA, AT, & clot-based PC/PS)
+   * **T**rauma or Major Surgery Provoked (ASH 2023: testing never changes 3-month duration!)
+2. **Visual Mnemonic --- "TRAPS-WAR" (APS Anticoagulant Iron Law):**
+   * **T**riple-positive (LA + aCL + anti-$\beta_2$GPI)
+   * **R**epeat $\ge 12$ weeks to confirm persistence
+   * **A**rterial events (stroke, MI, digital ischemia)
+   * **P**rohibit DOACs (rivaroxaban/apixaban fail in TRAPS/ASTRO-APS!)
+   * **S**witch/Stay on **WAR**farin (target **INR 2.0--3.0**)
+3. **Visual Mnemonic --- "CAPS-3-3" (Catastrophic APS Recognition & ICU Rescue):**
+   * **3 Organs** failing in **$< 1$ Week** + aPL + microthrombosis $\to$ Trigger **3 Therapies Immediately**:
+   * **1.** **Heparin** (IV UFH, anti-Xa guided)
+   * **2.** **High-Dose Steroids** (IV Methylprednisolone pulse)
+   * **3.** **Plasma Exchange (PLEX)** or **IVIG**
+4. **Visual Mnemonic --- "KHORANA-GUT" (CAT Prophylaxis & Drug Choice):**
+   * **K**horana $\ge 2$ (Gastric/Pancreas = **+2** alone; Lung/Lymphoma/Gyn/Bladder/Testis +1; Plt $\ge 350$k, Hb $< 10$, WBC $> 11$k, BMI $\ge 35$) $\to$ Primary prophylaxis (AVERT/CASSINI) if low bleed risk.
+   * **G**I/GU **U**nresected **T**umor $\to$ **LMWH** preferred (avoid rivaroxaban/edoxaban mucosal hemorrhage; apixaban only if mucosal bleed risk low).
+5. **Visual Mnemonic --- "HEAD-HEPARIN & BELLY-JAK" (Atypical-Site Thrombosis Golden Rules):**
+   * **HEAD-HEPARIN (CVST):** Even when Head CT shows **Hemorrhagic** venous infarction, **Heparin (LMWH)** heals venous hypertension!
+   * **BELLY-JAK (Non-Cirrhotic SVT):** Every non-cirrhotic portal/mesenteric/splenic clot demands ***JAK2* V617F** (even with normal Hb!) + **PNH FLAER**.
+
+---
+
+## 9. Landmark Trials & Guidelines, Key Controversies, and Algorithmic Pathways
+
+### Landmark Clinical Trials and Guidelines
+
+| Trial / Guideline | Population & Design | Primary Finding | Direct Bedside Takeaway |
+| :--- | :--- | :--- | :--- |
+| **ASH 2023 Thrombophilia Guidelines** [@middeldorp_2023] | GRADE evidence-based guideline for inherited & acquired thrombophilia testing | Recommends **against** testing in surgery/trauma-provoked VTE and routine unprovoked VTE; conditional testing in non-surgical transient VTE, CVST/SVT, and high-risk family counseling | End indiscriminate day-2 thrombophilia panels; test only post-washout when management will change |
+| **ACR/EULAR 2023 APS Criteria** [@barbhaiya_2023] | International 4-phase weighted classification criteria (6 clinical + 2 lab domains) | Raised specificity to **99%** (vs. 86% Sydney) with sensitivity **84%**; requires $\ge 3$ clinical + $\ge 3$ lab points + persistence $\ge 12$ weeks | Formalizes microvascular, valve, & thrombocytopenia domains; do not stop therapy solely if real-world APS misses strict trial cutoff |
+| **TRAPS Trial** [@pengo_2018] | RCT (n = 120) of **rivaroxaban** 20 mg vs. **warfarin** (INR 2--3) in **triple-positive APS** | Terminated early: **19%** events (7 arterial: 4 strokes, 3 MIs) on rivaroxaban vs. **3%** on warfarin | **Absolute contraindication** to rivaroxaban/DOACs in triple-positive and arterial APS; **warfarin is mandatory** |
+| **CARAVAGGIO Trial** [@agnelli_2020] | Non-inferiority RCT (n = 1,155) of **apixaban** vs. **dalteparin** for 6 mo in CAT | Recurrent VTE **5.6% vs. 7.9%** (non-inferior); Major bleeding **3.8% vs. 4.0%**; Major GI bleeding **1.9% vs. 1.7%** (no excess!) | Establishes **apixaban** as first-line oral CAT therapy with the most favorable GI bleeding profile among DOACs |
+| **Hokusai-VTE Cancer & SELECT-D** [@raskob_2018; @young_2018] | RCTs comparing **edoxaban** (n = 1,050, 12 mo) & **rivaroxaban** (n = 406, 6 mo) vs. **dalteparin** in CAT | Lower recurrent VTE (edoxaban 7.9% vs. 11.3%; rivaroxaban 4% vs. 11%), but **higher major GI bleeding** (edoxaban 6.9% vs. 4.0%; rivaroxaban 6% vs. 4% + CRNMB 13% vs. 4%) | Avoid rivaroxaban and edoxaban in **unresected luminal GI/GU cancers**; favor LMWH |
+| **AVERT & CASSINI Trials** [@carrier_2019; @khorana_2019] | Double-blind RCTs of **apixaban 2.5 mg BID** (AVERT) & **rivaroxaban 10 mg daily** (CASSINI) vs. placebo in ambulatory cancer (**Khorana $\ge 2$**) | AVERT reduced VTE **4.2% vs. 10.2%** (NNT 17; major bleed 3.5% vs. 1.8%); CASSINI reduced on-treatment VTE **2.6% vs. 6.4%** | Supports primary outpatient VTE prophylaxis in **Khorana $\ge 2$** patients with low bleeding risk |
+| **RE-SPECT CVT & ACTION-CVT** [@ferro_2019; @yaghi_2022] | RCT of **dabigatran** vs. warfarin (n = 120) & multicenter cohort of **DOACs vs. warfarin** (n = 845) in **non-APS CVST** | Similar low VTE recurrence and recanalization rates; ACTION-CVT showed **lower major bleeding** with DOACs vs. warfarin after acute heparin | After initial parenteral LMWH/UFH, **DOACs are a safe alternative** to warfarin in **non-APS, non-pregnant CVST** |
+
+: Landmark clinical trials and guidelines governing thrombophilia testing, APS/CAPS, cancer-associated thrombosis, and cerebral venous sinus thrombosis. {#tbl-landmark-trials .striped .hover tbl-colwidths="[19,24,29,28]"}
+
+### Four Active Clinical Controversies
+
+1. **Can DOACs Ever Be Used in Single-Positive, Venous-Only APS?** While TRAPS and ASTRO-APS conclusively banned DOACs in triple-positive and arterial APS, guidance diverges slightly for low-risk **single-positive venous-only APS**. Both ISTH and EULAR still recommend **warfarin (INR 2.0--3.0) as the preferred first-line standard** for all definite APS patients, permitting a DOAC *only* in carefully selected non-triple-positive, venous-only patients who have absolute intolerance to VKA or persistently unstable INR despite verified adherence, after explicit shared decision-making [@tektonidou_2019].
+2. **Is Apixaban Safe in Unresected Upper GI (Gastric/Esophageal) Cancer?** Although CARAVAGGIO demonstrated no overall increase in major GI bleeding with apixaban versus dalteparin [@agnelli_2020], upper GI malignancies comprised a relatively small fraction of the cohort, and real-world registries still note bleeding episodes from friable, ulcerating gastric/esophageal primaries. Accordingly, ASCO and ISTH continue to favor **LMWH** for actively ulcerating or unresected upper GI/GU tumors while endorsing apixaban as the preferred oral option when patients decline injections and mucosal risk is low [@key_2023].
+3. **DOACs vs. Warfarin Following Acute Parenteral Heparin in CVST:** Historically, warfarin was mandatory for 3--12 months after acute heparin in CVST. With RE-SPECT CVT (dabigatran), ACTION-CVT (predominantly apixaban/rivaroxaban), and the SECRET trial confirming comparable recanalization and lower intracranial bleeding than warfarin, the 2024 AHA/ASA CVST Scientific Statement now endorses DOACs as a reasonable oral transition for **non-APS, non-pregnant adults** [@ferro_2019; @yaghi_2022; @saposnik_2024]. Warfarin remains mandatory if CVST is caused by APS, and LMWH remains mandatory in pregnancy.
+4. **Primary Aspirin Prophylaxis in Asymptomatic High-Risk aPL Carriers:** EULAR recommends **low-dose aspirin (75--100 mg/day)** for asymptomatic individuals with a **high-risk aPL profile** (triple-positive, persistent LA, or high-titer aCL/anti-$\beta_2$GPI)---especially those with SLE or cardiovascular risk factors---based on meta-analyses showing ~50% reduction in first thrombosis [@tektonidou_2019]. Critics note that randomized evidence (APLASA trial) was underpowered and urge careful bleeding assessment before committing low-risk young carriers to lifelong aspirin.
+
+### Four Master Clinical Decision Algorithms
+
+```{mermaid}
+%%| fig-cap: "Algorithm 1: ASH 2023 Thrombophilia Testing Stewardship and Analytically Safe Washout Calendar."
+flowchart LR
+  A["Confirmed VTE<br/>Assess Provoking Context"] --> B{"Major Surgery<br/>or Trauma?"}
+  B -->|"YES"| C["DO NOT TEST<br/>Treat 3 Months<br/>Standard AC"]
+  B -->|"NO"| D{"Will Result Change<br/>AC Duration or<br/>Family/OCP Plan?"}
+  D -->|"NO (Indefinite AC Set)"| E["DEFER / SKIP PANEL<br/>Avoid Unnecessary Cost<br/>& False Labeling"]
+  D -->|"YES (Unusual Site /<br/>Young Family / Minor Risk)"| F["Complete 3-6 mo AC<br/>Washout VKA 2-4 wk<br/>or DOAC 2-4 d -> Draw"]
+```
+
+```{mermaid}
+%%| fig-cap: "Algorithm 2: ACR/EULAR 2023 APS Risk Stratification, TRAPS No-DOAC Gate, and CAPS ICU Triple Therapy."
+flowchart LR
+  A["Positive aPL +<br/>Thrombotic Event"] --> B{"Rapid >=3 Organs<br/>in <7 Days?<br/>(CAPS Alert)"}
+  B -->|"YES"| C["ICU TRIPLE THERAPY<br/>IV UFH + IV Steroid<br/>+ PLEX or IVIG"]
+  B -->|"NO"| D["Repeat aPL >=12 wk<br/>Score ACR/EULAR 2023<br/>(Clin >=3 + Lab >=3)"]
+  D --> E{"Triple-Positive or<br/>Arterial APS?"}
+  E -->|"YES"| F["WARFARIN INR 2.0-3.0<br/>DOAC Banned (TRAPS)<br/>Check Baseline PT"]
+  E -->|"NO (Single Venous)"| G["Warfarin INR 2.0-3.0<br/>Preferred Standard;<br/>Add HCQ if SLE"]
+```
+
+```{mermaid}
+%%| fig-cap: "Algorithm 3: Cancer-Associated Thrombosis (CAT) Outpatient Khorana Prophylaxis and Treatment Selector."
+flowchart LR
+  A["Active Cancer Patient<br/>Evaluate VTE Status"] --> B{"Confirmed Acute<br/>DVT / PE?"}
+  B -->|"NO - Starting Chemo"| C["Calculate Khorana<br/>If >=2 & Low Bleed Risk<br/>Apixaban 2.5 BID / Riva 10"]
+  B -->|"YES - Treat CAT"| D{"Intact Luminal GI/GU,<br/>Strong CYP3A4/P-gp,<br/>or Plt <50k?"}
+  D -->|"YES"| E["Therapeutic LMWH<br/>Enoxaparin 1 mg/kg q12h<br/>(Adjust if Plt <50k)"]
+  D -->|"NO"| F["Apixaban (CARAVAGGIO)<br/>or Rivaroxaban / LMWH<br/>Continue While Active"]
+```
+
+```{mermaid}
+%%| fig-cap: "Algorithm 4: Atypical-Site Venous Thrombosis Acute Pathway across CVST, Non-Cirrhotic Splanchnic Thrombosis, and Catheter UEDVT."
+flowchart LR
+  A["Atypical-Site<br/>Venous Thrombosis"] --> B["CVST (MRV / CTV)<br/>Even With Brain ICH"]
+  A --> C["Non-Cirrhotic SVT<br/>(PVT / MVT / Splenic)"]
+  A --> D["Upper-Extremity DVT<br/>(CVC / PICC / Effort)"]
+  B --> E["Immediate LMWH<br/>(UFH if Surgery)<br/>Oral 3-12 mo"]
+  C --> F["LMWH / DOAC >=3-6 mo<br/>Mandatory JAK2 V617F<br/>& PNH FLAER Screen"]
+  D --> G["Keep Functional CVC<br/>Anticoagulate >=3 mo<br/>Vascular Surg if Effort"]
+```
+
+---
+
+## 10. Clinical Synthesis & Mastery
+
+### Five Ward, Emergency, and Clinic Mastery Cases
+
+::: {.callout-tip collapse="true" title="Case 1: The Triple-Positive SLE-APS Patient Asking to Switch to Rivaroxaban"}
+**Vignette:** A 31-year-old Indonesian woman with SLE, a history of unprovoked proximal DVT 2 years ago, and a small left MCA ischemic stroke 1 year ago presents to the rheumatology--hematology clinic. Her persistent laboratory profile (confirmed twice 16 weeks apart) reveals positive Lupus Anticoagulant, IgG anticardiolipin 110 GPL, and IgG anti-$\beta_2$GPI 96 SGU (**triple-positive APS**). She is currently stable on warfarin (INR 2.4) and hydroxychloroquine 200 mg/day, but asks to switch to **rivaroxaban 20 mg daily** because monthly BPJS INR visits disrupt her work schedule.
+
+**Clinical Synthesis & Action:**
+1. **Firmly Decline the Switch to Rivaroxaban (or Any DOAC):** This patient embodies the highest-risk APS stratum (**triple-positive + prior arterial ischemic stroke**). In the landmark **TRAPS trial**, rivaroxaban caused an alarming excess of recurrent ischemic strokes and myocardial infarctions compared with warfarin, resulting in premature trial cessation [@pengo_2018].
+2. **Maintain Warfarin (Target INR 2.0--3.0):** Continue lifelong warfarin, verify that her pre-warfarin baseline PT was normal (so INR 2.0--3.0 is valid), consider adding low-dose aspirin (75--100 mg/day) given her prior arterial stroke if bleeding risk is low, continue **hydroxychloroquine**, and strictly avoid estrogen-containing contraceptives.
+3. **Practical Support:** Address adherence barriers constructively (structured INR scheduling, consistent vitamin K intake rather than extreme vegetable elimination, and urgent counseling on stroke/bleed red flags).
+:::
+
+::: {.callout-tip collapse="true" title="Case 2: Young Woman on OCPs With Progressive Headache, Seizure, and Hemorrhagic CVST"}
+**Vignette:** A 27-year-old woman taking a combined estrogen--progestin oral contraceptive pill for 8 months arrives in the ED with a 5-day progressively worsening holocranial headache, blurred vision, and a witnessed right-sided focal motor seizure. Non-contrast head CT shows a **3 cm left temporoparietal intraparenchymal hemorrhage** with surrounding edema. Urgent CT venography (CTV) confirms **occlusive thrombosis of the left transverse and sigmoid venous sinuses**. The ED resident holds heparin out of concern for expanding the brain hemorrhage.
+
+**Clinical Synthesis & Action:**
+1. **Initiate Therapeutic Anticoagulation Immediately:** **Intraparenchymal hemorrhage in CVST is a venous congestive hemorrhagic infarction, NOT a contraindication to heparin** [@saposnik_2024]. Start **therapeutic LMWH (enoxaparin 1 mg/kg SC q12h)** immediately (or IV UFH if deteriorating consciousness/midline shift raises the likelihood of emergent decompressive hemicraniectomy).
+2. **Adjunctive Neurologic Care:** Start an **anti-seizure medication** (e.g., levetiracetam) because she had an acute clinical seizure; monitor closely for elevated ICP and papilledema; **permanently discontinue estrogen-containing OCPs**.
+3. **Long-Term Transition:** Once clinically stable, transition to warfarin (INR 2.0--3.0) or a non-APS DOAC (dabigatran/rivaroxaban) for **3--6 months** (estrogen-provoked CVST), with deferred APS/thrombophilia evaluation only if unprovoked features or strong family history emerge.
+:::
+
+::: {.callout-tip collapse="true" title="Case 3: Unresectable Gastric Adenocarcinoma With Mild Melena and Acute DVT"}
+**Vignette:** A 61-year-old man with locally advanced, **unresectable gastric adenocarcinoma** receiving palliative chemotherapy presents with progressive left calf and thigh swelling. Compression ultrasound confirms an acute left femoropopliteal DVT. His hemoglobin is 9.2 g/dL (stable over 48 hours), platelets are 215 $\times 10^9$/L, CrCl is 68 mL/min, and he reports intermittent dark tarry stools (mild melena) without hemodynamic instability.
+
+**Clinical Synthesis & Action:**
+1. **Exclude Active Hemodynamically Significant Bleeding First:** Coordinate urgent gastroenterology assessment/PPI therapy (see Upper GI Bleeding chapter [@abraham_2022]); if active brisk bleeding precludes any anticoagulation, place a temporary retrievable IVC filter until hemostasis is achieved, then anticoagulate and remove the filter.
+2. **Select Therapeutic LMWH Over Rivaroxaban or Edoxaban:** Once bleeding is controlled and anticoagulation is safe, **therapeutic LMWH (enoxaparin 1 mg/kg SC q12h)** is the treatment of choice for **unresected luminal gastric cancer** [@key_2023]. Both **rivaroxaban (SELECT-D)** and **edoxaban (Hokusai-VTE Cancer)** carry significantly higher rates of major upper GI mucosal bleeding due to high local intraluminal drug concentrations over ulcerated tumor mucosa [@raskob_2018; @young_2018]. Although apixaban had lower GI bleeding in CARAVAGGIO, LMWH remains the safest first-line agent in an actively oozing, unresected gastric primary.
+3. **Duration:** Continue anticoagulation for at least **6 months** and indefinitely while gastric cancer remains active, periodically reassessing bleeding vs. thrombotic risk.
+:::
+
+::: {.callout-tip collapse="true" title="Case 4: The Premature Postoperative Day-5 Thrombophilia Panel Audit"}
+**Vignette:** A 54-year-old Indonesian man develops an acute right popliteal DVT on **postoperative day 5** after total knee arthroplasty. He is started on enoxaparin 60 mg SC q12h plus warfarin 5 mg daily. On day 2 of therapy (INR 1.6), the covering ward physician orders a full thrombophilia panel: Protein C, Protein S, Antithrombin, Lupus Anticoagulant, *Factor V Leiden*, and *Prothrombin G20210A*.
+
+**Clinical Synthesis & Action:**
+1. **Cancel the Entire Panel Immediately (ASH 2023 Stewardship):** This is a classic **major surgery-provoked VTE** carrying a very low annual recurrence risk ($< 1\%$--2%/year) after 3 months of anticoagulation. Per ASH 2023 guidelines, **thrombophilia testing is not indicated** because results will not extend therapy beyond 3 months [@middeldorp_2023].
+2. **Analytical Invalidity:** Drawing Protein C and S on warfarin/acute clot guarantees **false-low results**; drawing Antithrombin on enoxaparin/acute clot guarantees **false-low results**; and drawing Lupus Anticoagulant on enoxaparin + warfarin generates **false-positive results**.
+3. **Epidemiologic & Financial Stewardship:** Ordering *Factor V Leiden* and *Prothrombin G20210A* in an ethnically Indonesian patient adds high out-of-pocket laboratory expense with a $< 0.5\%$ pretest probability [@angchaisuksiri_2011]. Treat for 3 months with standard anticoagulation (e.g., DOAC or warfarin) and stop.
+:::
+
+::: {.callout-tip collapse="true" title="Case 5: Rapid Multi-Organ Thrombosis After Infection in SLE (Catastrophic APS)"}
+**Vignette:** A 35-year-old woman with SLE and known high-titer aPL antibodies (non-adherent to warfarin for 3 weeks) is admitted with *Escherichia coli* pyelonephritis. Over **4 days**, she deteriorates rapidly with oliguric acute kidney injury (creatinine rising from 0.9 to 4.1 mg/dL, schistocytes on smear), sudden left hemiparesis (MRI: acute right parietal ischemic infarct), severe postprandial abdominal pain with lactic acidosis (CT: superior mesenteric branch ischemia), and platelets dropping from 190 to 48 $\times 10^9$/L.
+
+**Clinical Synthesis & Action:**
+1. **Recognize Catastrophic Antiphospholipid Syndrome (CAPS) Immediately:** Three distinct organ systems (renal, cerebral, mesenteric) failing within **$< 7$ days** triggered by **infection + warfarin interruption** in a patient with high-titer aPL satisfies probable/definite **CAPS** [@asherson_2003].
+2. **Launch ICU Triple Therapy Without Waiting for Tissue Biopsy:**
+   * **IV Unfractionated Heparin** immediately (titrate using **anti-Xa 0.3--0.7 IU/mL** if baseline aPTT is prolonged by LA; do not withhold for platelets 48k unless life-threatening hemorrhage occurs).
+   * **IV Methylprednisolone 1,000 mg daily $\times$ 3--5 days**.
+   * **Therapeutic Plasma Exchange (PLEX)** daily (or **IVIG 0.4 g/kg/day $\times$ 5 days** if PLEX is delayed).
+3. **Eradicate Precipitant & Escalate if Refractory:** Administer targeted IV antibiotics for *E. coli* pyelonephritis. If organ failure progresses despite 3--5 days of Triple Therapy, escalate to **rituximab** or **eculizumab** [@tektonidou_2019].
+:::
+
+### Ten-Domain Safety Checklist: Thrombophilia, APS/CAPS, CAT, & Atypical Thrombosis
+
+- [ ] **1. Surgery/Trauma Provocation Gate:** Confirm no thrombophilia panel is ordered for VTE provoked by major surgery or major trauma (ASH 2023).
+- [ ] **2. Analytical Washout Gate:** Never draw functional Protein C, Protein S, Antithrombin, or Lupus Anticoagulant during acute thrombosis or active VKA/heparin/DOAC therapy (wait 2--4 weeks off warfarin or 2--4 days off DOAC).
+- [ ] **3. Asian/Indonesian Epidemiology Filter:** Prioritize Protein S (free Ag), Protein C, Antithrombin, persistent aPL, and *JAK2* V617F rather than costly routine FVL/PGM PCR in Indonesian patients.
+- [ ] **4. 12-Week APS Persistence Verification:** Never diagnose lifelong APS on a single positive aPL test; document repeat testing $\ge 12$ weeks later and avoid misclassifying isolated IgM as definite APS.
+- [ ] **5. TRAPS No-DOAC Mandate:** Verify that **zero** patients with triple-positive or arterial APS are prescribed rivaroxaban, apixaban, edoxaban, or dabigatran; maintain warfarin target INR 2.0--3.0.
+- [ ] **6. Baseline PT Check in LA+ APS:** Inspect pre-warfarin PT/INR before relying on standard INR monitoring; switch to LA-insensitive thromboplastin or chromogenic Factor X if baseline PT is prolonged.
+- [ ] **7. CAPS Early Recognition:** Activate immediate ICU **Triple Therapy** (IV UFH + pulse methylprednisolone + PLEX/IVIG) + infection treatment whenever $\ge 3$ organs thrombose within $< 1$ week.
+- [ ] **8. Luminal GI/GU Cancer Gate:** Choose **therapeutic LMWH** (over rivaroxaban/edoxaban) in unresected luminal GI/GU cancers, severe malabsorption, strong CYP3A4/P-gp drug interactions, or Plt $< 50$k.
+- [ ] **9. Hemorrhagic CVST Heparin Rule:** Start therapeutic LMWH (or UFH if surgery imminent) immediately upon confirmed CVST **even when intraparenchymal hemorrhage is present on CT**.
+- [ ] **10. Atypical Etiology & Catheter Preservation:** Order ***JAK2* V617F + PNH FLAER** in all non-cirrhotic splanchnic vein thromboses (even with normal CBC), and **preserve functional, needed, uninfected CVCs/PICCs** in catheter-associated UEDVT.
+
+### Nine Board-Style Single-Best-Answer (SBA) Questions (ABIM / PAPDI)
+
+::: {.callout-note collapse="true" title="Question 1 (Thrombophilia Testing Stewardship --- ASH 2023)"}
+A 42-year-old Indonesian man develops an acute right proximal femoral DVT 6 days after open surgical repair of a tibial fracture. He is started on apixaban. His family asks for a complete genetic and coagulation thrombophilia panel before discharge. Which is the most appropriate next step?
+
+A. Order Protein C, Protein S, Antithrombin, and Lupus Anticoagulant before discharge  
+B. Order *Factor V Leiden* and *Prothrombin G20210A* PCR now, since DNA tests are unaffected by apixaban  
+C. Defer thrombophilia testing until 3 months of apixaban is finished, then test after a 4-day washout  
+D. Do not perform thrombophilia testing; complete 3 months of anticoagulation and discontinue  
+E. Switch immediately to warfarin for 6 months because postoperative VTE in young men implies AT deficiency  
+
+**Correct Answer: D.**  
+*Rationale:* VTE provoked by **major surgery/trauma** has a very low recurrence risk once a 3-month primary course of anticoagulation is completed. The 2023 ASH guidelines strongly recommend **against thrombophilia testing** in surgery-provoked VTE because the result does not alter treatment duration (**D**). Option **A** fails both stewardship and analytical validity (acute clot + apixaban invalidate PC/PS/AT/LA). Option **B** wastes resources on variants present in $< 0.5\%$ of Indonesian patients that would not change management. Option **C** is unnecessary for a major surgery-provoked event, and **E** is unsupported.
+:::
+
+::: {.callout-note collapse="true" title="Question 2 (APS Anticoagulant Selection --- TRAPS Trial)"}
+A 36-year-old woman with SLE and prior unprovoked pulmonary embolism has persistently positive Lupus Anticoagulant, IgG aCL (98 GPL), and IgG anti-$\beta_2$GPI (85 SGU) on two occasions 14 weeks apart. She currently takes rivaroxaban 20 mg daily prescribed at an outside clinic. What is the most appropriate management change?
+
+A. Continue rivaroxaban 20 mg daily because she has had no arterial events yet  
+B. Switch from rivaroxaban to apixaban 5 mg twice daily  
+C. Transition from rivaroxaban to warfarin targeting INR 2.0--3.0  
+D. Transition from rivaroxaban to warfarin targeting INR 3.5--4.5  
+E. Stop anticoagulation and start low-dose aspirin 100 mg daily alone  
+
+**Correct Answer: C.**  
+*Rationale:* This patient has **triple-positive thrombotic APS**. Based on the **TRAPS trial** (and confirmatory DOAC trials), **all DOACs (including rivaroxaban and apixaban) are contraindicated** in triple-positive APS due to excess arterial strokes and MIs; she must be transitioned to **warfarin targeting INR 2.0--3.0** (**C**). Options **A** and **B** expose her to unacceptable stroke risk. Routine high-intensity warfarin (INR 3.5--4.5, **D**) increases bleeding without reducing recurrence for first venous APS [@crowther_2003], and aspirin alone (**E**) is grossly inadequate for secondary prevention.
+:::
+
+::: {.callout-note collapse="true" title="Question 3 (Warfarin Monitoring Trap in LA-Positive APS)"}
+A 40-year-old man with LA-positive APS is started on warfarin for recurrent DVT. Review of his chart reveals that his **pre-warfarin baseline PT/INR was 1.65** (aPTT 58 s). On day 7 of warfarin, his hospital laboratory reports an INR of **2.50** using its routine thromboplastin reagent. Which action best ensures safe, effective anticoagulation?
+
+A. Maintain the current warfarin dose because INR 2.50 is squarely within target 2.0--3.0  
+B. Reduce the warfarin dose because baseline PT elevation increases bleeding risk  
+C. Monitor warfarin using an LA-insensitive thromboplastin reagent or chromogenic Factor X assay  
+D. Switch to dabigatran 150 mg twice daily to avoid INR monitoring  
+E. Monitor warfarin therapy using serial aPTT ratios instead of INR  
+
+**Correct Answer: C.**  
+*Rationale:* When a strong Lupus Anticoagulant prolongs the **pre-warfarin baseline PT/INR**, standard thromboplastin reagents overestimate the true degree of warfarin anticoagulation, risking subtherapeutic dosing and recurrent thrombosis (**A** and **B** are dangerous). Monitoring with a **LA-insensitive thromboplastin** or a **chromogenic Factor X assay** (therapeutic ~20%--40% activity) resolves the interference (**C**). DOACs (**D**) are avoided in high-risk APS, and aPTT (**E**) is already distorted by LA and does not monitor warfarin.
+:::
+
+::: {.callout-note collapse="true" title="Question 4 (Catastrophic APS Emergency Management)"}
+A 29-year-old woman with known APS develops acute oliguric renal failure (creatinine 3.8 mg/dL), digital gangrene of two toes, acute cortical blindness (occipital infarcts on MRI), and thrombocytopenia (platelets 42 $\times 10^9$/L) over 5 days following an appendectomy. Baseline aPTT is 62 s (LA-positive). Which initial regimen should be initiated immediately?
+
+A. Oral warfarin 10 mg loading dose + oral prednisone 40 mg daily  
+B. Therapeutic IV unfractionated heparin (anti-Xa guided) + IV methylprednisolone pulse + plasma exchange (or IVIG)  
+C. Withhold anticoagulation until platelets exceed 100 $\times 10^9$/L and renal biopsy confirms microthrombi  
+D. Therapeutic apixaban + single-agent rituximab  
+E. Systemic tissue plasminogen activator (tPA) infusion alone  
+
+**Correct Answer: B.**  
+*Rationale:* Involvement of $\ge 3$ organs (renal, digital/cutaneous, cerebral) within $< 7$ days after surgery in an APS patient is **Catastrophic APS (CAPS)**. Immediate **Triple Therapy**---therapeutic **IV UFH** (anti-Xa monitored because LA prolongs baseline aPTT), **IV methylprednisolone pulse (500--1,000 mg/day)**, and **PLEX or IVIG**---cuts mortality roughly in half (**B**). Unbridged warfarin loading (**A**) risks WISN and fails acutely; delaying therapy for biopsy (**C**) is fatal; DOACs (**D**) are contraindicated in severe APS; and tPA alone (**E**) does not halt autoantibody-driven microvascular thrombosis.
+:::
+
+::: {.callout-note collapse="true" title="Question 5 (Cancer-Associated Thrombosis Drug Selection)"}
+A 66-year-old man with unresectable **distal esophageal adenocarcinoma** develops an acute right segmental pulmonary embolism. He has intermittent dysphagia and mild occult GI blood loss (Hb 9.8 g/dL, Plt 180 $\times 10^9$/L, CrCl 72 mL/min). Which anticoagulant is the safest first-line choice?
+
+A. Rivaroxaban 15 mg BID $\times$ 21 days followed by 20 mg daily  
+B. Edoxaban 60 mg daily after 5 days of LMWH  
+C. Therapeutic LMWH (enoxaparin 1 mg/kg SC q12h)  
+D. Warfarin targeting INR 2.0--3.0 alone  
+E. Low-dose aspirin 100 mg daily plus compression stockings  
+
+**Correct Answer: C.**  
+*Rationale:* In **unresected luminal upper GI malignancies** (esophageal and gastric cancer) with mucosal fragility, **rivaroxaban (SELECT-D)** and **edoxaban (Hokusai-VTE Cancer)** carry significantly elevated rates of major GI hemorrhage (**A**, **B**). **Therapeutic LMWH** (**C**) avoids direct topical intraluminal Factor Xa exposure over ulcerated mucosa and bypasses swallowing/absorption uncertainty in esophageal cancer [@key_2023]. Warfarin (**D**) has inferior efficacy in CAT, and aspirin (**E**) is ineffective for acute PE.
+:::
+
+::: {.callout-note collapse="true" title="Question 6 (Khorana Outpatient Prophylaxis)"}
+A 55-year-old woman with stage IV **pancreatic ductal adenocarcinoma** (no active bleeding, CrCl 85 mL/min, Plt 380 $\times 10^9$/L, Hb 11.2 g/dL, WBC 9,800/$\mu$L, BMI 23 kg/m$^2$) is starting first-line outpatient chemotherapy. What is her Khorana Score and best primary thromboprophylaxis strategy?
+
+A. Khorana Score 1; no prophylaxis indicated  
+B. Khorana Score 2; prescribe warfarin targeting INR 2.0--3.0  
+C. Khorana Score 3; offer apixaban 2.5 mg BID, rivaroxaban 10 mg daily, or prophylactic LMWH  
+D. Khorana Score 4; place a prophylactic IVC filter before cycle 1  
+E. Khorana Score 3; prescribe full-dose therapeutic enoxaparin 1 mg/kg q12h  
+
+**Correct Answer: C.**  
+*Rationale:* Pancreatic cancer = **+2**, Platelets $\ge 350 \times 10^9$/L = **+1**, Hb $\ge 10$ = 0, WBC $\le 11$k = 0, BMI $< 35$ = 0 $\to$ **Total Khorana Score = 3 (High Risk, $\ge 2$)**. Per AVERT, CASSINI, and ASCO/ASH guidelines, high-risk ambulatory cancer patients without bleeding contraindications should be offered **primary thromboprophylaxis** with **apixaban 2.5 mg BID**, **rivaroxaban 10 mg daily**, or **prophylactic LMWH** (**C**) [@carrier_2019; @khorana_2019; @key_2023]. Warfarin (**B**), IVC filters (**D**), and full therapeutic anticoagulation without VTE (**E**) are inappropriate.
+:::
+
+::: {.callout-note collapse="true" title="Question 7 (Cerebral Venous Sinus Thrombosis With Hemorrhage)"}
+A 24-year-old woman 10 days postpartum presents with thunderclap-to-progressive headache, diplopia, and left arm weakness. Non-contrast head CT reveals a **2.5 cm right frontal juxtacortical hemorrhage**, and MRV confirms **superior sagittal sinus thrombosis**. What is the single most critical immediate intervention?
+
+A. Administer IV tranexamic acid and withhold all anticoagulants for 14 days  
+B. Start therapeutic-dose subcutaneous LMWH immediately  
+C. Administer systemic IV alteplase (tPA) immediately  
+D. Perform immediate diagnostic lumbar puncture to lower ICP before anticoagulation  
+E. Start oral aspirin 300 mg daily alone  
+
+**Correct Answer: B.**  
+*Rationale:* Intraparenchymal hemorrhage in CVST is caused by venous outflow obstruction and capillary hypertension; **immediate therapeutic anticoagulation with LMWH** (or UFH) halts sinus propagation, lowers venous pressure, and improves survival even in the presence of intracranial blood (**B**) [@saposnik_2024]. Holding anticoagulation/giving tranexamic acid (**A**) worsens venous infarction; systemic IV tPA (**C**) causes unacceptable fatal hemorrhage; lumbar puncture (**D**) risks herniation when a parenchymal mass/hemorrhage is present; and aspirin alone (**E**) is inadequate.
+:::
+
+::: {.callout-note collapse="true" title="Question 8 (Non-Cirrhotic Splanchnic Vein Thrombosis Etiology)"}
+A 47-year-old man with no history of liver disease, alcohol use, or pancreatitis presents with subacute epigastric pain and splenomegaly. Multiphase abdominal CT shows **acute portal and superior mesenteric vein thrombosis** with a non-cirrhotic liver. Labs show Hb 13.4 g/dL, WBC 8,900/$\mu$L, Plt 240 $\times 10^9$/L, normal LFTs, and negative hepatitis B/C serology. Beyond starting therapeutic anticoagulation, which hematologic test panel is mandatory?
+
+A. *Factor V Leiden* and *Prothrombin G20210A* PCR alone  
+B. ***JAK2* V617F mutation** and **flow cytometry FLAER assay for PNH**  
+C. Immediate Protein C and Protein S activity while on heparin infusion  
+D. Serum homocysteine and *MTHFR* C677T polymorphism  
+E. Bone marrow biopsy for acute myeloid leukemia without molecular testing  
+
+**Correct Answer: B.**  
+*Rationale:* Occult ***JAK2* V617F-positive myeloproliferative neoplasms** (30%--40% of cases) and **Paroxysmal Nocturnal Hemoglobinuria (PNH)** are the hallmark systemic hematologic drivers of non-cirrhotic splanchnic vein thrombosis and **must be screened even when the CBC appears completely normal** (due to hemodilution and hypersplenism) (**B**) [@northup_2021]. FVL/PGM (**A**) are exceedingly rare in Indonesia and miss MPN/PNH; acute-phase PC/PS (**C**) are invalid; *MTHFR* testing (**D**) has no clinical utility in VTE.
+:::
+
+::: {.callout-note collapse="true" title="Question 9 (Catheter-Associated UEDVT & Warfarin Skin Necrosis Prevention)"}
+A 50-year-old woman undergoing adjuvant chemotherapy for breast cancer via a right subclavian **chemotherapy port** develops right arm swelling and venous engorgement. Duplex ultrasound confirms an acute right subclavian vein DVT around the catheter. The port flushes and draws blood cleanly, shows no erythema or fever, and is needed for four remaining chemotherapy cycles. What is the correct management?
+
+A. Remove the chemotherapy port immediately and withhold anticoagulation  
+B. Remove the chemotherapy port immediately and start 4 weeks of aspirin  
+C. Leave the functional port in place and initiate therapeutic anticoagulation for at least 3 months (or while port remains in situ)  
+D. Perform immediate systemic thrombolysis through the port  
+E. Start warfarin 10 mg loading daily without heparin bridging  
+
+**Correct Answer: C.**  
+*Rationale:* In catheter-associated UEDVT, **do NOT remove a functional, properly positioned, uninfected central catheter/port that is still clinically needed**; treat with **therapeutic anticoagulation (LMWH or DOAC)** for at least **3 months** or for the entire duration the catheter remains in place (**C**) [@kucher_2011]. Removing it immediately without anticoagulation (**A**, **B**) forfeits vital vascular access and risks clot embolization; systemic thrombolysis (**D**) is reserved only for rare limb-threatening phlegmasia; unbridged warfarin loading (**E**) is inferior in CAT and risks skin necrosis.
+:::
+
+### Core Textbooks & Practice Guidelines Reference Table
+
+| Reference | Scope & Chapter Relevance |
+| :--- | :--- |
+| **Harrison's Principles of Internal Medicine, 21e** [@harrison_2022] | Mechanistic foundations of venous thrombosis, natural anticoagulants, APS, and tumor procoagulants |
+| **ASH 2023 Guidelines for Thrombophilia Testing** [@middeldorp_2023] | Authoritative GRADE recommendations on when *not* to test, deferred washout timing, and unusual-site testing |
+| **2023 ACR/EULAR APS Classification Criteria** [@barbhaiya_2023] | Weighted 6-clinical + 2-laboratory domain classification framework (99% specificity) |
+| **EULAR 2019 APS Management & TRAPS Trial** [@tektonidou_2019; @pengo_2018] | Warfarin INR 2.0--3.0 standard, DOAC prohibition in triple-positive/arterial APS, and CAPS Triple Therapy |
+| **ASCO 2023 & ASH 2021 CAT Guidelines** [@key_2023; @lyman_2021] | Khorana $\ge 2$ prophylaxis (AVERT/CASSINI), CARAVAGGIO apixaban vs. LMWH in luminal GI/GU cancers |
+| **AHA/ASA 2024 CVST & AASLD 2020 Vascular Liver Guidance** [@saposnik_2024; @northup_2021] | Hemorrhage-safe heparin in CVST, post-acute DOAC transition, and *JAK2*/PNH screening in non-cirrhotic SVT |
+
+: Core textbooks and international practice guidelines anchoring @sec-thrombophilia-aps-cat. {#tbl-core-references .striped .hover tbl-colwidths="[42,58]"}
+
+::: {.callout-tip title="Dual-Coding & Spaced Repetition Mastery Schedule"}
+To cement these high-stakes anticoagulation reflexes into permanent bedside intuition, combine visual recall of @fig-thrombophilia-interference-matrix (Interference Matrix) and @fig-cat-drug-tradeoff (CAT GI Bleeding Trade-Off) with active retrieval on a **1--3--7--30 day** schedule:
+
+* **Day 1 (Mechanistic Retrieval):** Draw the Antithrombin and Thrombomodulin--Protein C--Protein S loops from memory, then explain in two sentences why Lupus Anticoagulant prolongs aPTT *in vitro* yet causes thrombosis *in vivo*.
+* **Day 3 (Red-Line Safety Drill):** Recite the 5 Visual Mnemonics (*WAIT-No-Panel*, *TRAPS-WAR*, *CAPS-3-3*, *KHORANA-GUT*, *HEAD-HEPARIN & BELLY-JAK*) without looking at the text.
+* **Day 7 (Quantitative & Case Re-test):** Re-calculate the 4 bedside equations (Khorana score, ACR/EULAR 2023 points, LA-INR ratio trap, and warfarin/DOAC washout dates) and answer SBAs 1--9 cold.
+* **Day 30 (Ward Audit):** On your next internal medicine or oncology ward round, audit one active VTE chart for inappropriate thrombophilia orders, DOAC safety in SLE/APS, or luminal GI bleeding risk in CAT.
+:::
