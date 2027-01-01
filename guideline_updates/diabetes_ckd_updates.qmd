@@ -1,2 +1,54 @@
 # Diabetic Kidney Disease Updates
 
+## \[ADA 2026\] Standards of Care in Diabetes: Drug-Induced Hyperglycemia, Perioperative Targets, and Cardiometabolic Alignment {#sec-gdu-ada-2026}
+
+In everyday internal medicine wards, some of the most severe and preventable episodes of hyperglycemia occur not in patients with routine outpatient type 2 diabetes, but in those receiving high-dose **glucocorticoids**, modern **anticancer therapies**, or preparing for **elective surgery**. Historically, inpatient and consultative practice suffered from two persistent blind spots. First, clinicians relied heavily on morning **fasting plasma glucose** to screen patients receiving corticosteroids, overlooking the classic afternoon and postprandial glycemic surge driven by glucocorticoid-induced skeletal muscle insulin resistance and hepatic gluconeogenesis. Second, as oncology clinics rapidly adopted **immune checkpoint inhibitors (ICIs)**, **phosphoinositide 3-kinase** $\alpha$ (PI3K$\alpha$) inhibitors, and **mammalian target of rapamycin (mTOR) inhibitors**, life-threatening presentations of fulminant autoimmune diabetes and acute severe hyperglycemia were frequently detected only after patients arrived in diabetic ketoacidosis (DKA).
+
+In the **Standards of Care in Diabetes—2026** [@ada_2026_srev], the American Diabetes Association (ADA) closes these consultative gaps with explicit, actionable surveillance and prevention standards (@tbl-gdu-ada-2026 and @fig-gdu-ada-2026). For patients undergoing recurrent or long-term glucocorticoid therapy, the guideline now formally reinforces monitoring **postprandial or random plasma glucose** rather than fasting values alone, and introduces a new preventive recommendation (Recommendation 3.9) to **consider metformin** to prevent hyperglycemia in high-risk individuals treated with high-dose glucocorticoids. Mechanistically, metformin directly counteracts steroid-induced hepatic insulin resistance without adding hypoglycemia risk, making it an ideal prophylactic anchor provided renal function is adequate. Parallel recommendations (Recommendations 2.19--2.22) now mandate structured patient counseling and visit-by-visit plasma glucose surveillance for patients receiving ICIs, mTOR inhibitors, and---with particular intensity during the first weeks of treatment---PI3K$\alpha$ inhibitors.
+
+Beyond drug-induced dysglycemia, the 2026 Standards formalize **perioperative glycemic optimization** and broaden cardiometabolic care. In Section 16 (*Diabetes Care in the Hospital*), Recommendation 16.14 establishes a concrete preoperative **HbA~1c~ goal** $<$ 8% ($<$ 64 mmol/mol) within 3 months prior to elective surgery to reduce surgical site infections, impaired wound healing, and postoperative length of stay. Simultaneously, Section 10 aligns diabetes blood pressure management with contemporary cardiovascular-kidney-metabolic evidence by encouraging a **systolic blood pressure (SBP) goal** $<$ 120 mm Hg for individuals at high cardiovascular or kidney risk when tolerated, while Section 8 (Recommendation 8.29) breaks longstanding therapeutic inertia in **type 1 diabetes mellitus** by formally including **glucagon-like peptide-1 receptor agonist (GLP-1 RA)--based therapy** and/or **metabolic surgery** as treatment options for comorbid obesity. Finally, Section 5 updates the structured **pre-fasting risk assessment criteria for Ramadan**, strengthening shared decision-making around individualized comorbidities and financial considerations.
+
+For Indonesian internal medicine clinicians working within **BPJS Kesehatan** and *Formularium Nasional* (Fornas) constraints, the 2026 ADA updates are remarkably pragmatic. High-dose corticosteroids are ubiquitous on Indonesian wards for systemic lupus erythematosus, nephrotic syndrome, tuberculous meningitis, and chronic obstructive pulmonary disease exacerbations. Because **metformin** is universally available and inexpensive under BPJS, initiating prophylactic metformin (when eGFR $\ge$ 30 mL/min/1.73 m^2^ and no acute hypoxia or tissue hypoperfusion is present) alongside routine afternoon capillary blood glucose checks is an immediately scalable, zero-barrier intervention. Likewise, while **automated insulin delivery (AID)** systems and **GLP-1 RAs** remain out-of-pocket or restricted for most Indonesian patients, enforcing the preoperative **HbA~1c~** $<$ 8% benchmark during surgical clearance clinics---and applying the updated **Ramadan pre-fasting risk assessment** weeks before the fasting month---directly prevents avoidable ward admissions for DKA, severe hypoglycemia, and postoperative sepsis.
+
+| Clinical Domain | Previous Standard (Prior ADA Editions) | Updated Recommendation (ADA 2026) | Evidence Anchor & Bedside Implication |
+|------------------|------------------|------------------|------------------|
+| Glucocorticoid-induced hyperglycemia | General awareness of steroid hyperglycemia; no formal metformin prophylaxis guidance | Monitor **postprandial/random plasma glucose**; consider **metformin** in high-risk patients on high-dose steroids (Rec 2.18, 3.9) | Targets afternoon insulin resistance directly; inexpensive and immediately deployable under BPJS |
+| Anticancer therapy--induced hyperglycemia | Limited specific visit-by-visit surveillance rules across targeted oncology classes | Counsel patients and monitor plasma glucose at **each visit** for ICIs and mTOR inhibitors, and **closely in early weeks** for PI3K$\alpha$ inhibitors (Rec 2.19--2.22) | Enables early detection of fulminant ICI-induced autoimmune diabetes and severe PI3K$\alpha$ hyperglycemia |
+| Elective perioperative glycemic target | General inpatient target 140--180 mg/dL without a dedicated preoperative HbA~1c~ cutoff | Target **HbA~1c~** $<$ 8% ($<$ 64 mmol/mol) within 3 months before elective surgery (Rec 16.14) | Provides a clear, actionable threshold for internal medicine preoperative clearance clinics |
+| High-risk BP goal & T1D obesity care | BP goal $<$ 130/80 mm Hg; obesity pharmacotherapy guidance focused primarily on T2D | Encourage **SBP** $<$ 120 mm Hg in high CV/kidney risk (Rec 10.4); include **GLP-1 RA** and/or **metabolic surgery** for obesity in T1D (Rec 8.29) | Aligns diabetes hypertension care with intensive CV trials and expands options for obese T1D patients |
+
+: Key clinical practice shifts in the American Diabetes Association *Standards of Care in Diabetes—2026* [@ada_2026_srev]. {#tbl-gdu-ada-2026 .striped .hover}
+
+```{mermaid}
+%%| label: fig-gdu-ada-2026
+%%| fig-cap: "Consultative internal medicine workflow for drug-induced hyperglycemia and elective perioperative optimization based on the ADA Standards of Care in Diabetes—2026."
+flowchart LR
+    A["High-Risk Internal Medicine Consult"] --> B["Identify Clinical Trigger"]
+    B -->|"High-Dose or Long-Term Glucocorticoids"| C["Check Postprandial or Random Glucose"]
+    C --> D["Consider Prophylactic Metformin if eGFR Permits"]
+    B -->|"ICI, PI3K-alpha, or mTOR Inhibitor"| E["Counsel Patient and Check Glucose Every Visit"]
+    E --> F["Intensive Early Monitoring for PI3K-alpha Inhibitors"]
+    B -->|"Elective Surgery Clearance"| G["Check HbA1c Within 3 Months"]
+    G -->|"HbA1c Below 8 Percent"| H["Proceed With Standard Perioperative Protocol"]
+    G -->|"HbA1c 8 Percent or Higher"| I["Optimize Regimen Before Elective Procedure"]
+```
+
+::: callout-warning
+### Implementation Trap: Do Not Clear Steroid-Treated Patients Using Fasting Glucose Alone
+
+A normal morning fasting blood glucose does **not** exclude clinically significant glucocorticoid-induced hyperglycemia. Intermediate-acting steroids (such as prednisone or methylprednisolone given in the morning) peak in the afternoon and early evening. Relying solely on fasting labs misses severe postprandial excursions ($>$ 250--300 mg/dL) and delays insulin or metformin intervention.
+:::
+
+::: callout-tip
+### Bedside Action Checklist
+
+1.  **Order afternoon/postprandial glucose on steroid wards:** For every inpatient on recurrent or high-dose glucocorticoids, monitor postprandial or random plasma glucose rather than fasting values alone.
+
+2.  **Consider prophylactic metformin early:** In high-risk patients starting high-dose steroids without contraindications (eGFR $\ge$ 30 mL/min/1.73 m\^2\^, no acute lactic acidosis risk), consider metformin to blunt steroid-induced hyperglycemia.
+
+3.  **Audit oncology regimens for glycemic toxicity:** Flag patients starting ICIs, PI3K\$\\alpha\$ inhibitors, or mTOR inhibitors for routine plasma glucose checks at every clinic visit.
+
+4.  **Enforce the 3-month preoperative HbA\~1c\~** $<$ **8% target:** Use outpatient internal medicine clearance visits to intensify therapy ahead of elective surgery rather than deferring optimization to the day before operation.
+
+5.  **Integrate Ramadan pre-fasting risk stratification:** Apply the updated ADA Table 5.3 risk criteria well before Ramadan to adjust basal insulin, premixed insulin, and sulfonylurea regimens safely.
+:::

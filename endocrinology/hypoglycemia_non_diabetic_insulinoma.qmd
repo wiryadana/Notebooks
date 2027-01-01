@@ -1,0 +1,876 @@
+# Non-Diabetic Hypoglycemia: Whipple's Triad, 72-Hour Fast Interpretation, Insulinoma, Hirata Autoimmune Syndrome, Post-Bariatric Hypoglycemia, and NICTH {#sec-non-diabetic-hypoglycemia}
+
+::: {.callout-note title="Four Strategic Questions Before Acting on Non-Diabetic Hypoglycemia"}
+1. **Did you draw one extra venous tube (*critical sample*) immediately before giving IV dextrose?** In an Indonesian emergency department, reflexively pushing D40% IV into a seizing or comatose non-diabetic patient with a capillary glucose of 32 mg/dL without first securing a venous serum tube (for plasma glucose, insulin, C-peptide, proinsulin, and $\beta$-hydroxybutyrate) destroys the single golden diagnostic window and forces a costly, multi-day inpatient 72-hour fast later.
+2. **Is Whipple's triad genuinely fulfilled?** Never initiate expensive endocrine panels or pancreatic imaging for vague dizziness, anxiety, or palpitations accompanied by a capillary reading of 65--70 mg/dL. True hypoglycemic evaluation begins *only* when neuroglycopenic or autonomic symptoms coexist with a confirmed **venous plasma glucose $< 55\ \text{mg/dL}$ ($3.0\ \text{mmol/L}$)** and resolve promptly when glucose is restored.
+3. **In endogenous hyperinsulinism (high insulin and high C-peptide), have you actively hunted for sulfhydryl drugs and hidden sulfonylureas?** In East and Southeast Asian populations, markedly elevated insulin levels frequently reflect **Hirata autoimmune syndrome** triggered by methimazole, captopril, clopidogrel, or alpha-lipoic acid---or surreptitious **glibenclamide adulteration** hidden inside unregulated herbal remedies (*jamu*) or borrowed diabetic tablets.
+4. **If serum insulin is strikingly high while C-peptide is suppressed ($< 0.2\text{--}0.6\ \text{ng/mL}$), did you recognize exogenous insulin immediately?** Pharmaceutical insulin lacks C-peptide; mistaking factitious insulin administration for an insulinoma leads to unnecessary invasive localization and potentially catastrophic pancreatic surgery.
+:::
+
+Hypoglycemia in a patient without diabetes mellitus is an uncommon but unforgiving clinical syndrome. Unlike diabetic hypoglycemia---where the culprit is almost always an overt mismatch between exogenous insulin or secretagogues, carbohydrate intake, and physical activity (covered in the outpatient diabetes and inpatient glycemic crisis chapters)---spontaneous hypoglycemia in a non-diabetic adult signals a fundamental breach in the body's tightly defended hierarchy of glucose counterregulation [@cryer_2009; @harrison_2022]. Because the human brain cannot synthesize glucose, stores negligible glycogen, and depends almost exclusively on continuous arterial glucose delivery to sustain neuronal oxidative phosphorylation, any uncompensated fall in plasma glucose rapidly progresses from adrenergic alarm to focal neurological deficits, seizures, irreversible neuronal injury, and death.
+
+Yet clinical practice is plagued by two opposite errors. At one extreme, emergency teams administer hypertonic dextrose to an obtunded non-diabetic patient before drawing diagnostic blood, erasing the biochemical signature of the event. At the other extreme, clinicians subject healthy, anxious outpatients with nonspecific postprandial fatigue to prolonged fasts and abdominal CT scans without ever proving that plasma glucose was low during symptoms. Mastering non-diabetic hypoglycemia therefore rests on disciplined physiological reasoning: enforcing Whipple's triad as an absolute diagnostic gate, separating critically ill or medicated patients from seemingly well adults, capturing a synchronized **critical sample** during confirmed venous hypoglycemia, and decoding the stoichiometric interplay between insulin, C-peptide, proinsulin, ketone bodies, and insulin-like growth factors [@cryer_2009; @melmed_2020].
+
+---
+
+## Physiological Foundations of Glucose Counterregulation, C-Peptide Stoichiometry, and Anti-Ketogenic Insulin Signaling {#sec-hypo-physiology}
+
+### The Glycemic Threshold Hierarchy and Why Whipple's Triad Is Mandatory
+
+In healthy adults, postabsorptive plasma glucose is held within a remarkably narrow band of approximately 70--100 mg/dL despite intermittent feeding and prolonged overnight fasting. This stability is achieved not by a single switch, but by a **stepwise, redundant counterregulatory cascade** orchestrated by the pancreatic islets, autonomic nervous system, and hypothalamic-pituitary-adrenal axis [@cryer_2009; @melmed_2020].
+
+The **first and most sensitive defense** occurs as arterial plasma glucose drifts downward to **80--85 mg/dL**: pancreatic $\beta$-cells abruptly shut down endogenous insulin secretion. By removing insulin's inhibitory brake on hepatic glycogenolysis and gluconeogenesis, glucose production rises while peripheral muscle glucose uptake falls, halting the descent before counterregulatory stress hormones are even needed. If plasma glucose continues to decline to **65--70 mg/dL**, the **second line of defense** engages: pancreatic $\alpha$-cells release **glucagon** (the primary rapid stimulator of hepatic glycogenolysis) and the adrenal medulla releases **epinephrine** (which stimulates hepatic and renal gluconeogenesis, mobilizes lipolytic free fatty acids, and restricts skeletal muscle glucose utilization). At this same range, pituitary **growth hormone** and adrenocortical **cortisol** begin rising, though their metabolic protection unfolds over hours rather than minutes.
+
+Only when plasma glucose breaches **50--55 mg/dL** does the **third defense**---conscious symptom awareness---emerge. Autonomic (neurogenic) warning symptoms arise from both sympathetic adrenergic discharge (palpitations, tremor, anxiety) and sympathetic cholinergic activation (diaphoresis, hunger, paresthesias), compelling the individual to ingest carbohydrates. Simultaneously, cortical glucose deprivation triggers **neuroglycopenic symptoms** (cognitive slowing, blurred vision, behavioral change, slurred speech, confusion). Below **40--45 mg/dL**, severe neuroglycopenia supervenes, culminating in obtundation, focal stroke-like hemiparesis, generalized tonic-clonic seizures, coma, and potentially fatal cardiac arrhythmias driven by massive catecholamine surges and hypokalemia [@cryer_2009; @harrison_2022].
+
+This physiological hierarchy explains why **Whipple's triad**---(1) symptoms and/or signs consistent with hypoglycemia, (2) a documented **venous plasma glucose $< 55\ \text{mg/dL}$ ($3.0\ \text{mmol/L}$)** measured at the exact time of symptoms, and (3) prompt symptom resolution after plasma glucose is raised---is the non-negotiable gateway to investigation [@cryer_2009]. Healthy young women, for example, can occasionally tolerate asymptomatic fasting venous glucose concentrations of 45--50 mg/dL during prolonged starvation without neuroglycopenia because intact ketogenesis supplies alternative cerebral fuel ($\beta$-hydroxybutyrate and acetoacetate). Conversely, capillary point-of-care glucometers have an allowable analytical variance of $\pm 15\%$ and underestimate true plasma glucose in states of peripheral vasoconstriction, shock, or Raynaud phenomenon; therefore, capillary readings alone never satisfy Whipple's triad without venous laboratory confirmation.
+
+```{r}
+#| label: fig-counterregulation-ladder
+#| fig-cap: "Glycemic thresholds of human glucose counterregulation versus the pathologic Whipple's triad diagnostic cutoff (< 55 mg/dL). Endogenous insulin suppression precedes glucagon/epinephrine activation, whereas symptoms and cerebral dysfunction emerge only below 55 mg/dL."
+#| fig-width: 8.5
+#| fig-height: 5.2
+
+op <- par(mar = c(2.5, 4.8, 3.2, 1.5), bg = "white", family = "sans")
+on.exit(par(op), add = TRUE)
+
+plot(c(0, 10), c(25, 105), type = "n", axes = FALSE, xlab = "", ylab = "")
+
+# Colored glycemic zones
+rect(0.4, 80, 2.3, 100, col = "#d8f3dc", border = NA)
+rect(0.4, 65, 2.3, 80,  col = "#e9f5db", border = NA)
+rect(0.4, 55, 2.3, 65,  col = "#fff3bf", border = NA)
+rect(0.4, 40, 2.3, 55,  col = "#ffd8a8", border = NA)
+rect(0.4, 28, 2.3, 40,  col = "#ffc9c9", border = NA)
+rect(0.4, 28, 2.3, 100, col = NA, border = "#495057", lwd = 1.2)
+
+# Y-axis (Venous plasma glucose mg/dL)
+axis(2, at = seq(30, 100, by = 10), las = 1, cex.axis = 0.9, col = "#495057")
+mtext("Venous Plasma Glucose (mg/dL)", side = 2, line = 3.2, cex = 0.95, font = 2)
+
+# Zone labels inside vertical bar
+text(1.35, 90, "Euglycemia", cex = 0.78, font = 2, col = "#1b4332")
+text(1.35, 72.5, "Defense 1-2", cex = 0.76, font = 2, col = "#344e41")
+text(1.35, 60, "Buffer Zone", cex = 0.74, font = 2, col = "#7f4f24")
+text(1.35, 47.5, "Whipple\nZone", cex = 0.76, font = 2, col = "#9c4221")
+text(1.35, 34, "Critical\nCNS Risk", cex = 0.76, font = 2, col = "#8b0000")
+
+# Critical Whipple threshold dashed line
+segments(0.4, 55, 9.8, 55, col = "#c92a2a", lty = 2, lwd = 2)
+text(9.75, 57.2, "Whipple's Triad Cutoff: < 55 mg/dL (3.0 mmol/L)",
+     adj = 1, cex = 0.80, font = 2, col = "#c92a2a")
+
+# Stepwise physiological events
+y_pts <- c(82, 68, 53, 48, 35)
+labels <- c(
+  "80-85 mg/dL: Defense 1 -- Endogenous insulin secretion suppressed",
+  "65-70 mg/dL: Defense 2 -- Glucagon & epinephrine surge (GH/cortisol rise)",
+  "50-55 mg/dL: Defense 3 -- Autonomic warning (tremor, sweat, palpitations)",
+  "45-50 mg/dL: Neuroglycopenia -- Confusion, blurred vision, slow cognition",
+  "< 40 mg/dL: Severe CNS failure -- Seizures, focal deficits, coma, arrhythmia"
+)
+cols <- c("#2b8a3e", "#5c940d", "#e67700", "#d9480f", "#c92a2a")
+
+for (i in seq_along(y_pts)) {
+  arrows(2.35, y_pts[i], 3.15, y_pts[i], length = 0.08, lwd = 1.6, col = cols[i])
+  points(2.3, y_pts[i], pch = 19, cex = 1.1, col = cols[i])
+  rect(3.25, y_pts[i] - 3.6, 9.85, y_pts[i] + 3.6,
+       col = "#f8f9fa", border = cols[i], lwd = 1.1)
+  text(3.42, y_pts[i], labels[i], adj = 0, cex = 0.80, font = 1, col = "#212529")
+}
+
+title(main = "Physiological Counterregulatory Hierarchy vs. Whipple's Triad Cutoff",
+      cex.main = 1.05, font.main = 2, line = 1.2)
+mtext("Source: Adapted from Cryer et al. Endocrine Society Clinical Practice Guideline (2009)",
+      side = 1, line = 0.8, cex = 0.72, col = "#6c757d")
+```
+
+### Proinsulin Processing, C-Peptide Stoichiometry, and Anti-Ketogenic Signaling
+
+Decoding the critical sample depends on two bedrock principles of $\beta$-cell biochemistry. First, within secretory granules of pancreatic $\beta$-cells, **proinsulin** (a single 86-amino-acid polypeptide) is enzymatically cleaved by prohormone convertases into mature **insulin** (A and B chains joined by disulfide bridges) and **connecting peptide (C-peptide)** in an exact **1:1 equimolar ratio** [@harrison_2022; @melmed_2020]. Once co-secreted into the portal vein, however, their pharmacokinetic fates diverge dramatically. Approximately 50--60% of secreted insulin is extracted on its first pass through the liver via insulin-receptor-mediated internalization, yielding a short plasma half-life of only **4--6 minutes**. C-peptide escapes hepatic extraction almost completely and is cleared predominantly by renal glomerular filtration and tubular catabolism, conferring a much longer plasma half-life of **20--30 minutes** [@cryer_2009]. Consequently, in both healthy individuals and patients with endogenous hyperinsulinism (insulinoma or sulfonylurea ingestion), peripheral venous C-peptide molar concentrations always exceed insulin molar concentrations, keeping the **insulin-to-C-peptide molar ratio strictly $< 1.0$**.
+
+Two clinical corollaries flow immediately from this stoichiometry:
+
+- **Distinguishing endogenous from exogenous insulin:** Pharmaceutical insulin preparations contain purified insulin (or synthetic analogs) completely devoid of C-peptide and proinsulin. When a patient injects exogenous insulin, blood glucose plummets, endogenous $\beta$-cells turn off, and the critical sample displays **high insulin alongside suppressed C-peptide ($< 0.2\ \text{nmol/L}$ or $< 0.6\ \text{ng/mL}$) and suppressed proinsulin ($< 5\ \text{pmol/L}$)** [@cryer_2009].
+- **Distinguishing renal failure artifacts:** Because C-peptide and proinsulin depend heavily on renal clearance, patients with advanced chronic kidney disease (CKD G4--G5) accumulate elevated baseline C-peptide and proinsulin levels even when endogenous insulin secretion is appropriately suppressed; standard Endocrine Society cutoffs must therefore be interpreted with caution in severe renal impairment [@cryer_2009; @PK_2018].
+
+The second biochemical cornerstone is insulin's **exquisite anti-ketogenic and anti-lipolytic potency**. Insulin inhibits hormone-sensitive lipase in adipocytes and suppresses hepatic fatty acid oxidation at concentrations far lower than those required to drive peripheral glucose uptake. During physiological fasting hypoglycemia---or hypoglycemia caused by cortisol deficiency, alcohol depletion of hepatic gluconeogenesis, sepsis, or starvation---insulin levels fall to near zero, liberating free fatty acids that the liver rapidly oxidizes into ketone bodies, pushing plasma **$\beta$-hydroxybutyrate ($\beta$-OHB) above $2.7\ \text{mmol/L}$**. Conversely, whenever hypoglycemia is driven by insulin (endogenous or exogenous) or an insulin-receptor-activating peptide (*Big IGF-2*), lipolysis and ketogenesis remain locked off, holding **$\beta$-OHB $\le 2.7\ \text{mmol/L}$** [@cryer_2009; @falconi_2016]. Similarly, because hyperinsulinemia suppresses hepatic glycogenolysis rather than exhausting glycogen stores, administering **1 mg of IV glucagon** at the nadir of insulin-mediated or IGF-2-mediated hypoglycemia mobilizes preserved hepatic glycogen and produces a brisk **$\Delta\text{glucose} \ge 25\ \text{mg/dL}$ ($1.4\ \text{mmol/L}$)** within 30 minutes---a physiological surrogate confirming intact glycogen reserves suppressed by an insulin-like signal [@cryer_2009].
+
+### Autoantibody Buffering in Hirata Disease and *Big IGF-2* Signaling in NICTH
+
+Two non-insulinoma syndromes illustrate how distinct molecular mechanisms hijack the insulin receptor pathway:
+
+- **Insulin Autoimmune Syndrome (IAS / Hirata Disease):** Predominantly affecting East and Southeast Asian individuals carrying the **HLA-DRB1\*04:06** (HLA-DR4) allele, IAS is triggered in over half of cases by exposure to medications or supplements containing a **sulfhydryl (-SH) group**---most notoriously **methimazole** (antithyroid therapy for Graves' disease), **captopril**, **clopidogrel** (active thiol metabolite), **alpha-lipoic acid (ALA)**, penicillamine, and imipenem [@uchigata_2010; @cappellani_2020]. The sulfhydryl group chemically reduces the disulfide bonds of endogenous insulin, exposing cryptic immunogenic epitopes that provoke high-titer, high-capacity, low-affinity polyclonal **IgG anti-insulin autoantibodies**. Following a carbohydrate-rich meal, endogenous insulin secreted by normal $\beta$-cells is immediately bound and rendered biologically inactive by circulating antibodies, causing transient postprandial hyperglycemia that drives even greater $\beta$-cell secretion. Hours later (typically 3--5 hours postprandially or during fasting), as antibody-binding capacity saturates or glucose declines, massive quantities of free insulin spontaneously dissociate from the antibody depot independent of ambient glycemia, plunging the patient into severe hypoglycemia [@cappellani_2020]. Because antibody-bound insulin cannot be cleared by the liver, total measured serum insulin skyrockets to **100--1,000+ $\mu\text{U/mL}$**, pushing the **insulin-to-C-peptide molar ratio $> 1.0$**---a pathognomonic biochemical fingerprint.
+- **Non-Islet Cell Tumor Hypoglycemia (NICTH):** Large mesenchymal tumors (solitary fibrous tumors of the pleura or retroperitoneum, sarcomas, hemangiopericytomas) and bulky epithelial malignancies---especially **massive hepatocellular carcinoma (HCC)** in hepatitis B/C-endemic regions like Indonesia---overexpress the *IGF2* gene while lacking adequate prohormone convertase to mature pro-IGF-2 [@bodnar_2014]. The tumor floods the circulation with incompletely processed, high-molecular-weight ***"Big IGF-2"***. Unlike normal IGF-2 (which is safely sequestered inside large 150-kDa ternary complexes with IGFBP-3 and acid-labile subunit that cannot cross capillary endothelium), *Big IGF-2* circulates in smaller binary complexes (40--50 kDa) that readily extravasate into tissues and directly activate peripheral **insulin receptors** [@bodnar_2014]. The resulting insulin-mimetic signaling drives voracious glucose uptake, suppresses hepatic gluconeogenesis, shuts off lipolysis (**$\beta$-OHB $\le 2.7\ \text{mmol/L}$**), and preserves hepatic glycogen (positive glucagon response). Simultaneously, *Big IGF-2* exerts negative feedback on the anterior pituitary, suppressing **growth hormone (GH)** and consequently depressing hepatic **IGF-1** synthesis, while hypoglycemia shuts down pancreatic $\beta$-cells (low insulin and C-peptide). The signature result is **hypoinsulinemic, hypoketotic hypoglycemia with suppressed IGF-1 and an IGF-2/IGF-1 ratio $> 10$** [@bodnar_2014].
+
+```{r}
+#| label: fig-biochemical-fingerprint
+#| fig-cap: "Critical-sample biochemical fingerprint matrix across six major etiologies of confirmed non-diabetic hypoglycemia (venous plasma glucose < 55 mg/dL). Color coding distinguishes suppressed, elevated, and pathognomonic findings across six diagnostic dimensions."
+#| fig-width: 8.8
+#| fig-height: 5.2
+
+op <- par(mar = c(2.6, 10.5, 4.2, 1.2), bg = "white", family = "sans")
+on.exit(par(op), add = TRUE)
+
+causes <- c(
+  "Adrenal / Alcohol / Sepsis",
+  "NICTH (Big IGF-2)",
+  "Hirata Disease (IAS)",
+  "Exogenous Insulin",
+  "Sulfonylurea / Jamu",
+  "Insulinoma / NIPHS"
+)
+
+markers <- c(
+  "Insulin\n(>=3 uU/mL)",
+  "C-Peptide\n(>=0.6 ng/mL)",
+  "Proinsulin\n(>=5 pmol/L)",
+  "Beta-OHB\n(<=2.7 mmol/L)",
+  "Ins/C-Pep\nMolar >1",
+  "Key Screen\n(Ab / SU / IGF)"
+)
+
+# Codes: 1 = Low/Neg (cool gray-blue), 2 = Elevated/Pos (amber-orange), 3 = Extreme/Pathognomonic (crimson), 4 = Suppressed anti-ketogenic/low beta-OHB (teal)
+mat_code <- matrix(c(
+  1, 1, 1, 1, 1, 1,   # Adrenal/Alcohol/Sepsis: low ins, low C, low pro, HIGH b-OHB (normal ketosis), ratio <1, neg
+  1, 1, 1, 4, 1, 3,   # NICTH: low ins, low C, low pro, LOW b-OHB, ratio <1, IGF-2/IGF-1 >10
+  3, 2, 2, 4, 3, 3,   # Hirata IAS: EXTREME ins, high C, high pro, LOW b-OHB, ratio >1, Anti-Ins Ab +++
+  3, 1, 1, 4, 3, 1,   # Exogenous Insulin: HIGH ins, LOW C, LOW pro, LOW b-OHB, ratio >1, Ab/SU neg
+  2, 2, 2, 4, 1, 3,   # Sulfonylurea/Jamu: high ins, high C, high pro, LOW b-OHB, ratio <1, SU screen POS
+  2, 2, 2, 4, 1, 1    # Insulinoma/NIPHS: high ins, high C, high pro, LOW b-OHB, ratio <1, Ab/SU neg
+), nrow = 6, byrow = TRUE)
+
+mat_txt <- matrix(c(
+  "LOW (<3)",     "LOW (<0.6)",   "LOW (<5)",    "HIGH (>2.7)",  "No (<1.0)",    "Cortisol/Illness",
+  "LOW (<3)",     "LOW (<0.6)",   "LOW (<5)",    "LOW (<=2.7)",  "No (<1.0)",    "IGF2/IGF1 >10",
+  "EXTREME +++",  "HIGH (>=0.6)", "HIGH (>=5)",  "LOW (<=2.7)",  "YES (>1.0)",   "Anti-Ins Ab +++",
+  "HIGH (>>3)",   "LOW (<0.2)",   "LOW (<5)",    "LOW (<=2.7)",  "YES (>1.0)",   "SU Neg / Analog?",
+  "HIGH (>=3)",   "HIGH (>=0.6)", "HIGH (>=5)",  "LOW (<=2.7)",  "No (<1.0)",    "SU Screen POS",
+  "HIGH (>=3)",   "HIGH (>=0.6)", "HIGH (>=5)",  "LOW (<=2.7)",  "No (<1.0)",    "Ab & SU NEG"
+), nrow = 6, byrow = TRUE)
+
+pal <- c("#e9ecef", "#ffd8a8", "#ffc9c9", "#d0ebff")
+txt_col <- c("#495057", "#9c4221", "#a61e4d", "#1864ab")
+
+plot(c(0.5, 6.5), c(0.5, 6.5), type = "n", axes = FALSE, xlab = "", ylab = "")
+
+for (r in 1:6) {
+  for (c in 1:6) {
+    code <- mat_code[r, c]
+    rect(c - 0.46, r - 0.42, c + 0.46, r + 0.42,
+         col = pal[code], border = "#adb5bd", lwd = 0.9)
+    text(c, r, mat_txt[r, c], cex = 0.72,
+         font = ifelse(code %in% c(3, 4), 2, 1), col = txt_col[code])
+  }
+}
+
+axis(2, at = 1:6, labels = causes, las = 1, tick = FALSE, cex.axis = 0.85, font = 2)
+axis(3, at = 1:6, labels = markers, las = 1, tick = FALSE, cex.axis = 0.78, font = 2, line = -0.3)
+
+title(main = "Critical-Sample Biochemical Fingerprint Matrix (at Venous Glucose < 55 mg/dL)",
+      cex.main = 1.02, font.main = 2, line = 2.6)
+mtext("Blue = Anti-ketogenic insulin/IGF-2 effect (beta-OHB <= 2.7) | Orange = Elevated | Red = Pathognomonic Discriminator",
+      side = 1, line = 1.0, cex = 0.74, col = "#495057")
+```
+
+---
+
+## Clinical Presentation, Critical-Sample Triage, Reporting Templates, and Diagnostic Workflow {#sec-hypo-triage}
+
+### The Two-Group Clinical Framework: Ill/Medicated vs. Seemingly Well
+
+Once Whipple's triad is confirmed---or actively unfolding in the emergency department---the Endocrine Society framework divides patients into two distinct clinical strata that dictate the entire diagnostic trajectory [@cryer_2009]:
+
+1. **Ill or Medicated Patients:** In hospitalized or acutely unwell adults, hypoglycemia rarely reflects a primary islet-cell neoplasm. Instead, clinicians must first scrutinize **medications** (accidental dispensing errors, surreptitious sulfonylureas, adulterated herbal *jamu*, quinine, pentamidine, fluoroquinolones like gatifloxacin/levofloxacin, tramadol, $\beta$-blockers masking adrenergic symptoms, or excessive alcohol inhibiting hepatic gluconeogenesis during glycogen depletion) and **critical organ failure**. **Fulminant hepatic failure** destroys the liver's gluconeogenic and glycogenolytic machinery; **advanced CKD or hemodialysis** impairs both renal gluconeogenesis (which supplies up to 40% of fasting glucose) and renal insulin clearance; **sepsis** drives intense cytokine-mediated peripheral glucose utilization alongside impaired hepatic glucose output; **severe *Plasmodium falciparum* malaria** combines parasitic glucose consumption with quinine-triggered insulin hypersecretion [@who_malaria_2023]; and **primary or secondary adrenal insufficiency** removes permissive cortisol signaling needed for hepatic gluconeogenesis [@cuesta_2016; @cryer_2009].
+2. **Seemingly Well Patients:** When an otherwise healthy outpatient without diabetes, organ failure, or obvious offending drugs presents with recurrent Whipple-confirmed hypoglycemia, the differential narrows sharply to **endogenous hyperinsulinism** (insulinoma, Hirata autoimmune syndrome, NIPHS, post-bariatric hypoglycemia), **factitious/surreptitious drug exposure** (exogenous insulin or sulfonylureas/adulterated *jamu*), or an occult **IGF-2-secreting tumor (NICTH)** [@cryer_2009; @falconi_2016].
+
+### The "One Extra Tube Before D40%" Rule in Indonesian Emergency Departments
+
+The single highest-yield diagnostic intervention in non-diabetic hypoglycemia takes less than 30 seconds and costs virtually nothing. In Indonesian emergency departments, patients presenting with seizures, acute hemiparesis, or coma and a bedside glucometer reading of 28--38 mg/dL routinely receive an immediate bolus of **25--50 mL of 40% dextrose (D40%)** before venipuncture is completed. Although rapid rescue is mandatory, delaying dextrose by 15 seconds while inserting the IV cannula to withdraw **one extra venous tube (red/gold serum separator tube plus a gray-top sodium fluoride glucose tube)**---labeled clearly with the timestamp and *"HOLD/FREEZE SERUM FOR CRITICAL HYPOGLYCEMIA PANEL"*---preserves the entire biochemical diagnosis. Even in district hospitals lacking on-site insulin, C-peptide, or proinsulin assays, separated frozen serum ($-20^{\circ}\text{C}$) can be dispatched to a regional referral laboratory once the patient is stabilized, sparing the patient an inpatient 72-hour fast.
+
+### Structured Clinical Reporting & Consultation Templates
+
+::: {.panel-tabset}
+
+#### ED Critical-Sample Order & Whipple Audit
+
+```text
+EMERGENCY DEPARTMENT NON-DIABETIC HYPOGLYCEMIA AUDIT & CRITICAL SAMPLE NOTE
+===========================================================================
+1. WHIPPLE'S TRIAD VERIFICATION
+   - Symptoms/Signs at Event: [Autonomic: diaphoresis/tremor/palpitations] /
+     [Neuroglycopenic: confusion / seizure / GCS ___ / focal deficit]
+   - Capillary POC Glucose: ___ mg/dL at [HH:MM]
+   - Venous Plasma Glucose (Gray-Top NaF): ___ mg/dL (< 55 mg/dL confirmed? Y/N)
+   - Resolution Post-Dextrose: [Yes, GCS 15 within ___ min / No -> evaluate stroke/CNS]
+
+2. "ONE EXTRA TUBE BEFORE D40%" CRITICAL SAMPLE CHECKLIST (DRAWN AT [HH:MM])
+   [ ] Gray-top NaF tube: Venous plasma glucose
+   [ ] Red/Gold-top tube (on ice, centrifuge & freeze aliquot if referral):
+       Insulin, C-peptide, Proinsulin, Beta-hydroxybutyrate (or blood/urine ketones)
+   [ ] Extra serum/urine aliquot saved for: Sulfonylurea screen, Anti-insulin Ab,
+       Cortisol (if ill/hypotensive/hyponatremic), IGF-1 / IGF-2 (if large mass/HCC)
+
+3. RAPID ILL/MEDICATED vs. SEEMINGLY WELL TRIAGE
+   - Medications/Exposures: [Methimazole / Captopril / Clopidogrel / ALA / Quinine /
+     Herbal JAMU / Weight-loss pills / Family DM meds / Alcohol]
+   - Organ Failure/Infection Screen: [Liver / CKD-HD / Sepsis / Malaria / Adrenal]
+
+4. ACUTE RESCUE & MONITORING
+   - Thiamine 100 mg IV (prior to/with dextrose if malnourished or alcohol use)
+   - Dextrose: D40% 25-50 mL IV bolus -> D10W infusion if recurrent
+   - If recurrent hypoglycemia after D40% -> Suspect SU/Jamu -> Start Octreotide
+     50-100 mcg SC q6-8h + admit for >= 24-48 h serial POC glucose monitoring.
+```
+
+#### 72-Hour Fast / MMT Interpretation
+
+```text
+INPATIENT 72-HOUR FAST / MIXED-MEAL TEST BIOCHEMICAL INTERPRETATION
+===================================================================
+- Test Modality: [ ] Supervised 72-Hour Fast   [ ] 5-Hour Mixed-Meal Test (MMT)
+- Reason for Termination: [ ] Symptomatic venous glucose < 45-55 mg/dL at ___ hrs
+                          [ ] Completed 72 hrs / 5 hrs without Whipple's triad
+- Cognitive Audit: Neuroglycopenic signs documented? [Y/N] (MMSE drop >= 6 pts?)
+
+CRITICAL SAMPLE AT TERMINATION (Venous Glucose = ___ mg/dL [___ mmol/L]):
+- Serum Insulin:         ___ uU/mL   (Endocrine Society cutoff >= 3.0 uU/mL)
+- Serum C-Peptide:       ___ ng/mL   (Cutoff >= 0.6 ng/mL or >= 0.2 nmol/L)
+- Serum Proinsulin:      ___ pmol/L  (Cutoff >= 5.0 pmol/L)
+- Beta-Hydroxybutyrate:  ___ mmol/L  (Insulin/IGF-mediated if <= 2.7 mmol/L)
+- Insulin/C-Peptide Molar Ratio: (Ins x 6.945) / (C-Pep x 331) = ___ (>1.0 = IAS/Exog)
+- IV Glucagon 1 mg Test: Baseline ___ -> 30-min ___ mg/dL (Delta = +___ mg/dL; >=25 Pos)
+- Sulfonylurea/Meglitinide Screen: [Negative / Positive / Pending]
+- Anti-Insulin Autoantibodies:     [Negative / Positive (Titer: ___)]
+
+BIOCHEMICAL IMPRESSION:
+[ ] Endogenous hyperinsulinism (Insulinoma vs. NIPHS/PBH) -> Proceed to localization
+[ ] Insulin Autoimmune Syndrome (Hirata) -> Stop sulfhydryl drug; NO pancreatic imaging
+[ ] Exogenous insulin / Sulfonylurea exposure -> Toxicology & behavioral/safety plan
+[ ] Non-insulin-mediated -> Check IGF-2/IGF-1 (if beta-OHB <=2.7) or cortisol/organ panel
+```
+
+#### Insulinoma Localization & Pre-Op Plan
+
+```text
+SUSPECTED INSULINOMA LOCALIZATION & PERIOPERATIVE STABILIZATION PLAN
+====================================================================
+1. BIOCHEMICAL PREREQUISITE CONFIRMED?
+   [ ] Whipple's triad + Endogenous hyperinsulinism + Negative SU screen + Negative IAA
+   [ ] MEN 1 Screen (Required if age < 40, multifocal lesions, or family history):
+       Corrected Ca2+ ___ mg/dL, PTH ___ pg/mL, Prolactin ___ ng/mL
+
+2. STEPWISE LOCALIZATION (DO NOT IMAGE BEFORE BIOCHEMICAL PROOF)
+   - Step 1: Multiphasic Pancreatic-Protocol CT / Contrast MRI with DWI:
+     Result: [Hypervascular lesion ___ mm in Head/Body/Tail / Liver mets? / Occult]
+   - Step 2 (if CT/MRI negative or duct proximity needed): Endoscopic Ultrasound (EUS)
+     Distance from main pancreatic duct: ___ mm (enucleation feasible if > 2-3 mm)
+   - Step 3 (if occult/multifocal): 68Ga-Exendin-4 GLP-1R PET/CT (benign) or
+     68Ga-DOTATATE PET/CT (malignant/metastatic) or SACST (regionalize artery)
+
+3. PREOPERATIVE MEDICAL BRIDGE (STOP SEVERE HYPOGLYCEMIA)
+   - Nutrition: Small frequent complex-carbohydrate + protein meals q3-4h (+ bedtime cornstarch)
+   - First-Line Drug: Diazoxide 150-300 mg/day PO div BID-TID (titrate to 600 mg/day)
+     + Hydrochlorothiazide 25 mg/day (edema prophylaxis + synergistic hyperglycemia)
+   - Alternative (Indonesia/Diazoxide unavailable): Inpatient test dose Octreotide
+     50 mcg SC with q1h glucose x 6h (WATCH FOR PARADOXICAL HYPOGLYCEMIA!) ->
+     if glycemic rise confirmed, continue SC q8h or transition to Octreotide LAR.
+   - Surgical Plan: Laparoscopic/robotic enucleation vs. distal pancreatectomy.
+```
+
+#### Hirata IAS / PBH / NICTH Consult Note
+
+```text
+SPECIALIZED NON-INSULINOMA HYPOGLYCEMIA CONSULTATION NOTE
+=========================================================
+[A] INSULIN AUTOIMMUNE SYNDROME (HIRATA DISEASE)
+    - Offending Sulfhydryl Drug Identified: [Methimazole / Captopril / ALA / Clopidogrel]
+    - Immediate Action: DISCONTINUE offending agent permanently; if Graves' disease,
+      switch to radioactive iodine (RAI) or thyroidectomy (beta-blocker bridge).
+    - Glycemic Control: Low-glycemic-index small frequent meals + Acarbose 50 mg TID
+      with first bite; Prednisone 30-40 mg/day (taper over 2-3 mo) if recurrent severe
+      episodes; consider Rituximab/plasmapheresis if steroid-refractory.
+
+[B] POST-BARIATRIC HYPOGLYCEMIA (PBH) / NIPHS
+    - Anatomy & Timing: [RYGB / Sleeve] ___ yrs ago; nadir 1-3 hrs post-high-carb meal.
+    - Step 1 (Mandatory): Strict MNT (eliminate simple sugars, <= 30 g complex carbs/meal,
+      pair with high protein/healthy fat/fiber, separate fluids by 30 min).
+    - Step 2: Acarbose 25-100 mg PO with each meal (titrate for GI tolerance).
+    - Step 3 (Refractory): Octreotide 50-100 mcg SC pre-meal / Diazoxide / Nifedipine.
+
+[C] NON-ISLET CELL TUMOR HYPOGLYCEMIA (NICTH -- BIG IGF-2)
+    - Primary Tumor: [Massive HCC ___ cm / Pleural Solitary Fibrous Tumor / Sarcoma]
+    - Labs: Insulin < 3, C-peptide < 0.6, Beta-OHB <= 2.7, IGF-2/IGF-1 ratio = ___ (>10)
+    - Definitive: Surgical resection / debulking / TACE (for HCC).
+    - Medical Bridge: Prednisone 30-60 mg/day PO (suppresses Big IGF-2 + boosts
+      gluconeogenesis) +/- recombinant GH if refractory; avoid over-reliance on IV D10W.
+```
+
+:::
+
+### Master Diagnostic Workflow
+
+The diagnostic sequence below consolidates the Endocrine Society evaluation pathway into four rapid decision columns, emphasizing the mandatory Whipple gate and immediate triage between ill/medicated patients and seemingly well adults [@cryer_2009].
+
+```{mermaid}
+flowchart LR
+  A["Suspected Non-DM<br/>Hypoglycemia"] --> B{"Whipple's Triad?<br/>Symptoms + Venous<br/>Glu < 55 + Relief"}
+  B -- "No" --> C["Stop Endocrine Workup<br/>Rule Out Artifact<br/>or Anxiety Mimic"]
+  B -- "Yes" --> D{"Clinical Stratum<br/>History & Exam"}
+
+  D -- "Ill or Medicated" --> E["Evaluate Drugs, Organ<br/>Failure, Sepsis, Malaria<br/>or Adrenal Deficit"]
+  D -- "Seemingly Well" --> F["Draw Critical Sample<br/>at Glu < 55 mg/dL<br/>(Spont / 72h Fast / MMT)"]
+
+  F --> G["High Ins + High C-Pep<br/>Low Beta-OHB <= 2.7"]
+  F --> H["High Ins + Low C-Pep<br/>Low Beta-OHB <= 2.7"]
+  F --> I["Low Ins + Low C-Pep<br/>Assess Beta-OHB"]
+
+  G --> J["SU Pos -> SU/Jamu<br/>IAA Pos -> Hirata IAS<br/>Both Neg -> Insulinoma/PBH"]
+  H --> K["Exogenous Insulin<br/>(Factitious or Error)<br/>Check Analog Assay"]
+  I --> L["Beta-OHB <= 2.7 -> NICTH<br/>(Check IGF-2/IGF-1 >10)<br/>Beta-OHB >2.7 -> Non-Ins"]
+```
+
+---
+
+## Classification Matrices: Master Critical-Sample Biochemical Table {#sec-hypo-classification}
+
+Interpreting a critical sample requires evaluating all analytes *simultaneously* at the exact moment venous plasma glucose is $< 55\ \text{mg/dL}$ ($3.0\ \text{mmol/L}$). Interpreting serum insulin in isolation is perilous: an insulin value of $4.5\ \mu\text{U/mL}$ falls inside the "normal" overnight fasting reference range printed on laboratory reports, yet when plasma glucose is 42 mg/dL, that same $4.5\ \mu\text{U/mL}$ is grossly abnormal because healthy $\beta$-cells should have suppressed insulin below $3.0\ \mu\text{U/mL}$ [@cryer_2009; @falconi_2016]. @tbl-critical-sample-master summarizes the seven classic biochemical phenotypes derived from the Endocrine Society guidelines, expanded to include Indonesian clinical realities such as *jamu*-associated sulfonylurea toxicity and HCC-driven NICTH.
+
+| Etiologic Category (at Venous Glucose < 55 mg/dL)^a^ | Insulin ($\mu\text{U/mL}$) & C-Peptide (ng/mL)^b^ | Proinsulin (pmol/L) & $\beta$-OHB (mmol/L) | Glucagon 1 mg IV ($\Delta$ Glucose) | Anti-Insulin Ab & SU/Glinide Screen | Key Pathophysiologic & Clinical Signature |
+|---|---|---|---|---|---|
+| **Insulinoma** | Ins $\ge 3.0$; C-Pep $\ge 0.6$ (Molar ratio $< 1.0$) | Proins $\ge 5.0$; $\beta$-OHB $\le 2.7$ | $\ge 25\ \text{mg/dL}$ ($\ge 1.4\ \text{mmol/L}$) | Both Negative | Autonomous $\beta$-cell PanNET; predominantly fasting (15--20% postprandial); weight gain common |
+| **Sulfonylurea / Meglitinide (incl. Illicit *Jamu*)** | Ins $\ge 3.0$; C-Pep $\ge 0.6$ (Molar ratio $< 1.0$) | Proins $\ge 5.0$; $\beta$-OHB $\le 2.7$ | $\ge 25\ \text{mg/dL}$ | IAA Negative; **SU Screen Positive** | Biochemically mimics insulinoma; prolonged relapse 24--72 h; requires octreotide rescue |
+| **Exogenous Insulin (*Factitious* / Error)** | Ins $\gg 3.0$^c^; **C-Pep $< 0.6$ (often $< 0.2$)** | Proins $< 5.0$; $\beta$-OHB $\le 2.7$ | $\ge 25\ \text{mg/dL}$ | IAA Neg (or low Pos); SU Neg | Pharmaceutical insulin lacks C-peptide; synthetic analogs may read falsely low on standard assays^c^ |
+| **Hirata Autoimmune Syndrome (IAS)** | **Ins $\gg 100$ (100--1,000+)**; C-Pep $\ge 0.6$ (**Ratio $> 1.0$**) | Proins $\gg 5.0$; $\beta$-OHB $\le 2.7$ | $\ge 25\ \text{mg/dL}$ | **IAA Strongly Positive**; SU Neg | Asian HLA-DR4 + sulfhydryl drug (methimazole, captopril, ALA, clopidogrel); antibody-bound depot |
+| **NIPHS & Post-Bariatric Hypoglycemia (PBH)** | Ins $\ge 3.0$; C-Pep $\ge 0.6$ (postprandial nadir) | Proins $\ge 5.0$; $\beta$-OHB $\le 2.7$ | $\ge 25\ \text{mg/dL}$ (if tested) | Both Negative | Exaggerated post-meal GLP-1/insulin surge 1--3 h after RYGB (PBH) or diffuse islet hypertrophy (NIPHS) |
+| **NICTH (*Big IGF-2* Tumor)** | **Ins $< 3.0$**; **C-Pep $< 0.6$** | Proins $< 5.0$; **$\beta$-OHB $\le 2.7$ (Low!)** | **$\ge 25\ \text{mg/dL}$** | Both Negative (**IGF-2/IGF-1 $> 10$**) | Massive HCC or pleural/retroperitoneal solitary fibrous tumor; insulin-like signaling with zero insulin |
+| **Non-Insulin-Mediated (Adrenal / Alcohol / Liver / Sepsis)** | Ins $< 3.0$; C-Pep $< 0.6$ | Proins $< 5.0$; **$\beta$-OHB $> 2.7$ (High!)** | **$< 25\ \text{mg/dL}$** (depleted glycogen) | Both Negative | Intact ketogenesis; check morning/stress cortisol, liver/renal panel, lactate, malaria smear |
+
+: Master seven-row Endocrine Society critical-sample interpretation matrix for adult non-diabetic hypoglycemia [@cryer_2009; @bodnar_2014; @cappellani_2020]. ^a^All cutoffs apply strictly when simultaneous venous plasma glucose is $< 55\ \text{mg/dL}$ ($3.0\ \text{mmol/L}$); in severe CKD (eGFR $< 30\ \text{mL/min/1.73 m}^2$), C-peptide and proinsulin cutoffs lose specificity due to reduced renal clearance. ^b^SI conversions: Insulin $3.0\ \mu\text{U/mL} \approx 18\text{--}21\ \text{pmol/L}$; C-peptide $0.6\ \text{ng/mL} \approx 0.2\ \text{nmol/L}$ ($200\ \text{pmol/L}$). ^c^Some modern monoclonal insulin assays fail to detect synthetic analogs (glargine, detemir, aspart, lispro), yielding falsely low insulin alongside low C-peptide and low $\beta$-OHB. {#tbl-critical-sample-master .striped .hover tbl-colwidths="[18,18,16,14,16,18]"}
+
+---
+
+## Localization Modalities for Insulinoma and Fasting vs. Postprandial Subtypes {#sec-hypo-subtypes}
+
+### Stepwise Anatomical and Functional Localization of Insulinoma
+
+A cardinal rule of endocrine oncology bears repeating: **never perform pancreatic imaging to "rule in" an insulinoma before endogenous hyperinsulinism is biochemically proven.** Non-functioning pancreatic incidentalomas occur in 1--2% of adults on high-resolution cross-sectional imaging, and operating on an incidental nodule in a patient with factitious hypoglycemia or Hirata disease is an avoidable surgical tragedy [@cryer_2009; @falconi_2016].
+
+Once biochemical endogenous hyperinsulinism (with negative sulfonylurea and anti-insulin antibody screens) is established, localization proceeds in a structured, tiered fashion (@tbl-insulinoma-localization). Over 90% of insulinomas are solitary, benign, intrapancreatic lesions measuring $< 2\ \text{cm}$ (often 8--15 mm) that are notoriously difficult to visualize on routine single-phase CT [@placzkowski_2009; @falconi_2016]. Note that detailed endosonographic procedural techniques are covered in the dedicated EUS chapter (`eus.qmd`), and comprehensive surveillance/genetics of Multiple Endocrine Neoplasia type 1 (MEN 1)---which accounts for 5--10% of insulinomas and must be screened in any patient with multifocal tumors, recurrence, or age $< 40$ years---are addressed in the NETs and MEN chapter (`nets_men_aps.qmd`).
+
+| Localization Modality | Reported Sensitivity | Primary Clinical Role & Biological Target | Key Strengths | Limitations & Indonesian Access Reality |
+|---|---|---|---|---|
+| **Multiphasic Pancreatic CT** (arterial + portal venous) | 70--80% | Mandatory first-line noninvasive screen; detects hypervascular arterial-phase enhancing nodules | Widely available; defines vascular invasion, liver metastases, and surgical anatomy | Misses sub-centimeter (< 10 mm) or isodense tumors; ionizing radiation |
+| **Contrast-Enhanced Pancreatic MRI + DWI** | 80--85% | Preferred radiation-free first-line alternative (especially young/pregnant patients or equivocal CT) | Superior soft-tissue contrast; high signal on T2/DWI; maps pancreatic duct relationship | Longer scan time; motion artifact; lower availability outside referral hospitals |
+| **Endoscopic Ultrasound (EUS)** | **85--95%** (highest anatomical yield) | Second-line modality when CT/MRI is negative, or pre-op mapping of pancreatic head lesions (see `eus.qmd`) | Detects 3--5 mm lesions; measures exact distance to main pancreatic duct; allows FNA/biopsy | Operator-dependent; lower sensitivity in pancreatic tail; infeasible post-RYGB |
+| **$^{68}\text{Ga}$-DOTATATE PET/CT** | 30--60% (benign); **> 85% (malignant)** | Staging metastatic/aggressive insulinomas and selecting candidates for $^{177}\text{Lu}$-DOTATATE PRRT | Targets SSTR2 receptors; identifies occult nodal/hepatic metastases | Benign insulinomas frequently lack SSTR2 (false-negative scan is common!) |
+| **$^{68}\text{Ga}$-Exendin-4 PET/CT** | **93--98%** | Gold-standard functional imaging for occult benign insulinomas missed by CT/MRI/EUS | Benign insulinomas densely overexpress **GLP-1 receptors** (> 90%); detects tiny tumors | Restricted to select global/regional research centers; rare false negatives in malignant NETs |
+| **Selective Arterial Calcium Stimulation Test (SACST)** | 85--95% (regionalization) | Invasive third-line regionalization when all imaging is negative or to distinguish focal insulinoma vs. diffuse NIPHS | Intra-arterial $\text{Ca}^{2+}$ into splenic, SMA, and GDA triggers $\ge 2$-fold hepatic vein insulin surge | Regionalizes vascular territory (head vs. body/tail) rather than pinpoint tumor; invasive IR procedure |
+
+: Comparative performance of anatomical, nuclear, and invasive localization modalities for biochemically confirmed insulinoma [@falconi_2016; @luo_2016; @boss_2022; @hofland_2023]. {#tbl-insulinoma-localization .striped .hover tbl-colwidths="[18,14,22,23,23]"}
+
+### Fasting vs. Postprandial Hypoglycemia: Breaking the Classic Textbook Dogma
+
+Historically, clinicians rigidly separated hypoglycemia into "fasting" (assumed to be organic, such as insulinoma) versus "postprandial" (assumed to be benign "reactive" hypoglycemia). Contemporary cohort data have dismantled this binary oversimplification: **up to 15--20% of patients with pathologically proven insulinoma present predominantly or exclusively with postprandial hypoglycemia** [@placzkowski_2009; @falconi_2016]. @tbl-fasting-postprandial contrasts these clinical phenotypes to guide dynamic test selection.
+
+| Clinical Dimension | Predominantly Fasting Hypoglycemia | Predominantly Postprandial Hypoglycemia (1--5 h Post-Meal) | Diagnostic Implication |
+|---|---|---|---|
+| **Classic Etiologies** | Insulinoma (~80%), NICTH, adrenal insufficiency, severe liver/renal failure, alcohol, surreptitious SU/insulin | Post-bariatric hypoglycemia (PBH), NIPHS, Hirata autoimmune syndrome (IAS), **insulinoma (~15--20%)** | Timing narrows probability but NEVER excludes insulinoma or exogenous drug use |
+| **Typical Symptom Profile** | Insidious neuroglycopenia (morning confusion, personality change, seizures) + progressive weight gain (defensive eating) | Rapid autonomic surge (sweating, tremor, tachycardia) followed by neuroglycopenia 1--3 h after high-glycemic meals | Severe neuroglycopenia (syncope, seizures) strongly favors organic hyperinsulinism over benign dumping |
+| **Preferred Provocative Test** | **Supervised 72-Hour Fast** (captures ~75% of insulinomas by 24 h, ~93--98% by 48 h, ~99% by 72 h) | **5-Hour Mixed-Meal Test (MMT)** replicating patient's trigger meal; add 72-h fast if MMT negative or insulinoma suspected | **NEVER use a 75 g OGTT** to diagnose reactive hypoglycemia ($\ge 10\%$ of healthy adults dip $< 50\ \text{mg/dL}$!) |
+| **Pathophysiologic Driver** | Unsuppressed basal insulin secretion (or *Big IGF-2* / failed gluconeogenesis) during caloric absence | Exaggerated incretin (GLP-1) surge driving late insulin overshoot (PBH/NIPHS) or delayed antibody-insulin dissociation (IAS) | Guides targeted therapy: surgery/diazoxide (fasting insulinoma) vs. low-GI diet/acarbose (PBH/IAS) |
+
+: Comparison of fasting versus postprandial adult non-diabetic hypoglycemia syndromes [@cryer_2009; @placzkowski_2009; @salehi_2018]. {#tbl-fasting-postprandial .striped .hover tbl-colwidths="[18,27,27,28]"}
+
+---
+
+## Quantitative Hypoglycemia Assessment and Four Worked Bedside Equations {#sec-hypo-equations}
+
+Four bedside quantitative checks transform raw laboratory numbers into definitive diagnostic and therapeutic decisions.
+
+### Equation 1: Insulin-to-C-Peptide Molar Ratio (Hirata Autoimmune Syndrome vs. Insulinoma)
+
+Because pancreatic $\beta$-cells secrete insulin and C-peptide in a 1:1 molar ratio while the liver rapidly clears insulin ($t_{1/2} \approx 5\ \text{min}$) and the kidneys slowly clear C-peptide ($t_{1/2} \approx 25\ \text{min}$), the peripheral molar ratio of insulin to C-peptide in healthy individuals and insulinoma patients is always **$< 1.0$**. Conversely, when autoantibodies trap circulating insulin (Hirata IAS) or exogenous insulin is injected without C-peptide, the molar ratio reverses to **$> 1.0$** [@cappellani_2020].
+
+$$\text{Insulin (pmol/L)} = \text{Insulin }(\mu\text{U/mL}) \times 6.945$$
+
+$$\text{C-Peptide (pmol/L)} = \text{C-Peptide (ng/mL)} \times 331$$
+
+$$\text{Insulin/C-Peptide Molar Ratio} = \frac{\text{Insulin (pmol/L)}}{\text{C-Peptide (pmol/L)}}$$
+
+- **Worked Clinical Example (Methimazole-Induced Hirata Disease):** A 39-year-old Indonesian woman treated with methimazole for Graves' disease develops diaphoresis and confusion 3 hours after lunch. Critical-sample venous glucose is $41\ \text{mg/dL}$, serum insulin is $420\ \mu\text{U/mL}$, and C-peptide is $3.5\ \text{ng/mL}$.
+  1. Convert insulin to SI molar units: $420 \times 6.945 = 2,916.9\ \text{pmol/L}$ ($\approx 2,917\ \text{pmol/L}$).
+  2. Convert C-peptide to SI molar units: $3.5 \times 331 = 1,158.5\ \text{pmol/L}$ ($\approx 1,159\ \text{pmol/L}$).
+  3. Compute the molar ratio: $2,916.9 / 1,158.5 = \mathbf{2.52}$ (**$> 1.0$**).
+  4. **Contrast with Insulinoma:** In an insulinoma patient with insulin $16\ \mu\text{U/mL}$ ($111.1\ \text{pmol/L}$) and C-peptide $3.1\ \text{ng/mL}$ ($1,026.1\ \text{pmol/L}$), the molar ratio is $111.1 / 1,026.1 = \mathbf{0.11}$ (**$< 1.0$**).
+  5. **Clinical Decision:** A molar ratio of $2.52$ alongside elevated C-peptide virtually confirms **insulin autoantibody trapping (Hirata IAS)** before the anti-insulin antibody titer even returns---preventing an unnecessary pancreatic CT or EUS.
+
+### Equation 2: Complete Endocrine Society Critical-Sample Cutoff Audit
+
+Every single parameter must be verified against the Endocrine Society threshold *simultaneously* at confirmed venous hypoglycemia [@cryer_2009].
+
+- **Worked Clinical Example (Supervised Fast Termination at Hour 22):** A 48-year-old non-diabetic man develops diplopia and slurred speech at hour 22 of a supervised inpatient fast.
+  1. **Venous Plasma Glucose:** $44\ \text{mg/dL}$ ($2.44\ \text{mmol/L}$) $\longrightarrow$ Meets $< 55\ \text{mg/dL}$ gate (**PASS**).
+  2. **Serum Insulin:** $11\ \mu\text{U/mL}$ ($11 \times 6.945 = 76.4\ \text{pmol/L}$) $\longrightarrow$ Exceeds $\ge 3.0\ \mu\text{U/mL}$ ($\ge 18\ \text{pmol/L}$) (**INAPPROPRIATELY ELEVATED**).
+  3. **Serum C-Peptide:** $2.4\ \text{ng/mL}$ ($2.4 \times 331 = 794.4\ \text{pmol/L} = 0.79\ \text{nmol/L}$) $\longrightarrow$ Exceeds $\ge 0.6\ \text{ng/mL}$ ($\ge 0.2\ \text{nmol/L}$) (**ENDOGENOUS**).
+  4. **Serum Proinsulin:** $18\ \text{pmol/L}$ $\longrightarrow$ Exceeds $\ge 5.0\ \text{pmol/L}$ (**$\beta$-CELL HYPERSECRETION**).
+  5. **$\beta$-Hydroxybutyrate:** $0.4\ \text{mmol/L}$ $\longrightarrow$ Meets $\le 2.7\ \text{mmol/L}$ (**ANTI-KETOGENIC INSULIN EFFECT**).
+  6. **Glucagon 1 mg IV Challenge:** Glucose rises from $44\ \text{mg/dL}$ to $82\ \text{mg/dL}$ at 30 min; $\Delta\text{Glucose} = 82 - 44 = \mathbf{+38\ \text{mg/dL}}$ ($\ge 25\ \text{mg/dL}$ $\longrightarrow$ **PRESERVED HEPATIC GLYCOGEN**).
+  7. **Molar Ratio & Exclusions:** $76.4 / 794.4 = 0.096$ ($< 1.0$); sulfonylurea screen negative; anti-insulin antibodies negative.
+  8. **Verdict:** Definite **endogenous hyperinsulinism** (insulinoma vs. NIPHS); proceed directly to multiphasic pancreatic CT/MRI.
+
+### Equation 3: Sulfonylurea / Illicit *Jamu* Overdose D10W Maintenance and Octreotide Rescue Math
+
+Repeated bolus injections of D40% IV in sulfonylurea-induced hypoglycemia trigger a vicious physiological cycle: each abrupt hyperglycemic spike ($> 200\ \text{mg/dL}$) further depolarizes sulfonylurea-primed pancreatic $\beta$-cells, provoking massive rebound insulin release and deeper recurrent hypoglycemia 2--4 hours later [@fasano_2008; @glatstein_2012].
+
+$$\text{GIR (mg/kg/min)} = \frac{\text{Dextrose Concentration (mg/mL)} \times \text{Infusion Rate (mL/hr)}}{60 \times \text{Body Weight (kg)}}$$
+
+- **Worked Clinical Example (Occult Glibenclamide in *Jamu Pegal Linu*):** A 60 kg non-diabetic man arrives comatose (venous glucose $31\ \text{mg/dL}$). He receives three separate 50 mL boluses of D40% IV over 6 hours (each 50 mL D40% = $20\ \text{g}$ dextrose), yet relapses to $38\ \text{mg/dL}$ every 2--3 hours.
+  1. **Stop repeated D40% spikes** once awake; initiate continuous **D10W** ($100\ \text{mg/mL}$) at $100\ \text{mL/hr}$ ($10\ \text{g/hr}$).
+  2. **Verify Glucose Infusion Rate (GIR):** $\text{GIR} = (100 \times 100) / (60 \times 60) = 10,000 / 3,600 = \mathbf{2.78\ \text{mg/kg/min}}$. Titrate D10W ($75\text{--}150\ \text{mL/hr}$) to hold blood glucose smoothly between **100--180 mg/dL** (avoiding hyperglycemic surges $> 200\ \text{mg/dL}$).
+  3. **Administer Pharmacologic Antidote:** Give **Octreotide 50--100 mcg SC (or IV)** immediately and repeat **every 6--8 hours** for 24--48 hours [@fasano_2008]. Octreotide binds $\beta$-cell somatostatin receptors (SSTR2/5) to inhibit voltage-gated $\text{Ca}^{2+}$ influx *downstream* of the sulfonylurea-blocked $K_{\text{ATP}}$ channel, shutting down insulin exocytosis directly.
+  4. **Mandatory Observation Rule:** Observe the patient off IV dextrose for **at least 24 hours after the last octreotide dose** before discharge because glibenclamide's active metabolites persist for 24--72 hours (even longer in CKD).
+
+### Equation 4: NICTH IGF-2 to IGF-1 Ratio Verification
+
+In NICTH, total serum IGF-2 concentrations frequently fall within the upper-normal laboratory reference range because standard immunoassays variably capture incompletely processed *Big IGF-2*; the diagnostic breakthrough comes from calculating the **IGF-2/IGF-1 ratio**, which surges dramatically as *Big IGF-2* suppresses pituitary GH and hepatic IGF-1 production [@bodnar_2014].
+
+$$\text{IGF-2 / IGF-1 Ratio} = \frac{\text{Total Serum IGF-2 (ng/mL)}}{\text{Serum IGF-1 (ng/mL)}} \quad (\text{Normal} \approx 3\text{:}1;\ \text{NICTH} > 10)$$
+
+- **Worked Clinical Example (Massive HCC with Hypoketotic Hypoglycemia):** A 58-year-old man with a 16-cm hepatocellular carcinoma experiences recurrent fasting glucose nadirs of $38\ \text{mg/dL}$. Critical sample reveals insulin $< 1.0\ \mu\text{U/mL}$, C-peptide $< 0.2\ \text{ng/mL}$, $\beta$-OHB $0.3\ \text{mmol/L}$ (paradoxically suppressed!), serum IGF-1 $42\ \text{ng/mL}$ (low), and serum IGF-2 $680\ \text{ng/mL}$ (within normal lab range 280--730 ng/mL).
+  1. Calculate ratio: $680 / 42 = \mathbf{16.19}$ ($\approx \mathbf{16.2}$).
+  2. **Interpretation:** Despite a "normal" absolute IGF-2 concentration, an **IGF-2/IGF-1 ratio $> 10$** combined with hypoinsulinemic, hypoketotic hypoglycemia ($\beta$-OHB $\le 2.7\ \text{mmol/L}$) is virtually diagnostic of **NICTH** [@bodnar_2014].
+
+---
+
+## Evidence-Based Acute Rescue and Etiology-Specific Management Protocols {#sec-hypo-management}
+
+### Immediate Emergency Stabilization
+
+1. **Secure the Critical Sample First (15-Second Rule):** Draw one gray-top (NaF) venous glucose tube and one extra serum tube *before* infusing dextrose in every unexplained non-diabetic hypoglycemia presentation.
+2. **Thiamine Before (or With) Dextrose in Vulnerable Hosts:** In malnourished patients, chronic alcohol users, or cirrhotic patients, administer **Thiamine 100 mg IV** immediately before or alongside glucose to prevent precipitating acute Wernicke encephalopathy [@harrison_2022; @marino].
+3. **Controlled Glycemic Rescue:**
+   - **Conscious, able to swallow safely:** 15--20 g rapid oral carbohydrate (glucose tablets, sweet tea/juice), recheck capillary glucose in 15 minutes, followed by a complex carbohydrate + protein snack.
+   - **Altered mental status, seizure, or NPO:** Administer **D40% 25--50 mL IV** (10--20 g dextrose, standard in Indonesian EDs; equivalent to D50W 25--50 mL or D10W 150--250 mL infused over 5--10 minutes). Recheck glucose at 15 minutes. Avoid pushing repeated boluses of D40% if hypoglycemia recurs; instead, start continuous **D10W infusion** and investigate for sulfonylurea poisoning, insulinoma, or liver failure.
+   - **No IV access:** **Glucagon 1 mg IM/SC** (note: ineffective in glycogen-depleted alcoholics, cirrhotics, or starved patients, and carries a risk of **rebound reactive hypoglycemia** in insulinoma patients!).
+4. **Serial Observation Window:** Admit for **24--72 hours** whenever sulfonylurea/*jamu* ingestion, long-acting exogenous insulin, advanced CKD, severe liver failure, or suspected insulinoma is present.
+
+### Etiology-Specific Definitive and Bridging Therapies
+
+- **Insulinoma:**
+  - **Curative Surgical Resection:** Laparoscopic or robotic **enucleation** (when the lesion is benign, $< 2\ \text{cm}$, and $> 2\text{--}3\ \text{mm}$ from the main pancreatic duct) or formal partial pancreatectomy cures $> 90\%$ of sporadic benign insulinomas [@placzkowski_2009; @falconi_2016].
+  - **Preoperative / Unresectable Medical Bridge:** Frequent small meals rich in complex carbohydrates (plus uncooked cornstarch at bedtime for nocturnal hypoglycemia). **Diazoxide** (3--8 mg/kg/day PO, typically 150--600 mg/day divided BID--TID) is first-line pharmacotherapy; it directly opens $\beta$-cell $K_{\text{ATP}}$ channels, hyperpolarizing the cell membrane and halting insulin exocytosis (effective in ~60% of cases) [@falconi_2016; @hofland_2023]. Always co-prescribe a **thiazide diuretic** (e.g., hydrochlorothiazide 25--50 mg/day) to counter diazoxide's potent renal sodium/water retention and leverage thiazide's synergistic inhibition of insulin release; counsel patients about reversible hypertrichosis.
+  - **Somatostatin Analogs (Octreotide / Lanreotide):** Useful in SSTR2-positive or malignant insulinomas---and pragmatically vital in Indonesia where diazoxide is unavailable---**but NEVER start long-acting depot octreotide/lanreotide blindly!** Always administer a supervised inpatient test dose of short-acting **octreotide 50 mcg SC** with hourly glucose monitoring for 6 hours: if the tumor lacks SSTR2 receptors, octreotide suppresses normal $\alpha$-cell glucagon and pituitary GH while failing to suppress tumor insulin, triggering severe **paradoxical hypoglycemia** [@hofland_2023].
+  - **Malignant / Metastatic Insulinoma (~10%):** **Everolimus 10 mg/day PO** (mTOR inhibitor) exerts dual anti-proliferative and direct anti-hypoglycemic effects (inhibiting insulin synthesis and inducing peripheral insulin resistance); $^{177}\text{Lu}$-DOTATATE PRRT, hepatic arterial embolization, and pasireotide provide additional control in refractory disease [@hofland_2023].
+- **Insulin Autoimmune Syndrome (Hirata Disease):**
+  - **Discontinue the Offending Sulfhydryl Drug Immediately:** Stopping methimazole, captopril, clopidogrel, or ALA induces spontaneous remission within **3--6 months** in ~80% of patients as autoantibody titers decay [@uchigata_2010; @cappellani_2020]. For Graves' disease patients on methimazole, switch immediately to $\beta$-blockers plus definitive radioactive iodine (RAI) or thyroidectomy (avoid propylthiouracil, which can occasionally cross-trigger IAS).
+  - **Dietary & Pharmacologic Stabilization:** Small, frequent low-glycemic-index meals paired with **acarbose 25--100 mg PO** at the first bite of each meal (blunts postprandial glucose spikes, preventing the massive insulin surge that loads the antibody reservoir). For frequent, disabling, or neuroglycopenic attacks, administer **prednisone 30--60 mg/day** (tapered over 2--3 months); reserve **rituximab**, azathioprine, or therapeutic plasmapheresis for steroid-refractory life-threatening cases [@cappellani_2020].
+- **Post-Bariatric Hypoglycemia (PBH) & NIPHS:**
+  - **Medical Nutrition Therapy (Cornerstone, > 75% response):** Eliminate all simple sugars and sweetened beverages; eat 5--6 small meals daily capped at $\le 30\ \text{g}$ complex low-GI carbohydrates paired with high protein, healthy fats, and soluble fiber; separate liquids from solids by 30 minutes to slow gastric pouch emptying [@salehi_2018].
+  - **First-Line Drug:** **Acarbose 25--100 mg PO** with meals (slows $\alpha$-glucosidase starch digestion, blunting the postprandial GLP-1 and insulin spike).
+  - **Second-Line / Refractory Options:** Octreotide (50--100 mcg SC before meals or LAR), diazoxide, calcium channel blockers (nifedipine/verapamil), or investigational GLP-1 receptor antagonists (**avexitide**). Avoid routine distal pancreatectomy for PBH given high relapse rates and surgical morbidity; gastrostomy tube placement into the remnant stomach or surgical bypass reversal is reserved for extreme refractory neuroglycopenia [@salehi_2018].
+- **Non-Islet Cell Tumor Hypoglycemia (NICTH):**
+  - **Definitive Therapy:** Complete surgical resection of the solitary fibrous tumor or mesenchymal mass cures hypoglycemia instantaneously. For unresectable massive HCC, debulking or locoregional therapy (TACE, radioembolization, systemic therapy) reduces *Big IGF-2* burden.
+  - **Medical Therapy:** **Prednisone 30--60 mg/day PO** (or equivalent dexamethasone) is the most effective medical agent; glucocorticoids directly suppress tumor *Big IGF-2* synthesis, restore normal IGFBP-3 binding dynamics, and stimulate hepatic gluconeogenesis [@bodnar_2014]. If glucocorticoids alone fail, add low-dose recombinant **growth hormone** (stimulates IGFBP-3 and acid-labile subunit to trap *Big IGF-2* in inactive 150-kDa complexes, though caution is warranted regarding tumor growth) or continuous glucagon infusion.
+
+---
+
+## Complex Clinical Syndromes, Special Populations, and Indonesian Ward/ED Pitfalls {#sec-hypo-pitfalls}
+
+### Artifactual Hypoglycemia (Pseudohypoglycemia)
+
+Before diagnosing true hypoglycemia in an **asymptomatic** patient with a shockingly low venous glucose (e.g., 25--40 mg/dL) and **no Whipple's triad**, rule out **artifactual (pseudo)hypoglycemia** [@cryer_2009; @PK_2018]. Two classic mechanisms occur on internal medicine wards:
+
+1. **In Vitro Glycolysis (Leukocytosis / Polycythemia):** In patients with extreme leukocytosis (chronic myeloid leukemia, acute leukemia with WBC $> 50\text{--}100 \times 10^9/\text{L}$, or severe leukemoid reactions) or polycythemia vera, metabolically active blood cells continue consuming glucose inside the collection tube while it waits on the ward or in the laboratory prior to centrifugation. **Clue & Fix:** The patient is completely lucid and asymptomatic; immediately repeat glucose using a **sodium fluoride/potassium oxalate (gray-top) tube placed on ice** and processed promptly, or verify with a bedside capillary/arterial blood gas analyzer.
+2. **Peripheral Capillary Underestimation (Raynaud Phenomenon / Acrocyanosis / Shock):** Conversely, in systemic sclerosis with Raynaud phenomenon, severe peripheral arterial disease, or vasopressor-dependent shock, sluggish digital capillary transit allows local tissues to extract excess glucose before fingerstick sampling. **Clue & Fix:** Fingerstick glucometer reads 35 mg/dL while the patient feels fine; simultaneous **venous plasma glucose** is completely normal (95 mg/dL).
+
+### Severe *Plasmodium falciparum* Malaria and Quinine Therapy
+
+In malaria-endemic provinces of eastern Indonesia (Papua, NTT, Maluku), hypoglycemia is a major lethal complication of severe *P. falciparum* infection, especially in pregnant women and children [@who_malaria_2023]. Pathogenesis is multifactorial: high-parasitemia erythrocytes consume glucose rapidly, hepatic gluconeogenesis is suppressed by inflammatory cytokines and impaired microcirculation, and---crucially---intravenous **quinine** directly blocks pancreatic $\beta$-cell $K_{\text{ATP}}$ channels, triggering severe **iatrogenic hyperinsulinemic hypoglycemia** [@who_malaria_2023]. Transitioning first-line severe malaria therapy from quinine to **intravenous artesunate** dramatically lowers hypoglycemia incidence, yet clinicians must still check blood glucose every 4--6 hours in every severe malaria admission and recognize that new coma or seizures during malaria treatment may represent neuroglycopenia rather than cerebral malaria alone.
+
+### Factitious Hypoglycemia and the Synthetic Insulin Analog Assay Trap
+
+Factitious (surreptitious) hypoglycemia most often affects healthcare workers (nurses, pharmacists, medical trainees) or relatives of insulin-treated diabetic patients who possess easy access to syringes and insulin pens [@cryer_2009]. When a patient injects human regular or NPH insulin, the biochemical signature is unmistakable: high insulin, suppressed C-peptide ($< 0.2\text{--}0.6\ \text{ng/mL}$), suppressed proinsulin, and low $\beta$-OHB.
+
+However, a **dangerous modern laboratory trap** occurs when a patient surreptitiously injects **synthetic insulin analogs** (**glargine, detemir, degludec, lispro, aspart, or glulisine**). Because modern automated two-site monoclonal insulin immunoassays are engineered for extreme specificity toward native human insulin, many platforms exhibit **minimal or zero cross-reactivity with synthetic analogs** [@cryer_2009]. The laboratory report then returns **low insulin ($< 3\ \mu\text{U/mL}$) AND low C-peptide ($< 0.6\ \text{ng/mL}$)** despite **suppressed $\beta$-OHB ($\le 2.7\ \text{mmol/L}$)** and a positive IV glucagon response---an exact biochemical masquerade of NICTH! Whenever a healthy young adult without a massive tumor exhibits hypoinsulinemic, hypoketotic hypoglycemia, suspect surreptitious synthetic analog injection and request a **broadly cross-reactive insulin immunoassay or liquid chromatography--tandem mass spectrometry (LC-MS/MS) insulin analog panel**.
+
+### High-Frequency Indonesian ED/Ward Pitfalls and Resource-Limited Pragmatism
+
+- **Pitfall 1 -- Injecting D40% Before Securing One Extra Tube:** Teaching ED nurses and residents the *"One Extra Tube Before D40%"* reflex is the highest-impact quality improvement measure for non-diabetic hypoglycemia in Indonesia.
+- **Pitfall 2 -- Repeated D40% Boluses for Occult *Jamu* Glibenclamide Poisoning:** Unregulated *jamu pegal linu*, *jamu kuat*, and illicit herbal slimming/diabetes capsules in Indonesia are frequently adulterated with cheap, potent **glibenclamide**. Treating recurrent relapses with repetitive D40% boluses worsens hyperinsulinemia; early **D10W + Octreotide SC q6--8h** breaks the cycle immediately [@fasano_2008].
+- **Pitfall 3 -- Missing Hirata Disease in Graves' or BPJS Hypertension Clinics:** Methimazole (Graves' disease) and captopril (ubiquitous BPJS first-line ACE inhibitor) are two of the strongest global triggers of Hirata IAS in Asian HLA-DR4 carriers [@uchigata_2010; @cappellani_2020]. Always review every prescription and over-the-counter supplement (including *alpha-lipoic acid* prescribed for neuropathy) before ordering pancreatic imaging.
+- **Pitfall 4 -- Over-Diagnosing "Reactive Hypoglycemia" Without Whipple's Triad:** Labeling postprandial anxiety, fatigue, or palpitations at a glucose of 68 mg/dL as "reactive hypoglycemia" induces chronic health anxiety and unnecessary dietary restriction.
+- **Pragmatic District-Hospital Workaround (When Proinsulin, $\beta$-OHB, SU Assay, and Diazoxide Are Unavailable):** Outside national tertiary centers (e.g., RSCM, RSUP Prof. Ngoerah, Dr. Soetomo), proinsulin, $\beta$-OHB, and plasma sulfonylurea mass spectrometry are rarely available on-site, and **diazoxide** is frequently out of stock or requires special import. In these settings: (1) pair **venous plasma glucose + serum insulin + C-peptide** (widely accessible via commercial referral labs like Prodia/Pramita) with **point-of-care blood/urine ketones** (negative/trace ketones during venous glucose $< 55\ \text{mg/dL}$ strongly supports an insulin- or IGF-2-mediated mechanism) and the **bedside IV glucagon 1 mg response** ($\Delta\text{glucose} \ge 25\ \text{mg/dL}$); (2) freeze two spare serum aliquots at $-20^{\circ}\text{C}$ for deferred anti-insulin antibody or IGF-1/IGF-2 dispatch; and (3) utilize **acarbose** (for PBH/Hirata) and carefully test-dosed **octreotide** (for SU poisoning, refractory PBH, or SSTR2-responsive insulinoma bridging) alongside structured complex-carbohydrate feeding when diazoxide is unavailable.
+
+---
+
+## Pharmacotherapy Table, Monitoring Protocol, and Dual-Coding Master Mnemonics {#sec-hypo-pharmacology}
+
+@tbl-hypo-pharmacology summarizes the essential acute rescue and etiology-specific pharmacotherapy for non-diabetic hypoglycemia, explicitly annotated with Indonesian Fornas/BPJS availability.
+
+| Agent & Class | Mechanism of Action | Primary Indication & Adult Dosing | Critical Adverse Effects & Safety Guardrails | Indonesian Fornas / BPJS Access Reality |
+|---|---|---|---|---|
+| **Dextrose IV** (D40% bolus; D10W infusion) | Direct restoration of arterial plasma glucose | Acute rescue: D40% 25--50 mL IV (10--20 g) or D10W 150--250 mL; Maintenance: D10W 75--150 mL/hr | Tissue extravasation necrosis (D40%); rebound insulin surge in SU overdose; give **thiamine 100 mg IV** first in malnutrition/alcohol | Universal across all Indonesian EDs, Puskesmas, and wards (BPJS covered) |
+| **Glucagon** (IM/SC/IV) | Stimulates hepatic glycogenolysis via cAMP | Emergency without IV access (1 mg IM/SC); diagnostic test at fast termination (1 mg IV, check glucose at 10/20/30 min) | Nausea/vomiting; ineffective if hepatic glycogen depleted (cirrhosis/alcohol); **risk of rebound hypoglycemia in insulinoma!** | Limited availability in Indonesian EDs; mainly tertiary centers / special procurement |
+| **Octreotide** (Somatostatin analog, SSTR2/5) | Inhibits $\beta$-cell $\text{Ca}^{2+}$ influx & insulin exocytosis downstream of $K_{\text{ATP}}$ | **SU/*Jamu* overdose:** 50--100 mcg SC/IV q6--8h x 24--48 h. **Insulinoma/PBH:** 50 mcg SC test dose -> 50--100 mcg TID or LAR 20--30 mg IM q4wk | **Paradoxical severe hypoglycemia** in SSTR2-negative insulinoma (suppresses glucagon/GH!); cholelithiasis, steatorrhea, bradycardia | Available in Indonesian Type A/B hospitals (Fornas for variceal bleeding/NETs; practical substitute when diazoxide absent) |
+| **Diazoxide** (+ Hydrochlorothiazide) | Direct $K_{\text{ATP}}$ channel opener -> $\beta$-cell hyperpolarization | First-line medical bridge for **insulinoma**: 3--8 mg/kg/day PO (150--600 mg/day div BID--TID) + HCTZ 25--50 mg/day | Severe **Na+/fluid retention & edema** (combine with thiazide!), hypertrichosis, nausea, hyperuricemia, neutropenia | **Not in Indonesian Fornas**; requires special access / import via tertiary endocrinology centers |
+| **Acarbose** ($\alpha$-glucosidase inhibitor) | Delays intestinal brush-border starch cleavage -> blunts post-meal GLP-1/insulin spike | First-line drug for **PBH/NIPHS** & adjunct in **Hirata IAS**: 25--100 mg PO with first bite of each meal | Flatulence, bloating, diarrhea (titrate slowly from 25 mg); if hypoglycemia occurs, treat with **pure glucose/dextrose**, NOT sucrose! | **Widely available & BPJS-covered** across Indonesia (low cost, high practical value) |
+| **Everolimus** (mTOR inhibitor) | Inhibits PanNET proliferation, suppresses insulin synthesis, induces insulin resistance | Unresectable / **malignant metastatic insulinoma**: 10 mg PO once daily | Stomatitis, pneumonitis, hyperglycemia, cytopenias, infection risk | Restricted to tertiary oncology/endocrinology centers (high cost / special approval) |
+| **Prednisone / Hydrocortisone** (Glucocorticoids) | Suppresses *Big IGF-2* (NICTH) & autoantibody production (IAS); boosts gluconeogenesis | **NICTH / Hirata IAS:** Prednisone 30--60 mg/day PO. **Adrenal crisis:** Hydrocortisone 100 mg IV bolus then 50 mg IV q6h | Hyperglycemia, hypertension, GI bleeding, immunosuppression, myopathy, adrenal axis suppression on withdrawal | **Universal & BPJS-covered** (prednisone, methylprednisolone, IV hydrocortisone) |
+| **Thiamine (Vitamin B1)** | Cofactor for pyruvate dehydrogenase & transketolase | **Mandatory prophylaxis** before/with IV dextrose in alcohol use, starvation, or cirrhosis: 100 mg IV | Anaphylactoid reaction extremely rare; never delay dextrose if IV thiamine takes $> 1\text{--}2$ min (give concurrently) | Universal & inexpensive across Indonesia (BPJS covered) |
+
+: Pharmacotherapy of acute and chronic adult non-diabetic hypoglycemia with Indonesian formulary context [@cryer_2009; @fasano_2008; @bodnar_2014; @hofland_2023]. {#tbl-hypo-pharmacology .striped .hover tbl-colwidths="[16,20,24,22,18]"}
+
+### Inpatient and Outpatient Monitoring Protocol
+
+- **Acute ED / Ward Stabilization:** Check bedside POC glucose 15 minutes after dextrose rescue, then every 1--2 hours until stable $> 100\ \text{mg/dL}$ on oral intake. For suspected sulfonylurea/*jamu* overdose, monitor every 2--4 hours during octreotide therapy and maintain inpatient surveillance for **at least 24 hours after stopping both IV dextrose and octreotide**.
+- **Preoperative Insulinoma Surveillance:** Because chronic recurrent hypoglycemia induces **hypoglycemia-associated autonomic failure (HAAF)** and blunted symptom awareness, patients awaiting surgery benefit from structured pre-meal/3 AM capillary checks or **continuous glucose monitoring (CGM)** with predictive low-glucose alarms, alongside strict avoidance of driving or operating heavy machinery until surgically cured [@hofland_2023].
+- **Post-Surgical & Post-IAS Follow-Up:** Following curative insulinoma resection, monitor for transient reactive hyperglycemia (24--72 hours) as suppressed normal $\beta$-cells recover; confirm long-term cure clinically and biochemically. In Hirata IAS, trend fasting/postprandial glucose and anti-insulin antibody titers every 1--3 months during steroid taper until remission stabilizes.
+
+### Five Dual-Coding Master Visual Mnemonics
+
+::: {.callout-tip title="Visual Mnemonic 1 -- WHIPPLE Gate (Before Spending One Rupiah)"}
+- **W**ait for **V**enous plasma glucose **$< 55\ \text{mg/dL}$** (never rely on fingerstick alone!)
+- **H**igh-probability symptoms (autonomic or neuroglycopenic) present *during* the low reading
+- **I**mmediate **1 extra venous tube** drawn *before* pushing D40% IV
+- **P**rompt symptom relief after glucose rises
+- **P**ause before imaging: **no CT/MRI/EUS until biochemistry proves endogenous hyperinsulinism**
+- **L**ook for **illness/drugs** first (liver, CKD, sepsis, malaria, adrenal, *jamu*)
+- **E**xclude **artifact** (leukocytosis/Raynaud) if the patient looks completely normal!
+:::
+
+::: {.callout-tip title="Visual Mnemonic 2 -- The C-Peptide & Ketone Compass (3-Second Critical Sample Decode)"}
+Picture a two-axis hospital compass at venous glucose $< 55\ \text{mg/dL}$:
+
+- **North-East (High Insulin + High C-Peptide + Low $\beta$-OHB):** **Endogenous Factory On!** $\longrightarrow$ Split into 3 by **SU Screen & Anti-Insulin Ab**: SU+ = *Sulfonylurea/Jamu*; Ab+ & Ratio $> 1$ = *Hirata IAS*; Both Neg = *Insulinoma / NIPHS / PBH*.
+- **North-West (High Insulin + LOW C-Peptide + Low $\beta$-OHB):** **Syringe Outside the Body!** $\longrightarrow$ *Exogenous Insulin* (remember: synthetic analogs can hide as "low insulin"!).
+- **South-East (LOW Insulin + LOW C-Peptide + LOW $\beta$-OHB):** **The Ghost Hormone!** $\longrightarrow$ Something acts like insulin without being insulin = *NICTH (Big IGF-2; check IGF-2/IGF-1 $> 10$)* or *Undetected Synthetic Insulin Analog*.
+- **South-West (LOW Insulin + LOW C-Peptide + HIGH $\beta$-OHB $> 2.7$):** **Fuel Tank Empty / Counterregulation Broken!** $\longrightarrow$ *Adrenal insufficiency, alcohol, liver failure, sepsis, starvation*.
+:::
+
+::: {.callout-tip title="Visual Mnemonic 3 -- HIRATA Sulfhydryl Trap ('MAC-C' Asian Triggers)"}
+Whenever an Asian non-diabetic patient has sky-high insulin ($> 100\text{--}1,000\ \mu\text{U/mL}$) and an **Insulin/C-Peptide molar ratio $> 1.0$**, scan their medication bag for **MAC-C**:
+
+- **M**ethimazole (Graves' disease -- #1 global trigger!)
+- **A**lpha-lipoic acid (OTC neuropathy / antioxidant supplement)
+- **C**aptopril (ubiquitous BPJS hypertension drug!)
+- **C**lopidogrel (active thiol metabolite in CAD/stroke patients)
+:::
+
+::: {.callout-tip title="Visual Mnemonic 4 -- JAMU-OCT Rule for Refractory Sulfonylurea Poisoning"}
+- **J**amu / hidden glibenclamide keeps $K_{\text{ATP}}$ channels **jammed shut** for 24--72 hours.
+- **A**void repetitive **D40% bolus spikes** (they fuel more pancreatic insulin surges!).
+- **M**aintain smooth **D10W** infusion (target 100--180 mg/dL).
+- **U**se **Octreotide 50--100 mcg SC q6--8h** to close the calcium gate downstream.
+- **O**bserve **$\ge 24\ \text{hours}$** after the *final* octreotide dose before discharge.
+:::
+
+::: {.callout-tip title="Visual Mnemonic 5 -- NICTH 'BIG-10' Signature"}
+- **B**ig tumor (massive Indonesian **HCC** or huge pleural/retroperitoneal solitary fibrous tumor)
+- **I**nsulin & C-peptide **suppressed** ($< 3$ and $< 0.6$)
+- **G**host anti-ketogenic block: **$\beta$-OHB $\le 2.7\ \text{mmol/L}$** + positive glucagon rise ($\ge 25\ \text{mg/dL}$)
+- **10**: **IGF-2 / IGF-1 ratio $> 10$** confirms *Big IGF-2* $\longrightarrow$ **Resect or Prednisone 30--60 mg/day!**
+:::
+
+---
+
+## Landmark Evidence, Key Clinical Controversies, and Visual Algorithms {#sec-hypo-evidence}
+
+### Landmark Guidelines and Clinical Studies
+
+@tbl-hypo-evidence synthesizes the foundational guidelines and landmark investigations governing modern non-diabetic hypoglycemia evaluation and management.
+
+| Study / Guideline | Design & Scope | Core Quantitative Findings / Recommendations | Practice-Changing Impact |
+|---|---|---|---|
+| **Endocrine Society CPG** [@cryer_2009] | Multidisciplinary international clinical practice guideline | Enforced Whipple's triad ($< 55\ \text{mg/dL}$); standardized critical-sample cutoffs (Ins $\ge 3$, C-Pep $\ge 0.6$, Proins $\ge 5$, $\beta$-OHB $\le 2.7$, glucagon $\Delta \ge 25$) | Universal gold-standard biochemical architecture for diagnosing adult hypoglycemic disorders |
+| **Mayo Clinic Insulinoma Series** [@placzkowski_2009] | 20-year cohort ($n = 237$ functioning insulinomas) | 94% benign solitary; 6% MEN 1; 73% fasting only, 21% fasting + postprandial, **6% postprandial only**; 99% detected by 72-h fast | Dismantled dogma that insulinoma is exclusively fasting; established 48--72 h fast yield |
+| **ENETS Functional PanNET Consensus** [@falconi_2016; @hofland_2023] | European Neuroendocrine Tumor Society guidelines (2016 & 2023) | Tiered CT/MRI $\to$ EUS $\to$ GLP-1R PET/SACST; diazoxide + thiazide first-line; warned against blind depot SSAs; everolimus & PRRT for malignant disease | Standardized modern localization and warned clinicians of SSTR2-negative paradoxical octreotide hypoglycemia |
+| **Hirata Disease (IAS) Reviews** [@uchigata_2010; @cappellani_2020] | Japanese nationwide registry & European/Asian syntheses | Strong HLA-DRB1\*04:06 association in East/SE Asia; sulfhydryl drugs (methimazole, ALA, captopril, clopidogrel) trigger $> 50\%$; molar ratio $> 1.0$; ~80% remit post-drug stop | Prevented unnecessary pancreatectomies by placing anti-insulin Ab testing ahead of imaging |
+| **PBH Consensus & Early Reports** [@service_2005; @salehi_2018] | Landmark NEJM series + JCEM clinical consensus | Post-RYGB neuroglycopenia driven by exaggerated GLP-1/insulin overshoot 1--3 h post-meal; strict low-GI nutrition + acarbose first-line; surgery discouraged | Shifted PBH management away from morbid pancreatectomy toward medical nutrition and acarbose |
+| **$^{68}\text{Ga}$-Exendin-4 PET/CT Trials** [@luo_2016; @boss_2022] | Prospective multicenter diagnostic accuracy studies | **94.9--97.7% sensitivity** and up to **100% specificity** for occult benign insulinomas missed by CT/MRI/DOTATATE | Established GLP-1R PET/CT as the most sensitive noninvasive tool for occult benign insulinomas |
+| **Octreotide in SU Overdose RCT** [@fasano_2008] | Double-blind randomized placebo-controlled trial in ED patients | Single/scheduled octreotide significantly elevated mean glucose and slashed recurrent hypoglycemia episodes vs. dextrose alone | Established octreotide as the definitive antidote for sulfonylurea/*jamu*-induced hypoglycemia |
+
+: Landmark clinical practice guidelines and pivotal studies in adult non-diabetic hypoglycemia. {#tbl-hypo-evidence .striped .hover tbl-colwidths="[20,18,34,28]"}
+
+### Four Active Clinical Controversies
+
+1. **Mixed-Meal Test (MMT) vs. 72-Hour Fast in Postprandial Hypoglycemia:** For patients whose symptoms occur exclusively 1--4 hours after meals, a 5-hour MMT using a standardized carbohydrate-protein-fat meal (or the patient's trigger meal) is the logical first provocative test, while the **75 g OGTT is explicitly discouraged** due to high false-positive rates in healthy individuals [@cryer_2009]. However, because up to 15--20% of insulinomas manifest postprandially and may occasionally slip past an MMT, most endocrinologists still proceed to a **supervised 72-hour fast** whenever postprandial neuroglycopenia is severe and the MMT is nondiagnostic [@falconi_2016].
+2. **Somatostatin Analogs (Octreotide/Lanreotide) in Unstaged Insulinoma:** While octreotide is life-saving in sulfonylurea overdose and helpful in SSTR2-positive metastatic insulinomas, roughly **40--50% of benign insulinomas lack functional SSTR2 expression** [@hofland_2023]. Administering long-acting depot lanreotide or octreotide LAR without first confirming SSTR2 uptake (or passing an inpatient short-acting octreotide 50 mcg SC test challenge) risks catastrophic, prolonged **paradoxical hypoglycemia** via $\alpha$-cell glucagon suppression.
+3. **Mass Spectrometry (LC-MS/MS) for Suspected Factitious Synthetic Insulin Analogs:** Standard hospital immunoassays frequently miss glargine, detemir, aspart, and lispro. While experts advocate reflex **LC-MS/MS insulin analog profiling** in any healthy patient presenting with unexplained hypoinsulinemic, hypoketotic hypoglycemia (low insulin, low C-peptide, $\beta$-OHB $\le 2.7\ \text{mmol/L}$), limited global and Indonesian laboratory availability forces clinicians to combine careful collateral history, cross-reactive assay verification, and multidisciplinary psychiatric/safety evaluation.
+4. **EUS-Guided Radiofrequency Ablation (EUS-RFA) vs. Surgery for Small Benign Insulinomas:** Recent multicenter comparative series demonstrate that **EUS-RFA** achieves $> 90\text{--}95\%$ clinical remission in small ($< 2\ \text{cm}$), sporadic, grade 1 benign insulinomas with dramatically lower rates of postoperative pancreatic fistula and shorter hospital stay compared with surgical resection [@crino_2023]. Nevertheless, surgical enucleation/resection remains the gold standard in young, fit patients due to definitive histopathologic grading and decades of recurrence-free follow-up, positioning EUS-RFA primarily for elderly or high-surgical-risk candidates at expert endosonography centers.
+
+### Four Decision Algorithms
+
+#### Algorithm 1: ED Non-Diabetic Hypoglycemia Gate
+
+```{mermaid}
+flowchart LR
+  A["ED Non-DM Patient<br/>Low POC Glucose or<br/>Neuroglycopenia"] --> B["Draw 1 Extra Venous Tube<br/>(NaF Glu + Serum on Ice)<br/>BEFORE D40% IV"]
+  B --> C["Give Thiamine 100 mg IV<br/>(if Alcohol/Malnourished)<br/>+ D40% 25-50 mL IV"]
+  C --> D{"Venous Glu < 55<br/>+ Relief of<br/>Symptoms?"}
+  D -- "No" --> E["Rule Out Pseudohypoglycemia<br/>(WBC >50k / Raynaud) or<br/>Primary CNS/Stroke"]
+  D -- "Yes" --> F["Check Organ Failure, Sepsis,<br/>Malaria/Quinine, Adrenal,<br/>or Jamu/Drug Exposure"]
+  F --> G["If Seemingly Well -> Run<br/>Saved Critical Sample Panel"]
+```
+
+#### Algorithm 2: Critical-Sample Biochemical Diagnostic Tree
+
+```{mermaid}
+flowchart LR
+  A["Confirmed Critical Sample<br/>Venous Glu < 55 mg/dL"] --> B{"Serum Insulin<br/>& C-Peptide?"}
+  B -- "Ins >= 3<br/>C-Pep >= 0.6" --> C["Endogenous Hyperinsulinism<br/>Beta-OHB <= 2.7"]
+  B -- "Ins >> 3<br/>C-Pep < 0.6" --> D["Exogenous Human Insulin<br/>(Factitious or Error)<br/>Safety & Psych Consult"]
+  B -- "Ins < 3<br/>C-Pep < 0.6" --> E{"Beta-OHB<br/>Level?"}
+
+  C --> F["SU Pos -> SU/Jamu<br/>IAA Pos + Ratio >1 -> Hirata<br/>Both Neg -> Insulinoma/PBH"]
+  E -- "<= 2.7 mmol/L<br/>(Hypoketotic)" --> G["Check IGF-2/IGF-1 >10 (NICTH)<br/>OR LC-MS/MS Analog<br/>(Factitious Analog Trap!)"]
+  E -- "> 2.7 mmol/L<br/>(Ketotic)" --> H["Non-Insulin-Mediated<br/>Adrenal, Alcohol, Liver,<br/>Sepsis, or Starvation"]
+```
+
+#### Algorithm 3: Endogenous Hyperinsulinemia Localization & Management
+
+```{mermaid}
+flowchart LR
+  A["Endogenous Hyperinsulinism<br/>Ins >= 3 & C-Pep >= 0.6"] --> B{"Check SU Screen<br/>& Anti-Insulin Ab"}
+  B -- "SU Positive<br/>(or Jamu)" --> C["D10W Infusion +<br/>Octreotide 50-100 mcg SC q6-8h<br/>Observe >= 24h Post-Dose"]
+  B -- "IAA Positive<br/>Molar Ratio > 1" --> D["Hirata Disease (IAS)<br/>STOP Methimazole/Captopril/ALA<br/>Low-GI Diet + Acarbose +/- Steroid"]
+  B -- "Both Negative<br/>(Suspect Insulinoma)" --> E["Pancreatic CT/MRI -> EUS -><br/>Exendin-4 PET or SACST<br/>(+ MEN 1 Screen if Young/Multi)"]
+  E --> F["Pre-Op Bridge: Diazoxide+HCTZ<br/>(or Tested Octreotide)<br/>-> Curative Resection/Enucleation"]
+```
+
+#### Algorithm 4: Post-Bariatric Hypoglycemia (PBH) & NICTH Stepwise Pathway
+
+```{mermaid}
+flowchart LR
+  A["Non-Insulinoma<br/>Organic Phenotypes"] --> B["Post-RYGB Postprandial<br/>Nadir 1-3h (PBH)"]
+  A --> C["Large HCC / Pleural Mass<br/>Low Ins/C-Pep + Low Beta-OHB<br/>IGF-2/IGF-1 > 10 (NICTH)"]
+
+  B --> D["Step 1: Strict MNT<br/>No Simple Sugar, High Protein<br/>Fiber, Separate Fluids"]
+  D --> E["Step 2: Acarbose 25-100 mg<br/>With First Bite of Meals"]
+  E --> F["Step 3 Refractory:<br/>Octreotide / Diazoxide /<br/>Avexitide (Avoid Pancreatectomy)"]
+
+  C --> G["Definitive: Surgical<br/>Resection or HCC<br/>Debulking / TACE"]
+  G --> H["Unresectable Bridge:<br/>Prednisone 30-60 mg/day<br/>+/- Recombinant GH"]
+```
+
+---
+
+## Clinical Synthesis and Mastery {#sec-hypo-mastery}
+
+### Five High-Yield Clinical Vignettes (ED, Outpatient, and Ward)
+
+::: {.callout-tip collapse="true" title="Case 1: Recurrent Morning Syncope and Weight Gain in a 46-Year-Old Woman"}
+**Presentation:** A 46-year-old non-diabetic woman presents to the ED after a generalized tonic-clonic seizure at 06:30 before breakfast. Over the past 12 months, she experienced three episodes of morning confusion and syncope relieved by sweet tea, and she gained 8 kg because eating every 2--3 hours prevented dizziness. Before giving D40% IV, the ED resident draws an extra venous tube.
+
+**Critical Sample:** Venous plasma glucose $39\ \text{mg/dL}$, serum insulin $16\ \mu\text{U/mL}$, C-peptide $3.1\ \text{ng/mL}$, proinsulin $29\ \text{pmol/L}$, $\beta$-OHB $0.3\ \text{mmol/L}$, sulfonylurea screen negative, anti-insulin antibodies negative.
+
+**Analysis & Management:** Whipple's triad is unequivocally met. Simultaneous insulin ($\ge 3$), C-peptide ($\ge 0.6$), proinsulin ($\ge 5$), and suppressed $\beta$-OHB ($\le 2.7$) with an insulin/C-peptide molar ratio of $(16 \times 6.945)/(3.1 \times 331) = 0.11$ ($< 1.0$) and negative sulfonylurea/IAA screens establish **sporadic insulinoma**. Proceed directly to multiphasic pancreatic CT/MRI (and EUS if occult) to localize the lesion, initiate frequent complex-carbohydrate meals plus diazoxide + hydrochlorothiazide (or test-dosed octreotide) as a bridge, and refer for curative laparoscopic enucleation or resection.
+:::
+
+::: {.callout-tip collapse="true" title="Case 2: Postprandial Sweating and Sky-High Insulin on Methimazole"}
+**Presentation:** A 38-year-old Indonesian woman on week 6 of **methimazole 20 mg/day** for Graves' disease presents with recurrent diaphoresis, tremor, and blurred vision 3 hours after eating rice-heavy meals. During an observed episode, venous glucose is $41\ \text{mg/dL}$ and symptoms resolve immediately after oral glucose.
+
+**Critical Sample:** Serum insulin **$680\ \mu\text{U/mL}$**, C-peptide $4.2\ \text{ng/mL}$, $\beta$-OHB $0.4\ \text{mmol/L}$, sulfonylurea screen negative, anti-insulin antibodies strongly positive ($> 100\ \text{U/mL}$).
+
+**Analysis & Management:** Calculate the insulin-to-C-peptide molar ratio: $(680 \times 6.945) / (4.2 \times 331) = 4,722.6 / 1,390.2 = \mathbf{3.40}$ ($> 1.0$). Combined with recent sulfhydryl exposure (methimazole) in an Asian patient and high-titer anti-insulin autoantibodies, this is classic **Insulin Autoimmune Syndrome (Hirata disease)** [@uchigata_2010; @cappellani_2020]. **Do NOT order pancreatic CT/EUS.** Immediately **stop methimazole**, control thyrotoxicosis with propranolol while planning definitive radioactive iodine or thyroidectomy, initiate small frequent low-GI meals plus **acarbose 50 mg TID**, and add **prednisone 30--40 mg/day** if severe hypoglycemia persists.
+:::
+
+::: {.callout-tip collapse="true" title="Case 3: Unexplained Severe Hypoglycemia in a 29-Year-Old ICU Nurse"}
+**Presentation:** A 29-year-old ICU nurse without diabetes is brought to the ED with acute confusion and diaphoresis. Venous plasma glucose drawn prior to D40% IV is $36\ \text{mg/dL}$, and mentation normalizes within 3 minutes of dextrose administration.
+
+**Critical Sample:** Serum insulin **$88\ \mu\text{U/mL}$**, **C-peptide $< 0.1\ \text{ng/mL}$**, proinsulin $< 2\ \text{pmol/L}$, $\beta$-OHB $0.2\ \text{mmol/L}$, sulfonylurea screen negative.
+
+**Analysis & Management:** Markedly elevated insulin coupled with completely suppressed C-peptide and proinsulin proves **exogenous insulin administration** (*factitious hypoglycemia*). Pharmaceutical insulin contains zero C-peptide, and hypoglycemia appropriately shuts down endogenous $\beta$-cell secretion. Avoid pancreatic imaging or surgery; conduct a non-confrontational, empathetic multidisciplinary discussion with psychiatry/social work to address underlying behavioral drivers and ensure patient safety.
+:::
+
+::: {.callout-tip collapse="true" title="Case 4: Recurrent Fasting Hypoglycemia in a 58-Year-Old Man with Giant HCC"}
+**Presentation:** A 58-year-old man with hepatitis B cirrhosis and an unresectable **16-cm hepatocellular carcinoma (HCC)** in the right hepatic lobe develops recurrent 04:00 confusion with venous plasma glucose $34\ \text{mg/dL}$ requiring continuous D10W infusion.
+
+**Critical Sample:** Serum insulin $< 1.0\ \mu\text{U/mL}$, C-peptide $< 0.2\ \text{ng/mL}$, **$\beta$-OHB $0.4\ \text{mmol/L}$ (suppressed)**, morning cortisol $19\ \mu\text{g/dL}$ (normal), IGF-1 $40\ \text{ng/mL}$ (low), IGF-2 $600\ \text{ng/mL}$ (normal range).
+
+**Analysis & Management:** Although cirrhosis impairs gluconeogenesis, hepatic failure alone produces elevated ketones ($\beta$-OHB $> 2.7\ \text{mmol/L}$) and a blunted glucagon response. Here, **hypoinsulinemic, hypoketotic hypoglycemia** with an **IGF-2/IGF-1 ratio of $600 / 40 = \mathbf{15.0}$ ($> 10$)** confirms **Non-Islet Cell Tumor Hypoglycemia (NICTH)** driven by tumor-derived ***Big IGF-2*** [@bodnar_2014]. Start **prednisone 40 mg/day PO** to suppress *Big IGF-2* production and stimulate gluconeogenesis while coordinating palliative/locoregional HCC therapy (e.g., TACE or systemic therapy).
+:::
+
+::: {.callout-tip collapse="true" title="Case 5: Relapsing Hypoglycemia After Herbal 'Jamu Pegal Linu'"}
+**Presentation:** A 52-year-old non-diabetic farmer who recently started taking unlabeled herbal packets (*jamu pegal linu*) for knee pain is brought to a district ED comatose with venous glucose $31\ \text{mg/dL}$. He wakes up completely after 50 mL of D40% IV, eats porridge, but 4 hours later becomes diaphoretic and confused again with glucose $38\ \text{mg/dL}$. Critical sample drawn on arrival reveals insulin $24\ \mu\text{U/mL}$, C-peptide $4.8\ \text{ng/mL}$, and negative urine ketones.
+
+**Analysis & Management:** Recurrent severe endogenous hyperinsulinemic hypoglycemia in a previously healthy adult taking unregulated Indonesian herbal remedies is classic **occult glibenclamide (sulfonylurea) poisoning**. Do **not** keep pushing D40% boluses (which stimulate further $\beta$-cell insulin bursts). Start a smooth **D10W maintenance infusion** (target glucose 100--180 mg/dL), administer **octreotide 50--100 mcg SC every 6--8 hours** for 24--48 hours [@fasano_2008], confiscate and counsel permanently against unregulated *jamu*, and observe in hospital for **at least 24 hours after the final octreotide dose**.
+:::
+
+### Ten-Domain Non-Diabetic Hypoglycemia Safety Checklist
+
+1. **Whipple's Triad Gate:** Confirm neuroglycopenic/autonomic symptoms + venous plasma glucose $< 55\ \text{mg/dL}$ + prompt post-glucose resolution before initiating endocrine testing.
+2. **One Extra Tube Before D40%:** Secure gray-top NaF glucose and an iced serum separator tube *before* injecting dextrose in every unexplained non-diabetic ED hypoglycemia case.
+3. **Thiamine Prophylaxis:** Give **Thiamine 100 mg IV** prior to/concurrent with dextrose in alcohol use, starvation, or cirrhosis.
+4. **Artifact Exclusion:** Rule out pseudohypoglycemia (extreme leukocytosis in unchilled tubes; Raynaud capillary sampling) in any completely asymptomatic patient.
+5. **Ill/Medicated Screen First:** Audit liver failure, CKD/HD, sepsis, severe malaria/quinine, adrenal insufficiency (cortisol), alcohol, and hidden *jamu*/borrowed diabetic drugs.
+6. **Complete Critical-Sample Decoding:** Interpret insulin, C-peptide, proinsulin, $\beta$-OHB, glucagon response, SU screen, and anti-insulin antibodies *simultaneously*; compute the insulin/C-peptide molar ratio.
+7. **Synthetic Analog Awareness:** Remember that modern insulin immunoassays may miss synthetic analogs (glargine/aspart/lispro), mimicking NICTH (low insulin, low C-peptide, low $\beta$-OHB).
+8. **No Imaging Before Biochemical Proof:** Never order pancreatic CT/MRI/EUS until endogenous hyperinsulinism with negative SU and anti-insulin Ab screens is confirmed.
+9. **Safe Pharmacologic Bridging:** Pair diazoxide with a thiazide; **always test-dose short-acting octreotide 50 mcg SC inpatient** before depot SSAs in insulinoma; use octreotide early for sulfonylurea/*jamu* relapse.
+10. **Discharge & Driving Safety:** Observe sulfonylurea/*jamu* patients $\ge 24\ \text{hours}$ post-last octreotide dose; restrict driving in uncontrolled insulinoma/PBH until euglycemia is durably restored.
+
+### Board-Style Single Best Answer (SBA) Questions (ABIM / PAPDI)
+
+::: {.callout-note collapse="true" title="Q1: Diagnostic Gatekeeping for Suspected Outpatient Hypoglycemia"}
+A 27-year-old woman without diabetes visits the internal medicine clinic complaining of shakiness, palpitations, and lightheadedness 2 hours after eating sweet pastries. She checked a friend's fingerstick glucometer once during symptoms and obtained 69 mg/dL. Her physical exam, BMI, and routine chemistries are normal. What is the most appropriate next step?
+
+A. Order a multiphasic pancreatic CT scan
+B. Admit for a supervised 72-hour fast
+C. Perform a 75 g oral glucose tolerance test (OGTT) with 5-hour insulin levels
+D. Reassure the patient that Whipple's triad is not met and defer endocrine workup unless venous plasma glucose $< 55\ \text{mg/dL}$ is documented during symptoms
+E. Prescribe empirical acarbose 50 mg TID
+
+**Correct Answer: D**
+
+- **A & B (Incorrect):** Expensive imaging and inpatient 72-hour fasts are strictly contraindicated without documented Whipple's triad [@cryer_2009].
+- **C (Incorrect):** A 75 g OGTT has an unacceptably high false-positive rate ($\ge 10\%$ of healthy adults dip below 50 mg/dL) and should never be used to diagnose postprandial hypoglycemia.
+- **D (Correct):** A capillary glucose of 69 mg/dL does not meet Whipple's triad (requires venous plasma glucose $< 55\ \text{mg/dL}$ with symptom relief). Dietary counseling to avoid simple sugars and documenting a venous glucose only if severe episodes recur is appropriate.
+- **E (Incorrect):** Pharmacotherapy is unwarranted without an established hypoglycemic disorder.
+:::
+
+::: {.callout-note collapse="true" title="Q2: Interpreting the Critical Sample in Factitious Hypoglycemia"}
+A 33-year-old pharmacist presents to the ED with confusion and diaphoresis. Venous plasma glucose prior to dextrose is 38 mg/dL, and symptoms resolve immediately after D40% IV. The critical sample returns: insulin $115\ \mu\text{U/mL}$, C-peptide $0.1\ \text{ng/mL}$, proinsulin $1.5\ \text{pmol/L}$, $\beta$-OHB $0.3\ \text{mmol/L}$, and negative sulfonylurea screen. Which diagnosis is most consistent with these results?
+
+A. Sporadic pancreatic insulinoma
+B. Surreptitious glibenclamide ingestion
+C. Exogenous human insulin administration
+D. Insulin autoimmune syndrome (Hirata disease)
+E. Non-islet cell tumor hypoglycemia (NICTH)
+
+**Correct Answer: C**
+
+- **A & B (Incorrect):** Both insulinoma and sulfonylureas drive endogenous $\beta$-cell secretion, elevating C-peptide ($\ge 0.6\ \text{ng/mL}$) and proinsulin ($\ge 5\ \text{pmol/L}$).
+- **C (Correct):** Markedly elevated insulin with suppressed C-peptide ($< 0.2\text{--}0.6\ \text{ng/mL}$) and proinsulin proves exogenous pharmaceutical insulin exposure [@cryer_2009].
+- **D (Incorrect):** Hirata IAS features elevated C-peptide alongside massive insulin levels and positive anti-insulin autoantibodies.
+- **E (Incorrect):** NICTH suppresses both insulin ($< 3\ \mu\text{U/mL}$) and C-peptide.
+:::
+
+::: {.callout-note collapse="true" title="Q3: Recognizing Asian Hirata Autoimmune Syndrome"}
+A 44-year-old Indonesian man started on captopril and alpha-lipoic acid 5 weeks ago develops recurrent diaphoresis and confusion 3--4 hours after meals. During an episode, venous glucose is 43 mg/dL, serum insulin is $540\ \mu\text{U/mL}$, C-peptide is $3.8\ \text{ng/mL}$, $\beta$-OHB is $0.5\ \text{mmol/L}$, and sulfonylurea screen is negative. Which test will confirm the diagnosis and what is the primary therapy?
+
+A. Multiphasic pancreatic CT; laparoscopic enucleation
+B. Serum anti-insulin autoantibodies; discontinue captopril and alpha-lipoic acid
+C. Serum IGF-2/IGF-1 ratio; prednisone 60 mg/day
+D. Selective arterial calcium stimulation test; distal pancreatectomy
+E. LC-MS/MS synthetic insulin analog assay; psychiatric consultation
+
+**Correct Answer: B**
+
+- **A & D (Incorrect):** The insulin/C-peptide molar ratio is $(540 \times 6.945)/(3.8 \times 331) = 3,750/1,258 = 2.98$ ($> 1.0$), ruling against typical insulinoma and pointing away from pancreatic surgery.
+- **B (Correct):** Sulfhydryl drugs (captopril, ALA, methimazole, clopidogrel) trigger Hirata IAS in HLA-DR4 Asian hosts. Confirming high-titer anti-insulin antibodies and immediately stopping the offending drugs leads to remission in ~80% of cases [@cappellani_2020].
+- **C & E (Incorrect):** Both NICTH and synthetic insulin analogs present with low or undetectable native insulin and low C-peptide.
+:::
+
+::: {.callout-note collapse="true" title="Q4: Breaking the Relapse Cycle in *Jamu*-Induced Sulfonylurea Toxicity"}
+A 60-year-old non-diabetic man taking unregulated *jamu* presents with coma and venous glucose 29 mg/dL. He awakens after D40% 50 mL IV, but relapses twice to $< 40\ \text{mg/dL}$ over the next 5 hours despite repeated D40% boluses. Critical sample shows insulin $31\ \mu\text{U/mL}$ and C-peptide $5.2\ \text{ng/mL}$. What is the most effective next pharmacologic intervention?
+
+A. Increase frequency of D40% 50 mL IV boluses to every 2 hours
+B. Administer glucagon 1 mg IM every 4 hours
+C. Start continuous D10W infusion plus octreotide 50--100 mcg SC every 6--8 hours
+D. Start oral acarbose 50 mg TID
+E. Administer hydrocortisone 100 mg IV every 6 hours
+
+**Correct Answer: C**
+
+- **A (Incorrect):** Repeated D40% boluses create hyperglycemic spikes that stimulate additional $\beta$-cell insulin release, perpetuating rebound hypoglycemia.
+- **B (Incorrect):** Glucagon provides only transient glycogenolysis and can also stimulate pancreatic insulin secretion.
+- **C (Correct):** Continuous D10W maintains euglycemia smoothly while **octreotide** directly blocks $\beta$-cell calcium influx downstream of the sulfonylurea-closed $K_{\text{ATP}}$ channel, halting insulin release [@fasano_2008].
+- **D & E (Incorrect):** Acarbose acts only on postprandial gut carbohydrate absorption; hydrocortisone does not reverse sulfonylurea-driven insulin exocytosis.
+:::
+
+::: {.callout-note collapse="true" title="Q5: The Paradoxical Octreotide Trap in Insulinoma"}
+A 54-year-old woman with biochemically confirmed endogenous hyperinsulinism and a 1.1-cm pancreatic body insulinoma on EUS awaits surgery in 3 weeks. Diazoxide is unavailable. Her physician administers a long-acting octreotide LAR 30 mg IM depot without prior testing. Six hours later, her hypoglycemia becomes drastically more frequent and severe (nadir 32 mg/dL). What is the mechanism?
+
+A. Octreotide directly binds peripheral insulin receptors
+B. The benign insulinoma lacks SSTR2 receptors, so octreotide suppresses counterregulatory glucagon and growth hormone without inhibiting tumor insulin
+C. Octreotide depletes hepatic glycogen stores within 6 hours
+D. Octreotide induces anti-insulin autoantibody dissociation
+E. Octreotide stimulates ectopic GLP-1 secretion
+
+**Correct Answer: B**
+
+- **B (Correct):** Roughly 40--50% of benign insulinomas do not express SSTR2. In SSTR2-negative tumors, octreotide binds SSTR2 on normal pancreatic $\alpha$-cells and pituitary somatotropes, shutting off glucagon and GH defenses while tumor insulin secretion continues unabated [@hofland_2023]. Always test short-acting octreotide SC under inpatient monitoring first.
+- **A, C, D, & E (Incorrect):** None of these mechanisms explain paradoxical SSA-induced hypoglycemia.
+:::
+
+::: {.callout-note collapse="true" title="Q6: Decoding Hypoinsulinemic, Hypoketotic Hypoglycemia (NICTH)"}
+A 62-year-old man with a 15-cm right pleural solitary fibrous tumor has recurrent overnight hypoglycemia (venous glucose 36 mg/dL). Critical sample shows insulin $< 1\ \mu\text{U/mL}$, C-peptide $< 0.2\ \text{ng/mL}$, $\beta$-OHB $0.3\ \text{mmol/L}$, and a $+34\ \text{mg/dL}$ glucose rise 30 minutes after 1 mg IV glucagon. Which additional laboratory pattern confirms the diagnosis?
+
+A. Elevated serum IGF-1 and elevated GH
+B. Suppressed serum IGF-1 and IGF-2/IGF-1 ratio $> 10$
+C. Elevated morning cortisol and suppressed ACTH
+D. Positive urinary sulfonylurea screen
+E. Elevated serum $\beta$-OHB $> 4.0\ \text{mmol/L}$
+
+**Correct Answer: B**
+
+- **B (Correct):** Tumor-secreted *Big IGF-2* mimics insulin (suppressing insulin, C-peptide, and ketogenesis while preserving hepatic glycogen) and suppresses pituitary GH, driving down hepatic IGF-1 so the **IGF-2/IGF-1 ratio exceeds 10** [@bodnar_2014].
+- **A, C, D, & E (Incorrect):** GH and IGF-1 are suppressed (not elevated), cortisol is normal, SU is negative, and ketogenesis is blocked.
+:::
+
+::: {.callout-note collapse="true" title="Q7: Managing Post-Bariatric Hypoglycemia (PBH)"}
+A 41-year-old woman who underwent Roux-en-Y gastric bypass (RYGB) 3 years ago develops diaphoresis, confusion, and a venous plasma glucose of 46 mg/dL consistently 2 hours after eating sweetened cereal or fruit juice. Fasting glucose is 88 mg/dL, and a 5-hour mixed-meal test confirms endogenous hyperinsulinemia at 120 minutes with negative CT pancreas. What is the best initial management?
+
+A. Immediate distal pancreatectomy
+B. Strict low-glycemic-index, high-protein/fiber small meals plus acarbose with meals
+C. High-dose prednisone 60 mg/day
+D. Nightly uncooked cornstarch with simple fruit juice before meals
+E. Urgent $^{177}\text{Lu}$-DOTATATE PRRT
+
+**Correct Answer: B**
+
+- **A (Incorrect):** Pancreatectomy carries high surgical morbidity and poor long-term remission in PBH [@salehi_2018].
+- **B (Correct):** Medical nutrition therapy eliminating rapidly absorbed simple carbohydrates combined with **acarbose** (which blunts postprandial glucose and GLP-1/insulin spikes) is first-line therapy for PBH [@salehi_2018].
+- **C, D, & E (Incorrect):** Steroids are for Hirata IAS/NICTH; fruit juice worsens PBH by triggering an even larger insulin surge; PRRT is for metastatic NETs.
+:::
+
+::: {.callout-note collapse="true" title="Q8: Identifying Artifactual Hypoglycemia on the Hematology Ward"}
+A 59-year-old man newly diagnosed with chronic myeloid leukemia (WBC $245,000/\mu\text{L}$) has a routine morning basic metabolic panel drawn in a standard serum tube that sat at room temperature for 90 minutes before lab processing. The lab calls a critical value: venous glucose 31 mg/dL. At the bedside, the patient is calmly reading a newspaper with normal vital signs and no diaphoresis or tremor. What is the best immediate action?
+
+A. Push D40% 50 mL IV immediately and start D10W
+B. Order serum insulin, C-peptide, and proinsulin on the remaining blood
+C. Check immediate bedside capillary/arterial blood gas glucose and redraw venous glucose in an iced sodium fluoride (gray-top) tube
+D. Order a multiphasic pancreatic CT scan
+E. Administer hydrocortisone 100 mg IV
+
+**Correct Answer: C**
+
+- **C (Correct):** Extreme leukocytosis causes rapid *in vitro* glycolysis inside unchilled tubes delayed in centrifugation, creating **artifactual (pseudo)hypoglycemia** without Whipple's triad [@PK_2018]. Immediate bedside verification and iced NaF processing confirm normoglycemia and prevent iatrogenic hyperglycemia and futile endocrine testing.
+- **A, B, D, & E (Incorrect):** Treating or working up a laboratory artifact without clinical hypoglycemia exposes the patient to unnecessary interventions.
+:::
+
+::: {.callout-note collapse="true" title="Q9: The Synthetic Insulin Analog Immunoassay Trap"}
+A 35-year-old woman whose husband has type 1 diabetes presents with recurrent unexplained neuroglycopenia (venous glucose 40 mg/dL). Her critical sample shows insulin $< 1.0\ \mu\text{U/mL}$, C-peptide $< 0.2\ \text{ng/mL}$, and **$\beta$-OHB $0.2\ \text{mmol/L}$**, with a $+32\ \text{mg/dL}$ rise after 1 mg IV glucagon. Chest/abdomen/pelvis CT shows no mass, and IGF-1/IGF-2 are normal. What is the most likely explanation?
+
+A. Primary adrenal insufficiency
+B. Surreptitious injection of a synthetic insulin analog (e.g., glargine or aspart) undetected by the monoclonal insulin immunoassay
+C. Alcohol-induced hypoglycemia
+D. Early benign pancreatic insulinoma
+E. Severe hepatic cirrhosis
+
+**Correct Answer: B**
+
+- **B (Correct):** Suppressed $\beta$-OHB ($\le 2.7\ \text{mmol/L}$) and a positive glucagon response prove an **insulin-mediated or IGF-mediated mechanism** despite low reported insulin. With NICTH excluded by normal imaging and IGF-1/IGF-2, surreptitious injection of a **synthetic insulin analog** that does not cross-react with native human insulin immunoassays is the classic culprit; confirm via LC-MS/MS analog assay [@cryer_2009].
+- **A, C, & E (Incorrect):** Non-insulin-mediated causes produce elevated $\beta$-OHB ($> 2.7\ \text{mmol/L}$) and a blunted glucagon response.
+- **D (Incorrect):** Insulinoma elevates endogenous C-peptide ($\ge 0.6\ \text{ng/mL}$).
+:::
+
+### Core Reference Textbooks and Guidelines
+
+| Resource Type | Title / Reference | Primary Scope Covered in This Chapter |
+|---|---|---|
+| **Primary Guideline** | Endocrine Society Clinical Practice Guideline: Evaluation and Management of Adult Hypoglycemic Disorders [@cryer_2009] | Whipple's triad, critical-sample biochemical cutoffs, 72-h fast & MMT interpretation |
+| **Neuroendocrine Guideline** | ENETS Consensus & 2023 Guidance Paper for Functioning Pancreatic NETs [@falconi_2016; @hofland_2023] | Insulinoma localization (CT/MRI/EUS/Exendin-4/SACST), diazoxide, SSA paradox, everolimus |
+| **Subspecialty Reviews** | Hirata IAS [@uchigata_2010; @cappellani_2020]; PBH Consensus [@salehi_2018]; NICTH Review [@bodnar_2014] | Sulfhydryl-triggered autoimmune hypoglycemia, RYGB incretin physiology, *Big IGF-2* tumors |
+| **Core Textbooks** | *Harrison's Principles of Internal Medicine* (21st ed.) [@harrison_2022]; *Williams Textbook of Endocrinology* (14th ed.) [@melmed_2020] | Counterregulatory neuroendocrine physiology, clinical biochemistry, endocrine oncology |
+| **Critical Care & Tropical** | *Marino's The ICU Book* [@marino]; *WHO Guidelines for Malaria* [@who_malaria_2023]; *Essentials of Clinical Pathology* [@PK_2018] | Acute ICU dextrose/thiamine rescue, malaria/quinine hypoglycemia, pre-analytical pseudohypoglycemia |
+
+: Essential reference textbooks and practice guidelines for adult non-diabetic hypoglycemia. {#tbl-hypo-references .striped .hover tbl-colwidths="[22,42,36]"}
+
+::: {.callout-important title="Dual Coding & Spaced Repetition Mastery Plan"}
+- **Day 0 (Visual Encoding):** Sketch the vertical **Counterregulatory Threshold Ladder** (`100 -> 80 -> 65 -> 55 -> 40 mg/dL`) and the **C-Peptide & Ketone Compass** from memory without peeking at @tbl-critical-sample-master.
+- **Day 1 (ED Reflex Drill):** Rehearse the 15-second *"One Extra Tube Before D40%"* verbal order and compute the **Insulin/C-Peptide Molar Ratio** (`Ins x 6.945 / C-Pep x 331`) and **IGF-2/IGF-1 Ratio** (`> 10`) on two mock cases.
+- **Day 7 (High-Stakes Pitfalls):** Recall the 4 **MAC-C** sulfhydryl triggers of Hirata disease, why **octreotide** is an antidote for sulfonylurea/*jamu* overdose yet dangerous without test-dosing in insulinoma, and how synthetic insulin analogs mimic NICTH.
+- **Day 30 (Interleaved Board Synthesis):** Re-attempt all 9 SBA questions and cross-link this chapter with adrenal insufficiency (`adrenal_disorders.qmd`), MEN 1 (`nets_men_aps.qmd`), and EUS (`eus.qmd`).
+:::

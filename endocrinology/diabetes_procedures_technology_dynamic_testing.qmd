@@ -1,0 +1,1002 @@
+# Diabetes Bedside Procedures, Glycemic Dynamic Testing, and Diabetes Technology: OGTT, Supervised Fast Execution, CGM/AGP Analytics, Insulin Injection Audits, and Diabetic Foot Procedures {#sec-diabetes-procedures}
+
+::: {.callout-note title="Four Strategic Bedside Questions Before Executing Any Diabetes Procedure or Interpreting Glycemic Data"}
+1. **Unexplained Hyperglycemia Plus Erratic Hypoglycemia on High-Dose Insulin (>1.0 U/kg/day):** Before escalating basal or prandial insulin doses, have you **visually inspected and deeply palpated every abdominal and thigh injection site for lipohypertrophy**—and planned a mandatory **10--20% empiric dose reduction** the moment the patient rotates to healthy skin?
+2. **Reading a 14-Day Continuous Glucose Monitoring (CGM) Ambulatory Glucose Profile (AGP):** Before chasing postprandial peaks or high Time Above Range (TAR), have you **identified and eliminated hypoglycemia first** (Time Below Range [TBR] <70 mg/dL kept <4% in standard adults and strictly **<1% in older or high-risk frail patients**)?
+3. **Before Lifting a Scalpel for Bedside Diabetic Foot Debridement:** Have you confirmed **adequate arterial perfusion** (palpable pedal pulses, ankle-brachial index [ABI], or toe-brachial index [TBI]) so that you never aggressively debride a **stable, dry ischemic black eschar** and convert it into wet gangrene requiring major amputation?
+4. **Sharp Discordance Between HbA1c and Capillary/CGM Glucose in Indonesia:** Whenever a patient's HbA1c looks inexplicably normal or low despite persistently elevated fasting and postprandial glucose values, have you audited for **HbE/thalassemia trait (prevalent in 3--10% of Indonesian populations), hemolytic anemia, recent transfusion, or chronic kidney disease (CKD) on erythropoiesis-stimulating agents (ESAs)**—and pivoted to **CGM Glucose Management Indicator (GMI), glycated albumin, or fructosamine**?
+:::
+
+Modern diabetes care fails far more often at the interface of **pre-analytical execution, subcutaneous pharmacokinetics, device troubleshooting, and bedside procedural judgment** than at the level of molecular pharmacology. A perfectly prescribed basal--bolus regimen becomes dangerously erratic when injected through a blunted pen needle reused twenty times into a fibrous abdominal lipohypertrophy nodule. An oral glucose tolerance test (OGTT) misclassifies diabetes as normal when venous blood sits uncentrifuged in a non-fluoride tube on a warm tropical phlebotomy bench for four hours, or falsely diagnoses diabetes in a patient who followed a strict low-carbohydrate diet for three days beforehand. Likewise, an automated insulin delivery (AID) pump with a kinked Teflon cannula can precipitate diabetic ketoacidosis (DKA) within six hours if the clinician relies on repeated pump boluses rather than rescuing the patient with a manual pen injection, and a well-intentioned bedside scalpel debridement of a dry ischemic toe eschar can destroy a salvageable limb.
+
+This chapter serves as an operational bedside manual for internal medicine residents, hospitalists, and endocrinology fellows. It integrates the **technical foundations, pre-analytical safeguards, quantitative formulas, standardized worksheets, and procedural gates** across four high-yield domains: glycemic dynamic testing and assay artifact auditing, CGM/AGP analytics and insulin pump troubleshooting, insulin injection technique audits, and bedside diabetic foot procedures. Outpatient pharmacologic selection, intravenous DKA/HHS infusion management, comprehensive biochemical differential diagnosis of non-diabetic hypoglycemia, systemic diabetic foot antibiotic regimens, and Doppler ABI physics are addressed in their respective companion chapters and intentionally not duplicated here.
+
+---
+
+## Physiological and Technical Foundations of Interstitial CGM Lag, Subcutaneous Insulin Absorption, and Diabetic Foot Biomechanics {#sec-diabetes-foundations}
+
+### Interstitial Glucose Diffusion and Physiological CGM Lag Time
+
+Unlike laboratory plasma assays or capillary point-of-care (POC) glucometers that sample intravascular blood directly, subcutaneous continuous glucose monitoring (CGM) sensors measure glucose within the **subcutaneous interstitial fluid (ISF)** using an enzymatic glucose oxidase filament [@ada_tech_2025]. Glucose moves from capillary plasma across the endothelial barrier into the interstitial compartment down a concentration gradient via passive diffusion. Under steady-state conditions (flat glucose trend arrows), interstitial glucose closely mirrors plasma glucose, allowing modern integrated CGM (iCGM) systems to achieve a Mean Absolute Relative Difference (MARD) of approximately 7.8--9.6% [@ada_tech_2025].
+
+During rapid glycemic flux—such as immediately after a high-glycemic meal, during vigorous aerobic exercise, or following a rapid-acting insulin correction bolus—a **physiological and sensor-processing lag time of 5 to 15 minutes** emerges. When blood glucose is plummeting at $>2$ mg/dL/min, the interstitial sensor temporarily *overestimates* true plasma glucose, masking imminent neuroglycopenia. Conversely, during rapid oral glucose rescue of hypoglycemia, plasma glucose rises before interstitial glucose recovers, causing the CGM screen to display persistent "LOW" readings for 10--15 minutes and tempting patients to over-ingest carbohydrates and suffer severe rebound hyperglycemia. Consequently, **capillary fingerstick confirmation remains mandatory** whenever acute hypoglycemia symptoms disagree with CGM readings, during rapid downward trend arrows near the 70 mg/dL threshold, or whenever sensor compression artifacts are suspected.
+
+```{r}
+#| label: fig-cgm-agp-targets
+#| fig-cap: "Standardized 14-day CGM Ambulatory Glucose Profile (AGP) target distributions across three clinical populations based on the International Consensus on Time in Range. Standard adults target TIR (70--180 mg/dL) >70% and TBR <70 mg/dL <4% (<1% below 54 mg/dL). Older or high-risk frail adults prioritize hypoglycemia avoidance (TBR <70 mg/dL strictly <1%) with a relaxed TIR >50%. Pregnancy tightens the target band to 63--140 mg/dL with TIR >70%."
+#| echo: false
+#| fig-width: 8.6
+#| fig-height: 4.8
+
+op <- par(mar = c(4.5, 4.5, 3.6, 11.5), xpd = TRUE, bty = "l", las = 1)
+
+# Rows from bottom to top: Very Low (<54), Low (54-69 or 54-62), Target (TIR), High (181-250 or >140), Very High (>250)
+cgm_mat <- matrix(
+  c(
+    1,  3, 71, 20,  5,   # Standard Adult (T1DM/T2DM)
+    0,  1, 55, 34, 10,   # Older / High-Risk Frail
+    1,  3, 71, 25,  0    # Pregnancy (T1DM: 63-140 mg/dL)
+  ),
+  nrow = 5, ncol = 3
+)
+
+colnames(cgm_mat) <- c(
+  "Standard Adult\n(70-180 mg/dL)",
+  "Older / High-Risk\n(70-180 mg/dL)",
+  "Pregnancy (T1DM)\n(63-140 mg/dL)"
+)
+
+bar_cols <- c("#b2182b", "#ef8a62", "#1b9e77", "#fdae61", "#d95f02")
+
+bp <- barplot(
+  cgm_mat,
+  col = bar_cols,
+  border = "white",
+  ylim = c(0, 108),
+  ylab = "Percentage of 14-Day CGM Readings (%)",
+  main = "International Consensus 14-Day CGM AGP Targets by Population",
+  cex.main = 1.05,
+  cex.names = 0.88,
+  cex.axis = 0.88,
+  space = 0.55,
+  width = 0.65
+)
+
+# Reference dashed lines at 50% and 70%
+segments(x0 = 0.1, x1 = max(bp) + 0.55, y0 = 70, y1 = 70, lty = 2, col = "#495057", lwd = 1)
+segments(x0 = 0.1, x1 = max(bp) + 0.55, y0 = 50, y1 = 50, lty = 3, col = "#6c757d", lwd = 1)
+
+# Annotate inside green TIR bars
+text(bp[1], 4 + 71 / 2, "TIR >70%\n(70-180)", col = "white", font = 2, cex = 0.85)
+text(bp[2], 1 + 55 / 2, "TIR >50%\n(70-180)", col = "white", font = 2, cex = 0.85)
+text(bp[3], 4 + 71 / 2, "TIR >70%\n(63-140)", col = "white", font = 2, cex = 0.85)
+
+# Annotate TAR above bars
+text(bp[1], 103.5, "TAR >180: <25%\n(>250: <5%)", col = "#8c2d04", font = 2, cex = 0.72)
+text(bp[2], 103.5, "TAR >250: <10%\n(Relaxed)", col = "#8c2d04", font = 2, cex = 0.72)
+text(bp[3], 103.5, "TAR >140: <25%\n(Tight)", col = "#8c2d04", font = 2, cex = 0.72)
+
+# Annotate TBR safety limits near bottom
+text(bp[1], 2.0, "TBR <4%", col = "white", font = 2, cex = 0.65)
+text(bp[2], 6.5, "TBR <1%!", col = "#b2182b", font = 2, cex = 0.75)
+text(bp[3], 2.0, "TBR <4%", col = "white", font = 2, cex = 0.65)
+
+legend(
+  x = max(bp) + 0.62, y = 95,
+  legend = c(
+    "Very High (>250 mg/dL)",
+    "High (181-250 / >140)",
+    "Target Range (TIR)",
+    "Low (<70 / <63 mg/dL)",
+    "Very Low (<54 mg/dL)"
+  ),
+  fill = rev(bar_cols),
+  border = "white",
+  bty = "n",
+  cex = 0.82,
+  title = "CGM Glycemic Bands",
+  title.adj = 0
+)
+
+text(
+  x = max(bp) + 0.62, y = 32,
+  labels = "Universal Stability Goal:\n%CV <= 36%\nActive Wear >= 70%\nof 14 days",
+  adj = 0, cex = 0.78, col = "#212529", font = 3
+)
+
+par(op)
+```
+
+### Subcutaneous Insulin Pharmacokinetics: Healthy Tissue, Lipohypertrophy, and Intramuscular Injection
+
+Reliable insulin therapy requires deposition into well-vascularized **subcutaneous adipose tissue**, whose anatomical thickness averages 10--15 mm over the abdomen and 7--10 mm over the lateral thigh—while epidermal plus dermal thickness across virtually all adult body habitus (even severe obesity) measures only **1.9--2.4 mm** [@frid_2016]. This anatomical constancy explains why a **4-mm pen needle inserted perpendicularly at $90^\circ$** reliably clears the dermis and deposits insulin safely into the subcutis without reaching deep skeletal muscle.
+
+Two mechanical errors radically distort insulin pharmacokinetics:
+
+- **Inadvertent Intramuscular (IM) Injection:** Longer needles (8--12.7 mm), angled over-compression, or perpendicular injections into lean limbs without a lifted skinfold penetrate the muscle fascia. Skeletal muscle exhibits dramatically higher capillary blood flow than subcutaneous fat—particularly during walking or arm movement—causing basal analogs (such as glargine or detemir) to lose their slow precipitation/albumin-binding depot kinetics and discharge into the bloodstream as a **sharp, premature peak** within 2--4 hours, provoking unexpected severe hypoglycemia followed by premature washout and late rebound hyperglycemia [@frid_2016].
+- **Lipohypertrophy Injection:** Repeated trauma from dull, reused needles combined with the local anabolic, lipogenic effect of insulin triggers focal adipocyte hypertrophy and dense collagenous fibrosis. When insulin is injected into these rubbery, hypovascular nodules, absorption becomes **blunted by 30--50% and highly unpredictable** [@famulla_2016]. Patients escalate their doses to overcome the blunted effect—often exceeding 1.0 U/kg/day—yet remain vulnerable to erratic, delayed bolus-like release or catastrophic hypoglycemia the day they inadvertently inject that inflated dose into healthy adjacent skin [@blanco_2013].
+
+```{r}
+#| label: fig-insulin-absorption-pk
+#| fig-cap: "Conceptual 24-hour plasma insulin activity profiles following a single basal analog dose across three anatomical delivery sites. Healthy rotated subcutaneous tissue generates a flat, reproducible plateau. Inadvertent intramuscular injection (common with 8--12 mm needles) produces a hazardous early spike with acute hypoglycemia risk followed by premature loss of coverage. Injection into fibrotic lipohypertrophy nodules reduces absorption by 30--50% with wide inter-dose unpredictability (shaded band)."
+#| echo: false
+#| fig-width: 8.6
+#| fig-height: 4.8
+
+op <- par(mar = c(4.5, 4.6, 3.4, 1.5), bty = "l", las = 1)
+
+t_hr <- seq(0, 24, by = 0.1)
+
+# 1. Healthy rotated SC basal analog (smooth flat plateau ~17 mU/L)
+sc_healthy <- 17.5 * (1 - exp(-t_hr / 1.4)) * exp(-((pmax(t_hr - 18, 0))^2) / 90)
+
+# 2. Inadvertent IM injection (rapid dangerous early spike ~41 mU/L around 2.8 h, rapid washout)
+im_spike <- 41.5 * ((t_hr / 2.7)^2.2) * exp(2.2 * (1 - t_hr / 2.7))
+
+# 3. Lipohypertrophy site (blunted, delayed ~9.5 mU/L with wide erratic envelope)
+lipo_mean <- 9.6 * (1 - exp(-t_hr / 4.2)) * (0.85 + 0.15 * sin(t_hr / 3.2)) * exp(-((pmax(t_hr - 19, 0))^2) / 140)
+lipo_upper <- lipo_mean * 1.42
+lipo_lower <- lipo_mean * 0.58
+
+plot(
+  t_hr, im_spike, type = "n",
+  xlim = c(0, 24), ylim = c(0, 48),
+  xlab = "Time Post-Injection (Hours)",
+  ylab = "Relative Plasma Insulin Activity (mU/L)",
+  main = "24-Hour Basal Insulin Absorption: Healthy SC vs. Lipohypertrophy vs. IM",
+  cex.main = 1.05
+)
+
+# Subtle horizontal grid
+abline(h = seq(0, 45, by = 10), col = "#e9ecef", lty = 1)
+abline(v = seq(0, 24, by = 4), col = "#e9ecef", lty = 1)
+
+# Highlight hypoglycemia danger zone (>28 mU/L early)
+rect(0.8, 28, 6.2, 46, col = rgb(0.85, 0.15, 0.15, 0.08), border = NA)
+text(3.5, 44.2, "Acute Hypoglycemia\nDanger Zone (IM)", col = "#a50f15", font = 2, cex = 0.78)
+
+# Shaded variability ribbon for lipohypertrophy
+polygon(
+  c(t_hr, rev(t_hr)),
+  c(lipo_upper, rev(lipo_lower)),
+  col = rgb(0.90, 0.55, 0.10, 0.20),
+  border = NA
+)
+
+# Curves
+lines(t_hr, sc_healthy, col = "#1b9e77", lwd = 3, lty = 1)
+lines(t_hr, im_spike, col = "#d73027", lwd = 2.8, lty = 2)
+lines(t_hr, lipo_mean, col = "#d95f02", lwd = 2.8, lty = 4)
+
+# Callout annotations
+text(14.5, 20.5, "Healthy Rotated SC Tissue\n(Flat, Predictable Basal Plateau)", col = "#0f6e52", font = 2, cex = 0.82)
+text(15.2, 5.2, "Lipohypertrophy Nodule\n(30-50% Blunted + Erratic Band)", col = "#a63603", font = 2, cex = 0.80)
+text(10.8, 3.0, "IM Washout ->\nRebound Hyperglycemia", col = "#a50f15", font = 3, cex = 0.75)
+
+legend(
+  "topright",
+  legend = c(
+    "Healthy Rotated SC (4 mm, 90 deg)",
+    "Inadvertent IM (8-12 mm needle)",
+    "Lipohypertrophy (Mean +/- Erratic Band)"
+  ),
+  col = c("#1b9e77", "#d73027", "#d95f02"),
+  lwd = c(3, 2.8, 2.8),
+  lty = c(1, 2, 4),
+  bty = "o",
+  bg = "white",
+  box.col = "#ced4da",
+  cex = 0.80
+)
+
+par(op)
+```
+
+### *In Vitro* Glycolysis in Venous Blood Samples
+
+Once venous blood leaves the body, erythrocytes and leukocytes remain metabolically active, continuously consuming plasma glucose via anaerobic glycolysis. In plain serum or standard EDTA tubes left uncentrifuged at ambient room temperature (22--25 $^\circ$C), plasma glucose falls by **5--7% per hour** (approximately 7--10 mg/dL per hour)—and even faster in warm tropical outpatient phlebotomy rooms (28--32 $^\circ$C) or in patients with severe leukocytosis [@sacks_2023]. Sodium fluoride (NaF) in grey-top fluoride--oxalate tubes inhibits the distal glycolytic enzyme *enolase*, halting glucose loss after an initial 1--2 hour equilibration phase; optimal pre-analytical preservation therefore pairs **grey-top NaF/oxalate (or acidified citrate--fluoride) tubes** with **rapid ice-slurry transport and plasma separation within 30 minutes** [@sacks_2023].
+
+### Diabetic Foot Biomechanics and the Pressure--Callus--Ulcer Cascade
+
+Neuropathic plantar foot ulceration is a mechanical event superimposed on sensory loss. **Distal symmetric sensory neuropathy** abolishes protective nociception (loss of protective sensation [LOPS]), while **motor neuropathy** causes intrinsic foot muscle atrophy, claw-toe deformity, and anterior displacement of the protective metatarsal fat pads. **Autonomic neuropathy** eliminates sweat gland activity, rendering the skin dry, fissured, and inelastic. During ambulation, repetitive vertical and shear stress concentrates over the exposed metatarsal heads and plantar hallux, triggering reactive **hyperkeratotic callus** formation. A thick callus acts like a stone taped inside the shoe, amplifying localized plantar pressure by up to 30% until **subcallus hemorrhage** and tissue necrosis erupt into a full-thickness ulcer [@schaper_2024]. Sharp debridement removes this rigid pressure-concentrating foreign body, while **therapeutic offloading** redistributes plantar load across a wider surface area—breaking the mechanical cycle that no antibiotic or topical dressing can overcome alone [@bus_2024].
+
+---
+
+## Pre-Procedure Audits, Bedside Protocols, Reporting Templates, and Clinical Workflow {#sec-diabetes-protocols}
+
+Structured documentation prevents pre-analytical invalidation of dynamic tests, ensures hypoglycemia-first CGM titration, enforces the mandatory lipohypertrophy dose cut, and protects ischemic limbs from premature debridement.
+
+::: {.panel-tabset}
+
+### (a) Dynamic Glycemic Testing Protocol
+
+```text
+=== GLYCEMIC DYNAMIC TESTING WARD / LAB EXECUTION SHEET ===
+Test Selected: [ ] 75-g Standard OGTT  [ ] 1-Step GDM (75 g)
+               [ ] 2-Step GDM (50 g GCT -> 100 g OGTT)
+               [ ] Mixed-Meal Tolerance Test (MMT) / Stimulated C-Peptide
+               [ ] 72-Hour Supervised Fast (Inpatient Only)
+
+1. PRE-TEST VERIFICATION (STOP IF NOT MET)
+   - OGTT Carbohydrate Prep: >=150 g/day unrestricted carbs x 3 days [Y / N]
+     (NOTE: Low-carb/keto diet invalidates OGTT -> false-positive DM!)
+   - Fasting Duration: 8-12 h overnight (plain water only; no smoking)
+   - Bariatric Surgery History: [ ] No  [ ] Yes -> CONTRAINDICATED for OGTT!
+   - Specimen Tubes Ready: Grey-top NaF/oxalate (glucose) + chilled SST/EDTA
+     on ice slurry (insulin, C-peptide, beta-hydroxybutyrate [beta-OHB])
+
+2. OGTT / MMT EXECUTION LOG
+   - Indwelling 18-20G IV cannula placed (if >=3 draws or 72-h fast)
+   - Baseline (0 min): Venous FPG + POC check (halt OGTT if FPG >=180-200 mg/dL)
+   - Load: 75 g anhydrous glucose (or 82.5 g monohydrate) in 250-300 mL water
+     Start Time: ____  Finish Time (<5 min mandatory): ____
+   - Patient seated at rest, no food, no smoking, no brisk walking
+   - Timed Draws:
+     [ ] Non-pregnant OGTT: 0 min, 120 min (grey-top NaF)
+     [ ] 1-Step GDM OGTT: 0 min, 60 min, 120 min
+     [ ] Stimulated C-Peptide (random non-fasting when BG >144 mg/dL, or 90-120 min
+         post-MMT) + paired venous glucose + GAD65, IA-2, ZnT8
+
+3. 72-HOUR SUPERVISED FAST WARD PROTOCOL (INPATIENT)
+   - Diet: Strictly zero-calorie, caffeine-free fluids only; light ward ambulation
+   - Monitoring: Capillary BG q4-6h -> escalate to q1-2h once BG <60 mg/dL
+   - SAFE TERMINATION CRITERIA (Any ONE triggers critical draw):
+     [ ] Venous glucose <45-55 mg/dL PLUS neuroglycopenic symptoms (Whipple triad)
+     [ ] Venous glucose <45 mg/dL (even if subtle signs) OR beta-OHB >2.7 mmol/L
+     [ ] 72 hours completed without hypoglycemia (optional 20-min brisk walk)
+   - CRITICAL SAMPLE (Draw BEFORE rescue!):
+     Venous glucose (NaF), Insulin, C-peptide, Proinsulin, beta-OHB (on ice),
+     Plasma sulfonylurea/meglitinide screen, Insulin autoantibodies
+   - END-OF-FAST GLUCAGON STIMULATION:
+     Give Glucagon 1 mg IV push -> draw venous glucose at +10, +20, +30 min
+     (Rise >=25 mg/dL confirms preserved hepatic glycogen -> insulin-mediated)
+   - Feed supervised carbohydrate meal & confirm normoglycemia x 2 h.
+```
+
+### (b) 14-Day CGM AGP & 3-Step Titration Note
+
+```text
+=== 14-DAY CGM AMBULATORY GLUCOSE PROFILE (AGP) NOTE ===
+Device: [ ] FreeStyle Libre  [ ] Dexcom  [ ] Medtronic  [ ] Intermittent 14-d Trial
+Date Range: ____ to ____ (Active Sensor Time: ____% [Valid if >=70%])
+
+1. CORE AGP METRICS & COHORT BENCHMARK
+   Patient Profile: [ ] Standard Adult  [ ] Older/High-Risk Frail  [ ] Pregnancy
+   - Mean Glucose: ____ mg/dL | SD: ____ mg/dL | %CV: ____% (Goal <=36%)
+   - GMI: ____% vs. Lab HbA1c: ____% (Discordance >=0.5%? Audit HbE/CKD/Anemia!)
+   - TBR <54 mg/dL (Level 2): ____% (Goal <1%; Frail: 0%)
+   - TBR <70 mg/dL (Total):   ____% (Goal <4%; Frail: <1%)
+   - TIR (70-180; Preg 63-140): ____% (Goal >70%; Frail: >50%)
+   - TAR >180 mg/dL (Total):  ____% (Goal <25%) | TAR >250: ____% (Goal <5%)
+
+2. ARTIFACT & PATTERN AUDIT
+   - Nocturnal abrupt V-shaped drops resolving on roll-over? [ ] Compression Low
+   - Confirm low alarms with capillary fingerstick? [Y / N]
+   - Interfering meds checked (Hydroxyurea / Vit C >500 mg / High-dose APAP)? [Y]
+
+3. 3-STEP AGP TITRATION PLAN (STRICT SEQUENCE)
+   - STEP 1 (FIX HYPOGLYCEMIA FIRST): Identify TBR time window (e.g., 02:00-05:00).
+     Action: Reduce overnight basal / evening SU by 10-20% or correct stacking.
+   - STEP 2 (FLATTEN VARIABILITY IF %CV >36%): Audit meal timing (pre-bolus
+     15 min), carbohydrate consistency, and lipohypertrophy injection sites.
+   - STEP 3 (LOWER HYPERGLYCEMIA / TAR): Only after TBR is safe, titrate fasting
+     basal or mealtime bolus/ICR by 10-15%.
+```
+
+### (c) Insulin Injection Audit & Pump Rescue Sheet
+
+```text
+=== INSULIN PEN TECHNIQUE, LIPOHYPERTROPHY, & PUMP BACKUP SHEET ===
+1. PEN & NEEDLE AUDIT (FIT GUIDELINES)
+   - Needle Length: [ ] 4 mm (Preferred)  [ ] 5-6 mm  [ ] >=8 mm (Switch to 4 mm!)
+   - Reuse Count: ____ injections/needle (BPJS trap: counsel 1 needle = 1 use)
+   - Priming 2 U before each shot? [Y / N] | 90-deg angle without pinch? [Y / N]
+   - Hold time after full press: ____ sec (Target >=10 seconds)
+   - Storage (Tropical Climate): Active pen <30 C, discard after 28-30 days
+     (Never freeze; never store in parked motorcycle under-seat compartment!)
+
+2. SITE PALPATION & ROTATION MAP (4-QUADRANT AUDIT)
+   - Abdomen (4 quadrants, >1 cm from umbilicus) / Lateral Thighs / Buttocks:
+     Lipohypertrophy Detected? [ ] No  [ ] Yes -> Location & size: ____________
+   - MANDATORY DOSE-CUT RULE WHEN MOVING TO HEALTHY SKIN:
+     Current Dose: Basal ____ U, Bolus ____ U TID
+     New Dose (-10% to -20%): Basal ____ U, Bolus ____ U TID + 72-h SMBG qAC/HS
+
+3. INSULIN PUMP / AID INPATIENT SAFETY & OCCLUSION RESCUE
+   - Disconnect Pump Immediately If: MRI, direct CT/radiotherapy beam, DKA,
+     altered mental status, or inability to self-manage.
+   - OCCLUSION RESCUE (Glucose >250-300 mg/dL + Blood Ketones >=0.6 mmol/L):
+     [ ] DO NOT rely on another pump bolus!
+     [ ] Administer manual correction bolus via insulin pen/syringe NOW.
+     [ ] Remove & replace ENTIRE infusion set, tubing, cannula, and reservoir.
+     [ ] Hydrate orally/IV + recheck capillary glucose & ketones q2h.
+   - BACKUP MDI CONVERSION (If Pump Removed/Failed):
+     24-h Pump Total Basal = ____ U -> Give Glargine/Degludec ____ U SC q24h
+     (+10-20% if inpatient stress hyperglycemia); maintain ICR 1:___ g & ISF ___.
+```
+
+### (d) Bedside Diabetic Foot Procedure Note
+
+```text
+=== BEDSIDE DIABETIC FOOT PROCEDURAL & SCREENING NOTE (IWGDF 2023) ===
+1. NEUROPATHY SCREENING (AVOID TESTING OVER CALLUS/ULCER)
+   - 10-g Semmes-Weinstein Monofilament (Plantar hallux, 1st/3rd/5th MTH):
+     Right: ___/4 perceived | Left: ___/4 perceived (Any insensate site = LOPS)
+   - 128-Hz Tuning Fork (Hallux IP joint / 1st MTP): [ ] Intact  [ ] Reduced/Absent
+
+2. MANDATORY VASCULAR GATE BEFORE ANY DEBRIDEMENT
+   - Pulses (DP / PT): Right [ ] Palpable [ ] Absent | Left [ ] Palpable [ ] Absent
+   - ABI: R ____ / L ____ | TBI (if ABI >1.40): R ____ / L ____
+   - Decision: [ ] Perfused (ABI >=0.5 / warm) -> Safe for sharp debridement
+               [ ] Severe Ischemia (ABI <0.4) + Dry Black Eschar -> HOLD DEBRIDEMENT!
+                   Keep dry & protected; urgent vascular surgery revascularization.
+
+3. ULCER PROCEDURAL ASSESSMENT & SAMPLING
+   - Location / Size: ____ x ____ cm | Depth: [ ] Superficial [ ] Tendon/Capsule [ ] Bone
+   - Sterile Metal Probe-to-Bone (PTB): [ ] Negative  [ ] Positive (gritty hard bone)
+   - Culture Technique (Only if clinically infected):
+     [ ] Post-debridement saline wash + deep tissue curettage / bone biopsy
+     [X] SUPERFICIAL WOUND SWAB STRICTLY AVOIDED
+
+4. DEBRIDEMENT & OFFLOADING PRESCRIPTION
+   - Sharp Debridement (#15 scalpel/curette): Callus pared & non-viable slough removed
+   - Offloading Device: [ ] Non-removable knee-high (TCC / instant TCC)
+                        [ ] Removable walker (tropical humidity / daily inspection)
+                        [ ] Therapeutic footwear + custom insole (prevention)
+```
+
+:::
+
+A unified bedside workflow connects CGM pattern recognition with rapid mechanical troubleshooting for pump users—preventing delayed recognition of infusion-set failure and iatrogenic hypoglycemia from blind dose escalation (@fig-cgm-pump-workflow).
+
+```{mermaid}
+%%| label: fig-cgm-pump-workflow
+%%| fig-cap: "Integrated bedside workflow for 14-day CGM Ambulatory Glucose Profile (AGP) reading and acute insulin pump hyperglycemia troubleshooting. Always resolve hypoglycemia before hyperglycemia on AGP, and always bypass a failing pump with a manual pen/syringe bolus when ketosis is present."
+flowchart LR
+    A["Patient Presents<br/>CGM AGP or Pump Issue"] --> B{"Clinical Context<br/>Routine Review vs<br/>Acute Pump High BG"}
+
+    B -->|"14-Day AGP Review<br/>Wear >= 70%"| C["Step 1 - Audit TBR<br/>Check Compression Low<br/>Fix Hypoglycemia First"]
+    C --> D["Step 2 - Check %CV<br/>Goal <= 36%<br/>Audit Injection Sites"]
+    D --> E["Step 3 - Lower TAR<br/>Titrate Basal or Bolus<br/>by 10-15%"]
+
+    B -->|"Pump BG > 250-300<br/>Unexplained Rise"| F["Check Blood or Urine<br/>Ketones Immediately"]
+    F -->|"Ketones Positive<br/>or Failed Pump Bolus"| G["Suspect Cannula Occlusion<br/>Give Manual Pen/Syringe<br/>Correction Bolus NOW"]
+    G --> H["Replace Entire Infusion Set<br/>Hydrate + Recheck BG<br/>and Ketones q2h"]
+
+    F -->|"Ketones Negative<br/>System Intact"| I["Verify Missed Meal Bolus<br/>Give Pump Correction<br/>Recheck BG in 2h"]
+```
+
+---
+
+## Reference Matrices: Glycemic Dynamic Testing and HbA1c/POCT Analytical Artifacts {#sec-diabetes-dynamic-matrices}
+
+Accurate endocrine diagnosis depends on matching the right dynamic stimulus to the clinical question and eliminating pre-analytical sabotage before blood ever reaches the analyzer (@tbl-dynamic-tests).
+
+| Dynamic Test | Primary Indication & Prep | Specimen Tube & Handling | Sampling Timepoints | Diagnostic / Safe Termination Criteria |
+| --- | --- | --- | --- | --- |
+| **Standard 75-g OGTT** | Equivocal FPG/HbA1c or invalid HbA1c (HbE/CKD). **Prep:** $\ge 150$ g/day carbs $\times$ 3 d; 8--12 h fast; drink 75 g anhydrous glucose in <5 min; seated, no smoking [@ada_dx_2025]. | Grey-top **NaF/oxalate** (or citrate-fluoride); separate plasma <30 min [@sacks_2023]. | 0 min (FPG) and 120 min (2-h PG). | DM: FPG $\ge 126$ or 2-h PG $\ge 200$ mg/dL. IGT: 2-h PG 140--199 mg/dL. *Contraindicated post-bariatric surgery.* |
+| **GDM OGTT (1-Step vs. 2-Step)** | Screen at 24--28 wk gestation. **1-Step:** 8-h fast, 75 g glucose. **2-Step:** non-fasting 50 g GCT $\to$ if 1-h PG $\ge 130\text{--}140$ mg/dL, fasting 100 g OGTT [@iadpsg_2010; @ada_dx_2025]. | Grey-top **NaF/oxalate** on ice slurry; rapid centrifugation to avoid false negatives. | **1-Step:** 0, 60, 120 min. **2-Step (100 g):** 0, 60, 120, 180 min. | **1-Step (IADPSG, $\ge 1$ abnormal):** $\ge 92$ / 180 / 153 mg/dL. **2-Step (Carpenter--Coustan, $\ge 2$ abnormal):** $\ge 95$ / 180 / 155 / 140 mg/dL. |
+| **Stimulated C-Peptide & Islet Autoantibodies** | Differentiate T1DM/LADA vs. T2DM and assess $\beta$-cell reserve. **Prep:** Non-fasting random draw when **BG >144 mg/dL**, or 90--120 min after **MMT** (6 mL/kg, max 360 mL liquid meal) [@jones_2013]. | Chilled SST/EDTA tube (keep C-peptide on ice) + paired grey-top glucose + serum for **GAD65, IA-2, ZnT8**. | Single random stimulated sample (or 0, 30, 60, 90, 120 min during formal MMT). | Random/stimulated C-peptide **<0.2 nmol/L (<0.6 ng/mL)** = severe insulin deficiency (T1DM); **>0.6 nmol/L (>1.8 ng/mL)** = preserved reserve. *Never interpret during hypoglycemia/strict fasting!*^a^ |
+| **72-Hour Supervised Fast** | Inpatient provocation of fasting endogenous hyperinsulinism when spontaneous Whipple triad was not captured. **Prep:** IV cannula, zero-calorie fluids only, light ward activity [@cryer_2009]. | Grey-top **NaF/oxalate** + chilled serum on ice for insulin, C-peptide, proinsulin, $\beta$-OHB, plasma sulfonylurea screen. | Capillary BG q4--6h (q1--2h if <60 mg/dL); venous q6h; full **critical sample** at termination; **glucagon 1 mg IV** at end (+10, 20, 30 min glucose). | Terminate if venous **BG <45--55 mg/dL + neuroglycopenic signs**, BG <45 mg/dL, $\beta$-OHB >2.7 mmol/L, or 72 h elapsed. Glucagon rise $\ge 25$ mg/dL = preserved glycogen (insulin-mediated). |
+
+: Pre-analytical preparation, specimen handling, and operational endpoints for the four core glycemic dynamic tests. ^a^Strict fasting or hypoglycemia physiologically suppresses endogenous insulin and C-peptide, and acute severe hyperglycemia can transiently stun $\beta$-cells (*glucotoxicity*), producing false-negative reserve estimates if interpreted without paired glucose context. {#tbl-dynamic-tests .striped .hover tbl-colwidths="[17,24,18,18,23]"}
+
+Equally dangerous as a flawed dynamic test is uncritical acceptance of a falsely reassuring HbA1c or an artifactual bedside glucometer reading. In Indonesia—where **HbE and $\alpha$/$\beta$-thalassemia carrier frequencies reach 3--10%** across Java, Sumatra, Bali, and eastern islands [@fucharoen_2011]—hemoglobinopathy-driven HbA1c discordance is a daily outpatient diagnostic trap (@tbl-assay-artifacts).
+
+| Analytical System | Clinical Condition / Interferent | Direction of Error | Physiological / Technical Mechanism | Validated Bedside Alternative |
+| --- | --- | --- | --- | --- |
+| **HbA1c** | **HbE / Thalassemia trait or HbS/HbC** (highly prevalent in Indonesia) | Falsely low or falsely high (method-dependent)^a^ | Shortened erythrocyte lifespan reduces glycation exposure; structural $\beta$-chain variants co-elute on ion-exchange HPLC [@sacks_2023; @fucharoen_2011]. | **CGM GMI**, **Glycated Albumin**, Fructosamine, or structured SMBG / 75-g OGTT. |
+| **HbA1c** | **Hemolysis, acute blood loss, recent RBC transfusion, splenomegaly** | **Falsely low** | Premature clearance of older, heavily glycated RBCs or dilution with donor normoglycemic erythrocytes [@sacks_2023]. | **CGM GMI** or **Glycated Albumin** (reflects 2--3 wk glycemia independent of RBC survival). |
+| **HbA1c** | **CKD Stages 4--5, hemodialysis, & ESA therapy** | **Falsely low** (usually); variable with carbamylation | Reduced RBC survival in uremia plus ESA-driven surge of young reticulocytes lowers glycation time [@kdigo_diabetes_2022]. | **CGM GMI** (gold standard in dialysis) or **Glycated Albumin** (caution if nephrotic hypoalbuminemia). |
+| **HbA1c** | **Iron-deficiency anemia, B12/folate deficiency, asplenia** | **Falsely high** | Prolonged erythrocyte survival increases hemoglobin glycation duration independent of mean glucose [@sacks_2023]. | Correct iron/vitamin deficiency; use **CGM GMI** or paired fasting/postprandial venous glucose. |
+| **POCT Glucometer** | **Shock, severe hypotension, vasopressors, peripheral edema/cold fingers** | **Falsely low** (capillary vs. arterial/venous) | Peripheral vasoconstriction slows capillary transit, increasing local tissue glucose extraction [@marino]. | Draw **arterial or venous blood** on hospital blood gas analyzer or core lab plasma assay. |
+| **POCT Glucometer** | **Extreme hematocrit** (severe anemia Hct <25% vs. polycythemia Hct >55%) | Anemia: **falsely high**; Polycythemia: **falsely low** | Altered plasma-to-cell water volume and erythrocyte diffusion impedance across enzyme strip [@sacks_2023]. | Use **hematocrit-compensated hospital meter** or central laboratory venous plasma glucose. |
+| **POCT Glucometer** | **High-dose IV Vitamin C, acetaminophen, icodextrin (PD), maltose** | **Falsely high** (especially non-specific GDH-PQQ strips) | Direct electrode oxidation (ascorbate/acetaminophen) or cross-reaction of maltose/galactose on GDH-PQQ enzymes [@sacks_2023]. | Use **glucose oxidase / GDH-FAD specific meters** or laboratory hexokinase venous glucose. |
+
+: Conditions rendering HbA1c and point-of-care (POCT) glucometers unreliable, direction of analytical bias, and recommended clinical alternatives. ^a^Even when an assay is analytically free of chromatographic HbE interference (e.g., boronate affinity), any accompanying microcytosis or shortened RBC turnover still biologically invalidates HbA1c. {#tbl-assay-artifacts .striped .hover tbl-colwidths="[15,24,15,24,22]"}
+
+---
+
+## Reference Matrices: CGM/AGP Consensus Metrics and Bedside Diabetic Foot Procedures {#sec-diabetes-tech-foot-matrices}
+
+Standardized interpretation of the 14-day Ambulatory Glucose Profile relies on the **International Consensus on Time in Range** (@battelino_2019), which translates thousands of interstitial sensor readings into actionable clinical targets tailored to patient vulnerability (@tbl-cgm-metrics).
+
+| CGM / AGP Metric | Standard Adult (T1DM & T2DM) | Older / High-Risk Frail Adult | Pregnancy (T1DM Target Band 63--140 mg/dL)^a^ | Operational Clinical Meaning |
+| --- | --- | --- | --- | --- |
+| **Active Sensor Wear** | $\ge 70\%$ of 14 days ($\ge 10$ full days) | $\ge 70\%$ of 14 days | $\ge 70\%$ (continuous wear preferred) | Minimum data density required for GMI and TIR to mirror 90-day glycemia [@battelino_2019]. |
+| **TIR (Time in Range)** | **>70%** (70--180 mg/dL; >16 h 48 min/d) | **>50%** (70--180 mg/dL; >12 h/d) | **>70%** (63--140 mg/dL; >16 h 48 min/d) | Each +5% increase in TIR translates to clinically meaningful microvascular protection; TIR 70% $\approx$ HbA1c 7.0% [@battelino_2019]. |
+| **TBR Level 1 (<70 mg/dL)** | **<4%** (<1 h/day total below 70) | **<1%** (<15 min/day total below 70!) | **<4%** (<63 mg/dL; <1 h/day) | **First priority on every AGP review.** Exceeding <1% in frail elders mandates immediate de-escalation. |
+| **TBR Level 2 (<54 mg/dL)** | **<1%** (<15 min/day) | **0%** (effectively zero tolerance) | **<1%** (<54 mg/dL; <15 min/day) | Clinically serious neuroglycopenia threshold carrying arrhythmia and fall risk. |
+| **TAR (>180 & >250 mg/dL)** | **<25%** (>180); **<5%** (>250) | **<50%** (>180); **<10%** (>250) | **<25%** (>140 mg/dL) | Addressed **only third**, after TBR and glycemic variability are controlled. |
+| **Glycemic Variability (%CV)** | **$\le 36\%$** | **$\le 36\%$** | **$\le 36\%$** | %CV >36% defines unstable glycemia with exponentially rising severe hypoglycemia risk [@battelino_2019]. |
+| **GMI (Glucose Management Indicator)** | Reported as % (analogous to HbA1c) | Reported as % | Reported as % | Replaces HbA1c for longitudinal tracking in HbE/thalassemia trait, hemolysis, and dialysis [@bergenstal_2018]. |
+
+: International Consensus 14-day CGM Ambulatory Glucose Profile (AGP) targets across clinical populations [@battelino_2019; @ada_tech_2025]. ^a^For gestational diabetes mellitus (GDM) and T2DM in pregnancy, the same 63--140 mg/dL target band applies, though even higher TIR (>85--90%) is frequently achievable. {#tbl-cgm-metrics .striped .hover tbl-colwidths="[18,20,20,20,22]"}
+
+In parallel, every bedside encounter with a diabetic foot requires a disciplined sequence: neuropathy screening, vascular gatekeeping, bone-depth probing, uncontaminated deep sampling, selective sharp debridement, and effective pressure offloading (@tbl-foot-procedures).
+
+| Bedside Foot Procedure | Anatomical Execution & Technique | Positive Criterion / Diagnostic Accuracy | Mandatory Safety Gate & Contraindications | Common Clinical Error to Avoid |
+| --- | --- | --- | --- | --- |
+| **10-g Semmes--Weinstein Monofilament** | Press perpendicularly for 1--2 s until filament buckles into a C-shape over **3--4 plantar sites** (plantar hallux, 1st, 3rd, and 5th metatarsal heads) with eyes closed [@feng_2009; @schaper_2024]. | Inability to feel filament at $\ge 1$ site = **Loss of Protective Sensation (LOPS)** (pooled sensitivity 57--93%, specificity 75--100% [@feng_2009]). | Do **not** test over thick callus, scar, or open ulcer; rest filament 24 h after ~100 compressions to prevent buckling fatigue. | Testing on top of a thick plantar callus (false-positive LOPS) or sliding/flicking the filament across the skin. |
+| **128-Hz Tuning Fork** | Strike fork, place firmly on bony prominence of dorsal **hallux interphalangeal joint** (or 1st MTP); compare perception against examiner's thumb or timed extinction [@schaper_2024]. | Absent or markedly shortened vibration perception (<10 s) confirms large-fiber sensory neuropathy. | Confirm patient distinguishes **vibration** from cold metal pressure by demonstrating on sternum/clavicle first. | Using a 512-Hz auditory fork (too high frequency; misses early diabetic large-fiber neuropathy). |
+| **Sterile Probe-to-Bone (PTB) Test** | Gently insert a sterile blunt stainless-steel probe into an open foot ulcer without forcing through intact fascia [@lam_2016; @senneville_2024]. | **Hard, gritty, rock-like feel** without intervening soft tissue. Pooled sensitivity **87%**, specificity **83%**, PPV **>85%** in high-prevalence ulcer clinics [@lam_2016; @butalia_2008]. | Never force a sharp instrument through intact skin; negative PTB in low-prevalence outpatient ulcer has NPV >95% [@lam_2016]. | Using a wooden cotton-tip applicator instead of a rigid metal probe (cotton masks the gritty bone texture). |
+| **Deep Tissue / Bone Culture** | Perform **after** sharp debridement and sterile 0.9% saline irrigation: scrape ulcer base with sterile curette/scalpel or obtain percutaneous bone biopsy [@senneville_2024]. | Isolates true deep invasive pathogens rather than superficial colonizing flora. | Obtain cultures **only** when clinical infection is present (erythema, warmth, swelling, tenderness, purulence)—never on uninfected ulcers. | **Taking a superficial surface swab** of an uncleaned ulcer, which invariably grows skin contaminants (*S. epidermidis*, *Pseudomonas*) and drives overbroad antibiotics! |
+| **Bedside Sharp Debridement** | Pare hyperkeratotic callus and remove wet, loose non-viable slough using a **#15 scalpel** or ring curette parallel to skin plane until viable pink tissue appears [@schaper_2024]. | Unroofs hidden subcallus abscesses, drops focal plantar pressure, and accelerates granulation. | **MANDATORY VASCULAR GATE:** Confirm palpable pulses or ABI $\ge 0.5$ / TBI $\ge 0.30$ first! **NEVER aggressively debride stable dry black ischemic eschar (ABI <0.4)!** | Cutting into dry ischemic digital gangrene in clinic, introducing bacterial invasion into avascular tissue and triggering wet gangrene and major amputation. |
+| **Therapeutic Offloading** | Apply **non-removable knee-high device** (Total Contact Cast [TCC] or instant TCC) as first-line for plantar neuropathic forefoot/midfoot ulcers [@bus_2024; @schaper_2024]. | Redistributes plantar load to the tibial shaft, achieving healing rates >80--90% at 12 weeks [@bus_2024]. | **Contraindications to non-removable TCC:** Severe ischemia (ABI <0.5), moderate-to-severe active infection, or high fall risk; inspect skin frequently in tropical humidity. | Treating a plantar neuropathic ulcer with ordinary sandals, flat gauze dressings, or standard sneakers while the patient keeps walking on it. |
+
+: Bedside diabetic foot screening, sampling, debridement, and offloading procedures aligned with IWGDF 2023 guidelines [@schaper_2024; @senneville_2024; @bus_2024]. {#tbl-foot-procedures .striped .hover tbl-colwidths="[16,22,20,22,20]"}
+
+---
+
+## Quantitative Diabetes Technology and Procedures: Four Worked Bedside Equations {#sec-diabetes-worked-math}
+
+Quantitative mastery transforms raw CGM readouts, pump logs, lipohypertrophy audits, and laboratory glucose numbers into safe, reproducible clinical orders.
+
+### Equation 1: Glucose Management Indicator (GMI) and Coefficient of Variation (%CV) from CGM
+
+The **Glucose Management Indicator (GMI)** estimates expected laboratory HbA1c from 14-day CGM mean glucose using the Bergenstal regression equation [@bergenstal_2018], while the **Coefficient of Variation (%CV)** quantifies glycemic stability [@battelino_2019]:
+
+$$\text{GMI (\%)} = 3.31 + 0.02392 \times \text{Mean Glucose (mg/dL)}$$
+
+$$\%\text{CV} = \frac{\text{SD (mg/dL)}}{\text{Mean Glucose (mg/dL)}} \times 100\%$$
+
+**Worked Clinical Example:** A 52-year-old Indonesian man with T2DM and HbE trait wears a 14-day CGM sensor (94% active wear). His AGP summary shows **Mean Glucose = 162 mg/dL** and **Standard Deviation (SD) = 65 mg/dL**, while his recent laboratory HbA1c was falsely reassuring at 5.8%.
+
+1. **Calculate GMI:**
+   $$\text{GMI} = 3.31 + (0.02392 \times 162) = 3.31 + 3.875 = 7.19\%$$
+2. **Calculate %CV:**
+   $$\%\text{CV} = \frac{65}{162} \times 100\% = 40.1\%$$
+3. **Clinical Action:** True average glycemic exposure corresponds to **7.19%** (not 5.8%—a 1.4% discordance confirming HbE interference). Critically, **%CV is 40.1% ($> 36\%$)**, signaling unstable glycemic excursions. Before intensifying therapy to lower mean glucose, audit the AGP curve for hypoglycemia (TBR), mealtime timing, and injection-site lipohypertrophy to bring %CV $\le 36\%$.
+
+---
+
+### Equation 2: Insulin Pump-to-Multiple Daily Injection (MDI) Backup Conversion
+
+When an insulin pump malfunctions, is disconnected for MRI or surgery, or must be removed during acute hospitalization with impaired self-management, the clinician must immediately calculate an equivalent **subcutaneous basal--bolus backup regimen** using the pump's stored 24-hour basal delivery and standard insulin sensitivity formulas [@ada_tech_2025]:
+
+$$\text{Backup Basal Dose (U/day)} = \sum \text{24-h Pump Basal Rate} \quad (\text{or } +10\text{--}20\% \text{ if acute inpatient stress})$$
+
+$$\text{Correction Factor (ISF, mg/dL per U)} \approx \frac{1800}{\text{TDD}} \qquad \text{Insulin-to-Carb Ratio (ICR, g per U)} \approx \frac{500}{\text{TDD}}$$
+
+**Worked Clinical Example:** A 34-year-old woman with T1DM is admitted for acute pyelonephritis and her insulin pump screen fails. Pump download shows a **24-hour total basal sum = 22 U/day** and an average daily meal/correction bolus total of **23 U/day** (Total Daily Dose [TDD] = 45 U/day).
+
+1. **Basal Replacement:** Administer **insulin glargine or degludec 22 U SC once daily** immediately upon pump disconnection (increase by 10--20% to **24--26 U/day** if febrile stress hyperglycemia persists over the first 24 hours). Because rapid-acting pump insulin clears within 3--4 hours while glargine takes 2--4 hours to establish steady release, bridge any immediate hyperglycemia with a small rapid-acting SC correction dose.
+2. **Prandial & Correction Maintenance:** Retain the patient's programmed pump ICR and ISF—or verify via the 500/1800 rules:
+   $$\text{ICR} \approx \frac{500}{45} = 11.1 \approx 1\text{ U per }11\text{ g carbohydrate}$$
+   $$\text{ISF} \approx \frac{1800}{45} = 40\text{ mg/dL per 1 U rapid-acting insulin}$$
+3. **Clinical Action:** Order capillary glucose checks before meals, at bedtime, and at 03:00 for the first 24 hours after pump-to-MDI transition.
+
+---
+
+### Equation 3: Mandatory Lipohypertrophy Site-Rotation Insulin Dose-Cut Calculation
+
+Switching directly from fibrotic lipohypertrophy nodules (where 30--50% of injected insulin is sequestered or degraded) to healthy subcutaneous tissue abruptly restores full bioavailability—triggering severe iatrogenic hypoglycemia unless doses are preemptively reduced by **10--20%** [@frid_2016; @famulla_2016]:
+
+$$\text{Adjusted Dose} = \text{Current Lipohypertrophy Dose} \times (1 - 0.15\text{ to }0.20)$$
+
+**Worked Clinical Example:** A 59-year-old man with T2DM injects **insulin glargine 46 U QHS** and **insulin aspart 14 U TID pre-meal** (TDD = $46 + 42 = 88$ U/day) exclusively into two large, painless periumbilical lipohypertrophy mounds while reusing one 8-mm pen needle 20 times.
+
+1. **Apply 15--20% Cut to Basal Insulin:**
+   - 15% reduction: $46 \times 0.85 = 39.1$ U
+   - 20% reduction: $46 \times 0.80 = 36.8$ U
+   - **Order:** Reduce glargine to **38 U SC once daily** (a 17.4% cut).
+2. **Apply 15--20% Cut to Prandial Insulin:**
+   - 15% reduction: $14 \times 0.85 = 11.9$ U
+   - 20% reduction: $14 \times 0.80 = 11.2$ U
+   - **Order:** Reduce aspart to **11--12 U SC TID pre-meal** (new TDD = 71--74 U/day).
+3. **Clinical Action:** Switch to **4-mm pen needles**, counsel strict 4-quadrant rotation strictly *outside* the nodules, and mandate **4-point SMBG (plus 03:00 check) for 72 hours** before re-titrating upward.
+
+---
+
+### Equation 4: *In Vitro* Glycolysis Glucose Drop Audit in Non-Fluoride Tubes
+
+When venous blood sits uncentrifuged in a plain or standard EDTA tube without a glycolytic inhibitor at warm tropical hospital temperatures (28--30 $^\circ$C), blood cells consume glucose at **5--7% per hour** [@sacks_2023]:
+
+$$\text{Measured Glucose} \approx \text{True Glucose} \times \left(1 - r \cdot t\right)$$
+
+where $r$ is the hourly fractional glycolytic loss (0.05--0.07/h) and $t$ is the delay in hours prior to plasma separation.
+
+**Worked Clinical Example:** An outpatient clinic collects a fasting OGTT venous sample into a plain red-top tube instead of a grey-top NaF/oxalate tube. Because the courier batches samples across wards, the specimen sits at 29 $^\circ$C for **4 hours** before centrifugation. The patient's true fasting plasma glucose is **128 mg/dL** (diagnostic of diabetes mellitus, $\ge 126$ mg/dL).
+
+1. **Calculate Expected Glycolytic Loss** (using $r = 6.25\%/\text{h}$, midpoint of tropical room-temperature glycolysis, ~8 mg/dL/h):
+   $$\text{Total Fractional Loss} = 0.0625 \times 4 = 0.25 \text{ (25\% drop)}$$
+   $$\text{Glucose Drop} = 128 \times 0.25 = 32\text{ mg/dL}$$
+2. **Resulting Reported Lab Value:**
+   $$\text{Measured Glucose} = 128 - 32 = 96\text{ mg/dL}$$
+3. **Clinical Action:** A true diabetic FPG (128 mg/dL) is falsely reported as **completely normal (96 mg/dL)**! Always mandate **grey-top NaF/oxalate (or citrate--fluoride) tubes**, chill specimens immediately in an ice slurry, and centrifuge within **30 minutes** for every OGTT and supervised fast sample.
+
+---
+
+## Evidence-Based Procedural Execution and Troubleshooting Protocols {#sec-diabetes-execution}
+
+### Executing the 75-g OGTT, Stimulated C-Peptide, and 72-Hour Supervised Fast
+
+#### 75-g Oral Glucose Tolerance Test (Standard and Gestational)
+
+Pre-analytical discipline determines whether an OGTT yields truth or artifact. First, verify **unrestricted carbohydrate intake of $\ge 150$ g/day for at least 3 consecutive days** before testing [@ada_dx_2025]. Patients who self-impose a strict ketogenic or low-carbohydrate diet prior to a medical checkup downregulate hepatic glucokinase and peripheral insulin signaling ("starvation diabetes"), triggering a dramatic **false-positive diabetic 2-hour glucose spike**. Second, confirm an **8--12 hour overnight fast** (plain water permitted), no morning smoking, and **no history of bariatric surgery** (gastric bypass or sleeve gastrectomy causes rapid dumping, hyperosmolar nausea, and severe late reactive hypoglycemia—making OGTT contraindicated). Third, administer **75 g anhydrous glucose** (or **82.5 g glucose monohydrate**) dissolved in 250--300 mL of water and instruct the patient to finish drinking within **5 minutes**, recording time 0 at the first swallow. Keep the patient seated quietly throughout the 2-hour window and draw all venous samples into **grey-top NaF/oxalate tubes**.
+
+In pregnancy (24--28 weeks gestation), clearly distinguish the two validated protocols [@iadpsg_2010; @ada_dx_2025]:
+- **One-Step IADPSG Strategy:** Fasting 75-g OGTT with venous draws at 0, 1, and 2 hours; **one** elevated value ($\ge 92$ / 180 / 153 mg/dL) establishes gestational diabetes mellitus (GDM).
+- **Two-Step Strategy:** Non-fasting 50-g glucose challenge test (GCT) with a 1-hour venous draw; only women exceeding the screening cutoff ($\ge 130$, 135, or 140 mg/dL per institutional sensitivity target) return fasting for a 3-hour **100-g OGTT** (Carpenter--Coustan criteria: **two or more** values $\ge 95$ / 180 / 155 / 140 mg/dL).
+
+#### Stimulated C-Peptide and Islet Autoantibody Panel (T1DM / LADA)
+
+When classifying adult-onset diabetes (suspected latent autoimmune diabetes in adults [LADA] or lean T1DM vs. ketosis-prone T2DM), **never order a fasting C-peptide in isolation or during hypoglycemia**. Low ambient glucose physiologically turns off $\beta$-cell secretion, while acute severe glucotoxicity (e.g., during active DKA) transiently stuns viable $\beta$-cells—both generating false-negative "insulin-deficient" values. Instead, collect a **non-fasting random C-peptide within 1--5 hours of a meal when concurrent blood glucose exceeds 144 mg/dL (8.0 mmol/L)**—or 90--120 minutes after a standardized liquid Mixed-Meal Tolerance Test (MMT: 6 mL/kg, max 360 mL)—paired with venous glucose and the islet autoantibody triad (**GAD65, IA-2, and ZnT8**) [@jones_2013].
+
+#### Inpatient Ward Execution of the 72-Hour Supervised Fast
+
+The 72-hour fast is an inpatient procedural protocol designed solely to safely provoke and biochemically capture **Whipple's triad** (low plasma glucose, neuroglycopenic symptoms, and relief with glucose) [@cryer_2009]:
+1. **Ward Setup:** Admit under direct nursing supervision; place an **18--20G indwelling IV cannula** kept patent with saline flushes; stock immediate bedside rescue (**D50W / D10W**, **glucagon 1 mg IV**, and fruit juice); post the protocol sheet above the bed.
+2. **Fast Initiation:** Time 0 begins at the last caloric intake. Permit **calorie-free, caffeine-free beverages only** (plain water); prohibit smoking; encourage light waking ambulation around the ward to unmask exercise-facilitated hypoglycemia.
+3. **Surveillance Escalation:** Check capillary POC glucose every **4--6 hours** (and venous plasma glucose every 6 hours) while glucose remains >60 mg/dL. The instant capillary glucose falls **<60 mg/dL (3.3 mmol/L)**, escalate checks to **every 1--2 hours** and alert the on-call physician.
+4. **Safe Termination Criteria:** Terminate the fast and draw the **critical sample** BEFORE giving dextrose when ANY of the following occurs: (a) **venous plasma glucose <45--55 mg/dL accompanied by neuroglycopenic symptoms/signs** (confusion, slurred speech, diaphoresis, visual blurring), (b) venous glucose <45 mg/dL even with subtle signs, (c) plasma **$\beta$-hydroxybutyrate >2.7 mmol/L** (proving robust ketogenesis and ruling out insulin-mediated suppression), or (d) **72 hours completed** without symptoms (optionally preceded by 15--30 minutes of brisk supervised walking).
+5. **End-of-Fast Glucagon Stimulation:** Immediately after collecting the critical sample (venous glucose, insulin, C-peptide, proinsulin, $\beta$-OHB on ice, plasma sulfonylurea/meglitinide screen, and insulin autoantibodies), inject **glucagon 1 mg IV** and sample venous glucose at **10, 20, and 30 minutes** before feeding the patient. A glucose rise $\ge 25$ mg/dL demonstrates intact hepatic glycogen stores—confirming insulin-mediated (or IGF-mediated) suppression of glycogenolysis [@cryer_2009].
+
+### Systematic 3-Step CGM AGP Titration and Bedside Insulin Pump Troubleshooting
+
+#### The 3-Step AGP Titration Hierarchy
+
+Never adjust insulin from a single dramatic spike on a daily CGM trace. First verify **$\ge 70\%$ active sensor wear over 14 days**, then apply a rigid three-step hierarchy [@battelino_2019; @ada_tech_2025]:
+1. **Step 1 — Eliminate Hypoglycemia (TBR) First:** Inspect the dark-shaded 10th--90th percentile ribbon across the 24-hour AGP clock for any dip below 70 mg/dL (or <54 mg/dL). Confirm nocturnal dips are true hypoglycemia rather than sensor compression lows, then cut the offending basal rate, bedtime insulin, or sulfonylurea by **10--20%**.
+2. **Step 2 — Flatten Glycemic Variability (%CV $\le 36\%$):** Wide interquartile bands reflect erratic delivery or timing mismatches—audit for **lipohypertrophy**, missed pre-meal bolusing (administering rapid analogs after eating rather than 15 minutes before), or "rage bolusing" (insulin stacking).
+3. **Step 3 — Lower Hyperglycemia (TAR):** Only once TBR is within target (<4% standard; <1% elderly), titrate fasting basal doses (if glucose drifts upward overnight) or mealtime boluses/ICR (if discrete postprandial peaks recur) in **10--15% increments** every 1--2 weeks.
+
+#### Bedside Insulin Pump and Automated Insulin Delivery (AID) Management
+
+Insulin pumps infuse exclusively **rapid-acting insulin** (aspart, lispro, or faster-acting analogs) without any subcutaneous long-acting depot. If infusion stops, circulating insulin vanishes within **3--4 hours**, and lipolysis accelerates rapidly into DKA within **4--6 hours**.
+
+- **Absolute Indications to Disconnect the Pump Immediately:** MRI scanning (strong magnetic field damages pump motors and heats metal components), direct radiation beam exposure during CT/radiotherapy (remove pump/CGM outside the scan field or cover per manufacturer safety guidance), established **DKA/HHS** (switch to IV regular insulin infusion), altered mental status, suicide risk, or any inpatient setting where the patient cannot safely operate the device [@ada_tech_2025; @umpierrez_2024].
+- **Rapid Rescue for Suspected Cannula/Tubing Occlusion:** Whenever a pump user presents with unexplained **glucose >250--300 mg/dL plus positive blood ($\ge 0.6$ mmol/L) or urine ketones**—or fails to drop glucose within 2 hours of a pump correction bolus—**assume mechanical occlusion or site failure**. Follow the mandatory three-part rescue:
+  1. **Never trust another bolus through the pump.** Administer the correction dose **manually using a separate insulin pen or syringe** into a fresh subcutaneous site.
+  2. **Remove and replace the entire infusion set** (cannula, tubing, and insulin reservoir/cartridge) in a new anatomical site; inspect the removed cannula for kinking, blood, or leakage.
+  3. **Hydrate aggressively** (oral electrolyte fluids or IV 0.9% NaCl) and recheck capillary glucose and blood ketones every **2 hours**; escalate immediately to the inpatient DKA protocol if pH <7.30, bicarbonate <18 mEq/L, or vomiting develops [@umpierrez_2024].
+
+### Insulin Pen Injection Technique Audit and Lipohypertrophy Protocol (FIT Guidelines)
+
+Every insulin-treated patient should undergo a structured **Forum for Injection Technique (FIT)** physical audit at initiation and every **3--6 months** [@frid_2016]:
+1. **Needle Selection & Angle:** Prescribe **4-mm pen needles (32G)** inserted at **$90^\circ$ perpendicular to the skin without a skinfold** for almost all adults (regardless of BMI). Reserve a gently lifted two-finger skinfold only for very lean adults/children or when forced to use $\ge 6$-mm needles.
+2. **Priming & Hold Time:** Dial **2 units** and eject into the air before every injection until a clear drop appears at the tip (eliminating dead-space air and confirming needle patency). After fully depressing the thumb button, **count slowly to 10 full seconds** before withdrawing to prevent insulin leakage back through the needle track.
+3. **Structured 4-Quadrant Rotation:** Divide the abdomen (at least 1 cm away from the umbilicus) into four quadrants and the lateral thighs/buttocks into halves. Use one quadrant per week, moving clockwise and spacing each consecutive injection by at least **1 cm (one finger-width)** from the prior puncture [@frid_2016].
+4. **Tropical Climate Storage & Single-Use Discipline:** Counsel strictly **one needle per injection**. Store unopened pens refrigerated at 2--8 $^\circ$C (never frozen); keep the in-use pen at room temperature **below 30 $^\circ$C** and discard after **28--30 days**. In Indonesia, explicitly warn patients never to leave insulin pens inside parked motorcycle under-seat compartments (*bagasi jok motor*) or car dashboards where temperatures exceed 50 $^\circ$C and denature insulin within hours.
+5. **Systematic Lipohypertrophy Palpation & Mandatory Dose Cut:** Visually inspect under oblique lighting and palpate using lubricated fingertips in sweeping circular motions across all favored zones. If rubbery or firm subcutaneous nodules are detected, **mark them with a skin pen**, instruct the patient to avoid injecting into them for at least 3--6 months until regression occurs, and **reduce total insulin doses by 10--20% immediately** upon relocating to healthy skin [@frid_2016; @famulla_2016].
+
+### Bedside Diabetic Foot Procedures (IWGDF 2023)
+
+Bedside diabetic foot management follows an unbreakable safety sequence [@schaper_2024; @senneville_2024; @bus_2024]:
+1. **Neuropathy Screening:** Perform the **10-g Semmes--Weinstein monofilament** test at 3--4 non-calloused plantar sites (hallux, 1st, 3rd, and 5th metatarsal heads) plus a **128-Hz tuning fork** over the hallux interphalangeal joint [@feng_2009].
+2. **Vascular Gate Before Touching Any Scalpel:** Palpate dorsalis pedis and posterior tibial pulses; if diminished or absent, obtain Doppler **ABI** (and **TBI** when ABI >1.40 indicates medial arterial calcification [@gornik_2024; @herraiz_adillo_2020]).
+3. **Probe-to-Bone (PTB) & Deep Tissue Sampling:** In open ulcers, perform a sterile metal **PTB test** (`@lam_2016`). When clinical infection is present, clean the wound with sterile 0.9% saline, sharply debride superficial necrotic debris (if perfused), and collect a **deep tissue curettage scraping from the ulcer base or percutaneous bone specimen** for Gram stain and aerobic/anaerobic culture—**never send a superficial cotton swab** [@senneville_2024].
+4. **Selective Sharp Debridement:** Using a sterile **#15 scalpel blade** held nearly parallel to the plantar surface, shave away thick hyperkeratotic callus rims in thin translucent layers and excise wet, loose slough *only* when arterial perfusion is sufficient (ABI $\ge 0.5$ or warm well-perfused digit). **If a patient presents with a dry, black, firmly adherent ischemic eschar (e.g., ABI <0.4) without spreading cellulitis or fluctuant pus, STOP:** keep the eschar clean, dry, and painted with povidone-iodine or sterile dry gauze while referring urgently for **vascular surgery revascularization** [@schaper_2024; @mills_2014].
+5. **Mechanical Offloading:** Immediately offload plantar neuropathic ulcers using a **non-removable knee-high device** (Total Contact Cast [TCC] or a knee-high walker rendered irremovable with cohesive bandage) when infection and severe ischemia are absent; when contraindicated or poorly tolerated in humid climates, prescribe a removable knee-high walker with strict daily skin checks and adherence counseling [@bus_2024].
+
+---
+
+## Complex Clinical Traps, Special Populations, and Indonesian Clinic Pitfalls {#sec-diabetes-pitfalls}
+
+::: {.callout-warning title="High-Stakes Bedside Traps in Indonesian Diabetes Clinics"}
+- **Trap 1 — The BPJS 20-Time Pen Needle Reuse Cycle:** Because national insurance (BPJS) supplies insulin pens generously while pen needles are frequently rationed or purchased out-of-pocket, many Indonesian patients reuse a single needle 10--30 times until the silicone coating strips away and the bent metal tip hooks subcutaneous tissue. Pain drives patients to inject repeatedly into the single numb, fibrotic abdominal lump they have created—producing **HbA1c >10% alongside sudden ER visits for severe hypoglycemia**. Always palpate the abdomen before increasing insulin!
+- **Trap 2 — Falsely Reassuring HbA1c in HbE/Thalassemia Trait & Dialysis:** Roughly 3--10% of Indonesians carry HbE or thalassemia traits [@fucharoen_2011]. A patient with fasting glucose 180--200 mg/dL and HbA1c 5.8% does *not* have "well-controlled diabetes"—they have an invalid HbA1c assay! Always cross-check HbA1c against SMBG logs or a **14-day CGM GMI**, or order **glycated albumin** [@sacks_2023].
+- **Trap 3 — Nocturnal CGM Compression Lows:** When a patient rolls onto the arm or abdomen bearing a CGM sensor during deep sleep, mechanical pressure squeezes interstitial fluid away from the probe, generating a sudden, sharp V-shaped drop to 45--55 mg/dL that triggers alarms and rebounds instantaneously the minute they turn over. **Never treat a solitary nocturnal CGM drop without confirming on a fingerstick glucometer** if the patient feels completely normal.
+- **Trap 4 — Pharmacologic CGM Sensor Interferences:** **Hydroxyurea** causes marked false elevations on Dexcom and Medtronic sensors (risking fatal automated AID insulin over-delivery!), while **high-dose vitamin C (>500 mg/day)** falsely elevates FreeStyle Libre readings and **high-dose acetaminophen (>4 g/day)** interferes with older electrochemical membranes [@ada_tech_2025].
+- **Trap 5 — Pre-OGTT Ketogenic Fasting & Unchilled Plain Tubes:** Self-directed low-carb dieting for 3 days before a medical checkup OGTT generates a **false-positive diabetes diagnosis**, whereas drawing an OGTT into a plain tube left at 30 $^\circ$C for 3--4 hours generates a **false-negative normal result** via *in vitro* glycolysis.
+- **Trap 6 — Superficial Ulcer Swabs & Debriding Dry Ischemic Gangrene:** Swabbing an uncleaned plantar ulcer isolates surface colonizers rather than deep pathogens, while aggressively paring a **dry black necrotic toe eschar with ABI 0.35** destroys nature's dry biological barrier and precipitates wet gangrene and above-ankle amputation [@schaper_2024; @senneville_2024].
+:::
+
+### Cost-Effective CGM Strategy for Indonesia: "Intermittent 14-Day CGM Every 3 Months"
+
+Continuous year-round CGM wear remains out-of-pocket for the vast majority of patients in Indonesia (~IDR 900,000--1,300,000 per 14-day *FreeStyle Libre* or *Dexcom* sensor). Rather than abandoning CGM altogether, Indonesian internists can deploy a high-yield **"Intermittent 14-Day CGM Every 3 Months" (Quarterly Diagnostic AGP)** strategy for high-risk patients: those with HbE/thalassemia trait invalidating HbA1c, CKD on dialysis, hypoglycemia unawareness, unexplained HbA1c--SMBG mismatch, or brittle T1DM/LADA. Wearing a single 14-day sensor immediately before the quarterly clinic visit delivers a complete, validated AGP report (GMI, TIR, TBR, %CV), unmasking nocturnal hypoglycemia and postprandial rice-meal excursions invisible to once-daily fasting fingersticks at one-sixth the annual cost of continuous wear.
+
+---
+
+## Diabetes Procedures, Technology, and Foot-Care Supplies, Monitoring, and Dual-Coding Mnemonics {#sec-diabetes-supplies-mnemonics}
+
+Realistic bedside execution in Indonesia requires aligning international procedural standards with **JKN/BPJS coverage realities** and local clinic supply availability (@tbl-supplies-indonesia).
+
+| Equipment / Consumable | Clinical Role & Technical Specification | Indonesian Availability & BPJS Coverage Reality | Practical Local Workaround / Quality Rule |
+| --- | --- | --- | --- |
+| **75-g Anhydrous Glucose & Grey-Top NaF/Oxalate Tubes** | Standardized OGTT load (or 82.5 g monohydrate) + enolase inhibition against glycolysis. | Widely available at hospital labs & Prodia/BPJS PRB labs; **covered by BPJS** for diagnostic workup. | If a clinic lacks pre-weighed 75-g sachets, verify pharmacy compounds **exact anhydrous weight**; refrigerate/centrifuge <30 min. |
+| **POCT Glucometer & Blood/Urine Ketone Strips** | Bedside capillary glucose, acute hypoglycemia confirmation, & pump occlusion ketone screen. | Glucometers universal (often self-purchased); **blood $\beta$-OHB strips** mostly self-pay/tertiary ER; urine nitroprusside strips widely covered. | Remember urine acetoacetate strips miss early $\beta$-OHB surge and stay positive late; confirm shock/extreme Hct values with venous lab plasma. |
+| **CGM / FGM Sensors (*FreeStyle Libre*, *Dexcom*)** | 14-day interstitial glucose profiling, AGP metrics, & GMI in HbA1c-invalid patients. | Available commercially via e-commerce/specialty pharmacies in major cities; **NOT covered by BPJS** (100% out-of-pocket). | Deploy **"Intermittent 14-Day CGM Every 3 Months"** prior to clinic visits for HbE/thalassemia, dialysis, or recurrent nocturnal hypoglycemia. |
+| **Insulin Pumps & Infusion Sets (Teflon/Steel)** | Continuous SC rapid-acting insulin delivery & AID closed-loop algorithms (primarily T1DM). | Limited to tertiary endocrine centers / imported self-pay; **NOT covered by BPJS**. | Every pump patient MUST carry a written **Backup MDI Conversion Card** + spare rapid & basal insulin pens at all times. |
+| **Insulin Pen Needles (4 mm vs. 6--8 mm)** | Subcutaneous delivery; **4 mm (32G)** prevents IM injection across all adult BMIs. | Insulin pens **covered by BPJS**, but needles are often rationed (5--10/month) or self-pay; 4-mm needles widely available over-the-counter. | Strongly advise single use; if severe economic hardship forces limited reuse, teach **needle-tip burring inspection**, strict 4-quadrant rotation, and **zero sharing**. |
+| **10-g Semmes--Weinstein Monofilament** | Gold-standard bedside screening for Loss of Protective Sensation (LOPS). | Inexpensive & widely available; **part of standard BPJS/PERKENI diabetic foot exam** [@perk_2024]. | Replace bent filaments and rest each nylon monofilament 24 h after ~100 tests to preserve 10-g buckling calibration. |
+| **128-Hz Tuning Fork** | Quantitative large-fiber vibratory neuropathy screening at hallux IP joint. | Standard ward neurology/endocrinology clinic instrument; universally available. | Never substitute a 512-Hz ENT fork; verify vibration vs. cold touch on clavicle before testing feet. |
+| **Sterile Blunt Metal Probe** | Bedside Probe-to-Bone (PTB) screening for underlying diabetic foot osteomyelitis. | Standard minor-procedure stainless probe available in all Puskesmas/hospital wound clinics. | Always sterilize between patients; never substitute flexible plastic or cotton swabs. |
+| **#15 Scalpel & Sterile Ring Curette** | Bedside sharp callus paring, non-ischemic slough debridement, & deep tissue curettage culture. | Universally available & **covered by BPJS** in hospital wound care clinics. | **Mandatory vascular ABI/pulse check first**; never debride dry ischemic black eschar! |
+| **Offloading Devices (TCC / Removable Knee-High Walker)** | Mechanical plantar load redistribution for active neuropathic ulcers. | Plaster/fiberglass TCC materials available in orthopedic/rehab clinics (**partial BPJS**); commercial walkers mostly out-of-pocket. | In hot humid tropical Indonesia, inspect skin frequently for **maceration/tinea** under casts; use felted foam or removable walkers when TCC is contraindicated. |
+
+: Essential diabetes bedside procedures, technology, and foot-care supplies mapped to Indonesian clinical availability and BPJS coverage realities. {#tbl-supplies-indonesia .striped .hover tbl-colwidths="[20,24,26,30]"}
+
+### Dual-Coding Master Mnemonics
+
+- **Visual Mnemonic — "CARB-5-SIT-GREY" (Flawless 75-g OGTT Pre-Analytical Execution):**
+  - **C**arbs $\ge 150$ g/day for 3 days prior (no keto/low-carb priming!)
+  - **A**bsent bariatric surgery + 8--12 h overnight fast
+  - **R**apid ingestion of 75 g anhydrous glucose within **5** minutes
+  - **B**e **SIT**ting quietly with zero smoking throughout the 2-hour test
+  - **GREY**-top NaF/oxalate tube separated <30 minutes to block *in vitro* glycolysis.
+
+- **Visual Mnemonic — "LOW-CV-HIGH" (The 3-Step 14-Day CGM AGP Titration Ladder):**
+  - **1. LOW (TBR First):** Extinguish hypoglycemia (<4% standard; **<1% frail elderly**) and rule out compression lows first.
+  - **2. CV (Flatten Swing):** Tame %CV $\le 36\%$ by auditing injection sites (lipohypertrophy) and mealtime pre-bolus timing.
+  - **3. HIGH (Lower TAR):** Only last, step up basal or prandial insulin by 10--15% to shrink TAR (>180 mg/dL).
+
+- **Visual Mnemonic — "KETONE-PEN-SET" (60-Second Insulin Pump Occlusion Rescue):**
+  - **KETONE:** Unexplained pump glucose >250--300 mg/dL $\to$ check blood/urine ketones immediately.
+  - **PEN:** Ketones positive or failed pump bolus $\to$ inject manual correction via **PEN/syringe** (never trust a blocked pump!).
+  - **SET:** Rip out and replace the **entire infusion SET** (cannula, tubing, reservoir) + hydrate + recheck q2h.
+
+- **Visual Mnemonic — "4-2-10-ROTATE-CUT" (FIT Insulin Injection Audit & Lipohypertrophy Rule):**
+  - **4** mm pen needle at $90^\circ$ perpendicular (no skinfold for most adults).
+  - **2** units primed into the air before every shot.
+  - **10** full seconds held after full button press.
+  - **ROTATE** systematically across 4 quadrants (1 cm spacing; 1 needle = 1 shot).
+  - **CUT** total insulin dose by **10--20%** immediately when leaving a lipohypertrophy lump for healthy skin!
+
+- **Visual Mnemonic — "PULSE-PROBE-DEEP-OFFLOAD" (IWGDF Bedside Diabetic Foot Gate):**
+  - **PULSE** first (palpate + ABI/TBI) $\to$ **STOP** sharp debridement if dry black ischemic eschar (ABI <0.4)!
+  - **PROBE** open ulcers gently with sterile metal (gritty bone = osteomyelitis PPV >85%).
+  - **DEEP** curettage tissue/bone culture post-debridement (ban superficial swabs!).
+  - **OFFLOAD** plantar pressure (TCC or knee-high walker) so the ulcer can actually heal.
+
+---
+
+## Landmark Standards, Key Controversies, and Visual Clinical Algorithms {#sec-diabetes-evidence-algorithms}
+
+Bedside diabetes technology and foot procedures rest on rigorous international consensus frameworks and meta-analyses (@tbl-landmark-standards).
+
+| Landmark Guideline / Study | Core Scope | Principal Quantitative Findings & Clinical Impact |
+| --- | --- | --- |
+| **Battelino et al., *Diabetes Care* 2019** [@battelino_2019] | International Consensus on Time in Range (CGM AGP) | Established universal 14-day AGP targets: standard adult **TIR (70--180) >70%**, **TBR (<70) <4%**, **TBR (<54) <1%**, **TAR (>180) <25%**, **%CV $\le 36\%$**; frail elderly **TIR >50%, TBR <1%**; pregnancy **TIR (63--140) >70%**. |
+| **ADA 2025 Standards of Care: Diabetes Technology** [@ada_tech_2025] | CGM accuracy, AID systems, & inpatient pump safety | Endorsed non-adjunctive iCGM and AID as standard for insulin-requiring diabetes; codified sensor drug interferences (hydroxyurea, vitamin C) and inpatient pump disconnect/MDI backup safety rules. |
+| **FIT Recommendations (Frid et al., *Mayo Clin Proc* 2016)** [@frid_2016] | Global insulin injection technique & lipohypertrophy | Demonstrated universal skin thickness (1.9--2.4 mm), establishing **4-mm needles at $90^\circ$** as optimal to avoid IM injection; mandated routine lipohypertrophy palpation and **10--20% dose reduction** on site rotation. |
+| **IWGDF 2023 Practical & Offloading Guidelines** [@schaper_2024; @bus_2024] | Prevention, vascular screening, debridement, & offloading | Mandated perfusion assessment prior to debridement, preservation of dry stable ischemic eschar pending revascularization, post-debridement deep tissue sampling [@senneville_2024], and **non-removable knee-high offloading** as first-line for plantar neuropathic ulcers. |
+| **Lam et al., *Clin Infect Dis* 2016** [@lam_2016] | Systematic review & meta-analysis of Probe-to-Bone test | Across 7 studies ($n = 1,017$ ulcers), sterile PTB achieved pooled **sensitivity 87%** and **specificity 83%** for diabetic foot osteomyelitis, with PPV >85% in high-prevalence clinics and NPV >95% in low-risk outpatient settings. |
+| **Feng et al., *J Vasc Surg* 2009** [@feng_2009] | Meta-analysis of 10-g Semmes--Weinstein Monofilament | Confirmed high diagnostic specificity (75--100%) and strong prognostic power for future foot ulceration and amputation when tested over standardized non-calloused plantar sites. |
+
+: Landmark guidelines, international consensus documents, and meta-analyses governing diabetes procedures, CGM technology, injection technique, and bedside diabetic foot care. {#tbl-landmark-standards .striped .hover tbl-colwidths="[24,24,52]"}
+
+### Four Active Clinical Controversies
+
+1. **Total Contact Cast (TCC) vs. Removable Cast Walker in Humid Tropical Indonesia:** Although IWGDF 2023 crowns the non-removable TCC as the gold standard for neuropathic plantar ulcers due to enforced adherence [@bus_2024], tropical heat and >80% relative humidity in Indonesia increase the risk of **sweat maceration, secondary cutaneous candidiasis/tinea, foul odor, and occult deep infection** beneath sealed fiberglass casts—and patient refusal is high when daily ablution (*wudhu*) or bathing is impeded. Pragmatic Indonesian limb-salvage clinics therefore balance efficacy and safety by offering an **instant TCC** (removable walker wrapped with self-adherent bandage changed twice weekly for wound inspection) or a **knee-high removable walker** coupled with intensive family adherence coaching whenever daily visual inspection is clinically required.
+2. **Optimal Cadence of Intermittent CGM in Low- and Middle-Income Countries (LMICs):** While continuous rtCGM yields maximal TIR improvements in clinical trials, universal year-round reimbursement is absent across Southeast Asia. Emerging real-world observational data support **intermittent 14-day CGM worn every 3 months** (4 sensors/year) as a high-value diagnostic bridge that uncovers occult nocturnal hypoglycemia, quantifies GMI in HbE/thalassemia carriers, and motivates dietary behavior change at a fraction of continuous-use cost—though the ideal interval (every 3 vs. 6 months) remains under active health-economic evaluation.
+3. **Pragmatic Harm-Reduction Boundaries for Pen Needle Reuse Under Economic Hardship:** Global FIT guidelines unequivocally recommend **single-use 4-mm needles** because electron microscopy demonstrates tip blunting and silicone loss after just 1--2 punctures [@frid_2016]. In real-world Indonesian BPJS clinics, however, patients facing out-of-pocket costs routinely reuse needles. Rather than lecturing patients into concealing reuse, clinicians should advocate single-use first while providing transparent harm-reduction guardrails when economic barriers persist: **limit reuse strictly (never >3--5 injections, discard immediately upon any sting/resistance), never wipe the needle tip with alcohol (strips silicone lubricant), never share pens or needles, and rotate injection sites religiously** to avert lipohypertrophy.
+4. **Glycated Albumin (GA) vs. Fructosamine When HbA1c Is Invalid:** Both GA and fructosamine reflect short-term glycemia (2--3 weeks) independently of red blood cell survival or hemoglobin variants (HbE/thalassemia). **Glycated albumin** (expressed as a ratio of glycated to total albumin) is less vulnerable to total serum protein fluctuations and generally correlates better with mean glucose in **hemodialysis** than fructosamine [@kdigo_diabetes_2022; @sacks_2023]. However, GA still loses accuracy in states of accelerated albumin turnover—specifically **nephrotic-range proteinuria, decompensated cirrhosis, and overt thyroid dysfunction**—making **14-day CGM GMI** the ultimate gold standard whenever available.
+
+### Four Bedside Procedural Decision Algorithms
+
+The following four visual algorithms operationalize every critical gate covered in this chapter: dynamic testing and HbA1c discordance auditing (@fig-algo-dynamic-hba1c), 14-day CGM AGP titration (@fig-algo-cgm-titration), insulin injection/lipohypertrophy auditing and pump rescue (@fig-algo-insulin-pump), and the vascular-first diabetic foot procedural gate (@fig-algo-diabetic-foot).
+
+```{mermaid}
+%%| label: fig-algo-dynamic-hba1c
+%%| fig-cap: "Algorithm 1: Glycemic dynamic testing pre-analytical gate and HbA1c discordance audit in Indonesian clinical practice."
+flowchart LR
+    A["Glycemic Testing or<br/>HbA1c-SMBG Mismatch"] --> B{"Clinical Task"}
+
+    B -->|"75-g OGTT<br/>Standard or GDM"| C["Verify >=150 g/d Carbs x 3d<br/>8-12 h Fast, No Bariatric Hx<br/>Drink 75 g in <5 min"]
+    C --> D["Grey-Top NaF Tube<br/>Centrifuge <30 min<br/>Apply ADA / IADPSG Cutoffs"]
+
+    B -->|"Beta-Cell Reserve<br/>T1DM / LADA"| E["Draw Non-Fasting C-Peptide<br/>When BG > 144 mg/dL or MMT<br/>Add GAD65, IA-2, ZnT8"]
+    E --> F["Avoid Fasting / Hypo Draw<br/>Low <0.2 nmol/L = Deficient<br/>High >0.6 nmol/L = Preserved"]
+
+    B -->|"HbA1c Discordant<br/>vs Daily Glucose"| G["Audit HbE / Thalassemia<br/>Hemolysis, CKD / ESA<br/>Iron Deficiency, Transfusion"]
+    G --> H["Replace HbA1c With<br/>14-Day CGM GMI<br/>or Glycated Albumin"]
+```
+
+```{mermaid}
+%%| label: fig-algo-cgm-titration
+%%| fig-cap: "Algorithm 2: Standardized 3-step 14-day CGM Ambulatory Glucose Profile (AGP) titration ladder incorporating compression-low verification and population-specific safety limits."
+flowchart LR
+    A["14-Day CGM AGP<br/>Active Wear >= 70%"] --> B{"Step 1 - Check TBR<br/>Adult >= 4% or<br/>Elderly >= 1%"}
+
+    B -->|"Yes - Excess TBR"| C["Audit Nocturnal V-Drops<br/>Rule Out Compression Low<br/>Confirm Via Fingerstick"]
+    C --> D["True Hypoglycemia<br/>Cut Offending Basal or SU<br/>by 10-20% Immediately"]
+
+    B -->|"No - TBR Safe"| E{"Step 2 - Check %CV<br/>Unstable > 36%?"}
+    E -->|"Yes - High Swing"| F["Palpate Lipohypertrophy<br/>Fix Pre-Meal Bolus Timing<br/>Stop Insulin Stacking"]
+
+    E -->|"No - %CV <= 36%"| G["Step 3 - Audit TAR<br/>Adult > 25% or Preg > 140<br/>Titrate Basal/Bolus 10-15%"]
+```
+
+```{mermaid}
+%%| label: fig-algo-insulin-pump
+%%| fig-cap: "Algorithm 3: Bedside insulin pen injection audit with the mandatory 10--20% lipohypertrophy dose-cut rule and acute insulin pump occlusion rescue."
+flowchart LR
+    A["Insulin Delivery Audit<br/>Pen or Pump User"] --> B{"Delivery Mode"}
+
+    B -->|"Insulin Pen<br/>High Dose / Labile BG"| C["Inspect & Palpate All Sites<br/>Check Needle Length<br/>and Reuse Count"]
+    C -->|"Lipohypertrophy<br/>Present"| D["Switch to 4 mm Single-Use<br/>Rotate to Healthy Skin<br/>CUT Dose 10-20% + 72h SMBG"]
+    C -->|"Healthy Skin<br/>Technique Error"| E["Teach 90-deg 4 mm Shot<br/>Prime 2 U, Hold 10 sec<br/>Store < 30 C Tropical Rule"]
+
+    B -->|"Insulin Pump / AID<br/>BG > 250-300"| F{"Blood Ketones<br/>Positive or<br/>DKA / MRI / AMS?"}
+    F -->|"Yes - Rescue"| G["Give Manual Pen Bolus<br/>Replace Entire Infusion Set<br/>or Convert to Backup MDI"]
+    F -->|"No - Stable"| H["Correct Via Pump<br/>Verify Carb Entry<br/>Recheck BG in 2 Hours"]
+```
+
+```{mermaid}
+%%| label: fig-algo-diabetic-foot
+%%| fig-cap: "Algorithm 4: Bedside diabetic foot procedural safety gate emphasizing vascular ABI/TBI verification before sharp debridement, Probe-to-Bone testing, deep tissue culture, and offloading."
+flowchart LR
+    A["Diabetic Foot Exam<br/>10-g Monofilament<br/>and 128-Hz Fork"] --> B{"Mandatory Vascular Gate<br/>Pedal Pulses & ABI / TBI"}
+
+    B -->|"Severe Ischemia<br/>ABI < 0.4 + Dry Eschar"| C["STOP Sharp Debridement<br/>Keep Dry Eschar Intact<br/>Urgent Vascular Revasc"]
+
+    B -->|"Adequate Perfusion<br/>ABI >= 0.5 / Warm"| D{"Open Ulcer<br/>Present?"}
+    D -->|"Yes - Assess Depth"| E["Sterile Probe-to-Bone<br/>Sharp Debride Callus/Slough<br/>Deep Curettage Culture Only"]
+    E --> F["Prescribe Offloading<br/>TCC or Knee-High Walker<br/>Inspect Skin in Tropics"]
+
+    D -->|"No - Callus Only"| G["Pare Thick Callus Safely<br/>Therapeutic Footwear<br/>Daily Foot Self-Check"]
+```
+
+---
+
+## Clinical Synthesis and Mastery {#sec-diabetes-mastery}
+
+### Five Bedside Clinical Vignettes (Outpatient Clinic and Inpatient Ward)
+
+#### Case 1: High-Dose Insulin, HbA1c 9.8%, and Unpredictable Hypoglycemia
+
+A 57-year-old Indonesian man with 14-year T2DM presents to the BPJS diabetes clinic. His regimen has been progressively escalated over 18 months to **insulin glargine 48 U QHS** plus **insulin aspart 14 U TID pre-meal** (TDD = 90 U/day; 1.25 U/kg/day). Despite this hefty dose, his HbA1c remains **9.8%**, yet his wife reports two terrifying episodes of diaphoretic confusion (capillary glucose 44 mg/dL) over the past month. On direct questioning, he admits reusing a single 8-mm pen needle roughly **20 times** until it feels dull, injecting almost exclusively into two painless areas right beside his umbilicus. Abdominal palpation reveals bilateral, firm, rubbery $5 \times 4$ cm subcutaneous mounds.
+
+::: {.callout-tip title="Clinical Analysis & Bedside Management (Case 1)" collapse="true"}
+- **Diagnosis:** Severe **insulin-induced lipohypertrophy** caused by prolonged needle reuse and failure to rotate injection sites [@blanco_2013; @frid_2016].
+- **Pathophysiology:** Fibrotic, hypovascular lipohypertrophic tissue blunts insulin absorption by 30--50% (driving persistent hyperglycemia and progressive dose escalation) while causing erratic delayed release—and sudden severe hypoglycemia whenever a shot lands at the vascularized margin of the nodule [@famulla_2016].
+- **Immediate Action:**
+  1. **Do NOT increase insulin.** Mark both periumbilical nodules and strictly prohibit injecting into them for at least 3--6 months.
+  2. Switch immediately to **4-mm pen needles** ($90^\circ$, no skinfold, prime 2 U, hold 10 s, 1 needle = 1 use) with a written **4-quadrant rotation map**.
+  3. **Mandatory 15--20% Empirical Dose Cut:** Reduce glargine from 48 U to **38--40 U QHS** and aspart from 14 U to **11--12 U TID** immediately upon relocating to healthy skin, paired with intensive 4-point SMBG (plus 03:00 check) for 72 hours.
+:::
+
+---
+
+#### Case 2: Morning Nausea and Ketonemia in an Insulin Pump User
+
+A 32-year-old woman with T1DM on an automated insulin delivery (AID) pump wakes up at 06:30 feeling nauseated with a capillary glucose of **368 mg/dL**. She notes that her CGM alerted her at 04:00 (285 mg/dL), at which point she manually delivered a 5-unit correction bolus through her pump—yet her glucose climbed higher. Point-of-care blood **$\beta$-hydroxybutyrate is 2.4 mmol/L**. She asks whether she should deliver a double correction bolus through the pump now.
+
+::: {.callout-tip title="Clinical Analysis & Bedside Management (Case 2)" collapse="true"}
+- **Diagnosis:** **Insulin pump infusion-set / cannula occlusion** with rapidly evolving ketosis and impending DKA.
+- **Why Pump Bolusing Fails:** Pump systems infuse only rapid-acting insulin with no subcutaneous basal reserve. A kinked Teflon cannula, occluded tubing, or inflamed insertion site prevents any pump-commanded bolus from entering the circulation—even if the pump does not yet trigger an occlusion alarm.
+- **Immediate Action ("KETONE-PEN-SET"):**
+  1. **Forbid another pump bolus.** Immediately inject a **manual correction bolus using a separate insulin pen or syringe** into a fresh anatomical site.
+  2. **Remove and replace the entire infusion set** (cannula, tubing, and reservoir) in a new site.
+  3. Initiate aggressive oral or IV hydration and check venous blood gas/electrolytes; recheck capillary glucose and blood ketones every **2 hours**. If vomiting worsens or venous pH <7.30 / $\text{HCO}_3^-$ <18 mEq/L, disconnect the pump and initiate inpatient IV insulin DKA management [@umpierrez_2024; @ada_tech_2025].
+:::
+
+---
+
+#### Case 3: "Normal" HbA1c 5.9% Despite Hyperglycemic SMBG Logs in Indonesia
+
+A 48-year-old Javanese man with known **HbE trait** (microcytic indices: Hb 12.6 g/dL, MCV 71 fL, Mentzer index 11.8) undergoes routine diabetes follow-up. His home glucometer log (verified against clinic venous glucose) consistently shows **fasting glucose 175--195 mg/dL** and **2-hour postprandial glucose 235--265 mg/dL**. However, his hospital laboratory **HbA1c returns at 5.9%**, prompting a junior clinician to consider stopping his basal insulin.
+
+::: {.callout-tip title="Clinical Analysis & Bedside Management (Case 3)" collapse="true"}
+- **Diagnosis:** **Falsely low HbA1c secondary to HbE hemoglobinopathy** (co-elution chromatographic interference and altered erythrocyte survival) [@sacks_2023; @fucharoen_2011].
+- **Clinical Trap:** Relying on HbA1c in the face of blatant SMBG discordance would lead to dangerous undertreatment and accelerated microvascular damage.
+- **Immediate Action:**
+  1. Flag **"HbA1c INVALID — HbE Trait"** permanently in the patient's chart.
+  2. Do **not** de-escalate therapy. Order a **14-day diagnostic CGM** (using the Indonesian cost-effective quarterly intermittent strategy) to calculate **GMI, TIR, TBR, and %CV**, or monitor longitudinal control with **glycated albumin** (preferred non-RBC biomarker) alongside structured SMBG.
+:::
+
+---
+
+#### Case 4: 14-Day CGM AGP Report in a 78-Year-Old Frail Patient
+
+A 78-year-old retired teacher with T2DM, CKD stage G3b, mild cognitive impairment, and a prior hip fracture brings a 14-day CGM AGP report (92% active wear) while taking glimepiride 4 mg daily and premixed 70/30 insulin twice daily. Summary metrics show: **TIR (70--180 mg/dL) = 62%**, **TBR (<70 mg/dL) = 9%**, **TBR (<54 mg/dL) = 3%**, **TAR (>180 mg/dL) = 29%**, **%CV = 42%**, and **GMI = 7.2%**. The modal day graph demonstrates recurring nocturnal nadirs between 02:00 and 05:00 confirmed by morning sweats and capillary glucose of 51 mg/dL.
+
+::: {.callout-tip title="Clinical Analysis & Bedside Management (Case 4)" collapse="true"}
+- **Diagnosis:** **Hazardous excess hypoglycemia and glycemic instability in a frail older adult** violating International Consensus safety limits [@battelino_2019].
+- **AGP Audit:** Although his TIR (62%) exceeds the relaxed older-adult target (>50%), his **TBR <70 mg/dL is 9% (ninefold above the strict <1% elderly ceiling!)**, **TBR <54 mg/dL is 3% (target effectively 0%)**, and **%CV is 42% (>36%)**.
+- **Immediate Action (Step 1 of 3-Step AGP Ladder):**
+  1. **Prioritize TBR elimination immediately.** Discontinue the sulfonylurea (glimepiride, high nocturnal hypoglycemia risk in CKD) and simplify/de-escalate the evening premixed insulin (or transition to a once-daily morning long-acting basal analog at a reduced dose).
+  2. Ignore the 29% TAR for now—older high-risk targets accept TAR up to <50% (with <10% >250 mg/dL) to protect against falls, arrhythmias, and cognitive injury.
+  3. Repeat a 14-day CGM review in 4 weeks to verify TBR <1% and %CV $\le 36\%$.
+:::
+
+---
+
+#### Case 5: Dry Black Hallux Eschar and the Resident's Scalpel
+
+A 63-year-old man with 20-year T2DM, hypertension, and a 35-pack-year smoking history presents to the internal medicine wound clinic with a well-demarcated, **dry, hard, black necrotic eschar** covering the distal tip of his left hallux for 3 weeks. There is no erythema, warmth, edema, fluctuance, foul odor, or purulent drainage. Both left dorsalis pedis and posterior tibial pulses are impalpable, and handheld Doppler reveals a left **ABI of 0.35** (severe ischemia). A first-year resident opens a sterile #15 scalpel pack intending to "debride the black dead tissue down to bleeding base."
+
+::: {.callout-tip title="Clinical Analysis & Bedside Management (Case 5)" collapse="true"}
+- **Diagnosis:** **Stable dry ischemic digital necrosis (chronic limb-threatening ischemia, ABI 0.35)** without active wet infection.
+- **Why Sharp Debridement Is Contraindicated:** In severe ischemia (ABI <0.40), microcirculatory perfusion cannot support granulation or immune clearance. A dry eschar functions as an intact, sterile biological crust. Aggressively excising it creates an open, avascular wound bed that rapidly colonizes, liquefies into **wet spreading gangrene**, and frequently ends in major transtibial amputation [@schaper_2024; @mills_2014].
+- **Immediate Action:**
+  1. **STOP the scalpel immediately.** Do not debride or soak the toe in warm water/moist hydrocolloid dressings (which macerate dry eschar into wet gangrene).
+  2. Keep the dry eschar **strictly dry, clean, and mechanically protected** (dry sterile gauze separation between toes; offloading footwear).
+  3. Place an **urgent vascular surgery / endovascular referral** for arterial duplex/CT angiography and revascularization. Only after arterial inflow is restored—or if frank fluctuant pus/wet infection develops—should surgical debridement proceed [@schaper_2024; @gornik_2024].
+:::
+
+---
+
+### 10-Domain Diabetes Procedures, CGM, and Foot-Care Safety Checklist
+
+| Domain | Mandatory Bedside Verification Before Action |
+| --- | --- |
+| **1. OGTT Pre-Test Gate** | Confirm $\ge 150$ g/day carbohydrate intake $\times$ 3 days, 8--12 h fast, no bariatric surgery, 75-g drink <5 min, seated rest, no smoking. |
+| **2. Glycolysis Prevention** | Collect all OGTT and supervised-fast glucose draws in **grey-top NaF/oxalate** tubes; chill and centrifuge within 30 minutes. |
+| **3. C-Peptide Timing** | Draw stimulated C-peptide **non-fasting when BG >144 mg/dL** (or post-MMT) alongside paired glucose and GAD65/IA-2/ZnT8—never during hypoglycemia. |
+| **4. 72-h Fast Safety** | Maintain IV cannula, bedside D50W/glucagon 1 mg IV, q1--2h BG once <60 mg/dL; draw complete critical sample *before* glucagon/dextrose rescue. |
+| **5. HbA1c & POCT Audit** | Flag HbA1c discordance for **Indonesian HbE/thalassemia**, hemolysis, or CKD/ESA; confirm shock/extreme-Hct POCT readings on venous lab plasma. |
+| **6. CGM AGP Hierarchy** | Verify $\ge 70\%$ 14-day wear; fix **TBR first** (<4% adult, **<1% elderly**), rule out compression lows, flatten **%CV $\le 36\%$**, then address TAR. |
+| **7. Pump Rescue & Disconnect** | Unexplained BG >250--300 + ketones $\to$ **manual pen/syringe bolus + full infusion-set swap**; disconnect pump for MRI, DKA, or altered mental status. |
+| **8. FIT Injection & Dose Cut** | Audit 4-mm $90^\circ$ technique, 2-U prime, 10-s hold, <30 $^\circ$C storage; palpate lipohypertrophy & **cut insulin 10--20%** when moving to healthy skin. |
+| **9. Foot Vascular Gate** | Check pedal pulses + ABI/TBI before any sharp debridement; **never debride stable dry black ischemic eschar (ABI <0.4)** prior to revascularization. |
+| **10. Culture & Offloading** | Obtain **deep post-debridement tissue/bone culture** (zero superficial swabs), perform sterile metal PTB, and prescribe knee-high **offloading**. |
+
+: Ten-domain procedural safety checklist for internal medicine wards and diabetes clinics. {#tbl-safety-checklist .striped .hover tbl-colwidths="[24,76]"}
+
+---
+
+### Board-Style Single Best Answer (SBA) Review Questions (ABIM / PAPDI)
+
+#### Question 1
+A 41-year-old woman with obesity and a family history of T2DM undergoes a morning 75-g OGTT to evaluate a borderline fasting glucose of 114 mg/dL. To "prepare for her health screening," she followed a strict ketogenic diet (<25 g carbohydrates/day) for the past 5 days. Her 2-hour venous plasma glucose returns at 212 mg/dL. Which of the following is the most appropriate interpretation and next step?
+
+A. Diagnose diabetes mellitus definitively and initiate metformin  
+B. Repeat the 75-g OGTT after at least 3 days of unrestricted carbohydrate intake ($\ge 150$ g/day)  
+C. Repeat the 75-g OGTT using a 100-g glucose load to increase specificity  
+D. Accept the diagnosis because carbohydrate restriction only causes false-negative OGTT results  
+E. Perform an inpatient 72-hour supervised fast to confirm insulin resistance  
+
+::: {.callout-tip title="Answer & Rationale — Question 1" collapse="true"}
+- **Correct Answer: B.**
+- **Rationale:** Carbohydrate restriction (<150 g/day) for several days prior to an OGTT induces physiological peripheral insulin resistance and suppresses hepatic glucokinase ("starvation diabetes"), reliably producing **false-positive** 2-hour hyperglycemia [@ada_dx_2025].
+- **Why other options are wrong:** Diagnosing diabetes from an improperly prepared test (A) risks lifelong mislabeling; 100-g OGTT (C) is reserved for 2-step gestational diabetes testing; carbohydrate restriction causes false-*positive*, not false-negative, OGTTs (D); a 72-hour fast (E) evaluates fasting hypoglycemia, not hyperglycemia.
+:::
+
+---
+
+#### Question 2
+A 54-year-old man with T2DM has been injecting insulin glargine 50 U nightly into the same right periumbilical area for 3 years while reusing each 8-mm pen needle 15--20 times. His HbA1c is 9.6%, yet he experiences unpredictable midday hypoglycemia. Examination confirms a 6-cm rubbery subcutaneous lipohypertrophy mass at his injection site. Along with switching to single-use 4-mm needles and rotating to healthy abdominal quadrants, what immediate insulin adjustment is required?
+
+A. Maintain glargine at 50 U nightly and reassess HbA1c in 3 months  
+B. Increase glargine by 10--20% (to 55--60 U) to correct the HbA1c of 9.6%  
+C. Reduce glargine empirically by 10--20% (to 40--45 U) with close SMBG for 72 hours  
+D. Switch glargine to regular human insulin injected directly into the center of the nodule  
+E. Inject glargine into the deltoid muscle using an 8-mm needle for faster absorption  
+
+::: {.callout-tip title="Answer & Rationale — Question 2" collapse="true"}
+- **Correct Answer: C.**
+- **Rationale:** Fibrotic lipohypertrophy blunts insulin bioavailability by 30--50% [@famulla_2016]. Moving immediately to healthy vascularized subcutaneous tissue restores full absorption, mandating a preemptive **10--20% dose reduction** (40--45 U) to prevent severe iatrogenic hypoglycemia [@frid_2016].
+- **Why other options are wrong:** Maintaining (A) or escalating (B) the inflated dose onto healthy skin frequently triggers severe hypoglycemia; injecting into the nodule (D) perpetuates erratic kinetics; IM injection (E) abolishes basal kinetics and causes an acute early hypoglycemic spike.
+:::
+
+---
+
+#### Question 3
+A 29-year-old man with T1DM using an insulin pump presents to the emergency department with malaise and capillary glucose of 392 mg/dL. He delivered two correction boluses via his pump over the past 3 hours without any decline in glucose. Point-of-care blood $\beta$-hydroxybutyrate is 2.1 mmol/L, venous pH is 7.33, and serum bicarbonate is 20 mEq/L. What is the single most important immediate intervention?
+
+A. Deliver a larger correction bolus (150% normal dose) through the insulin pump  
+B. Administer a manual rapid-acting correction bolus via insulin pen/syringe and replace the entire infusion set  
+C. Switch the pump to "exercise mode" and recheck glucose in 4 hours  
+D. Administer oral metformin and continue current pump basal rates  
+E. Obtain an urgent abdominal CT scan with the pump attached to locate the cannula tip  
+
+::: {.callout-tip title="Answer & Rationale — Question 3" collapse="true"}
+- **Correct Answer: B.**
+- **Rationale:** Hyperglycemia (>250--300 mg/dL) unresponsive to pump boluses accompanied by ketonemia indicates **infusion-set occlusion or site failure**. Because pumps carry no basal depot, the clinician must bypass the pump with a **manual pen/syringe correction bolus**, replace the **entire infusion set/reservoir**, hydrate, and monitor ketones q2h [@ada_tech_2025].
+- **Why other options are wrong:** Re-bolusing through a failed cannula (A) wastes critical hours while DKA develops; exercise mode (C) further reduces basal delivery; metformin (D) is contraindicated in T1DM ketosis; direct CT radiation (E) can damage pump electronics and is unnecessary.
+:::
+
+---
+
+#### Question 4
+A 46-year-old Balinese woman with known **$\beta$-thalassemia minor** and newly diagnosed T2DM has fasting capillary glucoses averaging 172 mg/dL and postprandial values averaging 228 mg/dL, yet her laboratory HbA1c is 5.7%. Her serum albumin is 4.2 g/dL and eGFR is 92 mL/min/1.73 m$^2$. Which monitoring metric most accurately reflects her true glycemic control?
+
+A. Repeat HbA1c using the same hospital laboratory after iron supplementation  
+B. Rely exclusively on HbA1c because thalassemia minor never alters erythrocyte glycation  
+C. 14-day CGM Glucose Management Indicator (GMI) or serum glycated albumin  
+D. Urine glucose dipstick testing twice weekly  
+E. Random fasting C-peptide measurement every 3 months  
+
+::: {.callout-tip title="Answer & Rationale — Question 4" collapse="true"}
+- **Correct Answer: C.**
+- **Rationale:** Thalassemia traits and HbE variants invalidate HbA1c through altered erythrocyte turnover and chromatographic interference [@sacks_2023; @fucharoen_2011]. **CGM GMI** (derived directly from interstitial glucose) and **glycated albumin** (valid when albumin and thyroid status are normal) bypass red blood cell artifacts completely [@bergenstal_2018].
+- **Why other options are wrong:** Iron supplementation (A) does not fix thalassemia minor; claiming thalassemia never affects HbA1c (B) is false; urine glucose (D) reflects only renal threshold excursions; C-peptide (E) assesses $\beta$-cell secretion, not glycemic control.
+:::
+
+---
+
+#### Question 5
+A 76-year-old frail woman with T2DM, heart failure, and prior falls brings her 14-day CGM AGP summary (88% active wear): Mean glucose 158 mg/dL, SD 64 mg/dL, **TIR (70--180 mg/dL) 58%**, **TBR (<70 mg/dL) 6%**, **TBR (<54 mg/dL) 2%**, and **TAR (>180 mg/dL) 36%**. According to the International Consensus on Time in Range, which metric requires the **highest immediate priority**?
+
+A. Increasing TIR from 58% to >70% by escalating basal insulin  
+B. Reducing TAR from 36% to <25% by adding prandial insulin  
+C. Eliminating TBR (<70 mg/dL from 6% to <1% and <54 mg/dL to ~0%) by de-escalating offending agents  
+D. Repeating the CGM sensor because 88% active wear is insufficient for AGP interpretation  
+E. Continuing current therapy unchanged because TIR exceeds 50%  
+
+::: {.callout-tip title="Answer & Rationale — Question 5" collapse="true"}
+- **Correct Answer: C.**
+- **Rationale:** In older or high-risk frail adults, International Consensus targets relax TIR to **>50%** while strictly tightening hypoglycemia protection to **TBR <70 mg/dL <1%** (and effectively 0% <54 mg/dL) [@battelino_2019]. Furthermore, the 3-step AGP titration rule always resolves TBR first.
+- **Why other options are wrong:** Escalating insulin for TIR >70% (A) or TAR <25% (B) applies standard adult targets and will precipitate severe injurious hypoglycemia; 88% active wear exceeds the $\ge 70\%$ validity threshold (D); ignoring 6% TBR (E) violates frail-elder safety ceilings.
+:::
+
+---
+
+#### Question 6
+A 66-year-old man with T2DM presents with a 2-week history of a dry, black, firmly adherent necrotic eschar over the lateral aspect of his right fifth toe. There is no surrounding erythema, warmth, purulence, or systemic fever. Pedal pulses are absent on the right, and bedside Doppler yields a right **ABI of 0.38**. Which bedside intervention is most appropriate?
+
+A. Immediate aggressive sharp scalpel debridement in clinic to expose bleeding granulation tissue  
+B. Apply occlusive moist hydrocolloid gel dressings daily to soften and autolytically dissolve the eschar  
+C. Obtain a superficial cotton swab of the black eschar and start empiric IV vancomycin plus meropenem  
+D. Keep the dry eschar intact, clean, and dry while referring urgently for vascular revascularization  
+E. Apply a tight, non-removable Total Contact Cast (TCC) over the ischemic foot  
+
+::: {.callout-tip title="Answer & Rationale — Question 6" collapse="true"}
+- **Correct Answer: D.**
+- **Rationale:** Per IWGDF 2023 guidelines, **stable dry ischemic eschar** in severe peripheral artery disease (ABI <0.40) without wet infection must **never** be sharply debrided or macerated with moist dressings; preserve the dry barrier and pursue urgent arterial revascularization first [@schaper_2024; @gornik_2024].
+- **Why other options are wrong:** Sharp debridement (A) or moist softening (B) converts stable dry necrosis into wet spreading gangrene; superficial swabs of uninfected eschar (C) yield meaningless skin flora and expose the patient to unnecessary broad-spectrum toxicity; non-removable TCC (E) is strictly contraindicated in severe ischemia (ABI <0.5) [@bus_2024].
+:::
+
+---
+
+#### Question 7
+A 58-year-old man with diabetic peripheral neuropathy presents with a warm, swollen, purulent 2.5-cm plantar ulcer under the first metatarsal head. His dorsalis pedis pulse is bounding (ABI 1.05). A sterile blunt stainless-steel probe gently inserted into the ulcer base strikes a hard, gritty surface without intervening soft tissue. Which of the following statements regarding bedside sampling and diagnosis is correct?
+
+A. A superficial cotton swab taken before cleaning is preferred to avoid disturbing deep tissue  
+B. The positive Probe-to-Bone test has a high positive predictive value (>85%) for osteomyelitis in this high-risk ulcer; obtain deep tissue curettage or bone culture after debridement and saline wash  
+C. A positive Probe-to-Bone test rules out osteomyelitis and requires only topical silver ointment  
+D. Sharp debridement of surrounding callus is contraindicated when ABI is 1.05  
+E. Testing a 10-g monofilament directly over the thickest plantar callus confirms intact sensation  
+
+::: {.callout-tip title="Answer & Rationale — Question 7" collapse="true"}
+- **Correct Answer: B.**
+- **Rationale:** In a high-prevalence infected diabetic foot ulcer, a positive sterile metal **Probe-to-Bone test** carries pooled sensitivity 87%, specificity 83%, and PPV >85% for underlying osteomyelitis [@lam_2016; @butalia_2008]. Microbiological sampling must follow saline cleansing and sharp debridement via **deep tissue curettage or bone biopsy** [@senneville_2024].
+- **Why other options are wrong:** Superficial swabs (A) culture colonizers; positive PTB strongly rules *in* osteomyelitis (C); ABI 1.05 confirms good perfusion, making callus/slough debridement safe and beneficial (D); testing monofilaments over thick callus (E) produces false-positive LOPS.
+:::
+
+---
+
+#### Question 8
+A 36-year-old lean woman with newly diagnosed diabetes (BMI 20.5 kg/m$^2$) is suspected of having LADA versus T2DM. Her clinician wants to evaluate endogenous $\beta$-cell reserve using serum C-peptide alongside GAD65, IA-2, and ZnT8 autoantibodies. Under which physiological condition is the C-peptide result most valid and least prone to false-negative suppression?
+
+A. Drawn immediately after a 16-hour strict water-only fast when venous glucose is 68 mg/dL  
+B. Drawn during an acute episode of symptomatic hypoglycemia (venous glucose 48 mg/dL)  
+C. Drawn non-fasting 2 hours after a carbohydrate-containing meal when concurrent glucose is 178 mg/dL  
+D. Drawn during acute severe DKA (pH 7.08, glucose 540 mg/dL) prior to fluid resuscitation  
+E. Drawn into a non-chilled plain tube left on the ward desk for 18 hours before centrifugation  
+
+::: {.callout-tip title="Answer & Rationale — Question 8" collapse="true"}
+- **Correct Answer: C.**
+- **Rationale:** Endogenous C-peptide requires a glycemic stimulus to reflect true $\beta$-cell secretory capacity; a **random non-fasting sample drawn within 1--5 hours of a meal when concurrent glucose exceeds 144 mg/dL (8.0 mmol/L)** (or post-MMT) provides the most reliable outpatient estimate [@jones_2013].
+- **Why other options are wrong:** Prolonged fasting (A) or hypoglycemia (B) physiologically suppresses insulin/C-peptide secretion (false-negative reserve); acute severe DKA (D) causes transient **glucotoxic $\beta$-cell stunning**; unchilled prolonged storage (E) causes proteolytic C-peptide degradation.
+:::
+
+---
+
+#### Question 9
+A 51-year-old man on an insulin pump using a Dexcom CGM sensor is admitted to the oncology ward and started on **hydroxyurea** for essential thrombocythemia. Over the next 24 hours, his CGM consistently reads 260--310 mg/dL, prompting his AID pump to deliver aggressive automated microboluses—yet he suddenly becomes diaphoretic and tremulous with a capillary fingerstick glucose of 52 mg/dL. What is the most likely mechanism?
+
+A. Nocturnal sensor compression artifact causing falsely elevated CGM readings  
+B. Direct electrochemical interference by hydroxyurea causing falsely high CGM readings and inappropriate AID insulin over-delivery  
+C. *In vitro* glycolysis inside the subcutaneous interstitial fluid  
+D. Icodextrin cross-reactivity with the glucose oxidase filament  
+E. Accelerated subcutaneous insulin absorption from abdominal lipohypertrophy  
+
+::: {.callout-tip title="Answer & Rationale — Question 9" collapse="true"}
+- **Correct Answer: B.**
+- **Rationale:** **Hydroxyurea** electrochemically oxidizes at the sensing electrode of Dexcom and Medtronic CGM sensors, producing marked **false-positive CGM hyperglycemia** [@ada_tech_2025]. When linked to an AID loop, this artifact tricks the algorithm into delivering excessive insulin, causing severe iatrogenic hypoglycemia. Patients on hydroxyurea must suspend CGM-driven automated insulin delivery and rely on capillary blood glucose monitoring.
+- **Why other options are wrong:** Compression artifacts (A) produce falsely *low* (not high) readings; *in vitro* glycolysis (C) occurs in unpreserved venous collection tubes; icodextrin/maltose (D) interferes with older GDH-PQQ blood strips in peritoneal dialysis patients; lipohypertrophy (E) blunts rather than accelerates absorption.
+:::
+
+---
+
+### Core Reference Texts and International Guidelines
+
+| Reference Source | Primary Domain Covered in This Chapter |
+| --- | --- |
+| **Battelino et al., *Diabetes Care* 2019** [@battelino_2019] | International Consensus 14-day CGM AGP targets across standard, older/frail, and pregnant populations. |
+| **ADA Standards of Care 2025 (Sections 2 & 7)** [@ada_dx_2025; @ada_tech_2025] | OGTT preparation, GDM 1-step vs. 2-step criteria, CGM interferences, and inpatient insulin pump safety. |
+| **FIT Recommendations (Frid et al., *Mayo Clin Proc* 2016)** [@frid_2016] | 4-mm needle selection, $90^\circ$ injection technique, rotation mapping, and lipohypertrophy dose reduction. |
+| **IWGDF 2023 Foot Guidelines** [@schaper_2024; @senneville_2024; @bus_2024] | Monofilament/tuning-fork screening, Probe-to-Bone, deep tissue sampling, vascular-first debridement, and offloading. |
+| **Endocrine Society Hypoglycemia Guideline** [@cryer_2009] | Operational 72-hour supervised fast ward execution, critical sample handling, and glucagon stimulation. |
+| **ADA/AACC Lab Medicine Diabetes Guidelines 2023** [@sacks_2023] | Pre-analytical *in vitro* glycolysis control (NaF/citrate), HbA1c variant interference (HbE/thalassemia), and POCT hematocrit errors. |
+| **PERKENI Indonesian T2DM Guidelines** [@perk_2024] | Local Indonesian clinical screening, diabetic foot workflows, and BPJS-aligned diabetes care context. |
+| **Harrison's Principles of Internal Medicine, 21e** [@harrison_2022] | Foundational islet physiology, insulin pharmacokinetics, and clinical endocrinology integration. |
+
+: Authoritative textbooks and clinical practice guidelines supporting bedside diabetes procedures and technology. {#tbl-references-summary .striped .hover tbl-colwidths="[38,62]"}
+
+::: {.callout-tip title="Dual Coding & Spaced Repetition Strategy"}
+To lock these procedural reflexes into long-term clinical memory, pair each **Visual Mnemonic** (*CARB-5-SIT-GREY*, *LOW-CV-HIGH*, *KETONE-PEN-SET*, *4-2-10-ROTATE-CUT*, and *PULSE-PROBE-DEEP-OFFLOAD*) with its corresponding `{mermaid}` flowchart above. Review the 4 worked bedside equations and 5 clinical cases on a **1--3--7--30 day spaced-repetition schedule**, deliberately practicing abdominal lipohypertrophy palpation, 10-g monofilament placement, and 14-day AGP TBR-first auditing on every ward rotation.
+:::

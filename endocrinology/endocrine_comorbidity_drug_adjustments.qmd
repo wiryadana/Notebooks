@@ -1,0 +1,876 @@
+# Systemic Drug Adjustments in Endocrine Comorbidities and Drug-Induced Endocrinopathies: Renal/Hepatic/HF Dosing, Steroid Hyperglycemia, ICI Endocrinopathies, Amiodarone Thyroiditis, and Levothyroxine Interactions {#sec-endocrine-drug-adjustments}
+
+::: {.callout-note title="Four Strategic Bedside Questions Before Prescribing in Endocrine Comorbidity or Suspected Drug-Induced Endocrinopathy"}
+1. **Organ-Failure Safety Gate (CKD eGFR <30 mL/min/1.73 $\text{m}^2$, HD, Cirrhosis, or HFrEF):** Have **metformin**, **glibenclamide**, and **bisphosphonates** (in advanced CKD) as well as **pioglitazone** and **saxagliptin** (in heart failure) been stopped immediately, and has total daily **insulin** been proactively reduced by **25--50%** in CKD G4--G5D to prevent prolonged fatal hypoglycemia?
+2. **Steroid-Induced Hyperglycemia Curve Match:** In a patient receiving morning **prednisone** or **methylprednisolone** with normal fasting glucose but afternoon spikes (**12:00--20:00**), have you chosen **morning NPH insulin** (0.1--0.4 U/kg aligned with the steroid peak) rather than escalating evening glargine, and written a **taper-synchronized insulin reduction order** so insulin drops the exact day steroids are tapered?
+3. **Immune Checkpoint Inhibitor (ICI) Adrenal-First Mandate:** When evaluating a cancer patient on anti-CTLA-4 or anti-PD-1/PD-L1 therapy with **ICI hypophysitis** causing combined central adrenal insufficiency (low ACTH/cortisol, hyponatremia) and central hypothyroidism (low TSH/fT4), have you administered **hydrocortisone FIRST before starting levothyroxine** to avoid precipitating catastrophic adrenal crisis?
+4. **Refractory Hypothyroidism Audit:** Before escalating **levothyroxine** above 1.6--2.0 mcg/kg/day in a patient with persistently elevated TSH, have you audited **adherence**, **brand switching**, **co-administration with calcium carbonate, oral iron, sucralfate, antacids, sevelamer, PPIs, or coffee** (requiring a strict **$\ge$ 4-hour separation** from divalent cations/binders), and recent initiation of **rifampicin**, **phenytoin**, **carbamazepine**, or **oral estrogen**?
+:::
+
+Endocrine prescribing on a general internal medicine ward rarely occurs in an isolated, single-organ vacuum. The patient admitted for a chronic obstructive pulmonary disease (COPD) flare on systemic methylprednisolone also carries stage G4 chronic kidney disease (CKD); the oncology patient receiving combination checkpoint blockade presents with profound hyponatremia and hypotension; the elderly patient with atrial fibrillation maintained on amiodarone develops refractory tachyarrhythmia; and the post-thyroidectomy patient leaves the clinic swallowing levothyroxine alongside calcium carbonate, ferrous sulfate, and morning coffee. Whereas foundational receptor pharmacology, perioperative endocrine holds, broad tuberculosis drug-interaction matrices, and non-endocrine renal drug dosing are addressed in their respective dedicated chapters (`endocrinology/endocrine_pharmacology.qmd`, `endocrinology/perioperative_endocrinology.qmd`, `respirology/pulmonary_comorbidity_drug_adjustments.qmd`, and the nephrology/hematology sections), this chapter focuses exclusively on the two highest-stakes bedside pharmacological disciplines in clinical endocrinology: **(1) systemic adjustment of endocrine therapies across major organ comorbidities** (advanced CKD/hemodialysis, decompensated cirrhosis, heart failure, and geriatric frailty), and **(2) rapid recognition and targeted management of iatrogenic drug-induced endocrinopathies and levothyroxine malabsorption/metabolism interactions**.
+
+---
+
+## Physiological and Pharmacokinetic Foundations of Renal Insulin Clearance, Steroid Postprandial Dynamics, and Amiodarone/ICI Glandular Toxicity {#sec-endo-adj-physiology}
+
+Safe endocrine prescribing in multimorbid patients requires tracing how organ failure alters hormone clearance and how non-endocrine drugs injure endocrine glands. A mechanistic understanding prevents the most lethal iatrogenic errors encountered on inpatient wards.
+
+### Renal Insulin Degradation and the Biphasic Glycemic Trap of Advanced CKD
+
+In healthy physiology, endogenous insulin secreted into the portal vein undergoes approximately 50% first-pass hepatic extraction, while the kidney clears roughly 30--40% of systemic insulin reaching the peripheral circulation. Crucially, **exogenous subcutaneous insulin bypasses the hepatic first pass entirely**, making the kidney responsible for a disproportionately large share of its systemic elimination. Insulin is freely filtered across the glomerular basement membrane and reabsorbed via endocytosis in the proximal convoluted tubule, where it is degraded into amino acids; an additional fraction is extracted directly from peritubular capillaries.
+
+As the estimated glomerular filtration rate (eGFR) falls below 30 mL/min/1.73 $\text{m}^2$ (CKD G4--G5 and hemodialysis), three converging mechanisms abruptly shift the patient from insulin resistance toward severe, protracted hypoglycemia [@kdigo_diabetes_2022; @kdigo_ckd_2024]:
+
+1. **Prolonged Exogenous Insulin Half-Life:** Impaired glomerular filtration and proximal tubular degradation extend the circulating half-life of both basal and prandial insulin, causing dose stacking across successive days.
+2. **Loss of Renal Gluconeogenesis:** Under fasting conditions and during counter-regulatory stress, the renal cortex supplies up to 20--40% of total endogenous glucose production. In advanced CKD, this physiological safety net collapses.
+3. **Accumulation of Active Sulfonylurea Metabolites:** Second-generation sulfonylureas such as **glibenclamide (glyburide)** are metabolized by the liver into weakly or moderately active hydroxy-metabolites that depend strictly on renal excretion. When eGFR declines below 60 mL/min/1.73 $\text{m}^2$, these active metabolites accumulate and drive unremitting pancreatic $\beta$-cell insulin release, producing refractory neuroglycopenia lasting 48--72 hours.
+
+Consequently, when patients transition into CKD G4--G5 or initiate maintenance hemodialysis, clinicians frequently observe the deceptive phenomenon of **"burnt-out diabetes"**---spontaneously declining HbA1c and falling insulin requirements by **25--50%**. Failing to down-titrate insulin or failing to discontinue glibenclamide and metformin (which accumulates to inhibit mitochondrial complex I and trigger metformin-associated lactic acidosis, MALA) transforms routine outpatient regimens into intensive care emergencies.
+
+### Pharmacodynamic Mismatch in Steroid-Induced Hyperglycemia
+
+Glucocorticoids induce hyperglycemia primarily by impairing skeletal muscle GLUT4 translocation (causing severe postprandial peripheral insulin resistance), upregulating hepatic phosphoenolpyruvate carboxykinase (PEPCK) to drive gluconeogenesis, and transiently blunting $\beta$-cell insulin secretion. The critical bedside insight, however, lies in **chronopharmacology**: the glycemic footprint of a steroid mirrors its pharmacokinetic curve.
+
+When intermediate-acting glucocorticoids (**prednisone** or **methylprednisolone**) are administered as a single morning dose at 07:00--08:00, insulin resistance begins rising within 2--4 hours, surges to a dramatic peak between **4 and 10 hours post-dose (12:00--20:00)**, and wanes overnight as drug levels decline. By 06:00 the next morning, endogenous basal insulin (or modest baseline basal insulin) restores **fasting blood glucose to near-normal or only mildly elevated levels** (100--135 mg/dL).
+
+If an inpatient team evaluates only morning fasting glucose, afternoon excursions of 300--400 mg/dL remain invisible. Worse, if a clinician detects afternoon hyperglycemia and responds by aggressively escalating **evening insulin glargine** (a flat, 24-hour basal analog), the flat nocturnal insulin exposure collides with the waning overnight steroid effect between 02:00 and 05:00, causing **severe nocturnal hypoglycemia** while leaving afternoon postprandial glucose inadequately controlled. By contrast, **morning NPH (Neutral Protamine Hagedorn) insulin** administered simultaneously with the morning steroid exhibits an onset of 1--2 hours, a broad peak at **4--10 hours**, and a duration of 12--16 hours---superimposing almost identically onto the prednisone/methylprednisolone glycemic curve [@radhakutty_2017; @lakhani_2017; @korytkowski_2022].
+
+Conversely, **dexamethasone** possesses a biological half-life of 36--54 hours, and split-dose steroids (e.g., methylprednisolone given every 8--12 hours) maintain continuous 24-hour glucocorticoid receptor occupancy. These regimens abolish the overnight glycemic trough, producing sustained fasting and postprandial hyperglycemia that requires a **full basal--bolus regimen** (long-acting basal insulin plus mealtime rapid-acting analogs) rather than isolated morning NPH.
+
+```{r}
+#| label: fig-steroid-nph-curve
+#| fig-cap: "24-hour glycemic profile following morning prednisone (40 mg) or methylprednisolone (32 mg) at 08:00. Unmatched evening glargine escalation leaves afternoon hyperglycemia partially uncorrected while driving dangerous 03:00 nocturnal hypoglycemia, whereas morning NPH matches the 4--10 hour steroid insulin-resistance peak."
+#| fig-width: 8.8
+#| fig-height: 5.0
+
+par(mar = c(4.6, 4.8, 3.4, 1.5), family = "sans")
+hrs <- seq(0, 24, by = 0.5)
+
+# Untreated morning steroid at 08:00 (peaks 15:00-18:00, normalizes by 06:00)
+bg_steroid <- 115 + 215 * exp(-((hrs - 16.5)^2) / (2 * 3.1^2)) +
+              12 * exp(-((hrs - 10.0)^2) / (2 * 1.5^2))
+
+# Trap: Escalated evening glargine (flat suppression -> afternoon still high, 03:00 hypo)
+bg_glargine <- bg_steroid - 68 - 10 * exp(-((hrs - 3.5)^2) / (2 * 2.5^2))
+bg_glargine <- pmax(bg_glargine, 44)
+
+# Optimal: Morning NPH given at 08:00 (peaks 14:00-18:00, wears off before 02:00)
+nph_effect <- 170 * exp(-((hrs - 16.0)^2) / (2 * 3.2^2))
+bg_nph <- bg_steroid - nph_effect
+
+plot(hrs, bg_steroid, type = "n", xlim = c(0, 24), ylim = c(30, 380),
+     xaxt = "n", yaxt = "n",
+     xlab = "Clock Time (24-Hour Inpatient Cycle)",
+     ylab = "Capillary Blood Glucose (mg/dL)",
+     main = "Chronopharmacology of Morning Prednisone: Morning NPH vs. Evening Glargine Trap",
+     cex.main = 1.05, cex.lab = 0.98)
+
+# Shaded safety zones
+rect(0, 30, 24, 70, col = rgb(0.85, 0.15, 0.15, 0.13), border = NA)
+rect(0, 100, 24, 180, col = rgb(0.15, 0.65, 0.25, 0.12), border = NA)
+
+# Grid & axes
+abline(h = c(70, 100, 180, 250, 320), col = "gray86", lty = 3)
+abline(v = seq(0, 24, by = 4), col = "gray88", lty = 3)
+axis(1, at = seq(0, 24, by = 4),
+     labels = c("00:00", "04:00", "08:00", "12:00", "16:00", "20:00", "24:00"), cex.axis = 0.9)
+axis(2, at = seq(50, 350, by = 50), las = 1, cex.axis = 0.9)
+
+# Steroid + NPH dosing marker
+abline(v = 8, col = "#1565C0", lty = 2, lwd = 1.6)
+text(8.2, 365, "08:00 Morning Steroid\n(+ Morning NPH)", adj = c(0, 1),
+     col = "#1565C0", cex = 0.80, font = 2)
+
+# Curves
+lines(hrs, bg_steroid, col = "#C62828", lwd = 2.8)
+lines(hrs, bg_glargine, col = "#EF6C00", lwd = 2.5, lty = 2)
+lines(hrs, bg_nph, col = "#1565C0", lwd = 2.8)
+
+# Callout annotations
+text(16.5, 344, "Afternoon Steroid Surge\n(~330 mg/dL at 16:00)", col = "#B71C1C", cex = 0.80, font = 2)
+points(3.5, 44, pch = 19, col = "#E65100", cex = 1.1)
+text(3.7, 52, "03:00 Glargine Trap\n(44 mg/dL Hypoglycemia)", adj = c(0, 0.5),
+     col = "#BF360C", cex = 0.78, font = 2)
+text(23.6, 140, "Inpatient Target\n(100-180 mg/dL)", adj = c(1, 0.5),
+     col = "#1B5E20", cex = 0.76, font = 3)
+text(23.6, 48, "Hypoglycemia (<70)", adj = c(1, 0.5),
+     col = "#B71C1C", cex = 0.76, font = 3)
+
+legend("topleft",
+       legend = c("Morning Prednisone (Uncontrolled)",
+                  "High Evening Glargine (Mismatched)",
+                  "Morning NPH Matched to Steroid Peak"),
+       col = c("#C62828", "#EF6C00", "#1565C0"),
+       lwd = c(2.8, 2.5, 2.8), lty = c(1, 2, 1),
+       bg = "white", box.col = "gray75", cex = 0.78, inset = 0.015)
+```
+
+### Dual Mechanisms of Amiodarone Thyroid Toxicity and ICI Autoimmune Glandular Destruction
+
+**Amiodarone** is an iodine-rich benzofuran derivative containing **37% iodine by weight**---meaning a standard 200 mg maintenance tablet delivers roughly 75 mg of organic iodine daily, liberating about 6 mg of free inorganic iodine (40 times the normal daily requirement of 150 mcg). Because amiodarone and its active metabolite desethylamiodarone are intensely lipophilic and sequester in adipose tissue, myocardium, and thyroid parenchyma, the drug carries an extraordinarily prolonged terminal half-life of **40--100 days** [@bartalena_2018; @ross_2016]. Beyond iodine load, amiodarone inhibits type 1 and type 2 5'-deiodinase (decreasing peripheral conversion of T4 to T3, elevating fT4 and reverse T3 while mildly suppressing T3 even in euthyroid patients) and exerts direct cytotoxic injury on thyroid follicular epithelium.
+
+This dual pharmacology generates three distinct thyroid phenotypes:
+
+- **Amiodarone-Induced Hypothyroidism (AIH):** Failure to escape the acute **Wolff--Chaikoff effect** (iodine-mediated inhibition of organification), particularly in patients with pre-existing Hashimoto thyroiditis (anti-TPO positive).
+- **Amiodarone-Induced Thyrotoxicosis Type 1 (AIT 1):** True **excess hormone synthesis** (*Jod--Basedow phenomenon*) triggered by the massive iodine substrate load in an underlying autonomous multinodular goiter or latent Graves disease. Because hyperactive follicular cells drive intense glandular perfusion, thyroid color-flow Doppler demonstrates markedly **increased vascularity** (Grades II--III).
+- **Amiodarone-Induced Thyrotoxicosis Type 2 (AIT 2):** A **destructive drug-induced thyroiditis** occurring in an otherwise structurally normal gland. Direct lysosomal cytotoxicity ruptures thyroid follicles, spilling preformed T4 and T3 into the circulation without increased *de novo* synthesis. Consequently, color-flow Doppler reveals **absent parenchymal vascularity** (Grade 0), and thionamides (which only block new synthesis) are mechanistically futile [@bartalena_2018].
+
+In oncology, **immune checkpoint inhibitors (ICIs)**---monoclonal antibodies targeting **CTLA-4** (ipilimumab), **PD-1** (pembrolizumab, nivolumab), or **PD-L1** (atezolizumab, durvalumab)---release physiologic T-cell brakes to unleash antitumor immunity. Unfortunately, self-reactive cytotoxic T lymphocytes also infiltrate endocrine organs [@schneider_2021; @haanen_2022; @wright_2021_ici]. **Anti-CTLA-4 therapy** frequently triggers **hypophysitis** because pituitary endocrine cells (especially corticotrophs and thyrotrophs) ectopically express CTLA-4, inviting complement-mediated and T-cell-mediated pituitary inflammation that selectively devastates **ACTH and TSH** secretion. **Anti-PD-1/PD-L1 therapy** predominantly induces **destructive thyroiditis** (an early painless thyrotoxic release phase followed weeks later by permanent hypothyroidism) and, less commonly (~1%), **fulminant ICI-induced Type 1 Diabetes Mellitus (ICI-T1DM)**, characterized by near-instantaneous CD8^+^ T-cell annihilation of pancreatic $\beta$-cells.
+
+### Levothyroxine Narrow Therapeutic Index and Bidirectional Drug Interactions
+
+**Levothyroxine sodium (LT4)** is a quintessential **narrow therapeutic index (NTI)** medication: deviations of just 15--25% in absorbed bioavailability routinely shift patients into overt hypothyroidism or iatrogenic atrial fibrillation [@biswas_2022; @jonklaas_2014]. Oral tablet dissolution depends critically on **acidic gastric pH** (pH 1--2), after which 70--80% is absorbed primarily in the jejunum and ileum with a median $T_{\max}$ of approximately 2.5 hours and a long terminal half-life of roughly 7 days [@biswas_2022]. Any intraluminal agent that chelates LT4 into insoluble complexes (calcium, iron, sucralfate, aluminum/magnesium antacids, sevelamer) or elevates gastric pH (proton pump inhibitors, *Helicobacter pylori* gastritis, autoimmune atrophic gastritis) impairs absorption and drives TSH upward [@benvenga_2017]. Systemically, **oral estrogens** increase hepatic synthesis of thyroxine-binding globulin (TBG), reducing free T4 until the daily LT4 dose is raised, while potent hepatic **CYP3A4/UGT inducers** (**rifampicin**, **phenytoin**, **carbamazepine**) accelerate biliary glucuronidation and clearance of T4.
+
+Equally vital---and frequently overlooked on internal medicine wards---are **reverse interactions driven by thyroid status**:
+
+- **Hypothyroidism and Digoxin Toxicity:** Thyroid hormone transcriptionally upregulates intestinal and renal **P-glycoprotein (ABCB1/MDR1)** efflux transporters and maintains glomerular filtration. In overt or even subclinical hypothyroidism, downregulated ABCB1 expression and reduced renal clearance sharply increase serum digoxin levels, precipitating classic digoxin toxicity (nausea, AV block) at standard maintenance doses; initiating LT4 restores ABCB1 function and normalizes digoxin clearance [@burk_2010; @khorgami_2025].
+- **Levothyroxine Initiation and Warfarin Bleeding:** Hypothyroidism slows catabolism of vitamin K-dependent clotting factors (II, VII, IX, X), producing relative warfarin resistance. When LT4 is newly initiated or rapidly escalated in an anticoagulated patient, accelerated clotting factor clearance can trigger a **sudden, dangerous INR surge and hemorrhage** unless the INR is closely monitored and warfarin down-titrated.
+
+```{r}
+#| label: fig-egfr-endocrine-map
+#| fig-cap: "eGFR-stratified safety operating map for major antidiabetic and bone-active agents from normal renal function (90 mL/min/1.73 m2) down to hemodialysis (0/HD). Green indicates full standard dosing; amber indicates mandatory dose reduction, selective caution, or heightened electrolyte surveillance; red indicates contraindication requiring immediate discontinuation."
+#| fig-width: 9.0
+#| fig-height: 6.0
+
+par(mar = c(4.6, 12.2, 3.6, 1.4), family = "sans")
+
+drugs <- c(
+  "Denosumab (RANKL mAb)",
+  "Bisphosphonates (Oral/IV)",
+  "Insulin (Basal / Prandial)",
+  "Gliclazide / Glipizide",
+  "Glibenclamide (Glyburide)",
+  "GLP-1 RA (Semaglutide)",
+  "Sitagliptin (DPP-4i)",
+  "Linagliptin (DPP-4i)",
+  "SGLT2i (Empa / Dapa)",
+  "Metformin"
+)
+
+n <- length(drugs)
+plot(NA, xlim = c(90, 0), ylim = c(0.4, n + 0.6),
+     xaxt = "n", yaxt = "n", xlab = "Estimated GFR (mL/min/1.73 m2)  -->  Worsening Renal Function",
+     ylab = "",
+     main = "eGFR-Stratified Endocrine & Bone-Drug Safety Operating Map",
+     cex.main = 1.05, cex.lab = 0.96)
+
+# Vertical reference lines
+v_ticks <- c(90, 60, 45, 30, 20, 15, 0)
+abline(v = v_ticks, col = "gray85", lty = 3)
+axis(1, at = v_ticks, labels = c("90", "60", "45", "30", "20", "15", "0 / HD"), cex.axis = 0.9)
+axis(2, at = 1:n, labels = drugs, las = 1, cex.axis = 0.85, tick = FALSE)
+
+# Colors
+c_green <- "#A5D6A7"; b_green <- "#2E7D32"
+c_amber <- "#FFE082"; b_amber <- "#EF6C00"
+c_red   <- "#EF9A9A"; b_red   <- "#C62828"
+
+draw_bar <- function(y, x_hi, x_lo, fill_col, bord_col, lbl) {
+  rect(x_hi, y - 0.33, x_lo, y + 0.33, col = fill_col, border = bord_col, lwd = 1.1)
+  text((x_hi + x_lo) / 2, y, lbl, cex = 0.70, font = 2, col = "#1A1A1A")
+}
+
+# 10: Metformin
+draw_bar(10, 90, 45, c_green, b_green, "Full dose (max 2 g/d)")
+draw_bar(10, 45, 30, c_amber, b_amber, "Max 1 g; no start")
+draw_bar(10, 30, 0,  c_red,   b_red,   "STOP (MALA risk)")
+
+# 9: SGLT2i
+draw_bar(9, 90, 20, c_green, b_green, "Initiate & continue (organ protection)")
+draw_bar(9, 20, 5,  c_amber, b_amber, "Cont. to HD")
+draw_bar(9, 5,  0,  c_red,   b_red,   "HD")
+
+# 8: Linagliptin
+draw_bar(8, 90, 0, c_green, b_green, "5 mg daily across ALL eGFR stages & HD (no adjustment)")
+
+# 7: Sitagliptin
+draw_bar(7, 90, 45, c_green, b_green, "100 mg daily")
+draw_bar(7, 45, 30, c_amber, b_amber, "50 mg")
+draw_bar(7, 30, 0,  c_amber, b_amber, "25 mg daily")
+
+# 6: GLP-1 RA
+draw_bar(6, 90, 15, c_green, b_green, "No renal cut (FLOW trial); monitor GI/volume")
+draw_bar(6, 15, 0,  c_amber, b_amber, "Caution")
+
+# 5: Glibenclamide
+draw_bar(5, 90, 60, c_amber, b_amber, "Avoid if elderly")
+draw_bar(5, 60, 0,  c_red,   b_red,   "STOP: Active metabolites -> 72h hypoglycemia")
+
+# 4: Gliclazide / Glipizide
+draw_bar(4, 90, 30, c_green, b_green, "Preferred SU if needed")
+draw_bar(4, 30, 0,  c_amber, b_amber, "Low dose / avoid if HD")
+
+# 3: Insulin
+draw_bar(3, 90, 30, c_green, b_green, "Standard titration")
+draw_bar(3, 30, 0,  c_amber, b_amber, "Cut dose 25-50% (renal clearance drop)")
+
+# 2: Bisphosphonates
+draw_bar(2, 90, 35, c_green, b_green, "Standard oral / IV dosing")
+draw_bar(2, 35, 0,  c_red,   b_red,   "CONTRAINDICATED (CrCl <30-35)")
+
+# 1: Denosumab
+draw_bar(1, 90, 30, c_green, b_green, "60 mg SC q6mo")
+draw_bar(1, 30, 0,  c_amber, b_amber, "FDA Warning: severe hypoCa")
+
+legend("top", horiz = TRUE, xpd = TRUE, inset = -0.10,
+       legend = c("Safe / Standard", "Dose Cut / Caution / Monitor", "Contraindicated / STOP"),
+       fill = c(c_green, c_amber, c_red), border = c(b_green, b_amber, b_red),
+       cex = 0.78, bty = "n")
+```
+
+---
+
+## Bedside Comorbidity Audits, Reporting Templates, and Drug-Induced Toxicity Workflow {#sec-endo-adj-workflow}
+
+Systematic medication reconciliation prevents the majority of endocrine adverse drug events. Use the four structured templates below during inpatient ward admissions, oncology consultations, and complex outpatient reviews.
+
+::: {.panel-tabset}
+
+### Renal, Cirrhosis & HF Reconciliation Sheet
+
+```text
+ENDOCRINE COMORBIDITY MEDICATION RECONCILIATION SHEET
+=======================================================================
+Patient / Age / Wt: [Name] / [Age] y / [Weight] kg
+Organ Phenotype:
+  [ ] CKD Stage: eGFR [__] mL/min/1.73m2 | CrCl [__] mL/min | [ ] HD
+  [ ] Cirrhosis: Child-Pugh [A / B / C] | Ascites/HE: [Yes / No]
+  [ ] Heart Failure: [HFrEF / HFmrEF / HFpEF], LVEF [__]% | NYHA [__]
+  [ ] Frail Geriatric (Age >=75, falls, cognitive impairment, polypharmacy)
+
+1. MANDATORY STOP / HOLD GATE
+   - Metformin:       [ ] STOP (eGFR <30, hypoxia, decompensated cirrhosis, AKI)
+                      [ ] Cap <=1,000 mg/d (eGFR 30-44; do NOT initiate)
+   - Sulfonylureas:   [ ] STOP Glibenclamide (eGFR <60, cirrhosis, elderly)
+   - TZD / DPP-4i:    [ ] STOP Pioglitazone (any HF / edema / fracture risk)
+                      [ ] STOP Saxagliptin (HF hospitalization risk)
+   - Bisphosphonates: [ ] STOP Alendronate/Risedronate/Zoledronate (CrCl <30-35)
+
+2. ORGAN-PROTECTIVE / SAFE SUBSTITUTIONS
+   - SGLT2i (Empa/Dapa 10 mg): [ ] Initiate/Continue (eGFR >=20; HFrEF/HFpEF)
+                               [ ] HOLD acutely if Sick-Day / NPO / sepsis
+   - DPP-4i choice:   [ ] Linagliptin 5 mg (no eGFR cut)
+                      [ ] Sitagliptin adjusted ([50 mg eGFR 30-44 | 25 mg <30])
+   - Insulin adjust:  [ ] Reduce TDD by [25-50]% for eGFR <30 / HD / cirrhosis
+   - Bone protection: [ ] Denosumab 60 mg SC ONLY AFTER checking Ca, 25(OH)D,
+                          PTH, and ruling out adynamic bone disease in CKD G4-5D
+   - Glycemic target: [ ] Standard (<7%) | [ ] Frail elderly (7.5-8.5%)
+                      [ ] Cirrhosis note: HbA1c falsely low; use SMBG/fructosamine
+```
+
+### Steroid Hyperglycemia Morning-NPH Order
+
+```text
+STEROID-INDUCED HYPERGLYCEMIA MANAGEMENT & TAPER-SYNC ORDER
+=======================================================================
+Steroid Regimen: [Prednisone / Methylprednisolone / Dexamethasone]
+  Dose & Schedule: [____] mg [PO/IV] at [08:00 AM / Split q__h]
+  Prednisone Equivalent: [____] mg/day  (MP 4 mg = Pred 5 mg; Dex 0.75 mg = Pred 5 mg)
+
+1. MANDATORY MONITORING SCHEDULE
+   - Do NOT rely on fasting morning glucose alone!
+   - Order 4-point POC glucose: 06:00 (fasting), 11:30, 16:00-17:00 (PEAK), 21:00.
+
+2. INSULIN SELECTION BY STEROID PROFILE
+   [ ] Morning Prednisone / Methylprednisolone (Single AM dose):
+       -> Start Morning NPH SC at 08:00 simultaneously with steroid:
+          Rule: 0.1 U/kg per 10 mg prednisone equivalent (max initial 0.4 U/kg)
+          Calculated NPH dose: [____] U SC every morning at 08:00.
+       -> AVOID escalating evening glargine for afternoon spikes!
+   [ ] Dexamethasone OR Split-Dose Steroids (q8-12h):
+       -> Basal-Bolus Insulin (TDD 0.3-0.5 U/kg/day: 50% Glargine + 50% Rapid TID)
+
+3. MANDATORY TAPER-SYNCHRONIZED DE-ESCALATION RULE (NURSE & PHYSICIAN ALERT)
+   - Every time morning steroid dose is reduced by X%, REDUCE Morning NPH by
+     the SAME X% on the EXACT SAME DAY!
+   - Example: Prednisone 40 mg -> 20 mg (-50%) => NPH 26 U -> 13 U (-50%).
+   - When steroid is stopped completely => DISCONTINUE steroid-coverage NPH!
+```
+
+### ICI Oncology Co-Management Note
+
+```text
+ONCO-ENDOCRINOLOGY CONSULTATION: IMMUNE CHECKPOINT INHIBITOR (ICI) TOXICITY
+=======================================================================
+Malignancy & ICI Agent: [Cancer] | [Ipilimumab / Nivolumab / Pembrolizumab / Combo]
+Cycle / Weeks Since Start: Cycle [__] / Week [__]
+
+1. PRESENTING ENDOCRINE SYNDROME
+   [ ] ICI Hypophysitis (CTLA-4 > PD-1): Headache, fatigue, hypotension, Na+ [__]
+       Labs: 08:00 Cortisol [__] mcg/dL, ACTH [__], TSH [__], fT4 [__]
+       MRI Pituitary: [Enlarged gland/stalk vs. Normal] (r/o brain metastases)
+       ACTION: START HYDROCORTISONE FIRST (100 mg IV if unstable, then 15-25 mg/d
+               PO split) BEFORE starting Levothyroxine!
+               High-dose methylprednisolone ONLY if visual deficit / severe mass effect.
+   [ ] ICI Destructive Thyroiditis (PD-1/PD-L1):
+       Phase: [ ] Thyrotoxic (TSH <0.01, high fT4) -> Propranolol ONLY (NO MMI!)
+              [ ] Hypothyroid transition (rising TSH, low fT4) -> Start LT4!
+   [ ] Fulminant ICI-T1DM: Acute DKA (pH [__], ketones [__]), C-peptide [<0.2],
+       HbA1c [normal/mildly high].
+       ACTION: Standard IV insulin DKA protocol -> lifelong Basal-Bolus insulin.
+               DO NOT give high-dose steroids (ineffective & worsens DKA!).
+
+2. ONCOLOGY ICI CONTINUATION DECISION
+   - Hold ICI briefly ONLY while hemodynamically unstable / in acute DKA or crisis.
+   - Resume ICI once hormone replacement is stabilized (permanent ICI stop NOT needed).
+```
+
+### AIT Doppler & LT4 Malabsorption Audit
+
+```text
+AMIODARONE THYROTOXICOSIS (AIT) & REFRACTORY LEVOTHYROXINE AUDIT
+=======================================================================
+PART A: AMIODARONE THYROID DYSFUNCTION
+  Amiodarone dose & duration: [___] mg/day for [___] months/years
+  Labs: TSH [___] mIU/L | fT4 [___] ng/dL | fT3 [___] pg/mL | TRAb [Pos/Neg]
+  Thyroid Ultrasound + Color-Flow Doppler (CFDS):
+    - Parenchyma: [Normal homogeneous vs. Goiter / Autonomous nodules]
+    - CFDS Grade: [ ] Grade 0 (Absent flow -> AIT Type 2)
+                  [ ] Grade II-III (Hypervascular -> AIT Type 1)
+  Treatment Plan:
+    [ ] AIH (Hypothyroid): Continue amiodarone + Start Levothyroxine.
+    [ ] AIT Type 1: Methimazole 40-60 mg/day (+/- K-perchlorate if available).
+    [ ] AIT Type 2: Prednisone 30-40 mg/day PO (taper over 2-3 months).
+    [ ] Mixed / Severe LV Dysfunction: Start BOTH MMI 40 mg + Prednisone 40 mg!
+    [ ] Cardiology consult: Weigh stopping vs. continuing amiodarone (t1/2 ~100 d).
+
+PART B: REFRACTORY ELEVATED TSH ON LEVOTHYROXINE (>1.6-2.0 mcg/kg/day)
+  Current LT4 brand & dose: [________] [___] mcg/day | Wt: [___] kg ([__] mcg/kg)
+  1. Administration timing: [ ] 30-60 min pre-breakfast [ ] Bedtime (>=3 h post-meal)
+  2. Co-ingested blockers (<4 h gap): [ ] CaCO3 [ ] Iron [ ] Sucralfate [ ] Antacids
+     [ ] Sevelamer [ ] PPI [ ] Coffee/Soy/Milk -> ACTION: Enforce >=4-hour gap!
+  3. Metabolism/TBG inducers: [ ] Rifampicin (OAT) [ ] Phenytoin [ ] Carbamazepine
+     [ ] Oral estrogen -> ACTION: Anticipate +25-50% LT4 requirement; recheck 4-6 wk!
+  4. GI pathology / adherence: Screen H. pylori, atrophic gastritis, celiac; consider
+     supervised 1,000 mcg LT4 absorption test if adherence uncertain.
+  5. Reverse-interaction check: [ ] Warfarin (recheck INR!) [ ] Digoxin (level/ECG!)
+```
+
+:::
+
+The bedside differentiation of **Amiodarone-Induced Thyrotoxicosis (AIT)** hinges on distinguishing hyper-synthetic iodine-driven disease (AIT 1) from destructive cytotoxicity (AIT 2) while recognizing when life-threatening cardiac instability demands simultaneous dual therapy (@fig-ait-algorithm).
+
+```{mermaid}
+%%| label: fig-ait-algorithm
+%%| fig-cap: "Bedside diagnostic and therapeutic algorithm for Amiodarone-Induced Thyrotoxicosis (AIT) integrating clinical stability, thyroid ultrasound/Color-Flow Doppler, and cardiology co-management."
+flowchart LR
+    A["Thyrotoxicosis on Amiodarone<br/>Suppressed TSH + High fT4"] --> B{"Severe Cardiac Risk<br/>LVEF Low / Storm / Indeterminate?"}
+    B -->|"Yes (Unstable)"| C["Mixed / Empiric Dual Therapy<br/>Methimazole 40-60 mg/d<br/>+ Prednisone 30-40 mg/d<br/>+ Beta-blocker"]
+    B -->|"No (Stable)"| D["Thyroid USG + Color Doppler<br/>+ TRAb Assay"]
+    D -->|"Goiter / Nodules<br/>CFDS Grade II-III / TRAb+"| E["AIT Type 1 (Jod-Basedow)<br/>Methimazole 40-60 mg/d<br/>+/- Potassium Perchlorate"]
+    D -->|"Normal Gland<br/>CFDS Grade 0 (No Flow)<br/>TRAb Negative"| F["AIT Type 2 (Destructive)<br/>Prednisone 30-40 mg/d<br/>(Do NOT give MMI alone)"]
+    C --> G["Cardiology Consult &<br/>Urgent Thyroidectomy<br/>if Refractory"]
+    E --> H["Recheck fT4 q2-4 wk<br/>Discuss Amiodarone Hold"]
+    F --> H
+```
+
+---
+
+## Master Comorbidity Dosing and Levothyroxine Interaction Matrices {#sec-endo-adj-comorbidity-matrix}
+
+Managing endocrine drugs across CKD, cirrhosis, heart failure, and frail geriatric populations requires hard numerical cutoffs rather than vague cautions. @tbl-comorbidity-dosing summarizes the evidence-based prescribing boundaries across all four organ failure phenotypes [@kdigo_diabetes_2022; @kdigo_ckd_2024; @mcdonagh_2023; @ada_2025_older; @elkrief_2016].
+
+| Drug Class / Agent | CKD G3b--G5 & Hemodialysis | Cirrhosis (CTP A / B / C) | Heart Failure (HFrEF / HFpEF) | Frail Geriatrics (Age $\ge$ 75) |
+|---|---|---|---|---|
+| **Metformin** | eGFR 30--44: max 1,000 mg/d, no new start; **eGFR <30 or HD: STOP** (MALA risk) [@kdigo_diabetes_2022] | Safe in compensated CTP A; **STOP in CTP B/C**, ascites, alcohol misuse, or hypoxia | Safe in stable HF (eGFR $\ge$ 30); hold in acute decompensated HF / shock | Safe if eGFR $\ge$ 30; check B12 annually; lower dose if GI intolerance |
+| **SGLT2i** (Empagliflozin, Dapagliflozin) | **Initiate down to eGFR $\ge$ 20**; continue below 20 until dialysis starts [@kdigo_ckd_2024; @herrington_2023_empakidney] | Safe in CTP A/B (may aid ascites); avoid in severe CTP C or hypotension | **Class I mandatory pillar** for both HFrEF & HFpEF regardless of diabetes [@mcdonagh_2023] | High cardiorenal benefit; counsel on hydration, genital mycotic infection, & Sick-Day hold |
+| **DPP-4i** (Linagliptin vs. Sitagliptin / Vildagliptin / Saxagliptin) | **Linagliptin 5 mg** needs NO eGFR cut; Sitagliptin: 50 mg (eGFR 30--44), **25 mg (<30/HD)**; Vildagliptin: 50 mg OD (<50) | Linagliptin & Sitagliptin safe in CTP A/B; **avoid Vildagliptin** if ALT/AST >3x ULN | **STOP Saxagliptin** (27% higher HF hospitalization in SAVOR-TIMI 53) [@scirica_2013_savor]; Sitagliptin/Linagliptin neutral | **Preferred oral agent** (zero hypoglycemia, once daily, weight neutral) |
+| **Sulfonylureas** (Glibenclamide vs. Gliclazide / Glipizide) | **STOP Glibenclamide if eGFR <60**; Gliclazide/Glipizide low dose down to eGFR 30, avoid in HD | **Avoid all sulfonylureas** in CTP B/C (impaired hepatic clearance & glycogen stores) | Avoid high-dose sulfonylureas (weight gain, hypoglycemia-driven arrhythmia) | **STOP Glibenclamide** (Beers Criteria); de-intensify or avoid SU to prevent falls/delirium [@ada_2025_older] |
+| **TZD** (Pioglitazone) | No renal clearance issue, but worsens fluid retention & CKD fracture risk | Safe in CTP A (MASLD benefit); **avoid in CTP B/C** (edema/ascites) | **CONTRAINDICATED** in symptomatic HF (NYHA II--IV; sodium/water retention) | Avoid: precipitates HF, macular edema, and osteoporotic fractures |
+| **GLP-1 RA** (Semaglutide, Liraglutide, Dulaglutide) | Safe down to eGFR 15 without cut (**FLOW trial** renal protection [@perkovic_2024_flow]); monitor GI dehydration | Safe in CTP A/B; limited data in CTP C; caution if sarcopenic malnutrition | Safe in HFrEF/HFpEF (improves HFpEF symptoms in obesity); monitor HR | Caution in frail/underweight elderly (risk of lean muscle loss & sarcopenia) |
+| **Insulin** (Basal & Prandial) | **Reduce TDD 25--50%** at eGFR <30 / HD; prefer basal analogs or low-dose NPH with close SMBG | **Safest option in CTP B/C**; start low (0.2 U/kg/d) due to low hepatic glycogen; **HbA1c falsely low**^a^ | Neutral when titrated gently; high insulin doses promote mild Na^+^ retention | Simplify regimens (single morning basal); relax target **HbA1c 7.5--8.5%** [@ada_2025_older] |
+| **Bone Agents** (Bisphosphonates vs. Denosumab) | **Bisphosphonates CONTRAINDICATED CrCl <30--35**; **Denosumab** allowed ONLY with strict Ca/Vit D/PTH surveillance^b^ | IV zoledronate preferred over oral bisphosphonates if esophageal varices exist | Standard dosing if renal function allows; avoid IV zoledronate fluid overload | Correct vitamin D first; check renal CrCl before every zoledronate infusion |
+
+: Master Comorbidity Dosing Matrix for Antidiabetic and Metabolic Bone Agents Across CKD, Cirrhosis, Heart Failure, and Frail Geriatric Populations. {#tbl-comorbidity-dosing .striped .hover tbl-colwidths="[16,24,20,20,20]"}
+
+^a^ **Cirrhosis Glycemic Monitoring Caveat:** Hypersplenism and shortened erythrocyte lifespan in cirrhosis cause **falsely low HbA1c** values despite marked postprandial hyperglycemia; rely on capillary SMBG profiles or fructosamine (if albumin is not severely depleted) [@elkrief_2016].
+^b^ **FDA 2024 Boxed Warning:** Denosumab in CKD G4--G5 and hemodialysis carries a high risk of **severe, fatal hypocalcemia**; screen for CKD-MBD and adynamic bone disease, optimize calcium and calcitriol/25(OH)D beforehand, and recheck serum calcium within 1--2 weeks post-injection [@fda_2024_denosumab; @bird_2024_denosumab].
+
+### Levothyroxine Malabsorption, Metabolic Clearance, and Reverse-Interaction Matrix
+
+Persistent TSH elevation despite escalating levothyroxine doses is far more commonly a **pharmacokinetic failure** than true end-organ thyroid hormone resistance. @tbl-lt4-interactions maps the major drugs, foods, gastrointestinal disorders, and reverse interactions affecting levothyroxine therapy [@jonklaas_2014; @benvenga_2017; @burk_2010; @biswas_2022].
+
+| Interacting Agent / Condition | Mechanism of Interaction | Effect on Serum TSH / Drug Level | Bedside Action & Mitigation Strategy |
+|---|---|---|---|
+| **Calcium Carbonate / Citrate** | Direct intraluminal chelation forming insoluble calcium--T4 complexes | TSH **increases** (reduced LT4 bioavailability by 20--40%) | Enforce strict **$\ge$ 4-hour separation** (e.g., LT4 at 06:00 or bedtime; calcium with lunch/dinner) |
+| **Oral Iron** (Ferrous Sulfate / Fumarate) | Ferric/ferrous complex formation in GI lumen | TSH **increases** markedly | Separate by **$\ge$ 4 hours**; audit prenatal and CKD anemia prescriptions |
+| **Sucralfate & Al/Mg Antacids** | Surface adsorption and elevated gastric pH impairing dissolution | TSH **increases** | Separate by **$\ge$ 4 hours**; discontinue unnecessary chronic antacids |
+| **Sevelamer, Cholestyramine, Polystyrene Sulfonate** | Non-specific anion/cation resin binding in bowel lumen | TSH **increases** severely (up to 50% loss) | Separate by **$\ge$ 4--6 hours**; bedtime LT4 dosing ideal for CKD dialysis patients on mealtime sevelamer |
+| **Proton Pump Inhibitors (PPIs), *H. pylori*, Atrophic Gastritis** | Hypochlorhydria (gastric pH >3) prevents LT4 sodium tablet ionization | TSH **increases**; LT4 dose requirement rises +20--35% | Deprescribe unnecessary PPIs; eradicate *H. pylori*; consider liquid/soft-gel LT4 if available or titrate tablet dose |
+| **Coffee, Soy Protein, Cow's Milk, High-Fiber Breakfast** | Sequestration in espresso/fiber matrix and delayed jejunal absorption | TSH **increases** variably | Take LT4 with **plain water only** 30--60 min pre-breakfast OR at **bedtime** ($\ge$ 3--4 h after dinner) |
+| **Oral Estrogen / Tamoxifen / Pregnancy** | Hepatic upregulation of TBG reduces free T4 fraction | TSH **increases** within 4--6 weeks | Increase LT4 dose by **+25--50%** (note: transdermal estrogen bypasses liver and avoids TBG surge) |
+| **Rifampicin, Phenytoin, Carbamazepine, Phenobarbital** | Potent induction of hepatic UGT/CYP3A4 accelerating T4 biliary clearance | TSH **increases**; overt hypothyroidism may recur during TB therapy | Anticipate **+25--50% LT4 dose increase**; recheck TSH/fT4 in 4--6 wk; **step back down 6 wk post-rifampicin** |
+| **Generic / Brand Switching** | Narrow therapeutic index (NTI); excipient & bioequivalence variability [@biswas_2022] | Unpredictable TSH drift (high or suppressed) | Maintain **single consistent LT4 brand**; if BPJS pharmacy switches brand, recheck TSH in 6 weeks |
+| **Warfarin** *(Reverse Interaction)* | Initiating LT4 accelerates catabolism of clotting factors II, VII, IX, X | **INR spikes** sharply $\to$ bleeding risk | Recheck INR within **5--7 days** of starting or raising LT4; proactively reduce warfarin dose |
+| **Digoxin** *(Reverse Interaction)* | Hypothyroidism downregulates renal/gut **P-gp (ABCB1)** & GFR [@burk_2010; @khorgami_2025] | **Digoxin toxicity** (AV block, nausea) at standard dose | Check TSH in unexplained digoxin toxicity; expect rising digoxin clearance once euthyroidism is restored |
+
+: Comprehensive Levothyroxine Malabsorption, Hepatic Clearance, and Bidirectional Drug-Interaction Matrix. {#tbl-lt4-interactions .striped .hover tbl-colwidths="[22,28,20,30]"}
+
+---
+
+## Master Matrix of Drug-Induced Endocrinopathies {#sec-endo-adj-toxicities}
+
+Non-endocrine medications frequently present to internal medicine wards disguised as primary endocrine emergencies. @tbl-drug-endocrinopathies consolidates the five major iatrogenic syndromes, contrasting their biochemical fingerprints, whether the culprit drug must be discontinued, and their targeted therapies [@schneider_2021; @haanen_2022; @bartalena_2018; @grunfeld_2009].
+
+| Drug-Induced Syndrome | Primary Culprit Drugs | Hallmark Lab & Clinical Pattern | Stop Culprit Drug? | Targeted Evidence-Based Therapy |
+|---|---|---|---|---|
+| **Steroid-Induced Hyperglycemia** | Prednisone, Methylprednisolone, Dexamethasone, Hydrocortisone | Normal/mildly elevated morning FBG; **severe 12:00--20:00 spike** (prednisone) or 24-h elevation (dexamethasone) | **No** (treat underlying disease; taper when clinically ready) | **Morning NPH** (0.1--0.4 U/kg) for AM prednisone/MP; **Basal--Bolus** for dexamethasone; **taper insulin same day as steroid** |
+| **ICI Hypophysitis** | **Anti-CTLA-4** (ipilimumab) >> Anti-PD-1 (nivolumab, pembrolizumab) | Headache, severe fatigue, hypotension, **hyponatremia**; **low AM cortisol + low ACTH** & low TSH/fT4 | **Hold briefly** if crisis; **RESUME ICI** once replaced (do NOT permanently stop) | **Hydrocortisone FIRST** (100 mg IV if unstable $\to$ 15--25 mg/d PO split), **THEN Levothyroxine**; high-dose MP only if visual/mass effect |
+| **ICI Destructive Thyroiditis** | **Anti-PD-1 / PD-L1** (pembrolizumab, nivolumab, atezolizumab) | Painless **biphasic course**: transient thyrotoxicosis (4--6 wk) $\to$ **permanent hypothyroidism** | **No** (continue ICI; hold briefly only if severe storm) | Thyrotoxic phase: **Propranolol ONLY** (**NO methimazole!**); Hypothyroid phase: **Levothyroxine** (usually lifelong) |
+| **Fulminant ICI-T1DM** | **Anti-PD-1 / PD-L1** (alone or combined with CTLA-4) | Abrupt **severe DKA**, **undetectable C-peptide**, **near-normal HbA1c** (rapid $\beta$-cell destruction) | Hold during acute DKA; **may resume ICI** once insulin-stabilized | Standard **IV insulin DKA protocol** $\to$ **lifelong Basal--Bolus insulin**; **NEVER give high-dose steroids** |
+| **Amiodarone Thyroid Disease** (AIH, AIT 1, AIT 2) | Amiodarone (37% iodine; $t_{1/2}$ 40--100 d) | **AIH**: High TSH; **AIT 1**: Goiter + high Doppler flow (Grade II--III); **AIT 2**: Normal gland + **no flow (Grade 0)** | **AIH**: Continue; **AIT**: Multidisciplinary decision with cardiology (long $t_{1/2}$!) | **AIH**: Levothyroxine; **AIT 1**: Methimazole 40--60 mg/d ($\pm$ K-perchlorate); **AIT 2**: **Prednisone 30--40 mg/d**; Mixed/severe: **BOTH** |
+| **Lithium Endocrinopathies** | Lithium carbonate (bipolar disorder) | (1) **Hypothyroidism/goiter**; (2) **Hyperparathyroidism** (high Ca + high/inappropriate PTH); (3) **AVP-R (Nephrogenic DI)**: polyuria, low $U_{\text{osm}}$ | **Hypothyroid**: Continue; **HyperCa/AVP-R**: Discuss psychiatry switch if progressive | Hypothyroid: **Levothyroxine**; AVP-R: **Amiloride** (blocks ENaC lithium entry) + low-solute diet; HyperCa: Cinacalcet / surgery if severe |
+| **Antipsychotic & Dopamine-Blocker Toxicity** | Olanzapine, Clozapine (metabolic); Risperidone, Haloperidol, Metoclopramide (prolactin) | Rapid weight gain, T2DM, severe hypertriglyceridemia; **hyperprolaktinemia** (galactorrhea, amenorrhea, bone loss) | Coordinate psychiatric switch (e.g., to **aripiprazole**, ziprasidone, or lurasidone) | Metabolic: Lifestyle + **Metformin** / GLP-1 RA + statin; Prolactin: Switch/add low-dose **aripiprazole** (partial D2 agonist) rather than cabergoline^a^ |
+
+: Master Reference Matrix of the Five Major Drug-Induced Endocrinopathy Syndromes. {#tbl-drug-endocrinopathies .striped .hover tbl-colwidths="[17,18,24,16,25]"}
+
+^a^ Adding dopamine agonists (cabergoline/bromocriptine) to treat antipsychotic-induced hyperprolactinemia risks triggering acute psychotic relapse; switching to or adding low-dose **aripiprazole** (a partial D2 agonist) safely lowers prolactin while preserving psychiatric stability.
+
+---
+
+## Quantitative Endocrine Drug-Adjustment and Four Worked Bedside Equations {#sec-endo-adj-equations}
+
+Translating pharmacokinetic principles into safe ward orders requires quantitative precision. Work through these four high-yield inpatient calculations step by step.
+
+### Equation 1: Weight- and Steroid-Dose-Based Morning NPH Calculation and Taper-Synchronized Reduction
+
+For patients receiving a single morning dose of intermediate-acting glucocorticoid (prednisone or methylprednisolone) with daytime/afternoon hyperglycemia, the empirically validated initial morning NPH dose scales linearly with prednisone-equivalent dose [@lakhani_2017; @korytkowski_2022]:
+
+$$\text{Morning NPH Dose (U)} = \min\!\left(0.1 \times \frac{\text{Prednisone Equivalent (mg)}}{10},\; 0.4\right) \times \text{Body Weight (kg)}$$
+
+- **Clinical Scenario:** A **65 kg** hospitalized man with acute COPD exacerbation receives **methylprednisolone 32 mg PO** every morning at 08:00. His 06:00 fasting glucose is 115 mg/dL, but his 16:00 afternoon capillary glucose spikes to **310 mg/dL**.
+- **Step 1 (Steroid Equivalency):** Convert methylprednisolone to prednisone equivalent using the potency ratio (4 mg methylprednisolone = 5 mg prednisone):
+  $$\text{Prednisone Equivalent} = 32 \times \frac{5}{4} = 40\text{ mg/day}$$
+- **Step 2 (Weight-Based Multiplier):**
+  $$\text{Multiplier} = 0.1 \times \frac{40}{10} = 0.4\text{ U/kg/day} \quad (\text{reaches initial safety ceiling of } 0.4\text{ U/kg})$$
+- **Step 3 (Initial Morning NPH Dose):**
+  $$\text{Morning NPH} = 0.4\text{ U/kg} \times 65\text{ kg} = 26\text{ U SC at 08:00}$$
+- **Step 4 (Taper-Synchronized De-Escalation):** On Hospital Day 5, the pulmonologist tapers prednisone equivalent by **50%** (from 40 mg down to 20 mg, or methylprednisolone 16 mg). The morning NPH dose **must be cut by 50% on the exact same morning**:
+  $$\text{Tapered NPH} = 26\text{ U} \times (1 - 0.50) = 13\text{ U SC at 08:00}$$
+  When the steroid is completely discontinued, stop the steroid-coverage NPH altogether to prevent delayed hypoglycemia.
+
+### Equation 2: Comprehensive CKD G4--G5 (eGFR 22 mL/min) Endocrine Medication Reconciliation Audit
+
+When eGFR drops below 30 mL/min/1.73 $\text{m}^2$, both antihyperglycemic and antiresorptive regimens require simultaneous multi-drug restructuring rather than piecemeal adjustments.
+
+- **Clinical Scenario:** A 68-year-old woman with T2DM, diabetic kidney disease (serum creatinine 2.6 mg/dL, **eGFR 22 mL/min/1.73 $\text{m}^2$**, estimated CrCl 24 mL/min), and osteoporosis presents to an internal medicine clinic taking **Metformin 2,000 mg/day**, **Glibenclamide 5 mg/day**, **Sitagliptin 100 mg/day**, **Insulin Glargine 32 U nightly**, and **Alendronate 70 mg weekly**. She reports two morning sweating episodes (BG 58 mg/dL).
+- **Step 1 (Mandatory Discontinuations — The "Stop-Three" Rule):**
+  1. **STOP Metformin** (eGFR <30 = absolute contraindication due to MALA risk).
+  2. **STOP Glibenclamide** (eGFR <60 = accumulation of active metabolites causing prolonged 48--72 h hypoglycemia).
+  3. **STOP Alendronate** (CrCl <30--35 = contraindicated due to impaired renal clearance and adynamic bone toxicity).
+- **Step 2 (DPP-4i Adjustment & Cardiorenal Pillar Addition):**
+  - Switch Sitagliptin 100 mg to **Linagliptin 5 mg once daily** (zero renal adjustment needed), OR reduce Sitagliptin by 75% to **25 mg once daily**.
+  - **Initiate Empagliflozin 10 mg once daily** (or Dapagliflozin 10 mg): permitted for initiation down to **eGFR $\ge$ 20 mL/min/1.73 $\text{m}^2$** to slow progression to dialysis and cut HF risk [@kdigo_ckd_2024; @herrington_2023_empakidney].
+- **Step 3 (Renal Insulin Dose Reduction Calculation):** Reduce basal insulin by **25--30%** to offset diminished renal insulin degradation:
+  $$\text{New Glargine Dose} = 32\text{ U} \times (1 - 0.25\text{ to }0.30) = 22.4\text{ to }24.0\text{ U} \implies \text{Order } 22\text{--}24\text{ U nightly}$$
+- **Step 4 (Safe Bone-Agent Transition):** Before switching to **Denosumab 60 mg SC every 6 months**, check baseline corrected serum calcium, 25(OH)-vitamin D, serum phosphate, intact PTH, and bone-specific alkaline phosphatase to exclude adynamic CKD-MBD; replete vitamin D and calcium thoroughly and recheck serum calcium 7--14 days post-injection [@fda_2024_denosumab].
+
+### Equation 3: Anticipatory Levothyroxine Escalation on Initiating Rifampicin or Oral Estrogen
+
+Potent hepatic UGT/CYP inducers (rifampicin in 4-FDC anti-TB therapy) accelerate T4 clearance, whereas oral estrogens elevate TBG and shrink the free T4 fraction. Both typically increase daily LT4 requirements by **25--50%** [@jonklaas_2014; @benvenga_2017].
+
+$$\text{Anticipated New LT4 Dose} = \text{Baseline Stable Dose} \times (1.25\text{ to }1.50)$$
+
+- **Clinical Scenario:** A 46-year-old woman post-total thyroidectomy is stably euthyroid (TSH 1.8 mIU/L) on **Levothyroxine 100 mcg/day**. She is newly diagnosed with pulmonary tuberculosis and initiates standard **4-FDC (rifampicin-containing) anti-TB therapy** (or alternatively initiates oral conjugated estrogen for premature menopause).
+- **Step 1 (Calculate Anticipated Requirement):**
+  $$\text{New LT4 Range} = 100\text{ mcg} \times 1.25\text{ to }1.50 = 125\text{ to }150\text{ mcg/day}$$
+- **Step 2 (Monitoring & Titration Protocol):** Either proactively increase LT4 by 25% (to **125 mcg/day**) upon starting rifampicin in athyreotic patients (who possess zero endogenous thyroid reserve) or recheck **TSH and fT4 at 4--6 weeks** and titrate upward in 25 mcg increments.
+- **Step 3 (Mandatory Post-TB De-Escalation):** Enzyme induction resolves within 2--4 weeks after stopping rifampicin. **Step LT4 back down toward 100 mcg/day** and recheck TSH **6 weeks after completing TB therapy** to prevent iatrogenic thyrotoxicosis and atrial fibrillation.
+
+### Equation 4: AIT Type 1 vs. Type 2 Bedside Differentiation and Mixed-Therapy Decision Audit
+
+Because radioactive iodine uptake (RAIU) is frequently unavailable in Indonesian hospitals---and often rendered uninterpretable by the massive iodine pool of amiodarone---clinicians rely on a structured **Clinical + Color-Flow Doppler Sonography (CFDS) Differentiation Matrix** [@bartalena_2018]:
+
+- **Patient Profile A (AIT Type 2):** 69-year-old man on amiodarone 200 mg/day for **36 months** (late onset >2 years), TSH <0.01 mIU/L, fT4 4.1 ng/dL. Examination reveals a normal-sized non-nodular thyroid; **TRAb is negative**; thyroid CFDS shows **Grade 0 (absent intraparenchymal blood flow)**.
+  - *Diagnosis & Calculation:* Destructive thyroiditis (**AIT Type 2**). Initiate **Prednisone 30--40 mg/day** (or methylprednisolone 24--32 mg/day). Expect fT4 to drop by >50% within 2--4 weeks; taper slowly over 2--3 months to prevent relapse. **Do NOT treat with methimazole monotherapy.**
+- **Patient Profile B (AIT Type 1):** 62-year-old woman with multinodular goiter started on amiodarone **4 months ago** (early onset), TSH <0.01, fT4 3.8 ng/dL, **TRAb positive**, CFDS **Grade III (diffuse hypervascular "thyroid inferno")**.
+  - *Diagnosis & Calculation:* Excess iodine-driven synthesis (**AIT Type 1**). Initiate high-dose **Methimazole 40--60 mg/day** ($\pm$ potassium perchlorate 1,000 mg/day for $\le$ 4--6 weeks where available to block sodium--iodide symporter uptake).
+- **Patient Profile C (Severe LV Dysfunction / Indeterminate Mixed AIT):** LVEF 25% with incessant VT/AF and intermediate CFDS (Grade I). Because delayed euthyroidism carries high mortality in advanced heart disease, **initiate BOTH Methimazole 40--60 mg/day AND Prednisone 30--40 mg/day simultaneously**, then taper the ineffective arm once response declares itself (rapid fT4 drop within 1--2 weeks favors a steroid-responsive AIT 2 component) [@bartalena_2018].
+
+---
+
+## Evidence-Based Protocols Across Comorbidities and Drug-Induced Endocrinopathies {#sec-endo-adj-protocols}
+
+### Protocol 1: Inpatient and Outpatient Steroid-Induced Hyperglycemia
+
+1. **Screen at the Right Clock Hour:** In any patient receiving $\ge$ 20 mg/day of prednisone equivalent (or pulse methylprednisolone), check capillary blood glucose **between 14:00 and 17:00** for at least 48 hours---even in patients with no prior diabetes history and normal morning fasting glucose.
+2. **Match Insulin Kinetics to the Steroid:**
+   - **Single morning prednisone/methylprednisolone:** Initiate **morning NPH** (0.1--0.4 U/kg SC at 08:00 alongside the steroid). If the patient is already on basal glargine, **keep the existing glargine unchanged** and add morning NPH specifically for the steroid surge [@radhakutty_2017; @lakhani_2017; @korytkowski_2022].
+   - **Dexamethasone or multi-dose daily steroids:** Use a standard **basal--bolus regimen** (starting total daily dose 0.3--0.5 U/kg/day split 50% basal glargine/detemir and 50% prandial rapid-acting insulin) because hyperglycemia persists across all 24 hours.
+3. **Adjust Daily and Synchronize Every Taper:** Titrate morning NPH upward by 10--20% every 1--2 days if 16:00 glucose remains >180--200 mg/dL. Critically, build a **proportional taper order**: each percentage cut in steroid dose triggers an immediate, identical percentage cut in NPH on the very same morning.
+
+### Protocol 2: Immune Checkpoint Inhibitor (ICI) Oncology Endocrinology (ASCO/ESMO)
+
+1. **Proactive Baseline and Cycle Surveillance:** Before initiating any ICI and prior to every 1--2 treatment cycles for the first 6 months (then every 3--6 months), obtain **TSH, fT4, and blood glucose**. Add **08:00 morning cortisol** whenever anti-CTLA-4 (ipilimumab) is used or whenever fatigue, headache, nausea, hypotension, or hyponatremia emerges [@schneider_2021; @haanen_2022].
+2. **ICI Hypophysitis (Cortisol-First Mandate):**
+   - Suspect immediately with headache, profound asthenia, hyponatremia, low/normal TSH with **low fT4**, and low morning cortisol (<5 mcg/dL) with inappropriately low/normal ACTH. Order pituitary MRI primarily to exclude leptomeningeal/brain metastases.
+   - **Replace Cortisol FIRST:** Give IV hydrocortisone 100 mg bolus (then 50 mg IV q6--8h) if hypotensive/hyponatremic, transitioning to oral physiologic **hydrocortisone 15--25 mg/day** (e.g., 10--15 mg AM, 5--10 mg early afternoon). Reserve supraphysiologic **methylprednisolone 1--2 mg/kg/day** strictly for visual-field compression, cranial nerve palsy, or intractable mass-effect headache (high-dose steroids do *not* restore pituitary axis recovery).
+   - **Start Levothyroxine AFTER Steroids:** Once hydrocortisone is established (24--48 hours later), initiate LT4 titrated to **fT4** (mid-to-upper normal range), **never to TSH**, because central hypothyroidism renders TSH unreliable.
+3. **ICI Destructive Thyroiditis:**
+   - During the early painless **thyrotoxic phase** (suppressed TSH, elevated fT4, negative TRAb), prescribe **propranolol** (10--40 mg TID) for palpitations/tremor. **Do NOT prescribe methimazole or PTU** (the gland is leaking preformed hormone, not synthesizing it).
+   - Recheck TSH and fT4 every **2--3 weeks**; most patients crash rapidly into permanent hypothyroidism within 4--8 weeks, at which point initiate standard LT4 replacement.
+4. **Fulminant ICI-T1DM:**
+   - Treat acute DKA immediately with standard IV regular insulin, crystalloids, and potassium replacement [@umpierrez_2024]. Confirm undetectable/low C-peptide.
+   - Transition to **lifelong basal--bolus insulin**. **Never administer high-dose glucocorticoids**---they cannot salvage destroyed $\beta$-cells and will catastrophically worsen ketoacidosis.
+5. **The Golden Rule of ICI Continuation:** Unlike grade 3--4 ICI pneumonitis, myocarditis, or colitis, **endocrine immune-related adverse events do NOT mandate permanent discontinuation of cancer immunotherapy**. Briefly hold ICI only during acute hemodynamic instability, adrenal crisis, or DKA; once physiological hormone replacement is secured, **resume ICI therapy** [@schneider_2021; @haanen_2022].
+
+### Protocol 3: Amiodarone and Lithium Endocrine Surveillance and Management
+
+- **Amiodarone Protocol:** Obtain baseline TSH, fT4, and anti-TPO before starting amiodarone, then repeat **TSH and fT4 every 3--6 months** and for up to 12 months after discontinuation (due to the 40--100 day half-life) [@bartalena_2018].
+  - **AIH:** **Continue amiodarone** and initiate levothyroxine (titrate gently in patients with ischemic heart disease or arrhythmia, targeting TSH within normal limits).
+  - **AIT:** Differentiate AIT 1 (**methimazole 40--60 mg/day** $\pm$ potassium perchlorate) from AIT 2 (**prednisone 30--40 mg/day**) using thyroid ultrasound/CFDS and TRAb; initiate **dual therapy** when indeterminate or when LVEF is severely depressed. Consult cardiology before discontinuing amiodarone; if life-threatening thyrotoxicosis fails medical therapy in a patient with fragile cardiac output, pursue **urgent total thyroidectomy** after brief optimization [@bartalena_2018].
+- **Lithium Protocol:** Monitor **TSH**, **serum calcium**, and **renal function/creatinine** at baseline and every 6 months.
+  - **Lithium-induced hypothyroidism/goiter:** Continue lithium and add **levothyroxine** to normalize TSH (which also shrinks goiter).
+  - **Lithium-induced hyperparathyroidism:** Elevated calcium with unsuppressed/high PTH; hydrate, review psychiatric alternatives if symptomatic or osteoporotic, and consider cinacalcet or surgical evaluation if persistent.
+  - **Lithium-induced AVP Resistance (Nephrogenic DI):** Polyuria (>3 L/day) with inappropriately dilute urine ($U_{\text{osm}} <300$ mOsm/kg). Prescribe **amiloride 5--10 mg/day**, which selectively blocks epithelial sodium channels (**ENaC**) in principal cells of the collecting duct, preventing further intracellular lithium entry and partially restoring aquaporin-2 responsiveness [@grunfeld_2009].
+
+### Protocol 4: Optimizing Levothyroxine Bioavailability and Investigating Refractory TSH
+
+1. **Standardize Administration:** Counsel patients to swallow LT4 with **plain water only**, either **30--60 minutes before breakfast** or at **bedtime ($\ge$ 3--4 hours after the last meal)**---randomized crossover data confirm bedtime administration is equally or slightly more effective for patients burdened by complex morning pill routines [@jonklaas_2014].
+2. **Enforce the 4-Hour Separation Barrier:** Keep **calcium carbonate, oral iron, sucralfate, aluminum/magnesium antacids, and sevelamer** strictly separated by **$\ge$ 4 hours** from LT4.
+3. **Maintain Brand Fidelity:** Because LT4 is an NTI drug, keep patients on the same manufacturer whenever feasible; recheck TSH 6 weeks after any unavoidable formulary brand switch [@biswas_2022].
+4. **Workup of Refractory TSH (>1.6--2.0 mcg/kg/day):** Audit adherence non-judgmentally, screen for *H. pylori*, autoimmune atrophic gastritis, and celiac disease, review interacting CYP/UGT inducers, and when **pseudomalabsorption (non-adherence)** is suspected, perform a supervised **Levothyroxine Absorption Test** (single observed oral load of **1,000 mcg LT4** with baseline, 2-hour, and 4-hour fT4 measurements; a robust fT4 rise >50--100% or % absorption >60% proves intact intestinal absorption and confirms non-adherence).
+
+---
+
+## Complex Clinical Syndromes, Special Populations, and Indonesian Ward/Clinic Pitfalls {#sec-endo-adj-pitfalls}
+
+### Life-Threatening Iatrogenic Syndromes
+
+- **Levothyroxine-Precipitated Adrenal Crisis in ICI Hypophysitis:** Thyroid hormone accelerates hepatic metabolic clearance of endogenous cortisol. If a clinician notes a low fT4 (0.5 ng/dL) in an ICI-treated oncology patient and reflexively starts levothyroxine without recognizing coexisting central ACTH deficiency, the residual cortisol pool is abruptly exhausted, triggering refractory distributive shock, severe hyponatremia, and death within days. **Always rule out or cover adrenal insufficiency before administering a single tablet of levothyroxine in any patient with central hypothyroidism.**
+- **Fatal Denosumab-Induced Hypocalcemia in CKD G4--G5 and Hemodialysis:** Unlike bisphosphonates, denosumab is not cleared renally and was historically viewed as an effortless alternative in advanced CKD. However, because patients with CKD G4--G5D frequently suffer from secondary hyperparathyroidism and high bone turnover ("hungry bone" physiology) or impaired 1-$\alpha$-hydroxylation of vitamin D, abrupt RANKL blockade shuts down osteoclastic calcium efflux while osteoblasts continue mineralizing bone. In January 2024, the FDA issued a **Boxed Warning** highlighting severe, prolonged, and fatal hypocalcemia (often <6.0 mg/dL causing tetany, seizures, and QT prolongation) in dialysis and advanced CKD patients [@fda_2024_denosumab; @bird_2024_denosumab]. Never inject denosumab in CKD G4--5D without pre-treatment CKD-MBD assessment, aggressive calcitriol + calcium loading, and mandatory post-injection calcium monitoring.
+- **72-Hour Prolonged Neuroglycopenia After Glibenclamide in CKD:** Because glibenclamide's active metabolites clear slowly in renal failure, a single 25 g IV dextrose bolus raises blood glucose transiently for 30--60 minutes before hyperinsulinemia drives glucose straight back below 40 mg/dL. Admit all sulfonylurea-induced hypoglycemia patients in CKD for **at least 24--48 hours of continuous monitoring**, provide continuous D10% infusion as needed, and administer **octreotide 50 mcg SC every 6--8 hours** if recurrent hypoglycemia persists despite dextrose (to suppress $\beta$-cell insulin release).
+- **SGLT2i-Associated Euglycemic DKA (*Sick-Day Rules*):** Although empagliflozin and dapagliflozin are indispensable cardiorenal pillars down to eGFR 20 mL/min/1.73 $\text{m}^2$, they must be **temporarily held during acute inpatient illness** (sepsis, gastroenteritis/dehydration, prolonged fasting/NPO, acute decompensated shock, or active heavy alcohol use) to prevent **euglycemic diabetic ketoacidosis** (high anion gap metabolic acidosis + ketonemia with blood glucose <250 mg/dL) [@umpierrez_2024].
+
+### Five Daily Indonesian Ward and Outpatient Clinic Pitfalls
+
+::: {.callout-warning title="Five High-Frequency Pitfalls in Indonesian Internal Medicine Practice"}
+1. **The Evening Glargine Trap on Morning Methylprednisolone:** On Indonesian medical wards, patients with COPD exacerbations, SLE flares, or nephrotic syndrome routinely receive **methylprednisolone 32--62.5 mg in the morning**. Checking only fasting morning glucose misses 340 mg/dL afternoon spikes; conversely, escalating **evening glargine** to chase the afternoon spike precipitates **03:00 severe hypoglycemia**. **Fix:** Order 16:00 POC glucose and deploy **morning NPH insulin** (inexpensive and universally stocked on the Indonesian BPJS/Fornas formulary) synchronized with every steroid taper.
+2. **Primary-Care Carryover of Metformin and Glibenclamide in CKD G4--G5:** Patients referred from primary care (*FKTP/Puskesmas*) with progressive diabetic nephropathy (eGFR 18--25 mL/min) frequently arrive still taking **metformin 3 $\times$ 500 mg** and **glibenclamide 5 mg**, culminating in Emergency Department admissions for **MALA (lactate >10--12 mmol/L)** or **48-hour hypoglycemic coma (BG 28 mg/dL)**. **Fix:** Perform a mandatory renal stop-gate audit at every creatinine result <60 (stop glibenclamide) and <30 (stop metformin).
+3. **The "Breakfast Cocktail" Levothyroxine Malabsorption Error:** Post-thyroidectomy and Hashimoto patients across Indonesian clinics routinely swallow their morning levothyroxine tablet at 07:00 alongside **calcium carbonate (CaCO$_3$)**, **ferrous sulfate**, **omeprazole**, and **morning black coffee**. TSH remains stuck at 20--35 mIU/L, tempting clinicians to escalate LT4 blindly to 200 mcg/day. **Fix:** Audit pill timing before changing dose; move LT4 to **bedtime** (3--4 h after dinner with plain water) or enforce a strict **$\ge$ 4-hour gap** from all cations and coffee.
+4. **Starting Levothyroxine First in Oncology ICI Hypophysitis:** As pembrolizumab and nivolumab expand across Indonesian tertiary oncology centers, patients presenting with vague fatigue, nausea, hyponatremia ($\text{Na}^+ <125$ mmol/L), and low fT4 are easily misclassified as primary hypothyroidism or SIADH. Giving levothyroxine before hydrocortisone precipitates lethal adrenal crisis. **Fix:** Treat every unexplained hyponatremia or low fT4 on ICI as **central adrenal insufficiency until proven otherwise**---give hydrocortisone first!
+5. **Treating AIT Type 2 With Methimazole Monotherapy:** Prescribing **methimazole alone** to an atrial fibrillation patient on chronic amiodarone whose thyroid ultrasound reveals a normal-sized gland with absent Color Doppler flow (**AIT Type 2**) yields zero biochemical response after weeks, allowing uncontrolled thyrotoxicosis to worsen heart failure and arrhythmia. **Fix:** Order Color-Flow Doppler early; treat AIT 2 with **prednisone 30--40 mg/day** (or start dual MMI + prednisone immediately if cardiac status is fragile).
+:::
+
+---
+
+## Master Quick-Reference Table (With Indonesian BPJS Reality), Monitoring Protocol, and Visual Mnemonics {#sec-endo-adj-reference}
+
+@tbl-bpjs-master-reference provides a 22-scenario bedside reconciliation guide tailored to Indonesian National Formulary (**Fornas / BPJS Kesehatan**) availability.
+
+| # | Clinical Scenario / Comorbidity | Agent to Stop / Avoid | Preferred Safe Adjustment / Therapy | Indonesian BPJS / Fornas Reality |
+|---|---|---|---|---|
+| 1 | **CKD G3b (eGFR 30--44)** on Metformin | No new Metformin start; avoid >1,000 mg/d | Cap Metformin $\le$ 1,000 mg/d; check eGFR q3--6 mo | Metformin widely available; enforce strict 1,000 mg ceiling |
+| 2 | **CKD G4--G5 / HD (eGFR <30)** on Metformin | **STOP Metformin immediately** | Switch to SGLT2i (if eGFR $\ge$ 20), Linagliptin, or low-dose insulin | Prevents fatal MALA admissions in tertiary ED/ICU |
+| 3 | **CKD G3a--G5 (eGFR <60)** on Glibenclamide | **STOP Glibenclamide** | Switch to Linagliptin/Sitagliptin (renally dosed) or low-dose Gliclazide (eGFR $\ge$ 30) | **Gliclazide** & **Glimepiride** on Fornas; eliminate Glibenclamide in CKD |
+| 4 | **CKD G4--G5 / HD** on Insulin | Avoid unchanged pre-CKD high TDD | **Reduce total daily insulin by 25--50%**; monitor predialysis & nocturnal BG | NPH, Glargine, & Aspart/Lispro covered under BPJS specialist restriction |
+| 5 | **CKD G3--G4 (eGFR $\ge$ 20)** cardiorenal care | Do not withhold SGLT2i for eGFR 20--45 | **Initiate Empagliflozin or Dapagliflozin 10 mg OD**; continue until HD | Empagliflozin/Dapagliflozin expanding on Fornas (specialist/PRB criteria); verify local stock |
+| 6 | **CKD G4--G5 / HD** requiring DPP-4i | Avoid full-dose Sitagliptin (100 mg) or Saxagliptin | **Linagliptin 5 mg OD** (no cut) OR **Sitagliptin 25 mg OD** | Vildagliptin/Sitagliptin more common than Linagliptin in some RSUD; cut dose strictly! |
+| 7 | **CKD G4--G5 (CrCl <30--35)** + Osteoporosis | **STOP Alendronate / Risedronate / Zoledronate** | Consider **Denosumab 60 mg SC q6mo** ONLY after Ca/25(OH)D/PTH optimization | Denosumab mostly out-of-pocket / selective tertiary formulary; strict FDA hypoCa check |
+| 8 | **Cirrhosis CTP B--C** with hyperglycemia | **STOP Metformin, Sulfonylureas, Pioglitazone** | Low-dose **Insulin** (0.2 U/kg/d) or Linagliptin; monitor **SMBG** (HbA1c falsely low!) | Insulin pens widely covered; educate team on false-low HbA1c |
+| 9 | **HFrEF / HFpEF** on T2DM medications | **STOP Pioglitazone & Saxagliptin** | **Mandatory SGLT2i** (Empagliflozin/Dapagliflozin 10 mg) + Metformin (if eGFR $\ge$ 30) | Prioritize SGLT2i alongside ARNI/ACEi, BB, & MRA |
+| 10 | **Frail Geriatric ($\ge$ 75 y)** on tight regimen | **STOP Glibenclamide**; avoid HbA1c <7.0% | Relax target **HbA1c 7.5--8.5%**; simplify to DPP-4i or single morning basal insulin | Prevents nocturnal falls, hip fractures, and hypoglycemia-induced delirium |
+| 11 | **Morning Prednisone / MP** (16:00 BG >200) | Avoid escalating evening Glargine | **Morning NPH SC** (0.1--0.4 U/kg at 08:00) + **same-day taper reduction** | **NPH (Humulin N / Insulatard)** is cheap and universally available in BPJS! |
+| 12 | **Dexamethasone / Split Steroids** | Avoid isolated morning NPH alone | **Basal--Bolus insulin** (Glargine + prandial rapid insulin) | Use standard BPJS basal + rapid analog regimen |
+| 13 | **Acute Inpatient Sepsis / NPO** on SGLT2i | **HOLD SGLT2i immediately** (*Sick-Day Rule*) | Bridge with scheduled inpatient insulin; resume SGLT2i once eating & stable | Prevents missed euglycemic DKA on medical/surgical wards |
+| 14 | **ICI Hypophysitis** (Low ACTH/Cortisol + Low fT4) | **NEVER start Levothyroxine before Hydrocortisone** | **Hydrocortisone IV/PO FIRST** $\to$ then Levothyroxine (titrate to fT4); resume ICI | IV Hydrocortisone (Fornas); oral Hydrocortisone limited—may use Prednisone 5 mg AM if PO HC unavailable |
+| 15 | **ICI Destructive Thyroiditis** (Thyrotoxic phase) | **DO NOT prescribe Methimazole/PTU** | **Propranolol** for symptoms $\to$ recheck TSH/fT4 q2--3 wk $\to$ **LT4** when hypothyroid | Propranolol & Levothyroxine universally available on Fornas |
+| 16 | **Fulminant ICI-T1DM** (Acute DKA) | **DO NOT give high-dose steroids** | Standard **IV insulin DKA protocol** $\to$ lifelong **Basal--Bolus insulin** | Manage in HCU/ICU; continue oncology co-management |
+| 17 | **Amiodarone AIH** (Hypothyroidism) | Do NOT abruptly stop needed amiodarone | Continue amiodarone + initiate **Levothyroxine** gently | Levothyroxine 50/100 mcg covered on Fornas |
+| 18 | **Amiodarone AIT Type 1** (CFDS Grade II--III) | Avoid Prednisone monotherapy | **Methimazole 40--60 mg/day** ($\pm$ K-perchlorate if available) + $\beta$-blocker | Methimazole (Thyrozol) & Propranolol on Fornas; K-perchlorate rarely stocked locally |
+| 19 | **Amiodarone AIT Type 2** (CFDS Grade 0) | **Avoid Methimazole monotherapy** | **Prednisone 30--40 mg/day** (or MP 24--32 mg/day) + slow 2--3 mo taper | Prednisone/Methylprednisolone inexpensive and universally stocked |
+| 20 | **Lithium-Induced AVP-R (Nephrogenic DI)** | Avoid dehydration / abrupt psychiatric destabilization | **Amiloride 5--10 mg/day** + low-solute diet; coordinate psychiatry | If amiloride unavailable locally, HCTZ + potassium-sparing/KCl strategy with close Li^+^ level monitoring |
+| 21 | **Antipsychotic Hyperprolactinemia / Metabolic** | Avoid adding cabergoline (psychosis risk) | Switch/add **Aripiprazole**; treat metabolic syndrome with **Metformin** + statin | Aripiprazole & Metformin available in tertiary psychiatric-IM clinics |
+| 22 | **Refractory TSH on LT4** (Ca/Fe/PPI/Rifampicin) | Avoid blind LT4 escalation past 2 mcg/kg/d | Enforce **$\ge$ 4-h separation** (bedtime LT4); raise LT4 **+25--50%** on Rifampicin/Estrogen | Bedtime LT4 solves pill-burden conflict for TB/CKD patients at zero extra cost |
+
+: Master 22-Scenario Quick-Reference Table for Endocrine Comorbidity Dosing and Drug-Induced Endocrinopathies With Indonesian BPJS/Fornas Implementation Notes. {#tbl-bpjs-master-reference .striped .hover tbl-colwidths="[5,22,22,27,24]"}
+
+### Standardized Longitudinal Monitoring Protocol
+
+- **CKD & Heart Failure:** Recheck eGFR, serum potassium, and volume status 2--4 weeks after starting SGLT2i (expect a benign hemodynamic eGFR dip of 10--20%; do not stop unless >30% drop or hypovolemia). Review HbA1c and hypoglycemia logs every 3 months (use SMBG instead of HbA1c in CKD G5D and cirrhosis).
+- **Systemic Steroids:** Check **16:00 capillary glucose** daily for the first 48--72 hours of high-dose steroid therapy and within 24 hours of every dose reduction.
+- **ICI Oncology Patients:** Measure **TSH, fT4, and glucose** before every 1--2 cycles for 6 months; add **08:00 cortisol** on any clinical suspicion or anti-CTLA-4 combination therapy.
+- **Amiodarone & Lithium:** Measure **TSH and fT4** at baseline and every 3--6 months (plus serum calcium and creatinine every 6 months on lithium).
+- **Levothyroxine Adjustments:** Recheck **TSH and fT4 4--6 weeks** after any dose change, brand switch, rifampicin/estrogen initiation, or rifampicin completion; check **INR within 5--7 days** if taking warfarin.
+
+### Dual-Coding Master Visual Mnemonics
+
+1. **Visual Mnemonic — "30-60-20 Renal Endocrine Firewall":** Picture a three-gate dam holding back toxic metabolites in CKD: at **eGFR 60**, slam the gate on **Glibenclamide**; at **eGFR 30--35**, slam the gate on **Metformin** and **Bisphosphonates** while slashing **Insulin by 25--50%**; yet keep the **SGLT2i floodgate open down to eGFR 20** (and Linagliptin open all the way to dialysis).
+2. **Visual Mnemonic — "Twin Afternoon Mountains (Prednisone + Morning NPH)":** Visualize two identical bell-shaped mountains rising together from 08:00 and peaking at 16:00---one red (Prednisone hyperglycemia) and one blue (Morning NPH) canceling each other flat, while a flat orange horizontal laser beam (Evening Glargine) misses the afternoon summit and slices straight down into a dark 03:00 hypoglycemia canyon.
+3. **Visual Mnemonic — "CORTISOL Before THYROXINE (C Before T in the Alphabet)":** On an oncology ward receiving an ICI hypophysitis patient, remember the alphabet---**C (Cortisol / Hydrocortisone)** always comes before **T (Thyroxine / LT4)**. Reversing the alphabet ignites an adrenal crisis.
+4. **Visual Mnemonic — "AIT-1 Is Hot-Factory (MMI), AIT-2 Is Cold-Leak (Prednisone)":** Imagine two amiodarone thyroid ultrasound screens side by side: **AIT-1** glows fiery red-and-blue on Color Doppler (a hypervascular hormone factory requiring **Methimazole** to shut down assembly), whereas **AIT-2** is pitch-black Grade 0 (a shattered warehouse leaking stored crates requiring **Prednisone** to calm cytotoxic inflammation).
+5. **Visual Mnemonic — "Four-Hour Cation Moat Around Levothyroxine":** Picture a tiny, delicate Levothyroxine tablet sitting alone inside an acidic stomach castle surrounded by a **4-hour water-only moat**; heavy metal knights (**Iron**, **Calcium**, **Aluminum/Magnesium**, **Sucralfate**, **Sevelamer**) and **Coffee** must wait at least 4 hours outside the drawbridge before entering.
+
+---
+
+## Landmark Guidelines, Clinical Trials, Key Controversies, and Algorithmic Pathways {#sec-endo-adj-evidence}
+
+@tbl-landmark-trials synthesizes the pivotal international guidelines and clinical studies governing endocrine comorbidity dosing and iatrogenic endocrinopathies.
+
+| Guideline / Trial | Scope & Study Design | Core Clinical Finding / Mandate | Bedside Practice Impact |
+|---|---|---|---|
+| **KDIGO 2022 Diabetes in CKD** [@kdigo_diabetes_2022] | International nephrology--endocrinology CPG | Metformin capped $\le$ 1 g at eGFR 30--44, **stopped <30**; SGLT2i initiated down to eGFR $\ge$ 20 | Establishes universal renal cutoffs for oral diabetes agents |
+| **KDIGO 2024 CKD & EMPA-KIDNEY** [@kdigo_ckd_2024; @herrington_2023_empakidney] | International CPG & RCT ($n=6,609$) | Empagliflozin reduces CKD progression/CV death down to **eGFR 20**, continued until dialysis | Prevents premature discontinuation of SGLT2i in CKD G4 |
+| **FLOW Trial (2024)** [@perkovic_2024_flow] | Double-blind RCT ($n=3,533$, T2DM + CKD) | Semaglutide 1.0 mg weekly cut major kidney events by **24%** and CV death by 29% | Positions GLP-1 RA as safe, renoprotective pillar in CKD without renal dose cut |
+| **SAVOR-TIMI 53 (2013)** [@scirica_2013_savor] | Cardiovascular outcomes RCT ($n=16,492$) | **Saxagliptin increased HF hospitalization by 27%** (HR 1.27, $p=0.007$) | Mandates avoiding saxagliptin in heart failure (prefer Linagliptin/Sitagliptin) |
+| **ADA 2025 Older Adults & Hospital Care** [@ada_2025_older; @ada_2025_hospital] | Annual Standards of Care | Relax HbA1c to **7.5--8.5%** in frail elderly; de-intensify SU/insulin; target 140--180 mg/dL inpatient | Curbs overtreatment hypoglycemia and hospital falls |
+| **Morning NPH Steroid Trials** [@radhakutty_2017; @lakhani_2017; @korytkowski_2022] | Randomized inpatient trials & Endocrine Society CPG | **Morning NPH** matches prednisone/prednisolone peak better than flat basal insulin with lower nocturnal hypoglycemia | Establishes morning NPH (0.1--0.4 U/kg) as ward standard for AM steroids |
+| **ASCO 2021 & ESMO 2022 ICI Toxicity** [@schneider_2021; @haanen_2022] | Oncology-endocrinology consensus guidelines | Cortisol before LT4 in hypophysitis; no MMI in ICI thyroiditis; no steroids in ICI-T1DM; **resume ICI** once replaced | Prevents fatal adrenal crisis and unnecessary cancer therapy termination |
+| **ETA 2018 Amiodarone Thyroid Guidelines** [@bartalena_2018] | European Thyroid Association CPG | CFDS + TRAb stratify **AIT 1 (MMI)** vs. **AIT 2 (Prednisone)**; dual therapy for severe/mixed cases | Ends futile MMI monotherapy in destructive AIT 2 |
+| **FDA 2024 Denosumab Boxed Warning** [@fda_2024_denosumab; @bird_2024_denosumab] | FDA Safety Mandate & JAMA cohort ($n=2,804$ HD) | 12-week severe hypocalcemia (<7.5 mg/dL) occurred in **41.1%** of dialysis patients on denosumab vs. 2.0% on bisphosphonates | Mandates strict CKD-MBD screening, calcitriol/Ca loading, & post-dose Ca checks |
+| **ATA 2014 Hypothyroidism & LT4 NTI PK** [@jonklaas_2014; @biswas_2022] | ATA CPG & clinical PK studies | Enforce $\ge$ 4-h gap from Ca/Fe/binders; avoid switching NTI LT4 brands; bedtime dosing valid | Resolves refractory TSH without excessive LT4 escalation |
+
+: Landmark Guidelines and Pivotal Trials Guiding Endocrine Comorbidity Adjustments and Drug-Induced Endocrinopathies. {#tbl-landmark-trials .striped .hover tbl-colwidths="[22,18,32,28]"}
+
+### Four Active Clinical Controversies
+
+1. **Stopping vs. Continuing Amiodarone in AIT Type 2:** Intuitively, clinicians wish to withdraw the offending drug immediately. However, because amiodarone's tissue half-life spans 40--100 days, stopping it yields zero immediate thyroid relief while stripping patients with refractory ventricular tachycardia or unstable atrial fibrillation of vital rhythm control---and paradoxically removing amiodarone's peripheral 5'-deiodinase blockade can transiently *increase* T3 levels. Current ETA guidance supports **continuing amiodarone in AIT Type 2** when cardiologically essential while inducing remission with prednisone, reserving cessation for AIT Type 1 or non-essential indications in shared cardiology consultation [@bartalena_2018].
+2. **Holding SGLT2i During Non-Surgical Inpatient *Sick-Day* Admissions:** Although landmark heart failure trials (e.g., EMPULSE) demonstrated safety of initiating SGLT2i in *stabilized* hospitalized HF patients prior to discharge, acute intercurrent sepsis, vomiting, dehydration, or prolonged fasting sharply amplify ketogenesis. Most inpatient endocrine teams therefore **hold SGLT2i during the acute unstable phase** (first 24--72 hours of sepsis/NPO) and **promptly restart them once oral intake, hemodynamics, and renal perfusion stabilize** before discharge.
+3. **Denosumab in CKD G5D / Hemodialysis Post-FDA 2024 Boxed Warning:** Following the stark finding of >40% severe hypocalcemia in dialysis-dependent women receiving denosumab [@bird_2024_denosumab; @fda_2024_denosumab], many nephrologists avoid denosumab entirely in CKD G5D unless high-fracture-risk osteoporosis is confirmed alongside excluded adynamic bone disease, an experienced nephrology--endocrinology team oversees prophylactic **calcitriol + high-dose calcium loading**, and serum calcium is tracked twice weekly for the first month.
+4. **Weekly Supervised Levothyroxine (1,000 mcg) Absorption Testing vs. Weekly Oral Dosing:** When patients exhibit persistently elevated TSH despite prescribed doses >2.0 mcg/kg/day, a single observed 1,000 mcg LT4 absorption test rapidly separates true malabsorption from **pseudomalabsorption (non-adherence)**. In confirmed chronic non-adherence without ischemic heart disease or arrhythmia, some centers deploy supervised **once-weekly oral LT4** (7$\times$ daily dose), taking advantage of LT4's 7-day half-life, though daily bedtime dosing remains preferred in older or cardiac patients.
+
+### Four Bedside Algorithmic Pathways
+
+```{mermaid}
+%%| label: fig-comorbidity-gate
+%%| fig-cap: "Organ-comorbidity reconciliation gate for antidiabetic and bone-active therapies in advanced CKD, cirrhosis, and heart failure."
+flowchart LR
+    A["Multimorbid Endocrine Patient<br/>Check eGFR, CTP, LVEF, Frailty"] --> B["CKD G4-G5 / HD<br/>eGFR <30 mL/min"]
+    A --> C["Cirrhosis CTP B-C<br/>or HFrEF / HFpEF"]
+    B --> D["STOP Metformin, Glibenclamide<br/>& Bisphosphonates<br/>Cut Insulin 25-50%"]
+    D --> E["Safe Options<br/>SGLT2i if eGFR >=20<br/>Linagliptin / Reduced Sitagliptin<br/>Denosumab w/ Strict Ca Guard"]
+    C --> F["HFrEF: STOP Pioglitazone<br/>& Saxagliptin -> Add SGLT2i<br/>Cirrhosis: Low-Dose Insulin<br/>& SMBG (Not HbA1c)"]
+```
+
+```{mermaid}
+%%| label: fig-steroid-pathway
+%%| fig-cap: "Chronopharmacologic pathway for diagnosing, dosing, and taper-synchronizing insulin in steroid-induced hyperglycemia."
+flowchart LR
+    A["Systemic Steroid Started<br/>Prednisone >=20 mg eq/d"] --> B["Check 16:00 Peak BG<br/>Not Fasting Alone"]
+    B --> C{"Steroid Pharmacokinetics"}
+    C -->|"AM Prednisone / MP<br/>Normal FBG + PM Spike"| D["Morning NPH at 08:00<br/>0.1-0.4 U/kg SC<br/>Keep Basal Unchanged"]
+    C -->|"Dexamethasone or<br/>Split BID/TID Steroids"| E["Basal-Bolus Insulin<br/>0.3-0.5 U/kg/d<br/>50% Basal + 50% Bolus"]
+    D --> F["Steroid Tapered?<br/>Cut NPH by SAME %<br/>on EXACT SAME DAY"]
+    E --> F
+```
+
+```{mermaid}
+%%| label: fig-ici-pathway
+%%| fig-cap: "Oncology-endocrinology emergency triage and hormone replacement pathway for immune checkpoint inhibitor (ICI) endocrinopathies."
+flowchart LR
+    A["Cancer Patient on ICI<br/>Routine TSH, fT4, BG, AM Cortisol"] --> B["Hypophysitis (CTLA-4)<br/>Headache, Low Na+, Low ACTH/Cortisol"]
+    A --> C["Destructive Thyroiditis (PD-1)<br/>Suppressed TSH -> Later High TSH"]
+    A --> D["Fulminant ICI-T1DM<br/>Sudden DKA, Low C-Peptide"]
+    B --> E["Hydrocortisone FIRST<br/>THEN Levothyroxine (track fT4)<br/>Resume ICI Once Stable"]
+    C --> F["Propranolol Only (NO MMI)<br/>Monitor q2-3 wk -> Start LT4<br/>Continue ICI"]
+    D --> G["IV Insulin DKA Protocol<br/>Lifelong Basal-Bolus<br/>NO High-Dose Steroids"]
+```
+
+```{mermaid}
+%%| label: fig-lt4-audit-pathway
+%%| fig-cap: "Diagnostic and corrective audit workflow for persistently elevated TSH despite escalating levothyroxine doses."
+flowchart LR
+    A["Persistent High TSH<br/>on LT4 >1.6 mcg/kg/d"] --> B["Step 1 -- Pill Timing &<br/>Brand Consistency Audit"]
+    B -->|"Ca/Fe/PPI/Coffee <4 h"| C["Enforce >=4-Hour Gap<br/>or Switch to Bedtime LT4<br/>With Plain Water Only"]
+    B -->|"Timing Optimal"| D["Step 2 -- Inducers & GI Screen<br/>Rifampicin, Phenytoin, Estrogen<br/>H. pylori, Atrophic Gastritis"]
+    D -->|"Inducer Present"| E["Raise LT4 +25-50%<br/>Recheck TSH 4-6 wk<br/>Step Down Post-OAT"]
+    D -->|"All Negative"| F["Supervised 1,000 mcg<br/>LT4 Absorption Test<br/>Non-Adherence vs Malabsorption"]
+```
+
+---
+
+## Clinical Synthesis and Mastery {#sec-endo-adj-mastery}
+
+### Five High-Yield Ward, Clinic, and Oncology Cases
+
+::: {.callout-tip title="Case 1: The 03:00 Glargine Trap in Steroid-Induced Hyperglycemia" collapse="true"}
+**Presentation:** A 60-year-old man (70 kg) with T2DM (baseline HbA1c 6.9% on metformin and glargine 16 U nightly) is admitted for an acute COPD exacerbation and started on **IV methylprednisolone 40 mg every morning at 08:00** (prednisone equivalent 50 mg). On Day 2, his 06:00 fasting glucose is 112 mg/dL, but his 16:00 glucose spikes to **335 mg/dL**. The on-call resident escalates his **evening glargine from 16 U to 30 U**. At **03:00 AM**, the patient becomes diaphoretic and confused with a capillary glucose of **44 mg/dL**.
+
+**Pathophysiological Analysis & Fix:** Morning methylprednisolone produces peak insulin resistance between 12:00 and 20:00, waning overnight. Escalating flat-acting evening glargine overwhelmed his overnight physiology once the steroid effect receded.
+- **Immediate Action:** Treat acute hypoglycemia with IV D40% (or oral dextrose if alert), restore evening glargine back to his baseline **16 U**, and add **morning NPH insulin 24--28 U SC at 08:00** ($0.4\text{ U/kg} \times 70\text{ kg} = 28\text{ U}$ ceiling) given simultaneously with the steroid.
+- **Taper Rule:** Write an explicit nursing/physician order reducing morning NPH proportionally on the exact morning methylprednisolone is stepped down or discontinued.
+:::
+
+::: {.callout-tip title="Case 2: Hyponatremia and Shock After Combination ICI Therapy" collapse="true"}
+**Presentation:** A 64-year-old man with metastatic melanoma presents 2 weeks after Cycle 3 of **ipilimumab + nivolumab** with bifrontal headache, severe lethargy, nausea, BP **86/52 mmHg**, HR 104 bpm, serum sodium **122 mmol/L**, potassium 4.1 mmol/L, 08:00 cortisol **1.4 mcg/dL**, ACTH 4 pg/mL (low), TSH **0.2 mIU/L** (low-normal), and fT4 **0.5 ng/dL** (low).
+
+**Pathophysiological Analysis & Fix:** Combined anti-CTLA-4 + anti-PD-1 therapy precipitated **ICI hypophysitis** with dual central adrenal insufficiency (driving ADH-mediated euvolemic hyponatremia and vasodilatory shock) and central hypothyroidism.
+- **Immediate Action:** Administer **IV Hydrocortisone 100 mg immediately** (followed by 50 mg IV q6--8h) plus isotonic saline resuscitation. **Do NOT give levothyroxine first**, as accelerating cortisol clearance without steroid cover triggers lethal adrenal crisis.
+- **Follow-Up:** Obtain pituitary MRI (to exclude metastases/optic chiasm compression). After 24--48 hours of stabilized hydrocortisone replacement, initiate **levothyroxine** titrated to **fT4** (not TSH). Once hormone-replaced, oncology may safely **resume immunotherapy** (typically anti-PD-1 monotherapy).
+:::
+
+::: {.callout-tip title="Case 3: Refractory Thyrotoxicosis on Chronic Amiodarone" collapse="true"}
+**Presentation:** A 69-year-old man with ischemic cardiomyopathy (LVEF 40%) and paroxysmal atrial fibrillation maintained on **amiodarone 200 mg/day for 3 years** presents with weight loss, tremor, and rapid AF (HR 132 bpm). Labs show TSH **<0.01 mIU/L**, fT4 **4.1 ng/dL**, fT3 11.2 pg/mL, and **negative TRAb**. Physical exam reveals a normal-sized, non-tender thyroid. Thyroid ultrasound with Color-Flow Doppler demonstrates a homogeneous normal gland with **Grade 0 (completely absent) parenchymal vascularity**.
+
+**Pathophysiological Analysis & Fix:** Late onset (>2 years), structurally normal gland, negative TRAb, and absent Doppler blood flow are diagnostic of **AIT Type 2 (destructive amiodarone thyroiditis)**.
+- **Immediate Action:** Start **Prednisone 40 mg/day PO** (or methylprednisolone 32 mg/day) plus rate-controlling **beta-blocker** (e.g., bisoprolol/metoprolol or propranolol). **Do NOT treat with methimazole monotherapy** because no excess hormone synthesis is occurring.
+- **Cardiology Co-Management:** Discuss with cardiology whether amiodarone can be safely continued during prednisone induction (given its ~100-day half-life and antiarrhythmic need). Expect fT4 to decline within 2--4 weeks, followed by a slow 2--3 month steroid taper and monitoring for late post-thyroiditis hypothyroidism.
+:::
+
+::: {.callout-tip title="Case 4: The 'Refractory' Post-Thyroidectomy TSH of 24 mIU/L" collapse="true"}
+**Presentation:** A 55-year-old woman 18 months post-total thyroidectomy for papillary thyroid carcinoma (weight 60 kg) takes **Levothyroxine 150 mcg/day** (2.5 mcg/kg/day). Despite two consecutive dose escalations from 100 to 150 mcg, her TSH remains **24 mIU/L** with fT4 0.7 ng/dL. Detailed medication history reveals she takes her levothyroxine at 07:00 every morning together with **calcium carbonate 500 mg** (for post-surgical hypoparathyroidism), **ferrous sulfate**, **omeprazole 20 mg**, and a cup of **black coffee**.
+
+**Pathophysiological Analysis & Fix:** Intraluminal chelation by calcium and iron, hypochlorhydria from omeprazole, and coffee sequestration are blocking >50% of her levothyroxine absorption. Escalating the dose further risks massive thyrotoxicosis if she ever suddenly stops calcium or PPI!
+- **Immediate Action:** Do **NOT** increase LT4 above 150 mcg. Move levothyroxine to **bedtime (22:00, $\ge$ 3--4 hours after dinner) with plain water only**, keeping calcium carbonate and iron strictly at lunch/dinner (**$\ge$ 4-hour separation**), and deprescribe omeprazole if no active GI indication exists.
+- **Follow-Up:** Recheck TSH and fT4 in **6 weeks**---expect TSH to plummet and prepare to **down-titrate LT4 back toward ~100 mcg/day** (~1.6 mcg/kg/day) once true bioavailability is restored.
+:::
+
+::: {.callout-tip title="Case 5: Multimorbid Triple-Hazard Audit (CKD G4 + HFrEF + T2DM)" collapse="true"}
+**Presentation:** A 70-year-old man with T2DM, **CKD G4 (eGFR 23 mL/min/1.73 $\text{m}^2$)**, and **HFrEF (LVEF 32%, NYHA III)** is referred from a primary clinic taking **Metformin 500 mg TID**, **Glibenclamide 5 mg daily**, and **Pioglitazone 30 mg daily**. His HbA1c is 7.2%, and he has worsening bilateral pitting edema and two recent episodes of morning dizziness.
+
+**Pathophysiological Analysis & Fix:** Every single one of his three antidiabetic medications is actively contraindicated in his comorbidity profile: Metformin risks MALA at eGFR <30, Glibenclamide risks 72-hour hypoglycemia at eGFR <60 and age 70, and Pioglitazone precipitates acute HFrEF decompensation via sodium/water retention.
+- **Immediate Action:** **STOP all three agents immediately.**
+- **Safe Cardiorenal Replacement:** Initiate **Empagliflozin 10 mg daily** (or Dapagliflozin 10 mg---permitted down to eGFR $\ge$ 20 and Class I mandatory for HFrEF) plus **Linagliptin 5 mg daily** (zero renal adjustment, HF-neutral, zero hypoglycemia). If additional glycemic control is needed above his individualized target (7.5--8.0%), add low-dose basal insulin cautiously.
+:::
+
+### Ten-Domain Endocrine Comorbidity and Drug-Induced Toxicity Safety Checklist
+
+1. **Renal Stop Gate Verified:** Metformin capped ($\le$ 1 g at eGFR 30--44) or stopped (<30); Glibenclamide stopped (<60); Bisphosphonates stopped (CrCl <30--35).
+2. **Renal Insulin De-Escalation:** Total daily insulin reduced by 25--50% upon progression to CKD G4--G5 or hemodialysis.
+3. **Cardiorenal Pillars Protected:** SGLT2i initiated/maintained down to eGFR $\ge$ 20 and in HFrEF/HFpEF, while held acutely during inpatient *Sick-Day* sepsis/NPO; Pioglitazone and Saxagliptin eliminated in HF.
+4. **Cirrhosis Glycemic Realism:** Metformin/sulfonylureas avoided in CTP B--C; SMBG (not falsely low HbA1c) guides low-dose insulin titration.
+5. **Geriatric De-Intensification:** HbA1c relaxed to 7.5--8.5% in frail elders; Beers-criteria glibenclamide and overly complex sliding scales eliminated.
+6. **Steroid Chronopharmacology Matched:** 16:00 peak BG checked; morning NPH prescribed for single-AM prednisone/MP; taper-synchronized insulin reduction order written.
+7. **ICI Cortisol-Before-Thyroxine Rule:** Hydrocortisone always initiated before LT4 in suspected hypophysitis; no MMI in ICI thyroiditis; no steroids in ICI-T1DM; ICI resumed once hormones stabilized.
+8. **Amiodarone Doppler Stratification:** AIT 1 (hypervascular $\to$ MMI) distinguished from AIT 2 (avascular $\to$ Prednisone); dual therapy launched immediately in severe cardiac instability.
+9. **Denosumab Advanced-CKD Guard:** Pre-injection Ca, 25(OH)D, PTH, and CKD-MBD evaluated before any denosumab dose in CKD G4--5D, with mandatory 1--2 week post-dose calcium check.
+10. **Levothyroxine 4-Hour Barrier & Reverse Checks:** $\ge$ 4-hour separation from Ca/Fe/antacids/sucralfate/sevelamer enforced; +25--50% escalation planned for rifampicin/oral estrogen; warfarin INR and digoxin toxicity audited during thyroid shifts.
+
+### Nine ABIM/PAPDI-Style Board Review Questions
+
+::: {.callout-note title="Question 1 (CKD Antidiabetic Reconciliation)" collapse="true"}
+A 66-year-old man with T2DM and diabetic nephropathy has an eGFR of 24 mL/min/1.73 $\text{m}^2$ and UACR 850 mg/g. His current medications are Metformin 1,000 mg daily, Glibenclamide 5 mg daily, and Sitagliptin 100 mg daily. Which single regimen change is most appropriate according to KDIGO guidelines?
+
+A. Continue Metformin 1,000 mg, stop Glibenclamide, and add Pioglitazone 30 mg  
+B. Stop Metformin and Glibenclamide, reduce Sitagliptin to 25 mg (or switch to Linagliptin 5 mg), and initiate Empagliflozin 10 mg daily  
+C. Stop Metformin, switch Glibenclamide to Glimepiride 4 mg, and keep Sitagliptin 100 mg  
+D. Stop all oral agents and start Glargine 0.6 U/kg/day  
+E. Continue Metformin 500 mg daily and start Alendronate for renal bone protection  
+
+**Correct Answer: B**  
+*Rationale:* At eGFR 24 mL/min/1.73 $\text{m}^2$, **Metformin (<30)** and **Glibenclamide (<60)** must be stopped immediately. **Sitagliptin** requires reduction to **25 mg/day** when eGFR <30 (whereas **Linagliptin 5 mg** needs no adjustment). **Empagliflozin 10 mg** can be initiated down to **eGFR $\ge$ 20** for proven cardiorenal protection [@kdigo_ckd_2024]. Options A and E violate the eGFR <30 metformin/bisphosphonate contraindications; C retains full-dose sitagliptin and high-dose SU; D initiates an excessively high insulin dose in advanced CKD.
+:::
+
+::: {.callout-note title="Question 2 (Steroid-Induced Hyperglycemia Curve)" collapse="true"}
+A 58-year-old woman (60 kg) admitted for severe lupus nephritis flare receives methylprednisolone 32 mg IV every morning at 08:00. Her 06:00 fasting glucose is 108 mg/dL, 12:00 glucose is 245 mg/dL, and 16:30 glucose is 342 mg/dL. She has no prior insulin use. What is the best initial insulin order?
+
+A. Insulin Glargine 24 U SC at 22:00  
+B. Sliding-scale regular insulin only for BG >250 mg/dL  
+C. Insulin NPH 24 U SC at 08:00 given alongside methylprednisolone, with proportional reduction on steroid taper  
+D. Metformin 1,000 mg BID with meals  
+E. Insulin Degludec 30 U SC at bedtime  
+
+**Correct Answer: C**  
+*Rationale:* Methylprednisolone 32 mg equals **40 mg prednisone**, corresponding to $0.4\text{ U/kg} \times 60\text{ kg} = 24\text{ U}$ **morning NPH** at 08:00, whose 4--10 hour peak precisely neutralizes the afternoon steroid surge without causing 03:00 hypoglycemia. Options A and E risk severe nocturnal hypoglycemia; B is reactive and ineffective; D is too slow and unsafe in acute lupus nephritis flare.
+:::
+
+::: {.callout-note title="Question 3 (ICI Hypophysitis Emergency)" collapse="true"}
+A 61-year-old woman with renal cell carcinoma on ipilimumab + nivolumab presents with headache, dizziness, BP 84/50 mmHg, serum $\text{Na}^+$ 121 mmol/L, 08:00 cortisol 1.8 mcg/dL, low ACTH, TSH 0.3 mIU/L, and fT4 0.5 ng/dL. After drawing labs and starting IV fluids, which is the most critical immediate step?
+
+A. Start oral Levothyroxine 100 mcg immediately  
+B. Administer IV Hydrocortisone 100 mg immediately, and delay Levothyroxine until cortisol replacement is established  
+C. Permanently discontinue all future immune checkpoint inhibitor therapy  
+D. Administer IV Methylprednisolone 1,000 mg daily to restore pituitary function  
+E. Give 3% hypertonic saline alone for SIADH  
+
+**Correct Answer: B**  
+*Rationale:* Central adrenal insufficiency and central hypothyroidism coexist in **ICI hypophysitis**. **Hydrocortisone must always precede levothyroxine** to avoid precipitating fatal adrenal crisis. High-dose methylprednisolone (D) is reserved strictly for optic chiasm compression/visual deficit, and permanent ICI cessation (C) is unnecessary once hormone replacement is stabilized [@schneider_2021].
+:::
+
+::: {.callout-note title="Question 4 (ICI Destructive Thyroiditis)" collapse="true"}
+A 54-year-old man receiving pembrolizumab for NSCLC develops palpitations and weight loss at Week 6. Labs show TSH <0.01 mIU/L, fT4 3.4 ng/dL, negative TRAb, and a non-tender normal-sized thyroid. What is the optimal management?
+
+A. Start Methimazole 30 mg daily and permanently stop pembrolizumab  
+B. Start Propranolol for symptomatic relief, avoid antithyroid drugs, and monitor TSH/fT4 every 2--3 weeks for impending hypothyroidism  
+C. Perform urgent total thyroidectomy  
+D. Start Propylthiouracil 150 mg TID  
+E. Start Prednisone 60 mg daily immediately  
+
+**Correct Answer: B**  
+*Rationale:* Anti-PD-1 agents classically cause **painless destructive thyroiditis**, releasing preformed hormone rather than synthesizing new hormone. Antithyroid drugs (A, D) are ineffective; supportive **propranolol** and close monitoring for rapid progression to permanent hypothyroidism (requiring LT4) while continuing pembrolizumab is the standard of care [@haanen_2022].
+:::
+
+::: {.callout-note title="Question 5 (Fulminant ICI-T1DM)" collapse="true"}
+A 67-year-old man with no history of diabetes receiving nivolumab for hepatocellular carcinoma presents to the ED with vomiting, Kussmaul breathing, BG 485 mg/dL, arterial pH 7.12, $\beta$-hydroxybutyrate 6.8 mmol/L, undetectable C-peptide, and HbA1c 6.1%. Which intervention should be AVOIDED?
+
+A. Intravenous regular insulin infusion  
+B. Isotonic crystalloid resuscitation and potassium monitoring  
+C. Transition to lifelong basal--bolus insulin therapy  
+D. High-dose intravenous methylprednisolone (2 mg/kg/day) to rescue pancreatic $\beta$-cells  
+E. Endocrine follow-up and resumption of oncology care once metabolically stable  
+
+**Correct Answer: D**  
+*Rationale:* **Fulminant ICI-T1DM** causes rapid, irreversible $\beta$-cell destruction (explaining the near-normal HbA1c despite severe DKA). **High-dose steroids fail to preserve $\beta$-cell function and severely worsen hyperglycemia and ketoacidosis** [@schneider_2021].
+:::
+
+::: {.callout-note title="Question 6 (Amiodarone-Induced Thyrotoxicosis)" collapse="true"}
+A 71-year-old man taking amiodarone for 30 months develops TSH <0.01 mIU/L and fT4 3.9 ng/dL. He has no goiter, negative TRAb, and thyroid Color-Flow Doppler shows absent intraparenchymal blood flow (Grade 0). Which first-line therapy is indicated?
+
+A. Methimazole 40 mg daily alone  
+B. Radioactive iodine ($^{131}\text{I}$) ablation  
+C. Oral Prednisone 30--40 mg daily  
+D. Levothyroxine 50 mcg daily  
+E. Potassium iodide (Lugol solution)  
+
+**Correct Answer: C**  
+*Rationale:* Absent Color-Flow Doppler vascularity (Grade 0), negative TRAb, normal gland, and late onset define **AIT Type 2 (destructive thyroiditis)**, which responds to **oral glucocorticoids (Prednisone 30--40 mg/day)** [@bartalena_2018]. Methimazole monotherapy (A) fails, RAI (B) is blocked by iodine saturation, and iodine drops (E) worsen the iodine load.
+:::
+
+::: {.callout-note title="Question 7 (Denosumab Safety in Advanced CKD)" collapse="true"}
+A 73-year-old woman on thrice-weekly hemodialysis for CKD G5D has a femoral neck T-score of $-3.1$ and prior fragility fracture. Before considering a first subcutaneous injection of Denosumab 60 mg, which complication carries a specific 2024 FDA Boxed Warning requiring mandatory pre-treatment assessment?
+
+A. Metformin-associated lactic acidosis  
+B. Severe, prolonged, potentially fatal hypocalcemia  
+C. Acute hepatotoxicity  
+D. Hyperkalemic cardiac arrest  
+E. Euglycemic diabetic ketoacidosis  
+
+**Correct Answer: B**  
+*Rationale:* In January 2024, the FDA issued a **Boxed Warning** for **severe, life-threatening hypocalcemia** after denosumab in advanced CKD and hemodialysis, occurring in >40% of dialysis-dependent women without aggressive CKD-MBD evaluation and calcitriol/calcium preparation [@fda_2024_denosumab; @bird_2024_denosumab].
+:::
+
+::: {.callout-note title="Question 8 (Levothyroxine Interactions and TB Therapy)" collapse="true"}
+A 42-year-old woman post-total thyroidectomy (stable for 3 years on Levothyroxine 100 mcg/day) starts standard 4-FDC anti-tuberculosis therapy (rifampicin, isoniazid, pyrazinamide, ethambutol). Six weeks later, her TSH rises from 1.5 to 14.2 mIU/L despite strict fasting morning LT4 administration with plain water. What is the mechanism and appropriate management?
+
+A. Isoniazid blocks thyroid peroxidase; add iodine supplements  
+B. Rifampicin induces hepatic UGT/CYP enzymes accelerating T4 clearance; increase LT4 by 25--50% during TB therapy and step back down 6 weeks after finishing rifampicin  
+C. Ethambutol chelates LT4 in the stomach; switch to intravenous LT4  
+D. Pyrazinamide suppresses pituitary TSH; reduce LT4 dose  
+E. Rifampicin causes destructive thyroiditis; start prednisone  
+
+**Correct Answer: B**  
+*Rationale:* **Rifampicin** is a potent hepatic UGT/CYP3A4 inducer that markedly accelerates biliary clearance of T4, raising LT4 requirements by **25--50%** in athyreotic patients. Once rifampicin ends, enzyme induction fades, requiring dose reduction back toward baseline with repeat TSH at 6 weeks [@jonklaas_2014; @benvenga_2017].
+:::
+
+::: {.callout-note title="Question 9 (Heart Failure & Cirrhosis Antidiabetic Contraindications)" collapse="true"}
+A 65-year-old man with Child--Pugh B cirrhosis and HFrEF (LVEF 30%) has HbA1c 5.8% yet home 2-hour postprandial capillary glucoses consistently between 260 and 310 mg/dL. Which statement is most accurate?
+
+A. His HbA1c of 5.8% proves his diabetes is well controlled and needs no therapy  
+B. Pioglitazone 30 mg daily is first-line to improve hepatic steatosis and postprandial glucose  
+C. Saxagliptin 5 mg daily is preferred for heart failure safety  
+D. His HbA1c is falsely low due to hypersplenism/shortened RBC lifespan; avoid Pioglitazone, Saxagliptin, Metformin, and Sulfonylureas, and manage with low-dose insulin plus SMBG (and SGLT2i if hemodynamically suitable)  
+E. Glibenclamide 5 mg BID is safest because it is excreted exclusively by the kidneys  
+
+**Correct Answer: D**  
+*Rationale:* Cirrhosis causes **falsely low HbA1c** via shortened red-cell survival [@elkrief_2016]. **Pioglitazone** and **Saxagliptin** are contraindicated in HFrEF; **Metformin** and **Sulfonylureas** carry prohibitive lactic acidosis and hypoglycemia hazards in decompensated CTP B cirrhosis. Low-dose insulin guided by capillary SMBG (plus cautious SGLT2i if hemodynamically stable) is the safest approach.
+:::
+
+### Key Textbooks and Clinical Practice Guidelines
+
+| Reference Source | Primary Scope in This Chapter |
+|---|---|
+| **KDIGO 2022 Diabetes in CKD & KDIGO 2024 CKD Guidelines** [@kdigo_diabetes_2022; @kdigo_ckd_2024] | Authoritative eGFR thresholds for metformin, SGLT2i, DPP-4i, GLP-1 RA, sulfonylureas, and renal insulin reduction |
+| **ADA Standards of Care 2025 (Older Adults & Hospital Care)** [@ada_2025_older; @ada_2025_hospital] | Geriatric de-intensification targets, inpatient hyperglycemia protocols, and Sick-Day SGLT2i rules |
+| **Endocrine Society Hospital Hyperglycemia Guideline (2022)** [@korytkowski_2022] | Evidence-based morning NPH vs. basal--bolus insulin protocols for glucocorticoid-induced hyperglycemia |
+| **ASCO (2021) & ESMO (2022) ICI Toxicity Guidelines** [@schneider_2021; @haanen_2022] | Surveillance, cortisol-first replacement, and immunotherapy continuation rules across ICI endocrinopathies |
+| **ETA 2018 Amiodarone-Associated Thyroid Dysfunction Guideline** [@bartalena_2018] | Color-Flow Doppler differentiation and treatment of AIH, AIT Type 1, AIT Type 2, and mixed/severe AIT |
+| **ATA 2014 Hypothyroidism Guideline & FDA 2024 Denosumab Warning** [@jonklaas_2014; @fda_2024_denosumab] | Levothyroxine absorption/interaction audit, NTI brand fidelity, and CKD-MBD hypocalcemia safety |
+| **Harrison's Principles of Internal Medicine (21st ed.)** [@harrison_2022] | Integrative endocrinology, organ-failure physiology, and clinical pharmacology cross-reference |
+
+: Core Textbooks and International Guidelines Supporting This Chapter. {#tbl-endo-adj-refs .striped .hover tbl-colwidths="[44,56]"}
+
+::: {.callout-tip title="Dual Coding & Spaced Repetition Mastery Plan"}
+- **Day 1 (Visual Recall):** Redraw the **24-hour Morning Prednisone vs. Morning NPH curve** (@fig-steroid-nph-curve) and the **30--60--20 Renal Firewall** (@fig-egfr-endocrine-map) from memory without looking at the text.
+- **Day 3 (Ward Audit Drill):** On your next inpatient round, audit three patients simultaneously: one on systemic steroids (verify 16:00 BG and morning NPH/taper rule), one with eGFR <45 (verify metformin/SU/insulin cutoffs), and one on levothyroxine (verify the 4-hour separation moat).
+- **Day 7 & Day 21 (Spaced Retrieval):** Re-attempt the 9 SBA board questions above and mentally recite the **5 Visual Mnemonics** (30-60-20 Firewall, Twin Afternoon Mountains, Cortisol-before-Thyroxine, Hot-Factory vs. Cold-Leak AIT, and 4-Hour Cation Moat) until retrieval takes under 60 seconds.
+:::

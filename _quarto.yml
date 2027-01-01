@@ -55,7 +55,7 @@ book:
         - peripheral_vascular_imaging.qmd
         - peripheral_vascular_usg.qmd
         - handheld_dopler_ABI.qmd
-        - Musculoskeletal_usg.qmd
+        - musculoskeletal_usg.qmd
         - BMD_exam.qmd
         - BIA_exam.qmd
         - handgrip_exam.qmd
@@ -74,6 +74,7 @@ book:
         - hematology/megaloblastic_macrocytic_anemias.qmd
         - hematology/thalassemia_hemoglobinopathies.qmd
         - hematology/hemolytic_anemias.qmd
+        - hematology/bone_marrow_failure_aplastic_anemia.qmd
         - hematology/thrombocytopenia_itp_hit.qmd
         - hematology/tma_ttp_hus_dic.qmd
         - hematology/coagulation_disorders_vwd_hemophilia.qmd
@@ -81,24 +82,21 @@ book:
         - hematology/transfusion_medicine_blood_banking.qmd
         - hematology/obstetric_hematology.qmd
         - hematology/perioperative_hematology.qmd
-        # --- Wave 3: Myeloid Malignancies & Hematologic Emergencies (6 Chapters) ---
-        # - hematology/myelodysplastic_syndromes.qmd
-        # - hematology/acute_myeloid_leukemia.qmd
-        # - hematology/acute_promyelocytic_leukemia.qmd
-        # - hematology/chronic_myeloid_leukemia.qmd
-        # - hematology/philadelphia_negative_mpns.qmd
-        # - hematology/hematologic_emergencies_supportive_care.qmd
-        # --- Wave 4: Lymphoid Malignancies, Plasma Cell, & Cellular Therapies (6 Chapters) ---
-        # - hematology/acute_lymphoblastic_leukemia.qmd
-        # - hematology/cll_indolent_lymphomas.qmd
-        # - hematology/aggressive_nhl_lymphomas.qmd
-        # - hematology/hodgkin_lymphoma.qmd
-        # - hematology/multiple_myeloma_plasma_cell.qmd
-        # - hematology/hsct_cart_cellular_therapy.qmd
-        # --- Wave 5: Integrated Bedside Procedures & Clinical Hematology Pharmacology (3 Chapters) ---
-        # - hematology/hematology_bedside_procedures.qmd
-        # - hematology/hematology_pharmacology_antithrombotics.qmd
-        # - hematology/hematologic_comorbidity_drug_adjustments.qmd
+        - hematology/myelodysplastic_syndromes.qmd
+        - hematology/acute_myeloid_leukemia.qmd
+        - hematology/acute_promyelocytic_leukemia.qmd
+        - hematology/chronic_myeloid_leukemia.qmd
+        - hematology/philadelphia_negative_mpns.qmd
+        - hematology/hematologic_emergencies_supportive_care.qmd
+        - hematology/acute_lymphoblastic_leukemia.qmd
+        - hematology/cll_indolent_lymphomas.qmd
+        - hematology/aggressive_nhl_lymphomas.qmd
+        - hematology/hodgkin_lymphoma.qmd
+        - hematology/multiple_myeloma_plasma_cell.qmd
+        - hematology/hsct_cart_cellular_therapy.qmd
+        - hematology/hematology_bedside_procedures.qmd
+        - hematology/hematology_pharmacology_antithrombotics.qmd
+        - hematology/hematologic_comorbidity_drug_adjustments.qmd
     - part: Medical Oncology 
       chapters:
         - oncology.qmd
@@ -114,26 +112,36 @@ book:
     - part: Cardiology & Vascular Medicine
       chapters:
         - cardiology/cardiology.qmd
+        # - cardiology/preventive_cardiology_primary_htn.qmd
         - cardiology/acute_coronary_syndromes.qmd           
         - cardiology/chronic_coronary_syndromes.qmd         
         - cardiology/acute_heart_failure_cardiogenic_shock.qmd 
         - cardiology/chronic_hf_cardiomyopathies.qmd         
         - cardiology/atrial_fibrillation_svt.qmd            
         - cardiology/ventricular_arrhythmias_bradycardia_cied.qmd 
+        # - cardiology/syncope_autonomic_channelopathies.qmd
         - cardiology/valvular_heart_disease.qmd             
         - cardiology/infective_endocarditis.qmd             
         - cardiology/pericardial_myocardial_disease.qmd     
         - cardiology/pulmonary_hypertension_vte.qmd         
         - cardiology/aortic_peripheral_vascular.qmd         
         - cardiology/hypertension_emergencies.qmd             
-        - cardiology/cardio_oncology.qmd                        
-        - cardiology/perioperative_cardioobstetrics_achd.qmd    
+        - cardiology/cardio_oncology.qmd  
         - cardiology/systemic_diseases_heart.qmd
+        - cardiology/perioperative_cardioobstetrics_achd.qmd    
+        # - cardiology/adult_congenital_heart_disease.qmd
+        # - cardiology/cardio_obstetrics.qmd
+        # - cardiology/heart_transplantation_lvad.qmd
+        # - cardiology/perioperative_cardiology.qmd
+        # - cardiology/cardiology_bedside_procedures.qmd
+        # - cardiology/cardiovascular_pharmacology.qmd
+        # - cardiology/cardiovascular_comorbidity_drug_adjustments.qmd
     - part: Respirology/Pulmonology
       chapters:
         - respirology/respirology.qmd
         - respirology/acute_respiratory_failure_oxygen_niv.qmd
         - respirology/asthma_exacerbations.qmd
+        - respirology/copd_exacerbations.qmd
         - respirology/urti_syndromes_stewardship.qmd
         - respirology/non_pneumonic_lrti_bronchitis_bronchiolitis.qmd
         - respirology/community_acquired_pneumonia.qmd
@@ -224,6 +232,7 @@ book:
         - endocrinology/hyperglycemic_crises_inpatient.qmd
         - endocrinology/thyroid_function_emergencies.qmd
         - endocrinology/diabetic_complications.qmd
+        - endocrinology/hypoglycemia_non_diabetic_insulinoma.qmd
         - endocrinology/dyslipidemia_obesity_metabolic.qmd
         - endocrinology/thyroid_nodules_cancer.qmd
         - endocrinology/adrenal_disorders.qmd
@@ -232,6 +241,12 @@ book:
         - endocrinology/reproductive_gonadal.qmd
         - endocrinology/nets_men_aps.qmd
         - endocrinology/endocrine_pregnancy.qmd
+        - endocrinology/perioperative_endocrinology.qmd
+        - endocrinology/diabetes_procedures_technology_dynamic_testing.qmd
+        - endocrinology/thyroid_bedside_procedures_testing.qmd
+        - endocrinology/endocrine_dynamic_testing_adrenal_pituitary.qmd
+        - endocrinology/endocrine_pharmacology.qmd
+        - endocrinology/endocrine_comorbidity_drug_adjustments.qmd
     - part: Psychosomatic & Paliative Medicine
       chapters: 
         - psychosomatic.qmd
