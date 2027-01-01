@@ -1,0 +1,921 @@
+# Bedside Cardiology Procedures for the Internist: Cardioversion, Temporary Pacing, Echo-Guided Pericardiocentesis, Invasive Hemodynamics, MCS Basics, and Post-Cath Hemostasis {#sec-cardiology-procedures}
+
+::: {.callout-note title="Four Emergency Gatekeeper Questions Before Any Bedside Cardiology Procedure"}
+Before discharging electrical energy across a myocardium, inserting a needle toward the pericardium, or interpreting an invasive pressure line at 02:00 in the emergency department or ICCU, pause for ten seconds and answer four non-negotiable safety questions:
+
+1. **Synchronized Cardioversion:** Is the **SYNC** button visibly illuminated with a crisp synchronization marker locked onto the peak of **every R wave** (and explicitly re-verified before every second or third shock, since most defibrillators auto-reset to asynchronous mode), while procedural sedation and the `<48 h` versus `>=48 h` anticoagulation rule are secured?
+2. **Transcutaneous Pacing (TCP):** Have you verified true **mechanical capture** by palpating a pulse at the **right femoral or right radial artery**, observing a synchronized arterial-line or pulse-oximetry plethysmographic waveform, or visualizing ventricular contraction on subcostal echocardiography---rather than being fooled by electrical capture artifacts and chest-wall muscle twitching on the monitor?
+3. **Echo-Guided Pericardiocentesis:** Have **Stanford Type A aortic dissection** and **post-infarction ventricular free-wall rupture** been excluded before needle entry, has the largest and shallowest fluid pocket been mapped on transthoracic echocardiography (TTE) with agitated saline ready to confirm pericardial tip placement, and is an **initial evacuation cap of `<=500--1,000 mL`** planned to prevent lethal Pericardial Decompression Syndrome?
+4. **Post-Catheterization Hemodynamics:** In a patient developing sudden hypotension, diaphoresis, and lower-back or flank pain 2--4 hours after femoral catheterization---even with a completely flat, benign-appearing groin---have you immediately suspected **retroperitoneal hematoma** and halted anticoagulation?
+:::
+
+## Biophysical and Anatomical Foundations of Bedside Cardiac Interventions {#sec-cardiology-proc-foundations}
+
+Bedside cardiology procedures fail far more often from a misunderstanding of basic physics than from a lack of manual dexterity. Whether delivering 150 Joules across the thorax, titrating milliamperes through a swollen chest wall, leveling a saline-filled arterial transducer, or aspirating fluid from a tense pericardial sac, the internist is manipulating electrical vectors, damped harmonic oscillators, and nonlinear pressure--volume curves. Understanding the exact mechanism governing each tool transforms emergency procedures from anxious memorized checklists into predictable, controllable interventions.
+
+### Electrical Vulnerability, Biphasic Vectors, and the Strength--Duration Law
+
+The distinction between **synchronized cardioversion** and **asynchronous defibrillation** rests entirely on the electrophysiological vulnerability of ventricular repolarization [@brugada_2020; @zeppenfeld_2022]. During the QRS complex, ventricular myocytes are uniformly depolarized and absolutely refractory; an external shock delivered precisely on the peak of the R wave instantaneously depolarizes the remaining excitable atrial or ventricular reentrant circuits, extinguishing the arrhythmia and allowing the sinoatrial node to reclaim dominance. By contrast, during the upslope and peak of the **T wave** (the relative refractory period), adjacent myocardial fibers repolarize at heterogeneous rates. An unsynchronized shock landing inside this vulnerable window induces asymmetric conduction block and reentrant spiral waves---the **R-on-T phenomenon**---precipitating immediate ventricular fibrillation (VF). Consequently, every perfusing organized tachyarrhythmia mandates synchronized R-wave delivery, whereas pulseless VF and polymorphic ventricular tachycardia (VT) lack coherent R waves and therefore require immediate unsynchronized defibrillation [@panchal_2020].
+
+Modern defibrillators employ **biphasic waveforms**---either biphasic truncated exponential (BTE) or rectilinear biphasic (RLB)---in which electrical current travels from the first electrode to the second and then reverses polarity midway through the pulse. This bidirectional current achieves myocardial depolarization at substantially lower peak energy than obsolete monophasic units, minimizing post-shock myocardial stunning and cutaneous burns. Equally decisive is the **anatomic current vector** determined by pad placement. In atrial fibrillation (AF), the posterior left atrium sits close to the vertebral column and esophagus; placing self-adhesive pads in the **antero-posterior (AP)** configuration (anterior pad over the left precordium/sternum, posterior pad in the left infrascapular region) directs the highest current density squarely through the atrial mass and significantly improves first-shock sinus restoration compared with traditional antero-lateral (AL) placement [@schmidt_2021]. Furthermore, whenever a patient carries an implanted pacemaker or cardioverter-defibrillator (CIED), AP placement keeps the electrical field at least 8 cm away from the subclavicular pulse generator, protecting internal circuitry and lead-myocardium interfaces from thermal exit block [@glikson_2021].
+
+External and internal temporary cardiac pacing obey the biophysical **strength--duration relationship** of excitable membranes. To reach threshold potential, a shorter electrical pulse requires a higher current amplitude, whereas a longer pulse lowers the required current toward a minimum asymptote (the *rheobase*). A transvenous pacing catheter resting directly against the right ventricular (RV) endocardium delivers a narrow pulse (0.5--2.0 ms) directly to myocytes, achieving capture at **0.5--1.5 mA**. Transcutaneous pacing pads, however, must overcome high transthoracic impedance created by dry skin, subcutaneous fat, breast tissue, ribs, and air-filled lungs; therefore, TCP generators emit broad pulses (20--40 ms) at **50--100 mA**. Because skeletal muscle of the pectoralis major and diaphragm depolarizes at far lower currents (20--40 mA) than deep ventricular myocardium, high-output TCP produces painful thoracic jerks and massive ECG baseline polarization tails. This polarization distortion frequently mimics a wide QRS complex immediately after each pacing spike---**false electrical capture**---leading unwary clinicians to believe the heart is beating when the ventricles remain electrically silent and mechanically arrested. Only verification of an arterial pulse, plethysmographic wave, or direct echocardiographic contraction separates true **mechanical capture** from deadly monitor artifact.
+
+### Physics of Fluid-Filled Arterial Transducers and Hydrostatic Leveling
+
+An indwelling arterial catheter transmits intravascular pressure pulses along a column of incompressible normal saline to a strain-gauge transducer that converts mechanical displacement into an electrical voltage [@marino]. Physically, this catheter--tubing--transducer assembly behaves as a **second-order damped harmonic oscillator** defined by two parameters: its **natural resonant frequency ($\omega_0$)** and its **damping coefficient ($\zeta$)** [@gardner_1981]. To reproduce the steep systolic upstroke and crisp dicrotic notch of the human arterial pulse without distortion, the system requires stiff, non-compliant pressure tubing kept as short as practical (ideally `<120 cm`), pressurized by a 300 mmHg flush bag delivering 3 mL/h of saline to prevent catheter-tip microthrombi.
+
+When the system's damping coefficient falls too low ($\zeta < 0.4$), the fluid column resonates excessively with rapid systolic upstrokes, producing an **underdamped** ("whip" or "ringing") waveform characterized by narrow, artificially tall systolic peaks, deep ringing notches, and artificially depressed diastolic troughs. Acting on an underdamped reading invites dangerous over-treatment with vasodilators or beta-blockers. Conversely, when air bubbles, blood clots, catheter kinks, soft compliant tubing, or a deflated pressure bag absorb pulse energy ($\zeta > 0.7$), the system becomes **overdamped**, slurring the upstroke, obliterating the dicrotic notch, falsely lowering systolic blood pressure (SBP), and falsely elevating diastolic blood pressure (DBP)---which can trigger unnecessary vasopressor escalation. Crucially, because **mean arterial pressure (MAP)** reflects the time-integrated area under the arterial pressure curve rather than its peak-to-trough excursions, **MAP remains remarkably accurate in both underdamped and overdamped states** [@marino; @gardner_1981]. Bedside verification takes five seconds via the **square-wave (fast-flush) test** (@fig-arterial-square-wave).
+
+Independent of dynamic damping is static **hydrostatic leveling**. The transducer zero-reference port must be aligned precisely with the **phlebostatic axis**---the intersection of the **fourth intercostal space (ICS) and the mid-axillary line**, corresponding anatomically to the mid-right atrium. Because mercury is 13.6 times denser than water, every vertical error of 1.36 cm introduces a 1 mmHg hydrostatic offset (7.4 mmHg per 10 cm). Lowering the transducer below the heart adds the weight of the saline column above it, falsely **elevating** SBP, DBP, and MAP alike; raising the transducer above the heart falsely **depresses** all readings.
+
+```{r}
+#| label: fig-arterial-square-wave
+#| fig-cap: "Arterial Line Square-Wave (Fast-Flush) Test Waveforms across three dynamic damping states. In all three tracings, true intra-arterial pressure is 120/70 mmHg (MAP 87 mmHg, horizontal dashed line). Opening the high-pressure flush valve produces a flat 240 mmHg plateau; upon abrupt release, an optimally damped system shows 1.5--2 crisp oscillations before returning to a sharp dicrotic-notch pulse. Underdamping causes prolonged ringing (>2 oscillations) with falsely high SBP and falsely low DBP, whereas overdamping shows a sluggish, non-oscillating decay with falsely low SBP and falsely high DBP. Mean arterial pressure remains preserved across all three states."
+#| fig-width: 8.5
+#| fig-height: 6.8
+
+par(mfrow = c(3, 1), mar = c(2.8, 4.5, 2.6, 1.5), oma = c(1.6, 0, 0.6, 0))
+
+t_seq <- seq(0, 4.2, by = 0.005)
+
+make_pulse <- function(t_rel, sbp, dbp, notch_amp = 8, whip = 0) {
+  # Periodic arterial beat with period 0.85 s
+  phase <- (t_rel %% 0.85) / 0.85
+  base <- dbp + (sbp - dbp) * (
+    0.85 * exp(-((phase - 0.14) / 0.09)^2) +
+    0.42 * exp(-((phase - 0.32) / 0.14)^2) +
+    0.20 * exp(-((phase - 0.56) / 0.22)^2)
+  )
+  # Add dicrotic notch dip and bounce
+  notch <- -notch_amp * exp(-((phase - 0.37) / 0.035)^2) +
+           (notch_amp * 0.8) * exp(-((phase - 0.43) / 0.045)^2)
+  # Optional underdamped ringing spike
+  ring <- whip * exp(-((phase - 0.11) / 0.028)^2) -
+          (whip * 0.35) * exp(-((phase - 0.18) / 0.03)^2)
+  base + notch + ring
+}
+
+build_trace <- function(mode) {
+  y <- numeric(length(t_seq))
+  for (i in seq_along(t_seq)) {
+    ti <- t_seq[i]
+    if (ti < 0.15) {
+      y[i] <- 87
+    } else if (ti >= 0.15 && ti <= 0.85) {
+      y[i] <- 240
+    } else if (ti > 0.85 && ti < 1.55) {
+      dt <- ti - 0.85
+      if (mode == "optimal") {
+        y[i] <- 87 + 95 * exp(-7.5 * dt) * cos(2 * pi * 4.2 * dt + 0.5)
+      } else if (mode == "under") {
+        y[i] <- 87 + 125 * exp(-2.4 * dt) * cos(2 * pi * 6.5 * dt + 0.3)
+      } else {
+        y[i] <- 87 + 153 * exp(-4.8 * dt)
+      }
+    } else {
+      t_rel <- ti - 1.55
+      if (mode == "optimal") {
+        y[i] <- make_pulse(t_rel, sbp = 122, dbp = 70, notch_amp = 7, whip = 0)
+      } else if (mode == "under") {
+        y[i] <- make_pulse(t_rel, sbp = 148, dbp = 58, notch_amp = 11, whip = 16)
+      } else {
+        y[i] <- make_pulse(t_rel, sbp = 98, dbp = 79, notch_amp = 0, whip = 0)
+      }
+    }
+  }
+  y
+}
+
+y_opt <- build_trace("optimal")
+y_und <- build_trace("under")
+y_ovr <- build_trace("over")
+
+# Panel 1: Optimal
+plot(t_seq, y_opt, type = "l", lwd = 2.2, col = "#1B6CA8", ylim = c(30, 265),
+     ylab = "Pressure (mmHg)", xlab = "", xaxt = "n",
+     main = "A. Optimally Damped System (1.5--2 Oscillations; Accurate 120/70, MAP 87 mmHg)")
+abline(h = 87, lty = 2, col = "#444444", lwd = 1.2)
+text(0.50, 253, "Fast-Flush", cex = 0.85, font = 2, col = "#1B6CA8")
+text(1.22, 165, "1.5--2 crisp\noscillations", cex = 0.82, col = "#1B6CA8", font = 2)
+text(3.35, 146, "Clear dicrotic notch\nTrue SBP & DBP", cex = 0.82, col = "#1B6CA8")
+
+# Panel 2: Underdamped
+plot(t_seq, y_und, type = "l", lwd = 2.2, col = "#C0392B", ylim = c(30, 265),
+     ylab = "Pressure (mmHg)", xlab = "", xaxt = "n",
+     main = "B. Underdamped / Whip Artifact (>2 Ringing Oscillations; Falsely High SBP 154/58, MAP 87 mmHg)")
+abline(h = 87, lty = 2, col = "#444444", lwd = 1.2)
+text(1.25, 215, "4--5 ringing\noscillations", cex = 0.82, col = "#C0392B", font = 2)
+text(3.30, 195, "Overshoot SBP spike\nFalsely low DBP\n(MAP stays ~87)", cex = 0.80, col = "#C0392B")
+
+# Panel 3: Overdamped
+plot(t_seq, y_ovr, type = "l", lwd = 2.2, col = "#D68910", ylim = c(30, 265),
+     ylab = "Pressure (mmHg)", xlab = "",
+     main = "C. Overdamped System (0 Oscillations; Falsely Low SBP 98/79, MAP 87 mmHg)")
+abline(h = 87, lty = 2, col = "#444444", lwd = 1.2)
+text(1.28, 175, "Slurred return\n(air, clot, kink)", cex = 0.82, col = "#9A6300", font = 2)
+text(3.30, 142, "Blunted SBP, lost notch\nFalsely high DBP\n(MAP stays ~87)", cex = 0.80, col = "#9A6300")
+
+mtext("Time (seconds) -- Horizontal dashed line indicates preserved true MAP (87 mmHg)",
+      side = 1, outer = TRUE, line = 0.4, cex = 0.88)
+```
+
+### Pericardial Pressure--Volume Mechanics and Peripheral VA-ECMO Watershed Physics
+
+The fibrous pericardium is a collagen-rich sac possessing a small reserve volume of 15--50 mL. Its pressure--volume relationship follows a dramatic **J-shaped compliance curve** (@fig-pac-pericardial-mechanics, Panel B) [@adler_2015]. During slow fluid accumulation (as in tuberculous or malignant effusions), pericardial collagen fibers gradually stretch, allowing 1,000--1,500 mL to collect before intrapericardial pressure climbs steeply. Once this reserve stretch is exhausted, the curve ascends almost vertically: adding as little as 50 mL pushes intrapericardial pressure above right atrial and right ventricular diastolic pressures (15--25 mmHg), collapsing right-sided chambers and precipitating obstructive shock. Crucially, this same steep slope works in the clinician's favor during drainage: **evacuating just the first 50--100 mL drops intrapericardial pressure by more than 50%** and rapidly restores cardiac output. However, if an operator enthusiastically aspirates `>1,000 mL` within minutes, the sudden release of external constraint unleashes a massive surge of venous return into the previously compressed RV, bowing the interventricular septum leftward, abruptly spiking left ventricular (LV) wall tension against sustained high systemic vascular resistance (from endogenous catecholamines), and precipitating acute biventricular failure and pulmonary edema---**Pericardial Decompression Syndrome (PDS)** [@prabhakar_2019].
+
+A similarly vital fluid-dynamic principle governs peripheral **veno-arterial extracorporeal membrane oxygenation (VA-ECMO)**. When oxygenated blood is returned retrogradely through a **femoral arterial cannula**, it travels upward through the descending thoracic aorta and collides with antegrade blood ejected by the native left ventricle through the aortic valve. The anatomic point where these two opposing streams meet is the **watershed (mixing) zone**. If the native LV recovers partial contractility while the patient's lungs remain severely edematous or consolidated, the native heart pumps **deoxygenated blood** directly into the coronary arteries, brachiocephalic trunk, and right carotid artery, while well-oxygenated ECMO blood perfuses only the distal aorta and lower extremities. This phenomenon---**Harlequin (North--South) Syndrome**---causes silent, catastrophic cerebral and myocardial hypoxia despite a pristine 99% pulse oximetry reading on the toe or left hand. For this reason, **every patient on peripheral femoral VA-ECMO must have an arterial line and pulse oximeter positioned on the RIGHT upper extremity** (reflecting innominate/brachiocephalic perfusion).
+
+```{r}
+#| label: fig-pac-pericardial-mechanics
+#| fig-cap: "Left (Panel A): Sequential pressure tracings obtained during flotation of a 7 Fr pulmonary artery (Swan--Ganz) catheter from the right atrium (15--20 cm) through the right ventricle (25--35 cm) and pulmonary artery (40--45 cm) to pulmonary capillary wedge position (45--50 cm). Note the hallmark diastolic step-up and dicrotic notch distinguishing PA from RV pressure. Right (Panel B): Nonlinear J-shaped pericardial pressure--volume curve demonstrating why initial drainage of 50--100 mL drops intrapericardial pressure by >50%, whereas rapid single-session evacuation beyond 1,000 mL enters the Pericardial Decompression Syndrome (PDS) danger zone."
+#| fig-width: 9.0
+#| fig-height: 4.5
+
+par(mfrow = c(1, 2), mar = c(4.3, 4.2, 3.0, 1.0))
+
+# Panel A: Sequential Swan-Ganz Tracing
+t_pac <- seq(0, 10, by = 0.01)
+p_pac <- numeric(length(t_pac))
+
+for (i in seq_along(t_pac)) {
+  ti <- t_pac[i]
+  if (ti < 2.2) {
+    # RA / CVP: 4-8 mmHg (a, c, v waves)
+    ph <- (ti %% 0.9) / 0.9
+    p_pac[i] <- 5 + 2.5 * exp(-((ph - 0.15) / 0.08)^2) +
+                1.8 * exp(-((ph - 0.60) / 0.10)^2) -
+                1.2 * exp(-((ph - 0.38) / 0.09)^2)
+  } else if (ti < 4.8) {
+    # RV: 26/2 mmHg (sharp systolic peak, low diastolic trough)
+    ph <- ((ti - 2.2) %% 0.85) / 0.85
+    p_pac[i] <- 2 + 24 * exp(-((ph - 0.25) / 0.12)^2) +
+                2.0 * (ph > 0.65) * (ph - 0.65) * 6
+  } else if (ti < 7.6) {
+    # PA: 26/12 mmHg (diastolic step-up + dicrotic notch)
+    ph <- ((ti - 4.8) %% 0.85) / 0.85
+    p_pac[i] <- 11.5 + 14.5 * exp(-((ph - 0.22) / 0.13)^2) -
+                2.2 * exp(-((ph - 0.42) / 0.04)^2) +
+                2.5 * exp(-((ph - 0.50) / 0.07)^2)
+  } else {
+    # PCWP: 9-12 mmHg (damped LA tracing)
+    ph <- ((ti - 7.6) %% 0.9) / 0.9
+    p_pac[i] <- 9.5 + 2.2 * exp(-((ph - 0.20) / 0.10)^2) +
+                2.6 * exp(-((ph - 0.65) / 0.11)^2)
+  }
+}
+
+plot(t_pac, p_pac, type = "l", lwd = 2.0, col = "#1A5276", ylim = c(0, 34),
+     xlab = "Catheter Advancement Time (Depth: 15 -> 50 cm)",
+     ylab = "Pressure (mmHg)",
+     main = "A. Swan--Ganz Sequential Waveforms")
+abline(v = c(2.2, 4.8, 7.6), lty = 2, col = "#7F8C8D")
+text(1.1, 31.5, "RA/CVP\n(0--8)", cex = 0.78, font = 2, col = "#1A5276")
+text(3.5, 31.5, "RV\n(25/0--5)", cex = 0.78, font = 2, col = "#B03A2E")
+text(6.2, 31.5, "PA\n(25/12)", cex = 0.78, font = 2, col = "#196F3D")
+text(8.8, 31.5, "PCWP\n(8--12)", cex = 0.78, font = 2, col = "#7D3C98")
+arrows(4.9, 6.5, 5.5, 11.0, length = 0.08, lwd = 1.5, col = "#196F3D")
+text(6.1, 5.0, "Diastolic step-up\n& dicrotic notch", cex = 0.72, col = "#196F3D", font = 2)
+
+# Panel B: Pericardial Pressure-Volume Curve
+vol <- seq(0, 1250, by = 5)
+# J-shaped curve calibrated so 1200 mL ~ 24 mmHg, 1100 mL ~ 12 mmHg, 700 mL ~ 3 mmHg
+ipp <- 1.5 + 22.5 * exp(0.0068 * (vol - 1200))
+ipp[vol < 500] <- 1.5 + (vol[vol < 500] / 500) * 0.8
+
+plot(vol, ipp, type = "l", lwd = 2.4, col = "#922B21", ylim = c(0, 30), xlim = c(0, 1300),
+     xlab = "Pericardial Effusion Volume (mL)",
+     ylab = "Intrapericardial Pressure (mmHg)",
+     main = "B. Pericardial Decompression Curve")
+
+# Shaded tamponade zone
+polygon(c(1050, 1250, 1250, 1050), c(0, 0, 30, 30),
+        col = rgb(0.85, 0.20, 0.20, 0.12), border = NA)
+# Shaded PDS danger zone (rapid drop >1000 mL down to 0-200 mL)
+polygon(c(0, 200, 200, 0), c(0, 0, 30, 30),
+        col = rgb(0.95, 0.65, 0.10, 0.15), border = NA)
+
+lines(vol, ipp, lwd = 2.4, col = "#922B21")
+points(c(1200, 1100), c(24.0, 12.9), pch = 19, col = c("#922B21", "#196F3D"), cex = 1.2)
+arrows(1200, 24.0, 1100, 13.5, length = 0.08, lwd = 2.0, col = "#196F3D")
+
+text(940, 25.5, "Tamponade\n(1,200 mL, 24 mmHg)", cex = 0.74, font = 2, col = "#922B21")
+text(840, 14.5, "First 100 mL out:\n>50% pressure drop!", cex = 0.75, font = 2, col = "#196F3D")
+text(460, 8.5, "Safe Initial Cap:\nDrain <=500--1,000 mL,\nthen gradual pigtail", cex = 0.74, col = "#1A5276", font = 2)
+text(115, 22.0, "Rapid\n>1 L\nEvac:\nPDS\nRisk!", cex = 0.73, font = 2, col = "#9A6300")
+```
+
+## Pre-Procedure Time-Out, Consent, Reporting Templates, and Emergency Workflow {#sec-cardiology-proc-workflow}
+
+Every bedside cardiology procedure---even during acute decompensation---requires a structured **30-second time-out** verifying patient identity, procedural indication, absolute contraindications, baseline hemostasis/anticoagulation status, continuous 3- or 5-lead telemetry, reliable intravenous access, airway and suction readiness, and immediately available defibrillation pads. For elective or semi-urgent interventions (such as elective AF cardioversion, semi-urgent pericardiocentesis, or PA catheter insertion), document written informed consent explicitly discussing arrhythmia induction, thromboembolism, bleeding, myocardial/vascular injury, infection, and pneumothorax. In peri-arrest instability (unstable VT, complete heart block in shock, obstructive tamponade collapse), emergency implied consent applies, paired with rapid verbal family briefing.
+
+Standardized documentation eliminates dangerous handoff omissions between the emergency department, catheterization laboratory, and ICCU. Use the four structured templates below directly in the inpatient medical record.
+
+::: {.panel-tabset}
+
+### Cardioversion Note
+
+```text
+PROCEDURE: Synchronized Electrical Cardioversion
+INDICATION: [Unstable AF / Atrial Flutter / SVT / Monomorphic VT with pulse]
+PRE-PROCEDURE SAFETY AUDIT:
+- Hemodynamics: BP ___/___ mmHg, HR ___ bpm, SpO2 ___%, Mentation: ___
+- Anticoagulation (<48 h vs >=48 h): Onset confirmed <48 h [Yes/No];
+  If >=48 h or unknown: >=3 wk therapeutic OAC [Yes/No] OR TEE negative for LAA thrombus [Yes/No]
+  OR Emergent unstable override with immediate IV UFH/LMWH started [Yes/No]
+- CIED Present: [No / Yes -- Pad placement AP >=8 cm from generator; post-shock interrogation ordered]
+- Procedural Sedation: Agent & Dose [Etomidate ___ mg / Propofol ___ mg / Midazolam ___ mg + Fentanyl ___ mcg]
+  Airway backup (BVM, suction, EtCO2, O2) at bedside: [Confirmed]
+EXECUTION:
+- Pad Position: [Antero-Posterior (preferred AF) / Antero-Lateral]
+- SYNC Mode Verified on Every R Wave Prior to EACH Shock: [Confirmed]
+- Shock 1: ___ J biphasic -> Result: [Sinus rhythm / Persistent arrhythmia]
+- Shock 2 (SYNC re-verified!): ___ J biphasic -> Result: ___
+POST-PROCEDURE:
+- Rhythm: ___ (12-lead ECG obtained), BP ___/___ mmHg, HR ___ bpm, SpO2 ___%
+- Skin under pads intact; patient recovered to baseline mentation without aspiration.
+- Post-cardioversion anticoagulation plan (minimum 4 weeks OAC for AF/Flutter): ___
+```
+
+### Temporary Pacing Flowsheet
+
+```text
+PROCEDURE: Temporary Cardiac Pacing -- [Transcutaneous (TCP) / Transvenous (TVP)]
+INDICATION: [Complete AV block / Mobitz II / Symptomatic sinus arrest / Overdrive pacing]
+ACCESS & HARDWARE (if TVP):
+- Vein: [Right Internal Jugular (preferred) / Left Subclavian / Femoral] under real-time US
+- Sheath: ___ Fr introducer; Catheter: [5 Fr / 6 Fr] balloon-tipped bipolar pacing wire
+- Guidance: [Intracardiac ECG / Bedside TTE / Fluoroscopy]; Depth secured at ___ cm
+- Confirmation: LBBB pattern with superior axis on 12-lead ECG + post-procedure CXR/LUS
+PROGRAMMING & CAPTURE VERIFICATION:
+- Mode: [Demand VVI (standard) / Asynchronous VOO (temporary interference only)]
+- Rate: ___ bpm
+- Capture Threshold: ___ mA  --> Programmed Output (2--3x TVP / +10--25% TCP): ___ mA
+- Intrinsic R-Wave Amplitude: ___ mV --> Programmed Sensitivity (1/2 to 1/3 R-wave): ___ mV
+- MECHANICAL CAPTURE VERIFIED (MANDATORY):
+  [ ] Right femoral pulse matches paced rate (___/min)
+  [ ] Arterial line / SpO2 plethysmography 1:1 synchronized
+  [ ] Subcostal TTE confirms ventricular contraction
+- Analgosedation (mandatory for awake TCP): ___
+TROUBLESHOOTING NOTES: [No failure to capture / No undersensing / No oversensing]
+```
+
+### Pericardiocentesis Note
+
+```text
+PROCEDURE: Echocardiography-Guided Pericardiocentesis & Pigtail Catheter Insertion
+INDICATION: [Cardiac tamponade with shock / Large symptomatic effusion / Purulent suspicion]
+CONTRAINDICATION SCREEN:
+- Stanford Type A aortic dissection excluded: [Yes -- TTE/CT]
+- Post-MI ventricular free-wall rupture excluded: [Yes]
+- Coagulation check: INR ___, Platelets ___ /uL, Anticoagulants held/reversed: ___
+ECHO MAPPING & EXECUTION:
+- Largest/Shallowest Pocket on TTE: [Left Parasternal / Apical / Subxiphoid]
+- Skin-to-pericardium depth: ___ cm; Maximal effusion pocket: ___ cm
+- Sterile prep (2% chlorhexidine), maximal barrier, local lidocaine 1% ___ mL
+- Needle: 18G echo-guided entry; Aspirate appearance: [Serous / Serosanguinous / Hemorrhagic (non-clotting)]
+- AGITATED SALINE MICROBUBBLE TEST: 5 mL agitated saline injected under live TTE ->
+  [Bright hyperechoic cloud confirmed in PERICARDIAL SPACE; NO bubbles in RV]
+- Seldinger J-tip wire -> dilator -> [6 Fr / 8 Fr] multi-hole pigtail catheter secured at ___ cm
+DECOMPRESSION & SPECIMENS:
+- Initial Volume Evacuated: ___ mL (STRICTLY CAPPED <=500--1,000 mL to prevent PDS)
+- Hemodynamic Response: BP ___/___ -> ___/___ mmHg; HR ___ -> ___ bpm; RV collapse resolved on TTE
+- Fluid Sent: Cell count/diff, protein, LDH, glucose, Gram stain/culture, AFB/GeneXpert/ADA, cytology
+- Ongoing Plan: Closed gravity/intermittent drainage; remove when <25--50 mL/24 h + repeat TTE.
+```
+
+### Invasive Lines & Post-Cath Note
+
+```text
+PROCEDURE / ASSESSMENT: [Arterial Line / PA Swan--Ganz Catheter / Post-Cath Access Audit]
+A. ARTERIAL LINE:
+- Site: [Right Radial (mandatory if VA-ECMO!) / Left Radial / Femoral]; 20G US-guided cannulation
+- Leveling & Zeroing: Transducer leveled to phlebostatic axis (4th ICS mid-axillary line); bag 300 mmHg
+- Square-Wave Fast-Flush Test: [Optimally damped (1.5--2 oscillations) / Underdamped / Overdamped]
+B. SWAN--GANZ HEMODYNAMIC PROFILE (if placed):
+- Depth: ___ cm; Balloon deflated after PCWP measurement [Confirmed]
+- RAP/CVP: ___ mmHg | PASP/PADP (mPAP): ___/___ (___) mmHg | PCWP: ___ mmHg
+- CO (Fick/TD): ___ L/min | CI: ___ L/min/m2 | SVR: ___ dynes*s/cm5
+- CPO: ___ W (threshold <0.6 W) | PAPi: ___ (threshold <0.9--1.0)
+C. POST-CATHETERIZATION ACCESS CHECK:
+- Radial (TR Band): Patent hemostasis verified via reverse Barbeau plethysmography [Yes]; Air ___ mL
+- Femoral: Groin flat/soft [Yes/No]; Distal DP/PT pulses intact [Yes/No];
+  Flank/back pain or unexplained Hb drop (Retroperitoneal bleed screen): [Absent / SUSPECTED -> Stat CT]
+```
+
+:::
+
+During unstable bradycardia, clinicians often confuse pacing spikes on telemetry with effective perfusion or misdiagnose sensing malfunctions. The rapid troubleshooting algorithm below (@fig-pacing-quick-workflow) anchors immediate bedside execution for both TCP and TVP.
+
+```{mermaid}
+%%| label: fig-pacing-quick-workflow
+%%| fig-cap: "Rapid bedside execution and troubleshooting workflow for temporary cardiac pacing (TCP and TVP), anchored by the mandatory mechanical capture verification gate."
+flowchart LR
+  A["Unstable Bradycardia<br/>Start TCP or TVP<br/>Demand VVI Mode"] --> B["Check ECG Spike<br/>and Wide QRS<br/>Electrical Capture"]
+  B --> C{"Mechanical Capture?<br/>Right Femoral Pulse<br/>A-Line or Pleth"}
+  C -->|"Yes 1 to 1 Match"| D["Set Safety Margin<br/>TCP +10 to 25 pct<br/>TVP 2 to 3x Threshold"]
+  C -->|"No Pulse Match<br/>False Capture"| E["Increase Output mA<br/>Reposition AP Pads<br/>Prepare Urgent TVP"]
+  D --> F{"Monitor Malfunction<br/>on Telemetry?"}
+  F -->|"Spikes on T Wave<br/>Undersensing"| G["Lower mV Number<br/>Make More Sensitive<br/>Check Lead Position"]
+  F -->|"No Spikes Fired<br/>Oversensing"| H["Raise mV Number<br/>Less Sensitive or VOO<br/>Eliminate Noise"]
+```
+
+## Step-by-Step Procedural Compendium (Part A): Electrical and Pericardial Interventions {#sec-cardiology-proc-part-a}
+
+### Synchronized Electrical Cardioversion and Asynchronous Defibrillation
+
+#### Indications and Contraindications
+**Synchronized cardioversion** is the immediate first-line therapy for any patient with an organized tachyarrhythmia **with a palpable pulse** accompanied by acute hemodynamic instability: hypotension (`SBP <90 mmHg` or shock), altered mental status, ischemic chest pain, or acute pulmonary edema [@brugada_2020; @zeppenfeld_2022; @panchal_2020]. It is also performed electively for rhythm control of persistent AF or atrial flutter after thromboembolic risk clearance. **Asynchronous defibrillation** is strictly reserved for **pulseless VF**, **pulseless VT**, and **polymorphic VT** (such as torsades de pointes), where irregular QRS morphology prevents reliable R-wave synchronization.
+
+Relative or absolute contraindications to elective synchronized cardioversion include **sinus tachycardia** (never shock physiologic compensation for sepsis, hypovolemia, or pulmonary embolism), **digitalis toxicity** (risk of refractory VF), **multifocal atrial tachycardia** (automaticity rather than reentry), and **AF or atrial flutter lasting `>=48 hours` (or unknown duration)** without either `>=3 weeks` of uninterrupted therapeutic anticoagulation or a transesophageal echocardiogram (TEE) ruling out left atrial appendage thrombus. In life-threatening hemodynamic collapse, however, instability overrides the 48-hour rule: perform immediate synchronized cardioversion while initiating parenteral anticoagulation (intravenous unfractionated heparin or low-molecular-weight heparin) simultaneously, followed by at least 4 weeks of oral anticoagulation.
+
+#### Equipment, Pad Vector, and Energy Selection
+Prepare a biphasic defibrillator with 3-lead ECG monitoring cables (distinct from or integrated with adhesive pads), self-adhesive defibrillation pads, suction, bag-valve-mask (BVM), supplemental oxygen, waveform capnography if available, and reversal/resuscitation drugs. Clip dense chest hair rather than shaving (micro-abrasions increase burns) and wipe away diaphoresis or nitroglycerin patches.
+
+Position adhesive pads in the **antero-posterior (AP)** configuration whenever feasible---particularly for **AF** (where AP placement yields superior first-shock conversion compared with AL) [@schmidt_2021] and in patients with a **CIED** (maintaining `>=8 cm` separation from the generator). If supine resuscitation precludes turning the patient, use standard **antero-lateral (AL)** placement (right infraclavicular sternum and left mid-axillary line at V6 level). Recommended initial biphasic energies are summarized in @tbl-electrical-settings.
+
+: Recommended Biphasic Energy, Mode, and Anticoagulation Rules for Bedside Electrical Cardioversion and Defibrillation. {#tbl-electrical-settings .striped .hover tbl-colwidths="[22,14,16,20,28]"}
+
+| Rhythm / Clinical State | Defibrillator Mode | Initial Biphasic Energy | Preferred Pad Position | Key Safety and Anticoagulation Rule |
+|---|---|---|---|---|
+| **Atrial Fibrillation (with pulse)** | **SYNC ON**^a^ | 120--200 J (200 J max-first reasonable) | **Antero-Posterior (AP)** | If `>=48 h` or unknown: 3 wk OAC or TEE first (unless unstable -> immediate shock + IV UFH) |
+| **Atrial Flutter / Reentrant SVT (with pulse)** | **SYNC ON**^a^ | 50--100 J | AP or Antero-Lateral | Escalate stepwise if shock 1 fails; treat flutter under exact same OAC rule as AF |
+| **Monomorphic VT (with pulse)** | **SYNC ON**^a^ | 100 J (100--150 J) | AP or Antero-Lateral | If patient loses pulse or deteriorates to VF, turn **SYNC OFF** immediately |
+| **Polymorphic VT / Torsades (unstable)** | **ASYNC (Defib)** | 200 J (device max) | Antero-Lateral or AP | Cannot sync reliably to varying QRS axes; give IV magnesium 2 g after shock |
+| **Ventricular Fibrillation / Pulseless VT** | **ASYNC (Defib)** | 200 J (120--200 J BTE/RLB) | Antero-Lateral (AP if refractory) | Resume chest compressions immediately after shock; never delay for intubation |
+
+^a^ Verify that synchronization markers appear on every R wave and **explicitly re-press SYNC before any second or third shock**, as most defibrillators default back to asynchronous mode immediately after discharge.
+
+#### Procedural Sedation and Execution Sequence
+Unless the patient is obtunded or peri-arrest, brief deep sedation is mandatory to prevent severe pain and psychological trauma. **Etomidate (0.1--0.15 mg/kg IV)** is favored in hypotensive or heart-failure patients because it preserves sympathetic tone and arterial blood pressure; **propofol (0.5--1.0 mg/kg IV titrated)** provides rapid amnesia in normotensive elective cases; and **fentanyl (25--50 mcg IV) plus low-dose midazolam (1--2 mg IV)** represents the most widely stocked combination across Indonesian district hospitals.
+
+1. Attach separate ECG leads and apply adhesive pads firmly.
+2. Press **SYNC** and inspect the monitor: confirm a dedicated triangle or dot sits cleanly on the **peak of every R wave** (not on tall T waves; change monitoring lead or adjust gain if sensing is double-counted).
+3. Administer titrated sedation while monitoring airway patency and oxygen saturation.
+4. Select biphasic energy, press **CHARGE**, visually clear all personnel and oxygen tubing from the bed ("Clear!"), then **PRESS AND HOLD** the shock button. Expect a brief 0.5--1.5 second pause while the capacitor waits for the next R wave.
+5. Reassess the monitor and palpable pulse immediately. If the arrhythmia persists, **re-press SYNC** before escalating energy. If R-on-T VF occurs, ensure SYNC is **OFF** and deliver immediate 200 J asynchronous defibrillation.
+
+---
+
+### Temporary Cardiac Pacing: Transcutaneous (TCP) and Transvenous (TVP)
+
+#### Transcutaneous Pacing (TCP): Rapid Bridge in the Emergency Department
+TCP is indicated as an immediate stabilizing bridge for **hemodynamically unstable bradycardia**---especially Mobitz Type II second-degree AV block, complete (third-degree) AV block, atropine-refractory sinus node dysfunction, or post-MI high-grade conduction block [@glikson_2021]. Severe hypothermia (`<30` degrees C) is a relative contraindication because cold myocardium is irritable and prone to pacing-induced VF.
+
+1. **Apply pads and analgosedation:** Place multifunction pads in **AP configuration** (preferable for lower threshold and less muscle artifact) or AL configuration. Because currents `>=50 mA` inflict painful thoracic contractions, administer IV analgesia and sedation (e.g., fentanyl 25--50 mcg plus midazolam 1--2 mg IV, titrated cautiously to blood pressure) in every conscious patient.
+2. **Program Demand Mode and Rate:** Activate **PACER** in **Demand (VVI)** mode (inhibits output when native QRS complexes exceed the set rate, preventing R-on-T competition). Set rate to **60--80 bpm** (typically 70 bpm).
+3. **Titrate Current to Capture:** Increase output gradually from 0 mA in 5--10 mA increments while watching for electrical capture---each narrow vertical pacer spike immediately followed by a wide QRS (`>120 ms`) and a broad, discordant T wave (usually achieved at **50--100 mA**).
+4. **The Golden Rule---Verify Mechanical Capture:** Never stop at the ECG trace. Palpate the **right femoral artery** or **right radial artery** (avoiding the carotid or left arm where chest-wall muscle spasms mimic pulsations), inspect the pulse-oximetry plethysmograph or arterial line waveform for a 1:1 pulse wave matching the paced rate, or place a subcostal echocardiography probe to watch the ventricles contract directly.
+5. **Apply Safety Margin and Transition:** Increase current by **10%--25%** (or +5--10 mA) above capture threshold to prevent intermittent loss of capture, inspect skin for thermal burns if pacing exceeds 30--60 minutes, and immediately prepare for transvenous pacing if prolonged support is anticipated.
+
+#### Transvenous Pacing (TVP): Durable Endocardial Support
+TVP is indicated when TCP fails to achieve mechanical capture, when TCP pain cannot be tolerated, or when temporary pacing is needed for more than a few hours (e.g., complete heart block during acute MI, severe drug toxicity, or endocarditis awaiting permanent pacemaker implantation) [@glikson_2021].
+
+1. **Venous Access:** The **right internal jugular (RIJ) vein** is the anatomical route of choice because it provides a direct, vertical line through the superior vena cava and tricuspid valve straight into the RV apex. The **left subclavian vein** is a favorable second choice due to its natural gentle curve into the RV, whereas femoral access carries higher dislodgement and thrombosis rates (often used in catheterization labs under fluoroscopy). Insert a **6 Fr or 7 Fr introducer sheath** using real-time ultrasound guidance and sterile Seldinger technique.
+2. **Catheter Preparation and Flotation:** Test the 5 Fr or 6 Fr bipolar balloon-tipped pacing wire by inflating its distal balloon with 1.5 mL of air in sterile saline (check for symmetry and absence of leaks), then deflate. Pass the wire through a sterile protective sleeve and advance it through the sheath to **15--20 cm** (just inside the superior vena cava/right atrium).
+3. **Advancement to RV Apex:** Inflate the balloon with 1.5 mL air and lock the valve. Connect the distal (negative/black) electrode to the V1 precordial ECG lead (for blind intracardiac electrogram guidance) or advance under **real-time subcostal/apical TTE or fluoroscopy**. Alternatively, connect the wire to the external pulse generator set at **rate 80 bpm, output 5--10 mA, asynchronous (VOO)** while watching the surface monitor for capture as the tip enters the RV. On intracardiac ECG, right atrial entry shows large inverted P waves; crossing the tricuspid valve yields large positive QRS complexes; contacting the **RV endocardium** produces marked **ST-segment elevation ("current of injury")**.
+4. **Deflate and Confirm:** Once stable RV capture occurs---evidenced on surface 12-lead ECG by a **left bundle branch block (LBBB) morphology** (dominant negative S in V1) with **superior/leftward axis** (confirming RV apical placement; a right bundle branch block pattern warns of inadvertent LV puncture across the septum or coronary sinus placement!)---**immediately deflate the balloon** and lock the sheath sleeve.
+5. **Measure Thresholds and Program Safety Margins:** Determine the **capture threshold** by slowly reducing mA until capture disappears (normal `<1.0--1.5 mA`), then program final output at **2--3 times threshold** (typically 3--5 mA). Next, if an intrinsic escape rhythm exists, measure the **sensing threshold** (increase the mV dial until the sense light stops flashing and pacing spikes compete), then set sensitivity to **1/2 to 1/3 of intrinsic R-wave amplitude** (typically **2.0--3.0 mV**). Obtain a portable chest radiograph and lung ultrasound to confirm apical curve integrity and rule out pneumothorax.
+
+#### Temporary Pacemaker Troubleshooting Matrix
+Three electrical malfunctions dominate ICCU rounds and board examinations (@tbl-pacing-troubleshoot):
+
+: Bedside Troubleshooting Matrix for Temporary Transvenous and Transcutaneous Pacemakers. {#tbl-pacing-troubleshoot .striped .hover tbl-colwidths="[18,22,26,34]"}
+
+| Malfunction | ECG Monitor Signature | Primary Underlying Causes | Immediate Bedside Corrective Action |
+|---|---|---|---|
+| **Failure to Capture** | Pacing spikes fire on time, but **no QRS follows** the spike | Lead dislodgement from RV apex, myocardial ischemia/infarct, hyperkalemia, acidosis, loose cable, low battery, perforation | Immediately **increase output (mA)** to max; check cable connections and battery; treat hyperkalemia/acidosis; roll patient onto **left lateral decubitus** (helps float tip back to RV wall); if unresolved, initiate backup TCP and reposition TVP |
+| **Undersensing (Failure to Sense)** | Pacing spikes fire **inappropriately close to or directly on top of intrinsic QRS/T waves** (**high risk of R-on-T VF!**) | Sensitivity dial set too high (numerically, e.g., 8--10 mV, making pacemaker "blind"), lead dislodgement, small intrinsic R wave, ischemia | **Decrease the mV number** (e.g., from 6 mV down to 1.5--2.0 mV) to make the generator **more sensitive**; check lead contact; turn off temporary pacer temporarily if intrinsic rate is stable |
+| **Oversensing (Failure to Pace)** | **No pacing spikes appear** despite native heart rate falling below programmed rate | Pacemaker mistakes T waves, myopotentials, shivering, or electrocautery noise for native QRS complexes and inhibits output | **Increase the mV number** (e.g., from 0.5 mV up to 3.0 mV) to make the generator **less sensitive**; if severe symptomatic bradycardia persists, switch briefly to **asynchronous (VOO)** mode while fixing noise source |
+
+---
+
+### Echo-Guided Pericardiocentesis
+
+#### Indications and Absolute Contraindications
+Emergent bedside pericardiocentesis is life-saving in **cardiac tamponade** characterized by obstructive shock, pulsus paradoxus (`>10 mmHg`), jugular venous distension, and echocardiographic right atrial systolic collapse or right ventricular diastolic collapse [@roy_2007; @adler_2015]. Semi-urgent drainage is indicated for large symptomatic effusions, suspected purulent bacterial pericarditis, or diagnostic sampling when noninvasive evaluation is inconclusive.
+
+Two diagnoses constitute **absolute contraindications** to percutaneous bedside pericardiocentesis because lowering intrapericardial pressure releases the lifesaving tamponade plug, precipitating catastrophic exsanguination: **Stanford Type A acute aortic dissection** with hemopericardium and **post-myocardial infarction ventricular free-wall rupture** [@adler_2015]. Both demand immediate surgical sternotomy (a tiny, controlled 10--30 mL aspiration solely to restore a perfusing pulse en route to the operating room is a last-ditch bridge only when peri-arrest). Relative contraindications (severe coagulopathy, platelets `<50,000/uL`, posterior loculated effusion) should be corrected before elective drainage but never delay rescue in obstructive shock.
+
+#### Acoustic Route Selection: Why Left Parasternal and Apical Often Outperform Subxiphoid
+Blind landmark-based subxiphoid pericardiocentesis carries a 10%--20% major complication rate and is obsolete wherever ultrasound is available. The landmark Mayo Clinic series of over 1,100 procedures demonstrated that **selecting the puncture site based on real-time TTE---targeting the largest pericardial fluid pocket closest to the skin with no intervening liver, lung, or internal thoracic artery---reduces major complications to `<1.5%`** [@tsang_2002]. Contrary to older textbook dogma, the **left parasternal** and **apical** approaches are frequently shallower, more direct, and safer than the subxiphoid route (@tbl-pericardio-routes) [@osman_2018].
+
+: Comparative Anatomy and Risk Profile of Echocardiography-Guided Pericardiocentesis Access Routes. {#tbl-pericardio-routes .striped .hover tbl-colwidths="[16,28,28,28]"}
+
+| Access Route | Anatomical Entry & Trajectory | Key Advantages | Key Anatomical Hazards |
+|---|---|---|---|
+| **Left Parasternal** | Left 4th or 5th ICS, `<=1 cm` lateral to sternal border (superior rib margin); high-frequency linear probe allows live **in-plane medial-to-lateral** needle tracking | Shallowest skin-to-pericardium distance (`2--4 cm`); direct real-time needle tip visualization; avoids liver and diaphragm [@osman_2018] | **Internal thoracic (mammary) artery** courses 1--2 cm lateral to sternum (stay strictly adjacent to sternal edge or confirm with Color Doppler); left pleural reflection if too lateral |
+| **Apical** | Left 5th--6th ICS, 1 cm lateral to cardiac apex beat (midclavicular/anterior axillary line), aimed toward right shoulder | Most frequently selected in large Mayo Clinic series (`>60%`) [@tsang_2002]; thick LV myocardium resists laceration better than thin RV wall; direct access to anterior-apical pockets | Traverses pleural space (**higher risk of pneumothorax**); avoid intercostal neurovascular bundle by entering over the **superior** rib margin |
+| **Subxiphoid (Subcostal)** | Between xiphoid process and left costal margin, 30--45 degrees to skin (then flattened to 15 degrees), aimed toward left shoulder | Extrapleural trajectory (lowest pneumothorax risk); familiar route when supine resuscitation blocks anterior chest | Deepest path (`6--10 cm`); highest risk of **hepatic laceration, diaphragmatic/phrenic injury, gastric/colonic perforation, and IVC puncture** |
+
+#### Step-by-Step Execution, Agitated-Saline Confirmation, and Safe Evacuation Cap
+1. **Map and Position:** Elevate the head of the bed 30--45 degrees (if blood pressure tolerates) to pool fluid anteriorly and inferiorly. Scan subcostal, parasternal, and apical views to identify a pocket `>=1--2 cm` wide, measure exact skin-to-pericardium depth, and verify no lung or internal thoracic artery crosses the path.
+2. **Asepsis and Local Anesthesia:** Prepare widely with 2% chlorhexidine, drape sterilely, place a sterile probe cover, and infiltrate generous 1% lidocaine down to the pericardial plane.
+3. **Echo-Guided Entry:** Advance an **18-gauge needle** (7--9 cm spinal or pericardiocentesis needle) attached to a 10 mL syringe under continuous gentle negative aspiration and live ultrasound guidance until free fluid returns. Hemorrhagic pericardial fluid usually **does not clot** (defibrinated by cardiac motion) and exhibits a lower hematocrit than venous blood, whereas freshly punctured RV blood clots rapidly---but visual inspection alone is unreliable!
+4. **Mandatory Agitated-Saline Microbubble Confirmation:** Before advancing a guidewire or dilator, stabilize the needle hub securely and attach a three-way stopcock connected to two syringes containing **9 mL normal saline + 1 mL room air**. Vigorously agitate back and forth to create a dense microbubble suspension, then inject **3--5 mL** while watching live TTE:
+   - **Pericardial confirmation:** Immediate bright, hyperechoic microbubble cloud ("rocket flare") swirling **exclusively inside the pericardial sac** around the myocardium. Proceed safely with Seldinger catheterization.
+   - **Intracardiac warning:** Microbubbles instantly opacifying the **right ventricular cavity** and disappearing toward the pulmonary artery. **STOP immediately**---do NOT advance a wire or dilator; slowly withdraw the needle under TTE monitoring.
+5. **Seldinger Pigtail Placement and <=500--1,000 mL Evacuation Cap:** Thread a soft J-tip guidewire into the pericardial space (confirm wire visualization inside the sac on TTE), incise skin minimally, dilate the tract, and advance a **6 Fr or 8 Fr multi-hole pigtail catheter**. Aspirate slowly and **cap initial single-session drainage at `<=500--1,000 mL`** (stopping earlier once blood pressure normalizes and RV diastolic collapse resolves) to prevent PDS [@adler_2015; @prabhakar_2019]. Secure the pigtail to a closed gravity bag for gradual intermittent drainage (200--300 mL every 4--6 h), send fluid for cell count, protein, LDH, Gram stain/culture, AFB/GeneXpert/ADA (vital in TB-endemic Indonesia), and cytology, and remove the drain once output falls to **`<25--50 mL/24 h`** with minimal residual fluid on repeat TTE.
+
+## Step-by-Step Procedural Compendium (Part B): Invasive Hemodynamics, MCS Basics, and Post-Cath Hemostasis {#sec-cardiology-proc-part-b}
+
+### Arterial Line Cannulation and Dynamic Quality Control
+
+Indwelling arterial catheterization provides beat-to-beat blood pressure monitoring and serial blood gas sampling during cardiogenic shock, escalating vasopressor therapy, hypertensive emergencies, and mechanical circulatory support. **Radial artery cannulation** is preferred due to superficial anatomy, easy compressibility, and dual palmar arch perfusion; **femoral artery cannulation** is selected in severe vasoconstriction or shock when peripheral radial pulses vanish (or when central aortic pressure fidelity is required). Note that in peripheral VA-ECMO, the **right radial artery** is mandatory to monitor cerebral/coronary oxygenation.
+
+1. **Pre-Procedure Vascular Check:** Confirm vessel patency and caliber using a high-frequency linear ultrasound probe; routine manual **Allen's test** has poor predictive accuracy and should not be relied upon in isolation [@jarvis_2000]. Avoid sites with local infection, severe peripheral arterial disease, or ipsilateral dialysis arteriovenous fistulas.
+2. **Ultrasound-Guided Seldinger Cannulation:** Hyperextend the wrist gently (30--45 degrees) over a rolled towel, prep with 2% chlorhexidine, inject 0.5--1 mL 1% lidocaine superficially (avoid compressing the artery), and puncture the radial artery at 30--45 degrees using a **20-gauge integrated wire-catheter kit** under dynamic short-axis or in-plane ultrasound visualization. Upon brisk pulsatile flash, drop the angle to 15 degrees, advance 1--2 mm further so the entire bevel enters the lumen, thread the guidewire smoothly (never force against resistance), and advance the catheter over the wire.
+3. **Level, Zero, Pressurize, and Square-Wave Test:** Connect to short, stiff saline-filled pressure tubing pressurized to **300 mmHg**. Mount the transducer strictly at the **phlebostatic axis (4th ICS, mid-axillary line)**, open the stopcock to atmospheric air, press **ZERO**, close to air, and immediately perform a **square-wave fast-flush test** (@fig-arterial-square-wave). Re-level whenever bed height changes, and inspect distal fingertips every shift for blanching, coolness, or delayed capillary refill.
+
+### Pulmonary Artery Catheter (Swan--Ganz) Insertion and Hemodynamic Profiling
+
+Although abandoned as a routine tool in undifferentiated ICU sepsis, complete hemodynamic profiling with a **7 Fr balloon-tipped pulmonary artery (Swan--Ganz) catheter** has experienced a major renaissance in **cardiogenic shock**, mixed shock, severe pulmonary hypertension, and pre-transplant/MCS titration [@garan_2020; @marino].
+
+#### Flotation Mechanics and Sequential Waveform Recognition
+Using a sterile sleeve through an **8.5 Fr introducer sheath** (preferably **right internal jugular** or **left subclavian vein**), flush all lumens, zero the distal PA port to the phlebostatic axis, and advance the catheter to **15--20 cm** until an undulating right atrial waveform appears. Inflate the distal balloon with **1.5 mL of air** (never fluid; never advance with the balloon deflated, and never withdraw with the balloon inflated!) and float smoothly with venous blood flow while tracking the four sequential pressure signatures (@fig-pac-pericardial-mechanics, Panel A):
+
+1. **Right Atrium (RA / CVP, depth 15--20 cm):** Mean `0--8 mmHg`; *a*, *c*, *v* waves with *x* and *y* descents.
+2. **Right Ventricle (RV, depth 25--35 cm):** Systolic `15--30 mmHg`, diastolic `0--8 mmHg`; steep systolic upstroke, diastolic dip near zero, **no dicrotic notch**. Watch telemetry closely for ventricular ectopy or RBBB (especially hazardous if baseline LBBB exists, which can trigger complete heart block!).
+3. **Pulmonary Artery (PA, depth 40--45 cm):** Systolic `15--30 mmHg`, diastolic `8--15 mmHg` (mean `10--20 mmHg`); unmistakable **diastolic step-up** and crisp **dicrotic notch** from pulmonic valve closure.
+4. **Pulmonary Capillary Wedge Pressure (PCWP / PAWP, depth 45--50 cm):** Mean `6--12 mmHg`; balloon occludes a lobar pulmonary artery branch, creating a static fluid column reflecting downstream left atrial pressure. **Measure PCWP strictly at end-expiration** (when pleural pressure is closest to zero, regardless of spontaneous vs. positive-pressure ventilation) and **immediately deflate the balloon** to prevent pulmonary infarction.
+
+#### Critical Pitfalls: When PCWP Does NOT Equal LVEDP
+A classic clinical and board trap is equating PCWP blindly with left ventricular end-diastolic pressure (LVEDP). PCWP significantly **overestimates** true LVEDP in **mitral stenosis** (diastolic transmitral gradient), **acute severe mitral regurgitation** (giant systolic *v* waves distort mean PCWP---read the end-diastolic *a* wave or trough instead!), **high PEEP (`>10 cmH2O`)** when the catheter tip sits in West lung zones 1 or 2 (alveolar pressure exceeds pulmonary venous pressure), **pulmonary veno-occlusive disease**, and **cor triatriatum**. Conversely, PCWP **underestimates** LVEDP in **acute severe aortic regurgitation** (premature mitral valve closure) and markedly stiff, noncompliant ventricles with vigorous atrial contraction (*a*-wave end-diastolic jump).
+
+: Hemodynamic Shock Profiles Derived from Invasive Pulmonary Artery Catheterization [@nohria_2003; @marino]. {#tbl-shock-profiles .striped .hover tbl-colwidths="[18,12,13,13,16,28]"}
+
+| Shock Phenotype | RAP / CVP (mmHg) | PCWP (mmHg) | Cardiac Index (L/min/m^2^) | SVR (dynes*s/cm^5^) | Signature Bedside Distinction |
+|---|---|---|---|---|---|
+| **Cardiogenic (LV-Dominant)** | `>10` | **`>18`** | **`<2.2`** | `>1,200` (High) | Cold & wet; `CPO <0.6 W`; low `SvO2 (<60%)` |
+| **Cardiogenic (RV-Dominant)** | **`>15`** | `<15` (Low/Normal) | **`<2.2`** | `>1,200` (High) | **`RAP/PCWP >0.86`**; **`PAPi <0.9--1.0`**; clear lungs |
+| **Hypovolemic / Hemorrhagic** | **`<4`** | **`<8`** | `<2.2` | `>1,200` (High) | Empty chambers; collapsed IVC; brisk preload response |
+| **Distributive (Septic / Vasoplegic)** | `<8` (variable) | `<12` (variable) | `>2.5--4.0` (High/Normal) | **`<800` (Low)** | Warm periphery early; high/normal `SvO2` |
+| **Obstructive (Tamponade)** | **`>15`** | **`>15`** | `<2.2` | `>1,200` (High) | **Diastolic pressure equalization** (`RAP = RVEDP = PADP = PCWP`) |
+
+---
+
+### Essentials of Temporary Mechanical Circulatory Support (MCS) for the Internist
+
+While device deployment occurs in the catheterization laboratory or operating room, the internist and ICCU physician manage daily troubleshooting, anticoagulation, hemodynamic titration, and complication rescue for the three core temporary MCS platforms (@tbl-mcs-comparison).
+
+: Comparative Bedside Guide to Temporary Mechanical Circulatory Support Platforms (IABP vs. Impella vs. Peripheral VA-ECMO) [@sigakis_2018; @rao_2025]. {#tbl-mcs-comparison .striped .hover tbl-colwidths="[16,22,16,22,24]"}
+
+| MCS Platform | Mechanism & Hemodynamic Timing | CO Augmentation & LV Load Effect | Absolute Contraindications | Signature Bedside Complications & Monitoring |
+|---|---|---|---|---|
+| **Intra-Aortic Balloon Pump (IABP)** | 30--50 mL helium balloon in descending thoracic aorta (tip 2 cm distal to left subclavian artery); **inflates at dicrotic notch** (diastole -> boosts coronary perfusion), **deflates just before systole** (reduces LV afterload) | Modest CO boost (`+0.5--1.0 L/min`); **decreases LV afterload** and myocardial O~2~ demand | **Moderate-to-severe aortic regurgitation** (diastolic inflation worsens LV regurgitant overload); **aortic dissection**; severe aortoiliac disease | Limb ischemia (check left radial pulse for proximal migration & pedal pulses); thrombocytopenia; **blood in helium tubing = balloon rupture -> STOP immediately & remove!** |
+| **Impella (CP / 5.5 Microaxial Pump)** | Catheter-mounted microaxial Archimedes screw across aortic valve continuously aspirating blood from LV and expelling into ascending aorta | Robust CO (`3.5--5.5 L/min`); **directly unloads LV volume, pressure, and wall stress** | **Mobile LV apical thrombus**; **mechanical aortic valve**; severe aortic stenosis/regurgitation; VSR (risk of right-to-left shunting) | **Hemolysis** (rising LDH, plasma-free Hb, dark urine -> check echo position); **suction alarms** (hypovolemia or RV failure); migration out of LV; vascular bleeding |
+| **Peripheral VA-ECMO** | Venous cannula drains RA/IVC through oxygenator/centrifugal pump and returns oxygenated blood retrogradely via **femoral arterial cannula** | Full cardiopulmonary support (`4.0--6.0+ L/min`); **INCREASES LV afterload** (retrograde aortic flow risks LV distension & pulmonary edema!) | Unrepaired aortic dissection; severe aortic regurgitation; irreversible multi-organ/neurologic futility | **Harlequin (North--South) Syndrome** (**MANDATORY right radial A-line & right-hand SpO~2~!**); **LV distension** (needs venting via IABP/Impella/atrial septostomy); leg ischemia (requires distal perfusion cannula) |
+
+---
+
+### Post-Catheterization Vascular Access Hemostasis and Complication Management
+
+Following diagnostic coronary angiography or percutaneous coronary intervention (PCI), vascular access complications remain a leading cause of preventable post-procedural morbidity [@byrne_2023; @rao_2025].
+
+#### Radial Access: Patent Hemostasis with the TR Band
+Transradial access reduces major bleeding and mortality compared with transfemoral access, yet excessive wrist compression causes **radial artery occlusion (RAO)** in up to 10% of cases, eliminating the artery for future PCI, CABG conduits, or dialysis fistulas. The **patent hemostasis protocol** drops RAO incidence below 1% [@pancholy_2008]:
+
+1. Apply the inflatable pneumatic compression wristband (**TR Band**) centered over the arteriotomy (2 mm proximal to skin puncture) and inflate with 13--15 mL of air while withdrawing the radial sheath.
+2. Perform the **reverse Barbeau test**: place a pulse-oximetry probe on the ipsilateral **thumb or index finger**, manually occlude the **ulnar artery**, and slowly deflate the TR Band 1 mL at a time until a pulsatile plethysmographic waveform reappears (confirming anterograde radial blood flow). If slight oozing occurs, re-inject just 1--2 mL to stop bleeding while preserving plethysmographic pulsatility.
+3. Deflate gradually per institutional protocol (typically 2--3 mL every 30--60 minutes starting at 2 hours) and remove once hemostasis is complete. Never apply tight circumferential gauze wraps above the TR Band.
+
+#### Femoral Access: Recognizing Hidden Catastrophes
+Following transfemoral sheath removal (once activated clotting time falls `<150--180 s` or using a vascular closure device), patients remain flat for 2--6 hours with frequent groin, flank, and distal pedal pulse checks. Four distinct femoral complications require immediate bedside differentiation:
+
+- **Superficial Groin Hematoma:** Localized, palpable, tender mass over the puncture site without hemodynamic collapse; manage with sustained manual compression proximal to the arteriotomy, serial border marking with a skin pen, and hemoglobin trend.
+- **Retroperitoneal Hematoma (Life-Threatening!):** Caused by a **high femoral puncture above the inguinal ligament** (entering the external iliac artery, where no underlying femoral head exists to compress against!). Blood dissects silently into the retroperitoneum, leaving the **anterior groin deceptively flat and soft** while the patient develops sudden **severe ipsilateral flank, lower-back, or lower-quadrant abdominal pain, unexplained hypotension, tachycardia, diaphoresis, and a rapid hemoglobin drop (`>2--3 g/dL`) 2--4 hours post-PCI** [@ellis_2006].
+- **Femoral Pseudoaneurysm (PSA):** Contained arterial wall disruption communicating with a false sac via a narrow neck; presents hours to days post-PCI as a painful, expanding **pulsatile groin mass with a harsh systolic bruit**. Duplex Color Doppler demonstrates classic bidirectional **"yin-yang" swirling flow** within the sac and a "to-and-fro" spectral pattern in the neck.
+- **Arteriovenous (AV) Fistula:** Simultaneous puncture of the femoral artery and adjacent vein produces a **continuous machinery-like systolic/diastolic bruit** and palpable thrill; small fistulas often close spontaneously, whereas large high-flow fistulas cause limb ischemia or high-output heart failure requiring covered stenting or surgical ligation.
+
+## Quantitative Bedside Cardiology Procedures: Four Worked Equations {#sec-cardiology-proc-calculations}
+
+Numbers acquired at the bedside mean nothing until converted into physiological indices that drive action. Master the four core equations below for ICCU rounds and PAPDI/ABIM examinations.
+
+### Worked Equation 1: Fick Cardiac Output, Cardiac Power Output (CPO), and Pulmonary Artery Pulsatility Index (PAPi)
+
+**Clinical Scenario:** A 65-year-old man (BSA `1.70 m^2`, estimated $VO_2 = 125 \times 1.70 = 212.5\text{ mL/min}$) with acute inferior-posterior STEMI develops cardiogenic shock. Swan--Ganz catheterization and arterial/mixed venous blood gases yield: $\text{Hb} = 11.0\text{ g/dL}$, $\text{SaO}_2 = 0.95$ (95%), $\text{SvO}_2 = 0.50$ (50%), $\text{MAP} = 62\text{ mmHg}$, $\text{PASP} = 34\text{ mmHg}$, $\text{PADP} = 22\text{ mmHg}$, and $\text{RAP} = 16\text{ mmHg}$.
+
+**Step 1 -- Fick Cardiac Output ($\text{CO}$):**
+$$\text{CO} = \frac{VO_2}{1.34 \times \text{Hb} \times (\text{SaO}_2 - \text{SvO}_2) \times 10}$$
+$$\text{CO} = \frac{212.5}{1.34 \times 11.0 \times (0.95 - 0.50) \times 10} = \frac{212.5}{66.33} = 3.20\text{ L/min}$$
+
+**Step 2 -- Cardiac Power Output ($\text{CPO}$):**
+$$\text{CPO (Watts)} = \frac{\text{MAP} \times \text{CO}}{451} = \frac{62 \times 3.20}{451} = \frac{198.4}{451} = 0.44\text{ W}$$
+
+**Step 3 -- Pulmonary Artery Pulsatility Index ($\text{PAPi}$):**
+$$\text{PAPi} = \frac{\text{PASP} - \text{PADP}}{\text{RAP}} = \frac{34 - 22}{16} = \frac{12}{16} = 0.75$$
+
+**Bedside Interpretation:** A **$\text{CPO} < 0.6\text{ W}$** is the strongest single hemodynamic predictor of in-hospital mortality in cardiogenic shock and signals an urgent trigger for temporary MCS escalation [@fincke_2004]. Simultaneously, a **$\text{PAPi} < 0.9\text{--}1.0$** proves severe right ventricular failure [@korabathina_2012]. Placing an isolated LV Impella CP without accounting for this failing RV will trigger immediate suction alarms; this patient needs RV-directed support (volume optimization, inotropes, inhaled pulmonary vasodilators, or biventricular/VA-ECMO support).
+
+---
+
+### Worked Equation 2: Temporary Pacemaker Output Safety Margin and Sensitivity Window
+
+**Clinical Scenario:** Following RIJ transvenous pacemaker insertion for complete AV block, reducing the output dial loses RV capture at **1.5 mA**. During a brief escape rhythm, the patient's intrinsic ventricular R-wave amplitude measures **6.0 mV**.
+
+**Step 1 -- Output Safety Margin ($2\text{--}3\times$ Capture Threshold):**
+$$\text{Target Output} = (2\text{ to }3) \times 1.5\text{ mA} = 3.0\text{--}4.5\text{ mA} \quad (\text{set } 4.0\text{--}5.0\text{ mA})$$
+
+**Step 2 -- Sensitivity Window ($1/3$ to $1/2$ of Intrinsic R-Wave Amplitude):**
+$$\text{Target Sensitivity} = \frac{6.0\text{ mV}}{3}\text{ to }\frac{6.0\text{ mV}}{2} = 2.0\text{--}3.0\text{ mV}$$
+
+**Bedside Interpretation:** Programming output to **4.5 mA** guarantees uninterrupted capture even if local endocardial edema raises the threshold overnight. Programming sensitivity to **2.5 mV** places the detection "fence" high enough to ignore low-amplitude T waves and skeletal myopotentials (preventing **oversensing**), yet low enough to reliably detect every 6.0 mV intrinsic R wave (preventing **undersensing** and R-on-T VF).
+
+---
+
+### Worked Equation 3: Arterial Line Hydrostatic Leveling Error
+
+**Clinical Scenario:** During an ICCU bed transfer, a nurse lowers the patient's mattress but forgets to lower the arterial pressure transducer pole; the transducer now hangs **20 cm below** the patient's 4th ICS mid-axillary line (phlebostatic axis). The monitor displays **BP 102/58 mmHg (MAP 73 mmHg)**.
+
+**Hydrostatic Offset Formula:**
+$$\Delta P_{\text{error}} (\text{mmHg}) = \frac{\Delta h_{\text{cm}}}{1.36} \approx 7.4\text{ mmHg per } 10\text{ cm}$$
+$$\Delta P_{\text{error}} = +\frac{20\text{ cm}}{1.36} = +14.7\text{ mmHg} \quad (\text{falsely elevated!})$$
+$$\text{True MAP} = 73 - 14.7 = 58.3\text{ mmHg}$$
+
+**Bedside Interpretation:** A 20 cm downward transducer error adds **+14.7 mmHg** to every pressure reading, disguising true refractory shock (**MAP 58 mmHg**) as a falsely reassuring MAP of 73 mmHg. Always re-level to the phlebostatic axis before adjusting vasopressors.
+
+---
+
+### Worked Equation 4: Echo-Guided Pericardiocentesis Safe Evacuation Cap and Drain Removal Rule
+
+**Clinical Scenario:** A patient with a large circumferential malignant pericardial effusion (estimated total volume 1,600 mL) presents in tamponade (BP 78/50 mmHg, HR 128 bpm).
+
+1. **Initial Evacuation Cap:** Drain slowly in 50 mL aliquots and **stop initial rapid aspiration at `<=500--1,000 mL`** (or earlier once SBP `>100 mmHg`, HR slows, and RV diastolic collapse disappears on TTE). Even **100--250 mL** typically eliminates shock physiology by descending the vertical limb of the pericardial P--V curve (@fig-pac-pericardial-mechanics, Panel B).
+2. **Staged Pigtail Decompression:** Connect the 6--8 Fr pigtail catheter to closed gravity/intermittent drainage, releasing 200--300 mL every 4--6 hours over the next 24--48 hours.
+3. **Safe Drain Removal Criterion:** Remove the pericardial catheter when 24-hour output falls below **`25--50 mL/24 h`** AND bedside TTE confirms no significant residual or loculated effusion [@adler_2015].
+
+## Acute Procedural Complication Rescue Protocols {#sec-cardiology-proc-rescue}
+
+Rapid recognition and disciplined mechanical rescue convert potentially fatal procedural mishaps into survivable events.
+
+### Right Ventricular or Coronary Perforation During Pericardiocentesis
+If the agitated-saline bubble test fills the right ventricular chamber or pulsatile clotting bright-red blood surges with worsening hypotension:
+
+- **Small 18G Needle Only:** Do **NOT** advance a guidewire or dilator. Withdraw the needle slowly under live TTE visualization, reverse anticoagulation if present, and monitor closely with serial echocardiography over the next 15--30 minutes; small muscular needle punctures usually seal spontaneously.
+- **Large Dilator or 6--8 Fr Sheath Already Inside the RV:** **DO NOT pull the sheath out blindly!** Removing a wide catheter from a beating right ventricle creates an uncontrolled laceration that causes lethal hemopericardium within seconds. **Leave the sheath securely in place as a mechanical plug**, clamp it, type and crossmatch packed red blood cells (PRBCs), reverse heparin/anticoagulants, and activate **emergent cardiothoracic surgery** for operative repair.
+
+### Pericardial Decompression Syndrome (PDS)
+Suspect PDS whenever a patient develops acute respiratory distress, crackles, hypoxemia, and sudden hypotension (cardiogenic shock with new LV or RV systolic dysfunction on TTE) anywhere from **minutes to 48 hours after rapid drainage of a large pericardial effusion** (especially `>1,000 mL`) [@prabhakar_2019]. Exclude recurrent tamponade or pneumothorax immediately with bedside TTE and lung ultrasound. Treatment is intensive hemodynamic support: initiate **inotropes** (dobutamine or milrinone) paired with **norepinephrine** to sustain perfusion pressure, apply noninvasive ventilation (NIV) or cautious endotracheal intubation (avoid excessive PEEP if RV failure predominates), administer gentle loop diuresis once MAP stabilizes, and escalate to temporary MCS if shock is refractory. Most patients recover baseline ventricular function within 1--2 weeks if supported through the acute storm.
+
+### Post-Catheterization Femoral Retroperitoneal Hematoma and Pseudoaneurysm
+- **Retroperitoneal Hematoma Rescue:** Immediately upon suspecting retroperitoneal hemorrhage (flank/back pain + shock + falling Hb despite a flat groin): (1) **stop all heparin, GP IIb/IIIa inhibitors, and anticoagulants**; (2) administer **protamine sulfate** for recent UFH; (3) insert two large-bore IVs and initiate aggressive crystalloid and **PRBC resuscitation**; (4) obtain a **stat contrast-enhanced CT abdomen/pelvis** (if hemodynamically safe) to localize active arterial extravasation; and (5) summon interventional cardiology/radiology or vascular surgery for **endovascular covered stent-graft placement or coil embolization** (preferred over open laparotomy whenever feasible) [@ellis_2006].
+- **Femoral Pseudoaneurysm Rescue:** Confirm size, neck width, and "yin-yang" Doppler flow on vascular ultrasound. Small asymptomatic PSAs (`<2 cm`) may be observed with repeat ultrasound in 1--2 weeks. Symptomatic or larger PSAs (`>2--3 cm`) with a narrow neck are treated first-line with **ultrasound-guided percutaneous thrombin injection** (achieving `>95%` instant thrombosis; check distal pedal pulses before and after to rule out distal embolization). Wide-necked PSAs, infected PSAs, or those causing skin necrosis or femoral nerve compression require **urgent surgical repair**.
+
+### Harlequin (North--South) Syndrome on Peripheral VA-ECMO
+When right-hand $\text{SpO}_2$ drops below 88% or right radial $\text{PaO}_2$ falls `<60 mmHg` while lower-limb oxygenation reads 99%:
+
+1. Immediately maximize native lung oxygenation: increase ventilator $\text{FiO}_2$ to 1.0, optimize PEEP, suction airways, perform lung ultrasound to diagnose pneumothorax or pulmonary edema, and initiate aggressive diuresis or ultrafiltration.
+2. Cautiously increase VA-ECMO blood flow to push the aortic watershed zone more proximally---while vigilantly monitoring pulse pressure and TTE for worsening **LV distension** (loss of aortic valve opening).
+3. If upper-body hypoxemia persists, escalate to the ECMO team for reconfiguration to **veno-arteriovenous (V-AV) ECMO** (splitting a portion of oxygenated arterial return into an internal jugular venous cannula to oxygenate blood crossing the pulmonary circuit) or conversion to central/axillary arterial cannulation.
+
+## Complex Clinical Scenarios, Special Populations, and Indonesian ICU/ED Pitfalls {#sec-cardiology-proc-pitfalls}
+
+### Cardioversion in Patients with Permanent Pacemakers or ICDs
+Electrical shocks delivered directly over an implanted pulse generator can reset device programming to backup VVI mode, deplete the battery, or induce thermal injury at the lead-tip endocardial interface causing acute **exit block (loss of capture)**. Always apply pads in the **antero-posterior (AP)** position at least **`>=8 cm`** away from the generator, use the lowest effective biphasic energy (or standard AP biphasic protocol), keep a magnet and external pacing/defibrillation readiness at the bedside, and mandate **formal CIED interrogation immediately after cardioversion** (and again at 4--6 weeks) to verify pacing thresholds and sensing [@glikson_2021].
+
+### Preventing Radial Artery Occlusion and Pulmonary Artery Rupture
+Two iatrogenic vascular injuries are almost 100% preventable with disciplined technique. First, post-catheterization or post-arterial-line **radial artery spasm and thrombosis** are minimized by using ultrasound-guided single-wall puncture, administering intra-arterial vasodilators during PCI, and strictly applying **patent hemostasis** with a TR Band verified by reverse Barbeau plethysmography [@pancholy_2008]. Second, **pulmonary artery rupture** during Swan--Ganz catheterization carries `>50%` mortality from massive endobronchial hemorrhage. Prevent it by adhering to three ironclad rules: (1) **never leave the balloon inflated** after measuring PCWP; (2) **never pull the catheter backward with the balloon inflated**; and (3) **never inflate the balloon against resistance** or over-inflate past 1.5 mL (if PCWP appears with `<1.0 mL` air, the catheter tip is migrated too far distally---deflate and pull back 2--3 cm immediately!). If sudden frank hemoptysis erupts, place the patient affected-side down, reverse anticoagulation, protect the airway with selective intubation or a bronchial blocker, and call interventional radiology/thoracic surgery urgently.
+
+### The Five Most Dangerous Bedside Cardiology Procedural Pitfalls in Indonesian EDs and ICCUs
+
+Across Indonesian Type A and Type B hospitals, biphasic defibrillators with TCP capability, bedside echocardiography, arterial line kits, and radial/femoral catheterization laboratories are widely accessible under BPJS coverage, whereas **Impella, VA-ECMO, and routine Swan--Ganz catheters** remain concentrated in national and regional referral heart centers (such as PJNHK Harapan Kita and major RSUPN teaching hospitals). Consequently, every Indonesian internist must achieve absolute mastery over cardioversion, TCP, echo-guided pericardiocentesis, arterial lines, and post-cath hemostasis while actively guarding against five recurrent real-world traps:
+
+::: {.callout-warning title="Five High-Mortality Bedside Cardiology Pitfalls in Indonesian EDs & ICCUs"}
+1. **The TCP False-Capture Illusion:** Seeing regular pacing spikes followed by wide pseudo-QRS polarization waves at 70/min on the monitor while the chest wall twitches, and assuming perfusion is restored---when the **right femoral pulse remains 28/min** and the patient silently progresses to cardiac arrest. *Fix:* Never trust the monitor; verify mechanical capture at the right femoral pulse, arterial line, or subcostal echo.
+2. **Blind Pericardiocentesis or Rapid >1,500 mL Evacuation:** Attempting landmark-only subxiphoid puncture without TTE (risking liver or RV laceration), or rapidly aspirating 1,500--1,800 mL in 15 minutes until the patient collapses from **Pericardial Decompression Syndrome**. *Fix:* Always map with TTE, run the agitated-saline bubble check, and strictly **cap initial evacuation at `<=500--1,000 mL`**.
+3. **Left-Arm or Foot Monitoring on Femoral VA-ECMO:** Placing the pulse oximeter and arterial line exclusively on the left wrist or lower extremity, missing catastrophic **Harlequin Syndrome** cerebral and coronary hypoxemia. *Fix:* Place both $\text{SpO}_2$ and arterial line on the **right hand/right radial artery**.
+4. **Ignoring Back Pain After Femoral PCI Because the Groin Looks Flat:** Attributing hypotension and tachycardia 3 hours post-PCI to "vasovagal reaction" or "residual sedation" because no thigh swelling is visible, missing a lethal **retroperitoneal hematoma**. *Fix:* Flank/back pain + hypotension + dropping Hb post-femoral cath = stop anticoagulants, resuscitate, and order stat CT abdomen.
+5. **Forgetting to Re-Press SYNC on Shock #2 (and Pillow-Leveled Arterial Transducers):** Delivering a second cardioversion shock after the defibrillator silently auto-reset to asynchronous mode (triggering **R-on-T VF**), or resting an arterial transducer next to the patient's pillow rather than the 4th ICS phlebostatic axis (introducing 10--15 mmHg hydrostatic bias). *Fix:* Audibly announce *"SYNC verified on R waves"* before every shock, and level transducers to the 4th ICS mid-axillary line every shift.
+:::
+
+## Cardiology Procedural Hardware, Indonesian Hospital Reality, and Dual-Coding Master Mnemonics {#sec-cardiology-proc-hardware}
+
+Hardware familiarity under time pressure prevents fatal delays. @tbl-hardware-indonesia pairs each procedural adjunct with its technical specifications, bedside monitoring rules, and availability reality across Indonesian hospital tiers.
+
+: Bedside Cardiology Procedural Hardware, Sedation Adjuncts, and Indonesian Hospital Tier Availability (BPJS / National Formulary Context). {#tbl-hardware-indonesia .striped .hover tbl-colwidths="[20,24,26,30]"}
+
+| Hardware / Adjunct | Core Technical Specification | Critical Bedside Safety Check | Indonesian Hospital Reality (Type A/B vs. Referral) |
+|---|---|---|---|
+| **Biphasic Defibrillator & AP/AL Pads** | BTE or RLB waveform; adhesive pads preferred over handheld paddles | Verify **SYNC** before every perfusing shock; AP pads `>=8 cm` from CIED | **Universal** across Type A/B/C EDs and ICCUs; check pad expiration and cable compatibility daily |
+| **Cardioversion Sedation (Etomidate / Propofol / Midazolam + Fentanyl)** | Etomidate 0.1--0.15 mg/kg IV (best if hypotensive); Propofol 0.5--1 mg/kg IV; Midazolam 1--2 mg + Fentanyl 25--50 mcg IV | Airway BVM, suction, O~2~, and continuous SpO~2~/EtCO~2~ mandatory at bedside | **Midazolam + Fentanyl** and **Propofol** widely available (BPJS); **Etomidate** mainly in Type A/B anesthesiology/ICCU stock |
+| **TCP Multifunction Pads** | Broad 20--40 ms pulse width; 0--200 mA range; demand VVI mode | Mandatory **mechanical capture** check at right femoral pulse; give analgesia | **Widely available** in Type A/B EDs and ICCUs (ensure dedicated pacer-capable pads are stocked, not monitor-only pads) |
+| **TVP Balloon Catheter (5--6 Fr) + External Box** | Bipolar semi-floating balloon wire (1.5 mL air) via 6--7 Fr RIJ sheath | Deflate balloon at RV apex; set output `2--3x` threshold and sensitivity `2--3 mV` | Available in **Type A/B ICCUs & Cath Labs**; limited in Type C hospitals (master TCP bridge for safe transfer!) |
+| **Pericardiocentesis Kit (18G + 6--8 Fr Pigtail) + Agitated Saline** | 18G needle, J-tip wire, 6--8 Fr multi-hole pigtail, 3-way stopcock + 9 mL NS/1 mL air | Rule out Type A dissection; TTE bubble test confirms pericardial space; **cap `<=500--1,000 mL`** | **18G needle + pigtail/CVC kit + bedside TTE** widely available in Type A/B hospitals (central-line kits often adapted in resource-limited wards) |
+| **Arterial Line (20G) + Pressure Transducer** | 20G radial kit, stiff tubing `<120 cm`, 300 mmHg flush bag | Level at **4th ICS mid-axillary line**; run **square-wave test** every shift | **Standard in all Type A/B ICUs/ICCUs**; verify stiff arterial tubing is used (never soft IV extension tubing!) |
+| **Pulmonary Artery Catheter (Swan--Ganz 7 Fr)** | 7 Fr 110 cm thermistor balloon catheter via 8.5 Fr RIJ sheath | Never leave balloon wedged; read PCWP at end-expiration; compute CPO & PAPi | Concentrated in **National/Regional Heart Centers (PJNHK / RSUPN)** and selected Type A cardiac ICUs |
+| **TR Band Radial Device & Injectable Thrombin** | Pneumatic wrist cuff (patent hemostasis); bovine/human thrombin for US-guided PSA closure | Reverse Barbeau check on TR Band; check pedal pulses post-thrombin | **TR Band standard** in all Indonesian PCI centers; injectable thrombin mostly in tertiary vascular/interventional hubs (US-guided compression used as fallback) |
+
+### Post-Procedure Monitoring Protocol
+After any electrical or invasive cardiology procedure, institute structured 4-hour surveillance: continuous 5-lead telemetry, vital signs every 15 minutes for 1 hour then every 30--60 minutes, repeat 12-lead ECG (after cardioversion or TVP placement), repeat focused TTE and lung ultrasound (after pericardiocentesis or RIJ/subclavian TVP/Swan--Ganz insertion), neurovascular limb checks (after radial/femoral access, IABP, or VA-ECMO), and serial hemoglobin/lactate monitoring whenever access bleeding or cardiogenic shock is present.
+
+### Dual-Coding Master Memory Aids
+
+- **Visual Mnemonic 1 -- "SYNC-AP-HOLD" (Synchronized Cardioversion):** Picture a bright green **SYNC** spotlight locked onto every mountain peak (R wave), two pads sandwiching the chest front-to-back (**AP**) far away from a pacemaker battery, and a thumb **HOLD**ing down the red shock button---then flashing *"RE-PRESS SYNC!"* before any second shock.
+- **Visual Mnemonic 2 -- "FEMORAL PULSE PROVES THE PACE" (Temporary Pacing Capture):** Imagine the ECG monitor as a noisy movie screen full of fake chest-wall lightning, while the clinician's fingers firmly on the **right groin (femoral artery)** act as the only real judge confirming whether blood is actually pumping.
+- **Visual Mnemonic 3 -- "NO-AORTA, BUBBLES-BRIGHT, CAP-AT-ONE" (Echo-Guided Pericardiocentesis):** Visualize a three-gate checkpoint before draining tamponade: Gate 1 blocks a torn ascending aorta (**NO-AORTA**), Gate 2 lights up a white microbubble cloud strictly outside the RV (**BUBBLES-BRIGHT**), and Gate 3 slams shut a 1-liter stopcock valve (**CAP-AT-ONE**) so the RV cannot explode into PDS.
+- **Visual Mnemonic 4 -- "WHIP-HIGH, CLOT-LOW, MAP-TRUE" (Arterial Line Square-Wave Damping):** Picture an **underdamped** cowboy **whip** snapping wildly **HIGH** (falsely tall SBP), an **overdamped** soggy **clot** dragging the peak **LOW** (falsely low SBP), while a steady steel beam labeled **MAP** stays level right through the center of both.
+- **Visual Mnemonic 5 -- "RIGHT-HAND HARLEQUIN & FLAT-GROIN BACK-PAIN" (VA-ECMO & Femoral Rescue):** Picture a split-colored Harlequin jester with a blue head and pink legs waving a **RIGHT HAND** wearing an arterial line and pulse oximeter, standing next to a post-PCI patient clutching their **LOWER BACK** while pointing at a completely **FLAT GROIN**.
+
+## Evidence-Based Procedural Standards, Key Controversies, and Master Algorithms {#sec-cardiology-proc-evidence}
+
+Modern bedside cardiology procedures have evolved rapidly from tradition-based habits to randomized-trial and large-registry precision (@tbl-evidence-standards).
+
+: Landmark Guidelines and Randomized Trials Governing Bedside Cardiology Procedures and Temporary MCS. {#tbl-evidence-standards .striped .hover tbl-colwidths="[22,18,30,30]"}
+
+| Guideline / Trial | Domain | Key Procedural Finding | Direct Bedside Implication |
+|---|---|---|---|
+| **Mayo Clinic Series & ESC 2015 Pericardial Guidelines** [@tsang_2002; @adler_2015] | Echo-Guided Pericardiocentesis | `>1,100` TTE-guided cases selecting closest/largest pocket (mostly apical/parasternal): 97% success, `<1.5%` major complications | Abandon blind subxiphoid puncture; use TTE pocket mapping, agitated saline, and `<=1 L` initial cap |
+| **2021 ESC Cardiac Pacing Guidelines** [@glikson_2021] | Temporary Pacing (TCP & TVP) | Standardizes unstable bradycardia pacing bridge, RIJ balloon TVP preference, and CIED cardioversion precautions | Always confirm mechanical capture; minimize temporary pacing duration; place cardioversion pads AP `>=8 cm` from CIEDs |
+| **EPIC / Schmidt et al. 2021 & ESC/AHA Arrhythmia Guidelines** [@schmidt_2021; @brugada_2020; @zeppenfeld_2022] | Cardioversion Vector & Mode | AP pad positioning outperforms AL for first-shock biphasic cardioversion of AF; SYNC mandatory for all perfusing rhythms | Default to **AP pads** for AF cardioversion and re-verify SYNC before every shock |
+| **IABP-SHOCK II (NEJM 2012)** [@thiele_2012] | IABP in AMI Cardiogenic Shock | Routine IABP in 600 AMI-CS patients did **not** reduce 30-day mortality (39.7% vs. 41.3%, `P = 0.69`) | Abandon routine IABP in uncomplicated AMI-CS; preserve IABP for **acute VSR / papillary muscle rupture MR** |
+| **ECLS-SHOCK (NEJM 2023)** [@thiele_2023] | VA-ECMO in AMI Cardiogenic Shock | Routine early VA-ECMO in 420 AMI-CS patients did **not** reduce 30-day mortality (47.8% vs. 49.0%) and increased bleeding/vascular ischemia | Do **not** deploy VA-ECMO routinely in all AMI-CS; reserve for refractory SCAI Stage E shock / ECPR |
+| **DanGer Shock (NEJM 2024)** [@moller_2024] | Impella CP in STEMI Cardiogenic Shock | Microaxial Impella CP in 355 selected STEMI-CS patients (excluding comatose out-of-hospital arrest) significantly reduced 180-day mortality (45.8% vs. 58.5%, `P = 0.04`) despite higher bleeding/RRT | First MCS RCT showing survival gain in selected STEMI-CS; demands meticulous vascular and hemolysis surveillance |
+| **CSWG PA Catheter Cohort (2020) & PROPHET Trial (2008)** [@garan_2020; @pancholy_2008] | Swan--Ganz in Shock & Radial Hemostasis | Complete PA hemodynamic assessment associated with lower in-hospital mortality in cardiogenic shock; patent hemostasis cuts RAO from 12% to `<1.8%` | Use PA catheter early in refractory/mixed CS to measure CPO & PAPi; mandate reverse-Barbeau patent hemostasis on TR Band |
+
+### Four Active Controversies in Bedside Cardiology
+
+1. **Routine vs. Selective Temporary MCS After IABP-SHOCK II, ECLS-SHOCK, and DanGer Shock:** The neutral mortality results of IABP-SHOCK II [@thiele_2012] and ECLS-SHOCK [@thiele_2023] overturned reflexive deployment of IABP and VA-ECMO for every patient with acute myocardial infarction complicated by cardiogenic shock (AMI-CS). Yet neither device is obsolete: IABP remains indispensable for **acute mechanical complications of MI** (ventricular septal rupture and acute severe mitral regurgitation) where diastolic unloading reduces shunt/regurgitant fraction while awaiting surgery, and VA-ECMO remains the definitive rescue for **refractory SCAI Stage E arrest or biventricular collapse**. Meanwhile, **DanGer Shock** [@moller_2024] demonstrated a 12.7% absolute mortality reduction with Impella CP in carefully selected non-comatose STEMI-CS patients---highlighting that patient selection, LV unloading physiology, and vascular complication control determine whether MCS saves or harms.
+2. **Apical/Left Parasternal vs. Traditional Subxiphoid Pericardiocentesis:** Older surgical teaching mandated the subxiphoid approach for every case. Contemporary echo-guided data [@tsang_2002; @osman_2018] prove that **anatomy dictates route**: when TTE shows the largest, shallowest pocket anteriorly or apically, left parasternal (in-plane linear probe) or apical entry achieves higher first-pass success and avoids hepatic and diaphragmatic injury, provided the internal thoracic artery and inferior rib margin are respected.
+3. **Pulmonary Artery Catheters in Cardiogenic Shock:** Older randomized trials in general ICU sepsis/ARDS and stable decompensated heart failure (PAC-Man, ESCAPE) showed no mortality benefit from routine Swan--Ganz catheters. In contemporary **cardiogenic shock**, however, large multicenter registry analyses from the Cardiogenic Shock Working Group (CSWG) show significantly lower in-hospital mortality when complete PA hemodynamic profiling (enabling calculation of **CPO**, **PAPi**, and biventricular congestion) guides timely vasopressor and MCS selection [@garan_2020].
+4. **Routine Manual Allen's Test Prior to Radial Cannulation:** Although historically taught as mandatory before radial arterial lines or PCI, prospective validation demonstrated poor sensitivity and specificity of the manual Allen's test for predicting hand ischemia [@jarvis_2000]. Contemporary practice favors real-time ultrasound assessment of radial caliber/patency and **Barbeau pulse-oximetry plethysmography** during post-procedural patent hemostasis.
+
+### Four Master Procedural Algorithms
+
+```{mermaid}
+%%| label: fig-alg-cardioversion
+%%| fig-cap: "Algorithm 1: Synchronized cardioversion versus asynchronous defibrillation decision and safety pathway."
+flowchart LR
+  A["Tachyarrhythmia<br/>Check Pulse &<br/>Stability"] --> B{"Pulseless OR<br/>Polymorphic VT?"}
+  B -->|"Yes"| C["ASYNC Defibrillation<br/>200 J Biphasic<br/>Immediate CPR"]
+  B -->|"No - Perfusing<br/>Unstable Rhythm"| D["SYNC Mode ON<br/>AP Pads for AF<br/>8 cm from CIED"]
+  D --> E["Titrate Sedation<br/>Check OAC Rule<br/>Hold Shock Button"]
+  E --> F{"Sinus Restored?"}
+  F -->|"Yes"| G["12-Lead ECG<br/>4-Wk OAC if AF<br/>CIED Check"]
+  F -->|"No"| H["RE-PRESS SYNC<br/>Escalate Joules<br/>Repeat Shock"]
+```
+
+```{mermaid}
+%%| label: fig-alg-pacing
+%%| fig-cap: "Algorithm 2: Temporary cardiac pacing (TCP to TVP) execution, threshold safety margins, and sensing malfunction rescue."
+flowchart LR
+  A["Symptomatic Unstable<br/>Bradycardia or<br/>High-Grade AV Block"] --> B["Apply AP TCP Pads<br/>Give Analgosedation<br/>VVI Rate 60 to 80"]
+  B --> C{"Mechanical Capture<br/>Right Femoral Pulse<br/>1 to 1 Confirmed?"}
+  C -->|"No"| D["Escalate mA Output<br/>Reposition Pads<br/>Urgent RIJ TVP"]
+  C -->|"Yes"| E["Set TCP +10 to 25 pct<br/>Bridge to RIJ TVP<br/>if Prolonged Need"]
+  D --> F["Float Balloon TVP<br/>Deflate at RV Apex<br/>LBBB Superior Axis"]
+  E --> F
+  F --> G["Output 2 to 3x mA<br/>Sensitivity 2 to 3 mV<br/>Guard R-on-T"]
+```
+
+```{mermaid}
+%%| label: fig-alg-pericardio
+%%| fig-cap: "Algorithm 3: Echo-guided pericardiocentesis safety sequence from contraindication screening to Pericardial Decompression Syndrome prevention."
+flowchart LR
+  A["Cardiac Tamponade<br/>on Bedside TTE"] --> B{"Type A Dissection<br/>or Post-MI Free<br/>Wall Rupture?"}
+  B -->|"Yes"| C["STOP Needle Entry<br/>Emergent Cardiac<br/>Surgery Sternotomy"]
+  B -->|"No"| D["Map Largest Pocket<br/>Parasternal Apical<br/>or Subxiphoid TTE"]
+  D --> E["18G Echo Entry<br/>Inject Agitated<br/>Saline Microbubbles"]
+  E --> F{"Bubbles Strictly<br/>in Pericardial<br/>Space?"}
+  F -->|"No - Inside RV"| G["Do NOT Dilate<br/>Withdraw 18G Needle<br/>If Sheath Call CT Surg"]
+  F -->|"Yes - Confirmed"| H["Seldinger Pigtail<br/>Cap Initial <=1 L<br/>Watch for PDS"]
+```
+
+```{mermaid}
+%%| label: fig-alg-postcath
+%%| fig-cap: "Algorithm 4: Post-catheterization vascular access hemostasis and complication triage for radial and femoral routes."
+flowchart LR
+  A["Post-Catheterization<br/>Vascular Access<br/>Surveillance"] --> B{"Access Route?"}
+  B -->|"Radial Artery"| C["TR Band Applied<br/>Reverse Barbeau<br/>Patent Hemostasis"]
+  C --> D["Preserve Thumb Pleth<br/>Gradual Air Release<br/>RAO Risk <1 pct"]
+  B -->|"Femoral Artery"| E{"Hypotension +<br/>Flank/Back Pain<br/>or Hb Drop?"}
+  E -->|"Yes - Flat Groin"| F["Retroperitoneal Bleed<br/>Stop OAC + PRBCs<br/>Stat CT -> Stent-Graft"]
+  E -->|"No - Groin Mass"| G["Duplex Color Doppler<br/>Yin-Yang Sign -> PSA<br/>US Thrombin Injection"]
+```
+
+## Clinical Synthesis and Mastery {#sec-cardiology-proc-synthesis}
+
+### Five High-Yield ED and ICCU Clinical Cases
+
+::: {.callout-note title="Case 1: The Somnolent Patient with 'Perfect' Monitor Pacing Spikes" collapse="true"}
+**Vignette:** A 69-year-old man presents to a Type B Indonesian hospital ED with syncope, complete AV block (HR 28 bpm), and BP 70/40 mmHg. Transcutaneous pacing pads are applied in AL position at rate 70 bpm and output 70 mA. The bedside monitor shows regular vertical pacer spikes followed by broad downward waves at 70/min, and the patient's chest twitches rhythmically. Ten minutes later, he becomes progressively somnolent and mottled. Palpation of his **right femoral artery** reveals a weak pulse at **28/min**.
+
+**Procedural Diagnosis & Immediate Rescue:** This is **false electrical capture (failure of mechanical capture)**---the classic, lethal TCP trap. High-energy external pacing creates polarization artifact on the ECG screen and pectoralis contractions that deceive clinicians while the ventricles remain uncaptured. Immediately **increase current output** (e.g., to 90--120 mA) and consider switching pads to the **antero-posterior (AP)** configuration while confirming a **70/min right femoral pulse** and synchronized $\text{SpO}_2$ plethysmograph. Administer careful IV analgesia once BP rises, and prepare immediately for **right internal jugular transvenous pacing (TVP)**.
+:::
+
+::: {.callout-note title="Case 2: Acute Pulmonary Edema Two Hours After Successful Tamponade Drainage" collapse="true"}
+**Vignette:** A 58-year-old woman with metastatic lung adenocarcinoma presents in obstructive cardiac tamponade (BP 80/54 mmHg, HR 126 bpm, large circumferential effusion). Echo-guided pericardiocentesis is performed smoothly via the apical route, and the operator eagerly aspirates **1,600 mL** of serosanguinous fluid over 15 minutes. Blood pressure initially jumps to 124/78 mmHg. Two hours later, she develops severe orthopnea, pink frothy sputum, $\text{SpO}_2$ 84%, and BP 82/50 mmHg. Repeat TTE shows **no recurrent pericardial fluid**, no pneumothorax, but a newly dilated RV and **LVEF plummeting from 60% to 25%**.
+
+**Procedural Diagnosis & Immediate Rescue:** **Pericardial Decompression Syndrome (PDS)** provoked by rapid single-session evacuation exceeding the safe **`<=500--1,000 mL` cap**. Abrupt unloading triggered massive RV preload surge, septal bowing, and acute LV wall-stress failure. Initiate immediate supportive intensive care: **dobutamine + norepinephrine**, noninvasive positive-pressure ventilation (or cautious intubation), and gentle diuresis once perfusing. *Prevention pearl:* Stop initial aspiration once hemodynamics normalize and always cap initial removal at `<=500--1,000 mL`, using gradual pigtail drainage thereafter.
+:::
+
+::: {.callout-note title="Case 3: Hypotension and Flank Pain with a Completely Flat Groin Post-PCI" collapse="true"}
+**Vignette:** A 62-year-old man undergoes complex right coronary artery PCI via right transfemoral access on unfractionated heparin and dual antiplatelet therapy. Three hours post-procedure in the ICCU, he develops abrupt, agonizing **right lower-back and flank pain**, profuse diaphoresis, HR 124 bpm, and BP 78/46 mmHg. Examination reveals a **completely flat, soft right groin** with no visible hematoma or bruit. Stat hemoglobin has fallen from **13.0 g/dL to 9.4 g/dL**.
+
+**Procedural Diagnosis & Immediate Rescue:** **Retroperitoneal hematoma** from a high arteriotomy above the inguinal ligament (external iliac puncture). A flat groin never excludes retroperitoneal hemorrhage! Immediately **stop all anticoagulants** (administer IV protamine if recent UFH), initiate large-bore crystalloid and **PRBC transfusion**, obtain a **stat contrast CT abdomen/pelvis**, and activate interventional cardiology/vascular surgery for **endovascular covered stent-graft placement or embolization**.
+:::
+
+::: {.callout-note title="Case 4: Ventricular Fibrillation Triggered on Cardioversion Shock Number Two" collapse="true"}
+**Vignette:** A 71-year-old man with unstable rapid AF (HR 168 bpm, BP 76/48 mmHg, pulmonary edema) receives etomidate and undergoes synchronized biphasic cardioversion at 120 J (AP pads), which fails to convert the rhythm. The operator immediately dials up to 150 J, charges, and delivers Shock #2 without checking the monitor screen. Instantaneously, the rhythm degenerates into coarse **ventricular fibrillation** and the patient loses his carotid pulse.
+
+**Procedural Diagnosis & Immediate Rescue:** **R-on-T iatrogenic ventricular fibrillation** caused by **failing to re-press the SYNC button** before Shock #2 (most defibrillators automatically revert to asynchronous mode after each discharge!). Because the patient is now in pulseless VF, immediately verify SYNC is **OFF**, deliver an **asynchronous 200 J biphasic defibrillation shock**, and initiate high-quality CPR per ACLS.
+:::
+
+::: {.callout-note title="Case 5: The 'Hypertensive' ICU Arterial Line That Fails the Flush Test" collapse="true"}
+**Vignette:** A 54-year-old man in septic shock on low-dose norepinephrine has a radial arterial line reading **168/62 mmHg (MAP 97 mmHg)**, whereas his brachial cuff reads **128/78 mmHg (MAP 95 mmHg)**. The intern prepares to discontinue norepinephrine and start IV nicardipine. Before doing so, the resident performs a **square-wave fast-flush test**, which reveals **4--5 sharp, prolonged ringing oscillations** after release and a tall, narrow systolic overshoot spike on the arterial trace.
+
+**Procedural Diagnosis & Immediate Rescue:** **Underdamped arterial line system ("whip artifact")**, which **falsely inflates SBP** and **falsely lowers DBP** while keeping **MAP accurate (97 vs. 95 mmHg)**. Do NOT start antihypertensives! Inspect the circuit for excessively long tubing, extra stopcocks, or tiny resonant microbubbles; shorten the pressure line, add an inline damping filter if needed, and titrate vasoactive therapy strictly to **MAP** rather than distorted systolic spikes.
+:::
+
+### Ten-Domain Bedside Cardiology Procedures Safety Checklist
+
+1. **Cardioversion Synchronization:** Confirm **SYNC** illumination and R-wave markers before **every single shock** (never assume SYNC stays active after Shock #1).
+2. **Cardioversion Vector & CIED Protection:** Default to **AP pads** for AF and keep pads **`>=8 cm`** away from any pacemaker/ICD generator, followed by post-shock device interrogation.
+3. **Anticoagulation Gate (`<48 h` vs. `>=48 h`):** Verify onset `<48 h`, `>=3 weeks` therapeutic OAC, or TEE clearance before elective AF/flutter cardioversion; if unstable, cardiovert immediately with simultaneous IV heparin.
+4. **TCP Mechanical Capture Mandate:** Confirm true ventricular contraction via **right femoral pulse**, arterial line, plethysmography, or subcostal TTE---never trust ECG spikes alone.
+5. **TVP Threshold & Sensitivity Discipline:** Deflate balloon at RV apex, verify LBBB + superior axis, set output at **`2--3x` capture threshold**, and set sensitivity at **`1/2` to `1/3` intrinsic R wave (`2--3 mV`)**.
+6. **Pericardiocentesis Exclusion Gate:** Exclude **Type A aortic dissection** and **post-MI free-wall rupture** on TTE/CT before introducing a needle.
+7. **Echo Mapping & Agitated-Saline Confirmation:** Choose the largest, shallowest TTE pocket (parasternal, apical, or subxiphoid), inject **agitated saline**, and confirm pericardial microbubbles before wire/dilator insertion.
+8. **PDS Prevention Cap:** Strictly limit initial rapid pericardial evacuation to **`<=500--1,000 mL`**, followed by gradual pigtail drainage and removal at **`<25--50 mL/24 h`**.
+9. **Invasive Waveform Fidelity & Balloon Safety:** Level transducers to the **4th ICS mid-axillary line**, run the **square-wave test** every shift, trust **MAP** during damping errors, and **never leave a Swan--Ganz balloon inflated**.
+10. **MCS & Post-Cath Vigilance:** Monitor **right-hand $\text{SpO}_2$ & right radial A-line** on peripheral VA-ECMO (Harlequin screen), enforce **TR Band patent hemostasis** (reverse Barbeau), and suspect **retroperitoneal hematoma** for any post-femoral hypotension + flank/back pain.
+
+### Nine ABIM / PAPDI-Style Single-Best-Answer Board Questions
+
+::: {.callout-note title="Question 1: Pad Vector and Shock Energy in Unstable Atrial Fibrillation" collapse="true"}
+A 66-year-old woman with permanent dual-chamber pacemaker implanted in the left subclavicular fossa presents with rapid atrial fibrillation (HR 162 bpm), BP 78/48 mmHg, and acute pulmonary edema. Which electrical cardioversion strategy is most appropriate?
+
+- **A.** Antero-lateral pads placed directly over the left clavicle, asynchronous 200 J shock
+- **B.** Antero-posterior pads placed at least 8 cm from the left subclavicular generator, synchronized 150--200 J biphasic shock
+- **C.** Antero-posterior pads, synchronized 50 J biphasic shock, no anticoagulation needed because she is unstable
+- **D.** Antero-lateral pads, asynchronous 100 J shock followed by routine amiodarone infusion
+- **E.** Defer electrical cardioversion for 3 weeks of oral anticoagulation despite pulmonary edema
+
+**Correct Answer: B**
+
+**Rationale:**
+- **B is correct:** Unstable AF with a pulse mandates immediate **synchronized** biphasic cardioversion (120--200 J) regardless of duration, paired with simultaneous IV anticoagulation. **Antero-posterior (AP)** pad positioning provides superior first-shock conversion in AF [@schmidt_2021] and keeps current `>=8 cm` away from the left subclavicular pacemaker generator [@glikson_2021]. Post-shock device interrogation is mandatory.
+- **A & D are incorrect:** Asynchronous shocks in perfusing AF risk R-on-T VF, and placing pads directly over a CIED risks generator reset or lead exit block.
+- **C is incorrect:** 50 J is suitable for atrial flutter/SVT, not AF (which requires 120--200 J); unstable AF cardioversion still requires immediate anticoagulation (IV UFH/LMWH followed by 4 weeks OAC).
+- **E is incorrect:** Delaying cardioversion in acute pulmonary edema and shock is fatal.
+:::
+
+::: {.callout-note title="Question 2: Troubleshooting Temporary Transvenous Pacemaker Malfunction" collapse="true"}
+A 74-year-old man has a temporary transvenous pacemaker placed via the right internal jugular vein for Mobitz Type II AV block after inferior MI. Telemetry suddenly shows intrinsic sinus beats at 58 bpm interspersed with ventricular pacing spikes firing directly onto the downslope of native T waves. What is the underlying malfunction and the immediate corrective adjustment?
+
+- **A.** Failure to capture -- increase output (mA)
+- **B.** Oversensing -- increase the mV sensitivity number
+- **C.** Undersensing -- decrease the mV sensitivity number (make the generator more sensitive)
+- **D.** Undersensing -- increase the mV sensitivity number (make the generator less sensitive)
+- **E.** Battery depletion -- switch immediately to VOO asynchronous mode
+
+**Correct Answer: C**
+
+**Rationale:**
+- **C is correct:** Pacing spikes firing inappropriately on native QRS/T waves signify **undersensing (failure to sense)**, carrying high risk of R-on-T VF. Sensitivity works inversely like a fence height: **lowering the mV number** (e.g., from 6 mV down to 2 mV) lowers the fence and makes the pacemaker **more sensitive** to intrinsic R waves so it properly inhibits output.
+- **A is incorrect:** Failure to capture shows pacing spikes with no subsequent QRS, not spikes landing on native T waves.
+- **B is incorrect:** Oversensing causes inappropriate inhibition (absence of spikes despite bradycardia).
+- **D is incorrect:** Raising the mV number makes the pacemaker *less* sensitive, worsening undersensing.
+- **E is incorrect:** Switching to VOO disables sensing completely and guarantees R-on-T competition.
+:::
+
+::: {.callout-note title="Question 3: Agitated-Saline Microbubble Confirmation During Pericardiocentesis" collapse="true"}
+During bedside echo-guided pericardiocentesis for cardiac tamponade, an 18-gauge needle aspirates dark blood. You inject 5 mL of agitated saline through the needle under live TTE. Immediately, a bright burst of microbubbles fills the right ventricular chamber and washes rapidly out the right ventricular outflow tract. What is the correct next step?
+
+- **A.** Advance the J-tip guidewire and 6 Fr dilator immediately to tamponade the puncture
+- **B.** Slowly withdraw the 18-gauge needle under TTE visualization without advancing a wire or dilator, and re-map
+- **C.** Aspirate 1,000 mL rapidly to confirm whether the blood clots
+- **D.** Inject 500 units of topical thrombin through the needle
+- **E.** Connect the 18-gauge needle directly to a closed gravity drainage bag
+
+**Correct Answer: B**
+
+**Rationale:**
+- **B is correct:** Microbubbles opacifying the RV lumen confirm **inadvertent intracardiac (RV) needle entry**. Because only a small 18G needle is present (no wire or large dilator yet), slowly withdraw the needle under continuous TTE surveillance; small myocardial needle tracts typically self-seal. *(By contrast, if a large 6--8 Fr sheath had already been inserted into the RV, it must be left in place while calling emergent cardiac surgery!)*
+- **A is incorrect:** Dilating an intracardiac puncture turns a minor self-sealing needle stick into a lethal RV laceration.
+- **C, D, & E are incorrect:** Aspirating RV blood causes exsanguination; intracardiac thrombin causes massive pulmonary embolism; draining the RV is catastrophic.
+:::
+
+::: {.callout-note title="Question 4: Absolute Contraindication to Bedside Pericardiocentesis" collapse="true"}
+A 60-year-old man with long-standing hypertension arrives with sudden tearing interscapular chest pain, BP 76/48 mmHg, JVD to the jaw, and a 2.2 cm pericardial effusion with RV diastolic collapse on bedside TTE. The parasternal long-axis view also reveals a dilated 5.1 cm ascending aorta with an undulating linear intimal flap. What is the most appropriate immediate management?
+
+- **A.** Immediate echo-guided apical pericardiocentesis evacuating 800 mL
+- **B.** Immediate subxiphoid pericardiocentesis with pigtail catheter placement
+- **C.** Urgent cardiothoracic surgical repair (sternotomy); avoid routine full pericardiocentesis
+- **D.** Intravenous alteplase followed by coronary angiography
+- **E.** Aggressive 3-liter normal saline bolus and high-dose norepinephrine to target SBP 160 mmHg
+
+**Correct Answer: C**
+
+**Rationale:**
+- **C is correct:** **Stanford Type A acute aortic dissection** with hemopericardium is an **absolute contraindication** to routine percutaneous pericardiocentesis [@adler_2015]. Evacuating pericardial blood abruptly raises arterial pressure and releases external tamponade pressure over the aortic tear, provoking fatal rupture and exsanguination. Emergent cardiothoracic surgery is the sole definitive therapy.
+- **A & B are incorrect:** Full percutaneous drainage carries prohibitive risk of fatal aortic rupture.
+- **D is incorrect:** Thrombolysis in aortic dissection is uniformly lethal.
+- **E is incorrect:** Raising SBP to 160 mmHg dramatically increases aortic shear stress (`dP/dt`) and accelerates rupture.
+:::
+
+::: {.callout-note title="Question 5: Arterial Line Hydrostatic Leveling Mathematics" collapse="true"}
+A mechanically ventilated patient with cardiogenic shock has a radial arterial line properly zeroed earlier in the shift. During nursing care, the bed is elevated by 20 cm, leaving the transducer mounted **20 cm below** the 4th intercostal space mid-axillary line. The monitor reads BP 100/64 mmHg (MAP 76 mmHg). What is the patient's approximate true MAP?
+
+- **A.** 91 mmHg
+- **B.** 83 mmHg
+- **C.** 76 mmHg
+- **D.** 61 mmHg
+- **E.** 46 mmHg
+
+**Correct Answer: D**
+
+**Rationale:**
+- **D is correct:** Every 10 cm vertical error creates a `7.4 mmHg` hydrostatic offset (`10 / 1.36`). Because the transducer sits **20 cm TOO LOW**, the extra weight of the fluid column **falsely adds `+14.7 mmHg`** (`20 / 1.36`). Subtracting `14.7 mmHg` from the displayed MAP of 76 mmHg yields a true MAP of **`~61 mmHg`**!
+- **A & B are incorrect:** These assume a too-low transducer falsely underestimates pressure (the opposite direction).
+- **C is incorrect:** Ignores hydrostatic physics.
+- **E is incorrect:** Overestimates the conversion factor (confuses cmH~2~O with mmHg directly or doubles the error).
+:::
+
+::: {.callout-note title="Question 6: Swan--Ganz Hemodynamics, CPO, and PAPi Interpretation" collapse="true"}
+A 68-year-old woman with acute inferior STEMI has the following Swan--Ganz measurements on norepinephrine: MAP 60 mmHg, CO 3.0 L/min, RAP 18 mmHg, PASP 32 mmHg, PADP 20 mmHg, and PCWP 12 mmHg. Which interpretation and MCS implication is most accurate?
+
+- **A.** CPO 0.40 W and PAPi 0.67 -- severe cardiogenic shock with predominant RV failure; isolated LV Impella carries high suction risk
+- **B.** CPO 0.85 W and PAPi 1.80 -- mild vasodilatory shock; wean vasopressors
+- **C.** CPO 0.40 W and PAPi 2.40 -- isolated LV failure with robust RV reserve; ideal for isolated LV Impella
+- **D.** CPO 0.72 W and PAPi 0.67 -- compensated RV infarction requiring high-dose furosemide
+- **E.** Isolated hypovolemic shock because PCWP is 12 mmHg
+
+**Correct Answer: A**
+
+**Rationale:**
+- **A is correct:** $\text{CPO} = (60 \times 3.0) / 451 = 0.40\text{ W}$ (`<0.6 W` = severe cardiogenic shock with high mortality [@fincke_2004]), and $\text{PAPi} = (32 - 20) / 18 = 12 / 18 = 0.67$ (`<0.9--1.0` = severe RV failure [@korabathina_2012]), corroborated by `RAP/PCWP = 18/12 = 1.5 (>0.86)`. An isolated left-sided Impella depends on RV forward flow to fill the LV and will suffer persistent suction alarms unless RV failure is simultaneously addressed.
+- **B, C, D, & E are incorrect:** All miscalculate CPO or PAPi, and diuresis (D) worsens preload-dependent RV infarction.
+:::
+
+::: {.callout-note title="Question 7: Peripheral VA-ECMO Differential Hypoxemia (Harlequin Syndrome)" collapse="true"}
+A 49-year-old man on peripheral femoral VA-ECMO for fulminant myocarditis with severe pulmonary edema begins recovering native LV contractility (arterial pulse pressure widens from 6 to 28 mmHg). His left-foot $\text{SpO}_2$ is 99%, but his **right-hand $\text{SpO}_2$ suddenly drops to 82%** and right radial $\text{PaO}_2$ is 48 mmHg. What mechanism explains this finding?
+
+- **A.** Oxygenator membrane failure inside the ECMO circuit
+- **B.** Harlequin (North--South) Syndrome due to poorly oxygenated blood ejected by the recovering native LV perfusing the brachiocephalic trunk
+- **C.** Distal femoral artery thrombosis obstructing retrograde ECMO flow to the lower extremities
+- **D.** Inadvertent placement of the venous drainage cannula into the left atrium
+- **E.** Underdamped arterial line whip artifact affecting the right radial transducer
+
+**Correct Answer: B**
+
+**Rationale:**
+- **B is correct:** As native LV contractility improves against congested, poorly ventilating lungs, deoxygenated blood ejected antegradely through the aortic valve perfuses the coronaries and brachiocephalic (right carotid/right radial) territory, while well-oxygenated retrograde femoral ECMO blood only reaches the lower body (**Harlequin / North--South Syndrome**). This is precisely why **right-hand $\text{SpO}_2$ and right radial arterial lines are mandatory** on femoral VA-ECMO.
+- **A is incorrect:** Oxygenator failure would drop post-oxygenator $\text{PaO}_2$ and lower-extremity $\text{SpO}_2$ equally.
+- **C, D, & E are incorrect:** None explains preserved 99% lower-limb saturation with severe right-arm arterial hypoxemia (`PaO2 48 mmHg`).
+:::
+
+::: {.callout-note title="Question 8: Absolute Contraindication to Intra-Aortic Balloon Pump (IABP)" collapse="true"}
+A 59-year-old man develops acute cardiogenic shock secondary to *Staphylococcus aureus* infective endocarditis causing **severe acute aortic regurgitation** with flail non-coronary cusp. While awaiting emergent surgical valve replacement, a colleague suggests inserting an IABP at the bedside. What is the physiological effect of an IABP in this patient?
+
+- **A.** Beneficial -- diastolic balloon inflation decreases regurgitant volume across the aortic valve
+- **B.** Harmful (contraindicated) -- diastolic balloon inflation raises aortic diastolic pressure, worsening regurgitant volume overload into the LV
+- **C.** Neutral -- IABP affects only right ventricular filling pressures
+- **D.** Beneficial -- systolic balloon inflation augments forward stroke volume
+- **E.** Recommended first-line therapy per IABP-SHOCK II
+
+**Correct Answer: B**
+
+**Rationale:**
+- **B is correct:** An IABP inflates during **diastole** (at the dicrotic notch) to raise aortic root diastolic pressure. Across an incompetent aortic valve, higher diastolic aortic pressure drives massive regurgitant flow backward into the LV, sharply increasing LVEDP, collapsing forward output, and worsening pulmonary edema. **Moderate-to-severe aortic regurgitation** and **aortic dissection** are absolute contraindications to IABP.
+- **A, C, D, & E are incorrect:** All invert IABP timing or contraindications; IABP-SHOCK II was neutral in AMI-CS and excluded severe AR.
+:::
+
+::: {.callout-note title="Question 9: Post-Femoral Catheterization Pulsatile Mass Management" collapse="true"}
+Twenty-four hours after transfemoral coronary angiography, a 64-year-old woman develops a tender, 3.5 cm pulsatile right groin mass with an audible systolic bruit. Hemoglobin and blood pressure are stable. Duplex Color Doppler ultrasound shows a 3.4 cm false cavity connected to the common femoral artery via a narrow 3 mm neck with classic bidirectional "yin-yang" swirling flow. What is the preferred first-line therapy?
+
+- **A.** Immediate open surgical vascular exploration and patch angioplasty
+- **B.** Blind manual compression for 5 minutes followed by discharge
+- **C.** Ultrasound-guided percutaneous thrombin injection into the pseudoaneurysm sac
+- **D.** Re-initiation of therapeutic intravenous unfractionated heparin
+- **E.** Placement of a TR Band around the upper thigh
+
+**Correct Answer: C**
+
+**Rationale:**
+- **C is correct:** A narrow-necked femoral pseudoaneurysm (`>2--3 cm`) confirmed by the Doppler "yin-yang" sign is treated first-line with **ultrasound-guided percutaneous thrombin injection**, which achieves `>95%` immediate thrombosis with minimal discomfort and low complication rates (always document pedal pulses before and after).
+- **A is incorrect:** Open surgical repair is reserved for wide-necked, infected, rapidly expanding, or skin-threatening pseudoaneurysms or failed thrombin injection.
+- **B is incorrect:** Five minutes of blind compression is ineffective and risks rupture.
+- **D is incorrect:** Anticoagulation prevents thrombosis and enlarges the pseudoaneurysm.
+- **E is incorrect:** TR Bands are strictly for radial wrist hemostasis.
+:::
+
+### Key Reference Textbooks and Procedural Guidelines
+
+: Core Reference Textbooks and International Procedural Guidelines Anchoring Bedside Cardiology Practice. {#tbl-references-summary .striped .hover tbl-colwidths="[26,24,50]"}
+
+| Reference / Guideline | Organization / Authors | Primary Procedural Scope |
+|---|---|---|
+| **2015 ESC Guidelines on Pericardial Diseases & Mayo Series** | Adler et al. [@adler_2015]; Tsang et al. [@tsang_2002] | Echo-guided pericardiocentesis routes, agitated-saline check, `<=1 L` cap, and PDS prevention |
+| **2021 ESC Cardiac Pacing & CRT Guidelines** | Glikson et al. [@glikson_2021] | Temporary pacing (TCP/TVP) indications, RIJ lead safety, and CIED cardioversion distance |
+| **2019/2022 ESC Arrhythmia & 2020 AHA ACLS Guidelines** | Brugada et al. [@brugada_2020]; Zeppenfeld et al. [@zeppenfeld_2022]; Panchal et al. [@panchal_2020] | Synchronized cardioversion vs. defibrillation, biphasic energies, and AP pad placement [@schmidt_2021] |
+| **2023 ESC & 2025 ACC/AHA ACS / Cardiogenic Shock Guidelines** | Byrne et al. [@byrne_2023]; Rao et al. [@rao_2025] | Temporary MCS selection (IABP-SHOCK II [@thiele_2012], ECLS-SHOCK [@thiele_2023], DanGer Shock [@moller_2024]) and post-PCI hemostasis |
+| **Marino's The ICU Book & Harrison's Internal Medicine** | Marino [@marino]; Loscalzo et al. [@harrison_2022]; Soni et al. [@soni_2019] | Arterial line damping physics [@gardner_1981], Swan--Ganz waveforms [@garan_2020], and cardiac POCUS integration |
+
+::: {.callout-tip title="Dual Coding & Spaced Repetition Mastery Plan"}
+To lock these bedside procedures into reflex memory before your next ICCU or ED night shift, pair **visual trace recall** with **active retrieval** at **Day 1, Day 3, Day 7, and Day 30**:
+
+- **Day 1:** Sketch the three **square-wave test** waveforms (@fig-arterial-square-wave) and the **RA -> RV -> PA -> PCWP** Swan--Ganz tracing (@fig-pac-pericardial-mechanics) from memory, labeling where SBP, DBP, and MAP distort.
+- **Day 3:** Drill the 4 bedside equations (Fick CO/CPO/PAPi, pacemaker safety margins, `10 cm = 7.4 mmHg` hydrostatic offset, and `<=500--1,000 mL` pericardiocentesis cap) without notes.
+- **Day 7:** Mentally walk through all **5 Indonesian ED/ICCU traps** during morning rounds (especially verifying SYNC before Shock #2 and right-femoral mechanical capture on TCP).
+- **Day 30:** Re-attempt all 9 ABIM/PAPDI board questions above; target `>=8/9` correct with rapid mechanistic explanation of every distractor.
+:::

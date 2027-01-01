@@ -1,0 +1,923 @@
+# Onconephrology: Cytotoxic & Targeted Nephrotoxicity, Pseudo-AKI, Immune Checkpoint Inhibitor Nephritis (ICI-AIN), Anti-VEGF TMA, and MGRS {#sec-onconephrology}
+
+::: {.callout-note title="Four High-Stakes Questions Before Altering Cancer Therapy for Kidney Dysfunction"}
+Before holding, dose-reducing, or permanently discontinuing life-prolonging antineoplastic therapy because of an elevated serum creatinine or new proteinuria, the oncology--nephrology team must answer four decisive bedside questions:
+
+1. **Could an isolated serum creatinine rise (+20--40%) be *Pseudo-AKI* rather than true nephron injury?** In patients receiving **CDK4/6 inhibitors** (abemaciclib, ribociclib, palbociclib), **PARP inhibitors** (olaparib, niraparib), **ALK/MET/RET/BRAF inhibitors** (crizotinib, capmatinib, selpercatinib, vemurafenib), **imatinib**, or prophylactic **trimethoprim/dolutegravir**, competitive blockade of proximal tubular **OCT2/MATE1** creatinine secretion elevates serum creatinine without lowering true GFR. Always inspect the urine sediment and measure **serum Cystatin C** before halting potentially curative targeted therapy [@chappell_2019; @chen_2024_mate1].
+2. **Before administering Cisplatin, is mandatory isotonic saline hydration paired with intravenous magnesium supplementation?** Plain 0.9% NaCl alone leaves proximal tubular cells vulnerable to cisplatin-induced mitochondrial toxicity and severe renal magnesium wasting. Preloading **1--2 g IV $\text{MgSO}_4$ (8--16 mEq)** alongside isotonic hydration cuts cisplatin-associated AKI/AKD risk by nearly half and costs pennies in resource-constrained systems [@crona_2017; @suppadungsuk_2021].
+3. **In a patient on an Immune Checkpoint Inhibitor (ICI) with new AKI, have all AIN-triggering comedications been stopped immediately?** Over 80% of ICI-attributable AKI represents **acute interstitial nephritis (ICI-AIN)**, most frequently co-triggered by **proton pump inhibitors (PPIs), NSAIDs, or antibiotics** [@gupta_2021_ici]. Immediate cessation of the culprit PPI/NSAID alongside structured corticosteroid therapy and timely biopsy evaluation preserves kidney function and enables safe ICI rechallenge in roughly 75--80% of recovered patients [@gupta_2021_ici; @schneider_2021_asco].
+4. **In a patient receiving anti-VEGF therapy (bevacizumab, ramucirumab, lenvatinib, sunitinib, axitinib) with severe new-onset hypertension and nephrotic proteinuria, has renal thrombotic microangiopathy (TMA) been ruled out?** Anti-VEGF renal TMA is frequently **renal-limited** (without florid systemic hemolysis or severe thrombocytopenia). Recognizing endothelial injury early, controlling blood pressure with ACEi/ARB or amlodipine, and **permanently stopping anti-VEGF therapy** for nephrotic syndrome ($> 3.5\text{ g/day}$) or TMA prevents irreversible glomerulosclerosis [@eremina_2008; @izzedine_2014].
+:::
+
+Modern cancer therapeutics have transformed previously fatal malignancies into chronic or curable diseases, yet this survival triumph has created a rapidly expanding clinical interface: **onconephrology**. Acute kidney injury (AKI) affects 15--25% of hospitalized cancer patients within the first year of diagnosis, independently driving chemotherapy delays, dose compromises, progression to chronic kidney disease (CKD), and excess mortality [@rosner_2017; @perazella_2022_kdigo_onco]. Conversely, reflexive cessation of effective oncology regimens for benign laboratory artifacts---such as transporter-mediated *pseudo-AKI*---compromises cancer survival without benefiting the kidney.
+
+Effective onconephrologic care demands mechanistic precision across the entire nephron: distinguishing **cytotoxic tubulopathy** (cisplatin, ifosfamide, pemetrexed, high-dose methotrexate), **microvascular endothelial deprivation** (anti-VEGF agents, gemcitabine, mitomycin C), **immune-checkpoint loss of tolerance** (ICI-AIN), **cellular-therapy injury** (HSCT TA-TMA, BK nephropathy, CAR-T cytokine release syndrome), and **paraprotein-driven nephrotoxicity from small non-malignant clones** (*monoclonal gammopathy of renal significance*, MGRS). To prevent cross-chapter duplication, this chapter focuses strictly on anticancer-therapy nephrotoxicity, *pseudo-AKI*, ICI-AIN, anti-VEGF TMA, MGRS, and cancer-specific GFR estimation. Full biopsy pathology of primary glomerulonephritides and overt multiple myeloma cast nephropathy are detailed in the Glomerular Diseases and Multiple Myeloma chapters; complete tumor lysis syndrome (TLS) and malignancy-associated hypercalcemia electrolyte protocols reside in the Divalent Ions and Hematologic Emergencies chapters [@howard_2011; @cairo_2004; @el_hajj_fuleihan_2023; @stewart_2005]; hematologic high-dose methotrexate (HD-MTX) leukemia schedules reside in the Acute Lymphoblastic Leukemia chapter; and general renal drug-dosing tables reside in the Diuretics & Renal Pharmacology chapter.
+
+---
+
+## Pathophysiological Foundations of Tubular Transporter Pseudo-AKI, Endothelial VEGF Deprivation TMA, and Immune-Checkpoint AIN {#sec-onco-pathophys}
+
+Understanding *where* and *how* each antineoplastic class perturbs renal physiology explains why clinical presentations diverge so dramatically---from an asymptomatic creatinine bump on week 2 of abemaciclib to fulminant nephrotic hypertension on bevacizumab or subacute sterile pyuria four months into pembrolizumab.
+
+### Proximal Tubular Creatinine Transport (OCT2/MATE1) and the Basis of *Pseudo-AKI*
+
+Serum creatinine is an imperfect surrogate of true glomerular filtration rate (GFR) because 10--20% of its urinary excretion (and up to 30--40% as CKD advances) relies on **active transcellular secretion across proximal tubular epithelial cells** rather than passive glomerular filtration [@inker_2021; @chappell_2019]. This directional secretory pathway operates through two sequential membrane carriers:
+
+* **Basolateral Uptake:** Circulating creatinine enters the proximal tubular cell from peritubular capillary blood predominantly via **Organic Cation Transporter 2 (OCT2**, encoded by *SLC22A2*), assisted by OCT1 and OCT3.
+* **Apical Extrusion:** Intracellular creatinine is then pumped across the brush-border membrane into the tubular lumen by **Multidrug and Toxin Extrusion proteins 1 and 2-K (MATE1** [*SLC47A1*] and **MATE2-K** [*SLC47A2*]) via proton-antiporter exchange [@chappell_2019; @chen_2024_mate1].
+
+Multiple oral molecularly targeted therapies---including **CDK4/6 inhibitors** (abemaciclib, ribociclib, palbociclib), **PARP inhibitors** (olaparib, niraparib, rucaparib), **ALK/MET/RET/BRAF/BCR-ABL tyrosine kinase inhibitors** (crizotinib, ceritinib, alectinib, capmatinib, tepotinib, selpercatinib, vemurafenib, imatinib)---as well as non-oncologic supportive drugs (**trimethoprim**, **dolutegravir**, **cimetidine**, **cobicistat**) competitively inhibit OCT2 and/or MATE1/MATE2-K [@chappell_2019; @chen_2024_mate1]. Because creatinine's secretory exit is blocked, serum creatinine rises by **15--45% within days to 2 weeks** and reaches a flat plateau while **true GFR (measured by Cystatin C or iohexol/iothalamate clearance) remains completely unchanged** and the urine sediment stays entirely bland. Critically, however, *dual toxicity* exists: agents such as abemaciclib, crizotinib, vemurafenib, and imatinib can occasionally cause true acute tubular injury (ATI) or interstitial nephritis [@gupta_2022_cdk; @wanchoo_2016]. Consequently, *pseudo-AKI* is never assumed blindly---it is proven by demonstrating concordant preservation of **Cystatin C eGFR** ($\text{eGFR}_{\text{CysC}}$) and absence of active urinary sediment or new proteinuria.
+
+### Cytotoxic Tubular Accumulation, Magnesium Wasting, and Intratubular Crystallization
+
+Classic cytotoxic agents damage the kidney through distinct tubular and microvascular portals:
+
+* **Cisplatin (OCT2-Mediated Proximal Tubulopathy & Claudin/TRPM6 Magnesium Wasting):** Ironically, the very **OCT2** transporter that secretes creatinine also actively concentrates cisplatin inside S3 proximal tubular epithelial cells, achieving intracellular platinum concentrations fivefold higher than plasma [@perazella_2019_onco]. Once internalized, aquated cisplatin cross-links nuclear and mitochondrial DNA, triggers reactive oxygen species (ROS), activates TNF-$\alpha$-driven inflammation, and induces p53-dependent tubular apoptosis (non-oliguric acute tubular necrosis, ATN). Simultaneously, cisplatin disrupts paracellular magnesium reabsorption via **claudin-16/19** in the thick ascending limb of Henle and downregulates apical **TRPM6** channels in the distal convoluted tubule [@de_baaij_2015]. The result is severe, prolonged **renal magnesium wasting** (fractional excretion of magnesium, $\text{FE}_{\text{Mg}} > 3\text{--}4\%$) that persists months after therapy, drives refractory hypokalemia and hypocalcemia, and *directly amplifies cisplatin tubular toxicity* because intracellular hypomagnesemia upregulates OCT2 expression while suppressing apical MATE1 efflux [@suppadungsuk_2021; @de_baaij_2015].
+* **Ifosfamide (Chloroacetaldehyde Proximal Fanconi Syndrome & Acrolein Cystitis):** Unlike cyclophosphamide, ifosfamide is metabolized to **chloroacetaldehyde**, a potent proximal tubular mitochondrial toxin that arrests oxidative phosphorylation and induces generalized proximal tubular transport failure (**acquired Fanconi syndrome**: normoglycemic glycosuria, phosphaturia with hypophosphatemic osteomalacia, aminoaciduria, uricosuria, and proximal type 2 renal tubular acidosis). Both ifosfamide and cyclophosphamide also generate **acrolein**, which causes severe chemical urothelial necrosis and **hemorrhagic cystitis** unless neutralized in the bladder lumen by **Mesna** [@perazella_2019_onco].
+* **High-Dose Methotrexate (pH-Dependent Crystal Nephropathy):** At doses $\ge 1\text{ g/m}^2$, methotrexate (MTX) and its poorly soluble metabolite **7-hydroxymethotrexate** are predominantly cleared by glomerular filtration and active tubular secretion (OAT1/OAT3). Because MTX solubility plummets nearly **tenfold** when urine pH drops below 5.5--6.0, acidic concentrated urine triggers intratubular crystal precipitation, mechanical nephron obstruction, and direct tubular necrosis [@widemann_2014]. Co-administration of **PPIs, NSAIDs, TMP-SMX, or penicillins** competes with tubular MTX secretion and precipitates catastrophic delayed elimination.
+* **Pemetrexed, Gemcitabine, and Mitomycin C:** Pemetrexed accumulates via reduced folate carrier and folate receptor-$\alpha$ in proximal tubules, causing ATN, Fanconi features, and nephrogenic arginine vasopressin resistance (contraindicated if $\text{CrCl} < 45\text{ mL/min}$). By contrast, **gemcitabine** and **mitomycin C** injure the glomerular microvascular endothelium in a **cumulative dose-dependent manner**, producing severe **thrombotic microangiopathy (TMA)** characterized by worsening hypertension, microangiopathic hemolytic anemia (MAHA), thrombocytopenia, and progressive renal failure [@perazella_2019_onco; @rosner_2017].
+
+### Glomerular Endothelial VEGF Deprivation and Anti-VEGF TMA
+
+Glomerular capillary health depends on a continuous paracrine survival signal: visceral epithelial cells (**podocytes**) constitutively secrete **vascular endothelial growth factor A (VEGF-A)**, which diffuses backwards across the glomerular basement membrane to bind **VEGFR-2** on adjacent fenestrated endothelial cells [@eremina_2008]. This podocyte--endothelial crosstalk maintains endothelial fenestrations, preserves slit-diaphragm nephrin integrity, and stimulates endothelial nitric oxide synthase (eNOS) to sustain vasodilatory **nitric oxide (NO)** tone.
+
+When monoclonal antibodies targeting the VEGF ligand (**bevacizumab**) or VEGFR-2 (**ramucirumab**), VEGF-trap molecules (**aflibercept**), or multi-targeted VEGF receptor tyrosine kinase inhibitors (**lenvatinib, sunitinib, axitinib, pazopanib, sorafenib, regorafenib**) interrupt this axis, a stereotyped **renal endothelial toxicity triad** emerges [@eremina_2008; @izzedine_2014]:
+
+1. **New-Onset or Worsening Hypertension:** Loss of NO and prostacyclin combined with endothelin-1 upregulation and capillary rarefaction abruptly raises systemic vascular resistance.
+2. **Proteinuria (Subnephrotic to Nephrotic):** Disruption of podocyte foot processes and slit-diaphragm signaling produces minimal change disease (MCD) or collapsing/non-collapsing focal segmental glomerulosclerosis (FSGS)---especially prominent with VEGF-TKIs.
+3. **Glomerular Endotheliosis and Renal TMA:** Deprived of VEGF, endothelial cells swell, lose fenestrations, detach from the basement membrane, and expose subendothelial thrombogenic matrix, precipitating intraglomerular fibrin microthrombi---classically dominant with anti-VEGF ligand antibodies (bevacizumab) and frequently **renal-limited** without overt peripheral hemolysis [@eremina_2008; @izzedine_2014].
+
+### Immune Checkpoint Blockade and Loss of Intrarenal T-Cell Tolerance (ICI-AIN)
+
+Under physiological conditions, renal tubular epithelial cells express **PD-L1**, engaging **PD-1** on circulating T lymphocytes to enforce peripheral self-tolerance and prevent autoimmune attack against benign tubular self-antigens or drug-hapten adducts. **Immune checkpoint inhibitors (ICIs)**---targeting CTLA-4 (ipilimumab), PD-1 (pembrolizumab, nivolumab), or PD-L1 (atezolizumab, durvalumab, avelumab)---remove this inhibitory brake to unleash antitumor immunity. In 2--5% of patients (and up to 5--8% with dual anti-CTLA-4 + anti-PD-1 blockade), checkpoint inhibition breaks renal tolerance through a **"two-hit" hapten reactivation model**: latent drug-specific T-cell clones previously primed against tubulointerstitial haptens---most notoriously **proton pump inhibitors (PPIs), NSAIDs, or beta-lactam/fluoroquinolone antibiotics**---undergo unrestrained clonal expansion, infiltrate the renal interstitium (dense CD4$^+$/CD8$^+$ lymphocytes with tubulitis), and cause **ICI-associated acute interstitial nephritis (ICI-AIN)**, accounting for $> 80\text{--}85\%$ of biopsy-proven ICI-AKI [@cortazar_2020; @gupta_2021_ici]. Less commonly (10--15%), ICIs trigger de novo or relapsed glomerular diseases (pauci-immune crescentic glomerulonephritis, minimal change disease, membranous nephropathy, C3 glomerulopathy) or renal vasculitis [@kitchlu_2021].
+
+### HSCT, CAR-T Cell Therapy, and Monoclonal Gammopathy of Renal Significance (MGRS)
+
+* **Hematopoietic Stem Cell Transplantation (HSCT) & CAR-T Nephrotoxicity:** Allogeneic HSCT subjects the kidney to sequential insults: **transplant-associated TMA (TA-TMA)** driven by total-body irradiation/conditioning endothelial injury, calcineurin inhibitors (CNIs: tacrolimus/cyclosporine), graft-versus-host disease (GVHD), and alternative complement activation; **BK polyomavirus nephropathy** causing hemorrhagic cystitis and tubulointerstitial nephritis under intense T-cell immunosuppression; and **sinusoidal obstruction syndrome** producing hepatorenal-like physiology. In **CAR-T cell therapy**, AKI occurs in 15--30% of recipients, predominantly mediated by **Cytokine Release Syndrome (CRS)**---an IL-6-driven capillary leak and vasodilatory shock state causing prerenal azotemia and ischemic ATN---alongside severe hypophosphatemia and tumor lysis [@rosner_2017; @perazella_2022_kdigo_onco].
+* **Monoclonal Gammopathy of Renal Significance (MGRS):** Defined by the International Kidney and Monoclonal Gammopathy Research Group (IKMG), MGRS bridges hematology and nephrology [@leung_2019]. A small, indolent B-cell or plasma-cell clone (e.g., bone marrow plasma cells $< 10\%$, M-spike $< 3\text{ g/dL}$, no CRAB/SLiM myeloma-defining events [@rajkumar_2014]) secretes a **physicochemically nephrotoxic monoclonal immunoglobulin** that damages the kidney via three pathways: (1) **organized deposits** (AL amyloidosis 8--12 nm Congo-red-positive fibrils, immunotactoid microtubules, cryoglobulin plugs, or proximal tubular light-chain crystals causing Fanconi syndrome); (2) **non-organized direct deposits** (monoclonal immunoglobulin deposition disease [LCDD/MIDD] along basement membranes, or proliferative glomerulonephritis with monoclonal Ig deposits [PGNMID]); or (3) **indirect complement dysregulation without Ig deposition** (monoclonal Ig acting as an anti-Factor H autoantibody driving C3 glomerulopathy or monoclonal-associated TMA) [@leung_2019]. Unlike benign MGUS, untreated MGRS relentlessly progresses to end-stage kidney disease (ESKD) and recurs in up to 80--90% of kidney allografts unless the nephrotoxic clone is eradicated [@leung_2019].
+
+```{r}
+#| label: fig-pseudo-aki-discrimination
+#| fig-cap: "Diagnostic Discrimination Between True Anticancer AKI and OCT2/MATE1 Transporter-Inhibition Pseudo-AKI. Paired comparison of creatinine-based eGFR (eGFR_Cr) versus Cystatin C-based eGFR (eGFR_CysC) across three clinical phenotypes illustrates the hallmark diagnostic discordance (+45 mL/min/1.73 m2 gap) in pseudo-AKI (e.g., abemaciclib, olaparib, crizotinib), contrasted with concordant depression of both filtration markers in true structural AKI (cisplatin ATN or ICI-AIN)."
+#| fig-width: 8.5
+#| fig-height: 4.8
+#| echo: false
+
+op <- par(no.readonly = TRUE)
+par(bg = "white", mar = c(6.2, 4.8, 3.8, 1.8), family = "sans")
+
+egfr_mat <- rbind(
+  eGFR_Cr   = c(86, 36, 49),
+  eGFR_CysC = c(88, 34, 94)
+)
+colnames(egfr_mat) <- c(
+  "Baseline\n(Pre-Therapy)",
+  "True AKI\n(Cisplatin ATN / ICI-AIN)",
+  "Pseudo-AKI\n(OCT2/MATE1 Blockade)"
+)
+
+cols <- c("#1B4F72", "#148F77")
+
+bp <- barplot(
+  egfr_mat,
+  beside = TRUE,
+  ylim = c(0, 118),
+  col = cols,
+  border = NA,
+  ylab = "Estimated GFR (mL/min/1.73 m2)",
+  main = "True AKI vs. OCT2/MATE1 Pseudo-AKI: Creatinine vs. Cystatin C eGFR",
+  cex.main = 1.12,
+  cex.lab = 1.0,
+  cex.names = 0.92,
+  las = 1
+)
+
+abline(h = c(30, 60, 90), col = "grey85", lty = 2)
+barplot(egfr_mat, beside = TRUE, col = cols, border = NA, add = TRUE, axes = FALSE, axisnames = FALSE)
+
+# Numeric labels above bars
+for (i in 1:2) {
+  for (j in 1:3) {
+    text(bp[i, j], egfr_mat[i, j] + 3.5, labels = paste0(egfr_mat[i, j]),
+         cex = 0.92, font = 2, col = cols[i])
+  }
+}
+
+# Highlight discordance bracket for Pseudo-AKI
+x1 <- bp[1, 3]
+x2 <- bp[2, 3]
+y_top <- 104
+segments(x1, 58, x1, y_top, col = "#C0392B", lwd = 1.8, lty = 1)
+segments(x1, y_top, x2, y_top, col = "#C0392B", lwd = 1.8, lty = 1)
+segments(x2, 100, x2, y_top, col = "#C0392B", lwd = 1.8, lty = 1)
+text((x1 + x2) / 2, y_top + 6, labels = "+45 mL/min Gap\n(True GFR Preserved)",
+     col = "#C0392B", cex = 0.85, font = 2)
+
+# Clinical action annotations below x-axis
+mtext("Urine: Bland | Normal", side = 1, at = mean(bp[, 1]), line = 3.8, cex = 0.82, col = "grey30")
+mtext("Urine: Muddy Brown / WBC Casts\nAction: HOLD Drug & Treat", side = 1, at = mean(bp[, 2]), line = 4.6, cex = 0.80, col = "#922B21", font = 2)
+mtext("Urine: Bland, Normal uACR\nAction: CONTINUE Cancer Drug", side = 1, at = mean(bp[, 3]), line = 4.6, cex = 0.80, col = "#0E6251", font = 2)
+
+legend("topleft",
+       legend = c("Creatinine eGFR (CKD-EPI Cr)", "Cystatin C eGFR (CKD-EPI CysC)"),
+       fill = cols, border = NA, bty = "n", cex = 0.9)
+
+par(op)
+```
+
+```{r}
+#| label: fig-onconephrology-timeline
+#| fig-cap: "Time-to-Onset and Clinical Recovery Profile Across Major Anticancer Nephrotoxicities. Mapping onset latency on a logarithmic week scale separates hyperacute cytotoxic and transporter syndromes (days to 2 weeks) from subacute microvascular/anti-VEGF injuries (weeks to months) and delayed immune-mediated ICI-AIN (median 12--16 weeks, occasionally post-cessation)."
+#| fig-width: 8.6
+#| fig-height: 5.0
+#| echo: false
+
+op <- par(no.readonly = TRUE)
+par(bg = "white", mar = c(4.6, 13.5, 3.6, 2.2), family = "sans")
+
+labels <- c(
+  "ICI-AIN (Anti-PD-1/CTLA-4)",
+  "Gemcitabine / Mitomycin TMA",
+  "Anti-VEGF HTN / Proteinuria / TMA",
+  "Ifosfamide Fanconi / Tubulopathy",
+  "OCT2/MATE1 Pseudo-AKI",
+  "Cisplatin ATN & Mg Wasting",
+  "HD-MTX Crystal Nephropathy"
+)
+
+# Start, median, end in weeks (log scale friendly)
+t_start  <- c(4.0,  6.0,  2.0,  1.0,  0.4,  0.4,  0.14)
+t_med    <- c(14.0, 20.0, 8.0,  4.0,  1.5,  1.0,  0.30)
+t_end    <- c(52.0, 48.0, 36.0, 24.0, 4.0,  3.0,  1.00)
+bar_cols <- c("#8E44AD", "#B03A2E", "#D35400", "#B7950B", "#148F77", "#1F618D", "#283747")
+rec_note <- c(
+  "Steroids: 75-85% recover",
+  "Often partial / CKD risk",
+  "Reversible if stopped early",
+  "Fanconi may persist",
+  "Immediate on stop; NO AKI",
+  "Mg wasting lasts months",
+  "Resolves with MTX clearance"
+)
+
+y_pos <- seq_along(labels)
+
+plot(
+  NA, NA,
+  xlim = c(0.1, 140),
+  ylim = c(0.4, length(labels) + 0.7),
+  log = "x",
+  xaxt = "n",
+  yaxt = "n",
+  xlab = "Time from Anticancer Drug Initiation to Renal Presentation (Log Scale)",
+  ylab = "",
+  main = "Onset Latency & Recovery Landscape of Anticancer Nephrotoxicities",
+  cex.main = 1.1,
+  cex.lab = 0.98
+)
+
+# Reference gridlines
+x_ticks <- c(0.14, 0.5, 1, 2, 4, 12, 24, 52)
+x_labs  <- c("1 d", "3-4 d", "1 wk", "2 wk", "1 mo", "3 mo", "6 mo", "1 yr")
+abline(v = x_ticks, col = "grey88", lty = 2)
+axis(1, at = x_ticks, labels = x_labs, cex.axis = 0.88)
+axis(2, at = y_pos, labels = labels, las = 1, cex.axis = 0.86, tick = FALSE)
+
+# Draw onset windows and medians
+for (k in seq_along(labels)) {
+  rect(t_start[k], y_pos[k] - 0.22, t_end[k], y_pos[k] + 0.22,
+       col = adjustcolor(bar_cols[k], alpha.f = 0.30), border = bar_cols[k], lwd = 1.5)
+  points(t_med[k], y_pos[k], pch = 19, cex = 1.4, col = bar_cols[k])
+  text(t_end[k] * 1.12, y_pos[k], labels = rec_note[k], adj = 0, cex = 0.76, col = "grey20")
+}
+
+legend("bottomleft",
+       legend = c("Typical Onset Window", "Median Onset Time"),
+       pch = c(22, 19),
+       pt.bg = c("grey80", "grey30"),
+       col = c("grey30", "grey30"),
+       pt.cex = c(1.6, 1.2),
+       bty = "o", bg = "white", cex = 0.82)
+
+par(op)
+```
+
+---
+
+## Multidisciplinary Oncology--Nephrology Consults, Reporting Templates, and Safety Workflow {#sec-onco-consults}
+
+High-reliability onconephrology care replaces fragmented, delayed referrals with structured consult communication that explicitly addresses **oncologic urgency, reversibility, biopsy utility, and rechallenge feasibility**. The four bedside templates below standardize the highest-volume oncology--nephrology encounters.
+
+::: {.panel-tabset}
+
+### Cisplatin Mg-Prophylaxis & HD-MTX Rescue
+
+```text
+ONCONEPHROLOGY PROPHYLAXIS & RESCUE ORDER TEMPLATE
+========================================================================
+A. CISPLATIN NEPHROPROTECTION (>= 50 mg/m2)
+- Baseline Gate: Confirm De-Indexed Absolute eGFR >= 60 mL/min (consider
+  Carboplatin AUC conversion if Absolute eGFR < 45-60 mL/min).
+- Pre-Hydration (2-3 h pre-cisplatin):
+  1) 0.9% NaCl 1,000 mL IV + MgSO4 2 g (16 mEq) + KCl 20 mEq over 2-3 h.
+  2) Verify Urine Output >= 100 mL/h before starting Cisplatin infusion.
+  3) Selective Mannitol 12.5-25 g IV ONLY if Cisplatin >= 100 mg/m2 OR
+     volume-sensitive HTN/HF (do NOT substitute mannitol for saline + Mg).
+- Post-Hydration: 0.9% NaCl 1,000 mL IV (+ MgSO4 1-2 g if baseline Mg
+  < 1.8 mg/dL) over 2-4 h; maintain UOP >= 100 mL/h for 4-6 h post-dose.
+- Lab Surveillance: BMP, serum Mg2+, K+, Ca2+ on Day 3-7 & pre-next cycle.
+
+B. HIGH-DOSE METHOTREXATE (HD-MTX) CRYSTAL-AKI RESCUE
+- Mandatory Pre-MTX Clearance: STOP PPIs, NSAIDs, TMP-SMX, penicillins;
+  drain third-space effusions (pleural/ascites) before infusion.
+- Alkalinization: D5W + 100-150 mEq NaHCO3/L at 150-200 mL/h; DO NOT
+  start HD-MTX until Urine pH >= 7.0 (target UOP >= 100 mL/h).
+- Delayed Clearance / AKI Rescue (SCr rise >= 50% or 48h MTX > 5 uM):
+  1) Escalate Leucovorin IV per nomogram (high-dose 100-1,000 mg/m2 q6h).
+  2) Continue aggressive alkalinization (Urine pH 7.0-7.5).
+  3) Glucarpidase 50 U/kg IV once (cleaves 98% MTX in 15 min) if available
+     (avoid Leucovorin within 2 h before/after Glucarpidase).
+  4) Indonesian / Resource-Limited Salvage (No Glucarpidase): Urgent daily
+     HIGH-FLUX Hemodialysis (4-6 h sessions, Qb >= 300 mL/min) repeated
+     sequentially to overcome post-dialysis MTX rebound + high-dose LV.
+========================================================================
+```
+
+### Suspected Pseudo-AKI (Cystatin C Gate)
+
+```text
+ONCONEPHROLOGY CONSULT: SUSPECTED OCT2/MATE1 PSEUDO-AKI
+========================================================================
+Patient / Malignancy: [Age/Sex], [Tumor type & stage]
+Suspected Agent: [Abemaciclib / Olaparib / Crizotinib / Capmatinib /
+                  Selpercatinib / Vemurafenib / Imatinib / TMP-SMX / DTG]
+Timeline: Started [Date]; SCr rose from [Baseline] to [Current] (+XX%)
+          within [X] weeks and has plateaued.
+
+1. TRUE AKI EXCLUSION CHECKLIST:
+   - Volume status / obstruction: Euvolemic; Renal USG [No hydronephrosis]
+   - Urinalysis & Microscopy: [Bland; no WBC/RBC/granular casts]
+   - Proteinuria: Spot uACR [Normal] / uPCR [Normal]
+   - Serum BUN & Electrolytes: [Stable BUN; no hyperkalemia/acidosis]
+
+2. NON-CREATININE FILTRATION VERIFICATION:
+   - CKD-EPI eGFR (Creatinine): [XX] mL/min/1.73 m2
+   - Serum Cystatin C: [X.XX] mg/L -> CKD-EPI eGFR (Cystatin C): [YY] mL/min
+   - Discordance (eGFR_CysC - eGFR_Cr): [+ZZ mL/min] (Ratio CysC/Cr > 1.3)
+
+3. IMPRESSION & ONCOLOGIC PLAN:
+   - [ ] CONFIRMED PSEUDO-AKI (OCT2/MATE1 inhibition; preserved true GFR):
+         DO NOT HOLD OR DOSE-REDUCE anticancer therapy. Document new
+         on-treatment SCr baseline; recheck Cystatin C if SCr rises > 20%
+         above new plateau or sediment becomes active.
+   - [ ] TRUE AKI (Concordant drop in eGFR_CysC or active sediment):
+         HOLD agent; initiate structural AKI workup (ATI vs. AIN vs. GN).
+========================================================================
+```
+
+### ICI-Associated AKI / AIN Consult Note
+
+```text
+ONCONEPHROLOGY CONSULT: SUSPECTED ICI-ASSOCIATED AKI (ICI-AIN)
+========================================================================
+ICI Regimen & Cycle: [Pembrolizumab / Nivolumab / Ipi+Nivo], Cycle [#]
+Onset Latency: [X] weeks from ICI start; Concurrent irAEs: [Colitis/Rash]
+AIN Co-Triggers Identified: [Omeprazole/PPI] [NSAID] [Antibiotic]
+Severity: Baseline SCr [X.X] -> Peak SCr [Y.Y] ([Z.Z]x baseline)
+          ASCO/CTCAE Nephritis Grade: [1 / 2 / 3 / 4]
+
+1. IMMEDIATE DIAGNOSTIC & DE-TRIGGERING ACTIONS:
+   - STOP all AIN co-triggers IMMEDIATELY (replace PPI with Famotidine).
+   - Exclude prerenal/obstruction (IVF trial if hypovolemic + Renal USG).
+   - Urine microscopy: [Sterile pyuria / WBC casts / Proteinuria uPCR].
+   - Kidney Biopsy Decision: [Strongly recommended for Grade 2-3 unless
+     contraindicated, esp. if concurrent TKI/platinum or atypical urine].
+
+2. GRADE-BASED IMMUNOSUPPRESSION:
+   - Grade 1 (1.5-1.9x): Monitor SCr q3-7d; stop PPI/NSAID; consider hold.
+   - Grade 2 (2.0-3.0x): HOLD ICI; Prednisone 0.5-1.0 mg/kg/day PO if no
+     recovery in 48-72 h (taper 4-8 wks once <= Grade 1).
+   - Grade 3-4 (>3.0x or RRT): HOLD ICI; Methylprednisolone 500-1,000 mg
+     IV x 3 d (if severe/RRT) or Prednisone 1.0-2.0 mg/kg/day PO.
+   - Refractory (no improvement by Day 7): Escalate to Infliximab or MMF.
+   - Steroid Prophylaxis: PJP prophylaxis if >= 20 mg/d > 4 wks (note:
+     TMP-SMX causes pseudo-AKI & hyperkalemia -> monitor Cystatin C!).
+
+3. RECHALLENGE GATE (Multidisciplinary Tumor-Nephrology Board):
+   - Eligible when SCr <= Grade 1, Prednisone <= 10 mg/d, & PPI/NSAID
+     permanently avoided (~75-80% succeed without AKI relapse).
+========================================================================
+```
+
+### Anti-VEGF TMA & Suspected MGRS Consult
+
+```text
+ONCONEPHROLOGY CONSULT: ANTI-VEGF TOXICITY / SUSPECTED MGRS
+========================================================================
+A. ANTI-VEGF / VEGF-TKI MONITORING & STOP GATE
+- Agent: [Bevacizumab / Ramucirumab / Lenvatinib / Sunitinib / Axitinib]
+- Pre-Cycle Audit: BP [XXX/YY mmHg]; uPCR [X.X g/g]; Plt / Hb / LDH /
+  Haptoglobin / Peripheral Smear Schistocytes: [Results].
+- Management:
+  1) New HTN: Start ACEi/ARB or Amlodipine (Target < 130/80 mmHg).
+     AVOID Diltiazem/Verapamil with CYP3A4 TKIs (Sunitinib/Lenvatinib)!
+  2) Proteinuria 2.0-3.4 g/day: HOLD anti-VEGF until < 2.0 g/day;
+     optimize RAAS blockade.
+  3) Nephrotic Syndrome (> 3.5 g/day) OR Renal TMA (systemic OR biopsy-
+     proven renal-limited): PERMANENTLY DISCONTINUE anti-VEGF agent!
+
+B. SUSPECTED MGRS (NON-MALIGNANT NEPHROTOXIC CLONE)
+- Renal Syndrome: [Nephrotic / Nephritic / Fanconi / Progressive CKD]
+- Paraprotein Screen: SPEP + Serum IFE [Result]; UPEP + Urine IFE;
+  Serum Free Light Chains (kappa, lambda, ratio).
+- Bone Marrow / Myeloma Exclusion: BM Plasma Cells [< 10%]; No CRAB/SLiM.
+- Mandatory Kidney Biopsy Protocol:
+  * Light Microscopy + Frozen IF (IgG1-4 subclasses, kappa, lambda, C3)
+  * Pronase-Digested Paraffin IF (if masked monoclonal deposits suspected)
+  * Electron Microscopy (fibrils vs. microtubules vs. granular deposits)
+- Plan: If monoclonal restriction confirmed -> Refer Hematology for
+  CLONE-DIRECTED THERAPY (Bortezomib/Daratumumab or Rituximab), NOT MGUS
+  observation!
+========================================================================
+```
+
+:::
+
+To anchor early triage during oncology ward rounds, @fig-ici-triage-workflow maps the initial diagnostic and safety pathway when an ICI-treated patient develops a rising serum creatinine.
+
+```{mermaid}
+%%| label: fig-ici-triage-workflow
+%%| fig-cap: "Initial Bedside Evaluation and Triage Algorithm for Suspected Immune Checkpoint Inhibitor-Associated AKI (ICI-AKI). Rapid exclusion of prerenal/obstructive causes and immediate withdrawal of AIN-triggering comedications (PPIs, NSAIDs, antibiotics) precede CTCAE severity staging, kidney biopsy selection, corticosteroid induction, and rechallenge gating."
+flowchart LR
+    A["ICI Patient with New AKI<br/>SCr >= 1.5x Baseline"] --> B["Exclude Prerenal, Sepsis,<br/>Obstruction via Renal USG<br/>Check UA & uPCR"]
+    B --> C["STOP AIN Co-Triggers<br/>PPI -> Famotidine<br/>STOP NSAIDs & Culprit Abx"]
+    C --> D{"CTCAE / ASCO<br/>Nephritis Grade"}
+    D -->|"Grade 1<br/>1.5-1.9x"| E["Monitor SCr q3-7d<br/>Consider ICI Hold<br/>Resume if Resolved"]
+    D -->|"Grade 2<br/>2.0-3.0x"| F["HOLD ICI<br/>Biopsy if Atypical/TKI<br/>Prednisone 0.5-1 mg/kg"]
+    D -->|"Grade 3-4<br/>>3.0x or RRT"| G["HOLD ICI & Biopsy<br/>Prednisone 1-2 mg/kg<br/>or IV MP Pulse"]
+    F --> H{"SCr <= Grade 1<br/>Pred <= 10 mg/d<br/>No PPI?"}
+    G --> H
+    H -->|"Yes - Oncologic Need"| I["Consider ICI Rechallenge<br/>75-80% No Relapse<br/>Strict PPI Avoidance"]
+    H -->|"Refractory / GN"| J["Escalate Infliximab or MMF<br/>Avoid ICI Rechallenge"]
+```
+
+---
+
+## Classification Matrix of Anticancer Drug Nephrotoxicity {#sec-onco-drug-matrix}
+
+Nephrotoxicity across cytotoxic chemotherapy, molecular targeted agents, immunotherapy, and cellular therapies maps predictably onto specific anatomical compartments of the nephron. @tbl-master-anticancer-nephrotox synthesizes the 12 most clinically consequential onconephrologic agents encountered in internal medicine, nephrology, and medical oncology practice.
+
+| Anticancer Agent / Class | Primary Nephron Compartment & Lesion | Characteristic Urine & Lab Signature | Mandatory Prevention / Prophylaxis | Permanent Stop vs. Continue / Convert Rule |
+| :--- | :--- | :--- | :--- | :--- |
+| **Cisplatin** [@crona_2017; @suppadungsuk_2021] | Proximal tubule (S3) ATN; TAL/DCT **renal $\text{Mg}^{2+}$ wasting**; RSW | Muddy brown casts; severe **hypomagnesemia** ($\text{FE}_{\text{Mg}} > 3\%$), hypokalemia, hyponatremia | **0.9% NaCl 1--2 L + IV $\text{MgSO}_4$ 1--2 g + KCl** pre/post; selective mannitol if $\ge 100\text{ mg/m}^2$ | Convert to **Carboplatin** if absolute eGFR $< 45\text{--}60\text{ mL/min}$ or recurrent Grade $\ge 2$ AKI |
+| **Ifosfamide** [@perazella_2019_onco] | Proximal tubule (**Fanconi syndrome**, ATN); urothelium (**hemorrhagic cystitis**) | Normoglycemic glycosuria, phosphaturia, type 2 RTA, gross hematuria | **Mesna** (inactivates acrolein) + aggressive IV hydration | Stop/switch if severe progressive Fanconi or irreversible CKD; dose-reduce in CKD |
+| **High-Dose Methotrexate (HD-MTX)** [@widemann_2014] | Intratubular **crystal nephropathy** (acidic urine) + ATN | Birefringent yellow-brown MTX crystals; rising SCr + delayed 48 h MTX clearance | **Urine $\text{pH} \ge 7.0$** ($\text{NaHCO}_3$); STOP PPI/NSAID/TMP-SMX; **Leucovorin**; **Glucarpidase** / high-flux HD | Hold next cycle until full renal recovery; may re-treat cautiously at reduced dose with strict alkalinization |
+| **Pemetrexed** [@perazella_2019_onco] | Proximal tubulopathy, ATN, interstitial fibrosis, NDI | Subnephrotic tubular proteinuria, polyuria, progressive SCr rise | Daily folic acid + vitamin B12; avoid NSAIDs; hydrate | **Contraindicated if CrCl $< 45\text{ mL/min}$**; stop if cumulative progressive CKD |
+| **Gemcitabine & Mitomycin C** [@rosner_2017] | Glomerular & arteriolar endothelium (**cumulative-dose TMA**) | New/worsening HTN, microscopic hematuria, proteinuria, MAHA (schistocytes, $\uparrow$ LDH, $\downarrow$ haptoglobin) | Monitor BP, CBC, Cr, and smear before every cycle (cumulative risk rises after $> 6\text{--}12\text{ g/m}^2$ gemcitabine) | **PERMANENTLY STOP** upon confirmed TMA; supportive BP control; consider eculizumab in severe refractory TMA |
+| **Anti-VEGF mAbs (Bevacizumab, Ramucirumab)** [@eremina_2008; @izzedine_2014] | Glomerular endothelium (**endotheliosis, renal TMA**); podocytes | **Triad:** New HTN + proteinuria + **renal-limited TMA** (platelets/Hb may be normal!) | Pre-cycle BP & dipstick/uPCR; treat HTN with **ACEi/ARB or amlodipine** | Hold if proteinuria $2.0\text{--}3.4\text{ g/d}$; **PERMANENTLY STOP** if nephrotic ($> 3.5\text{ g/d}$) or TMA |
+| **VEGF-TKIs (Lenvatinib, Sunitinib, Axitinib, Pazopanib)** [@izzedine_2014] | Podocytes (**MCD / FSGS**) & endothelium (**HTN, TMA**) | Heavy/nephrotic proteinuria, refractory HTN; mild tubular electrolyte loss | Pre-cycle BP & uPCR; ACEi/ARB or amlodipine (**avoid diltiazem/verapamil** -- CYP3A4!) | Dose-reduce/hold for Grade 2--3 proteinuria; **PERMANENTLY STOP** for TMA or refractory nephrotic syndrome |
+| **Immune Checkpoint Inhibitors (PD-1/PD-L1/CTLA-4)** [@gupta_2021_ici] | Interstitium (**ICI-AIN > 80%**); rare GN (MCD, AAV, C3G) | Subacute SCr rise (median 12--16 wk), **sterile pyuria**, WBC casts, subnephrotic proteinuria | Minimize unnecessary **PPIs and NSAIDs** before and during ICI therapy | Hold for Grade $\ge 2$ + prednisone; **safe rechallenge** in 75--80% once recovered & PPI stopped (avoid if crescentic GN) |
+| **CDK4/6i (Abemaciclib, Ribociclib, Palbociclib) & PARPi (Olaparib, Niraparib)** [@chappell_2019; @gupta_2022_cdk] | Proximal tubule transporters (**OCT2/MATE1 inhibition = Pseudo-AKI**); rare true ATI | SCr +15--40% plateau, **bland urine**, **NORMAL Cystatin C eGFR** | Check baseline & discordant **Cystatin C** before modifying therapy | **CONTINUE full dose** if Cystatin C confirms pseudo-AKI; hold only if concordant true AKI |
+| **ALK/MET/RET/BRAF/BCR-ABL TKIs (Crizotinib, Capmatinib, Selpercatinib, Vemurafenib, Imatinib)** [@chen_2024_mate1] | **OCT2/MATE1 Pseudo-AKI**; rare ATI/AIN (vemurafenib, alectinib), renal cysts (crizotinib), hypophosphatemia (imatinib) | SCr rise with normal Cystatin C (pseudo-AKI); check urine sediment & serum $\text{PO}_4^{3-}$ | Verify with **Cystatin C**; monitor phosphate on imatinib | **CONTINUE** if confirmed pseudo-AKI; hold/switch if true biopsy-proven ATI, AIN, or dasatinib nephrotic syndrome |
+| **Anti-EGFR mAbs (Cetuximab, Panitumumab)** [@wanchoo_2016] | Distal convoluted tubule (**TRPM6 inhibition $\to$ renal $\text{Mg}^{2+}$ wasting**) | Severe isolated **hypomagnesemia** ($\text{FE}_{\text{Mg}} > 3\%$), secondary hypokalemia/hypocalcemia | Serial serum $\text{Mg}^{2+}$ every 2--4 weeks; proactive oral/IV Mg repletion | Rarely requires stopping; manage with scheduled IV $\text{MgSO}_4$ repletion (reversible after cessation) |
+| **Allogeneic HSCT & CAR-T Cellular Therapy** [@rosner_2017] | Endothelium (**TA-TMA**), tubules (**BK virus**, CNI toxicity), hemodynamic (**CAR-T CRS ATN**) | HTN/MAHA/proteinuria (TA-TMA); decoy cells & BK viremia; hypotension/oliguria + $\downarrow \text{PO}_4$ (CRS) | CNI trough monitoring; BK PCR surveillance; early **tocilizumab + fluids** for CRS | Withdraw/switch CNI in TA-TMA; reduce immunosuppression for BK virus; supportive RRT if needed in severe CRS |
+
+: Master Classification Matrix of Anticancer Drug Nephrotoxicity Across 12 Key Oncologic Therapeutic Classes. {#tbl-master-anticancer-nephrotox .striped .hover tbl-colwidths="[18,20,20,21,21]"}
+
+^a^ *Abbreviations:* AIN, acute interstitial nephritis; ATN, acute tubular necrosis; CNI, calcineurin inhibitor; CRS, cytokine release syndrome; DCT, distal convoluted tubule; FSGS, focal segmental glomerulosclerosis; GN, glomerulonephritis; MAHA, microangiopathic hemolytic anemia; MCD, minimal change disease; NDI, nephrogenic diabetes insipidus; RSW, renal salt wasting; RTA, renal tubular acidosis; TAL, thick ascending limb; TA-TMA, transplant-associated thrombotic microangiopathy.
+
+---
+
+## MGRS Spectrum, ICI-AKI CTCAE Grading, and *Pseudo-AKI* Culprit Registry {#sec-onco-mgrs-pseudo}
+
+Three high-yield diagnostic frameworks govern daily onconephrology consultations: (1) ultrastructural classification of **MGRS** to trigger clone-directed therapy, (2) harmonized **ASCO/CTCAE vs. KDIGO grading** of **ICI-AKI**, and (3) rapid identification of **OCT2/MATE1 *pseudo-AKI* culprits**.
+
+### Spectrum of Monoclonal Gammopathy of Renal Significance (MGRS)
+
+A critical clinical rule governs paraproteinemia with kidney disease: **the size of the hematologic clone does not predict the lethality of its renal injury** [@leung_2019]. Even an "indolent" 4% marrow plasma cell clone can destroy both kidneys within 18 months through highly nephrotoxic immunoglobulin deposition. @tbl-mgrs-spectrum summarizes the five core MGRS phenotypes that must be distinguished from benign MGUS and overt multiple myeloma.
+
+| MGRS Entity | Ultrastructural Category (IKMG) | Kidney Biopsy Hallmark (LM / IF / EM) | Dominant Clinical Phenotype | Clone-Directed Therapy Strategy |
+| :--- | :--- | :--- | :--- | :--- |
+| **PGNMID** (Proliferative GN with Monoclonal Ig Deposits) [@leung_2019] | Non-organized intact Ig deposits | MPGN or endocapillary proliferative GN; **single IgG subclass (most often IgG3-$\kappa$)** on IF; granular subendothelial/mesangial deposits on EM | Nephrotic/subnephrotic proteinuria, hematuria, progressive CKD; **serum M-spike often undetectable (~70%)!** | Plasma-cell clone (or empiric when undetectable): **Bortezomib/Daratumumab-based**; B-cell clone: **Rituximab** |
+| **C3 Glomerulopathy with Monoclonal Gammopathy** [@leung_2019] | Non-Ig deposits (indirect complement activation) | MPGN pattern; **C3-dominant IF ($\ge 2$ orders over Ig)**; electron-dense intramembranous (DDD) or subendothelial/mesangial deposits (C3GN); check pronase IF to rule out masked Ig | Proteinuria, microscopic hematuria, low serum C3, CKD in adults $> 50$ years | Target underlying plasma/B-cell clone (**Bortezomib/Daratumumab** or **Rituximab**) rather than generic steroids/MMF alone |
+| **LCDD / MIDD** (Light Chain / Monoclonal Ig Deposition Disease) [@leung_2019] | Non-organized basement membrane deposits | Nodular glomerulosclerosis mimicking diabetic nephropathy (Congo red negative); **linear $\kappa$ (80%) along GBM & TBM** on IF; powdery electron-dense deposits on EM | Hypertension, heavy proteinuria, rapid CKD progression; frequent extrarenal cardiac/hepatic deposits | Urgent plasma-cell clone eradication (**CyBorD** or **Daratumumab + Bortezomib + Dexamethasone**) |
+| **AL Amyloidosis** (Renal Amyloidosis) [@leung_2019] | Organized fibrillar deposits | Acellular mesangial/capillary nodules; **Congo red positive** (apple-green birefringence); **$\lambda$ restriction (75%)**; random non-branching **8--12 nm fibrils** on EM | Massive nephrotic syndrome, hypotension/orthostasis, normal-to-large kidneys; high cardiac mortality | **Daratumumab + CyBorD** (ANDROMEDA standard); eligible low-risk patients may consolidate with ASCT |
+| **Light Chain Proximal Tubulopathy (LCPT)** [@leung_2019] | Organized crystalline (or non-crystalline) inclusions | Proximal tubular cell swelling with **$\kappa$-restricted intracytoplasmic needle/rhomboid crystals** on EM (often needs pronase IF) | **Acquired adult Fanconi syndrome** (hypophosphatemia, hypouricemia, glycosuria, type 2 RTA, osteomalacia) | Plasma-cell clone-directed therapy (**Bortezomib-based**) + aggressive phosphate/bicarbonate/vitamin D replacement |
+
+: Spectrum of Monoclonal Gammopathy of Renal Significance (MGRS) Based on the IKMG Consensus Classification. {#tbl-mgrs-spectrum .striped .hover tbl-colwidths="[18,16,26,20,20]"}
+
+^a^ *Abbreviations:* ASCT, autologous stem cell transplantation; CyBorD, cyclophosphamide + bortezomib + dexamethasone; DDD, dense deposit disease; EM, electron microscopy; GBM, glomerular basement membrane; IF, immunofluorescence; LM, light microscopy; MPGN, membranoproliferative glomerulonephritis; TBM, tubular basement membrane.
+
+### Harmonized ASCO/CTCAE Grading for ICI-Associated Nephritis
+
+Oncologists routinely communicate adverse events using CTCAE grades, whereas nephrologists stage AKI using KDIGO creatinine ratios [@kdigo_aki_2012; @schneider_2021_asco]. Importantly, **ASCO 2021 nephritis grades closely align with KDIGO creatinine staging**, whereas CTCAE v5.0 "creatinine increased" uses slightly different cutoffs (Grade 2 starts at $> 1.5\times$ baseline). @tbl-ici-ctcae-grading harmonizes these criteria into unambiguous bedside actions.
+
+| ASCO Nephritis Grade (Adapted KDIGO) | Serum Creatinine Threshold (vs. Stable Baseline) | ICI Disposition | Role of Kidney Biopsy & Co-Trigger Withdrawal | First-Line & Escalation Immunosuppression |
+| :--- | :--- | :--- | :--- | :--- |
+| **Grade 1** (Stage 1) [@schneider_2021_asco] | $1.5\text{--}1.9\times$ baseline (or $\ge 0.3\text{ mg/dL}$ rise) | Continue or temporarily hold pending 3--7 d recheck | **STOP PPI, NSAID, & culprit antibiotics** immediately; exclude prerenal/obstruction; biopsy not indicated | No corticosteroids; repeat BMP/SCr every 3--7 days |
+| **Grade 2** (Stage 2) [@schneider_2021_asco; @gupta_2021_ici] | $2.0\text{--}3.0\times$ baseline | **HOLD ICI** temporarily | STOP PPI/NSAID; **strongly consider kidney biopsy** (especially if bland urine, concurrent TKI/platinum, or uncertain etiology) | If no improvement in 48--72 h after stopping triggers: **Prednisone 0.5--1.0 mg/kg/day PO** (max 80 mg); taper over **4--8 weeks** once $\le$ Grade 1 |
+| **Grade 3** (Stage 3) [@schneider_2021_asco; @gupta_2021_ici] | $> 3.0\times$ baseline OR $> 4.0\text{ mg/dL}$ (no dialysis) | **HOLD / Discontinue ICI** (rechallenge only after strict multidisciplinary review) | **Kidney biopsy strongly recommended** (unless high bleeding risk or solitary kidney) to separate AIN from ATN or GN | **Prednisone 1.0--2.0 mg/kg/day PO** (or IV methylprednisolone 500--1,000 mg/d $\times 3$ d if rapid decline); escalate to **Infliximab or MMF** if steroid-refractory at Day 7 |
+| **Grade 4** (Stage 3 + RRT) [@schneider_2021_asco] | Life-threatening AKI or **dialysis (RRT) indicated** | **PERMANENTLY DISCONTINUE ICI** | Biopsy once coagulopathy/uremia stabilized to confirm reversible AIN vs. crescentic GN | **IV Methylprednisolone 500--1,000 mg/day $\times 3$ days** $\to$ Prednisone 1--2 mg/kg/day + acute RRT; add **Infliximab, MMF, or Rituximab** (if GN) |
+
+: Harmonized ASCO/CTCAE Severity Grading and Bedside Management of Immune Checkpoint Inhibitor-Associated AKI (ICI-AKI). {#tbl-ici-ctcae-grading .striped .hover tbl-colwidths="[16,18,18,24,24]"}
+
+### Comprehensive Registry of Pharmacologic *Pseudo-AKI* Agents
+
+Because cancer patients simultaneously receive targeted therapies and opportunistic infection prophylaxis, clinicians must recognize both oncologic and non-oncologic inhibitors of tubular creatinine secretion (@tbl-pseudo-aki-drugs).
+
+| Drug Class | Specific Offending Agents | Inhibited Tubular Transporters | Typical SCr Elevation & Incidence | True Renal Toxicity Caveat ("Dual Toxicity") |
+| :--- | :--- | :--- | :--- | :--- |
+| **CDK4/6 Inhibitors** [@chappell_2019; @gupta_2022_cdk] | **Abemaciclib** (highest), Ribociclib, Palbociclib | OCT2, MATE1, MATE2-K | +15--40% rise within 2 wk (11--40% abemaciclib; 22--28% ribociclib) | Rare biopsy-proven acute tubular injury (ATI); always verify with Cystatin C |
+| **PARP Inhibitors** [@chen_2024_mate1] | **Olaparib**, Niraparib, Rucaparib, Talazoparib | MATE1, MATE2-K, OCT1, OCT2 | +15--30% rise (22--23% olaparib/niraparib) | True AKI uncommon; reversible immediately upon stopping |
+| **ALK & MET Inhibitors** [@chen_2024_mate1] | **Crizotinib**, Ceritinib, Alectinib, **Capmatinib**, Tepotinib | OCT2, MATE1, MATE2-K | +20--50% rise (23% crizotinib; 33--58% ceritinib; 24% capmatinib) | Crizotinib causes complex renal cysts & rare ATI; alectinib rarely causes AIN/GN |
+| **RET, BRAF, & BCR-ABL TKIs** [@chen_2024_mate1; @wanchoo_2016] | **Selpercatinib**, **Vemurafenib**, **Imatinib** (not nilotinib/dasatinib) | OCT2, MATE1, MATE2-K (imatinib also OCT3) | Up to +47% (selpercatinib); up to 97% mild Cr rise (vemurafenib); 22% (imatinib) | Vemurafenib causes true ATI/AIN; imatinib causes hypophosphatemia & gradual CKD; dasatinib causes nephrotic podocytopathy |
+| **Non-Oncologic Supportive Mimics** [@kdigo_ckd_2024] | **Trimethoprim (TMP-SMX)**, **Dolutegravir**, Cimetidine, Cobicistat, Pyrimethamine | OCT2, MATE1 | +10--30% rise within 3--7 days | **TMP-SMX** also blocks ENaC ($\to$ true hyperkalemia!) and can rarely trigger true AIN during ICI therapy |
+
+: Pharmacologic Causes of Transporter-Mediated *Pseudo-AKI* in Oncology Patients. {#tbl-pseudo-aki-drugs .striped .hover tbl-colwidths="[18,22,18,20,22]"}
+
+---
+
+## Quantitative Onconephrology Assessment & Worked Bedside Equations {#sec-onco-equations}
+
+Accurate kidney function estimation is the mathematical backbone of safe chemotherapy dosing. Historically, oncologists relied on the **Cockcroft--Gault (CG)** equation because landmark 1989 **Calvert carboplatin dosing** ($\text{Dose [mg]} = \text{Target AUC} \times [\text{GFR} + 25]$) and older FDA package inserts used creatinine clearance [@calvert_1989]. However, CG performs poorly in modern cancer populations plagued by **extremes of body habitus (sarcopenia/cachexia or obesity)** and uses unstandardized serum creatinine calibration.
+
+The **2022 ADDIKD International Consensus Guideline** and **KDIGO 2024 CKD Guideline** therefore recommend the race-free **CKD-EPI 2021 equation** [@inker_2021; @sandhu_2022_addikd; @kdigo_ckd_2024]. Crucially, standard laboratory reports output **BSA-indexed eGFR ($\text{mL/min/1.73 m}^2$)**, which is appropriate for CKD staging but **inappropriate for dosing renally cleared drugs in patients whose body surface area (BSA) deviates substantially from $1.73\text{ m}^2$** (e.g., $\text{BSA} < 1.5\text{ m}^2$ or $> 2.0\text{ m}^2$). For drug dosing and Calvert carboplatin calculation, clinicians must **de-index eGFR into absolute mL/min** [@sandhu_2022_addikd; @sprangers_2021]. Moreover, in severe cancer cachexia/sarcopenia, low muscle mass artificially suppresses serum creatinine and overestimates GFR by 30--60%---mandating the **combined CKD-EPI Creatinine--Cystatin C equation ($\text{eGFR}_{\text{Cr-CysC}}$)** [@inker_2021].
+
+### Worked Calculation 1: De-Indexed Absolute eGFR vs. BSA-Indexed eGFR for Chemotherapy Dosing
+
+**Clinical Scenario:** Two patients with advanced lung adenocarcinoma both have a laboratory-reported **CKD-EPI 2021 indexed eGFR of $54\text{ mL/min/1.73 m}^2$**. Patient A is obese ($\text{height } 178\text{ cm}$, $\text{weight } 102\text{ kg}$); Patient B is severely cachectic ($\text{height } 162\text{ cm}$, $\text{weight } 42\text{ kg}$). Determine each patient's **de-indexed absolute eGFR**, Cisplatin/Pemetrexed eligibility, and **Carboplatin Calvert dose** (Target $\text{AUC} = 5$).
+
+**Step 1 -- Compute Mosteller Body Surface Area ($\text{BSA}$):**
+$$\text{BSA (m}^2\text{)} = \sqrt{\frac{\text{Height (cm)} \times \text{Weight (kg)}}{3600}}$$
+
+* **Patient A (Obese):** $\text{BSA}_A = \sqrt{\frac{178 \times 102}{3600}} = \sqrt{5.043} = 2.25\text{ m}^2$
+* **Patient B (Cachectic):** $\text{BSA}_B = \sqrt{\frac{162 \times 42}{3600}} = \sqrt{1.890} = 1.38\text{ m}^2$
+
+**Step 2 -- De-Index CKD-EPI eGFR to Absolute Clearance ($\text{mL/min}$):**
+$$\text{Absolute eGFR (mL/min)} = \text{Indexed eGFR} \times \frac{\text{Patient BSA}}{1.73}$$
+
+* **Patient A:** $\text{Absolute eGFR}_A = 54 \times \frac{2.25}{1.73} = 54 \times 1.3006 = \mathbf{70.2\text{ mL/min}}$
+* **Patient B:** $\text{Absolute eGFR}_B = 54 \times \frac{1.38}{1.73} = 54 \times 0.7977 = \mathbf{43.1\text{ mL/min}}$
+
+**Step 3 -- Apply to Clinical Eligibility & Calvert Formula ($\text{Dose} = \text{AUC} \times [\text{GFR} + 25]$):**
+
+* **Patient A (Obese, Absolute eGFR $70.2\text{ mL/min}$):** Fully **eligible for Cisplatin ($\ge 60\text{ mL/min}$) and Pemetrexed ($\ge 45\text{ mL/min}$)**! If Carboplatin AUC 5 is chosen, using the indexed $54\text{ mL/min/1.73 m}^2$ would yield $5 \times (54 + 25) = 395\text{ mg}$ (**17% underdosing**, risking cancer relapse), whereas using absolute eGFR yields the accurate dose: $5 \times (70.2 + 25) = \mathbf{476\text{ mg}}$ (note: cap GFR at $125\text{ mL/min}$ for Calvert dosing).
+* **Patient B (Cachectic, Absolute eGFR $43.1\text{ mL/min}$):** **INELIGIBLE for Pemetrexed ($< 45\text{ mL/min}$) and Cisplatin!** Using indexed eGFR would falsely clear both agents and overdose Carboplatin ($395\text{ mg}$ vs. true $5 \times [43.1 + 25] = \mathbf{341\text{ mg}}$), precipitating life-threatening febrile neutropenia and AKI. Because Patient B is also sarcopenic, obtain **Cystatin C** before finalizing dosing, as true GFR may be even lower.
+
+### Worked Calculation 2: Cisplatin Magnesium & Saline Pre-Hydration Protocol Audit
+
+**Clinical Scenario:** A 50-year-old man with locally advanced nasopharyngeal carcinoma (NPC) is scheduled for concurrent chemoradiation with **Cisplatin $100\text{ mg/m}^2$** ($\text{BSA } 1.70\text{ m}^2 \to 170\text{ mg}$ IV). Baseline SCr is $0.9\text{ mg/dL}$ (absolute eGFR $92\text{ mL/min}$), serum $\text{Mg}^{2+} = 1.8\text{ mg/dL}$, serum $\text{K}^+ = 4.0\text{ mEq/L}$, normal LVEF. Audit the nephroprotection order.
+
+**Step 1 -- Verify Mandatory Isotonic Saline + Magnesium Preload:**
+
+* **Pre-Hydration:** $1,000\text{ mL}$ of **0.9% NaCl** + **$2\text{ g}$ IV $\text{MgSO}_4 \cdot 7\text{H}_2\text{O}$** ($1\text{ g} \approx 8.1\text{ mEq}$, so $2\text{ g} = \mathbf{16.2\text{ mEq}}$ elemental $\text{Mg}^{2+}$) + **$20\text{ mEq}$ KCl** infused over 2--3 hours.
+* **Diuresis Gate:** Verify urine output $\ge 100\text{ mL/h}$ prior to cisplatin initiation.
+* **Selective Mannitol:** Because dose is **high-dose ($\ge 100\text{ mg/m}^2$)**, administer **Mannitol $12.5\text{--}25\text{ g}$ IV** immediately before cisplatin (ensure euvolemia first; mannitol without saline worsens medullary ischemia!).
+
+**Step 2 -- Post-Hydration & Evidence Quantification:**
+
+* **Post-Hydration:** $1,000\text{ mL}$ of **0.9% NaCl** + $1\text{ g}$ IV $\text{MgSO}_4$ ($8.1\text{ mEq}$) over 2--4 hours, maintaining urine output $\ge 100\text{ mL/h}$ for 4--6 hours post-infusion (total isotonic volume $\approx 2.0\text{--}2.5\text{ L}$ + $24\text{ mEq}$ IV $\text{Mg}^{2+}$).
+* **Magnitude of Protection:** Meta-analyses demonstrate that mandatory IV magnesium supplementation lowers cisplatin-AKI incidence by **~40--50%** [@crona_2017; @hamroun_2019]; in the PRAGMATIC randomized pilot trial in head-and-neck cancer, preloading $16\text{ mEq}$ IV magnesium slashed cisplatin-associated AKD from **46.7% to 6.7%** ($\text{HR } 0.082$, $P = 0.03$) [@suppadungsuk_2021].
+
+### Worked Calculation 3: Cystatin C vs. Creatinine eGFR Discordance Verification in Suspected *Pseudo-AKI*
+
+**Clinical Scenario:** A 56-year-old woman with HR-positive, HER2-negative metastatic breast cancer starts **Abemaciclib 150 mg PO BID** plus fulvestrant. Baseline SCr was $0.85\text{ mg/dL}$ ($\text{eGFR}_{\text{Cr}} = 78\text{ mL/min/1.73 m}^2$). On Day 14, SCr increases to **$1.25\text{ mg/dL}$** ($\text{eGFR}_{\text{Cr}} = 49\text{ mL/min/1.73 m}^2$). Blood pressure is $124/76\text{ mmHg}$, BUN is unchanged ($14\text{ mg/dL}$), urine sediment is completely bland (0 WBC, 0 RBC, no casts), and spot uACR is $8\text{ mg/g}$. **Serum Cystatin C is measured at $0.82\text{ mg/L}$**, corresponding to CKD-EPI 2021 **$\text{eGFR}_{\text{CysC}} = 94\text{ mL/min/1.73 m}^2$**.
+
+**Step 1 -- Calculate Relative Creatinine Change & Marker Discordance:**
+$$\text{Relative SCr Rise} = \frac{1.25 - 0.85}{0.85} \times 100\% = +47.1\% \quad (\text{Apparent CTCAE Grade 1--2 AKI})$$
+$$\text{Absolute eGFR Discordance} = \text{eGFR}_{\text{CysC}} - \text{eGFR}_{\text{Cr}} = 94 - 49 = \mathbf{+45\text{ mL/min/1.73 m}^2}$$
+$$\text{Marker Ratio} = \frac{\text{eGFR}_{\text{CysC}}}{\text{eGFR}_{\text{Cr}}} = \frac{94}{49} = \mathbf{1.92} \quad (\text{Threshold supporting transporter blockade} > 1.30)$$
+
+**Step 2 -- Bedside Verdict:** Preserved $\text{eGFR}_{\text{CysC}}$ ($94\text{ mL/min/1.73 m}^2$) paired with stable BUN, normal uACR, and bland urine sediment definitively proves **OCT2/MATE1-mediated *pseudo-AKI*** [@chappell_2019]. **Decision: CONTINUE full-dose Abemaciclib without interruption**, record $1.25\text{ mg/dL}$ as her new on-treatment creatinine baseline, and re-measure Cystatin C only if SCr rises $> 20\%$ above this plateau or active sediment develops.
+
+### Worked Calculation 4: ICI-AIN Prednisone Induction & 4--8 Week Relapse-Preventing Taper Audit
+
+**Clinical Scenario:** A 63-year-old man ($60\text{ kg}$) with stage IV non-small-cell lung cancer (NSCLC) receiving **Pembrolizumab** (plus daily **Omeprazole 40 mg** for dyspepsia) presents at Week 14 with SCr rising from **$0.9\text{ mg/dL}$ to $3.4\text{ mg/dL}$**. Renal ultrasound excludes obstruction; urinalysis shows $35\text{ WBC/hpf}$, negative urine culture (sterile pyuria), and uPCR $0.6\text{ g/g}$.
+
+**Step 1 -- Grade Severity & De-Trigger:**
+$$\text{SCr Fold-Change} = \frac{3.4}{0.9} = \mathbf{3.78 \times \text{baseline}} \implies \textbf{ASCO/CTCAE Grade 3 ICI-AKI (KDIGO Stage 3)}$$
+$$\text{Grade 1 Recovery Target} = 1.5 \times 0.9 = \mathbf{\le 1.35\text{ mg/dL}}$$
+
+* **Immediate Actions:** Hold pembrolizumab; **permanently STOP omeprazole** (substitute **Famotidine 20 mg PO daily** if acid suppression is required); arrange percutaneous kidney biopsy (do not delay steroids $> 48$ hours if biopsy is pending).
+
+**Step 2 -- Calculate Weight-Based Induction & 6-Week Structured Taper:**
+
+* **Induction Dose:** $1.0\text{ mg/kg/day} \times 60\text{ kg} = \mathbf{60\text{ mg/day}}$ oral prednisone (or IV methylprednisolone $60\text{ mg/day}$ if unable to take PO) for **1--2 weeks** until SCr declines to $\le 1.35\text{ mg/dL}$ ($\le$ Grade 1) [@schneider_2021_asco; @aunon_2024].
+* **Relapse-Preventing Taper (Weeks 3--8):** Reduce systematically over 4--8 weeks: Week 3: **40 mg/d** $\to$ Week 4: **30 mg/d** $\to$ Week 5: **20 mg/d** $\to$ Week 6: **10 mg/d** $\to$ Week 7: **5 mg/d** $\to$ Week 8: **Stop** (check BMP before each taper step). Abrupt tapers ($< 3$ weeks) carry high AIN relapse rates.
+* **Opportunistic Prophylaxis Pitfall:** Because prednisone $\ge 20\text{ mg/day}$ exceeds 4 weeks, provide *Pneumocystis jirovecii* pneumonia (PJP) prophylaxis plus bone/glycemic protection. Note that in Indonesia where **TMP-SMX** is the primary BPJS-covered PJP prophylactic agent, trimethoprim inhibits OCT2/MATE1 and may cause a secondary $+0.2\text{--}0.4\text{ mg/dL}$ *pseudo-AKI* bump during steroid tapering---verify with **Cystatin C** before mistaking it for ICI-AIN relapse!
+
+---
+
+## Evidence-Based Prevention, Rescue, & Rechallenge Protocols {#sec-onco-protocols}
+
+### Cytotoxic Prophylaxis & Salvage Protocols (Cisplatin, Ifosfamide, HD-MTX)
+
+* **Cisplatin:** Administer short-duration **isotonic 0.9% NaCl hydration (1.5--3.0 L total)** paired with mandatory **IV $\text{MgSO}_4$ (1--2 g / 8--16 mEq)** and **KCl (20 mEq)**, targeting urine output $\ge 100\text{ mL/h}$ [@crona_2017]. Reserve **mannitol (12.5--25 g IV)** for high-dose cisplatin ($\ge 100\text{ mg/m}^2$) or volume-sensitive patients rather than universal routine use. Avoid loop diuretics unless true volume overload exists, as furosemide worsens hypomagnesemia and prerenal ischemia. Convert cisplatin to **carboplatin** when absolute eGFR falls below $45\text{--}60\text{ mL/min}$, baseline hearing loss/neuropathy is severe, or Grade $\ge 2$ cisplatin-AKI recurs.
+* **Ifosfamide:** Deliver **Mesna** (typically 20% of ifosfamide dose IV at 0, 4, and 8 hours, or continuous infusion equal to 60--100% of total ifosfamide dose) alongside $2\text{--}3\text{ L/day}$ IV hydration to bind urinary acrolein and prevent hemorrhagic cystitis [@perazella_2019_onco]. Monitor serum phosphate, bicarbonate, potassium, and urinalysis glycosuria each cycle to detect early proximal Fanconi syndrome; institute oral neutral phosphate and potassium citrate promptly when wasting occurs.
+* **High-Dose Methotrexate (HD-MTX):** Prevention outperforms rescue. Prior to infusion, drain pleural/ascitic third-space fluid (which acts as an MTX reservoir), stop **PPIs, NSAIDs, TMP-SMX, and penicillins**, and infuse **$\text{NaHCO}_3$-alkalinized dextrose/saline** until **urine $\text{pH} \ge 7.0$** and urine output $\ge 100\text{ mL/h}$ [@widemann_2014]. Start scheduled **Leucovorin** rescue at 24 hours and track 24-, 48-, and 72-hour plasma MTX concentrations. If delayed MTX clearance with AKI develops (48-hour $\text{MTX} > 5\text{ }\mu\text{mol/L}$ and SCr rise $> 50\%$):
+  1. Immediately escalate **high-dose IV Leucovorin** guided by the MTX nomogram and maintain strict alkalinization ($\text{pH } 7.0\text{--}7.5$).
+  2. Administer **Glucarpidase ($50\text{ U/kg}$ IV once)** where available---it enzymatically cleaves $> 98\%$ of extracellular MTX into inactive DAMPA within 15 minutes (hold Leucovorin for 2 hours before and after Glucarpidase so the enzyme does not cleave Leucovorin; note that routine MTX immunoassays cross-react with DAMPA for 48 hours!).
+  3. **Indonesia / Glucarpidase-Unavailable Protocol:** Because Glucarpidase is virtually unavailable and prohibitively expensive in Indonesia, initiate **urgent, daily extended high-flux hemodialysis** (4--6 hours/session, high blood flow $\ge 300\text{ mL/min}$) paired with continuous high-dose IV Leucovorin and alkalinization. Daily repeat sessions are essential because MTX redistributes out of tissues, producing a predictable 10--30% plasma rebound 6--12 hours post-dialysis [@widemann_2014; @rosner_2017].
+
+### Anti-VEGF & VEGF-TKI Renal Surveillance and Stop Protocol
+
+Before every cycle of bevacizumab, ramucirumab, lenvatinib, sunitinib, or axitinib, record seated blood pressure and a urine dipstick or spot urine protein-to-creatinine ratio (uPCR) [@izzedine_2014]:
+
+1. **Hypertension Management:** Target $\text{BP} < 130/80\text{ mmHg}$. Initiate an **ACE inhibitor or ARB** (preferred when proteinuria is present) or a **dihydropyridine calcium channel blocker (Amlodipine)**. **Strictly avoid non-dihydropyridine CCBs (diltiazem, verapamil)** in patients receiving **CYP3A4-metabolized VEGF-TKIs** (sunitinib, axitinib, lenvatinib, pazopanib, regorafenib), as potent CYP3A4 inhibition precipitates toxic TKI accumulation and severe hypertensive/renal crisis!
+2. **Proteinuria Thresholds:** For spot $\text{uPCR } 1.0\text{--}1.9\text{ g/g}$, optimize ACEi/ARB and continue therapy with close monitoring. For **$\text{uPCR } 2.0\text{--}3.4\text{ g/g}$**, **temporarily hold** the anti-VEGF agent until proteinuria falls below $2.0\text{ g/g}$, then resume at a reduced TKI dose.
+3. **Permanent Discontinuation Triggers:** **Permanently STOP** the anti-VEGF agent if **nephrotic syndrome ($> 3.5\text{ g/day}$)** or **thrombotic microangiopathy (TMA)** develops (whether systemic or biopsy-proven renal-limited TMA). Corticosteroids and plasma exchange are *not* effective for anti-VEGF TMA; drug cessation and aggressive blood pressure control constitute definitive therapy [@eremina_2008; @izzedine_2014].
+
+### ICI-AIN Treatment, Steroid-Refractory Escalation, and Safe Rechallenge
+
+Management of ICI-AKI follows the graded pathway in @tbl-ici-ctcae-grading [@schneider_2021_asco; @gupta_2021_ici]. Across the landmark multicenter ICPi-AKI Consortium ($n = 429$), **concomitant PPI use** was one of the strongest modifiable risk factors for ICI-AKI, and **early corticosteroid initiation (within 3 days of diagnosis)** significantly improved complete renal recovery [@gupta_2021_ici].
+
+* **Steroid-Refractory ICI-AIN (5--10% of cases):** If serum creatinine fails to plateau or decline after 5--7 days of high-dose corticosteroids (and kidney biopsy confirms persistent tubulointerstitial inflammation rather than irreversible fibrosis or ATN), escalate to **Infliximab ($5\text{ mg/kg}$ IV, single dose or repeated at 2 weeks; screen for latent TB/HBV first---critical in Indonesia!)** or **Mycophenolate mofetil ($500\text{--}1,000\text{ mg}$ PO BID)** [@aunon_2024; @seethapathy_2021]. If biopsy reveals ICI-induced pauci-immune crescentic glomerulonephritis, manage per ANCA-vasculitis protocols (pulse steroids + rituximab or cyclophosphamide).
+* **Safe ICI Rechallenge Rules:** Permanently withholding life-prolonging immunotherapy after Grade 2--3 ICI-AIN can shorten cancer survival. Multicenter data show that **rechallenge succeeds without recurrent AKI in ~75--83% of patients** when four safeguards are satisfied [@gupta_2021_ici; @seethapathy_2021]:
+  1. Kidney function has recovered to **$\le$ Grade 1** ($\text{SCr} < 1.5\times$ baseline).
+  2. Systemic corticosteroids have tapered to **prednisone $\le 10\text{ mg/day}$** (low-dose maintenance prednisone $5\text{--}10\text{ mg/day}$ during early rechallenge is optional and individualized).
+  3. **All AIN-triggering comedications (especially PPIs and NSAIDs) are permanently eliminated**---re-exposure to omeprazole is a classic trigger of catastrophic ICI-AIN relapse!
+  4. The original lesion was **AIN rather than severe crescentic glomerulonephritis or dialysis-requiring Grade 4 multi-organ irAE**, and serum creatinine is monitored before every single infusion.
+
+### MGRS Diagnostic & Clone-Directed Eradication Protocol
+
+Whenever an adult with unexplained proteinuria, hematuria, acquired Fanconi syndrome, or progressive CKD carries a serum/urine M-protein or an abnormal serum free light chain (sFLC) ratio---even without CRAB criteria---proceed directly to **percutaneous kidney biopsy** incorporating light microscopy, frozen immunofluorescence (with IgG1--4 subclasses and $\kappa/\lambda$), **pronase-digested paraffin immunofluorescence** (to unmask hidden deposits), and electron microscopy [@leung_2019]. Once biopsy proves monoclonal renal injury, coordinate immediately with hematology to identify the culprit clone (bone marrow biopsy with flow cytometry, FISH, and CT/PET if B-cell lymphoproliferative disorder is suspected) and initiate **clone-directed chemotherapy**: **bortezomib/daratumumab-based regimens** (no renal dose reduction required!) for plasma-cell clones, or **rituximab-based regimens** for CD20$^+$ B-cell/lymphoplasmacytic clones [@leung_2019]. Even in clone-undetectable PGNMID (~70% have no detectable circulating M-spike), empiric plasma-cell- or B-cell-directed therapy preserves renal survival far better than conservative RAAS blockade alone.
+
+---
+
+## Complex Clinical Syndromes, Special Populations, and Indonesian Oncology--Nephrology Pitfalls {#sec-onco-special-pitfalls}
+
+### Malignant Urinary Tract Obstruction & Post-Obstructive Diuresis
+
+In Indonesian tertiary referral hospitals, **malignant ureteral obstruction**---most commonly from **locally advanced cervical carcinoma (FIGO stage IIIB--IVA)**, advanced prostate cancer, or pelvic colorectal malignancy---ranks among the single most frequent causes of severe cancer-associated AKI. Unlike intrinsic drug nephrotoxicity, bilateral obstructive uropathy causes an abrupt, largely reversible drop in GFR that is diagnosed within 5 minutes via **bedside renal ultrasonography** showing bilateral moderate-to-severe hydronephrosis (note: early or retroperitoneal-fibrosis-encased obstruction may occasionally show minimal dilatation on initial USG).
+
+Urgent decompression via **percutaneous nephrostomy (PCN)** or retrograde **double-J (DJ) ureteral stenting** rapidly restores glomerular filtration, provided the patient's oncologic prognosis and performance status justify intervention. Immediately after relieving bilateral obstruction, however, clinicians must anticipate **post-obstructive diuresis (POD)**---defined as urine output **$> 200\text{ mL/h}$ for $\ge 2$ consecutive hours or $> 3\text{ L/24 h}$** driven by urea osmotic diuresis and acquired tubular concentrating defects. Pathologic POD causes hypovolemic shock, hypernatremia (free-water loss), severe hypokalemia, and hypomagnesemia. Monitor hourly urine output and replace **50% of the prior hour's urine output** with 0.45% NaCl (switching to isotonic saline if hypotensive) while checking serum $\text{Na}^+$, $\text{K}^+$, and $\text{Mg}^{2+}$ every 4--6 hours until diuresis abates.
+
+### Renal-Limited TMA: The "Normal-Platelet" Anti-VEGF Trap
+
+A dangerous misconception holds that drug-induced TMA can be ruled out if hemoglobin, platelet count, and peripheral smear appear normal. In **bevacizumab- and gemcitabine-associated TMA**, up to **30--50% of biopsy-proven cases are renal-limited**: endothelial swelling and fibrin microthrombi remain confined to the glomerular microvasculature without consuming enough systemic platelets or shearing enough erythrocytes to produce classic MAHA [@eremina_2008; @izzedine_2014]. Suspect renal-limited TMA whenever a patient on anti-VEGF therapy or cumulative gemcitabine develops **abrupt, difficult-to-control hypertension paired with new or escalating proteinuria and creeping serum creatinine**, even with normal platelets and LDH. Kidney biopsy confirms glomerular endotheliosis/microthrombi and mandates permanent cessation of the offending agent.
+
+### Cancer Sarcopenia and Cachexia: The Silent CKD Trap
+
+Oncology patients frequently suffer severe **cancer cachexia and sarcopenia**, drastically reducing endogenous skeletal muscle creatinine generation. Consequently, a frail 38-kg patient with metastatic esophageal or cervical cancer can harbor a deceptive **"normal" serum creatinine of $0.85\text{--}0.95\text{ mg/dL}$** while their true GFR is actually **$< 35\text{ mL/min}$** [@inker_2021; @sandhu_2022_addikd]. Prescribing full-dose cisplatin, pemetrexed, or unadjusted carboplatin on the basis of creatinine alone precipitates catastrophic acute-on-chronic kidney failure and fatal myelosuppression. Always measure **serum Cystatin C** (and use de-indexed **CKD-EPI $\text{eGFR}_{\text{Cr-CysC}}$**) in cachectic, elderly, amputee, or cirrhotic cancer patients before initiating nephrotoxic or renally cleared chemotherapy.
+
+### Five Recurring Indonesian Referral-Hospital Onconephrology Pitfalls
+
+::: {.callout-warning title="Five High-Impact Onconephrology Traps in Indonesian Cancer Centers (BPJS Context)"}
+1. **Infusing Cisplatin Without IV Magnesium Prophylaxis in NPC, Cervical, and Lung Cancer:** Nasopharyngeal carcinoma (NPC) and cervical cancer carry an exceptionally high burden across Indonesia, making cisplatin a workhorse regimen. Administering plain 0.9% NaCl without **IV $\text{MgSO}_4$ 1--2 g** (an ultra-low-cost, universally BPJS-covered vial) invites preventable AKI, prolonged hospitalization, and refractory hypomagnesemia/hypokalemia that halts curative chemoradiation [@suppadungsuk_2021].
+2. **Prematurely Halting Expensive Targeted Agents for Unverified *Pseudo-AKI*:** Oral targeted drugs (olaparib, abemaciclib, crizotinib, imatinib) are often obtained through high-barrier BPJS/Fornas authorization or substantial out-of-pocket expense. Stopping these drugs reflexively when SCr rises from $0.9$ to $1.3\text{ mg/dL}$ without checking **Cystatin C** and urine sediment deprives patients of disease-controlling therapy for a benign transporter artifact [@chappell_2019].
+3. **Leaving Patients on Routine Omeprazole During ICI-AIN Recovery and Rechallenge:** In Indonesian oncology clinics, PPIs (omeprazole/lansoprazole) are routinely co-prescribed "for gastric protection" alongside pembrolizumab or nivolumab. Failing to stop the PPI during ICI-AIN steroid therapy---or restarting it later---drives preventable AIN relapse and permanent loss of immunotherapy eligibility [@gupta_2021_ici].
+4. **Mislabeling MGRS as "Benign MGUS + Idiopathic CKD" Until Dialysis:** Because serum free light chain assays and kidney biopsy with frozen IF/EM are concentrated in major Indonesian tertiary centers (e.g., RSCM, RSUP Prof. Ngoerah, RSUD Dr. Soetomo, RSUP Kariadi), patients with small M-spikes and nephrotic proteinuria or progressive CKD are often observed passively as "MGUS" until reaching irreversible ESKD. Early referral for kidney biopsy enables kidney-saving clone-directed bortezomib/rituximab therapy [@leung_2019].
+5. **Lack of Glucarpidase in HD-MTX Crystal-AKI:** Because Glucarpidase is virtually unavailable in Indonesia, survival from HD-MTX nephrotoxicity depends on **zero-compromise prevention** (mandatory urine $\text{pH} \ge 7.0$, strict PPI/NSAID/TMP-SMX hold, effusion drainage) coupled with rapid deployment of **high-dose IV Leucovorin + continuous alkalinization + repeated daily high-flux hemodialysis** whenever delayed clearance strikes [@widemann_2014].
+:::
+
+---
+
+## Onconephrology Prophylaxis & Rescue Pharmacotherapy, Monitoring, and Dual-Coding Master Mnemonics {#sec-onco-pharma-mnemonics}
+
+@tbl-onconephro-pharma consolidates the essential prophylactic, antihypertensive, immunosuppressive, and clone-directed agents used across onconephrology, explicitly annotated with Indonesian BPJS/Fornas availability realities.
+
+| Agent / Diagnostic Modality | Core Onconephrology Indication | Practical Bedside Regimen | Key Mechanism & Clinical Safety Pearl | Indonesian BPJS / Hospital Access Reality |
+| :--- | :--- | :--- | :--- | :--- |
+| **0.9% NaCl + IV $\text{MgSO}_4$ + KCl** [@crona_2017; @suppadungsuk_2021] | Mandatory **Cisplatin** nephroprotection ($\ge 50\text{ mg/m}^2$) | 1--2 L 0.9% NaCl + **$\text{MgSO}_4$ 1--2 g (8--16 mEq)** + KCl 20 mEq pre/post; UOP $\ge 100\text{ mL/h}$ | Suppresses proximal tubular OCT2 uptake & prevents severe renal $\text{Mg}^{2+}$ wasting; cuts AKI ~40--50% | **Universally available & BPJS-covered** (very low cost; zero excuse to omit!) |
+| **Mannitol (Selective)** [@crona_2017] | Adjunct for **high-dose Cisplatin ($\ge 100\text{ mg/m}^2$)** or volume-sensitive HTN/HF | 12.5--25 g IV bolus immediately pre-cisplatin *only after euvolemia* | Osmotic diuresis lowers tubular platinum dwell time; **never replace saline + Mg** with mannitol | **Widely available & BPJS-covered** in all referral hospitals |
+| **Mesna** [@perazella_2019_onco] | **Ifosfamide** & high-dose cyclophosphamide hemorrhagic cystitis prophylaxis | 20% of ifosfamide dose IV at 0, 4, 8 h (or continuous 60--100% total dose) + hydration | Sulfhydryl group binds toxic urinary **acrolein**; does *not* prevent chloroacetaldehyde Fanconi syndrome | **Available & BPJS-covered** in oncology centers (Fornas oncology list) |
+| **$\text{NaHCO}_3$ + High-Dose Leucovorin + Glucarpidase / High-Flux HD** [@widemann_2014] | **HD-MTX** crystal nephropathy prophylaxis & delayed-clearance salvage | $\text{NaHCO}_3$ IV (urine $\text{pH} \ge 7.0$); Leucovorin nomogram; Glucarpidase 50 U/kg IV once OR **daily high-flux HD** | Alkaline urine increases MTX solubility $10\times$; Leucovorin bypasses DHFR; Glucarpidase cleaves 98% MTX in 15 min | $\text{NaHCO}_3$, Leucovorin, & high-flux HD **BPJS-covered**; **Glucarpidase NOT available in Indonesia** (rely on prevention + daily high-flux HD) |
+| **Ramipril / Valsartan or Amlodipine** [@izzedine_2014] | **Anti-VEGF / VEGF-TKI** new-onset hypertension & proteinuria | Titrate ACEi/ARB or Amlodipine to **$\text{BP} < 130/80\text{ mmHg}$** | Counteracts NO depletion & lowers intraglomerular pressure; **AVOID diltiazem/verapamil** on CYP3A4 TKIs! | **Universally available & BPJS-covered** nationwide |
+| **Prednisone / IV Methylprednisolone + Famotidine** [@schneider_2021_asco; @gupta_2021_ici] | First-line **ICI-AIN** (Grade 2--4) + PPI substitution | Prednisone **0.5--1 mg/kg/d** (Grade 2) or **1--2 mg/kg/d** / IV MP 500--1,000 mg $\times 3$ d (Grade 3--4); taper 4--8 wk; **Famotidine 20 mg** replaces PPI | Suppresses intrarenal autoreactive T-cell tubulitis; Famotidine eliminates PPI hapten re-triggering | **Universally available & BPJS-covered**; watch TMP-SMX pseudo-AKI during PJP prophylaxis |
+| **Infliximab or Mycophenolate Mofetil (MMF)** [@aunon_2024] | **Steroid-refractory ICI-AIN** (no response by Day 5--7) | Infliximab **5 mg/kg IV** (1--2 doses) OR MMF **500--1,000 mg PO BID** | Anti-TNF-$\alpha$ or lymphocyte proliferation blockade; **mandatory TB/HBV screening** before Infliximab in Indonesia! | MMF available in tertiary BPJS centers; Infliximab restricted / off-label special approval |
+| **Bortezomib / Daratumumab or Rituximab** [@leung_2019] | **MGRS** clone-directed therapy (plasma-cell vs. B-cell clones) | CyBorD / Dara-CyBorD (plasma clone); Rituximab + cyclophosphamide/bendamustine (B-cell clone) | Halts nephrotoxic M-protein synthesis; **Bortezomib & Daratumumab require NO renal dose adjustment** | Bortezomib & Rituximab available in tertiary hematology centers (Fornas restricted indications); Daratumumab high-cost/limited |
+| **Serum Cystatin C Assay** [@inker_2021; @chappell_2019] | Verification of **OCT2/MATE1 *Pseudo-AKI*** & **sarcopenic CKD** before chemo | Single venous blood draw $\to$ calculate CKD-EPI $\text{eGFR}_{\text{CysC}}$ & $\text{eGFR}_{\text{Cr-CysC}}$ | Freely filtered, not secreted by OCT2/MATE1, independent of muscle mass; prevents wrongful chemo stops | Available at major reference labs (Prodia / tertiary RSUP); often **out-of-pocket (~Rp 300--500k)**---cost-saving vs. losing Rp 20--80 million targeted drug cycles! |
+
+: Onconephrology Prophylaxis, Rescue, and Diagnostic Toolkit with Indonesian BPJS and Hospital Access Realities. {#tbl-onconephro-pharma .striped .hover tbl-colwidths="[18,18,22,22,20]"}
+
+### Structured Bedside Surveillance Schedule
+
+* **Cytotoxic Regimens (Cisplatin, Ifosfamide, Pemetrexed, HD-MTX):** Check BMP, serum $\text{Mg}^{2+}$, $\text{K}^+$, $\text{PO}_4^{3-}$, and urinalysis before every cycle; calculate **de-indexed absolute eGFR** at cycle 1 and whenever weight shifts $> 10\%$. For HD-MTX, monitor urine pH every 4--6 hours and plasma MTX at 24, 48, and 72 hours.
+* **Anti-VEGF / VEGF-TKI Regimens:** Home blood pressure log (daily during Cycle 1, then weekly) plus pre-cycle clinic BP, urine dipstick/uPCR, CBC, and LDH/peripheral smear if BP spikes or proteinuria jumps $\ge 2+$.
+* **ICI Regimens:** Pre-cycle SCr/BMP and urinalysis; perform medication reconciliation at **every visit** to flag newly initiated over-the-counter PPIs or NSAIDs.
+* **Pseudo-AKI Targeted Agents:** Baseline SCr and Cystatin C (if borderline CKD), repeat SCr at Week 2--4; if SCr rises $+15\text{--}45\%$ with bland urine, confirm plateau with Cystatin C and establish a new creatinine baseline.
+
+### Dual-Coding Master Mnemonics
+
+::: {.callout-tip title="Five High-Retention Onconephrology Visual Mnemonics"}
+1. **Visual Mnemonic -- "C-P-A-M-R Block the Creatinine Gate" (*Pseudo-AKI* OCT2/MATE1 Inhibitors):** Picture a proximal tubular exit gatepadlocked by five oncology initials: **C** = **C**DK4/6i (abemaciclib, ribociclib, palbociclib); **P** = **P**ARPi (olaparib, niraparib); **A** = **A**LK-i (crizotinib, ceritinib, alectinib); **M** = **M**ET-i (capmatinib, tepotinib); **R** = **R**ET/BRAF-i (selpercatinib, vemurafenib)---plus **T-D** (**T**MP-SMX, **D**olutegravir). Unlock the gate with **Cystatin C** before stopping cancer therapy!
+2. **Visual Mnemonic -- "CIS-MAG Saves the S3 Tube" (Cisplatin Nephroprotection):** Imagine **CIS**platin entering the S3 proximal tubule through the OCT2 door and blasting **MAG**nesium out of the nephron. Preloading **M**agnesium ($\text{MgSO}_4$ 1--2 g IV) + **A**ggressive isotonic saline (NaCl 0.9%) + **G**FR conversion to Carboplatin ($< 45\text{--}60\text{ mL/min}$) shields the tubule and cuts AKI in half.
+3. **Visual Mnemonic -- "P-P-I = Pull the PPI Immediately!" (ICI-AIN Rapid Response):** Picture an immune checkpoint T-cell unleashed by pembrolizumab attacking an **Omeprazole-tagged tubule**: **P** = **P**ause ICI (Grade $\ge 2$) & **P**ull **P**PI/NSAID immediately; **I** = **I**nspect urine/biopsy & **I**nduce Prednisone (0.5--2 mg/kg, slow 4--8 wk taper) so ~80% can safely rechallenge.
+4. **Visual Mnemonic -- "VEGF-TMA: High Pressure, Heavy Foam, Hidden Clots" (Anti-VEGF Renal Triad):** Visualize a podocyte starving its capillary neighbor of VEGF: **High Pressure** (new HTN $\to$ ACEi/ARB or amlodipine, *no* diltiazem/verapamil on CYP3A4 TKIs), **Heavy Foam** (nephrotic proteinuria $> 3.5\text{ g/d} \to$ STOP), and **Hidden Clots** (often *renal-limited* TMA with normal platelets $\to$ PERMANENT STOP).
+5. **Visual Mnemonic -- "Small Clone, Big Damage = MGRS Needs Kill, Not Watch" (MGRS vs. MGUS):** Contrast two pictures: **MGUS** = quiet small clone sitting peacefully in marrow (watch); **MGRS** = tiny 4% clone firing toxic monoclonal bullets (IgG3-$\kappa$ PGNMID, AL fibrils, $\kappa$ LCDD/Fanconi, anti-Factor H C3G) straight into the glomerulus $\to$ **biopsy proves monoclonality $\to$ clone-directed Bortezomib/Daratumumab/Rituximab** saves the kidney!
+:::
+
+---
+
+## Landmark Consensus Evidence, Key Controversies, and Algorithmic Decision Pathways {#sec-onco-evidence}
+
+### Landmark Clinical Studies & International Guidelines
+
+@tbl-onco-landmarks distills the foundational guidelines and multicenter cohorts that define contemporary onconephrology practice.
+
+| Consensus / Landmark Study | Cohort / Scope | Principal Clinical Finding | Direct Practice Impact |
+| :--- | :--- | :--- | :--- |
+| **KDIGO Controversies Conference on Onconephrology** [@perazella_2022_kdigo_onco; @malyszko_2020] | International multidisciplinary nephrology--oncology consensus | Standardized nomenclature for cancer-associated AKI, anticancer drug nephrotoxicity, MGRS workflows, and CKD inclusion in oncology trials | Established joint oncology--nephrology clinics, Cystatin C verification for pseudo-AKI, and de-indexed eGFR dosing |
+| **ICPi-AKI Multicenter Consortium** (Gupta et al., *JITC* 2021; Cortazar et al., *JASN* 2020) [@gupta_2021_ici; @cortazar_2020] | 429 patients with ICI-AKI across 30 international centers (plus 429 controls) | **AIN in > 80%** of biopsies; **PPI use** (aOR 2.40), baseline CKD, and dual ICI strongly predicted AKI; **early steroids ($\le 3$ d)** boosted recovery; **rechallenge succeeded without relapse in 83.5%** | Anchored mandatory PPI discontinuation, prompt prednisone initiation, and structured ICI rechallenge protocols |
+| **IKMG MGRS Consensus Update** (Leung et al., *Nat Rev Nephrol* 2019) [@leung_2019] | International Kidney & Monoclonal Gammopathy Research Group | Redefined MGRS to include *all* non-malignant B-cell/plasma-cell clones causing direct or complement-mediated renal injury; stratified by ultrastructure | Ended passive "MGUS observation" for monoclonal kidney lesions; mandated biopsy + clone-directed therapy |
+| **ASCO 2021 & ESMO 2022 irAE Guidelines** [@schneider_2021_asco; @haanen_2022_esmo] | Oncology clinical practice guidelines for immune-related toxicities | Defined Grade 1--4 nephritis management (hold Grade $\ge 2$, prednisone 0.5--2 mg/kg/d, 4--6+ week taper, second-line infliximab/MMF) | Harmonized oncology grading with nephrology AKI staging and structured steroid-tapering schedules |
+| **Cisplatin Magnesium Nephroprotection Evidence** (Crona 2017; Hamroun 2019; PRAGMATIC RCT 2021) [@crona_2017; @hamroun_2019; @suppadungsuk_2021] | Systematic reviews/meta-analyses & prospective pilot RCT in head-and-neck cancer | IV magnesium preloading reduced cisplatin-AKI risk by **~40--50%** overall and lowered cis-AKD from **46.7% to 6.7%** (HR 0.082) in weekly cisplatin | Made short isotonic saline + **1--2 g IV $\text{MgSO}_4$** mandatory standard of care; relegated mannitol to selective use |
+| **ADDIKD 2022 & Sprangers 2021 Cancer GFR Consensus** [@sandhu_2022_addikd; @sprangers_2021] | International Consensus Guideline on Anticancer Drug Dosing in Kidney Dysfunction | Endorsed race-free **CKD-EPI (de-indexed to absolute mL/min)** over Cockcroft--Gault for most anticancer dosing; recommended Cystatin C in sarcopenia/pseudo-AKI | Reduced both carboplatin underdosing in obesity and toxic overdosing in cachectic cancer patients |
+
+: Landmark Consensus Statements, Multicenter Cohorts, and Clinical Trials Shaping Onconephrology. {#tbl-onco-landmarks .striped .hover tbl-colwidths="[22,18,32,28]"}
+
+### Four Active Controversies in Onconephrology
+
+1. **Mandatory Kidney Biopsy vs. Empiric Corticosteroids in Suspected ICI-AKI (Grade 2--3):** Traditional oncology guidelines (ASCO) permit empiric prednisone without biopsy once prerenal/obstructive causes are excluded [@schneider_2021_asco]. However, nephrology biopsy series reveal that **15--20% of ICI-treated patients with AKI do NOT have AIN**---instead harboring ATN, anti-VEGF TMA (in ICI+TKI regimens), or immune glomerulonephritis [@cortazar_2020; @kitchlu_2021]. Treating non-AIN with empiric steroids unnecessarily exposes patients to infection/hyperglycemia and prematurely suspends effective immunotherapy. **Balanced Verdict:** Pursue kidney biopsy in Grade 2--3 ICI-AKI whenever feasible (especially with concurrent TKI/platinum, bland urine, or nephrotic proteinuria), while reserving empiric steroids for clear-cut AIN phenotypes with prohibitive biopsy bleeding risk or solitary kidney---and never delaying steroids $> 48$ hours if biopsy scheduling lags.
+2. **Safety Boundaries for ICI Rechallenge After Grade 3 ICI-AIN:** While ASCO historically favored permanent ICI discontinuation after Grade 3--4 nephritis, real-world consortium cohorts demonstrate that carefully selected Grade 3 ICI-AIN patients who achieve complete recovery and permanently stop PPIs tolerate rechallenge without relapse in **~75--80%** of cases [@gupta_2021_ici]. Rechallenge remains strongly discouraged after **dialysis-requiring Grade 4 AKI**, **severe crescentic glomerulonephritis**, or multi-organ life-threatening irAEs.
+3. **Routine vs. Selective Mannitol During Cisplatin Infusion:** For decades, mannitol was reflexively bundled into every cisplatin order. Contemporary comparative cohorts demonstrate that **short isotonic saline + IV magnesium** achieves equal or superior nephroprotection for low-to-moderate cisplatin ($< 75\text{--}100\text{ mg/m}^2$), whereas inappropriate mannitol induces dehydration and osmotic nephrosis. Current consensus reserves mannitol selectively for **high-dose cisplatin ($\ge 100\text{ mg/m}^2$)** or patients with volume-sensitive hypertension/heart failure [@crona_2017].
+4. **Replacing Cockcroft--Gault with CKD-EPI ($\text{Cr+CysC}$) in Calvert Carboplatin Dosing:** Although Calvert's 1989 formula was originally calibrated against radioisotope $^{51}\text{Cr-EDTA}$ GFR [@calvert_1989], subsequent oncology trials substituted Cockcroft--Gault. Prospective pharmacokinetic validation now shows that **de-indexed CKD-EPI $\text{eGFR}_{\text{Cr-CysC}}$** outperforms Cockcroft--Gault in predicting true measured GFR and carboplatin clearance across both obese and cachectic cancer populations [@sandhu_2022_addikd; @inker_2021].
+
+### Four Core Onconephrology Clinical Algorithms
+
+```{mermaid}
+%%| label: fig-creatinine-rise-gate
+%%| fig-cap: "Algorithm 1: First-Step Diagnostic Gate for Any Serum Creatinine Elevation in a Patient with Cancer. Ruling out malignant urinary obstruction and OCT2/MATE1 transporter-mediated pseudo-AKI via Cystatin C precedes structural AKI management."
+flowchart LR
+    A["Cancer Patient with<br/>Rising Serum Creatinine"] --> B["Bedside Renal USG &<br/>Volume Assessment"]
+    B -->|"Hydronephrosis"| C["Malignant Obstruction<br/>Urgent PCN or DJ Stent<br/>Watch for POD"]
+    B -->|"No Obstruction"| D["Review Meds for<br/>OCT2/MATE1 Inhibitors<br/>& Inspect Urine Sediment"]
+    D -->|"Target Drug / TMP / DTG<br/>& Bland Urine"| E["Check Serum Cystatin C<br/>Compare eGFR_CysC vs eGFR_Cr"]
+    E -->|"eGFR_CysC Normal<br/>Gap > 30%"| F["Confirmed Pseudo-AKI<br/>CONTINUE Cancer Drug<br/>Set New SCr Baseline"]
+    E -->|"eGFR_CysC Low<br/>Concordant Drop"| G["True Structural AKI<br/>Route by Drug Class<br/>Cytotoxic / ICI / VEGF"]
+    D -->|"Active Sediment /<br/>Proteinuria / Oliguria"| G
+```
+
+```{mermaid}
+%%| label: fig-cytotoxic-rescue
+%%| fig-cap: "Algorithm 2: Prevention and Rescue Pathways for Major Cytotoxic Nephrotoxicities (Cisplatin, Ifosfamide, and High-Dose Methotrexate), Incorporating Indonesian Salvage Realities When Glucarpidase Is Unavailable."
+flowchart LR
+    A["Cytotoxic Regimen<br/>Renal Safety Gate"] --> B["Cisplatin >= 50 mg/m2"]
+    A --> C["Ifosfamide Therapy"]
+    A --> D["High-Dose Methotrexate<br/>HD-MTX >= 1 g/m2"]
+    B --> B1["De-Indexed eGFR >= 60?<br/>If < 45-60 -> Carboplatin"]
+    B1 --> B2["0.9% NaCl 1-2 L +<br/>IV MgSO4 1-2 g + KCl<br/>Mannitol Only if >= 100 mg/m2"]
+    C --> C1["Mandatory Mesna +<br/>Aggressive Hydration"]
+    C1 --> C2["Screen Fanconi Each Cycle<br/>Glycosuria, PO4, HCO3"]
+    D --> D1["STOP PPI/NSAID/TMP-SMX<br/>Urine pH >= 7.0 Before Start<br/>Scheduled Leucovorin"]
+    D1 --> D2["If AKI / Delayed MTX:<br/>High-Dose LV + Alkalinize<br/>Glucarpidase OR Daily High-Flux HD"]
+```
+
+```{mermaid}
+%%| label: fig-ici-ain-management
+%%| fig-cap: "Algorithm 3: Tiered Management of Confirmed or Suspected ICI-AIN, Including Steroid-Refractory Salvage and Multidisciplinary Rechallenge Criteria."
+flowchart LR
+    A["Suspected ICI-AIN<br/>Prerenal/Obstr Excluded<br/>PPI & NSAID Stopped"] --> B{"Severity Grade<br/>ASCO / KDIGO"}
+    B -->|"Grade 1"| C["Monitor SCr q3-7d<br/>No Steroids<br/>Resume if Baseline"]
+    B -->|"Grade 2"| D["HOLD ICI<br/>Prednisone 0.5-1 mg/kg<br/>Biopsy if Atypical/TKI"]
+    B -->|"Grade 3-4"| E["HOLD ICI + Biopsy<br/>Prednisone 1-2 mg/kg<br/>or IV MP Pulse if Severe/RRT"]
+    D --> F{"Response by<br/>Day 5-7?"}
+    E --> F
+    F -->|"Improving"| G["Taper Steroids Slowly<br/>Over 4-8 Weeks<br/>PJP Prophylaxis if > 4 Wks"]
+    F -->|"Refractory"| H["Verify Biopsy<br/>Escalate Infliximab<br/>Screen TB/HBV or MMF"]
+    G --> I["Recovered <= Grade 1 &<br/>Pred <= 10 mg & No PPI<br/>Rechallenge Safe in ~75-80%"]
+```
+
+```{mermaid}
+%%| label: fig-vegf-mgrs-pathway
+%%| fig-cap: "Algorithm 4: Divergent Management of Anti-VEGF Endothelial Toxicity (Non-Immunosuppressive Stop Gate) Versus Monoclonal Gammopathy of Renal Significance (Biopsy-Driven Clone-Directed Eradication)."
+flowchart LR
+    A["Glomerular / Vascular<br/>Onconephrology Syndrome"] --> B["Patient on Anti-VEGF<br/>Bevacizumab / VEGF-TKI"]
+    A --> C["Unexplained CKD / Proteinuria<br/>+ M-Protein or Abnormal sFLC"]
+    B --> B1["New HTN -> ACEi/ARB or<br/>Amlodipine - NO Diltiazem<br/>Check uPCR & Smear"]
+    B1 --> B2{"Proteinuria >= 3.5 g/d<br/>OR Renal TMA?"}
+    B2 -->|"No - uPCR 2-3.4"| B3["HOLD Temporarily<br/>Resume When < 2 g/d"]
+    B2 -->|"Yes"| B4["PERMANENTLY STOP<br/>Anti-VEGF Agent<br/>BP Control - No Steroids"]
+    C --> C1["Exclude Overt MM CRAB<br/>Perform Kidney Biopsy<br/>LM + IF + Pronase + EM"]
+    C1 --> C2["Monoclonal Renal Lesion<br/>Confirmed = MGRS"]
+    C2 --> C3["Clone-Directed Therapy<br/>Bortezomib/Dara or Rituximab<br/>DO NOT Watch as MGUS"]
+```
+
+---
+
+## Clinical Synthesis & Mastery {#sec-onco-mastery}
+
+### Five Oncology--Nephrology Ward Clinical Cases
+
+::: {.callout-note collapse="true" title="Case 1: 56-Year-Old Woman on Abemaciclib with Isolated Creatinine Elevation"}
+**Presentation:** A 56-year-old woman with metastatic ER$^+$/HER2$^-$ breast cancer initiated **abemaciclib 150 mg PO BID** plus letrozole 14 days ago. Routine labs show serum creatinine increased from $0.80\text{ mg/dL}$ to **$1.28\text{ mg/dL}$** ($\text{eGFR}_{\text{Cr}}$ dropped from $84$ to $47\text{ mL/min/1.73 m}^2$). She feels well, denies diarrhea or NSAID use, and is normotensive ($118/74\text{ mmHg}$). BUN is $13\text{ mg/dL}$, urinalysis shows no protein, blood, leukocytes, or casts, and spot uACR is $6\text{ mg/g}$. **Serum Cystatin C is $0.80\text{ mg/L}$ ($\text{eGFR}_{\text{CysC}} = 95\text{ mL/min/1.73 m}^2$)**.
+
+**Diagnosis & Reasoning:** **OCT2/MATE1 transporter-inhibition *pseudo-AKI*** caused by abemaciclib. Abemaciclib potently inhibits basolateral OCT2 and apical MATE1/MATE2-K tubular creatinine secretion, raising SCr by 15--40% within 2 weeks without altering true GFR. The $+48\text{ mL/min/1.73 m}^2$ discordance between preserved $\text{eGFR}_{\text{CysC}}$ ($95$) and depressed $\text{eGFR}_{\text{Cr}}$ ($47$), paired with bland urine sediment and stable BUN, rules out true parenchymal AKI.
+
+**Management:** **CONTINUE full-dose Abemaciclib without interruption or dose reduction.** Document $1.28\text{ mg/dL}$ as her new on-treatment baseline creatinine, educate the oncology team against reflexive cessation, and re-measure Cystatin C only if SCr climbs $> 20\%$ above this plateau or active sediment appears.
+:::
+
+::: {.callout-note collapse="true" title="Case 2: 63-Year-Old Man on Pembrolizumab + Omeprazole with Subacute Sterile Pyuria"}
+**Presentation:** A 63-year-old man ($65\text{ kg}$) with stage IV NSCLC receiving **pembrolizumab** (Cycle 5, Week 15) presents for routine pre-infusion labs. Serum creatinine has climbed from a baseline of $1.0\text{ mg/dL}$ to **$3.2\text{ mg/dL}$** ($3.2\times$ baseline). His only comedication is **omeprazole 40 mg daily** started 6 months ago for mild gastritis. He is afebrile and euvolemic. Renal ultrasound shows normal-sized, slightly echogenic kidneys without hydronephrosis. Urinalysis reveals $2+$ leukocyte esterase, $40\text{ WBC/hpf}$, WBC casts, negative nitrites, negative urine culture, and spot uPCR $0.5\text{ g/g}$.
+
+**Diagnosis & Reasoning:** **ASCO/CTCAE Grade 3 ICI-associated acute interstitial nephritis (ICI-AIN)**, classically co-triggered by concomitant **PPI (omeprazole)** exposure at the median onset window (12--16 weeks).
+
+**Management:** (1) **Hold pembrolizumab**; (2) **permanently discontinue omeprazole** (switch to famotidine only if symptomatic); (3) arrange urgent percutaneous kidney biopsy (do not delay steroids if biopsy is delayed $> 48\text{ h}$); (4) initiate **Prednisone $1\text{ mg/kg/day}$ ($65\text{ mg/day}$)** until SCr improves to $\le 1.5\text{ mg/dL}$, followed by a slow **4--8 week taper** (with PJP prophylaxis if $\ge 20\text{ mg/day}$ exceeds 4 weeks). Once recovered to $\le$ Grade 1 on prednisone $\le 10\text{ mg/day}$ with omeprazole permanently avoided, multidisciplinary **pembrolizumab rechallenge** is reasonable (~75--80% relapse-free success).
+:::
+
+::: {.callout-note collapse="true" title="Case 3: 52-Year-Old Woman on Bevacizumab with Severe Hypertension, Nephrotic Proteinuria, and Schistocytes"}
+**Presentation:** A 52-year-old woman with metastatic colorectal cancer receiving FOLFOX + **bevacizumab** for 4 months presents with headache and bilateral leg edema. Blood pressure is **$188/112\text{ mmHg}$** (previously $120/76\text{ mmHg}$). Labs show SCr $1.9\text{ mg/dL}$ (baseline $0.8\text{ mg/dL}$), Hb $9.4\text{ g/dL}$, platelets $98,000/\mu\text{L}$, LDH $540\text{ U/L}$, haptoglobin $< 10\text{ mg/dL}$, peripheral smear with **2% schistocytes**, and 24-hour urine protein **$4.2\text{ g/day}$**. ADAMTS13 activity is $72\%$.
+
+**Diagnosis & Reasoning:** **Anti-VEGF-induced renal thrombotic microangiopathy (TMA)** and nephrotic-range proteinuria secondary to podocyte VEGF-A deprivation and glomerular endotheliosis. Normal ADAMTS13 ($> 10\%$) excludes TTP.
+
+**Management:** **PERMANENTLY DISCONTINUE bevacizumab** (never rechallenge after anti-VEGF TMA or nephrotic syndrome $> 3.5\text{ g/day}$). Aggressively control blood pressure to $< 130/80\text{ mmHg}$ using **ACEi/ARB (e.g., ramipril/valsartan) + amlodipine**. Do **not** administer corticosteroids or plasma exchange, as anti-VEGF TMA is a structural endothelial injury rather than an immune-mediated disorder.
+:::
+
+::: {.callout-note collapse="true" title="Case 4: 48-Year-Old Man with Nasopharyngeal Carcinoma Developing Post-Cisplatin AKI and Refractory Hypokalemia"}
+**Presentation:** A 48-year-old Indonesian man with locally advanced nasopharyngeal carcinoma (NPC) completes his 3rd cycle of **cisplatin $100\text{ mg/m}^2$** hydrated with plain 0.9% NaCl (no magnesium supplementation). Five days later he develops weakness, muscle cramps, and palpitations. Labs show SCr **$2.1\text{ mg/dL}$** (baseline $0.9\text{ mg/dL}$), serum **$\text{Mg}^{2+} = 0.9\text{ mg/dL}$**, serum **$\text{K}^+ = 2.8\text{ mEq/L}$** (unchanged despite $80\text{ mEq}$ IV KCl), corrected $\text{Ca}^{2+} = 7.8\text{ mg/dL}$, and $\text{FE}_{\text{Mg}} = 14\%$ (normal $< 2\%$ during deficiency). ECG shows prolonged QTc ($495\text{ ms}$).
+
+**Diagnosis & Reasoning:** **Cisplatin-induced proximal tubulopathy/ATN with severe renal magnesium wasting** causing **magnesium-dependent refractory hypokalemia** (intracellular $\text{Mg}^{2+}$ depletion removes physiological inhibition of collecting-duct ROMK channels, causing ongoing urinary $\text{K}^+$ loss) and hypocalcemia (blunted PTH release/action).
+
+**Management:** (1) Replete **IV $\text{MgSO}_4$ aggressively FIRST** ($2\text{ g}$ IV over 1--2 hours, then $1\text{--}2\text{ g}$ q6--8h with telemetry and renal-adjusted monitoring) alongside KCl replacement; (2) transition to scheduled high-dose oral magnesium (or intermittent IV $\text{MgSO}_4$ + amiloride if persistent wasting); (3) for remaining chemoradiation cycles, **convert Cisplatin to Carboplatin** (or if cisplatin is strictly required after full recovery, mandate **0.9% NaCl + IV $\text{MgSO}_4$ 2 g** pre/post-hydration).
+:::
+
+::: {.callout-note collapse="true" title="Case 5: 64-Year-Old Man with Small IgG-Kappa M-Spike, 4% Marrow Plasma Cells, and Nephrotic Proteinuria"}
+**Presentation:** A 64-year-old man referred for "MGUS with idiopathic CKD" has an IgG-$\kappa$ M-protein of $0.8\text{ g/dL}$, bone marrow biopsy showing **4% clonal plasma cells**, normal hemoglobin ($13.1\text{ g/dL}$), normal calcium ($9.2\text{ mg/dL}$), and no lytic bone lesions on whole-body low-dose CT. Over 8 months, however, his SCr has climbed from $1.3$ to **$2.4\text{ mg/dL}$** with urine protein **$4.5\text{ g/day}$** and dysmorphic microscopic hematuria. He has no diabetes. Percutaneous kidney biopsy demonstrates membranoproliferative glomerulonephritis with bright mesangial/subendothelial **monoclonal IgG3-$\kappa$ restriction** (negative IgG1, IgG2, IgG4, and $\lambda$) and non-organized granular electron-dense deposits on EM.
+
+**Diagnosis & Reasoning:** **Monoclonal Gammopathy of Renal Significance (MGRS) -- Proliferative Glomerulonephritis with Monoclonal Ig Deposits (PGNMID, IgG3-$\kappa$)**. Despite having only 4% marrow plasma cells and zero CRAB criteria (not multiple myeloma), his clone is actively destroying both kidneys.
+
+**Management:** **DO NOT observe as benign MGUS.** Refer urgently to hematology for **clone-directed plasma-cell therapy** (e.g., **Bortezomib + Cyclophosphamide + Dexamethasone [CyBorD]** or **Daratumumab-based** regimen, neither requiring renal dose adjustment) alongside antiproteinuric RAAS blockade. Eradicating the small nephrotoxic clone is the only intervention capable of halting progression to dialysis.
+:::
+
+### 10-Domain Onconephrology Safety Checklist
+
+1. **Obstruction-First Rule:** Perform bedside renal USG in every cancer patient with new AKI---especially cervical, prostate, bladder, and colorectal malignancies.
+2. **Pseudo-AKI Gate:** Before stopping CDK4/6i, PARPi, ALK/MET/RET/BRAF-i, imatinib, or TMP/DTG for an isolated +15--45% SCr rise with bland urine, verify **Cystatin C eGFR**.
+3. **De-Indexed Dosing Gate:** Convert CKD-EPI eGFR ($\text{mL/min/1.73 m}^2$) to **absolute eGFR ($\text{mL/min}$)** for chemotherapy eligibility and Calvert carboplatin dosing whenever $\text{BSA} < 1.5$ or $> 2.0\text{ m}^2$.
+4. **Sarcopenia Screen:** Measure **Cystatin C** in cachectic/frail cancer patients whose deceptively normal SCr ($0.8\text{--}1.0\text{ mg/dL}$) may hide severe CKD.
+5. **Cisplatin Mandatory Mg Shield:** Never infuse cisplatin $\ge 50\text{ mg/m}^2$ with plain saline alone; co-administer **IV $\text{MgSO}_4$ 1--2 g + isotonic NaCl** and convert to carboplatin if absolute eGFR $< 45\text{--}60\text{ mL/min}$.
+6. **HD-MTX Zero-Error Pre-Check:** Confirm **urine $\text{pH} \ge 7.0$**, hold PPI/NSAID/TMP-SMX/penicillins, drain third-space effusions, and prepare daily high-flux HD rescue if Glucarpidase is unavailable.
+7. **ICI-AIN Co-Trigger Sweep:** Stop **PPIs (switch to famotidine), NSAIDs, and culprit antibiotics** immediately upon suspected ICI-AKI; taper prednisone slowly over 4--8 weeks.
+8. **Anti-VEGF Pre-Cycle Audit:** Check BP and dipstick/uPCR every cycle; avoid diltiazem/verapamil on CYP3A4 TKIs; **permanently stop** anti-VEGF for nephrotic syndrome ($> 3.5\text{ g/d}$) or TMA (even renal-limited).
+9. **MGRS Biopsy Trigger:** Never dismiss unexplained proteinuria, hematuria, Fanconi syndrome, or progressive CKD in a patient with a small M-protein as "benign MGUS"---biopsy (LM/IF/pronase/EM) to unlock clone-directed therapy.
+10. **Post-Obstructive Diuresis Vigilance:** After PCN/DJ stenting for malignant bilateral hydronephrosis, track hourly urine output and replace 50% of excess diuresis while monitoring $\text{Na}^+$, $\text{K}^+$, and $\text{Mg}^{2+}$.
+
+---
+
+### Board-Style Self-Assessment Questions (ABIM / PAPDI SBA)
+
+**Question 1.** A 59-year-old woman with *BRCA1*-mutated ovarian cancer begins maintenance **olaparib**. Three weeks later, her serum creatinine rises from $0.78\text{ mg/dL}$ to $1.12\text{ mg/dL}$ ($\text{eGFR}_{\text{Cr}}$ drops from $82$ to $54\text{ mL/min/1.73 m}^2$). She is asymptomatic, normotensive, with BUN $12\text{ mg/dL}$, bland urine microscopy, and spot uACR $9\text{ mg/g}$. Which is the most appropriate immediate next step?
+
+* A. Permanently discontinue olaparib and switch to cytotoxic chemotherapy
+* B. Reduce olaparib dose by 50% and initiate oral prednisone $0.5\text{ mg/kg/day}$
+* C. Measure serum Cystatin C to assess non-creatinine eGFR before altering olaparib
+* D. Order an urgent percutaneous kidney biopsy to rule out acute tubular necrosis
+* E. Infuse 2 L isotonic saline and recheck creatinine in 24 hours
+
+::: {.callout-tip collapse="true" title="Answer & Rationale -- Question 1"}
+**Correct Answer: C.**
+
+* **C is correct:** PARP inhibitors (olaparib, niraparib, rucaparib) competitively inhibit proximal tubular **MATE1/MATE2-K and OCT2** creatinine secretion, producing a 15--30% creatinine rise (**pseudo-AKI**) without altering true GFR. Measuring **serum Cystatin C** confirms preserved true filtration so effective maintenance therapy is not wrongfully halted [@chen_2024_mate1].
+* **A & B are incorrect:** Prematurely stopping or reducing olaparib compromises progression-free survival; steroids have no role in pseudo-AKI.
+* **D is incorrect:** Kidney biopsy is unwarranted when non-invasive Cystatin C testing and bland urine strongly point to transporter blockade.
+* **E is incorrect:** She is euvolemic with normal BUN ($12\text{ mg/dL}$); saline bolus will not reverse OCT2/MATE1 blockade.
+:::
+
+**Question 2.** A 67-year-old man with metastatic melanoma on **nivolumab + ipilimumab** develops an increase in SCr from $0.9\text{ mg/dL}$ to $2.9\text{ mg/dL}$ at Week 10. He takes **lansoprazole 30 mg daily** and atorvastatin. Renal USG shows no hydronephrosis; urinalysis shows $28\text{ WBC/hpf}$, WBC casts, negative culture, and uPCR $0.4\text{ g/g}$. Beyond holding immunotherapy and initiating prednisone $1\text{ mg/kg/day}$, which intervention most substantially reduces his risk of AKI relapse if ICI rechallenge is later pursued?
+
+* A. Switching lansoprazole to esomeprazole for stronger gastric protection during steroids
+* B. Permanently discontinuing lansoprazole (replacing with famotidine if needed)
+* C. Adding prophylactic trimethoprim-sulfamethoxazole on Day 1 of steroids
+* D. Limiting prednisone duration strictly to 10 days to preserve antitumor immunity
+* E. Adding low-dose furosemide to maintain forced diuresis
+
+::: {.callout-tip collapse="true" title="Answer & Rationale -- Question 2"}
+**Correct Answer: B.**
+
+* **B is correct:** PPIs act as potent intrarenal haptens triggering T-cell-mediated **ICI-AIN**. Permanently stopping PPIs (and NSAIDs) is essential both for recovery and for achieving ~75--80% relapse-free ICI rechallenge [@gupta_2021_ici].
+* **A is incorrect:** Esomeprazole is another PPI and carries the identical class hapten risk.
+* **C is incorrect:** TMP-SMX is unnecessary on Day 1 (indicated only if prednisone $\ge 20\text{ mg/d}$ exceeds 4 weeks) and itself causes AIN, hyperkalemia, and OCT2/MATE1 pseudo-AKI.
+* **D is incorrect:** Rapid steroid tapers ($< 3$ weeks) markedly increase ICI-AIN relapse; standard tapers span 4--8 weeks [@schneider_2021_asco; @aunon_2024].
+* **E is incorrect:** Diuretics worsen renal perfusion and do not treat interstitial inflammation.
+:::
+
+**Question 3.** A 54-year-old woman with advanced clear-cell renal cell carcinoma starting **lenvatinib** (a CYP3A4-metabolized VEGF-TKI) develops new-onset hypertension of $168/102\text{ mmHg}$ and spot uPCR of $0.9\text{ g/g}$ at Week 3. SCr and platelets are normal. Which antihypertensive agent is **CONTRAINDICATED** because of a dangerous pharmacokinetic interaction with lenvatinib?
+
+* A. Ramipril
+* B. Valsartan
+* C. Amlodipine
+* D. Diltiazem
+* E. Losartan
+
+::: {.callout-tip collapse="true" title="Answer & Rationale -- Question 3"}
+**Correct Answer: D.**
+
+* **D is correct:** **Diltiazem** (and verapamil) are moderate-to-strong **CYP3A4 inhibitors** that impair hepatic metabolism of VEGF-TKIs (lenvatinib, sunitinib, axitinib, pazopanib), causing toxic TKI drug levels, hypertensive crisis, QTc prolongation, and severe nephrotoxicity [@izzedine_2014].
+* **A, B, C, & E are incorrect:** ACE inhibitors (ramipril), ARBs (valsartan, losartan), and dihydropyridine CCBs (amlodipine) are first-line antihypertensives for anti-VEGF hypertension and carry dual antiproteinuric benefits (ACEi/ARB).
+:::
+
+**Question 4.** A 45-year-old man with locally advanced head-and-neck squamous cell carcinoma is scheduled for **cisplatin $100\text{ mg/m}^2$** every 3 weeks. Baseline absolute eGFR is $88\text{ mL/min}$ and serum $\text{Mg}^{2+}$ is $1.9\text{ mg/dL}$. Which pre-infusion strategy has the strongest clinical evidence for reducing cisplatin-associated AKI and acute kidney disease?
+
+* A. Oral N-acetylcysteine 600 mg BID plus 5% dextrose infusion
+* B. Isotonic 0.9% NaCl hydration plus intravenous $\text{MgSO}_4$ 1--2 g (8--16 mEq)
+* C. Intravenous furosemide 40 mg bolus prior to cisplatin without magnesium
+* D. Intravenous sodium bicarbonate alkalinization to urine $\text{pH} \ge 7.5$
+* E. Empiric low-dose dopamine infusion during chemotherapy
+
+::: {.callout-tip collapse="true" title="Answer & Rationale -- Question 4"}
+**Correct Answer: B.**
+
+* **B is correct:** Short-duration **isotonic 0.9% NaCl hydration combined with IV magnesium supplementation (1--2 g $\text{MgSO}_4$)** reduces cisplatin-AKI/AKD by ~40--50% by downregulating proximal tubular OCT2 cisplatin uptake and counteracting severe renal magnesium wasting [@crona_2017; @suppadungsuk_2021].
+* **A, C, D, & E are incorrect:** N-acetylcysteine and dopamine lack efficacy; furosemide worsens hypovolemia and magnesium depletion; urinary alkalinization prevents **HD-MTX** crystal nephropathy, not cisplatin ATN.
+:::
+
+**Question 5.** A 29-year-old man with Burkitt lymphoma receiving **high-dose methotrexate ($3.5\text{ g/m}^2$)** develops AKI at 48 hours (SCr rises from $0.8$ to $2.6\text{ mg/dL}$; 48-hour plasma MTX is $12\text{ }\mu\text{mol/L}$). He is hospitalized in an Indonesian tertiary center where **Glucarpidase is unavailable**. Which combination represents the optimal salvage strategy?
+
+* A. Stop Leucovorin immediately to avoid fueling tumor growth, plus peritoneal dialysis
+* B. High-dose nomogram-guided IV Leucovorin, continued urinary alkalinization ($\text{pH} \ge 7.0$), and repeated daily high-flux hemodialysis
+* C. Acidify urine with ammonium chloride plus single-session low-flux hemodialysis
+* D. Administer Mesna IV plus oral activated charcoal alone
+* E. High-dose IV methylprednisolone pulse plus furosemide infusion
+
+::: {.callout-tip collapse="true" title="Answer & Rationale -- Question 5"}
+**Correct Answer: B.**
+
+* **B is correct:** When Glucarpidase is unavailable, survival depends on escalating **high-dose IV Leucovorin** (rescuing marrow and mucosa), maintaining **alkaline urine ($\text{pH} \ge 7.0$)** to prevent further crystal precipitation, and performing **repeated daily high-flux hemodialysis** to remove plasma MTX and counter inevitable post-dialysis tissue rebound [@widemann_2014].
+* **A is incorrect:** Stopping Leucovorin causes fatal pancytopenia/mucositis; peritoneal dialysis has negligible MTX clearance.
+* **C is incorrect:** Acidic urine accelerates intratubular MTX crystallization tenfold; low-flux HD clears MTX poorly.
+* **D & E are incorrect:** Mesna neutralizes acrolein (ifosfamide/cyclophosphamide); steroids do not dissolve MTX crystals.
+:::
+
+**Question 6.** A 66-year-old woman with stage IIIB uterine sarcoma receives her 4th cycle of **ifosfamide** (with Mesna prophylaxis). She has no hematuria, but laboratory studies show serum $\text{PO}_4^{3-} = 1.4\text{ mg/dL}$, serum $\text{HCO}_3^- = 15\text{ mEq/L}$ (normal anion gap), serum $\text{K}^+ = 3.0\text{ mEq/L}$, serum glucose $96\text{ mg/dL}$, and urinalysis showing **$3+$ glycosuria** and $\text{pH } 6.0$. Which pathophysiologic mechanism explains this presentation?
+
+* A. Acrolein-induced urothelial injury due to inadequate Mesna dosing
+* B. Chloroacetaldehyde-induced proximal tubular mitochondrial toxicity causing acquired Fanconi syndrome
+* C. Syndrome of inappropriate antidiuretic hormone secretion (SIADH)
+* D. Intratubular crystalline obstruction by ifosfamide metabolites
+* E. Immune-mediated acute interstitial nephritis
+
+::: {.callout-tip collapse="true" title="Answer & Rationale -- Question 6"}
+**Correct Answer: B.**
+
+* **B is correct:** Ifosfamide's metabolite **chloroacetaldehyde** poisons proximal tubular mitochondria, producing generalized proximal transport failure (**acquired Fanconi syndrome**: normoglycemic glycosuria, hypophosphatemia from phosphaturia, hypokalemia, and normal-AG proximal type 2 RTA) [@perazella_2019_onco].
+* **A is incorrect:** Acrolein causes hemorrhagic cystitis, which Mesna successfully prevented here; Mesna does *not* prevent chloroacetaldehyde tubulopathy.
+* **C, D, & E are incorrect:** SIADH causes euvolemic hyponatremia without Fanconi syndrome; ifosfamide does not cause crystal nephropathy or classic allergic AIN.
+:::
+
+**Question 7.** A 61-year-old man with metastatic pancreatic adenocarcinoma on **gemcitabine** (cumulative dose $14\text{ g/m}^2$) develops abrupt worsening hypertension ($184/106\text{ mmHg}$), SCr rising from $1.0$ to $2.8\text{ mg/dL}$, and spot uPCR $2.9\text{ g/g}$. Hemoglobin is $11.2\text{ g/dL}$, platelets are $178,000/\mu\text{L}$, and LDH is mildly elevated ($285\text{ U/L}$). Kidney biopsy reveals glomerular endothelial swelling, double contours of the GBM, and intraglomerular fibrin microthrombi. Which statement is most accurate?
+
+* A. Normal platelet count rules out gemcitabine TMA; continue gemcitabine with amlodipine
+* B. This represents **renal-limited gemcitabine TMA**; permanently discontinue gemcitabine and control blood pressure
+* C. Initiate high-dose prednisone $1\text{ mg/kg/day}$ and resume gemcitabine at 75% dose
+* D. Start daily plasma exchange immediately for presumed acquired TTP
+* E. Convert to mitomycin C to eliminate microvascular toxicity
+
+::: {.callout-tip collapse="true" title="Answer & Rationale -- Question 7"}
+**Correct Answer: B.**
+
+* **B is correct:** Both gemcitabine and anti-VEGF agents frequently cause **renal-limited TMA**, in which systemic thrombocytopenia and florid MAHA are absent despite severe biopsy-proven glomerular microangiopathy. **Permanent cessation of gemcitabine** and strict BP control are mandatory [@rosner_2017; @izzedine_2014].
+* **A is incorrect:** Normal platelets never exclude renal-limited TMA.
+* **C & D are incorrect:** Corticosteroids and plasma exchange are ineffective for cytotoxic endothelial TMA (eculizumab may be considered only in severe progressive/complement-mutated cases).
+* **E is incorrect:** **Mitomycin C** is another classic cumulative-dose TMA culprit and would catastrophically worsen endothelial injury.
+:::
+
+**Question 8.** A 68-year-old woman with unexplained nephrotic proteinuria ($5.1\text{ g/day}$) and progressive CKD (SCr $2.2\text{ mg/dL}$) has a serum IgG-$\lambda$ M-spike of $0.6\text{ g/dL}$ and bone marrow biopsy showing **6% clonal plasma cells** with no anemia, hypercalcemia, or lytic bone lesions. Kidney biopsy shows mesangial Congo-red-positive nodules with apple-green birefringence, $\lambda$ light chain restriction on IF, and random $10\text{ nm}$ non-branching fibrils on EM. Which is the definitive management?
+
+* A. Reassure and monitor every 6 months as benign MGUS because marrow plasma cells are $< 10\%$
+* B. Treat with lisinopril and high-dose oral prednisone monotherapy
+* C. Refer to hematology for plasma-cell **clone-directed therapy** (e.g., Daratumumab + CyBorD)
+* D. Defer chemotherapy until bone marrow plasma cells exceed $10\%$ or lytic lesions appear
+* E. List immediately for preemptive kidney transplantation without hematologic therapy
+
+::: {.callout-tip collapse="true" title="Answer & Rationale -- Question 8"}
+**Correct Answer: C.**
+
+* **C is correct:** Biopsy confirms **AL amyloidosis**, a prototype **MGRS** lesion driven by a small non-malignant plasma-cell clone. Prompt **clone-directed therapy** (e.g., daratumumab + cyclophosphamide + bortezomib + dexamethasone) is essential to achieve complete hematologic response, halt amyloid deposition, and preserve renal/cardiac survival [@leung_2019].
+* **A & D are incorrect:** Passive observation of MGRS as "MGUS" guarantees progression to ESKD and fatal cardiac amyloidosis.
+* **B is incorrect:** Prednisone monotherapy does not eradicate the clonal plasma cells.
+* **E is incorrect:** Transplanting a patient with active, untreated MGRS leads to rapid allograft recurrence (up to 80--90%) unless complete hematologic remission is achieved first [@leung_2019].
+:::
+
+**Question 9.** A 58-year-old man with obesity ($\text{height } 180\text{ cm}$, $\text{weight } 108\text{ kg}$, $\text{BSA } 2.32\text{ m}^2$) and stage IIIB NSCLC has a laboratory-reported **CKD-EPI 2021 indexed eGFR of $52\text{ mL/min/1.73 m}^2$**. The oncology fellow proposes withholding Cisplatin (threshold $\ge 60\text{ mL/min}$) and calculating Carboplatin AUC 5 using $52\text{ mL/min}$. What is this patient's **de-indexed absolute eGFR**, and how does it alter management?
+
+* A. $38.8\text{ mL/min}$ -- confirms Cisplatin ineligibility and mandates Pemetrexed avoidance
+* B. $52.0\text{ mL/min}$ -- indexed eGFR should never be modified for chemotherapy dosing
+* C. $69.7\text{ mL/min}$ -- confirms Cisplatin eligibility and prevents ~19% Carboplatin underdosing
+* D. $90.4\text{ mL/min}$ -- mandates capping GFR at $125\text{ mL/min}$
+* E. $44.2\text{ mL/min}$ -- mandates immediate hemodialysis prior to chemotherapy
+
+::: {.callout-tip collapse="true" title="Answer & Rationale -- Question 9"}
+**Correct Answer: C.**
+
+* **C is correct:** De-indexing converts BSA-standardized eGFR to absolute renal clearance: $\text{Absolute eGFR} = 52 \times \frac{2.32}{1.73} = \mathbf{69.7\text{ mL/min}}$. Because absolute clearance exceeds $60\text{ mL/min}$, he is **eligible for Cisplatin**, and if Carboplatin AUC 5 is chosen, Calvert dosing using absolute eGFR gives $5 \times (69.7 + 25) = \mathbf{474\text{ mg}}$ versus only $5 \times (52 + 25) = 385\text{ mg}$ using indexed eGFR (preventing **18.8% underdosing**) [@sandhu_2022_addikd; @sprangers_2021].
+* **A, B, D, & E are incorrect:** Using indexed eGFR in obese patients systematically underestimates true absolute drug clearance and compromises curative cancer outcomes.
+:::
+
+---
+
+### Major Textbooks, Consensus Documents, and Further Reading
+
+| Reference Category | Resource / Guideline | Primary Clinical Utility |
+| :--- | :--- | :--- |
+| **Core Internal Medicine & Nephrology** | *Harrison's Principles of Internal Medicine*, 21e [@harrison_2022]; *KDIGO 2012 AKI* & *2024 CKD Guidelines* [@kdigo_aki_2012; @kdigo_ckd_2024] | Foundational AKI/CKD staging, race-free CKD-EPI Cr/CysC equations, and renal tubular physiology |
+| **Onconephrology Consensus** | *KDIGO Controversies Conference on Onconephrology* [@perazella_2022_kdigo_onco; @malyszko_2020]; Rosner & Perazella (*NEJM* 2017) [@rosner_2017] | Comprehensive framework for cancer-associated AKI, cytotoxic/targeted injury, and multidisciplinary clinic design |
+| **ICI Nephrotoxicity** | *ASCO 2021* [@schneider_2021_asco] & *ESMO 2022* [@haanen_2022_esmo] irAE Guidelines; Gupta *JITC* 2021 [@gupta_2021_ici] | CTCAE grading, PPI risk mitigation, biopsy selection, steroid tapering, and ICI rechallenge evidence |
+| **MGRS & Paraproteins** | *IKMG Consensus Report* (Leung, *Nat Rev Nephrol* 2019) [@leung_2019]; IMWG Myeloma Criteria [@rajkumar_2014] | Ultrastructural MGRS classification, pronase IF salvage, and clone-directed chemotherapy algorithms |
+| **Chemotherapy GFR & Dosing** | *ADDIKD International Consensus Guideline* (2022) [@sandhu_2022_addikd]; Sprangers (*Cancer Treat Rev* 2021) [@sprangers_2021] | De-indexed CKD-EPI absolute eGFR, Calvert carboplatin dosing, and Cystatin C verification in pseudo-AKI/sarcopenia |
+
+: Essential Textbooks, Clinical Practice Guidelines, and Landmark Reviews in Onconephrology. {#tbl-onco-references .striped .hover tbl-colwidths="[22,40,38]"}
+
+::: {.callout-tip title="Dual-Coding & Spaced-Repetition Study Guide"}
+* **Visual Recall Anchor:** Re-sketch @fig-pseudo-aki-discrimination (the $+45\text{ mL/min}$ $\text{eGFR}_{\text{CysC}} \text{ vs. } \text{eGFR}_{\text{Cr}}$ gap) and @fig-onconephrology-timeline (Days = HD-MTX/Cisplatin/Pseudo-AKI; Weeks = Anti-VEGF; Months = ICI-AIN) from memory before oncology rotations.
+* **Spaced-Repetition Cadence (Day 1 $\to$ Day 3 $\to$ Day 7 $\to$ Day 21):** Drill the 5 *Visual Mnemonics* (**C-P-A-M-R**, **CIS-MAG**, **P-P-I**, **VEGF-TMA**, **Small Clone = MGRS**), practice de-indexing eGFR for one obese and one cachectic patient, and complete the 9 board-style SBA questions without peeking at rationales.
+:::

@@ -1,0 +1,919 @@
+# Clinical Cardiovascular Pharmacology: ICU Vasoactives & Inotropes, Antiarrhythmic Engineering (Vaughan--Williams & Amiodarone), Acute Vasodilators, GDMT, and Antianginals {#sec-cardiovascular-pharmacology}
+
+::: {.callout-note title="Four Strategic Questions Before Prescribing High-Risk Cardiovascular Drugs"}
+Before signing any order for a vasoactive infusion, rhythm-control agent, neurohormonal antagonist, or chronic antianginal, pause and audit four mechanistic safety gates:
+
+1. **Class IC Antiarrhythmic Gate (Flecainide / Propafenone):** Have you definitively excluded structural heart disease (prior myocardial infarction, ischemic scar, LVEF $<$ 50%, or significant LV hypertrophy per the **CAST** safety mandate) *and* co-prescribed an AV nodal blocker ($\beta$-blocker or non-DHP CCB) to prevent lethal **1:1 atrial flutter conduction**?
+2. **Chronic Amiodarone Organ-Baseline Gate:** Before initiating maintenance oral amiodarone, have you obtained the mandatory **baseline 6-organ surveillance panel** (TSH/free T4, AST/ALT, chest radiograph, PFT with DLCO when available, and 12-lead ECG documenting baseline PR/QRS/QTcF) and planned central venous access if IV concentrations exceed 2 mg/mL?
+3. **ACEi-to-ARNI Angioedema Gate:** When transitioning a patient with HFrEF from an ACE inhibitor (e.g., ramipril, captopril, lisinopril) to **sacubitril/valsartan**, have you documented an explicit **$\ge$ 36-hour washout clock** to prevent life-threatening bradykinin-mediated airway angioedema?
+4. **Nitrate Tolerance Gate:** When prescribing chronic oral organic nitrates (isosorbide dinitrate or mononitrate) for stable angina, have you written an explicit **asymmetric dosing schedule** providing a **10--12 hour nitrate-free interval** on the prescription label rather than defaulting to "every 8 hours"?
+:::
+
+Cardiovascular pharmacotherapy operates across the narrowest physiological margins in internal medicine. A single decimal shift on an ICCU syringe pump, an unmonitored potassium drop in a digoxin-treated patient, or an overlooked ischemic scar in a patient receiving propafenone can precipitate refractory shock or sudden arrhythmic death within minutes. Rather than memorizing isolated drug lists, the clinician must trace every molecule from its sarcolemmal receptor or ion-channel binding pocket to its macroscopic hemodynamic vector and organ-specific toxicity profile [@lilly_2021; @brunton_2023].
+
+This chapter serves as the unified mechanistic and operational reference for core cardiology drug classes: **ICCU vasoactives and inotropes**, **Vaughan--Williams and modernized Lei/Oxford antiarrhythmics**, **acute intravenous vasodilators**, **four-pillar heart failure GDMT plus modern adjuncts**, and **contemporary antianginals** [@vrints_2024; @mcdonagh_2021; @mcdonagh_2023]. To prevent redundancy across *The Wiryadana's Notebook*, antithrombotic pharmacology and bleeding reversal are detailed in the hematology pharmacology chapter, renal tubular diuretic pharmacology is covered in the nephrology pharmacology chapter, and granular CKD/cirrhosis dose-adjustment matrices, forbidden HFrEF drug lists, and QTcF/CYP drug-interaction tables are consolidated in the companion chapter (*Cardiovascular Comorbidity Drug Adjustments*).
+
+---
+
+## Molecular & Pharmacokinetic Foundations of Adrenergic Signaling, Cardiac Ion-Channel Kinetics, and Vasodilator Tolerance {#sec-cv-pharm-foundations}
+
+### Adrenergic, Vasopressinergic, and PDE3 Signal Transduction
+
+Every vasoactive infusion manipulates vascular smooth muscle tone (systemic vascular resistance, SVR) and myocardial contractility (inotropy, driving cardiac output, CO) through three convergent intracellular second-messenger cascades [@overgaard_2008; @lilly_2021]:
+
+- **$\alpha_1$-Adrenergic & $\text{V}_1$-Vasopressinergic Vasoconstriction ($G_q \to \text{IP}_3 / \text{Ca}^{2+}$):** Activation of vascular smooth muscle $\alpha_1$-receptors (norepinephrine, phenylephrine, high-dose epinephrine/dopamine) or non-adrenergic $\text{V}_1$ receptors (vasopressin) couples to $G_q$ proteins, activating phospholipase C. Hydrolysis of membrane $\text{PIP}_2$ generates inositol 1,4,5-trisphosphate ($\text{IP}_3$) and diacylglycerol (DAG), releasing sarcoplasmic reticulum $\text{Ca}^{2+}$ to activate myosin light-chain kinase (MLCK). The result is arteriolar constriction (raising SVR and MAP) and venoconstriction (recruiting unstressed venous volume into stressed preload). Crucially, $\text{V}_1$ receptors remain responsive during severe septic acidemia when catecholamine $\alpha_1$-receptors become desensitized and internalized [@marino; @jentzer_2015].
+- **$\beta_1$-Adrenergic Inotropy vs. $\beta_2$-Adrenergic Vasodilation ($G_s \to \text{cAMP}/\text{PKA}$):** Stimulation of myocardial $\beta_1$-receptors activates adenylyl cyclase via $G_s$ coupling, raising intracellular cyclic AMP (cAMP) and activating protein kinase A (PKA). PKA phosphorylates L-type $\text{Ca}^{2+}$ channels (increasing systolic $\text{Ca}^{2+}$ influx) and phospholamban (accelerating SERCA2a diastolic $\text{Ca}^{2+}$ reuptake), augmenting both contractility (inotropy) and active relaxation (lusitropy), while accelerating phase 4 depolarization in the sinoatrial (SA) node (chronotropy) and AV nodal conduction (dromotropy). Paradoxically, the identical $G_s \to \text{cAMP}/\text{PKA}$ cascade in vascular smooth muscle **inhibits** MLCK via $\beta_2$-receptors, causing peripheral arteriolar vasodilation and bronchodilation [@lilly_2021; @katzung_2021]. This explains why dobutamine ($\beta_1 > \beta_2$) and low-dose epinephrine frequently lower SVR while raising stroke volume.
+- **PDE3 Inhibition & $\text{Ca}^{2+}$-Sensitization (Receptor-Independent Inodilation):** **Milrinone** selectively inhibits phosphodiesterase-3 (PDE3), blocking cAMP hydrolysis in both cardiomyocytes and vascular smooth muscle. Because its action lies *downstream* of the $\beta_1$-receptor, milrinone preserves full inotropic efficacy in patients receiving chronic $\beta$-blocker therapy or exhibiting $\beta_1$-receptor downregulation in chronic HFrEF—while potently lowering both SVR and pulmonary vascular resistance (PVR) [@overgaard_2008]. **Levosimendan** binds troponin C in a $\text{Ca}^{2+}$-dependent manner (sensitizing myofilaments during systole without impairing diastole or increasing myocardial $\text{O}_2$ demand) while opening vascular $\text{K}_{\text{ATP}}$ channels to produce balanced systemic and pulmonary vasodilation.
+
+### Cardiac Ion-Channel Kinetics, Use-Dependence, and Digoxin--Potassium Competition
+
+Understanding antiarrhythmic efficacy and proarrhythmia requires tracking how drugs bind dynamic channel states across the five phases of the myocardial action potential (Phase 0 fast $\text{Na}^+$ influx, Phase 1 transient outward $I_{\text{to}}$, Phase 2 L-type $\text{Ca}^{2+}$ plateau, Phase 3 delayed rectifier $I_{\text{Kr}}/I_{\text{Ks}}$ repolarization, and Phase 4 resting/pacemaker potential) [@lei_2018; @lilly_2021]:
+
+- **Modulated Receptor Hypothesis & Use-Dependence (Class I $\text{Na}^+$ Blockers):** Voltage-gated $\text{Na}^+$ channels ($\text{Na}_v1.5$) cycle rapidly through resting, open, and inactivated states. Class I drugs bind preferentially to open or inactivated channels and dissociate during diastole at vastly different off-rates: **Class IB (lidocaine)** dissociates rapidly ($< 1$ second), selectively targeting depolarized ischemic ventricular tissue where channels linger in the inactivated state while sparing normal myocardium; **Class IA (procainamide, quinidine)** has intermediate kinetics; **Class IC (flecainide, propafenone)** exhibits very slow dissociation ($> 10$ seconds), producing intense **use-dependent** QRS widening at faster heart rates [@lei_2018]. In scarred post-MI ventricles, severe conduction slowing transforms unidirectional block into lethal reentrant ventricular tachycardia—the exact mechanism behind the **CAST** catastrophe [@cast_1989].
+- **Reverse Use-Dependence (Class III $\text{K}^+$ Blockers):** Selective $I_{\text{Kr}}$ blockers (**sotalol, dofetilide, ibutilide**) exhibit **reverse use-dependence**: they prolong action potential duration (APD) and QTc disproportionately at *slow* heart rates (bradycardia or post-extrasystolic pauses), promoting L-type $\text{Ca}^{2+}$ channel reactivation, early afterdepolarizations (EADs), and **Torsades de Pointes (TdP)**. **Amiodarone** uniquely breaks this rule: because it blocks $I_{\text{Kr}}$, $I_{\text{Na}}$, $I_{\text{Ca-L}}$, and $\beta$-receptors uniformly across epicardial, M-cell, and endocardial layers, it reduces transmural dispersion of repolarization, explaining why clinical TdP occurs in $< 1\%$ of patients despite QTc often exceeding 500 ms [@epstein_2016; @zeppenfeld_2022].
+- **Biochemical Basis of Digoxin--Hypokalemia Synergy:** **Digoxin** reversibly inhibits the sarcolemmal $\text{Na}^+/\text{K}^+$-ATPase pump by binding to its extracellular **$\text{K}^+$-binding pocket**. Elevating intracellular $\text{Na}^+$ reduces the driving gradient for the $\text{Na}^+/\text{Ca}^{2+}$ exchanger (NCX), increasing sarcoplasmic reticulum $\text{Ca}^{2+}$ loading (positive inotropy) while enhancing central vagal tone at the AV node. Crucially, extracellular $\text{K}^+$ and digoxin **compete directly for the identical binding site** on the $\text{Na}^+/\text{K}^+$-ATPase alpha-subunit [@lilly_2021; @katzung_2021]. When loop diuretics drop serum $\text{K}^+$ from 4.2 to 2.9 mEq/L, binding competition disappears, digoxin locks aggressively onto the pump even at "therapeutic" serum concentrations, intracellular $\text{Ca}^{2+}$ overloads, and delayed afterdepolarizations (DADs) trigger lethal atrial and ventricular arrhythmias.
+
+### Molecular Mechanism of Organic Nitrate Tolerance
+
+Organic nitrates (nitroglycerin, isosorbide dinitrate, isosorbide mononitrate) are prodrugs bioactivated within vascular smooth muscle mitochondria by **mitochondrial aldehyde dehydrogenase-2 (ALDH-2)** to release nitric oxide (NO), stimulating soluble guanylyl cyclase (sGC) $\to$ cGMP $\to$ PKG-mediated venodilation (lowering LV preload/wall stress) and epicardial coronary dilation. Continuous 24-hour exposure triggers rapid **nitrate tolerance** within 24--48 hours via three converging pathways: (1) depletion of reduced sulfhydryl (thiol) cofactors and oxidative inactivation of ALDH-2; (2) mitochondrial superoxide ($\text{O}_2^{\bullet -}$) overproduction that scavenges NO into peroxynitrite ($\text{ONOO}^-$) and causes **endothelial nitric oxide synthase (eNOS) uncoupling**; and (3) neurohormonal counter-regulation (reflex activation of RAAS, endothelin-1, and sympathetic tone causing "pseudotolerance") [@munzel_2011]. Only a daily **10--12 hour nitrate-free interval** allows ALDH-2 regeneration and restores vascular NO sensitivity.
+
+```{r}
+#| label: fig-vasoactive-vector-map
+#| fig-cap: "Hemodynamic Vector Map of ICCU Vasopressors, Inotropes, and Inodilators (Net Change in Systemic Vascular Resistance vs. Cardiac Output) Paired with Relative Receptor Selectivity Profiles."
+#| fig-width: 9.5
+#| fig-height: 5.2
+
+par(mfrow = c(1, 2), mar = c(4.6, 4.6, 3.2, 1.4), family = "sans")
+
+# --- Panel A: 2D Hemodynamic Vector Map (Delta SVR vs Delta CO) ---
+plot(NA, xlim = c(-3.2, 3.4), ylim = c(-1.8, 3.4),
+     xlab = "Net Change in SVR (Vasodilation  <--->  Vasoconstriction)",
+     ylab = "Net Change in Cardiac Output (CO)",
+     main = "A. ICCU Hemodynamic Vector Map",
+     cex.main = 1.05, cex.lab = 0.9, cex.axis = 0.85, bty = "l")
+
+# Quadrant shading
+rect(-3.2, 0, 0, 3.4, col = rgb(0.88, 0.95, 1.0, 0.55), border = NA)
+rect(0, 0, 3.4, 3.4, col = rgb(0.90, 0.97, 0.90, 0.55), border = NA)
+rect(0, -1.8, 3.4, 0, col = rgb(1.0, 0.93, 0.88, 0.55), border = NA)
+rect(-3.2, -1.8, 0, 0, col = rgb(0.96, 0.96, 0.96, 0.55), border = NA)
+
+abline(h = 0, v = 0, lty = 2, col = "gray40", lwd = 1.2)
+text(-1.6, 3.15, "INODILATORS\n(Low CO + High SVR)", cex = 0.72, font = 2, col = "#1b4f72")
+text(1.75, 3.15, "INOPRESSORS\n(Mixed / Cardiogenic Shock)", cex = 0.72, font = 2, col = "#145a32")
+text(1.75, -1.55, "PURE VASOPRESSORS\n(Vasoplegia / HCM / AS)", cex = 0.72, font = 2, col = "#7e5109")
+
+agents <- data.frame(
+  name = c("Milrinone", "Levosimendan", "Dobutamine", "Epinephrine\n(High)",
+           "Norepinephrine", "Dopamine\n(>10 mcg)", "Vasopressin", "Phenylephrine"),
+  svr  = c(-2.3, -2.0, -1.1,  1.2,  2.2,  1.5,  2.4,  2.7),
+  co   = c( 2.1,  1.8,  2.4,  2.5,  0.7,  1.2, -0.2, -0.8),
+  col  = c("#1f77b4", "#2980b9", "#16a085", "#c0392b",
+           "#27ae60", "#d35400", "#8e44ad", "#7f8c8d"),
+  dx   = c( 0.0,  0.1,  0.0,  0.0,  0.0,  0.0, -0.1, -0.2),
+  dy   = c( 0.32, -0.35, 0.32, 0.36, 0.34, 0.34, -0.35, -0.36)
+)
+
+for (i in seq_len(nrow(agents))) {
+  arrows(0, 0, agents$svr[i], agents$co[i], length = 0.09, lwd = 2.0, col = agents$col[i])
+  points(agents$svr[i], agents$co[i], pch = 19, cex = 1.35, col = agents$col[i])
+  text(agents$svr[i] + agents$dx[i], agents$co[i] + agents$dy[i],
+       agents$name[i], cex = 0.72, font = 2, col = agents$col[i])
+}
+box(bty = "l")
+
+# --- Panel B: Receptor Selectivity Heatmap Matrix ---
+drugs_hm <- c("Phenylephrine", "Vasopressin", "Norepinephrine", "Epinephrine",
+              "Dopamine", "Dobutamine", "Milrinone")
+receptors <- c("Alpha-1", "Beta-1", "Beta-2", "V1", "PDE3")
+
+# Scores: 0 = none, 1 = weak, 2 = moderate, 3 = strong, 4 = dominant
+mat <- matrix(c(
+  4, 0, 0, 0, 0,  # Phenylephrine
+  0, 0, 0, 4, 0,  # Vasopressin
+  4, 2, 0, 0, 0,  # Norepinephrine
+  3, 4, 3, 0, 0,  # Epinephrine
+  2, 3, 1, 0, 0,  # Dopamine (dose-dependent; DA1 not shown)
+  1, 4, 2, 0, 0,  # Dobutamine
+  0, 0, 0, 0, 4   # Milrinone
+), nrow = 7, ncol = 5, byrow = TRUE)
+
+pal <- c("#f8f9fa", "#d6eaf8", "#85c1e9", "#2e86c1", "#1b4f72")
+plot(NA, xlim = c(0.5, 5.5), ylim = c(0.5, 7.5), xaxt = "n", yaxt = "n",
+     xlab = "Primary Molecular Target", ylab = "",
+     main = "B. Receptor Binding Intensity (0 to 4+)", cex.main = 1.05, cex.lab = 0.9)
+
+for (r in 1:7) {
+  y_pos <- 8 - r
+  for (c_idx in 1:5) {
+    val <- mat[r, c_idx]
+    rect(c_idx - 0.45, y_pos - 0.42, c_idx + 0.45, y_pos + 0.42,
+         col = pal[val + 1], border = "gray75")
+    lbl <- ifelse(val == 0, "-", paste0(val, "+"))
+    txt_col <- ifelse(val >= 3, "white", "gray20")
+    text(c_idx, y_pos, lbl, cex = 0.8, font = 2, col = txt_col)
+  }
+}
+axis(1, at = 1:5, labels = receptors, cex.axis = 0.82, tick = FALSE)
+axis(2, at = 7:1, labels = drugs_hm, las = 2, cex.axis = 0.8, tick = FALSE)
+```
+
+```{r}
+#| label: fig-aad-ap-amio-timeline
+#| fig-cap: "Panel A: Ventricular Myocyte Action Potential Phases (0--4) and Primary Vaughan--Williams Class I--IV Electrophysiological Targets. Panel B: Mandatory 6-Organ Baseline and Longitudinal Surveillance Schedule for Chronic Oral Amiodarone Therapy."
+#| fig-width: 9.5
+#| fig-height: 5.0
+
+par(mfrow = c(1, 2), mar = c(4.4, 4.4, 3.2, 1.2), family = "sans")
+
+# --- Panel A: Ventricular Action Potential & Vaughan-Williams Targets ---
+t_ap <- c(0, 40, 45, 50, 58, 70, 140, 210, 260, 290, 340, 400)
+v_ap <- c(-90, -90, 30, 32, 10, 14, 10, -5, -55, -88, -90, -90)
+
+# Class III prolonged repolarization curve
+t_c3 <- c(140, 235, 305, 345, 400)
+v_c3 <- c(10, -5, -55, -88, -90)
+
+# Class IC slowed phase 0 curve
+t_c1 <- c(40, 56, 63)
+v_c1 <- c(-90, 26, 12)
+
+plot(t_ap, v_ap, type = "l", lwd = 2.6, col = "#1b2631",
+     xlim = c(0, 410), ylim = c(-105, 50),
+     xlab = "Time (ms)", ylab = "Membrane Potential (mV)",
+     main = "A. Action Potential & Vaughan--Williams Targets",
+     cex.main = 1.0, cex.lab = 0.9, cex.axis = 0.85, bty = "l")
+abline(h = 0, lty = 3, col = "gray60")
+
+lines(t_c3, v_c3, lwd = 2.2, lty = 2, col = "#8e44ad")
+lines(t_c1, v_c1, lwd = 2.2, lty = 2, col = "#c0392b")
+
+# Phase labels
+text(28, -30, "Phase 0\n(Na+ in)", cex = 0.72, font = 2, col = "#c0392b")
+text(68, 36, "Phase 1", cex = 0.7, col = "gray35")
+text(115, 24, "Phase 2\n(Ca2+ plateau)", cex = 0.72, font = 2, col = "#16a085")
+text(225, -45, "Phase 3\n(K+ out)", cex = 0.72, font = 2, col = "#8e44ad")
+text(355, -76, "Phase 4\n(Rest / SA-AV)", cex = 0.72, font = 2, col = "#2980b9")
+
+# Drug class callouts
+arrows(105, -20, 52, -10, length = 0.08, col = "#c0392b", lwd = 1.5)
+text(138, -24, "Class I (Na+):\nIC slows Ph 0\n(QRS widens)", cex = 0.68, col = "#c0392b", font = 2)
+
+arrows(170, 34, 120, 14, length = 0.08, col = "#16a085", lwd = 1.5)
+text(225, 38, "Class IV (Ca2+):\nAV/SA node primary", cex = 0.68, col = "#16a085", font = 2)
+
+arrows(335, -18, 285, -35, length = 0.08, col = "#8e44ad", lwd = 1.5)
+text(352, -6, "Class III (K+):\nProlongs APD/QTc", cex = 0.68, col = "#8e44ad", font = 2)
+
+text(175, -99, "Class II (Beta-blockers): Blunt Phase 4 slope in SA/AV nodes",
+     cex = 0.68, col = "#2980b9", font = 2)
+
+# --- Panel B: Amiodarone 6-Organ Toxicity Surveillance Timeline ---
+organs <- c("Skin / Neuro\n(Photosens / Tremor)",
+            "Ocular\n(Optic Neuropathy)",
+            "Cardiac ECG\n(HR / PR / QTcF)",
+            "Pulmonary\n(CXR / PFT+DLCO)",
+            "Hepatic\n(AST / ALT)",
+            "Thyroid\n(TSH / Free T4)")
+
+plot(NA, xlim = c(-0.5, 13.5), ylim = c(0.5, 6.7), xaxt = "n", yaxt = "n",
+     xlab = "Surveillance Timeline (Months on Chronic Amiodarone)",
+     ylab = "", main = "B. Amiodarone 6-Organ Monitoring Schedule",
+     cex.main = 1.0, cex.lab = 0.9, bty = "l")
+
+abline(v = c(0, 3, 6, 12), lty = 3, col = "gray75")
+
+for (i in 1:6) {
+  segments(0, i, 12.5, i, col = "gray85", lwd = 2)
+}
+
+# Baseline mandatory checks (Month 0)
+points(rep(0, 5), c(2, 3, 4, 5, 6), pch = 19, cex = 1.6, col = "#1b4f72")
+points(0, 1, pch = 1, cex = 1.5, lwd = 2, col = "#1b4f72")
+
+# Month 3 early high-risk check (optional/recommended for Thyroid/LFT/ECG post-load)
+points(c(3, 3, 3), c(3, 5, 6), pch = 17, cex = 1.25, col = "#d35400")
+
+# Month 6 mandatory routine checks (TSH, LFT)
+points(c(6, 6), c(5, 6), pch = 19, cex = 1.6, col = "#c0392b")
+
+# Month 12 mandatory annual checks (TSH, LFT, CXR, ECG)
+points(c(12, 12, 12, 12), c(3, 4, 5, 6), pch = 19, cex = 1.6, col = "#c0392b")
+
+# PRN symptom-triggered markers
+text(6.5, 4.28, "PRN CXR + PFT/DLCO if new cough/dyspnea", cex = 0.65, col = "#922b21", font = 2)
+text(6.5, 2.28, "Slit-lamp PRN visual loss (optic neuritis = STOP)", cex = 0.65, col = "#5b2c6f", font = 2)
+text(6.5, 1.28, "Counsel broad-spectrum sunscreen; monitor tremor", cex = 0.65, col = "#2e4053")
+
+axis(1, at = c(0, 3, 6, 12), labels = c("M0\n(Baseline)", "M3\n(Post-Load)", "M6\n(q6mo)", "M12\n(Annual)"),
+     cex.axis = 0.78)
+axis(2, at = 1:6, labels = organs, las = 2, cex.axis = 0.72, tick = FALSE)
+
+legend("bottomright", legend = c("Mandatory Baseline", "Early Post-Load Check", "Mandatory q6--12mo"),
+       pch = c(19, 17, 19), col = c("#1b4f72", "#d35400", "#c0392b"),
+       cex = 0.66, bg = "white", box.col = "gray80")
+```
+
+---
+
+## Infusion Calculations, Baseline Audits, Reporting Templates, and Safety Workflow {#sec-cv-pharm-workflow}
+
+High-reliability ICCU and cardiology ward prescribing eliminates cognitive load during emergencies through standardized syringe-pump order templates, mandatory pre-initiation safety screens, and explicit patient-education schedules. Use the four structured templates below directly in clinical notes and nursing order sets.
+
+::: {.panel-tabset}
+
+### ICCU Vasoactive & Extravasation Sheet
+```text
+========================================================================
+ICCU VASOPRESSOR / INOTROPE SYRINGE-PUMP ORDER & EXTRAVASATION RESCUE
+========================================================================
+Patient Weight: [___] kg | Shock Phenotype: [Septic / Cardiogenic / RV / Mixed]
+Target Hemodynamics: MAP >= [65] mmHg | Lactate trend | UOP >= 0.5 mL/kg/hr
+
+1. STANDARD INDONESIAN SYRINGE-PUMP DILUTIONS (50 mL Syringe):
+   [ ] Norepinephrine: 4 mg (1 amp) in 50 mL D5W/NS = 80 mcg/mL
+       Start: 0.05 mcg/kg/min | Titrate: 0.02-0.05 q5-10 min | Max: 1.0-2.0
+   [ ] Dobutamine:     250 mg (1 vial) in 50 mL D5W/NS = 5,000 mcg/mL
+       Start: 2.5 mcg/kg/min  | Titrate: 2.5 q15 min         | Max: 20
+   [ ] Epinephrine:    4 mg (4 amp) in 50 mL D5W/NS = 80 mcg/mL
+       Start: 0.02 mcg/kg/min | Monitor: Type B lactic acidosis, tachyarrhythmia
+   [ ] Vasopressin:    20 units in 50 mL NS = 0.4 units/mL (FIXED 0.03 U/min = 4.5 mL/hr)
+   [ ] Milrinone:      10 mg in 50 mL D5W/NS = 200 mcg/mL (OMIT bolus if SBP < 100!)
+       Start: 0.125-0.25 mcg/kg/min (ADJUST for CrCl < 50 mL/min!)
+
+2. SHORT-TERM PERIPHERAL NOREPINEPHRINE SAFETY PROTOCOL (< 24 hours):
+   - Access: >= 18-20G IV cannula PROXIMAL to antecubital fossa / wrist (NO hand/foot veins).
+   - Concentration: Prefer <= 80 mcg/mL (4 mg/50 mL) or dilute to 32 mcg/mL if prolonged.
+   - Nursing Audit: Inspect IV site q1h for blanching, coolness, induration, or pain.
+   - Escalation: Place CVC if dose > 0.2-0.3 mcg/kg/min or duration > 24 hours.
+
+3. EXTRAVASATION RESCUE PROTOCOL (Immediate Action):
+   Step 1: STOP infusion immediately; DO NOT remove catheter yet.
+   Step 2: Aspirate 3-5 mL of blood/drug back through the infiltrated cannula.
+   Step 3: Elevate extremity and apply WARM dry compress (NEVER ice -- worsens ischemia!).
+   Step 4: Antidote infiltration (via 25-27G needle around blanched perimeter):
+           - First-line: Phentolamine 5-10 mg in 10-15 mL 0.9% NaCl SC/ID.
+           - Indonesian Hospital Fallback (if Phentolamine unavailable):
+             Apply Topical 2% Nitroglycerin ointment (1 inch strip) q8h AND/OR
+             Terbutaline 1 mg in 10 mL 0.9% NaCl local SC infiltration.
+========================================================================
+```
+
+### Amiodarone Baseline & Surveillance
+```text
+========================================================================
+AMIODARONE INITIATION, LOADING, & 6-ORGAN SURVEILLANCE CHECKLIST
+========================================================================
+Indication: [ ] Refractory VT/VF   [ ] Recurrent AF in HFrEF/CAD
+Route & Access Check:
+  [ ] IV Acute: 150 mg in 100 mL D5W over 10 min -> 1 mg/min x 6 hr -> 0.5 mg/min x 18 hr
+      - CRITICAL: Concentration > 2 mg/mL REQUIRES Central Venous Catheter (CVC)!
+      - Use 0.22-micron in-line filter + non-PVC tubing to prevent phlebitis/adsorption.
+  [ ] Oral Loading (10-Gram Rule):
+      - Inpatient/Severe VT: 400 mg PO TID x 7 days -> 400 mg BID x 7 days -> 200 mg daily
+      - Outpatient AF:       400 mg PO BID x 10-14 days (~8-10 g) -> 200 mg daily
+      - Elderly/Low-weight AF maintenance: Consider 100 mg PO daily to limit lung toxicity.
+
+MANDATORY BASELINE ORGAN SCREEN (Before Maintenance Discharge):
+  [ ] Thyroid:   TSH [____] mIU/L | Free T4 [____] ng/dL   -> Repeat q6 months
+  [ ] Hepatic:   AST [____] U/L   | ALT [____] U/L         -> Repeat q6 months (Hold if >3x ULN)
+  [ ] Pulmonary: Baseline CXR [Done] | PFT + DLCO [If avail] -> Annual CXR; STAT if cough/dyspnea
+  [ ] Cardiac:   12-lead ECG: HR [___] PR [___] QTcF [___] -> Repeat post-load & annually
+  [ ] Ocular:    Baseline symptoms documented (Corneal deposits = benign; Optic neuritis = STOP!)
+  [ ] Skin/DDI:  Sunscreen counselled; Warfarin dose CUT 30-50%; Digoxin dose CUT 50%;
+                 Simvastatin capped <= 20 mg/day (prefer Rosuvastatin/Atorvastatin).
+========================================================================
+```
+
+### Digoxin Toxicity & DigiFab Note
+```text
+========================================================================
+DIGOXIN TOXICITY RECOGNITION & DIGOXIN IMMUNE FAB (DIGIFAB) ORDER NOTE
+========================================================================
+Suspected Precipitants: [ ] Acute AKI/CKD  [ ] Hypokalemia (K+ < 3.5)
+                        [ ] Hypomagnesemia [ ] New Amiodarone / Verapamil / Clarithromycin
+
+1. CLINICAL & ECG RED FLAGS:
+   - Extracardiac: Anorexia, nausea/vomiting, confusion, xanthopsia (yellow-green halos).
+   - ECG Toxicity (NOT merely "scooped ST" digoxin effect!):
+     [ ] Paroxysmal atrial tachycardia (PAT) with AV block   [ ] Bidirectional VT
+     [ ] Regularized AF (junctional escape rhythm)           [ ] Mobitz II / 3rd-degree AVB
+     [ ] Frequent multifocal PVCs / ventricular bigeminy
+
+2. LABORATORY AUDIT (Draw digoxin level >= 6-8 hours post-dose):
+   - Serum Digoxin: [____] ng/mL (HF target: 0.5-0.9 ng/mL; Toxic usually > 2.0 ng/mL)
+   - Serum K+: [____] mEq/L | Mg2+: [____] mg/dL | eGFR: [____] mL/min/1.73m2
+
+3. DIGIFAB INDICATIONS & VIAL CALCULATION (Each vial binds 0.5 mg digoxin):
+   [ ] Life-threatening arrhythmia (VT/VF, severe bradycardia/CHB unresponsive to atropine)
+   [ ] Serum K+ > 5.0-5.5 mEq/L in acute toxicity
+   [ ] Serum digoxin > 10 ng/mL (6 hr post-acute ingestion) or > 15 ng/mL anytime
+   - Formula (Known steady-state level): Vials = (Digoxin ng/mL x Weight kg) / 100 [Round UP]
+   - Empiric Acute Unknown Overdose: 10 vials IV (repeat 10 if no response)
+   - Empiric Chronic Severe Toxicity: 3-6 vials IV
+
+4. INDONESIAN HOSPITAL FALLBACK (IF DIGIFAB UNAVAILABLE):
+   - STOP Digoxin immediately; activated charcoal if acute ingestion < 2 hr.
+   - If K+ < 4.0: Aggressively replete K+ to 4.0-4.5 mEq/L + IV MgSO4 2 g (even if Mg normal!).
+   - If K+ > 5.5: Insulin/Dextrose + K-binder (avoid routine IV Calcium; use only if arrest/widened QRS).
+   - Bradycardia/AVB: Atropine 0.5-1 mg IV -> transcutaneous/transvenous pacing.
+   - Ventricular arrhythmia: Lidocaine IV + MgSO4. AVOID routine DC cardioversion unless VF/arrest!
+========================================================================
+```
+
+### GDMT Washout & Antianginal Label
+```text
+========================================================================
+HFrEF 4-PILLAR GDMT TRANSITION & NITRATE-FREE ANTIANGINAL PRESCRIPTION
+========================================================================
+1. ACEi-TO-ARNI (SACUBITRIL/VALSARTAN) 36-HOUR WASHOUT CLOCK:
+   - Previous RAAS Agent: [ ] ACEi (Ramipril/Captopril/Lisinopril) -> 36-HR WASHOUT MANDATORY!
+                          [ ] ARB  (Candesartan/Valsartan)        -> NO washout required!
+   - Last ACEi Dose Date & Time:  [Day/Date] at [HH:MM]
+   - Earliest ARNI First Dose:    [+36 Hours Exact Date & Time]
+   - Starting Dose: Sacubitril/Valsartan [24/26 mg OR 49/51 mg] PO BID -> Target 97/103 mg BID
+   - Check BP, K+, and Creatinine in 1-2 weeks.
+
+2. SURVIVAL-PROVEN HFrEF BETA-BLOCKER AUDIT (Check ONE):
+   [ ] Bisoprolol (1.25 -> 10 mg QD)   [ ] Carvedilol (3.125 -> 25 mg BID)
+   [ ] Metoprolol Succinate ER (12.5-25 -> 200 mg QD)
+   * DO NOT use Metoprolol Tartrate IR or Atenolol for HFrEF survival!
+
+3. CHRONIC ORAL NITRATE PRESCRIPTION (EXPLICIT NITRATE-FREE INTERVAL):
+   - Drug: Isosorbide Dinitrate (ISDN) [10 / 20] mg PO TID
+   - EXPLICIT PATIENT SCHEDULE: 07:00 -- 12:00 -- 17:00 (NO evening/bedtime dose!)
+   - Nitrate-Free Window: 17:00 to 07:00 (14 hours nocturnal recovery prevents ALDH-2 tolerance).
+   - Alternative: Isosorbide Mononitrate (ISMN) ER 30-60 mg PO ONCE daily at 07:00.
+   - SAFETY WARNING: ABSOLUTELY NO Sildenafil/Vardenafil (24 hr) or Tadalafil (48 hr)!
+========================================================================
+```
+
+:::
+
+Before ordering any vasoactive syringe pump at the ICCU bedside, match the patient's dominant hemodynamic phenotype—vasodilatory, cold cardiogenic, right ventricular failure, or dynamic outflow obstruction—to its receptor-rational first- and second-line agent (@fig-iccu-vasoactive-workflow).
+
+```{mermaid}
+%%| label: fig-iccu-vasoactive-workflow
+%%| fig-cap: "Hemodynamic Phenotype-Guided Selection of ICCU Vasopressors, Inotropes, and Inodilators."
+flowchart LR
+    A["Shock / Hypoperfusion<br/>MAP under 65 mmHg or<br/>Lactate rising"] --> B{"Dominant Hemodynamic<br/>Phenotype"}
+    B -->|"Warm / Vasodilatory<br/>(Sepsis, Low SVR)"| C["1st Line Norepinephrine<br/>0.05 to 1.0 mcg/kg/min"]
+    C --> D["Refractory NE over 0.25-0.5<br/>Add Fixed Vasopressin<br/>0.03 units/min"]
+    B -->|"Cold Cardiogenic<br/>(Low CO, High SVR)"| E["1st Line Norepinephrine<br/>to restore MAP >= 65"]
+    E --> F["Add Inotrope for Low CO<br/>Dobutamine 2.5-10 mcg/kg/min<br/>OR Milrinone if on Beta-Blocker"]
+    B -->|"RV Failure / Severe PH<br/>or Chronic Beta-Blocker"| G["Avoid Pure Alpha-1<br/>Norepinephrine + Milrinone<br/>(or Dobutamine if CKD)"]
+    B -->|"HCM with LVOTO or<br/>Severe Aortic Stenosis"| H["Pure Alpha-1 Phenylephrine<br/>or Vasopressin<br/>(AVOID Inotropes/Vasodilators)"]
+```
+
+---
+
+## Class-by-Class Comparative Matrices: ICCU Vasoactives & Antiarrhythmics {#sec-vasoactives-antiarrhythmics}
+
+### Vasopressors, Inotropes, and Inodilators in the ICCU
+
+The modern management of circulatory shock has shifted decisively away from non-selective catecholamine escalation toward receptor-targeted combinations [@overgaard_2008; @evans_2021]. **Norepinephrine** stands as the universal first-line vasopressor across both septic shock and cardiogenic shock: its potent $\alpha_1$-vasoconstriction rapidly restores coronary and cerebral perfusion pressure while its modest $\beta_1$-activity preserves stroke volume without provoking severe tachycardia. In the landmark **SOAP II** trial, norepinephrine demonstrated significantly fewer arrhythmias across all shock states and significantly lower 28-day mortality than **dopamine** in the cardiogenic shock subgroup [@de_backer_2010]. Consequently, dopamine has been largely abandoned as a first-line vasopressor—and "renal-dose dopamine" ($< 3$ mcg/kg/min) is an obsolete myth with zero renoprotective benefit.
+
+When norepinephrine requirements climb above 0.25--0.5 mcg/kg/min in vasodilatory shock, adding fixed-dose **vasopressin** (0.03 units/min, non-titratable) recruits non-adrenergic $\text{V}_1$ receptors, spares catecholamine load, and minimizes new-onset atrial fibrillation without increasing heart rate [@russell_2008; @evans_2021]. **Epinephrine** serves as first-line therapy in anaphylaxis and ACLS cardiac arrest and as an escalation agent in refractory shock, but clinicians must recognize its signature metabolic footprint: $\beta_2$-stimulated skeletal muscle glycogenolysis drives **Type B lactic acidosis** (elevated lactate despite improving perfusion) alongside hypokalemia and tachyarrhythmias. **Phenylephrine**—a pure $\alpha_1$-agonist—causes vagally mediated reflex bradycardia and increases LV afterload; while detrimental in decompensated HFrEF, it is uniquely ideal in **hypertrophic cardiomyopathy (HCM) with dynamic LVOT obstruction**, **severe aortic stenosis with hypotension**, or **tachyarrhythmia-aggravated vasodilatory shock** [@marino; @jentzer_2015].
+
+For low-cardiac-output cardiogenic shock once MAP is stabilized with norepinephrine, **dobutamine** ($\beta_1 > \beta_2$) and **milrinone** (PDE3 inodilator) offer comparable clinical outcomes in unselected populations, as established in the **DOREMI** trial [@mathew_2021]. Selection hinges on kinetics and physiology: dobutamine has a 2-minute half-life (allowing rapid titration or termination if hypotension or VT occurs) and is widely available under Indonesian BPJS, though it causes tachyphylaxis after 48--72 hours and loses potency in patients on chronic $\beta$-blockers. Milrinone bypasses $\beta$-receptors and powerfully unloads the right ventricle in pulmonary hypertension, but its long elimination half-life (2.3 hours in normal renal function, extending $> 8$ hours in severe CKD) and intense systemic vasodilation demand cautious non-bolus initiation and renal dose adjustment [@overgaard_2008; @mcdonagh_2021]. **Levosimendan**, a $\text{Ca}^{2+}$-sensitizing inodilator, produces sustained hemodynamic improvement lasting up to 7 days via its active metabolite OR-1896, making it attractive for refractory chronic $\beta$-blocked heart failure despite high cost and neutral mortality versus dobutamine in the **SURVIVE** trial [@mebazaa_2007].
+
+| Agent | Receptor Profile | Typical Dose Range | CO / SVR / HR | Primary ICCU Indications | Key Pitfalls & Indonesian Access |
+|---|---|---|---|---|---|
+| **Norepinephrine** | $\alpha_1 \gg \beta_1$ | 0.02--2.0 mcg/kg/min | $\leftrightarrow\uparrow$ / $\uparrow\uparrow$ / $\leftrightarrow\uparrow$ | **1st-line** septic & cardiogenic shock | Peripheral ischemia; extravasation necrosis; **Widely available (BPJS)** |
+| **Epinephrine** | $\beta_1=\beta_2 > \alpha_1$ (low); $\alpha_1 > \beta$ (high) | 0.02--0.5 mcg/kg/min | $\uparrow\uparrow$ / $\downarrow\to\uparrow$ / $\uparrow\uparrow$ | Anaphylaxis, ACLS arrest, refractory shock | **Type B lactic acidosis**, arrhythmias, hypokalemia; **Widely available (BPJS)** |
+| **Vasopressin** | Pure $\text{V}_1$ (vascular), $\text{V}_2$ (renal) | 0.03--0.04 units/min (fixed) | $\leftrightarrow$ / $\uparrow\uparrow$ / $\leftrightarrow\downarrow$ | Catecholamine-sparing adjunct in septic/vasoplegic shock | Digital/mesenteric ischemia, hyponatremia; **Limited / tertiary ICU only** |
+| **Phenylephrine** | Pure $\alpha_1$ | 0.5--5.0 mcg/kg/min (40--180 mcg/min) | $\leftrightarrow\downarrow$ / $\uparrow\uparrow$ / $\downarrow$ (reflex) | **HCM (LVOTO)**, severe AS hypotension, tachy-vasoplegia | Worsens LV failure via high afterload; **Limited in Indonesia** |
+| **Dopamine** | $\text{DA}_1$ ($<5$); $\beta_1$ (5--10); $\alpha_1$ ($>10$) | 2--20 mcg/kg/min | $\uparrow$ / $\downarrow\to\uparrow$ / $\uparrow\uparrow$ | Symptomatic bradycardia (2nd-line to atropine/pacing) | **Obsolete 1st-line pressor** (higher arrhythmia & mortality in SOAP II); **Widely available (BPJS)** |
+| **Dobutamine** | $\beta_1 > \beta_2 > \alpha_1$ | 2.5--20 mcg/kg/min | $\uparrow\uparrow$ / $\downarrow$ / $\uparrow$ | Cold cardiogenic shock, acute low-output HF | Hypotension ($\beta_2$), VT/AF, tachyphylaxis $>$ 72 hr; **Widely available (BPJS)** |
+| **Milrinone** | Selective PDE3 inhibitor | 0.125--0.75 mcg/kg/min^a^ | $\uparrow\uparrow$ / $\downarrow\downarrow$ / $\leftrightarrow\uparrow$ | **Chronic $\beta$-blocker users**, RV failure, severe PH | Prolonged $t_{1/2}$ in CKD; hypotension; **Restricted / tertiary ICCU** |
+| **Levosimendan** | Troponin-C $\text{Ca}^{2+}$ sensitizer + $\text{K}_{\text{ATP}}$ | 0.05--0.2 mcg/kg/min x 24 hr^a^ | $\uparrow\uparrow$ / $\downarrow\downarrow$ / $\leftrightarrow\uparrow$ | Refractory ADHF on $\beta$-blockers, cardiogenic shock bridge | Active metabolite lasts ~7 days; hypotension, AF; **High-cost / Non-BPJS** |
+
+: Master Comparison of Eight ICCU Vasopressors, Inotropes, and Inodilators. ^a^Omit intravenous loading bolus if SBP $<$ 100 mmHg to prevent precipitous hypotension; reduce milrinone maintenance dose by 30--50% when CrCl $<$ 50 mL/min. {#tbl-iccu-vasoactives .striped .hover tbl-colwidths="[14,16,16,13,20,21]"}
+
+### Antiarrhythmic Engineering: Vaughan--Williams I--IV & Modern Lei/Oxford Framework
+
+While the classical **Vaughan--Williams (VW)** system remains the bedside lingua franca, the **Modernized Oxford/Lei Classification** [@lei_2018] resolves its longstanding anomalies by adding **Class 0** (HCN/$I_f$ blocker **ivabradine**), **Class Id** (late $\text{Na}^+$ current $I_{\text{Na-late}}$ blocker **ranolazine**), **Class II sub-types** (encompassing adenosine $\text{A}_1$ agonist **Class IIe** and vagomimetic digoxin **Class IId**), **Class IVb** (sarcoplasmic reticulum RyR2 blockers **flecainide** and **carvedilol** for CPVT), and **Class VII** (upstream structural remodeling agents: ACEi, ARBs, MRAs, SGLT2i, and statins). Critically, clinicians must recognize multi-channel pharmacology: amiodarone exhibits Class I, II, III, and IV activity, whereas sotalol combines Class II $\beta$-blockade with pure Class III $I_{\text{Kr}}$ blockade.
+
+- **Class IA, IB, and IC ($\text{Na}^+$ Channel Blockers):** **Lidocaine** (Class IB) selectively suppresses ischemic ventricular tachycardia (VT) and post-MI ventricular ectopy without prolonging QTc; its hallmark toxicity is **CNS neurotoxicity** (perioral numbness, slurred speech, agitation, progressing to generalized seizures), especially in heart failure or cirrhosis where hepatic clearance plummets. **Flecainide** and **propafenone** (Class IC) are highly effective for paroxysmal AF ("pill-in-the-pocket" or daily maintenance) and SVT *exclusively* in structurally normal hearts. Following the **CAST** trial—which showed a **2.5-fold excess in arrhythmic death and nonfatal cardiac arrest** (7.7% vs. 3.0%) in post-MI patients—Class IC drugs are **absolutely contraindicated** in CAD, prior MI, HFrEF, or severe LVH [@cast_1989; @joglar_2024]. Furthermore, Class IC agents slow the atrial flutter rate (e.g., from 300 to 200 bpm) without blocking the AV node, enabling dangerous **1:1 AV nodal conduction** with wide, bizarre QRS complexes mimicking VT; therefore, **co-administration of an AV nodal blocker ($\beta$-blocker or diltiazem/verapamil) is mandatory**.
+- **Class II ($\beta$-Blockers):** **Esmolol IV** is an ultra-short-acting $\beta_1$-selective blocker hydrolyzed by red blood cell esterases ($t_{1/2} \approx 9$ minutes), making it the safest parenteral $\beta$-blocker for aortic dissection, perioperative tachycardia, or testing $\beta$-blocker tolerance in borderline heart failure. **Propranolol** and **nadolol** (non-selective $\beta_1/\beta_2$) provide superior suppression of adrenergic ventricular arrhythmias in **Long QT Syndrome (LQTS)** and **CPVT** [@zeppenfeld_2022].
+- **Class III ($\text{K}^+$ Channel Blockers):** **Amiodarone** is the single most versatile antiarrhythmic safe in HFrEF and CAD, but its pharmacokinetics are extraordinary: intensely lipophilic with a massive volume of distribution ($V_d \approx 60$ L/kg) and an elimination half-life of **40--100 days** [@epstein_2016]. Its 37% iodine content by weight drives both hypothyroidism (Wolff--Chaikoff effect, ~10%) and two distinct forms of amiodarone-induced thyrotoxicosis (Type 1 iodine-driven hyperfunction vs. Type 2 destructive thyroiditis). Pulmonary fibrosis (1--2%, dose- and cumulative-exposure dependent) is its most lethal chronic toxicity. **Sotalol** and **dofetilide** are renally cleared $I_{\text{Kr}}$ blockers with high TdP risk; both mandate **3-day inpatient telemetry initiation** with serial QTcF checks (2--3 hours post-dose) and strict Cockcroft--Gault CrCl dosing (contraindicated if CrCl $<$ 20 mL/min for dofetilide or $<$ 40 mL/min for sotalol in AF) [@joglar_2024]. **Dronedarone** lacks iodine (avoiding thyroid/pulmonary toxicity) but is strictly **contraindicated in permanent AF** (**PALLAS** trial) and **decompensated/NYHA III--IV HFrEF** (**ANDROMEDA** trial) due to doubled cardiovascular mortality [@kober_2008; @connolly_2011].
+- **Class IV, Adenosine, and Digoxin:** **Diltiazem** and **verapamil** (non-DHP CCBs) slow AV nodal conduction in AF/SVT but are potent negative inotropes **contraindicated in HFrEF (LVEF $<$ 40%)** and pre-excited AF (WPW). **Adenosine** ($t_{1/2} < 10$ seconds via rapid RBC uptake) activates $\text{A}_1$ receptors ($G_i \to$ opening $I_{\text{K-Ado}}$ channels), hyperpolarizing the AV node to terminate AVNRT/AVRT. It **must be delivered as a rapid 6 mg (then 12 mg) IV push into a proximal large vein immediately followed by a 20 mL saline flush** [@brugada_2020]. Methylxanthines (**theophylline, caffeine**) competitively antagonize adenosine (requiring higher doses), whereas **dipyridamole**, **carbamazepine**, and **denervated transplanted hearts** cause profound hypersensitivity (cut initial dose to **3 mg** or avoid in transplant). **Digoxin** maintains a narrow therapeutic window of **0.5--0.9 ng/mL** in HFrEF [@rathore_2003; @dig_1997]; levels $\ge$ 1.2 ng/mL increase mortality without added hemodynamic benefit.
+
+| Class (VW / Oxford) | Representative Agents | Core Mechanism & Clinical Niche | Safe in HFrEF / CAD? | QTcF & Signature Toxicity | Indonesian BPJS / Fornas Status |
+|---|---|---|---|---|---|
+| **Class IA** | Procainamide, Quinidine | Mod $I_{\text{Na}}$ + $I_{\text{Kr}}$ block; pre-excited AF (WPW), Brugada (quinidine) | Caution (negative inotrope) | $\uparrow\uparrow$ QTc (**High TdP**); lupus-like (procainamide), cinchonism | Very rare / Special import |
+| **Class IB** | **Lidocaine** IV, Mexiletine PO | Fast-offset $I_{\text{Na}}$ block; **ischemic VT/VF** | **Yes** | $\leftrightarrow\downarrow$ QTc; **CNS toxicity** (slurred speech, tremors, **seizures**) | **Lidocaine widely available (BPJS)**; Mexiletine limited |
+| **Class IC** | **Flecainide**, **Propafenone** | Slow-offset $I_{\text{Na}}$ (+ RyR2); paroxysmal AF/SVT in normal hearts | **NO (CAST Contraindicated!)** | $\leftrightarrow$ QTc, **$\uparrow\uparrow$ QRS**; **1:1 Atrial Flutter** without AV blocker | **Propafenone available (BPJS restricted)**; Flecainide limited |
+| **Class II (IIa)** | **Esmolol**, Metoprolol, Bisoprolol, Propranolol, Nadolol | $\beta$-antagonism; AF rate, VT storm, LQTS/CPVT (nadolol/propranolol) | **Yes** (3 survival agents in HFrEF) | $\leftrightarrow$ QTc; bradycardia, AV block, bronchospasm | **Metoprolol/Bisoprolol/Propranolol BPJS**; Esmolol tertiary ICU |
+| **Class III (Multi)** | **Amiodarone** | $I_{\text{Kr}} + I_{\text{Na}} + \beta + I_{\text{Ca}}$; AF/VT in HFrEF & CAD | **Yes (Safest AAD in HFrEF)** | $\uparrow\uparrow$ QTc (**TdP rare $<$ 1%**); **6-organ toxicity** (lung, thyroid, liver, eye, skin, brady) | **Widely available (BPJS IV & PO)** |
+| **Class III (Pure $I_{\text{Kr}}$)** | **Sotalol**, **Dofetilide** | Pure $I_{\text{Kr}}$ (+ $\beta$-block for sotalol); AF/VT rhythm maintenance | Dofetilide Yes; Sotalol Caution | $\uparrow\uparrow\uparrow$ QTc (**High TdP**); **3-day inpatient telemetry** + CrCl dosing | **Limited / Non-BPJS** (Dofetilide unavailable in ID) |
+| **Class III (Non-Iodine)** | **Dronedarone** | Multi-channel non-iodinated; paroxysmal/persistent AF without HF | **NO (PALLAS / ANDROMEDA)** | $\uparrow$ QTc; hepatotoxicity; fatal in permanent AF / NYHA III--IV | Limited / Non-BPJS |
+| **Class IV (IVa)** | **Diltiazem**, **Verapamil** | L-type $\text{Ca}^{2+}$ block (AV $>$ SA); AF rate control, SVT | **NO in HFrEF** (LVEF $<$ 40%) | $\leftrightarrow$ QTc; hypotension, AV block, constipation (verapamil) | **Widely available (BPJS IV & PO)** |
+| **Class IIe (Purinergic)** | **Adenosine** | $\text{A}_1$ agonist ($G_i \to I_{\text{K-Ado}}$); acute AVNRT/AVRT termination | **Yes** (avoid in WPW AF) | Transient asystole, flushing, bronchospasm ($t_{1/2} < 10$ s) | **Available in ED/ICCU (BPJS)** |
+| **Class IId (Glycoside)** | **Digoxin** | $\text{Na}^+/\text{K}^+$-ATPase block + vagomimetic; AF rate in HFrEF | **Yes** (target **0.5--0.9 ng/mL**) | $\downarrow$ QTc ("scooped ST"); **PAT w/ block, bidirectional VT**, xanthopsia | **Widely available (BPJS)** |
+
+: Master Comparative Matrix of Antiarrhythmic Agents (Vaughan--Williams & Modernized Lei/Oxford Classification). {#tbl-antiarrhythmics-master .striped .hover tbl-colwidths="[14,16,22,14,19,15]"}
+
+---
+
+## Acute Intravenous Vasodilators, 4-Pillar Heart Failure GDMT, and Modern Antianginals {#sec-vasodilators-gdmt-antianginals}
+
+### Acute Intravenous Vasodilators in Hypertensive Emergencies and Pulmonary Edema
+
+Parenteral vasodilators enable minute-to-minute arterial or venous titration in acute aortic dissection, hypertensive encephalopathy, intracranial hemorrhage, severe preeclampsia, and sympathetic crashing acute pulmonary edema (SCAPE). Matching arterial versus venous selectivity to the underlying vascular catastrophe prevents watershed cerebral ischemia or abrupt RV collapse [@marino; @mcdonagh_2021]:
+
+- **Nicardipine** is a dihydropyridine L-type $\text{Ca}^{2+}$ channel blocker providing smooth, predictable, predominantly **arteriolar vasodilation** without myocardial depression or intracranial pressure elevation. It is the workhorse infusion across Indonesian ICCUs for acute ischemic/hemorrhagic stroke, severe preeclampsia, and post-$\beta$-blocker aortic dissection. Because it is poorly water-soluble, prolonged peripheral infusion causes local phlebitis (rotate site every 12 hours or use CVC).
+- **Intravenous Nitroglycerin (NTG)** acts predominantly as a **venodilator** at low doses ($5\text{--}40$ mcg/min), shifting blood into capacitance veins to rapidly lower LV end-diastolic pressure and pulmonary capillary wedge pressure; at higher doses ($> 100\text{--}200$ mcg/min, as in SCAPE), arteriolar afterload reduction emerges. It is the first-line agent in acute coronary syndrome with persistent ischemia or cardiogenic pulmonary edema, but develops **tachyphylaxis within 24--48 hours** and is **strictly contraindicated in RV myocardial infarction** (preload-dependent shock) and within **24 hours of sildenafil/vardenafil** or **48 hours of tadalafil** [@byrne_2023; @rao_2025].
+- **Sodium Nitroprusside** is a balanced, ultra-potent arterial and venous NO donor with immediate onset/offset (1--2 minutes), historically prized for acute severe aortic/mitral regurgitation and refractory hypertensive crises. However, its molecule contains five cyanide ions; infusions **$> 2$ mcg/kg/min**, durations **$> 48$ hours**, or **chronic kidney disease** risk lethal **cyanide toxicity** (inhibiting mitochondrial cytochrome $c$ oxidase) and **thiocyanate neurotoxicity** [@marino]. Continuous intra-arterial BP monitoring and light-protected tubing are mandatory.
+- **IV Labetalol** (combined $\beta_1/\beta_2$ and $\alpha_1$ antagonist, ~7:1 $\beta:\alpha$ ratio intravenously) lowers blood pressure without reflex tachycardia, making it first-line in acute aortic dissection, eclampsia, and stroke, though its prolonged offset (2--6 hours) requires caution in reactive airway disease or bradycardia. **Clevidipine** is an ultra-short-acting ($t_{1/2} \approx 1$ minute) third-generation IV dihydropyridine metabolized by blood esterases (ideal in renal/hepatic failure, formulated in a lipid emulsion requiring soy/egg allergy screening), though unavailable in standard Indonesian formularies.
+
+| Agent | Vascular Selectivity | Onset / Offset | Titration Dosing | Prime Clinical Indications | Critical Warnings & Indonesian Status |
+|---|---|---|---|---|---|
+| **Nicardipine** | Arteriolar ($> 95\%$) | 5--10 min / 2--6 hr | Start 5 mg/hr; $\uparrow$ 2.5 mg/hr q5--15m; max 15 mg/hr | Acute stroke, ICH, preeclampsia, post-BB dissection | Peripheral phlebitis (rotate q12h); mild reflex tachycardia; **Widely available (BPJS)** |
+| **Nitroglycerin IV** | Venous $\to$ Arteriolar (high dose) | 2--5 min / 5--10 min | ACS: 5--50 mcg/min; SCAPE: 100--400 mcg/min | **Acute pulmonary edema (SCAPE)**, ischemic ACS | **Tachyphylaxis $>$ 24--48 hr**; **NO in RVMI or PDE5i (24--48 hr)**; **Widely available (BPJS)** |
+| **Sodium Nitroprusside** | Balanced Arterial = Venous | Seconds / 1--2 min | 0.3--0.5 mcg/kg/min; max 10 (avoid $>$ 2 prolonged) | Acute severe MR/AR, refractory hypertensive emergency | **Cyanide / thiocyanate toxicity** ($> 2$ mcg/kg/min, $>$ 48 hr, CKD); arterial line; **Rare in ID** |
+| **Labetalol IV** | $\beta_1/\beta_2 + \alpha_1$ (7:1 IV) | 2--5 min / 2--6 hr | 10--20 mg IV bolus q10m; inf 0.5--2 mg/min (max 300 mg) | **Aortic dissection**, severe preeclampsia, stroke | Contraindicated in asthma, bradycardia, ADHF; **Limited in Indonesia** |
+| **Esmolol IV** | Pure $\beta_1$ (ultra-short) | 1--2 min / 10--20 min | Load 500 mcg/kg; inf 50--200 mcg/kg/min | **1st-line impulse control in aortic dissection**, post-op HTN | Contraindicated in decompensated HFrEF, AV block; **Tertiary ICU only** |
+| **Clevidipine**^a^ | Pure Arteriolar (DHP) | 2--4 min / 5--15 min | Start 1--2 mg/hr; double q90s; max 21--32 mg/hr | Perioperative HTN, severe renal/hepatic failure | Lipid emulsion (egg/soy allergy; track triglycerides); **Unavailable in Indonesia** |
+
+: Comparative Pharmacology of Acute Intravenous Vasodilators and Impulse-Control Agents. ^a^Clevidipine is included for international board completeness (ABIM) alongside Indonesian ICCU workhorses. {#tbl-iv-vasodilators .striped .hover tbl-colwidths="[15,15,14,19,18,19]"}
+
+### Four-Pillar HFrEF GDMT, Adjunctive Agents, and Contemporary Antianginals
+
+Modern pharmacotherapy for heart failure with reduced ejection fraction (HFrEF, LVEF $\le$ 40%) is anchored by **four mortality-reducing pillars**—**ARNI (or ACEi/ARB)**, **evidence-based $\beta$-blocker**, **MRA**, and **SGLT2 inhibitor**—which together reduce all-cause mortality by $> 60\%$ and should be initiated rapidly and uptitrated early after stabilization (**STRONG-HF**) [@mcdonagh_2021; @mcdonagh_2023; @mebazaa_2022]:
+
+- **ARNI (Sacubitril/Valsartan) vs. ACEi/ARB:** Sacubitril inhibits **neprilysin**, preventing breakdown of endogenous vasodilatory and natriuretic peptides (ANP, BNP, bradykinin), while valsartan blocks the $\text{AT}_1$ receptor to prevent angiotensin II accumulation. In **PARADIGM-HF**, sacubitril/valsartan reduced cardiovascular death or HF hospitalization by 20% versus enalapril [@mcmurray_2014]. Because both neprilysin and ACE degrade bradykinin, **concurrent administration precipitates severe angioedema**, mandating an absolute **36-hour washout** when switching from any ACEi (no washout is required when switching from an ARB). Note also that BNP rises pharmacologically during ARNI therapy; clinicians must monitor **NT-proBNP** (not BNP) for prognosis.
+- **The Three Survival-Proven HFrEF $\beta$-Blockers:** Only **bisoprolol**, **carvedilol**, and **metoprolol succinate (extended-release)** have demonstrated mortality reduction in landmark HFrEF trials. **Metoprolol tartrate (immediate-release)** and **atenolol** lack survival evidence in HFrEF and should never be substituted for chronic HFrEF therapy [@heidenreich_2022; @mcdonagh_2021]. Carvedilol's added $\alpha_1$-blockade yields stronger blood pressure lowering (advantageous in hypertensive HFrEF) whereas bisoprolol's high $\beta_1$-selectivity is better tolerated in hypotension-prone or COPD-comorbid patients.
+- **MRA, SGLT2i, Ivabradine, and Vericiguat:** **Spironolactone** (non-selective MRA, widely available via BPJS) and **eplerenone** (selective MRA, devoid of painful gynecomastia and anti-androgenic side effects) suppress aldosterone-mediated myocardial fibrosis. **SGLT2 inhibitors** (dapagliflozin, empagliflozin) exert hemodynamically neutral osmotic natriuresis and myocardial ketone energetics across the entire LVEF spectrum (HFrEF, HFmrEF, and HFpEF) with single-dose simplicity (10 mg once daily, no titration) [@mcdonagh_2023]. **Ivabradine** selectively inhibits the sinoatrial nodal funny current ($I_f$, Class 0), lowering heart rate *without* affecting blood pressure or contractility; per the **SHIFT** trial, it works **exclusively in sinus rhythm** with resting HR $\ge$ 70 bpm despite maximally tolerated $\beta$-blocker (completely ineffective in atrial fibrillation!) [@swedberg_2010]. **Vericiguat** directly stimulates soluble guanylyl cyclase (sGC) independently of NO availability, reducing HF hospitalizations in high-risk worsening HFrEF patients (**VICTORIA** trial) [@armstrong_2020].
+- **Contemporary Antianginals (ESC 2024 CCS Diamond Paradigm):** Per the 2024 ESC Chronic Coronary Syndromes guidelines [@vrints_2024], antianginal selection is tailored to heart rate, blood pressure, and LV function rather than rigid first-/second-line hierarchies. **Long-acting nitrates** require a strict 10--12 hour nitrate-free interval. **Ranolazine** (Class Id) blocks the persistent late inward $\text{Na}^+$ current ($I_{\text{Na-late}}$) in ischemic myocardium, reducing intracellular $\text{Ca}^{2+}$ overload and diastolic wall tension—relieving angina **without reducing heart rate or blood pressure** (ideal for bradycardic or hypotensive patients, though it mildly prolongs QTcF and inhibits CYP3A4/P-gp) [@morrow_2007]. **Trimetazidine** shifts myocardial substrate oxidation from oxygen-expensive free fatty acids to oxygen-efficient glucose via 3-ketoacyl-CoA thiolase (3-KAT) inhibition (hemodynamically neutral, widely available under BPJS, but **contraindicated in Parkinson disease** or tremor disorders). **Nicorandil** combines nitrate-like cGMP venodilation with $\text{K}_{\text{ATP}}$ channel opening (arteriolar dilation) but carries a notorious risk of **refractory oral, perianal, and GI mucosal ulcerations**.
+
+| Class / Drug | Molecular Target | Starting Dose $\to$ Target Trial Dose | Hemodynamic Footprint | Key Clinical Rules & Indonesian BPJS Status |
+|---|---|---|---|---|
+| **ARNI: Sacubitril/Valsartan** | Neprilysin + $\text{AT}_1$ blocker | 24/26 or 49/51 mg BID $\to$ **97/103 mg BID** | $\downarrow\downarrow$ BP, $\downarrow$ SVR | **36-hr washout from ACEi**; monitor **NT-proBNP**; **Restricted BPJS / Out-of-pocket** |
+| **ACEi: Ramipril / Lisinopril** | ACE inhibition ($\downarrow$ Ang II, $\uparrow$ BK) | Ramipril 1.25--2.5 mg QD $\to$ **10 mg QD** | $\downarrow$ BP, $\downarrow$ SVR | Cough/angioedema; track $\text{K}^+$ & Cr; **Widely available (BPJS)** |
+| **ARB: Candesartan / Valsartan** | Selective $\text{AT}_1$ blocker | Candesartan 4 mg QD $\to$ **32 mg QD** | $\downarrow$ BP, $\downarrow$ SVR | Cough-free; **no washout needed** to ARNI; **Widely available (BPJS)** |
+| **$\beta$-Blockers (HFrEF Trio)** | $\beta_1$ (Bisop/Meto-S); $\beta_1\beta_2\alpha_1$ (Carv) | Bisop 1.25 $\to$ **10 mg QD**; Carv 3.125 $\to$ **25 mg BID**^a^ | $\downarrow$ HR, $\downarrow$ BP | **NO Metoprolol Tartrate or Atenolol**; **Bisoprolol & Carvedilol BPJS** |
+| **MRA: Spironolactone / Eplerenone** | Mineralocorticoid receptor | 12.5--25 mg QD $\to$ **25--50 mg QD** | Minimal BP effect | Check $\text{K}^+$/eGFR; Eplerenone avoids gynecomastia; **Spironolactone BPJS** |
+| **SGLT2i: Dapagliflozin / Empagliflozin** | Proximal tubule SGLT2 | **10 mg PO QD** (no titration) | Neutral BP | Universal HFrEF + HFmrEF + HFpEF; genital mycotic risk; **Restricted BPJS** |
+| **Ivabradine** | SA node HCN ($I_f$) channel | 2.5--5 mg BID $\to$ **7.5 mg BID** | $\downarrow$ HR only (BP neutral) | **Sinus rhythm ONLY** (HR $\ge$ 70 bpm on max BB); phosphenes; **Restricted/Non-BPJS** |
+| **Vericiguat** | Direct sGC stimulator | 2.5 mg QD $\to$ **10 mg QD** | Mild $\downarrow$ BP | Worsening HFrEF (VICTORIA); avoid PDE5i; **Limited/Non-BPJS** |
+| **Long-Acting Nitrates (ISDN/ISMN)** | NO donor $\to$ sGC/cGMP | ISDN 10--20 mg **07--12--17h**; ISMN ER 30--60 mg QD | $\downarrow$ Preload, $\downarrow$ BP | **10--12 hr nitrate-free window**; NO PDE5i; **Widely available (BPJS)** |
+| **Ranolazine** | Late $I_{\text{Na-late}}$ blocker (Class Id) | 500 mg BID $\to$ **1,000 mg BID** | **HR & BP neutral** | Ideal for bradycardic/hypotensive angina; **watch QTcF**; **Limited/Non-BPJS** |
+| **Trimetazidine** | Mitochondrial 3-KAT (fatty acid $\to$ glucose) | 35 mg MR BID (or 80 mg OD) | **HR & BP neutral** | **Avoid in Parkinsonism / tremor** or eGFR $<$ 30; **Widely available (BPJS)** |
+| **Nicorandil** | NO donor + $\text{K}_{\text{ATP}}$ opener | 10 mg BID $\to$ **20 mg BID** | $\downarrow$ Preload & $\downarrow$ SVR | **Oral / perianal / GI ulceration** (stop if ulcers appear); **Limited in ID** |
+
+: Comparative Pharmacology of Four-Pillar HFrEF GDMT, Modern Adjuncts, and Contemporary Antianginals. ^a^Target dose for carvedilol is 50 mg BID if body weight $>$ 85 kg; metoprolol succinate ER starts 12.5--25 mg QD to target 200 mg QD. {#tbl-gdmt-antianginals .striped .hover tbl-colwidths="[16,17,19,14,34]"}
+
+---
+
+## Quantitative Cardiovascular Pharmacology & Worked Bedside Equations {#sec-cv-pharm-math}
+
+Medication errors in critical cardiology rarely stem from esoteric physiology; they occur during bedside unit conversions between milligrams, micrograms, kilograms, minutes, and milliliters per hour. Master these four core quantitative calculations.
+
+### Equation 1: ICCU Norepinephrine and Dobutamine Syringe-Pump Rate (mL/hour)
+
+The universal syringe-pump conversion equation relates desired weight-based dose ($D$, in mcg/kg/min), patient weight ($W$, in kg), and syringe concentration ($C$, in mcg/mL) to infusion rate ($R$, in mL/hr):
+
+$$R\ (\text{mL/hr}) = \frac{D\ (\text{mcg/kg/min}) \times W\ (\text{kg}) \times 60\ (\text{min/hr})}{C\ (\text{mcg/mL})}$$
+
+- **Worked Example A — Standard Indonesian Norepinephrine Dilution:**
+  - *Preparation:* 1 ampoule of **Norepinephrine 4 mg** (= 4,000 mcg) diluted to a total volume of **50 mL** in D5W or 0.9% NaCl $\implies C = \frac{4,000\text{ mcg}}{50\text{ mL}} = \mathbf{80\text{ mcg/mL}}$.
+  - *Clinical Order:* Patient weighs **60 kg**; initiate **0.1 mcg/kg/min**.
+  - *Step-by-step:*
+    $$\text{Dose per minute} = 0.1 \times 60 = 6\text{ mcg/min}$$
+    $$\text{Dose per hour} = 6 \times 60 = 360\text{ mcg/hr}$$
+    $$\text{Pump Rate} = \frac{360\text{ mcg/hr}}{80\text{ mcg/mL}} = \mathbf{4.5\text{ mL/hr}}$$
+- **Worked Example B — Standard Indonesian Dobutamine Dilution:**
+  - *Preparation:* 1 vial of **Dobutamine 250 mg** (= 250,000 mcg) diluted to **50 mL** $\implies C = \frac{250,000\text{ mcg}}{50\text{ mL}} = \mathbf{5,000\text{ mcg/mL}}$.
+  - *Clinical Order:* Patient weighs **60 kg**; initiate **5 mcg/kg/min**.
+  - *Step-by-step:*
+    $$\text{Dose per minute} = 5 \times 60 = 300\text{ mcg/min}$$
+    $$\text{Dose per hour} = 300 \times 60 = 18,000\text{ mcg/hr}$$
+    $$\text{Pump Rate} = \frac{18,000\text{ mcg/hr}}{5,000\text{ mcg/mL}} = \mathbf{3.6\text{ mL/hr}}$$
+
+### Equation 2: Amiodarone Cumulative Oral Loading (10-Gram Rule) & 24-Hour IV Protocol
+
+Because amiodarone's massive lipophilic tissue reservoir ($V_d \approx 60$ L/kg) requires weeks to saturate at standard maintenance doses, therapeutic myocardial suppression demands a deliberate loading phase before stepping down to the lowest effective maintenance dose [@epstein_2016]:
+
+- **Oral Loading Math (10-Gram Rule for Stable AF or Recurrent VT):**
+  - *Outpatient AF protocol:* **400 mg PO twice daily** (800 mg/day) for **10--14 days** delivers a cumulative load of $800 \times 10 = \mathbf{8.0\text{ g}}$ to $800 \times 14 = \mathbf{11.2\text{ g}}$ (typically targeting ~8--10 g).
+  - *Maintenance transition:* Immediately step down to **200 mg PO once daily** (or 100 mg daily in elderly/frail AF patients if rhythm holds) to minimize cumulative pulmonary fibrosis and thyroid toxicity.
+- **Acute 24-Hour Intravenous Infusion Math (Hemodynamically Stable VT / Refractory AF):**
+  - *Bolus:* **150 mg** in 100 mL D5W over 10 minutes (= 150 mg).
+  - *Early infusion:* **1 mg/min for 6 hours** $= 1 \times 60 \times 6 = \mathbf{360\text{ mg}}$.
+  - *Late infusion:* **0.5 mg/min for 18 hours** $= 0.5 \times 60 \times 18 = \mathbf{540\text{ mg}}$.
+  - *Total 24-Hour Load:* $150 + 360 + 540 = \mathbf{1,050\text{ mg}}$ (followed by 0.5 mg/min or oral transition once stabilized).
+
+### Equation 3: Digoxin Immune Fab (DigiFab) Vial Calculation
+
+Each vial of Digoxin Immune Fab (40 mg purified ovine Fab fragments) neutralizes approximately **0.5 mg** of digoxin. When a steady-state serum digoxin concentration (drawn $\ge$ 6--8 hours post-dose) and patient body weight are known:
+
+$$\text{Number of DigiFab Vials} = \frac{\text{Serum Digoxin (ng/mL)} \times \text{Body Weight (kg)}}{100} \quad (\text{round UP to next whole vial})$$
+
+- **Worked Example:** A **60 kg** woman presents with complete AV block, $\text{K}^+$ 5.8 mEq/L, and a steady-state serum digoxin level of **5.5 ng/mL**:
+  $$\text{Vials} = \frac{5.5 \times 60}{100} = \frac{330}{100} = 3.3 \implies \mathbf{4\text{ vials IV over 30 minutes}}$$
+- **Empiric Dosing When Level Is Unknown:** Administer **10--20 vials** empirically for life-threatening acute overdose (10 vials initial, repeat 10 if needed) or **3--6 vials** for life-threatening chronic toxicity.
+- **Indonesian Hospital Contingency (When DigiFab Is Unavailable):** Immediately stop digoxin, aggressively replete $\text{K}^+$ (target 4.0--4.5 mEq/L if hypokalemic) and **IV magnesium sulfate 2 g** (stabilizes $\text{Na}^+/\text{K}^+$-ATPase and suppresses DADs), use atropine or temporary pacing for high-grade AV block, use **IV lidocaine** for ventricular arrhythmias, and **avoid routine electrical cardioversion** unless the patient is in ventricular fibrillation or pulseless arrest (cardioversion in digoxin toxicity can precipitate refractory asystole or VF).
+
+### Equation 4: Nitrate-Free Asymmetric Clock & 36-Hour ACEi-to-ARNI Washout Clock
+
+- **Asymmetric Oral Nitrate Clock (Preventing ALDH-2 Tolerance):**
+  - *Incorrect prescription:* ISDN 10 mg q8h (**06:00, 14:00, 22:00**) leaves a maximum gap of only 8 hours $\implies$ complete vascular tolerance within 48 hours.
+  - *Correct asymmetric prescription:* ISDN 10--20 mg at **07:00, 12:00, and 17:00** creates an uninterrupted **14-hour nocturnal nitrate-free interval** (17:00 to 07:00 next morning), exceeding the 10--12 hour biological threshold needed for sulfhydryl and ALDH-2 recovery [@munzel_2011].
+- **36-Hour ACEi-to-ARNI Washout Clock:**
+  - *Scenario:* Patient takes their final dose of **Ramipril 10 mg** on **Monday at 07:00**.
+  - *Calculation:* Monday 07:00 + 24 hours = Tuesday 07:00; + 12 hours = **Tuesday at 19:00** (exact 36-hour mark) $\implies$ earliest safe time for the first dose of **Sacubitril/Valsartan**.
+  - *Contrast with ARB:* Switching from **Valsartan** or **Candesartan** to Sacubitril/Valsartan requires **0 hours of washout** (simply substitute ARNI at the next scheduled ARB dose).
+
+---
+
+## Evidence-Based Infusion, Antiarrhythmic, and Toxicity-Mitigation Protocols {#sec-cv-pharm-protocols}
+
+### Protocol 1: Safe Peripheral Norepinephrine Infusion & Extravasation Rescue
+
+Historically, dogmas mandated delaying norepinephrine until central venous catheter (CVC) placement—exposing hypotensive patients to prolonged organ hypoperfusion. Contemporary systematic reviews confirm that **short-term peripheral norepinephrine infusion is safe** ($< 2\%$ extravasation risk, near-zero tissue necrosis when protocolized) provided strict institutional guardrails are enforced [@loubani_2015; @evans_2021]:
+
+1. **Vascular Access Criteria:** Place a dedicated, ultrasound-confirmed **$\ge$ 18--20G** peripheral IV catheter **proximal to the antecubital fossa** (or large forearm vein well proximal to the wrist; *never* hand, wrist, or lower extremity veins). Confirm brisk blood return before starting infusion.
+2. **Concentration & Duration Cap:** Use standard dilution ($\le 80$ mcg/mL) for **$< 24$ hours** while resuscitating or preparing CVC insertion. Transition promptly to CVC if norepinephrine requirements exceed **0.2--0.3 mcg/kg/min** or will continue beyond 24 hours.
+3. **Hourly Bedside Surveillance:** Nurses must inspect the insertion site every 1 hour for pallor, coolness, induration, or pain.
+4. **Immediate Extravasation Rescue:** If infiltration occurs, **stop the infusion immediately**, leave the cannula in place briefly to **aspirate residual drug**, remove the catheter, elevate the limb, apply **warm dry compresses** (never ice, which exacerbates alpha-mediated vasoconstriction), and infiltrate **phentolamine 5--10 mg diluted in 10--15 mL 0.9% NaCl** subcutaneously across the blanched perimeter using a fine 25--27G needle. In Indonesian hospitals where injectable phentolamine is stocked out, apply **topical 2% nitroglycerin ointment** (1-inch strip every 8 hours, monitoring BP) and/or infiltrate **terbutaline 1 mg in 10 mL 0.9% NaCl** subcutaneously to achieve local $\beta_2$-vasodilation.
+
+### Protocol 2: Amiodarone IV Vascular Protection & 6-Organ Chronic Surveillance
+
+- **Parenteral Phlebitis Prevention:** Intravenous amiodarone is dissolved in polysorbate 80 and benzyl alcohol, making it intensely caustic to venous endothelium. Concentrations **$> 2$ mg/mL** (and any continuous infusion lasting $> 1$--2 hours) **must be infused via a central venous catheter** through a **0.22-micron in-line filter** using non-PVC/glass containers (amiodarone leaches plasticizers from standard PVC bags).
+- **Mandatory 6-Organ Outpatient Surveillance [@epstein_2016; @joglar_2024]:**
+  1. **Baseline (Month 0):** TSH and free T4, AST/ALT, chest X-ray (plus PFT with DLCO in patients with baseline lung disease or where available), and 12-lead ECG (HR, PR, QRS, QTcF).
+  2. **Every 6 Months:** Serum **TSH** (add free T4 if TSH abnormal) and **AST/ALT** (reduce dose or discontinue if transaminases exceed **3$\times$ ULN**).
+  3. **Annually (and Immediately if Symptomatic):** Chest radiograph and 12-lead ECG. Any new non-productive cough, unexplained dyspnea, or low-grade fever mandates immediate CXR, high-resolution chest CT, and PFT/DLCO to rule out **amiodarone-induced pulmonary toxicity (AIPT)**—which requires immediate discontinuation and systemic corticosteroids in severe cases.
+  4. **Ophthalmologic Gate:** Routine slit-lamp exams are unnecessary; corneal whorl-like microdeposits occur in $> 90\%$ of chronic users and are benign (do *not* stop drug). However, acute visual acuity loss or visual-field defects require urgent ophthalmology referral to rule out **optic neuropathy** (immediate discontinuation required).
+  5. **Dermatologic & Neurologic Counseling:** Counsel strict broad-spectrum UVA/UVB sunscreen and protective clothing to prevent severe photosensitivity and irreversible **slate blue-gray ("Smurf") pigmentation**; monitor for resting tremor, peripheral neuropathy, or ataxia.
+
+### Protocol 3: High-Risk Antiarrhythmic Initiation & Electrolyte Fortification
+
+- **Class IC Initiation (Flecainide / Propafenone):** Obtain recent transthoracic echocardiogram (confirm LVEF $\ge$ 50%, no significant LVH $> 1.4$ cm) and exclude ischemic heart disease (stress test or coronary CT/angiography if CAD risk factors present). Always co-prescribe an AV nodal blocker. Repeat ECG 1--2 weeks post-initiation (or during exercise testing): **stop or reduce dose if QRS widens by $> 25\%$** from baseline.
+- **Class III Inpatient Telemetry Initiation (Sotalol / Dofetilide):** Admit for a **minimum of 3 days** on continuous telemetry. Verify baseline QTcF ($\le 440$ ms for dofetilide; $\le 450$ ms for sotalol) and calculate Cockcroft--Gault CrCl. Record a 12-lead ECG **2--3 hours after every dose** (first 5 doses): reduce dose by 50% if QTc increases $> 15\%$ or exceeds 500 ms (550 ms in baseline bundle branch block); permanently discontinue if QTc exceeds 500 ms on the reduced dose.
+- **Universal Electrolyte Fortification:** For every patient receiving **Class III agents** or **digoxin**, maintain serum **$\text{K}^+$ strictly at 4.0--4.5 mEq/L** and **$\text{Mg}^{2+} > 2.0$ mg/dL**—especially when escalating loop or thiazide diuretics.
+
+---
+
+## Complex Pharmacologic Traps, Special Populations, and Indonesian ICCU Pitfalls {#sec-cv-pharm-traps}
+
+### Nitroprusside-Induced Cyanide & Thiocyanate Toxicity
+
+When sodium nitroprusside is infused at **$> 2$ mcg/kg/min**, beyond **48 hours**, or in patients with impaired renal/hepatic clearance, liberated cyanide binds mitochondrial cytochrome $c$ oxidase, arresting aerobic phosphorylation. Classic warning signs are **unexplained new-onset high-anion-gap lactic acidosis**, **acute confusion/agitation**, **tachyphylaxis** (requiring escalating doses to hold BP), and **venous hyperoxia** (bright red venous blood with elevated $S_{v}\text{O}_2$ because tissues cannot extract oxygen) [@marino]. Management requires **immediate cessation of nitroprusside**, 100% oxygen, and antidote therapy with **hydroxocobalamin 5 g IV** (binds cyanide directly into benign cyanocobalamin) or **sodium thiosulfate 12.5 g IV** (provides sulfur donor for hepatic rhodanese conversion to renally excreted thiocyanate).
+
+### IV Calcium in Digoxin Toxicity: "Stone Heart" Myth vs. Modern Evidence
+
+Traditional medical dogma taught that administering IV calcium to a digoxin-toxic patient with hyperkalemia causes irreversible myocardial tetanic contracture ("stone heart"). However, contemporary clinical evidence—notably the retrospective analysis by Levine et al. [@levine_2011]—demonstrated zero mortality increase and no documented "stone heart" events among digoxin-toxic patients who received IV calcium, tempering the absolute biological terror of the historical myth. Nevertheless, **IV calcium remains physiologically suboptimal** as primary therapy for digoxin-induced hyperkalemia because the arrhythmia is driven by intracellular $\text{Ca}^{2+}$ overload rather than pure membrane depolarization. **Digoxin Immune Fab (DigiFab)** is the definitive causal treatment (restarting the $\text{Na}^+/\text{K}^+$-ATPase pump and rapidly shifting $\text{K}^+$ back inside cells), supplemented by **insulin-dextrose** while awaiting Fab; IV calcium should be reserved strictly for impending hyperkalemic cardiac arrest when digoxin toxicity is unrecognized or refractory.
+
+### Benign Ticagrelor-Induced Dyspnea & Milrinone Accumulation in CKD
+
+- **Ticagrelor Dyspnea (Adenosine-Mediated Mimic):** Unlike clopidogrel or prasugrel, ticagrelor inhibits cellular uptake of endogenous adenosine via the equilibrative nucleoside transporter-1 (ENT-1). Up to 14% of patients develop episodic, transient **air-hunger dyspnea** (often at rest, normal $\text{SpO}_2$, clear lungs, normal BNP/echocardiogram) within the first weeks after ACS [@byrne_2023]. Recognizing this benign pharmacologic effect prevents unnecessary heart failure diuresis, CT pulmonary angiography, or premature cessation of DAPT; if intolerable, de-escalate carefully to clopidogrel or prasugrel per ACS loading protocols.
+- **Milrinone Collapse in Severe CKD:** Approximately 80--85% of milrinone is excreted unchanged in the urine. Administering a standard 50 mcg/kg bolus or 0.5 mcg/kg/min infusion to a cardiogenic shock patient with eGFR 18 mL/min/1.73$\text{m}^2$ causes rapid drug accumulation, prolonged ($> 8$--12 hour) refractory systemic vasodilation, and malignant ventricular ectopy. Always **omit the bolus** and initiate at **0.125--0.25 mcg/kg/min** (or choose dobutamine) in severe renal dysfunction.
+
+### Five Daily Cardiovascular Pharmacology Pitfalls in Indonesian Hospitals
+
+::: {.callout-warning title="Top 5 Real-World Cardiac Pharmacology Errors in Indonesian Practice"}
+1. **Defaulting to Dopamine as First-Line Pressor in Regional EDs:** Many Indonesian emergency rooms still reach instinctively for dopamine 5--15 mcg/kg/min in septic or cardiogenic shock despite universal BPJS availability of **norepinephrine**. The **SOAP II** trial proved dopamine increases tachyarrhythmias (24.1% vs. 12.4%) and worsens mortality in cardiogenic shock [@de_backer_2010]. Make norepinephrine your automatic first-line pressor.
+2. **Prescribing ISDN 10 mg TID "Every 8 Hours" Without a Nitrate-Free Window:** Standard pharmacy stickers reading *"3 x 1 tablet tiap 8 jam"* (06:00, 14:00, 22:00) induce complete ALDH-2 tolerance within 48 hours—turning chronic antianginal therapy into a placebo [@munzel_2011]. Always write explicit clock times (**07:00, 12:00, 17:00**) or prescribe once-daily morning ISMN ER.
+3. **Prescribing Propafenone in Post-MI/HFrEF AF or Without an AV Nodal Blocker:** Propafenone is accessible under BPJS and frequently prescribed in outpatient clinics without confirming an echocardiogram or excluding ischemic scar—exposing patients to **CAST-like sudden arrhythmic death** or **1:1 atrial flutter** when given as monotherapy without a $\beta$-blocker [@cast_1989; @joglar_2024].
+4. **Infusing Concentrated IV Amiodarone Peripherally & Skipping Baseline Organ Labs:** Running 300--450 mg amiodarone in 50 mL syringe pumps ($> 6$ mg/mL!) through a small dorsal hand vein guarantees severe necrotizing phlebitis; equally common is discharging patients on chronic 200 mg/day amiodarone without baseline **TSH, AST/ALT, or CXR**, causing missed amiodarone-induced thyrotoxicosis or irreversible lung fibrosis 12 months later.
+5. **Using Metoprolol Tartrate or Atenolol for HFrEF—and Misreading "Salvador Dalí" ST Scooping:** Prescribing atenolol or immediate-release metoprolol tartrate denies HFrEF patients the survival benefit proven exclusively for **bisoprolol, carvedilol, and metoprolol succinate**. Separately, downsloping "scooped" ST-segment depression (*Salvador Dalí mustache*) on ECG reflects normal **digoxin effect**, *not* digoxin toxicity—never withhold therapeutic digoxin solely for ST scooping in an asymptomatic patient with normal $\text{K}^+$ and normal rhythm.
+:::
+
+---
+
+## Master Cardiovascular Pharmacotherapy Reference Table & Dual-Coding Mnemonics {#sec-cv-pharm-compendium}
+
+The compendium below consolidates 28 essential cardiovascular agents across all five domains covered in this chapter, pairing operational dosing and monitoring targets with their practical formulary status under Indonesia's national health insurance (**Fornas / BPJS Kesehatan**).
+
+| Drug (Class) | Primary Mechanism | Operational Dose / Titration | Key Lab / ECG Monitoring Target | Indonesian BPJS / Fornas Status |
+|---|---|---|---|---|
+| **Norepinephrine** (Pressor) | $\alpha_1 \gg \beta_1$ | 0.02--2.0 mcg/kg/min IV | MAP $\ge$ 65; lactate; peripheral IV q1h | **Widely available (BPJS)** |
+| **Epinephrine** (Pressor/Ino) | $\beta_1=\beta_2 \to \alpha_1$ | 0.02--0.5 mcg/kg/min IV | HR, arrhythmia, $\text{K}^+$, Type B lactate | **Widely available (BPJS)** |
+| **Vasopressin** (Pressor) | Vascular $\text{V}_1$ agonist | 0.03--0.04 units/min fixed | MAP, $\text{Na}^+$, digital/bowel perfusion | Restricted / Tertiary ICU |
+| **Phenylephrine** (Pressor) | Pure $\alpha_1$ agonist | 0.5--5.0 mcg/kg/min IV | MAP, reflex bradycardia, LVOTO | Limited / Non-BPJS |
+| **Dopamine** (Pressor) | $\text{DA}_1 \to \beta_1 \to \alpha_1$ | 2--20 mcg/kg/min (brady only) | Continuous ECG (high AF/VT risk) | **Widely available (BPJS)** |
+| **Dobutamine** (Inotrope) | $\beta_1 > \beta_2$ agonist | 2.5--20 mcg/kg/min IV | CO/lactate, BP, ECG ectopy | **Widely available (BPJS)** |
+| **Milrinone** (Inodilator) | Selective PDE3 inhibitor | 0.125--0.75 mcg/kg/min (no bolus) | BP, CrCl (adjust $<$ 50), telemetry | Restricted / Tertiary ICCU |
+| **Levosimendan** (Inodilator) | Troponin-C + $\text{K}_{\text{ATP}}$ | 0.05--0.2 mcg/kg/min x 24 hr | BP, $\text{K}^+$, AF/VT telemetry | Non-BPJS / High-cost |
+| **Lidocaine** (Class IB) | Fast-offset $I_{\text{Na}}$ block | 1--1.5 mg/kg IV $\to$ 1--4 mg/min | Neurologic exam (seizures), telemetry | **Widely available (BPJS)** |
+| **Flecainide** (Class IC) | Slow $I_{\text{Na}}$ + RyR2 | 50--150 mg PO BID | QRS widening ($< 25\%$), CrCl, echo | Limited / Non-BPJS |
+| **Propafenone** (Class IC) | Slow $I_{\text{Na}}$ + mild $\beta$ | 150--300 mg PO q8h (with AVB) | QRS widening, echo (NO CAD/HF) | **Available (BPJS restricted)** |
+| **Esmolol** (Class II) | Ultra-short $\beta_1$ blocker | Load 500 mcg/kg; 50--200 mcg/kg/m | HR, BP (offset 10--20 min) | Restricted / Tertiary ICU |
+| **Propranolol** (Class II) | Non-selective $\beta_1/\beta_2$ | 20--80 mg PO BID--TID | HR, BP, airway status (LQTS/VT) | **Widely available (BPJS)** |
+| **Amiodarone** (Class III) | Multi-channel ($I_{\text{Kr}}, I_{\text{Na}}, \beta, \text{Ca}$) | IV 150 mg $\to$ 1/0.5; PO 200 mg QD | TSH/LFT q6m, CXR/ECG q12m, QTcF | **Widely available (BPJS)** |
+| **Sotalol** (Class III + II) | $I_{\text{Kr}}$ + non-selective $\beta$ | 80--160 mg BID (CrCl-adjusted) | 3-day inpatient QTcF ($\le 500$ ms), $\text{K}^+$ | Limited / Non-BPJS |
+| **Dofetilide** (Class III) | Pure $I_{\text{Kr}}$ blocker | 125--500 mcg BID (CrCl-strict) | 3-day inpatient QTcF, CrCl q3m | Unavailable in Indonesia |
+| **Dronedarone** (Class III) | Non-iodinated Class III | 400 mg PO BID with food | LFTs, confirm NOT permanent AF/HF | Limited / Non-BPJS |
+| **Diltiazem** (Class IV) | L-type $\text{Ca}^{2+}$ (AV node) | IV 0.25 mg/kg $\to$ 5--15 mg/hr; PO | HR, BP, confirm LVEF $\ge$ 40% | **Widely available (BPJS)** |
+| **Verapamil** (Class IV) | L-type $\text{Ca}^{2+}$ (AV node) | IV 2.5--5 mg; PO 120--360 mg/d | HR, PR interval, confirm LVEF $\ge$ 40% | **Widely available (BPJS)** |
+| **Adenosine** (Class IIe) | $\text{A}_1$ purinergic agonist | 6 mg $\to$ 12 mg rapid IV push + flush | Continuous ECG strip (proximal vein) | **Available ED/ICCU (BPJS)** |
+| **Digoxin** (Class IId) | $\text{Na}^+/\text{K}^+$-ATPase block | 0.0625--0.25 mg PO QD | Level **0.5--0.9 ng/mL** (HF), $\text{K}^+$, eGFR | **Widely available (BPJS)** |
+| **Nicardipine** (IV Vasodil.) | Arteriolar DHP CCB | 5--15 mg/hr IV | BP q5--15m, rotate IV site q12h | **Widely available (BPJS)** |
+| **Nitroglycerin IV** (Vasodil.) | NO donor (venous $\to$ art) | 5--400 mcg/min IV | BP, headache, tolerance $>$ 24--48 hr | **Widely available (BPJS)** |
+| **Nitroprusside** (IV Vasodil.) | Balanced NO donor | 0.3--2.0 mcg/kg/min IV (short) | Arterial line, lactate (cyanide!), pH | Rare / Tertiary ICU |
+| **Labetalol IV** (Vasodil.) | $\beta_1/\beta_2 + \alpha_1$ blocker | 10--20 mg IV q10m; 0.5--2 mg/min | BP, HR (avoid asthma/ADHF) | Limited in Indonesia |
+| **Sacubitril/Valsartan** (ARNI) | Neprilysin + $\text{AT}_1$ | 24/26 $\to$ 97/103 mg PO BID | **36-hr ACEi washout**, BP, $\text{K}^+$, Cr | Restricted BPJS / Self-pay |
+| **Bisoprolol / Carvedilol** | HFrEF survival $\beta$-blockers | Bisop 1.25--10 QD; Carv 3.125--25 BID | HR (target 55--65), BP, volume status | **Widely available (BPJS)** |
+| **Spironolactone** (MRA) | Aldosterone antagonist | 12.5--50 mg PO QD | $\text{K}^+$ ($< 5.0$), eGFR, gynecomastia | **Widely available (BPJS)** |
+| **Dapagliflozin / Empagliflozin** | SGLT2 inhibitor | 10 mg PO QD (no titration) | Volume status, eGFR dip, ketosis | Restricted BPJS |
+| **Ivabradine** (Class 0) | SA node $I_f$ blocker | 2.5--7.5 mg PO BID | **Sinus rhythm ONLY** (HR $\ge$ 70), visual | Restricted / Non-BPJS |
+| **Vericiguat** (sGC Stim.) | Direct sGC stimulator | 2.5 $\to$ 10 mg PO QD | BP, anemia (avoid PDE5i) | Limited / Non-BPJS |
+| **ISDN / ISMN** (Antianginal) | NO donor (cGMP) | ISDN **07--12--17h**; ISMN ER QD | **10--12 hr free gap**, NO PDE5i | **Widely available (BPJS)** |
+| **Ranolazine** (Class Id) | Late $I_{\text{Na-late}}$ blocker | 500--1,000 mg PO BID | QTcF, CYP3A4/P-gp DDI (BP/HR neutral) | Limited / Non-BPJS |
+| **Trimetazidine** (Metabolic) | 3-KAT fatty-acid block | 35 mg MR PO BID | Screen Parkinsonism/tremor, eGFR | **Widely available (BPJS)** |
+
+: Master Cardiovascular Pharmacotherapy Compendium (28+ Agents) with Operational Dosing, Monitoring Targets, and Indonesian BPJS/Fornas Status. {#tbl-cv-compendium .striped .hover tbl-colwidths="[18,17,21,24,20]"}
+
+::: {.callout-tip title="Five High-Yield Visual Mnemonics for Cardiovascular Pharmacology"}
+1. **Visual Mnemonic — "P-V-N-E-D-M" Hemodynamic Compass (Vasoactive Receptor Spectrum):** Picture a compass needle sweeping from pure vasoconstriction on the East to pure inodilation on the West: **P**henylephrine ($\alpha_1$) and **V**asopressin ($\text{V}_1$) lock East (pure SVR up); **N**orepinephrine ($\alpha_1 > \beta_1$) and **E**pinephrine ($\beta + \alpha$) sit Northeast (inopressors); **D**obutamine ($\beta_1 > \beta_2$) and **M**ilrinone (PDE3) sweep Northwest (CO up, SVR down).
+2. **Visual Mnemonic — "CAST-1:1" Class IC Double Lock (Flecainide & Propafenone):** Imagine two padlocks chained across every Class IC pill bottle: **Lock 1 (CAST)** = *"No scar, no CAD, no HFrEF, no severe LVH"*; **Lock 2 (1:1)** = *"Always pair with an AV nodal blocker so atrial flutter cannot race 1:1 into the ventricles."*
+3. **Visual Mnemonic — "L-T-H-C-S-B" Amiodarone 6-Organ Body Scan:** Scan a silhouette from head to toe for amiodarone toxicity: **C**ornea/optic nerve (eyes), **T**hyroid (neck — TSH q6m), **L**ungs (chest — CXR/DLCO), **B**radycardia/QTc (heart — ECG), **H**epatitis (liver — LFT q6m), and **S**kin (blue-gray sun-exposed "Smurf" skin).
+4. **Visual Mnemonic — "B-C-M" Three Pillars of HFrEF $\beta$-Blocker Survival:** Visualize a three-legged stool supporting a failing left ventricle—**B**isoprolol, **C**arvedilol, **M**etoprolol **S**uccinate (**"Best Cardiac Mortality"**). Saw off the leg with Atenolol or Metoprolol Tartrate, and the survival stool collapses.
+5. **Visual Mnemonic — "7-12-5 Sleep Free" & "36-Hour Bradykinin Bridge":** Picture an analog wall clock with ISDN doses pinned at **07:00, 12:00, and 17:00** while the entire dark night half of the clock is shaded blue (*ALDH-2 sleeps and regenerates*). Next to it, picture a **36-hour hourglass** separating the last ACEi capsule from the first Sacubitril/Valsartan tablet so bradykinin drains completely before neprilysin is blocked.
+:::
+
+---
+
+## Landmark Pharmacology Trials, Key Controversies, and Algorithmic Pathways {#sec-cv-pharm-evidence}
+
+### Landmark Clinical Trials Anchoring Modern Cardiovascular Pharmacology
+
+| Trial (Year) | Population & Design | Intervention vs. Comparator | Primary Outcome & Pharmacologic Mandate |
+|---|---|---|---|
+| **CAST** (1989) [@cast_1989] | Post-MI patients with asymptomatic ventricular ectopy ($N = 1,498$, RCT) | Encainide / Flecainide vs. Placebo | **2.5$\times$ higher arrhythmic death / cardiac arrest** (7.7% vs. 3.0%); permanent contraindication for Class IC in structural heart disease |
+| **DIG** (1997) [@dig_1997; @rathore_2003] | HFrEF (LVEF $\le$ 45%) in sinus rhythm ($N = 6,800$, RCT) | Digoxin vs. Placebo | Neutral all-cause mortality, **28% fewer HF hospitalizations**; post-hoc defined optimal survival window **0.5--0.9 ng/mL** |
+| **SOAP II** (2010) [@de_backer_2010] | All-cause circulatory shock ($N = 1,679$, RCT) | Dopamine vs. Norepinephrine | Dopamine caused **2$\times$ arrhythmias** (24.1% vs. 12.4%) and **higher 28-day mortality in cardiogenic shock**; established **NE as 1st-line pressor** |
+| **SHIFT** (2010) [@swedberg_2010] | Symptomatic HFrEF in **sinus rhythm** with HR $\ge$ 70 bpm ($N = 6,558$, RCT) | Ivabradine vs. Placebo | **18% reduction** in CV death or HF hospitalization; proved pure $I_f$ heart-rate lowering benefits sinus-rhythm HFrEF |
+| **Levine et al.** (2011) [@levine_2011] | Hospitalized digoxin toxicity cohort ($N = 159$, retrospective) | IV Calcium vs. No Calcium | Zero increase in mortality or malignant arrhythmia (0% vs. 20%); refuted absolute "stone heart" terror while DigiFab remains primary therapy |
+| **PARADIGM-HF** (2014) [@mcmurray_2014] | Chronic HFrEF NYHA II--IV ($N = 8,442$, RCT) | Sacubitril/Valsartan vs. Enalapril | **20% reduction** in CV death or HF hospitalization and 16% lower all-cause mortality; cemented ARNI as top-tier RAAS pillar |
+| **VICTORIA** (2020) [@armstrong_2020] | High-risk worsening HFrEF ($N = 5,050$, RCT) | Vericiguat vs. Placebo | **10% relative reduction** (4.2% absolute risk reduction/yr) in CV death or HF hospitalization via NO-independent sGC stimulation |
+| **DOREMI** (2021) [@mathew_2021] | Cardiogenic shock ($N = 192$, double-blind RCT) | Milrinone vs. Dobutamine | **No difference** in composite in-hospital death, arrest, transplant/MCS, or arrhythmia (49% vs. 54%); tailor choice to physiology & CKD |
+| **STRONG-HF** (2022) [@mebazaa_2022] | Acute HF stabilization prior to discharge ($N = 1,078$, RCT) | Rapid high-intensity GDMT uptitration vs. Usual care | **34% reduction** in 180-day HF readmission or all-cause death; ended slow, timid outpatient GDMT titration |
+
+: Landmark Randomized Trials and Studies Defining Modern Cardiovascular Pharmacology. {#tbl-cv-trials .striped .hover tbl-colwidths="[16,22,20,42]"}
+
+### Contemporary Clinical Controversies
+
+1. **Dobutamine vs. Milrinone in Cardiogenic Shock Post-DOREMI (2021):** Because **DOREMI** showed equivalent survival and arrhythmia rates between milrinone and dobutamine [@mathew_2021], dogmas declaring milrinone universally superior have faded. In Indonesian ICCU practice, **dobutamine** remains the pragmatic first-line inotrope due to BPJS availability, low cost, and rapid 2-minute offset if severe hypotension occurs. Reserve **milrinone** specifically for patients on **chronic high-dose $\beta$-blockers**, **right ventricular failure with severe pulmonary hypertension**, and **preserved renal function** (CrCl $\ge$ 50 mL/min).
+2. **Short-Term Peripheral Norepinephrine vs. Mandatory Immediate CVC:** While central venous access remains the standard for prolonged or high-dose vasopressors, waiting 45--90 minutes for CVC placement while a patient lingers at MAP 48 mmHg drives irreversible acute kidney injury and gut ischemia. Modern critical care consensus endorses immediate **protocolized peripheral norepinephrine** ($\ge$ 18--20G proximal to antecubital fossa, hourly inspection, $< 24$ hours) as a bridge to CVC [@evans_2021; @loubani_2015].
+3. **Does Digoxin Still Belong in the 4-Pillar GDMT Era?** Although four-pillar GDMT has eclipsed digoxin as primary neurohormonal therapy, digoxin retains high clinical value—particularly in **resource-constrained Indonesian BPJS practice**—for two niches: (a) **non-hypotensive rate control** of atrial fibrillation in HFrEF when $\beta$-blockers are maxed out or limited by low BP, and (b) symptom/rehospitalization reduction in refractory NYHA III--IV HFrEF, strictly targeting serum concentrations **0.5--0.9 ng/mL** [@mcdonagh_2021; @rathore_2003].
+4. **Trimetazidine in Chronic Angina (Asian/European Popularity vs. Non-FDA Status):** Trimetazidine is widely prescribed across Indonesia and Europe (**ESC Class IIb** adjunct) because it relieves ischemic symptoms without altering heart rate or blood pressure [@vrints_2024]. Critics note the absence of large modern hard-outcome trials (such as ATPCI post-PCI, which showed neutral MACE) and its lack of US FDA approval; clinicians should use it selectively for refractory angina in hypotensive/bradycardic patients while rigorously screening for **drug-induced parkinsonism or tremor** in older adults.
+
+### Four Operational Decision Algorithms
+
+```{mermaid}
+%%| label: fig-algo-vasoactive-selector
+%%| fig-cap: "Algorithm 1: ICCU Vasopressor and Inotrope Selection Across Four Shock Phenotypes."
+flowchart LR
+    A["Assess Shock Phenotype<br/>POCUS + Lactate + SVR"] --> B{"Primary Mechanism"}
+    B -->|"Septic / Vasoplegic"| C["Norepinephrine 1st-Line<br/>Add Vasopressin 0.03 U/min<br/>if NE over 0.25-0.5"]
+    B -->|"Cardiogenic Cold/Wet<br/>(Normal Renal / No BB)"| D["Norepinephrine for MAP >= 65<br/>+ Dobutamine 2.5-10 mcg/kg/m"]
+    B -->|"Cardiogenic + Chronic BB<br/>or Severe RV Failure/PH"| E["Norepinephrine for MAP >= 65<br/>+ Milrinone 0.125-0.5<br/>(Omit bolus; check CrCl)"]
+    B -->|"HCM Dynamic LVOTO<br/>or Severe Aortic Stenosis"| F["Phenylephrine or Vasopressin<br/>Volume Load + Esmolol<br/>(NEVER Dobutamine/NTG)"]
+```
+
+```{mermaid}
+%%| label: fig-algo-aad-safety-gate
+%%| fig-cap: "Algorithm 2: Vaughan--Williams Antiarrhythmic Safety Gate Prior to Rhythm-Control Prescribing."
+flowchart LR
+    A["Rhythm Control Needed<br/>(Symptomatic AF or VT)"] --> B{"Structural Heart Disease?<br/>CAD / MI / LVEF under 50%<br/>or LVH over 1.4 cm"}
+    B -->|"YES (CAST Positive)"| C["CLASS IC CONTRAINDICATED<br/>(No Flecainide/Propafenone)"]
+    C --> D{"HFrEF / Decompensated?"}
+    D -->|"Yes / Indonesian BPJS"| E["Amiodarone 1st-Line<br/>(Baseline 6-Organ Screen)<br/>or Dofetilide (3-Day Admit)"]
+    D -->|"Stable CAD + LVEF >= 50%"| F["Sotalol (3-Day Telemetry)<br/>or Amiodarone / Dronedarone"]
+    B -->|"NO (Structurally Normal)"| G["Class IC Permitted<br/>Flecainide or Propafenone<br/>+ MANDATORY AV Blocker"]
+    G --> H["Check ECG at 1-2 Weeks<br/>Stop if QRS widens over 25%"]
+```
+
+```{mermaid}
+%%| label: fig-algo-amio-digoxin-safety
+%%| fig-cap: "Algorithm 3: Parallel Safety Pathways for Amiodarone Organ Toxicity vs. Acute/Chronic Digoxin Toxicity."
+flowchart LR
+    A["High-Risk Chronic AAD<br/>Monitoring Trigger"] --> B{"Drug Pathway"}
+    B -->|"Amiodarone Toxicity"| C["New Cough/Dyspnea<br/>-> STAT CXR + HRCT + PFT<br/>Stop + Steroids if AIPT"]
+    B -->|"Amiodarone Labs"| D["TSH/LFT q6mo<br/>AST/ALT over 3x -> Hold<br/>Optic Neuritis -> STOP"]
+    B -->|"Digoxin Toxicity<br/>GI / Xanthopsia / AVB / VT"| E["STOP Digoxin + Check K+, Mg2+<br/>Draw Level >= 6-8h Post-Dose"]
+    E --> F{"Life-Threatening Arrhythmia<br/>or K+ over 5.5 mEq/L?"}
+    F -->|"DigiFab Available"| G["Give DigiFab IV<br/>Vials = (Dig x kg) / 100"]
+    F -->|"No DigiFab (ID Fallback)"| H["K+ to 4.0-4.5 + IV MgSO4 2g<br/>Atropine/Pace or Lidocaine<br/>NO Routine Cardioversion"]
+```
+
+```{mermaid}
+%%| label: fig-algo-gdmt-antianginal
+%%| fig-cap: "Algorithm 4: Safe Neurohormonal Transition (ACEi vs. ARB to ARNI) and Tolerance-Free Antianginal Prescribing."
+flowchart LR
+    A["Chronic HFrEF / CCS<br/>Prescription Audit"] --> B{"Clinical Task"}
+    B -->|"Convert to ARNI<br/>(Sacubitril/Valsartan)"| C{"Current RAAS Blocker?"}
+    C -->|"ACEi (Ramipril/Captopril)"| D["MANDATORY 36-Hour Washout<br/>Document Exact Stop/Start Clock"]
+    C -->|"ARB (Candesartan/Valsartan)"| E["ZERO Washout Needed<br/>Switch at Next Scheduled Dose"]
+    B -->|"Chronic Oral Nitrate<br/>(Stable Angina)"| F["Avoid q8h Schedule!<br/>ISDN 07-12-17h (14h Free)<br/>or ISMN ER Morning QD"]
+    B -->|"Refractory Angina<br/>(Low BP or Low HR)"| G["Hemodynamically Neutral<br/>Ranolazine (Check QTcF)<br/>or Trimetazidine (No Parkinson)"]
+```
+
+---
+
+## Clinical Synthesis & Mastery {#sec-cv-pharm-mastery}
+
+### Five Bedside ICCU & Outpatient Clinical Cases
+
+::: {.callout-note collapse="true" title="Case 1: Post-MI Cardiogenic Shock and the Regional ED Dopamine Reflex"}
+**Vignette:** A 63-year-old man with an anterior STEMI (reperfused 6 hours ago) develops cold extremities, bibasilar crackles, BP 78/46 mmHg (MAP 56 mmHg), HR 118 bpm (sinus tachycardia), lactate 4.8 mmol/L, and oliguria. The junior emergency physician prepares a dopamine syringe pump at 10 mcg/kg/min.
+
+**Pharmacologic Synthesis:** Initiating dopamine here violates landmark evidence from the **SOAP II** trial, which demonstrated doubled arrhythmia rates and significantly higher 28-day mortality with dopamine versus norepinephrine in cardiogenic shock [@de_backer_2010]. At 10 mcg/kg/min, dopamine's $\beta_1$ chronotropy will push HR further above 120 bpm, skyrocketing myocardial oxygen demand ($\text{MVO}_2$) in an infarcted anterior wall while provoking VT/AF.
+
+**Optimal Action:** Start **norepinephrine** as the first-line vasopressor (4 mg in 50 mL = 80 mcg/mL; for a 60 kg patient at 0.1 mcg/kg/min = **4.5 mL/hr**) via proximal large-bore peripheral IV (bridging to CVC) to restore MAP $\ge$ 65 mmHg and coronary perfusion pressure. Once MAP stabilizes, if cardiac index remains depressed (cold/wet profile with rising lactate), add **dobutamine** (2.5--5 mcg/kg/min) while monitoring for ischemia and tachyarrhythmias.
+:::
+
+::: {.callout-note collapse="true" title="Case 2: Outpatient Propafenone in Ischemic Cardiomyopathy (The CAST Trap)"}
+**Vignette:** A 66-year-old man with a history of anterior myocardial infarction 2 years ago (echocardiogram LVEF 38%, anterior akinesia) presents to internal medicine clinic for follow-up. Because of paroxysmal atrial fibrillation palpitations, an outside clinic recently prescribed **propafenone 150 mg PO three times daily** without a $\beta$-blocker. His ECG shows sinus rhythm with QRS widened from 96 ms to 132 ms.
+
+**Pharmacologic Synthesis:** This prescription commits **two potentially fatal Class IC errors** simultaneously. First, per the **CAST** trial, Class IC sodium-channel blockers (**flecainide, propafenone**) increase sudden arrhythmic death 2.5-fold in patients with prior MI, CAD, or reduced LVEF due to marked conduction slowing across myocardial scar [@cast_1989]. Second, prescribing propafenone without an AV nodal blocker invites **1:1 atrial flutter** with rapid hemodynamic collapse. Furthermore, QRS widening of $> 25\%$ (37.5% increase here) signals active sodium-channel toxicity.
+
+**Optimal Action:** **Discontinue propafenone immediately.** Ensure the patient is on full four-pillar HFrEF GDMT including a survival-proven $\beta$-blocker (bisoprolol or carvedilol) and appropriate anticoagulation. If symptomatic paroxysmal AF still requires rhythm control, **amiodarone** (following baseline 6-organ labs) or catheter ablation are the safe evidence-based choices in HFrEF [@joglar_2024].
+:::
+
+::: {.callout-note collapse="true" title="Case 3: Acute Tongue Swelling Hours After Converting Ramipril to ARNI"}
+**Vignette:** A 58-year-old man with chronic HFrEF (LVEF 32%) stable on ramipril 10 mg every morning is switched by his physician to sacubitril/valsartan 49/51 mg BID. He took his regular morning ramipril at 07:00, filled the new prescription at the pharmacy, and took his first sacubitril/valsartan tablet at 11:00 (4 hours later). By 21:00, he arrives at the ED with rapidly progressive lip swelling, macroglossia, and hoarse voice without urticaria.
+
+**Pharmacologic Synthesis:** This is classic **bradykinin-mediated angioedema** caused by dual blockade of bradykinin degradation (residual ramiprilat inhibiting ACE + sacubitrilat inhibiting neprilysin) after violating the mandatory **36-hour washout period**. Because this reaction is bradykinin-driven rather than histamine-driven, standard antihistamines and corticosteroids have limited immediate efficacy, and airway compromise can progress rapidly.
+
+**Optimal Action:** Secure the airway immediately (prepare awake fiberoptic intubation/cricothyrotomy backup if stridor or laryngeal edema develops). **Permanently discontinue both ramipril and sacubitril/valsartan** (history of ACEi/ARNI angioedema is a lifelong contraindication to both classes). After full recovery, transition safely to an **ARB** (e.g., candesartan or valsartan) under monitoring—never re-challenge with an ACEi or ARNI.
+:::
+
+::: {.callout-note collapse="true" title="Case 4: Breakthrough Angina on "Every 8 Hours" Isosorbide Dinitrate"}
+**Vignette:** A 60-year-old man with chronic coronary syndrome and exertional angina is prescribed **ISDN 10 mg PO three times daily**. Following the pharmacy label (*"3 x 1 tiap 8 jam"*), he diligently takes doses at 06:00, 14:00, and 22:00. After 3 days of initial relief, his exertional chest pain returns to baseline frequency by Day 7, and his primary care physician plans to double the dose to 20 mg q8h.
+
+**Pharmacologic Synthesis:** Doubling the dose on a symmetric q8h schedule will fail completely because the patient has developed **pharmacologic nitrate tolerance**. Continuous 24-hour plasma nitrate levels deplete vascular sulfhydryl cofactors, oxidize mitochondrial ALDH-2, and uncouple eNOS, abolishing NO generation [@munzel_2011].
+
+**Optimal Action:** Do *not* escalate to q8h dosing. Re-prescribe ISDN 10 mg on an **asymmetric schedule: 07:00, 12:00, and 17:00**—explicitly omitting the bedtime dose to create a **14-hour nocturnal nitrate-free interval** (or switch to once-daily morning ISMN ER 30--60 mg). Pair with a $\beta$-blocker or CCB to prevent nocturnal rebound ischemia, and verify avoidance of PDE5 inhibitors.
+:::
+
+::: {.callout-note collapse="true" title="Case 5: Hypokalemia-Precipitated Digoxin Toxicity with Xanthopsia and PAT with Block"}
+**Vignette:** A 74-year-old woman (weight 52 kg) with HFrEF, atrial fibrillation, and CKD Stage 3b (eGFR 34 mL/min/1.73$\text{m}^2$) takes **digoxin 0.25 mg daily** and had her furosemide doubled to 80 mg BID 1 week ago for leg edema. She presents with 3 days of severe anorexia, vomiting, confusion, and complaints that hospital lights look surrounded by *"yellow-green halos."* Vital signs: BP 104/62 mmHg, HR 88 bpm (regular). Labs: $\text{K}^+$ **2.9 mEq/L**, $\text{Mg}^{2+}$ 1.4 mg/dL, Cr 2.1 mg/dL, serum digoxin **3.4 ng/mL**. ECG demonstrates **paroxysmal atrial tachycardia (atrial rate 176 bpm) with 2:1 AV block** and frequent multifocal PVCs.
+
+**Pharmacologic Synthesis:** Elderly low-weight CKD patients should never receive 0.25 mg/day digoxin (0.0625--0.125 mg daily or every other day is appropriate). Loop-diuretic escalation triggered **hypokalemia** and **hypomagnesemia**, stripping $\text{K}^+$ away from the $\text{Na}^+/\text{K}^+$-ATPase binding pocket and supercharging digoxin toxicity. **PAT with AV block** combines digoxin's dual toxic signatures: enhanced atrial automaticity + impaired AV nodal conduction.
+
+**Optimal Action:** **Stop digoxin immediately.** Aggressively replete **potassium** (target **4.0--4.5 mEq/L**) and administer **IV magnesium sulfate 2 g** to suppress triggered DAD activity. Calculate DigiFab requirement: $\frac{3.4 \times 52}{100} = 1.77 \implies \mathbf{2\text{ vials IV}}$ if DigiFab is stocked (strongly indicated given toxic arrhythmias + encephalopathy). If DigiFab is unavailable in a regional Indonesian hospital, place on continuous telemetry, complete $\text{K}^+/\text{Mg}^{2+}$ repletion, use IV lidocaine if VT emerges, and **do not perform routine electrical cardioversion**.
+:::
+
+### Ten-Domain Cardiovascular Pharmacology Safety Checklist
+
+1. **Shock Pressor Audit:** Norepinephrine (never dopamine) is ordered as first-line vasopressor in septic and cardiogenic shock; fixed-dose vasopressin (0.03 U/min) is considered before extreme catecholamine escalation.
+2. **Syringe-Pump Math Verification:** Independent two-clinician check confirms concentration (mcg/mL), weight (kg), and pump rate (mL/hr); peripheral NE meets $\ge$ 18--20G proximal-vein, $< 24$-hour, hourly-check rules.
+3. **Inotrope Receptor & Renal Match:** Dobutamine is favored for rapid-offset flexibility; milrinone is favored for chronic $\beta$-blocker users or RV failure/PH—with **no bolus** if SBP $<$ 100 mmHg and mandatory dose reduction if CrCl $<$ 50 mL/min.
+4. **Class IC Structural Heart Lock:** Echocardiogram and CAD screen are verified negative (CAST rule) and an AV nodal blocker is co-prescribed before dispensing flecainide or propafenone.
+5. **Amiodarone 6-Organ & Access Gate:** CVC + 0.22-micron filter used for IV concentration $> 2$ mg/mL; baseline TSH/fT4, AST/ALT, CXR/PFT, and ECG documented prior to chronic oral therapy; warfarin cut 30--50% and digoxin cut 50%.
+6. **Class III Inpatient Telemetry Lock:** Sotalol and dofetilide are initiated strictly during 3-day inpatient telemetry with Cockcroft--Gault CrCl dosing and 2--3 hour post-dose QTcF audits.
+7. **Digoxin Narrow-Index Stewardship:** HF target concentration maintained at **0.5--0.9 ng/mL**; serum $\text{K}^+$ kept 4.0--4.5 mEq/L and $\text{Mg}^{2+} > 2.0$ mg/dL; steady-state level drawn $\ge$ 6--8 hours post-dose.
+8. **IV Vasodilator Safety Guard:** Nitroglycerin excluded in RVMI and recent PDE5i (24--48 hr); nitroprusside restricted to $< 2$ mcg/kg/min and $< 48$ hours with arterial line and lactate surveillance.
+9. **GDMT Survival & Washout Compliance:** Only bisoprolol, carvedilol, or metoprolol succinate prescribed for HFrEF; exact **36-hour washout** enforced from ACEi (not ARB) to sacubitril/valsartan; ivabradine restricted to sinus rhythm HR $\ge$ 70 bpm.
+10. **Antianginal Tolerance & Comorbidity Audit:** Chronic oral ISDN prescribed asymmetrically (07:00, 12:00, 17:00) with 10--12 hour nitrate-free window; ranolazine screened for QTcF/CYP3A4; trimetazidine excluded in Parkinsonism.
+
+### Nine Board-Style Single-Best-Answer Questions (ABIM / PAPDI)
+
+::: {.callout-tip collapse="true" title="Question 1: Vasopressor Selection in Hypertrophic Cardiomyopathy with Shock"}
+A 54-year-old woman with obstructive hypertrophic cardiomyopathy (resting LVOT gradient 65 mmHg) develops sepsis-induced hypotension (BP 76/44 mmHg, HR 118 bpm, warm extremities). After 1 L balanced crystalloid, MAP remains 54 mmHg. Which vasoactive agent is most physiologically appropriate?
+
+A. Dobutamine 5 mcg/kg/min
+B. Milrinone 0.375 mcg/kg/min
+C. Phenylephrine 1.0 mcg/kg/min
+D. Epinephrine 0.1 mcg/kg/min
+E. Dopamine 10 mcg/kg/min
+
+**Correct Answer: C (Phenylephrine 1.0 mcg/kg/min).**
+
+*Rationale:* Dynamic LVOT obstruction in HCM worsens dramatically with increased contractility ($\beta_1$-agonism), tachycardia, or afterload reduction ($\beta_2$/PDE3 vasodilation). **Phenylephrine** (pure $\alpha_1$-agonist) raises SVR (stenting open the LVOT) while inducing vagally mediated reflex bradycardia that lengthens diastolic filling time. **A, B, D, and E** all stimulate inotropy and/or vasodilation, which violently accelerate systolic anterior motion (SAM) of the mitral valve and worsen hemodynamic collapse.
+:::
+
+::: {.callout-tip collapse="true" title="Question 2: Syringe-Pump Bedside Arithmetic"}
+An ICCU patient weighing 70 kg with septic shock requires norepinephrine at 0.15 mcg/kg/min. The pharmacy prepares the standard Indonesian syringe: 4 mg norepinephrine diluted to 50 mL total volume. What infusion rate (mL/hour) should be programmed into the syringe pump?
+
+A. 4.5 mL/hour
+B. 6.3 mL/hour
+C. 7.9 mL/hour
+D. 9.5 mL/hour
+E. 12.6 mL/hour
+
+**Correct Answer: C (7.9 mL/hour).**
+
+*Rationale:* Syringe concentration = $4,000\text{ mcg} / 50\text{ mL} = 80\text{ mcg/mL}$. Required dose per minute = $0.15 \times 70 = 10.5\text{ mcg/min}$. Required dose per hour = $10.5 \times 60 = 630\text{ mcg/hr}$. Infusion rate = $630 / 80 = \mathbf{7.875 \approx 7.9\text{ mL/hr}}$. **A** corresponds to 60 kg at 0.1 mcg/kg/min; **B** omits the full weight/dose scaling; **D and E** represent miscalculations of concentration.
+:::
+
+::: {.callout-tip collapse="true" title="Question 3: Adenosine Pharmacology in Heart Transplant Recipients"}
+A 48-year-old man who underwent orthotopic heart transplantation 4 years ago presents with regular narrow-complex SVT (HR 172 bpm, BP 116/74 mmHg) refractory to vagal maneuvers. Which statement best describes adenosine use in this patient?
+
+A. Standard 6 mg IV push is completely ineffective because the heart is denervated
+B. High-dose 18 mg IV push is required due to receptor downregulation
+C. Adenosine is contraindicated or requires extreme dose reduction (e.g., 1--3 mg) due to profound denervation supersensitivity causing prolonged asystole
+D. Adenosine should be infused slowly over 10 minutes via a dorsal hand vein
+E. Theophylline should be given beforehand to potentiate adenosine's AV nodal effect
+
+**Correct Answer: C.**
+
+*Rationale:* Denervated transplanted hearts exhibit marked **adenosine $\text{A}_1$-receptor supersensitivity**, risking prolonged, refractory asystole or complete heart block at standard 6 mg doses; many protocols avoid adenosine or reduce the initial test dose dramatically (1--3 mg) with pacing pads ready. **A and B** reverse the physiology; **D** fails because adenosine's $< 10$-second half-life requires rapid proximal bolus; **E** is wrong because theophylline competitively *antagonizes* (not potentiates) adenosine.
+:::
+
+::: {.callout-tip collapse="true" title="Question 4: Class IC Proarrhythmic Mechanism"}
+A 42-year-old man with structurally normal heart and paroxysmal AF starts oral flecainide monotherapy without a $\beta$-blocker. One week later he presents with dizziness, BP 84/50 mmHg, and a regular wide-complex tachycardia at 210 bpm. What is the most likely mechanism?
+
+A. Reverse use-dependent $I_{\text{Kr}}$ blockade causing Torsades de Pointes
+B. Slowing of atrial flutter cycle length to ~210 bpm with unopposed 1:1 AV nodal conduction and rate-dependent QRS aberrancy
+C. Direct $\beta_1$-agonist stimulation of ventricular Purkinje fibers
+D. Acute myocardial infarction precipitated by coronary vasospasm
+E. Hyperkalemia-induced sine-wave ventricular rhythm
+
+**Correct Answer: B.**
+
+*Rationale:* Class IC drugs organize AF into slower atrial flutter (~200--220 bpm) without slowing AV nodal conduction; without a co-prescribed AV nodal blocker, the AV node conducts **1:1**, and intense use-dependent $\text{Na}^+$ blockade widens the QRS so dramatically it mimics monomorphic VT. **A** describes Class III $I_{\text{Kr}}$ blockers; **C, D, and E** do not explain Class IC monotherapy flutter conversion.
+:::
+
+::: {.callout-tip collapse="true" title="Question 5: Amiodarone Ocular Toxicity Management"}
+A 68-year-old man taking amiodarone 200 mg daily for 18 months for ischemic VT undergoes a routine optometry check and is found to have bilateral whorl-like corneal epithelial microdeposits (cornea verticillata). His visual acuity is 20/20, visual fields are full, and he has no visual complaints. What is the most appropriate management?
+
+A. Discontinue amiodarone immediately and start systemic prednisone
+B. Reduce amiodarone to 50 mg weekly and refer for corneal transplantation
+C. Continue amiodarone without change and reassure the patient
+D. Switch immediately to flecainide 100 mg BID
+E. Switch immediately to dronedarone 400 mg BID
+
+**Correct Answer: C.**
+
+*Rationale:* Corneal microdeposits occur in $> 90\%$ of chronic amiodarone users, are reversible, rarely affect visual acuity, and **do not require drug discontinuation**. Only **optic neuropathy** (decreased visual acuity, disc swelling, visual-field loss) mandates stopping amiodarone. **D** is lethal in ischemic VT (CAST); **E** is inferior/contraindicated in HF/structural VT.
+:::
+
+::: {.callout-tip collapse="true" title="Question 6: Nitroprusside Toxicity Recognition"}
+A 61-year-old man with CKD Stage 4 (eGFR 22 mL/min/1.73$\text{m}^2$) has been receiving intravenous sodium nitroprusside at 4 mcg/kg/min for 52 hours for refractory hypertensive emergency. Over the last 4 hours he becomes acutely confused, requires escalating doses to keep SBP $< 160$ mmHg, and develops a new anion-gap metabolic acidosis with lactate 7.4 mmol/L and central venous oxygen saturation ($S_{cv}\text{O}_2$) of 91%. What is the immediate priority?
+
+A. Increase nitroprusside to 6 mcg/kg/min and give IV sodium bicarbonate
+B. Stop nitroprusside immediately and administer hydroxocobalamin (or sodium thiosulfate)
+C. Add intravenous dobutamine for presumed cardiogenic shock
+D. Switch to high-dose dopamine to correct tissue hypoperfusion
+E. Administer methylene blue for suspected methemoglobinemia
+
+**Correct Answer: B.**
+
+*Rationale:* Prolonged high-dose nitroprusside ($> 2$ mcg/kg/min, $> 48$ hours, CKD) produces **cyanide toxicity**, blocking mitochondrial cytochrome $c$ oxidase—manifesting as confusion, tachyphylaxis, lactic acidosis, and **venous hyperoxia** ($S_{cv}\text{O}_2$ 91% due to inability of cells to utilize oxygen). Immediate cessation plus **hydroxocobalamin** (or sodium thiosulfate) is lifesaving. **E** treats methemoglobinemia (which causes low $\text{SpO}_2$ ~85% and chocolate blood, not venous hyperoxia).
+:::
+
+::: {.callout-tip collapse="true" title="Question 7: Dofetilide / Sotalol Renal & QTcF Safety"}
+A 71-year-old woman with symptomatic persistent AF and normal LVEF is evaluated for dofetilide initiation. Her Cockcroft--Gault CrCl is 48 mL/min, baseline QTcF is 420 ms, and she takes hydrochlorothiazide 25 mg daily for hypertension. Which intervention is mandatory before administering the first dose?
+
+A. Start 500 mcg BID as an outpatient with a 1-week follow-up ECG
+B. Discontinue hydrochlorothiazide, admit for 3-day continuous telemetry, and start 250 mcg BID
+C. Continue hydrochlorothiazide and start 125 mcg BID as an outpatient
+D. Substitute verapamil for rate control and start 250 mcg BID inpatient
+E. Give a 1,000 mcg oral loading dose in the emergency department
+
+**Correct Answer: B.**
+
+*Rationale:* **Hydrochlorothiazide** (along with verapamil, cimetidine, trimethoprim, ketoconazole, and dolutegravir) is **strictly contraindicated** with dofetilide because it inhibits renal cationic tubular secretion and provokes hypokalemia, spiking plasma levels and TdP risk. For CrCl 40--60 mL/min, the exact dose is **250 mcg BID**, initiated strictly under **3-day inpatient telemetry** with QTcF checks 2--3 hours after each dose. **D** introduces contraindicated verapamil.
+:::
+
+::: {.callout-tip collapse="true" title="Question 8: Ivabradine Rhythm Restriction"}
+A 65-year-old man with chronic HFrEF (LVEF 30%) on maximally tolerated sacubitril/valsartan, bisoprolol 10 mg daily, spironolactone 25 mg daily, and dapagliflozin 10 mg daily remains NYHA Class III. His BP is 102/64 mmHg, HR is 86 bpm, and 12-lead ECG confirms **persistent atrial fibrillation**. Should ivabradine 5 mg BID be added to lower his heart rate?
+
+A. Yes — SHIFT proved ivabradine lowers mortality in all HFrEF patients with HR $\ge$ 70 bpm
+B. Yes — ivabradine blocks the AV node without lowering blood pressure
+C. No — ivabradine inhibits the sinoatrial nodal $I_f$ current and has zero clinical effect in atrial fibrillation
+D. No — ivabradine is contraindicated whenever systolic BP is $< 110$ mmHg
+E. Yes — combine ivabradine with diltiazem for optimal rate control
+
+**Correct Answer: C.**
+
+*Rationale:* Ivabradine selectively blocks HCN ($I_f$) pacemaker channels in the **sinoatrial node**; in atrial fibrillation, ventricular rate is governed by the AV node, rendering ivabradine completely ineffective (and potentially increasing AF risk). **E** is dangerous because diltiazem is a negative inotrope contraindicated in HFrEF. Low-dose **digoxin** (targeting 0.5--0.9 ng/mL) is the optimal non-hypotensive rate-control adjunct here.
+:::
+
+::: {.callout-tip collapse="true" title="Question 9: Antianginal Choice in Bradycardic, Hypotensive, Parkinsonian Patient"}
+A 72-year-old man with inoperable multi-vessel chronic coronary syndrome and Parkinson disease (on levodopa) experiences daily angina despite amlodipine 5 mg and asymmetric ISDN. His resting HR is 52 bpm, BP is 98/58 mmHg, and baseline QTcF is 415 ms. Which antianginal adjunct is most appropriate?
+
+A. Add bisoprolol 5 mg daily
+B. Add trimetazidine 35 mg MR BID
+C. Add ranolazine 500 mg BID
+D. Add ivabradine 5 mg BID
+E. Double amlodipine to 10 mg daily
+
+**Correct Answer: C (Ranolazine 500 mg BID).**
+
+*Rationale:* **Ranolazine** (Class Id $I_{\text{Na-late}}$ blocker) relieves ischemia **without lowering heart rate or blood pressure**, making it ideal when HR is 52 bpm and BP is 98/58 mmHg (and baseline QTcF 415 ms is safe). **A and D** will cause symptomatic bradycardia; **B (trimetazidine)** is contraindicated in **Parkinson disease** because it worsens extrapyramidal symptoms; **E** will worsen hypotension.
+:::
+
+### Key Reference Textbooks & Clinical Practice Guidelines
+
+| Source / Guideline | Primary Domain Covered | Core Pedagogic Contribution |
+|---|---|---|
+| **Lilly's *Pathophysiology of Heart Disease* (7th ed.)** [@lilly_2021] | Mechanistic CV pharmacology & electrophysiology | Cause-and-effect bridge from ion channels/receptors to bedside therapy |
+| **Goodman & Gilman's (14th ed.) & Katzung (15th ed.)** [@brunton_2023; @katzung_2021] | Molecular & clinical pharmacology | Adrenergic signaling, pharmacokinetics, tolerance, and antidotes |
+| **Marino's *The ICU Book* & Harrison's (21st ed.)** [@marino; @harrison_2022] | Critical care vasoactives & internal medicine | Syringe-pump hemodynamic titration, cyanide toxicity, extravasation rescue |
+| **ESC 2021/2023 Heart Failure & AHA/ACC 2022 HF Guidelines** [@mcdonagh_2021; @mcdonagh_2023; @heidenreich_2022] | 4-pillar GDMT, inotropes, ivabradine, vericiguat | Target doses, 36-hr washout rules, and rapid STRONG-HF titration |
+| **ESC 2024 CCS & ESC 2023 / ACC 2025 ACS Guidelines** [@vrints_2024; @byrne_2023; @rao_2025] | Antianginals & acute coronary vasodilators | Individualized antianginal selection, nitrate-free intervals, NTG contraindications |
+| **ACC/AHA/HRS 2023 AF, ESC 2022 VA, & Lei/Oxford 2018** [@joglar_2024; @zeppenfeld_2022; @lei_2018] | Antiarrhythmic engineering & safety | Modernized AAD classes, CAST rules, amiodarone 6-organ monitoring, DigiFab |
+
+: Foundational Textbooks and International Clinical Guidelines Supporting This Chapter. {#tbl-cv-pharm-refs .striped .hover tbl-colwidths="[34,26,40]"}
+
+::: {.callout-note title="Dual Coding & Spaced Repetition Strategy for Mastery"}
+- **Day 1 (Visual Encoding):** Re-draw @fig-vasoactive-vector-map (*SVR vs. CO compass*) from memory and recite the five **Visual Mnemonics** (*P-V-N-E-D-M*, *CAST-1:1*, *L-T-H-C-S-B*, *B-C-M*, and *7-12-5 / 36-Hour Bridge*).
+- **Day 3 (Active Calculation Recall):** Solve the 4 bedside math equations cold without looking: (1) NE 4 mg/50 mL at 0.1 mcg/kg/min for 60 kg (4.5 mL/hr); (2) Dobutamine 250 mg/50 mL at 5 mcg/kg/min for 60 kg (3.6 mL/hr); (3) Amiodarone 24-hr IV load (1,050 mg) & 10-g oral load; (4) DigiFab vials = $(\text{Dig} \times \text{kg})/100$.
+- **Day 14 & Day 30 (Clinical Application):** Audit one real ICCU syringe-pump sheet and one outpatient HFrEF/angina prescription against the **10-Domain Safety Checklist** and re-test Questions 1--9.
+:::

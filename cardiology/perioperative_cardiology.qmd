@@ -1,0 +1,800 @@
+# Perioperative Cardiovascular Medicine: AHA/ACC 2024 & ESC 2022 Risk Stratification, Functional Capacity (DASI), Coronary Stent Timing, Medication Management, and MINS Surveillance {#sec-perioperative-cardiology}
+
+::: {.callout-note title="Pre-Action Strategic Check: Four Questions Before Signing a Cardiac Clearance Note"}
+Before signing an internal medicine or cardiology perioperative consultation ("ACC Operasi") for noncardiac surgery, pause and verify four high-stakes binary gates:
+
+1. **Five Active Cardiac Conditions (Mandatory Elective Deferral):** Does the patient have an **acute coronary syndrome** (within 60 days), **acute decompensated heart failure (ADHF)**, a **hemodynamically destabilizing arrhythmia** (high-grade AV block, symptomatic bradycardia, rapid uncontrolled AF, or sustained VT), **severe symptomatic aortic or mitral stenosis**, or a **hypertensive emergency** ($\text{BP} \ge 180/110\text{ mmHg}$ with acute target-organ injury)? If yes, defer elective surgery and stabilize first—but do *not* cancel elective surgery for asymptomatic chronic hypertension $< 180/110\text{ mmHg}$.
+2. **Value-Based Testing Stewardship:** Is the operation **low-risk ($< 1\%$ MACE, such as cataract or superficial excision)**, or does a stable patient achieve **$\ge 4\text{ METs}$ (climbing two flights of stairs / DASI $> 34$)**? If so, **stop defensive testing**: routine preoperative echocardiography, treadmill stress testing, and coronary angiography provide zero clinical benefit and waste hospital resources.
+3. **Coronary Stent Timing & The Aspirin Golden Rule:** If the patient carries a drug-eluting stent (DES), has the safe DAPT interruption window elapsed (**3--6 months** after elective CCS PCI; **6--12 months** after ACS PCI), and have you explicitly ordered **continuation of aspirin** throughout the perioperative period while spacing P2Y12 inhibitor withdrawal?
+4. **Beta-Blocker Safety & Silent MINS Surveillance:** Have you ordered **continuation of chronic beta-blockers** while strictly forbidding **acute high-dose beta-blocker initiation on the day of surgery** (POISE hazard), and have you scheduled **postoperative high-sensitivity troponin (hs-cTn) surveillance** on postoperative days 1 and 2 for high-risk surgical patients?
+:::
+
+## Physiological Foundations of Surgical Sympathetic Surge, Plaque Rupture vs. Supply--Demand MINS, and Stent Endothelialization {#sec-periop-cardio-physiology}
+
+Noncardiac surgery subjects the cardiovascular system to a sustained, unphysiologic stress test that persists not merely during the hours of anesthesia, but across the first 48 to 72 postoperative hours when surgical inflammation, fluid mobilization, and sympathetic rebound peak [@halvorsen_2022; @thompson_2024]. Understanding why previously stable coronary plaques rupture, why subendocardial myocardium infarcts silently without chest pain, why freshly deployed coronary stents thrombose acutely in the recovery room, and why severe aortic stenosis collapses within minutes of spinal anesthesia requires tracing four tightly coupled physiological mechanisms [@lilly_2021].
+
+### The Perioperative Stress Cascade: Type 1 Plaque Rupture vs. Type 2 Supply--Demand MINS
+
+Surgical tissue trauma, nociceptive afferent signaling, endotracheal intubation, and perioperative hypothermia trigger an abrupt hypothalamic--pituitary--adrenal and sympathetic surge. Circulating norepinephrine, epinephrine, and cortisol elevate heart rate, myocardial contractility, and systemic arterial resistance, simultaneously inflating left ventricular wall tension and myocardial oxygen consumption ($MVO_2$) [@halvorsen_2022]. Tachycardia imposes a double physiological penalty: beyond accelerating metabolic oxygen demand per minute, it disproportionately abbreviates **diastole**—the phase during which nearly all left ventricular subendocardial coronary blood flow occurs [@lilly_2021].
+
+At the same time, myocardial oxygen delivery ($DO_2$) is eroded from multiple fronts. Anesthetic induction and neuraxial sympathectomy blunt baroreceptor reflexes and dilate venous capacitance beds; intraoperative hemorrhage and third-space fluid sequestration reduce preload and mean arterial pressure (MAP); postoperative anemia diminishes arterial oxygen-carrying capacity; and opioid-induced hypoventilation or atelectasis lowers arterial oxygen saturation. Even short cumulative intervals of intraoperative hypotension ($\text{MAP} < 60\text{--}65\text{ mmHg}$ or a $> 20\text{--}30\%$ decline from baseline) compromise perfusion distal to fixed epicardial coronary stenoses [@halvorsen_2022; @thompson_2024].
+
+Meanwhile, surgical injury activates a systemic prothrombotic shift: fibrinogen, Factor VIII, von Willebrand factor, platelet aggregability, and plasminogen activator inhibitor-1 (PAI-1) climb sharply, while endogenous fibrinolytic activity recedes. Together, these forces generate two distinct mechanisms of **perioperative myocardial infarction and injury** [@thygesen_2018; @vision_2017]:
+
+1. **Type 1 Perioperative Myocardial Infarction (Plaque Rupture and Occlusive Thrombosis):** Hemodynamic shear stress and catecholamine-induced coronary vasoconstriction fissure thin-capped fibroatheromas; exposed subendothelial tissue factor and hyperreactive platelets rapidly assemble an occlusive intracoronary thrombus. Optical coherence tomography studies indicate that acute plaque rupture accounts for roughly **20--30%** of perioperative myocardial infarctions—a markedly smaller fraction than in spontaneous non-surgical ACS [@byrne_2023; @rao_2025].
+2. **Type 2 Perioperative Myocardial Injury / Supply--Demand Mismatch (Dominant Mechanism of MINS):** Roughly **two-thirds to three-quarters** of perioperative myocardial ischemic injuries occur without fresh plaque rupture, driven instead by sustained oxygen supply--demand mismatch across stable obstructive coronary disease during episodes of hypotension, tachycardia, anemia, and hypoxemia [@vision_2017; @thompson_2024]. Crucially, postoperative opioids, residual anesthetic agents, and competing incisional pain extinguish ischemic chest pain in **more than 80--90%** of patients; consequently, **Myocardial Injury After Noncardiac Surgery (MINS)**—defined as a presumed ischemic elevation in cardiac troponin above the 99th percentile upper reference limit within 30 days of noncardiac surgery—remains completely silent unless actively detected by protocolized postoperative hs-cTn surveillance, yet carries an approximately **10% 30-day mortality** [@vision_2017; @halvorsen_2022].
+
+### Coronary Stent Endothelialization Kinetics and Rebound Thrombogenicity
+
+Percutaneous coronary intervention (PCI) mechanically fractures atherosclerotic plaque and denudes the protective vascular endothelium, exposing metallic stent struts and subintimal collagen directly to circulating platelets. Bare-metal stents (BMS) undergo rapid neointimal coverage within roughly **30 days**, whereas contemporary **drug-eluting stents (DES)** intentionally elute antiproliferative drugs (everolimus, zotarolimus, sirolimus) to suppress restenosis, thereby delaying complete re-endothelialization across stent struts over **3 to 6 months**—and even longer after acute coronary syndromes (ACS), where necrotic lipid cores, residual thrombus, and heightened systemic inflammation impair arterial healing for up to **12 months** [@byrne_2023; @thompson_2024].
+
+When dual antiplatelet therapy (DAPT) is prematurely halted for noncardiac surgery during this unendothelialized window, the surgical hypercoagulable surge collides with bare metallic struts and rebound platelet reactivity. The result is **acute stent thrombosis**—an abrupt, total epicardial coronary occlusion carrying a **20--45% case-fatality rate** in the immediate postoperative recovery room [@halvorsen_2022]. Maintaining **low-dose aspirin** throughout the perioperative period blunts thromboxane $A_2$-mediated platelet aggregation and serves as the indispensable barrier against stent thrombosis whenever the P2Y12 inhibitor must be temporarily held.
+
+### Fixed Cardiac Output Physiology in Severe Aortic Stenosis
+
+In **severe aortic stenosis** ($\text{AVA} < 1.0\text{ cm}^2$, mean gradient $\ge 40\text{ mmHg}$), chronic pressure overload remodels the left ventricle into a thick-walled, stiff, poorly compliant chamber that depends critically on two hemodynamic pillars: (1) high **preload** and an intact **atrial kick** (sinus rhythm contributing up to 30--40% of ventricular filling) to fill the noncompliant ventricle, and (2) preserved **systemic vascular resistance (SVR)** to sustain aortic diastolic pressure, because coronary perfusion pressure equals aortic diastolic pressure minus left ventricular end-diastolic pressure ($\text{CPP} = \text{DBP} - \text{LVEDP}$) [@lilly_2021; @vahanian_2022].
+
+Because forward stroke volume is mechanically constrained by the fixed stenotic orifice, the left ventricle **cannot** augment cardiac output to compensate for acute peripheral vasodilation. If a single-shot spinal anesthetic triggers abrupt sympathetic blockade and drops SVR, aortic diastolic pressure plummets while LVEDP stays high; coronary perfusion pressure collapses across the hypertrophied myocardium, initiating an unforgiving spiral of subendocardial ischemia, acute ventricular failure, refractory hypotension, and cardiac arrest.
+
+```{r}
+#| label: fig-rcri-mace-mins
+#| fig-cap: "Contemporary 30-day risk of major adverse cardiac events (death, myocardial infarction, or cardiac arrest) across Revised Cardiac Risk Index (RCRI) strata (derived from pooled contemporary surgical cohorts in Duceppe et al. / CCS), illustrating the activation threshold for preoperative natriuretic peptide testing and postoperative MINS hs-cTn surveillance."
+#| fig-width: 8.4
+#| fig-height: 4.6
+
+op <- par(mar = c(5.2, 4.8, 3.4, 1.5), family = "sans")
+
+rcri_labels <- c("RCRI 0\n(No Risk Factors)", "RCRI 1\n(1 Risk Factor)",
+                 "RCRI 2\n(2 Risk Factors)", "RCRI >= 3\n(>=3 Risk Factors)")
+mace_pct <- c(3.9, 6.0, 10.1, 15.0)
+ci_low   <- c(2.8, 4.9, 8.1, 11.1)
+ci_high  <- c(5.4, 7.4, 12.6, 20.0)
+bar_cols <- c("#2E7D32", "#F9A825", "#EF6C00", "#C62828")
+
+bp <- barplot(mace_pct,
+              names.arg = rcri_labels,
+              col = bar_cols,
+              border = NA,
+              ylim = c(0, 23),
+              ylab = "30-Day Death, MI, or Cardiac Arrest (%)",
+              main = "RCRI Score vs. Contemporary 30-Day MACE Risk & MINS Screening Zone",
+              cex.main = 1.05, cex.lab = 0.95, cex.names = 0.85, las = 1)
+
+# Shaded MINS surveillance activation zone (RCRI >= 1)
+rect(bp[2] - 0.55, 0, bp[4] + 0.58, 22.2,
+     col = rgb(0.85, 0.25, 0.15, 0.08), border = NA)
+grid(nx = NA, ny = NULL, col = "gray86", lty = 3)
+
+# Re-draw bars cleanly over grid
+barplot(mace_pct, col = bar_cols, border = "gray25", add = TRUE,
+        axes = FALSE, names.arg = rep("", 4))
+
+# 95% CI whiskers
+arrows(bp, ci_low, bp, ci_high, angle = 90, code = 3, length = 0.08, lwd = 1.6, col = "gray15")
+
+# Value labels
+text(bp, ci_high + 1.0, labels = paste0(mace_pct, "%"), font = 2, cex = 0.92, col = "gray10")
+
+# Threshold line & annotation
+abline(h = 5.0, col = "#B71C1C", lty = 2, lwd = 1.4)
+text(bp[1] - 0.45, 5.8, "Elevated-Risk Biomarker / MINS\nSurveillance Zone (RCRI >= 1)",
+     pos = 4, cex = 0.78, font = 2, col = "#B71C1C")
+text(bp[3], 20.8, "Mandatory Pre-Op BNP/hs-cTn & Post-Op POD 1-2 hs-cTn\nin Intermediate/High-Risk Noncardiac Surgery",
+     cex = 0.78, font = 2, col = "#7F0000")
+
+par(op)
+```
+
+```{r}
+#| label: fig-stent-thrombosis-decay
+#| fig-cap: "Conceptual perioperative stent thrombosis and MACE hazard decay across the first 12 months following percutaneous coronary intervention (PCI), contrasting DES placed for acute coronary syndrome (ACS), DES placed for chronic coronary syndrome (CCS), and bare-metal stents (BMS) across red, amber, and green surgical timing zones."
+#| fig-width: 8.4
+#| fig-height: 4.8
+
+op <- par(mar = c(5.0, 4.8, 3.2, 1.5), family = "sans")
+
+months <- seq(0.25, 12, length.out = 200)
+risk_acs_des <- 2.2 + 24.0 * exp(-0.42 * months)
+risk_ccs_des <- 1.6 + 16.5 * exp(-0.62 * months)
+risk_bms     <- 1.5 + 14.0 * exp(-1.45 * months)
+
+plot(months, risk_acs_des, type = "n", xlim = c(0, 12.2), ylim = c(0, 28),
+     xlab = "Time Elapsed Since PCI (Months)",
+     ylab = "Relative Perioperative MACE / Stent Thrombosis Risk (%)",
+     main = "Perioperative Stent Thrombosis Risk Decay Curve (Months 0-12 Post-PCI)",
+     cex.main = 1.04, cex.lab = 0.95, xaxt = "n", las = 1)
+
+# Shaded risk zones
+rect(0, 0, 3, 28,   col = rgb(0.85, 0.18, 0.18, 0.13), border = NA)
+rect(3, 0, 6, 28,   col = rgb(0.95, 0.72, 0.12, 0.14), border = NA)
+rect(6, 0, 12.2, 28, col = rgb(0.18, 0.65, 0.32, 0.11), border = NA)
+
+grid(col = "gray86", lty = 3)
+axis(1, at = c(0, 1, 3, 6, 9, 12), labels = c("0", "1 mo", "3 mo", "6 mo", "9 mo", "12 mo"), cex.axis = 0.88)
+abline(v = c(1, 3, 6, 12), col = "gray45", lty = 3, lwd = 1.1)
+
+lines(months, risk_acs_des, col = "#B2182B", lwd = 2.8)
+lines(months, risk_ccs_des, col = "#1F78B4", lwd = 2.6, lty = 1)
+lines(months, risk_bms,     col = "#33A02C", lwd = 2.4, lty = 2)
+
+text(1.5, 25.8, "RED ZONE (<3 mo)\nDefer Elective NCS;\nExtreme Thrombosis Risk", cex = 0.75, font = 2, col = "#8B0000")
+text(4.5, 25.8, "AMBER (3-6 mo)\nTime-Sensitive OK\n(CCS > ACS); Keep ASA", cex = 0.75, font = 2, col = "#9A5B00")
+text(9.1, 25.8, "GREEN ZONE (6-12+ mo)\nElective CCS >=6 mo\nElective ACS >=12 mo", cex = 0.75, font = 2, col = "#145A28")
+
+legend("topright", inset = c(0.02, 0.18),
+       legend = c("DES after ACS (Delay 6-12 mo)",
+                  "DES after Elective CCS (Delay 3-6 mo)",
+                  "BMS (Delay >=30 days)"),
+       col = c("#B2182B", "#1F78B4", "#33A02C"),
+       lwd = c(2.8, 2.6, 2.4), lty = c(1, 1, 2),
+       bty = "o", bg = "white", box.col = "gray80", cex = 0.78)
+
+par(op)
+```
+
+---
+
+## Preoperative Consultation, Risk Communication, Reporting Templates, and Clearance Workflow {#sec-periop-cardio-workflow}
+
+### Reframing "Cardiac Clearance" as Multidisciplinary Risk Optimization
+
+A frequent semantic—and medicolegal—error in hospital consultation is treating the internal medicine or cardiology preoperative note as a binary rubber stamp ("*ACC operasi* / cleared for surgery"). No physician can guarantee zero cardiac events; instead, the consultant's mandate is to (1) **quantify integrated patient and surgical risk** using validated calculators and risk modifiers (frailty, valvular disease, pulmonary hypertension, recent stents, CIEDs), (2) **eliminate wasteful testing** that will not alter management, (3) **deliver an explicit, day-by-day perioperative medication and device plan** to the surgeon and anesthesiologist, and (4) **prescribe postoperative MINS surveillance** where indicated [@thompson_2024; @halvorsen_2022].
+
+### Standardized Perioperative Cardiology Consultation Templates
+
+::: {.panel-tabset}
+
+#### 1. Cardiac Clearance (AHA/ACC 2024 & DASI)
+
+```text
+PERIOPERATIVE CARDIOLOGY / INTERNAL MEDICINE CONSULTATION NOTE
+==============================================================
+Procedure & Urgency : [Operation] | [Emergency <2h / Urgent 2-24h / Time-Sensitive <=3mo / Elective]
+Surgical Risk Tier  : [Low <1% / Intermediate 1-5% / High >5% 30-day MACE]
+Active Cardiac Conditions Check (ACS <60d, ADHF, Unstable Arrhythmia, Severe Symp AS/MS, HTN >180/110 + Organ Injury):
+  -> [NONE IDENTIFIED / PRESENT - DEFER ELECTIVE SURGERY]
+
+PATIENT RISK STRATIFICATION & MODIFIERS
+- RCRI Score        : [0 / 1 / 2 / >=3] points (High-risk surg, IHD, HF, CVA/TIA, Insulin-DM, Cr >2.0)
+- ACS NSQIP / MICA  : Estimated 30-day MI/Cardiac Arrest risk = [__]%
+- Functional Status : [>=4 METs / <4 METs / Unknown] | Climbs 2 flights of stairs? [Yes / No]
+                      Structured DASI Score = [__ / 58.2] (>34 favorable; <=34 elevated risk)
+- Risk Modifiers    : Frailty [__] | Valve Disease [__] | PH [__] | Recent PCI/CABG [__] | CIED [__]
+
+DIAGNOSTIC STEWARDSHIP SUMMARY
+- Pre-op 12-Lead ECG: [Not indicated (low-risk) / Performed: rhythm, intervals, ischemia]
+- Pre-op Biomarkers : [Not indicated / NT-proBNP ___ pg/mL (<300 low risk) | Baseline hs-cTn ___ ng/L]
+- Echo / Stress Test: [NOT INDICATED - would not alter perioperative management (AHA/ACC 2024, CARP)]
+                      [OR Indicated for: new murmur / suspected severe VHD / unstable symptoms]
+
+FINAL RECOMMENDATION & SURVEILLANCE
+- Proceed to surgery with perioperative risk mitigation below. [OR Defer pending: ____]
+- Intra-op goal: Maintain MAP >=65 mmHg (avoid >20% drop from baseline) and avoid sustained tachycardia.
+- Post-op MINS surveillance: [Not indicated / ORDER hs-cTn at POD 1 (24h) & POD 2 (48h) + ECG if elevated].
+```
+
+#### 2. Coronary Stent & DAPT Coordination Sheet
+
+```text
+PERIOPERATIVE CORONARY STENT & ANTIPLATELET COORDINATION SHEET
+==============================================================
+Index Coronary Event: [CCS Elective PCI / NSTEMI / STEMI / POBA / CABG] on [DD/MM/YYYY]
+Time Since PCI      : [__] months ([__] days) | Stent Type: [New-Gen DES / BMS / POBA]
+High-Risk PCI Traits: [Left Main / Proximal LAD / Bifurcation / CTO / Multiple Stents / Prior Stent Thrombosis]
+Current DAPT Regimen: Aspirin [80-100] mg + [Clopidogrel 75 mg / Ticagrelor 90 mg BID / Prasugrel 10 mg]
+
+SURGICAL TIMING VERDICT (2024 AHA/ACC & 2022 ESC)
+- [ ] SAFE WINDOW MET (CCS DES >=3-6 mo | ACS DES >=6-12 mo | BMS >=30 d | POBA >=14 d | MI no PCI >=60 d)
+- [ ] WITHIN HIGH-RISK WINDOW -> Defer elective surgery until [Date]. If urgent/time-sensitive, joint sign-off
+      by Interventional Cardiology + Surgery + Anesthesiology required!
+
+PERIOPERATIVE ANTIPLATELET PLAN
+1. ASPIRIN (GOLDEN RULE): CONTINUE throughout perioperative period (including morning of surgery)
+   unless closed-space neurosurgery / posterior eye / TURP where bleeding is catastrophic.
+2. P2Y12 INHIBITOR HOLD : Hold [Clopidogrel 5 days / Ticagrelor 3-5 days / Prasugrel 7 days] pre-op.
+3. IV BRIDGING (EXTREME): [Not required / Consider IV Cangrelor or Tirofiban ONLY if urgent surgery <1-3 mo
+                           post-high-risk stent requiring P2Y12 cessation; stop 1-6h pre-incision].
+4. POST-OP RESUMPTION   : Reload/resume P2Y12 inhibitor within 24-48 hours once surgical hemostasis secured.
+5. EMERGENCY PLAN       : Surgery must be performed at PCI-capable center; if post-op STEMI occurs ->
+                          IMMEDIATE PRIMARY PCI (NEVER fibrinolysis!).
+```
+
+#### 3. Morning Meds & CIED Magnet Protocol
+
+```text
+MORNING-OF-SURGERY CARDIAC MEDICATION & CIED PROTOCOL
+=====================================================
+CARDIOVASCULAR MEDICATIONS (Give continued meds with small sip of water)
+- Beta-Blocker      : [CONTINUE chronic dose (Bisoprolol/Metoprolol/Carvedilol) / DO NOT START ACUTELY (POISE!)]
+- Statin            : [CONTINUE uninterrupted / Initiate if vascular surgery or ASCVD indication]
+- ACEi / ARB        : [HOLD morning of surgery (24h) if HTN only / CONTINUE if stable HFrEF (STOP-or-NOT)]
+- Diuretics         : [HOLD loop/thiazide morning of surgery if HTN; individualize in ADHF/volume overload]
+- CCB (Amlodipine)  : [CONTINUE morning of surgery]
+- Clonidine         : [CONTINUE STRICTLY - abrupt withdrawal triggers severe rebound hypertension!]
+- Nitrates/Digoxin/Amiodarone: [CONTINUE chronic doses; monitor K+/Mg2+ and QTc]
+- Cross-Ref Holds   : SGLT2i (hold 3-4d -> see Perioperative Endocrinology); DOAC/Warfarin (-> see Perioperative Hematology)
+
+CIED (PACEMAKER / ICD) OPERATING ROOM PROTOCOL
+- Device Type / Mfr : [Pacemaker / ICD / CRT-D] | Manufacturer: [Medtronic / Abbott / Boston Sci / Biotronik]
+- Last Interrogation: [Date] (<12 mo for PPM; <6 mo for ICD) | Pacemaker-Dependent? [YES / NO]
+- Cautery Location  : [Below umbilicus (low EMI risk) / Above umbilicus or <15 cm from generator (HIGH EMI RISK)]
+- ACTION PLAN       : [ ] Place external defibrillator/transcutaneous pacing pads (AP position) + continuous ECG/pleth.
+                      [ ] ICD: Suspend tachy-therapies via programmer OR tape MAGNET over generator during cautery
+                          (NOTE: Magnet suspends ICD SHOCKS ONLY; does NOT switch ICD pacing to asynchronous mode!).
+                      [ ] Pacemaker-Dependent + Above-Umbilicus Cautery: Reprogram to VOO/DOO OR apply MAGNET
+                          (switches PPM to fixed asynchronous pacing); remove magnet immediately post-procedure!
+```
+
+#### 4. Post-Op MINS Evaluation Note
+
+```text
+POSTOPERATIVE MYOCARDIAL INJURY (MINS) EVALUATION & ESCALATION NOTE
+===================================================================
+Post-Op Day / Surg  : POD [1 / 2 / 3] following [Procedure]
+Troponin Kinetics   : Pre-op hs-cTn [__] ng/L -> POD 1 [__] ng/L -> POD 2 [__] ng/L (99th URL: [__] ng/L)
+Absolute Delta      : [__] ng/L | Clinical Symptoms: [Asymptomatic (>80% of MINS) / Angina / Dyspnea]
+12-Lead ECG         : [Unchanged / New ST-depression or TWI / ST-elevation -> IMMEDIATE CATH LAB!]
+
+STEP 1 - RULE OUT NON-ISCHEMIC CAUSES OF TROPONIN RISE
+- Sepsis / Septic Shock [ ] | Acute Pulmonary Embolism [ ] | Acute Decompensated HF [ ]
+- Rapid AF / SVT [ ] | Severe Acute Hemorrhage / Anemia (Hb [__] g/dL) [ ] | Chronic CKD Baseline [ ]
+
+STEP 2 - ACUTE HEMODYNAMIC & OXYGEN SUPPLY-DEMAND CORRECTION
+- Maintain MAP >=65 mmHg, control pain/fever/tachycardia (target HR <90-100 bpm), maintain SpO2 >=92%.
+- Transfuse PRBC if Hb <8 g/dL with active myocardial ischemia/MI (MINT trial threshold).
+
+STEP 3 - LONG-TERM SECONDARY PREVENTION (CONFIRM HEMOSTASIS WITH SURGEON)
+1. Start/continue Aspirin 80-100 mg/day + High-Intensity Statin (Atorvastatin 40-80 mg or Rosuvastatin 20-40 mg).
+2. Consider Dabigatran 110 mg BID (MANAGE trial) within 30 days ONLY if low surgical bleeding risk & CrCl >30 mL/min.
+3. Outpatient cardiology follow-up for TTE (LVEF) and risk-guided noninvasive ischemia workup after recovery.
+```
+
+:::
+
+### Stepwise Preoperative Cardiovascular Assessment Workflow
+
+The 2024 AHA/ACC and 2022 ESC guidelines converge on a disciplined stepwise gatekeeper pathway designed to identify unstable cardiac disease rapidly while filtering out low-risk candidates before any test is ordered [@thompson_2024; @halvorsen_2022].
+
+```{mermaid}
+%%| label: fig-periop-stepwise-main
+%%| fig-cap: "Stepwise preoperative cardiovascular evaluation workflow for noncardiac surgery integrating 2024 AHA/ACC and 2022 ESC guidelines."
+flowchart LR
+    A["Step 1. Surgical Urgency<br/>Emergency <2h?"] -->|"Yes"| B["Proceed to OR Immediately<br/>Optimize medically as time allows<br/>Plan post-op MINS hs-cTn"]
+    A -->|"No (Urgent/Elective)"| C["Step 2. Active Cardiac Condition?<br/>ACS <60d, ADHF, Severe Symp AS/MS,<br/>Unstable Arrhythmia, HTN >180/110+TOD"]
+    C -->|"Yes"| D["Defer Elective Surgery<br/>Stabilize & treat cardiac condition<br/>Multidisciplinary discussion"]
+    C -->|"No"| E["Step 3. Combined Risk & Modifiers<br/>Low (<1%) vs Elevated (>=1%)<br/>RCRI / MICA + Frailty / Stent / VHD"]
+    E -->|"Low Risk (<1%)"| F["Proceed Directly to Surgery<br/>NO routine ECG, Echo, or Stress Test<br/>Verify chronic cardiac meds"]
+    E -->|"Elevated Risk (>=1%)"| G["Step 4. Functional Capacity<br/>DASI >34 or >=4 METs<br/>(Climbs 2 flights)?"]
+    G -->|"Yes (Good)"| H["Proceed to Surgery<br/>Optimize GDMT; consider pre/post-op<br/>hs-cTn/BNP if age>=65 or CVD"]
+    G -->|"No / Unknown"| I["Step 5. Biomarkers & Selective Test<br/>NT-proBNP (<300) / hs-cTn; Stress test<br/>ONLY if result alters management"]
+```
+
+---
+
+## Pathophysiological Classification and Risk Stratification Matrices {#sec-periop-cardio-classification}
+
+### Surgical Risk Tiers and the Revised Cardiac Risk Index (RCRI)
+
+Perioperative risk reflects the interaction between **procedural physiological stress** (fluid shifts, blood loss, aortic cross-clamping, cavity opening) and **patient vulnerability**. While the 2024 AHA/ACC guideline collapses surgical procedures into low ($< 1\%$) versus elevated ($\ge 1\%$) 30-day MACE risk, the 2022 ESC three-tier classification remains exceptionally useful on hospital wards for distinguishing intermediate-risk orthopedic/abdominal surgery from ultra-high-risk vascular and thoracic operations [@halvorsen_2022; @thompson_2024].
+
+| Surgical Risk Tier | 30-Day MACE Rate | Representative Noncardiac Surgical Procedures | Default Pre-Op Cardiac Testing (Asymptomatic Stable Patient) |
+| :--- | :--- | :--- | :--- |
+| **Low Risk** | $< 1\%$ | Cataract / ophthalmic surgery, superficial dermatologic, breast, dental, minor endoscopic, thyroid/parathyroid, ambulatory minor gynecologic or urologic (TURP) | **None** — no routine ECG, echocardiography, biomarkers, or stress testing regardless of age |
+| **Intermediate Risk** | $1\text{--}5\%$ | Intraperitoneal (cholecystectomy, colectomy, splenectomy), carotid endarterectomy, peripheral arterial angioplasty, major orthopedic (hip/knee arthroplasty, spine), head and neck, major urologic/gynecologic, renal transplant | 12-lead ECG + biomarkers (NT-proBNP/hs-cTn) **if age $\ge 65$, CVD, or RCRI $\ge 1$**; stress test **only** if poor functional capacity ($\text{DASI} \le 34$) *and* result alters management |
+| **High Risk** | $> 5\%$ | Open aortic and major peripheral vascular surgery, duodenopancreatic surgery, esophagectomy, liver resection, pneumonectomy, perforated bowel repair, adrenal resection, lung/liver transplant | 12-lead ECG + pre-op NT-proBNP & hs-cTn + multidisciplinary review; **mandatory POD 1--2 hs-cTn MINS surveillance**; selective stress testing only if management-altering |
+
+: Three-tier surgical cardiovascular risk stratification for noncardiac surgery [@halvorsen_2022; @thompson_2024]. {#tbl-surgical-risk-tiers .striped .hover tbl-colwidths="[16,14,40,30]"}
+
+| RCRI Component (Lee 1999) [@lee_1999] | Point Value | Clinical Definition & Practical Clarification |
+| :--- | :--- | :--- |
+| **1. High-Risk Surgery** | +1 | Intraperitoneal, intrathoracic, or suprainguinal vascular procedure |
+| **2. History of Ischemic Heart Disease** | +1 | Prior MI, positive stress test, current angina, nitrate use, or pathologic Q waves on ECG |
+| **3. History of Heart Failure** | +1 | History of HF, pulmonary edema, PND, bilateral rales/S3, or CXR pulmonary vascular redistribution |
+| **4. History of Cerebrovascular Disease** | +1 | Prior ischemic/hemorrhagic stroke or transient ischemic attack (TIA) |
+| **5. Preoperative Insulin Therapy** | +1 | Diabetes mellitus requiring insulin (oral antidiabetics alone score 0 on RCRI) |
+| **6. Preoperative Serum Creatinine $> 2.0\text{ mg/dL}$** | +1 | Serum creatinine $> 2.0\text{ mg/dL}$ ($> 177\ \mu\text{mol/L}$) |
+
+: Six binary predictors of the Revised Cardiac Risk Index (RCRI); complement with ACS NSQIP MICA, AUB-HAS2, and 2024 AHA/ACC risk modifiers (frailty, severe VHD, pulmonary hypertension, recent PCI, CIED) [@lee_1999; @gupta_2011_mica; @thompson_2024]. {#tbl-rcri-components .striped .hover tbl-colwidths="[30,12,58]"}
+
+### Coronary Stent, Acute Myocardial Infarction, and Revascularization Surgical Timing Windows
+
+| Coronary History / Intervention | 2024 AHA/ACC Minimum Delay [@thompson_2024] | 2022 ESC Minimum Delay [@halvorsen_2022] | Perioperative Antiplatelet Mandate |
+| :--- | :--- | :--- | :--- |
+| **Plain Balloon Angioplasty (POBA)** (No stent) | **$\ge 14$ days** | $\ge 14$ days | Continue aspirin throughout |
+| **Bare-Metal Stent (BMS)** | **$\ge 30$ days** | $\ge 30$ days | Continue aspirin; hold P2Y12i after 30 days if needed |
+| **DES for Chronic Coronary Syndrome (CCS)** | **6 months** (elective); **$\ge 3$ months** (time-sensitive) | **6 months** (elective); **$\ge 1$ month** (time-sensitive) | **Continue aspirin**; hold clopidogrel 5 d, ticagrelor 3--5 d, prasugrel 7 d |
+| **DES for Acute Coronary Syndrome (ACS)** | **12 months** (elective); **$\ge 3\text{--}6$ months** (time-sensitive) | **12 months** (elective); **$\ge 3$ months** (time-sensitive) | **Continue aspirin**; multidisciplinary cardiology sign-off if $< 6$ mo; avoid stopping DAPT $< 1$ mo |
+| **Recent MI Without PCI** | **$\ge 60$ days** | $\ge 60$ days | Optimize GDMT (aspirin, statin, beta-blocker) |
+| **Recent CABG** | **$\ge 30$ days** (if possible) | Individualized recovery | Continue aspirin and statin uninterrupted |
+
+: Comparative safe surgical delay intervals after coronary revascularization or myocardial infarction (2024 AHA/ACC vs. 2022 ESC). {#tbl-stent-timing .striped .hover tbl-colwidths="[25,24,23,28]"}
+
+---
+
+## Perioperative Cardiovascular Drug Governance and CIED Operating Room Protocols {#sec-periop-cardio-meds-cied}
+
+### Master Table: Morning-of-Surgery Cardiac Medication Management
+
+| Drug / Class | Morning-of-Surgery Rule | Exact Pre-Op Hold / Lead Time | Mechanistic & Trial Rationale | Cross-Ref / Resumption Note |
+| :--- | :--- | :--- | :--- | :--- |
+| **Beta-Blockers (Chronic)** | **CONTINUE** | No interruption; give morning dose with sip of water | Sudden withdrawal causes $\beta$-receptor hypersensitivity, rebound tachycardia, ischemia, and MI | Resume immediately post-op (IV esmolol/metoprolol if NPO and HR elevated) |
+| **Beta-Blockers (De Novo)** | **NEVER START ON DAY OF SURGERY** | If high-risk indication exists, start low dose **$> 7\text{--}8$ days** pre-op | **POISE trial:** acute high-dose metoprolol doubled **stroke** and increased **all-cause mortality** [@devereaux_2008_poise] | Titrate slowly to HR $60\text{--}70\text{ bpm}$ and $\text{SBP} > 100\text{ mmHg}$ before surgery |
+| **Statins** | **CONTINUE** (Start if vascular/ASCVD) | No interruption | Plaque stabilization and anti-inflammatory endothelial protection reduce MACE | Resume immediately; never omit during prolonged NPO if enteral access exists |
+| **ACEi / ARB** | **HOLD** morning of surgery if **HTN only**; **CONTINUE** if stable **HFrEF** | Hold 24 h pre-op for uncomplicated HTN | **STOP-or-NOT (JAMA 2024)** & **POISE-3:** identical 28/30-day MACE/death, but holding reduces intra-op hypotension [@legrand_2024_stopornot] | Restart within 24--48 h once euvolemic and BP stable to prevent chronic omission |
+| **Diuretics (Loop/Thiazide)** | **HOLD** morning of surgery (HTN); individualize in HF | Hold morning dose | Prevents intraoperative hypovolemia, hypotension, and hypokalemia | Give IV furosemide only if overt pulmonary congestion persists |
+| **Calcium Channel Blockers** (Amlodipine, Diltiazem) | **CONTINUE** | No interruption | Maintains BP and rate control without vasoplegic shock seen with RAAS blockade | Monitor additive hypotension with volatile anesthetics |
+| **Clonidine** ($\alpha_2$-agonist) | **CONTINUE STRICTLY** (Never start de novo) | **DO NOT HOLD** | Abrupt withdrawal precipitates severe **rebound hypertensive crisis** and myocardial ischemia; POISE-2 showed de novo clonidine increases hypotension/arrest | If NPO, use transdermal patch or carefully bridge |
+| **Nitrates, Digoxin, Amiodarone** | **CONTINUE** | No interruption | Prevents rebound angina, AF with RVR, or recurrent VT | Check serum $K^+$ / $Mg^{2+}$ (digoxin/amiodarone toxicity) and QTc |
+| **Aspirin** | **CONTINUE** if **any prior PCI/stent** or secondary CAD; hold if primary prevention | If held (primary prevention / neurosurgery / TURP): stop **3--5 days** | Golden rule in stented patients prevents fatal stent thrombosis; **POISE-2** showed excess bleeding without benefit in non-PCI patients [@devereaux_2014_poise2] | Resume within 24--48 h post-op once hemostasis secured |
+| **P2Y12 Inhibitors** | Hold only after minimum stent window | Clopidogrel **5 d**; Ticagrelor **3--5 d**; Prasugrel **7 d** | Balances platelet recovery against surgical hemorrhage while aspirin protects stent struts | Reload/resume within 24--48 h post-op |
+| **SGLT2i & Oral Anticoagulants**^a^ | **HOLD** per subspecialty protocol | SGLT2i: **3--4 d**; DOAC: **1--2 d** (PAUSE); Warfarin: **5 d** | Prevents perioperative euglycemic DKA and surgical bleeding | Cross-ref *Perioperative Endocrinology* (`endocrinology/perioperative_endocrinology.qmd`) & *Perioperative Hematology* (`hematology/perioperative_hematology.qmd`) |
+
+: Master morning-of-surgery cardiovascular medication management table [@halvorsen_2022; @thompson_2024]. {#tbl-morning-meds .striped .hover tbl-colwidths="[16,17,18,29,20]"}
+
+^a^ For neuraxial anesthesia spacing with antithrombotics, adhere strictly to ASRA guidelines [@horlocker_2018].
+
+### Cardiac Implantable Electronic Devices (CIED): Operating Room Magnet vs. Reprogramming
+
+Monopolar electrocautery generates electromagnetic interference (EMI) when the current path passes within $15\text{ cm}$ of a pulse generator—typically any surgery **above the umbilicus**. EMI can be misinterpreted by a pacemaker as intrinsic cardiac depolarization (causing **oversensing and lethal asystole** in a pacemaker-dependent patient) or by an ICD as ventricular fibrillation (triggering **inappropriate intraoperative shocks**) [@glikson_2021; @crossley_2011_hrs].
+
+| CIED Type | Effect of Clinical Magnet Over Generator | Pre-Op Action When Monopolar Cautery Is Above Umbilicus ($< 15\text{ cm}$) | Critical Safety Pitfall to Avoid |
+| :--- | :--- | :--- | :--- |
+| **Permanent Pacemaker (PPM)** | Switches pacing to **asynchronous fixed-rate mode** (**VOO / DOO / AOO** at manufacturer magnet rate, typically 85--100 bpm) | If **pacemaker-dependent**, reprogram to VOO/DOO *or* tape a clinical magnet over the generator during cautery; place external pacing pads | Removing the magnet immediately restores baseline programmed sensing; confirm stable intrinsic/paced rhythm post-op |
+| **Implantable Cardioverter-Defibrillator (ICD / CRT-D)** | **Suspends anti-tachycardia shocks (VT/VF therapies) ONLY**; **DOES NOT** convert bradycardia pacing to asynchronous mode! | Suspend tachy-therapies via programmer or magnet **with continuous ECG + pulse-oximetry plethysmography** and **external defibrillator pads** attached | **Fatal Pitfall:** Assuming a magnet makes a **pacemaker-dependent ICD** pace asynchronously—it will **NOT**! Pacemaker-dependent ICD patients require formal **pre-op reprogramming** to VOO/DOO plus tachy-off [@crossley_2011_hrs] |
+
+: Operating room CIED and magnet management protocol [@glikson_2021; @crossley_2011_hrs; @thompson_2024]. {#tbl-cied-magnet .striped .hover tbl-colwidths="[18,26,28,28]"}
+
+---
+
+## Quantitative Perioperative Cardiology Assessment and Worked Bedside Calculations {#sec-periop-cardio-calculations}
+
+### Worked Calculation 1: Revised Cardiac Risk Index (RCRI) and Preoperative Biomarker Risk Audit
+
+**Clinical Scenario:** A 68-year-old man with a history of NSTEMI 4 years ago, hypertension, and Type 2 diabetes mellitus controlled on metformin (no insulin) is scheduled for an elective open sigmoid colectomy for colon cancer. He has no history of heart failure or stroke, and his serum creatinine is $1.5\text{ mg/dL}$. His preoperative NT-proBNP returns at **$460\text{ pg/mL}$**.
+
+**Step 1 — Score the 6 Binary RCRI Criteria:**
+
+1. High-risk surgery (intraperitoneal colectomy): **+1**
+2. History of ischemic heart disease (prior NSTEMI): **+1**
+3. History of heart failure: **0**
+4. History of cerebrovascular disease: **0**
+5. Preoperative insulin therapy: **0** (oral metformin only)
+6. Serum creatinine $> 2.0\text{ mg/dL}$: **0** ($1.5\text{ mg/dL}$)
+
+$$\text{RCRI Score} = 1 + 1 + 0 + 0 + 0 + 0 = 2\text{ points}$$
+
+**Step 2 — Translate Score and Biomarker Into Actionable Risk:**
+
+- Contemporary pooled 30-day risk of death, MI, or cardiac arrest for **RCRI = 2** is **$10.1\%$** ($95\%\text{ CI}\ 8.1\text{--}12.6\%$) [@duceppe_2017].
+- His preoperative **NT-proBNP of $460\text{ pg/mL}$** exceeds the validated low-risk rule-out threshold (**$< 300\text{ pg/mL}$**, or BNP $< 92\text{ pg/mL}$), confirming substantially elevated perioperative cardiac vulnerability [@duceppe_2017; @thompson_2024].
+- **Action:** Optimize GDMT (continue chronic beta-blocker, statin, and aspirin), avoid routine coronary angiography (stable CAD without ACS), and **mandate postoperative hs-cTn surveillance on POD 1 and POD 2** to capture silent MINS.
+
+---
+
+### Worked Calculation 2: Duke Activity Status Index (DASI) to Peak $VO_2$ and METs Conversion
+
+**Clinical Scenario:** A 67-year-old woman scheduled for open hip arthroplasty reports she can perform personal care ($2.75$), walk indoors ($1.75$), walk 1--2 blocks on level ground ($2.75$), climb one flight of stairs ($5.50$), do light dusting ($2.70$), vacuum ($3.50$), and perform moderate yardwork ($4.50$), but cannot run a short distance, scrub floors, or play strenuous sports.
+
+**Step 1 — Sum the 12-Item Weighted DASI Score (Maximum = 58.2)** [@hlatky_1989]:
+
+$$\text{DASI} = 2.75 + 1.75 + 2.75 + 5.50 + 2.70 + 3.50 + 4.50 = 23.45\text{ points}$$
+
+**Step 2 — Convert DASI to Estimated Peak $VO_2$ and METs:**
+
+$$\text{Peak } VO_2 = (0.43 \times \text{DASI}) + 9.6 = (0.43 \times 23.45) + 9.6 = 10.08 + 9.6 = 19.68\text{ mL/kg/min}$$
+
+$$\text{Estimated METs} = \frac{\text{Peak } VO_2}{3.5} = \frac{19.68}{3.5} = 5.62\text{ METs}$$
+
+**Step 3 — Apply the Landmark METS Study Cut-Off ($\text{DASI} \le 34$):**
+
+In the international prospective **METS study** ($n = 1,401$), subjective physician estimation of "$\ge 4\text{ METs}$" failed to predict 30-day death or MI, whereas a structured **DASI score $\le 34$** (corresponding mathematically to $\text{Peak } VO_2 = 0.43(34) + 9.6 = 24.22\text{ mL/kg/min}$ or $6.92\text{ METs}$, yet empirically delineating true cardiopulmonary reserve with anaerobic threshold $< 11\text{ mL/kg/min}$) independently predicted postoperative MI and MINS [@wijeysundera_2018; @thompson_2024]. Because her score is **$23.45 \le 34$**, she has **reduced functional reserve** despite formula-estimated METs exceeding 4; check preoperative NT-proBNP/hs-cTn and plan postoperative troponin surveillance rather than assuming she is "fit."
+
+---
+
+### Worked Calculation 3: MINS Diagnostic Delta High-Sensitivity Troponin Verification
+
+**Clinical Scenario:** A 69-year-old man (RCRI = 2) undergoes open right hemicolectomy. Preoperative baseline **hs-cTnT** was **$12\text{ ng/L}$** (99th percentile URL $= 14\text{ ng/L}$). On postoperative day 1, he receives IV morphine and reports **zero chest pain or dyspnea**. Vital signs are BP $124/74\text{ mmHg}$, HR $92\text{ bpm}$, Hb $10.4\text{ g/dL}$, afebrile. Routine surveillance **hs-cTnT** returns at **$42\text{ ng/L}$**.
+
+**Step 1 — Calculate Absolute and Relative Troponin Delta:**
+
+$$\Delta\text{hs-cTnT}_{\text{abs}} = 42 - 12 = +30\text{ ng/L}$$
+
+$$\Delta\text{hs-cTnT}_{\text{rel}} = \frac{42 - 12}{12} \times 100\% = +250\%$$
+
+**Step 2 — Verify Against VISION Diagnostic Thresholds for MINS:**
+
+The VISION study established that postoperative hs-cTnT independently predicts 30-day mortality whenever peak postoperative hs-cTnT is either **(a) $20\text{ to } < 65\text{ ng/L}$ with an absolute change $\ge 5\text{ ng/L}$**, or **(b) $\ge 65\text{ ng/L}$ regardless of baseline** (or any acute ischemic elevation above the 99th percentile URL for hs-cTnI assays) [@vision_2017; @halvorsen_2022]. Here, peak hs-cTnT is $42\text{ ng/L}$ with an absolute rise of $+30\text{ ng/L}$ ($\ge 5\text{ ng/L}$).
+
+**Step 3 — Bedside Verification & Treatment:** Immediately acquire a 12-lead ECG, exclude Type 1 STEMI and non-ischemic causes (sepsis, PE, acute severe hemorrhage, rapid AF), confirm surgical hemostasis, and initiate **aspirin 80--100 mg daily + high-intensity statin**, plus consider **dabigatran 110 mg BID** per MANAGE once bleeding risk is low [@devereaux_2018_manage].
+
+---
+
+### Worked Calculation 4: Severe Aortic Stenosis Perioperative Coronary Perfusion Pressure Audit
+
+**Clinical Scenario:** A 73-year-old man with **asymptomatic severe aortic stenosis** ($\text{AVA} = 0.8\text{ cm}^2$, mean transvalvular gradient $= 46\text{ mmHg}$, $V_{\max} = 4.3\text{ m/s}$, LVEF $= 60\%$) requires a time-sensitive laparoscopic-assisted hemicolectomy for obstructing colon cancer. His resting baseline blood pressure is $132/76\text{ mmHg}$ and his estimated left ventricular end-diastolic pressure (LVEDP) is $20\text{ mmHg}$.
+
+**Step 1 — Quantify Baseline vs. Spinal-Hypotension Coronary Perfusion Pressure (CPP):**
+
+$$\text{CPP}_{\text{baseline}} = \text{DBP} - \text{LVEDP} = 76 - 20 = 56\text{ mmHg}$$
+
+Now calculate what happens if an abrupt **single-shot spinal anesthetic** drops SVR and lowers blood pressure to $84/44\text{ mmHg}$ while LVEDP climbs to $24\text{ mmHg}$ from incipient ischemia:
+
+$$\text{CPP}_{\text{spinal drop}} = 44 - 24 = 20\text{ mmHg}$$
+
+$$\text{Percent Loss of Coronary Perfusion Pressure} = \frac{56 - 20}{56} \times 100\% = \frac{36}{56} \times 100\% = 64.3\%$$
+
+**Step 2 — Translate Hemodynamics Into Clinical Decision Rules:**
+
+- **If Symptomatic Severe AS + Elective Surgery:** **Defer noncardiac surgery** and perform **TAVR or SAVR first** [@vahanian_2022; @thompson_2024].
+- **If Asymptomatic Severe AS (Preserved LVEF) + Time-Sensitive Surgery:** May proceed under **cardiostable general anesthesia** (strictly **avoiding abrupt single-shot spinal vasodilation**!), invasive **arterial line monitoring**, full preload preservation, strict **sinus rhythm maintenance** (avoid tachycardia and AF), and immediate **pure $\alpha_1$-vasopressor support (phenylephrine)** to restore SVR and CPP if blood pressure dips.
+
+---
+
+## Evidence-Based Preoperative, Intraoperative, and Postoperative Protocols {#sec-periop-cardio-management}
+
+### Preoperative Optimization and Stewardship
+
+1. **Enforce Testing Stewardship:** Do not order routine preoperative ECGs, chest radiographs, transthoracic echocardiograms, or stress tests for low-risk surgery ($< 1\%$) or asymptomatic patients with good functional capacity ($\text{DASI} > 34$ / $\ge 4\text{ METs}$). Remember the **CARP trial**: prophylactic coronary revascularization prior to noncardiac surgery for stable multivessel CAD does **not** reduce perioperative MI or long-term mortality [@mcfalls_2004_carp]. Preoperative coronary angiography is restricted to independent non-surgical indications (ACS, left main stenosis $> 50\%$, or refractory angina despite optimal medical therapy) [@vrints_2024; @thompson_2024].
+2. **Preoperative Biomarker Stratification:** In patients aged $\ge 65$ years, those with established CVD, or those with RCRI $\ge 1$ and poor/unknown functional capacity undergoing intermediate- or high-risk surgery, measuring **preoperative BNP ($< 92\text{ pg/mL}$ low risk) or NT-proBNP ($< 300\text{ pg/mL}$ low risk)** (AHA/ACC Class 2a; ESC Class IIa) and **baseline hs-cTn** (ESC Class I) refines risk without expensive imaging [@halvorsen_2022; @thompson_2024].
+3. **Chronic Hypertension vs. Hypertensive Emergency:** Both 2022 ESC (Class III against deferral) and 2024 AHA/ACC guidelines affirm that **stage 1 or stage 2 chronic hypertension ($\text{BP} < 180/110\text{ mmHg}$) without acute end-organ damage is NOT a reason to delay elective surgery**. Only severe uncontrolled hypertension ($\ge 180/110\text{ mmHg}$) warrants deferral to titrate oral antihypertensives safely over days rather than slamming blood pressure down acutely on the morning of surgery.
+4. **Pulmonary Hypertension (PH):** Severe PH (particularly Group 1 PAH or right ventricular failure) carries extreme perioperative mortality ($5\text{--}18\%$); avoid elective noncardiac surgery whenever non-surgical alternatives exist, continue all chronic PAH vasodilators uninterrupted, and manage unavoidable urgent procedures only at expert PH centers avoiding hypoxia, hypercapnia, acidosis, and SVR drops [@humbert_2022; @thompson_2024].
+
+### Intraoperative Hemodynamic and Device Protection
+
+- **Blood Pressure & Rate Targets:** Maintain **intraoperative $\text{MAP} \ge 60\text{--}65\text{ mmHg}$** (or within $20\%$ of baseline) and prevent prolonged cumulative hypotension ($> 10\text{ min}$), which directly drives MINS and postoperative AKI [@halvorsen_2022; @thompson_2024].
+- **Coronary Stent & Extreme Bridging:** Continue aspirin in all stented patients. If truly emergency surgery must occur within **1--3 months** of a high-risk DES (left main, proximal LAD, bifurcation, prior stent thrombosis) and the surgeon prohibits P2Y12 continuation, consult interventional cardiology regarding short-acting intravenous antiplatelet bridging (**cangrelor** stopped 1--6 h pre-incision, or **tirofiban/eptifibatide** stopped 4--6 h pre-incision—noting these agents are restricted to select Type-A Indonesian cardiac centers) [@halvorsen_2022].
+- **CIED Protection:** Ensure CIED interrogation within 12 months (pacemaker) or 6 months (ICD), apply transcutaneous pacing/defibrillation pads in anteroposterior position for above-umbilicus monopolar cautery, and strictly distinguish ICD magnet response (shocks off only) from pacemaker magnet response (asynchronous VOO/DOO).
+
+### Postoperative MINS Surveillance and Secondary Prevention
+
+- **Who Gets Screened:** Measure **hs-cTn preoperatively (H0), at 24 hours (POD 1), and at 48 hours (POD 2)** in patients aged $\ge 65$ years or aged $\ge 45$ years with established cardiovascular disease or RCRI $\ge 1$ undergoing intermediate- or high-risk noncardiac surgery [@halvorsen_2022; @thompson_2024].
+- **Immediate MINS Response:** Perform a 12-lead ECG, evaluate for Type 1 STEMI/high-risk NSTEMI (urgent angiography if present), and exclude sepsis, pulmonary embolism, acute heart failure, or rapid atrial fibrillation. Correct tachycardia, hypotension, hypoxia, and anemia—applying a transfusion threshold around **$\text{Hb} < 8\text{ g/dL}$** (or $< 9\text{--}10\text{ g/dL}$ if ongoing refractory ischemia, informed by the **MINT trial** [@carson_2023]).
+- **Long-Term MINS Therapy:** Once surgical hemostasis is verified, initiate **aspirin 80--100 mg/day** and a **high-intensity statin** (atorvastatin 40--80 mg or rosuvastatin 20--40 mg daily) to blunt 30-day and 1-year mortality [@vision_2017]. In patients with low surgical bleeding risk and $\text{CrCl} > 30\text{ mL/min}$, consider adding **dabigatran 110 mg twice daily** (started within 35 days of MINS) based on the **MANAGE randomized trial** [@devereaux_2018_manage]. Avoid non-aspirin NSAIDs for postoperative pain in patients with CVD or MINS [@halvorsen_2022].
+
+---
+
+## Complex Clinical Syndromes, Special Populations, and Indonesian OR/Ward Pitfalls {#sec-periop-cardio-pitfalls}
+
+### High-Acuity Perioperative Cardiac Syndromes
+
+1. **Spinal Anesthesia Collapse in Severe Aortic Stenosis or Hypertrophic Cardiomyopathy (HCM):** Both fixed-orifice severe AS and dynamic left ventricular outflow tract obstruction (LVOTO) in HCM rely on high preload and high SVR. Single-shot spinal anesthesia precipitates abrupt venous pooling and arterial vasodilation—collapsing coronary perfusion in AS and worsening systolic anterior motion (SAM) and outflow obstruction in HCM. *Rescue:* Immediate **phenylephrine** bolus (pure $\alpha_1$-agonist that restores SVR without $\beta$-adrenergic inotropy/tachycardia) plus rapid isotonic crystalloid; **never** give pure $\beta$-agonists or vasodilators in HCM LVOTO!
+2. **Severe Rebound Hypertensive Crisis From Abrupt Clonidine Withdrawal:** Holding chronic oral clonidine on the morning of surgery unleashes unopposed central sympathetic outflow within 12--24 hours, triggering severe hypertension ($\text{BP} > 220/120\text{ mmHg}$), agitation, diaphoresis, tachycardia, and acute myocardial ischemia. Always continue clonidine perioperatively [@thompson_2024].
+3. **Postoperative Atrial Fibrillation (POAF):** Affecting 10--30% of major thoracic and 2--10% of major abdominal operations (peaking POD 2--4), POAF is rarely an isolated electrical fluke; always hunt for **reversible surgical triggers** (anastomotic leak/sepsis, pulmonary embolism, hypokalemia/hypomagnesemia, pericardial irritation, pain, volume overload). Treat hemodynamically unstable POAF with immediate synchronized cardioversion; treat stable POAF with $\beta$-blocker rate control (metoprolol/bisoprolol/esmolol) and electrolyte repletion ($K^+ > 4.0\text{ mEq/L}$, $Mg^{2+} > 2.0\text{ mg/dL}$). Because POAF carries significant long-term stroke recurrence risk, evaluate for oral anticoagulation if POAF persists $> 48\text{ hours}$ (or recurs) in patients with elevated $\text{CHA}_2\text{DS}_2\text{-VASc}$ scores once surgical bleeding risk permits [@halvorsen_2022; @thompson_2024].
+4. **Acute Stent Thrombosis in the Post-Anesthesia Care Unit (PACU):** Sudden chest pain, hemodynamic collapse, ventricular fibrillation, or hyperacute ST-segment elevation immediately after surgery in a stented patient signals **acute stent thrombosis**. **Systemic fibrinolysis is absolutely contraindicated** after fresh surgery; immediately activate the catheterization laboratory for **emergent Primary PCI** with balloon angioplasty/thrombectomy and multidisciplinary hemostasis management.
+
+::: {.callout-warning title="Five Classic Indonesian 'ACC Operasi' Pitfalls That Harm Patients and Waste BPJS Resources"}
+1. **Defensive Over-Testing for Low-Risk Surgery:** Reflexively ordering a routine 12-lead ECG, transthoracic echocardiogram, chest X-ray, and treadmill stress test for every patient over age 50 scheduled for **cataract extraction** or **inguinal hernia repair** drains BPJS hospital budgets, clogs echo clinics for months, and triggers false-positive cascades without preventing a single perioperative MI.
+2. **Unnecessary Surgical Cancellation for Mild-to-Moderate Ward Hypertension:** Canceling an elective cholecystectomy or orthopedic operation because the patient's morning pre-op blood pressure is **$158/94\text{ mmHg}$ or $166/98\text{ mmHg}$** without symptoms or target-organ damage violates both 2022 ESC and 2024 AHA/ACC guidelines (deferral threshold is **$\ge 180/110\text{ mmHg}$**) and exposes patients to months of avoidable morbidity.
+3. **Stopping Both Aspirin and Clopidogrel Simultaneously in a Recent DES Patient:** Instructing a patient 2 months post-NSTEMI DES to "stop all blood thinners 7 days before surgery" is a lethal error that directly precipitates fatal acute stent thrombosis in the recovery room. Defer elective surgery 6--12 months, and **never stop aspirin** without joint interventional cardiology approval.
+4. **Night-Before High-Dose Beta-Blocker Loading:** Prescribing bisoprolol 10 mg or metoprolol 100 mg the night before surgery in a beta-blocker-naive patient with mild anxiety tachycardia recreates the **POISE trial** disaster—provoking intraoperative hypotension, ischemic stroke, and excess mortality [@devereaux_2008_poise].
+5. **Missing Silent Postoperative MINS Under Morphine Analgesia:** Waiting for postoperative surgical patients to complain of crushing chest pain before checking troponin misses **$> 80\%$ of MINS cases**. Implementing targeted POD 1 and POD 2 hs-cTn checks in high-risk patients ($\text{age} \ge 65$ or $\text{RCRI} \ge 1$) identifies high-mortality patients who benefit immediately from aspirin and high-intensity statins.
+:::
+
+---
+
+## Perioperative Cardiovascular Pharmacotherapy, Monitoring Protocol, and Visual Mnemonics {#sec-periop-cardio-pharmacology}
+
+### Perioperative Cardiovascular Pharmacotherapy Table (Indonesian Hospital / BPJS Context)
+
+| Agent / Intervention | Perioperative Indication & Dosing | Critical Safety Boundary | Indonesian Hospital / BPJS (ForNas) Reality |
+| :--- | :--- | :--- | :--- |
+| **Bisoprolol / Metoprolol** (Chronic oral) | Continue chronic dose on morning of surgery; if new indication, start low $\ge 7\text{--}8$ d pre-op | **Never** initiate acute high-dose on day of surgery (POISE stroke/death) | **Bisoprolol** ubiquitous on ForNas/BPJS; metoprolol succinate at Type-A/B centers |
+| **Esmolol IV** | Ultra-short-acting $\beta_1$-blocker for intra/post-op tachycardia or POAF ($500\ \mu\text{g/kg}$ load, $50\text{--}200\ \mu\text{g/kg/min}$) | Titrate off rapidly if hypotension or bronchospasm emerges | Available in ICU/OK of Type-A/B referral hospitals; alternative: cautious IV metoprolol/diltiazem |
+| **Atorvastatin / Rosuvastatin** | Continue uninterrupted; start **high-intensity** (atorvastatin 40--80 mg) in vascular surgery, ASCVD, or confirmed MINS | Monitor CK/LFTs only if symptomatic myopathy or unexplained transaminitis | **Atorvastatin** & **simvastatin** widely covered by BPJS/ForNas |
+| **Aspirin** ($80\text{--}100\text{ mg/d}$) | **Continue** in all prior-PCI/stent patients; initiate promptly in confirmed MINS | Hold 3--5 d only for primary prevention or catastrophic closed-space bleeding (neuro/posterior eye) | **Ubiquitous** across all hospital tiers under ForNas |
+| **Clopidogrel / Ticagrelor** | Hold **5 days** (clopidogrel) or **3--5 days** (ticagrelor) pre-op only after safe stent window | Never stop within 1--3 mo post-DES without interventional cardiology co-management | **Clopidogrel** ubiquitous on ForNas; **ticagrelor** covered for ACS at Type-A/B cardiac centers |
+| **Cangrelor / Tirofiban IV** | Short-acting IV antiplatelet **bridging** exclusively for urgent surgery $< 1\text{--}3$ mo post-high-risk stent | Stop cangrelor 1--6 h (tirofiban 4--6 h) pre-incision; high bleeding cost | Very limited availability—restricted to select Type-A national cardiac referral centers |
+| **Ramipril / Candesartan** (ACEi / ARB) | Hold morning of surgery (24 h) in uncomplicated HTN; consider continuing in stable HFrEF (STOP-or-NOT) | Resume within 24--48 h post-op once euvolemic and BP stable | **Ramipril, lisinopril, candesartan** widely covered by BPJS/ForNas |
+| **Amlodipine** (CCB) | Continue morning of surgery for chronic HTN/angina | Monitor additive hypotension during anesthetic induction | **Ubiquitous** under ForNas |
+| **Clonidine** | **CONTINUE STRICTLY** in chronic users | **NEVER** stop acutely (rebound hypertensive crisis); never start de novo | Oral clonidine available on ForNas |
+| **Phenylephrine / Norepinephrine IV** | First-line vasopressors to protect SVR & CPP in **severe AS**, **HCM**, or vasoplegic hypotension | Phenylephrine preferred in AS/HCM (pure $\alpha_1$, avoids tachycardia); NE preferred in vasodilatory shock | **Norepinephrine** ubiquitous in ICU/OK; phenylephrine stocked in tertiary OKs (ephedrine/NE used otherwise) |
+| **Nicardipine / Labetalol IV** | Acute titration for perioperative hypertensive emergency ($\text{BP} \ge 180/110\text{ mmHg}$ + target-organ damage) | Lower MAP by no more than $15\text{--}25\%$ acutely to avoid watershed cerebral/coronary ischemia | **Nicardipine IV** widely stocked in Indonesian EDs/ICUs/OKs; IV labetalol availability variable |
+| **Dabigatran** ($110\text{ mg}$ BID) | Adjunct secondary prevention in confirmed **MINS** (started $\le 35$ d post-event per **MANAGE**) | Confirm secure surgical hemostasis, low bleed risk, and $\text{CrCl} > 30\text{ mL/min}$ | Available at Type-A/B centers (check BPJS restriction criteria vs. out-of-pocket) |
+| **Clinical CIED Magnet** | Taped over generator during above-umbilicus cautery: **ICD** (shocks OFF only) vs. **PPM** (asynchronous VOO/DOO) | **Never** rely on magnet alone for pacemaker-dependent ICD! Keep external pads ready | Mandatory standard equipment in every Indonesian OK crash cart |
+
+: Perioperative cardiovascular pharmacotherapy and device governance table tailored to Indonesian hospital/BPJS realities. {#tbl-periop-pharmacology .striped .hover tbl-colwidths="[18,28,26,28]"}
+
+### Structured Perioperative Monitoring Protocol
+
+- **Preoperative Phase:** Document baseline BP (both arms if vascular disease), heart rate, rhythm (12-lead ECG if intermediate/high-risk surgery + risk factors), RCRI and DASI score, and baseline **NT-proBNP/hs-cTn** when elevated risk with poor/unknown functional capacity.
+- **Intraoperative Phase:** Continuous 5-lead ECG telemetry (leads II and V5 capture $> 80\%$ of ischemic ST shifts), pulse oximetry, and **invasive arterial line** monitoring for severe AS/MS, severe PH, major vascular/thoracic surgery, or frail RCRI $\ge 3$ patients, maintaining $\text{MAP} \ge 60\text{--}65\text{ mmHg}$.
+- **Postoperative Phase (First 48--72 Hours):** Obtain **hs-cTn on POD 1 (24 h) and POD 2 (48 h)** in high-risk patients ($\text{age} \ge 65$ or $\text{RCRI} \ge 1$ undergoing intermediate/high-risk NCS); trigger immediate 12-lead ECG and MINS escalation protocol upon any acute elevation above the 99th percentile URL; verify timely resumption of held antihypertensives, antiplatelets, and anticoagulants prior to ward discharge.
+
+### Dual-Coding Visual Mnemonics
+
+::: {.callout-tip title="Five High-Yield Visual Mnemonics for Perioperative Cardiology Consults"}
+- **Visual Mnemonic 1 — `A-A-A-S-H` Five Active Cardiac Red Lights (Stop Elective Surgery):** Picture a red traffic signal outside the operating room doors flashing five alarms: **A**CS ($< 60$ days), **A**DHF (decompensated), **A**rrhythmia (unstable), **S**evere symptomatic AS/MS, and **H**ypertensive emergency ($\ge 180/110$ *with* organ injury—not asymptomatic 160/95!).
+- **Visual Mnemonic 2 — `POISE = Pressure Off, Ischemic Stroke Ensues`:** Picture a heavy 100 mg metoprolol weight dropped onto a beta-blocker-naive patient on the morning of surgery, slamming the blood pressure needle to the floor and sending a stroke bolt to the brain—anchoring the rule: **continue chronic beta-blockers, never start high-dose acutely**.
+- **Visual Mnemonic 3 — `3-6-12 + Keep the Ace` for Coronary Stents:** Picture a poker hand guarding a metallic coronary stent: **3** months (minimum time-sensitive DES), **6** months (elective CCS DES), **12** months (elective ACS DES), while holding onto the **Ace of Hearts = Aspirin** throughout every surgery.
+- **Visual Mnemonic 4 — `M-I-N-S = Masked Injury, No Symptoms`:** Picture a silent postoperative monitor beeping red (`hs-cTn` spike on POD 1) above a sleeping patient receiving morphine—reminding you that **$> 80\%$ of MINS is painless** and demands **proactive POD 1--2 troponin checks** plus **Aspirin + Statin** (and considering **MANAGE Dabigatran**).
+- **Visual Mnemonic 5 — `Magnet = ICD Shock-Shield, PPM Metronome`:** Picture a horseshoe magnet placed on the chest: over an **ICD**, it raises a *lightning shield* (blocks shocks only, leaves pacing unchanged); over a **pacemaker**, it turns on a *steady metronome* (asynchronous VOO/DOO).
+:::
+
+---
+
+## Landmark Trials, Key Controversies, and Four Algorithmic Pathways {#sec-periop-cardio-evidence}
+
+### Landmark Guidelines and Clinical Trials
+
+| Trial / Guideline | Population & Design | Intervention vs. Comparator | Key Outcome & Quantitative Finding | Clinical Practice Impact |
+| :--- | :--- | :--- | :--- | :--- |
+| **2024 AHA/ACC Perioperative Guideline** [@thompson_2024] | Comprehensive multisociety North American guideline (reaffirmed 2026) | Stepwise algorithm, risk modifiers, DASI, biomarkers, drug & stent rules | Updated urgency definitions ($< 2$ h emergency), formal **DASI $> 34$**, BNP/NT-proBNP step, 3--12 mo DES windows, SGLT2i 3--4 d hold | Primary US framework for modern perioperative cardiovascular consultation |
+| **2022 ESC NCS Guideline** [@halvorsen_2022] | European Society of Cardiology guideline for noncardiac surgery | 3-tier surgical risk + age/CVD biomarker pathway | **Class I** pre-op & POD 1--2 hs-cTn surveillance in age $\ge 65$/CVD for intermediate/high-risk NCS; 1 mo minimum time-sensitive CCS DES | Drives systematic MINS screening and pragmatic European stent timing |
+| **CARP Trial** [@mcfalls_2004_carp] | 510 patients with stable CAD before elective major vascular surgery (RCT) | Preoperative coronary revascularization (PCI/CABG) vs. medical therapy | No reduction in 30-day MI ($12\%$ vs. $14\%$) or 2.7-year mortality ($22\%$ vs. $23\%$) | **Ended routine prophylactic coronary revascularization** solely to clear surgery |
+| **POISE Trial** [@devereaux_2008_poise] | 8,351 patients at CV risk undergoing NCS (RCT) | High-dose ER metoprolol ($100\text{ mg}$ 2--4 h pre-op, $200\text{ mg/d}$) vs. placebo | Reduced MI ($4.2\%$ vs. $5.7\%$) but **doubled stroke ($1.0\%$ vs. $0.5\%$, HR 2.17)** and **raised mortality ($3.1\%$ vs. $2.3\%$, HR 1.33)** | **Class III prohibition** against starting high-dose beta-blockers on day of surgery |
+| **POISE-2 Trial** [@devereaux_2014_poise2] | 10,010 NCS patients (predominantly non-recent-PCI) (RCT) | Perioperative aspirin vs. placebo (and clonidine vs. placebo) | Aspirin gave no death/MI reduction ($7.0\%$ vs. $7.1\%$) and **increased major bleeding ($4.6\%$ vs. $3.8\%$)**; clonidine increased hypotension/cardiac arrest | Do not start aspirin or clonidine de novo for NCS; continue aspirin in prior PCI |
+| **METS Study** [@wijeysundera_2018] | 1,401 adults $\ge 40$ yr before major elective NCS (Prospective cohort) | Subjective clinician METs vs. **DASI** vs. CPET vs. NT-proBNP | Subjective clinician assessment failed to predict 30-day death/MI; **DASI ($\le 34$)** & **NT-proBNP** independently predicted MACE | Replaced guesswork METs estimates with **structured DASI** & natriuretic peptides |
+| **STOP-or-NOT Trial** [@legrand_2024_stopornot] | 2,222 patients on chronic ACEi/ARB for major NCS (JAMA 2024 RCT) | Stop ACEi/ARB 48 h pre-op vs. continue until day of surgery | **Identical 28-day death + major complications ($22\%$ vs. $22\%$)**; more intra-op hypotension when continued ($54\%$ vs. $41\%$) | Individualize: hold 24 h in uncomplicated HTN to curb hypotension; safe to continue in stable HFrEF |
+| **POISE-3 BP Arm** [@marcucci_2023_poise3bp] | 7,490 hypertensive NCS patients (Factorial RCT) | Hypotension-avoidance (hold ACEi/ARB, $\text{MAP} \ge 80$) vs. hypertension-avoidance | **No difference** in 30-day vascular death/nonfatal MI/stroke/arrest ($13.9\%$ vs. $14.0\%$) | Confirms safety of pragmatic BP/RAAS strategies when extreme hypotension is avoided |
+| **VISION Study** [@vision_2017] | 21,842 adults $\ge 45$ yr undergoing inpatient NCS (Prospective cohort) | Protocolized postoperative hs-cTnT surveillance | Peak hs-cTnT strongly predicted 30-day mortality ($\sim 9\text{--}10\%$ in MINS); **$> 90\%$ of MINS had no ischemic symptoms** | Defined **MINS** diagnostic criteria and justified routine post-op troponin screening |
+| **MANAGE Trial** [@devereaux_2018_manage] | 1,754 patients diagnosed with MINS (Lancet 2018 RCT) | Dabigatran $110\text{ mg}$ BID vs. placebo for up to 2 years | Reduced composite major vascular events ($11\%$ vs. $15\%$, HR $0.72$) without excess life-threatening bleeding | Supports **dabigatran 110 mg BID** as an adjunct to ASA + statin in selected low-bleed MINS |
+
+: Landmark guidelines and clinical trials underpinning perioperative cardiovascular medicine. {#tbl-periop-trials .striped .hover tbl-colwidths="[16,18,21,25,20]"}
+
+### Active Clinical Controversies
+
+1. **Continuing vs. Holding ACEi/ARB After STOP-or-NOT (JAMA 2024):** While earlier observational analyses (VISION) urged universal 24-hour RAAS inhibitor cessation, the randomized **STOP-or-NOT** and **POISE-3** trials proved that continuing ACEi/ARB produces no excess 28--30 day mortality, MI, or AKI—only modestly more transient intraoperative hypotension ($54\%$ vs. $41\%$) [@legrand_2024_stopornot; @marcucci_2023_poise3bp]. Contemporary practice therefore individualizes: hold morning ACEi/ARB in uncomplicated hypertension, but feel confident continuing them in stable HFrEF where interruption risks congestion.
+2. **Universal vs. Targeted Postoperative hs-cTn Screening in Resource-Limited Indonesian Hospitals:** The 2022 ESC guideline grants a Class I recommendation for routine pre-op and POD 1--2 hs-cTn screening in all patients aged $\ge 65$ or with CVD undergoing intermediate/high-risk surgery, whereas the 2024 AHA/ACC guideline takes a more selective Class 2b stance [@halvorsen_2022; @thompson_2024]. In Indonesian BPJS hospitals where serial hs-cTn adds claim pressure, prioritizing **high-risk surgery, $\text{RCRI} \ge 2$, known CAD/PAD, or prolonged intraoperative hypotension ($\text{MAP} < 65\text{ mmHg}$)** maximizes lives saved per rupiah spent.
+3. **Dabigatran 110 mg BID in MINS (MANAGE) vs. Postoperative Bleeding Risk:** Although MANAGE demonstrated a $28\%$ relative reduction in major vascular events with dabigatran 110 mg BID, nearly half of trial participants discontinued study drug early and surgeons remain understandably cautious about adding anticoagulation after major gastrointestinal, urologic, or neurosurgical resections. Start with universal **aspirin + high-intensity statin**, and layer dabigatran selectively only after surgical bleeding stability is confirmed [@devereaux_2018_manage].
+4. **Ultra-Short Surgical Timing Windows After Modern DES (1--3 Months vs. 6 Months):** Second- and third-generation thin-strut biodegradable-polymer DES have dramatically shortened strut endothelialization. Consequently, ESC 2022 permits time-sensitive surgery as early as **1 month** after elective CCS PCI, whereas AHA/ACC 2024 favors **$\ge 3$ months** (and 6--12 months for truly elective or ACS PCI). Decisions between 1 and 6 months must be made jointly by the interventional cardiologist, surgeon, and patient based on stent anatomy (left main/bifurcation vs. simple focal lesion) and cancer/surgical urgency [@halvorsen_2022; @thompson_2024].
+
+### Four Core Algorithmic Decision Pathways
+
+```{mermaid}
+%%| label: fig-algo-clearance-2024
+%%| fig-cap: "Algorithm 1: 2024 AHA/ACC stepwise preoperative clearance pathway emphasizing active condition screening, RCRI/DASI stratification, and anti-overtesting stewardship."
+flowchart LR
+    A["Non-Emergent NCS<br/>Screen 5 Active Conditions"] -->|"Any Active Condition"| B["DEFER Elective Surgery<br/>Treat ACS, ADHF, Severe AS,<br/>Arrhythmia, HTN >180/110+TOD"]
+    A -->|"None Active"| C["Estimate Combined Risk<br/>RCRI / MICA + Surgical Tier"]
+    C -->|"Low Risk (<1%)"| D["CLEAR DIRECTLY TO OR<br/>No routine ECG, Echo,<br/>or Stress Testing"]
+    C -->|"Elevated Risk (>=1%)"| E["Assess Functional Capacity<br/>DASI >34 or >=4 METs?"]
+    E -->|"Yes"| F["Proceed to OR + GDMT<br/>No routine stress test (CARP)"]
+    E -->|"No / Unknown"| G["Check NT-proBNP / hs-cTn<br/>Stress test ONLY if result<br/>changes surgical/PCI plan"]
+```
+
+```{mermaid}
+%%| label: fig-algo-stent-gate
+%%| fig-cap: "Algorithm 2: Coronary stent and post-MI surgical timing gate enforcing safe DAPT intervals and perioperative aspirin continuation."
+flowchart LR
+    A["Patient With Coronary Stent<br/>or Recent MI (<12 mo)"] --> B["Identify Index Indication<br/>& Elapsed Time"]
+    B -->|"POBA >=14d or BMS >=30d"| C["Safe Window Reached<br/>Continue Aspirin; Proceed"]
+    B -->|"DES CCS <3mo or ACS <6mo"| D["HIGH STENT THROMBOSIS ZONE<br/>Defer Elective NCS (6-12 mo)<br/>Urgent -> Interv Cardio + Keep ASA"]
+    B -->|"DES CCS >=3-6mo<br/>or ACS >=6-12mo"| E["Proceed With Aspirin Gate<br/>CONTINUE Aspirin Peri-Op<br/>Hold Clop 5d / Tica 3-5d / Pras 7d"]
+    E --> F["Post-Op Recovery<br/>Reload/Resume P2Y12 within 24-48h<br/>If Post-Op STEMI -> Primary PCI!"]
+```
+
+```{mermaid}
+%%| label: fig-algo-morning-drugs-cied
+%%| fig-cap: "Algorithm 3: Morning-of-surgery cardiovascular medication decision tree (including STOP-or-NOT and POISE rules) and operating room CIED magnet protocol."
+flowchart LR
+    A["Morning-of-Surgery<br/>Cardiac Meds & CIED Audit"] --> B["CONTINUE Uninterrupted<br/>Chronic Beta-Blocker, Statin,<br/>Clonidine, CCB, Aspirin (if PCI)"]
+    A --> C["HOLD / NEVER START<br/>NEVER start acute BB (POISE!)<br/>Hold ACEi/ARB 24h if HTN only<br/>(Continue if stable HFrEF)"]
+    A --> D["CIED + Cautery <15 cm<br/>(Above Umbilicus)?"]
+    D -->|"ICD"| E["Tachy-Off or Magnet<br/>(Shocks OFF only; if PPM-dep<br/>MUST reprogram to VOO/DOO!)"]
+    D -->|"Pacemaker-Dependent"| F["Reprogram VOO/DOO or Magnet<br/>Apply External Pads &<br/>Continuous Pleth/ECG"]
+```
+
+```{mermaid}
+%%| label: fig-algo-mins-pathway
+%%| fig-cap: "Algorithm 4: Postoperative MINS surveillance (POD 1--2 hs-cTn), differential exclusion, and secondary prevention escalation pathway."
+flowchart LR
+    A["High-Risk NCS Patient<br/>(Age >=65 or RCRI >=1)<br/>Check hs-cTn H0, POD 1 & 2"] --> B["hs-cTn >99th URL<br/>with Acute Rise?"]
+    B -->|"No"| C["Routine Post-Op Care<br/>Resume held chronic meds"]
+    B -->|"Yes (Often Silent!)"| D["Immediate 12-Lead ECG<br/>Exclude Non-Ischemic Causes<br/>(Sepsis, PE, RVR, ADHF, Bleed)"]
+    D -->|"STE / Refractory Angina"| E["Type 1 Peri-Op MI<br/>Urgent Cardiology / Cath Lab<br/>(NO Fibrinolysis!)"]
+    D -->|"Ischemic Supply-Demand"| F["Confirmed MINS<br/>Fix MAP/HR/Hb (>=8 g/dL)/O2<br/>Start ASA + High-Intensity Statin<br/>Consider Dabigatran 110mg BID"]
+```
+
+---
+
+## Clinical Synthesis and Mastery {#sec-periop-cardio-mastery}
+
+### Five Bedside Perioperative Consultation Cases
+
+#### Case 1: Low-Risk Cataract Surgery With Defensive Over-Testing Request
+
+A 66-year-old man with Type 2 diabetes mellitus (HbA1c 7.1%, on metformin), hypertension, and stable chronic coronary syndrome (remote PCI 4 years ago; currently taking aspirin 80 mg, atorvastatin 40 mg, bisoprolol 2.5 mg, and amlodipine 5 mg) is referred to your internal medicine consult clinic prior to **elective right-eye cataract phacoemulsification** under topical anesthesia. He walks briskly every morning and climbs two flights of stairs effortlessly without angina or dyspnea (DASI score 46). The referring ophthalmologist writes: *"Mohon ACC operasi katarak, lengkapi EKG, ekokardiografi, dan treadmill test."*
+
+::: {.callout-note collapse="true" title="Case 1 Assessment and Management Plan"}
+1. **Direct Clearance Without Additional Testing:** Cataract surgery carries a **low procedural risk ($< 1\%$ 30-day MACE)**, and the patient has **no active cardiac conditions** plus robust functional capacity ($\ge 4\text{ METs}$, DASI $46 > 34$). Under both 2024 AHA/ACC and 2022 ESC guidelines, routine preoperative echocardiography, stress testing, biomarkers, and even routine ECGs are **Class III (no benefit / not indicated)** [@thompson_2024; @halvorsen_2022].
+2. **Medication Plan:** **Continue** aspirin, bisoprolol, atorvastatin, and amlodipine without interruption (topical cataract surgery has minimal bleeding risk; aspirin does not need to be held).
+3. **Constructive Inter-Departmental Communication:** Politely document in the consult note that no echocardiography or treadmill testing is indicated per 2024 AHA/ACC and 2022 ESC guidelines, saving BPJS resources and preventing unnecessary surgical delay.
+:::
+
+#### Case 2: Elective Inguinal Hernia Repair Two Months After NSTEMI Drug-Eluting Stent
+
+A 61-year-old man presents for preoperative consultation before an **elective, non-incarcerated right inguinal herniorrhaphy** scheduled in 10 days. Exactly **2 months ago**, he suffered an NSTEMI treated with a new-generation drug-eluting stent (DES) in the proximal left anterior descending (LAD) artery. He takes aspirin 80 mg, clopidogrel 75 mg, atorvastatin 80 mg, bisoprolol 5 mg, and ramipril 5 mg. The general surgery team asks whether both aspirin and clopidogrel can be stopped 7 days before surgery to minimize groin hematoma.
+
+::: {.callout-note collapse="true" title="Case 2 Assessment and Management Plan"}
+1. **Mandatory Deferral of Elective Surgery:** Stopping DAPT only **2 months** after an **ACS-indicated proximal LAD DES** exposes the patient to catastrophic, often fatal acute stent thrombosis. Because a non-incarcerated inguinal hernia is strictly **elective**, defer surgery until at least **6--12 months** post-ACS PCI (12 months preferred under 2024 AHA/ACC and 2022 ESC) [@thompson_2024; @halvorsen_2022].
+2. **Never Stop Both Antiplatelets Simultaneously:** If the hernia were ever to become acutely incarcerated/strangulated (emergent surgery), **CONTINUE aspirin throughout the perioperative period**, coordinate emergently with interventional cardiology (operate on DAPT if hemostatically feasible, or pause clopidogrel for the shortest possible interval only with aspirin continued), perform the operation at a **PCI-capable center**, and resume clopidogrel within 24--48 hours postoperatively.
+:::
+
+#### Case 3: Night-Before High-Dose Beta-Blocker Loading in a Beta-Blocker-Naive Patient
+
+A 70-year-old woman with hypertension (on amlodipine 10 mg), prior ischemic stroke 3 years ago, and insulin-dependent Type 2 diabetes (RCRI = 3, including planned open abdominal surgery) is scheduled for an elective open laparotomy tomorrow morning at 08:00. She has **never taken a beta-blocker**. Her resting ward blood pressure is $136/80\text{ mmHg}$ and her heart rate is $90\text{ bpm}$ (mild preoperative anxiety). On evening rounds, a junior resident writes an order for **extended-release metoprolol 100 mg orally tonight and 100 mg tomorrow morning 2 hours before incision** "to protect her heart from surgical stress."
+
+::: {.callout-note collapse="true" title="Case 3 Assessment and Management Plan"}
+1. **Cancel the Acute High-Dose Beta-Blocker Order Immediately (Class III Harm):** Initiating high-dose beta-blockade within hours of noncardiac surgery directly replicates the **POISE trial** protocol, which **doubled perioperative ischemic stroke (HR 2.17)** and **increased 30-day all-cause mortality (HR 1.33)** via severe intraoperative hypotension and bradycardia [@devereaux_2008_poise; @thompson_2024].
+2. **Correct Risk-Reduction Strategy:**
+   - If a beta-blocker is newly indicated in a very-high-risk patient, it must be initiated at a low dose and titrated slowly at least **$> 7\text{--}8$ days** prior to surgery—never loaded the night before.
+   - Ensure she is on a **statin** (continue/initiate for ASCVD/stroke/DM), verify SGLT2i hold if applicable, alert anesthesia to maintain intraoperative $\text{MAP} \ge 65\text{ mmHg}$, and schedule **postoperative hs-cTn surveillance on POD 1 and POD 2** given her RCRI of 3.
+:::
+
+#### Case 4: Asymptomatic Postoperative Troponin Rise After Hip Hemiarthroplasty (MINS)
+
+A 72-year-old man with hypertension, peripheral artery disease, and Stage 3a CKD (RCRI = 1 for vascular/risk profile; age $\ge 65$) undergoes hip hemiarthroplasty for a femoral neck fracture. Intraoperatively, he experienced 20 minutes of hypotension ($\text{MAP}\ 56\text{ mmHg}$). On **POD 1**, he is comfortable on scheduled paracetamol and low-dose IV morphine, reporting **no chest pain or dyspnea**. Vital signs: BP $126/74\text{ mmHg}$, HR $88\text{ bpm}$, $SpO_2\ 96\%$ on room air, afebrile, Hb $10.2\text{ g/dL}$. Routine postoperative surveillance reveals **hs-cTnT $58\text{ ng/L}$** (preoperative baseline was **$11\text{ ng/L}$**; 99th percentile URL $14\text{ ng/L}$). A 12-lead ECG demonstrates new $0.5\text{ mm}$ horizontal ST-segment depression in leads V4--V6.
+
+::: {.callout-note collapse="true" title="Case 4 Assessment and Management Plan"}
+1. **Diagnosis:** **Myocardial Injury After Noncardiac Surgery (MINS)** (absolute hs-cTnT delta $= +47\text{ ng/L}$, meeting VISION ischemic criteria, with dynamic non-STE ischemic ECG changes masked clinically by postoperative analgesia) [@vision_2017].
+2. **Immediate Bedside Actions:**
+   - Exclude non-ischemic causes (sepsis, PE, acute decompensated HF, active severe hemorrhage) and repeat serial hs-cTnT + ECG to verify no evolution to Type 1 STEMI.
+   - Maintain $\text{MAP} \ge 65\text{ mmHg}$, avoid tachycardia and hypoxia, and monitor hemoglobin (transfusion not needed at Hb $10.2\text{ g/dL}$).
+3. **Evidence-Based Secondary Prevention:**
+   - Confirm orthopedic hemostasis with the surgeon and initiate **aspirin 80--100 mg daily** plus **high-intensity statin** (e.g., atorvastatin 40--80 mg daily).
+   - Once surgical bleeding risk has stabilized (and after confirming $\text{CrCl} > 30\text{ mL/min}$), evaluate adding **dabigatran 110 mg BID** per the **MANAGE trial** [@devereaux_2018_manage], and arrange post-discharge cardiology follow-up with transthoracic echocardiography.
+:::
+
+#### Case 5: Asymptomatic Ward Hypertension (162/96 mmHg) Before Laparoscopic Cholecystectomy
+
+A 64-year-old woman with a 10-year history of essential hypertension (normally taking amlodipine 10 mg and candesartan 16 mg) is admitted for elective laparoscopic cholecystectomy tomorrow morning. Her functional capacity is excellent ($\ge 4\text{ METs}$), and she has no CAD, heart failure, diabetes, or CKD ($\text{RCRI} = 0$). On pre-op ward check, her blood pressure is **$162/96\text{ mmHg}$** (repeated twice). She has no headache, chest pain, dyspnea, neurological deficit, or AKI, and her ECG is normal. The surgical ward asks if tomorrow's operation must be canceled until her BP is $< 130/80\text{ mmHg}$.
+
+::: {.callout-note collapse="true" title="Case 5 Assessment and Management Plan"}
+1. **Do NOT Delay or Cancel Surgery:** Both 2022 ESC (Class III against deferral) and 2024 AHA/ACC guidelines explicitly state that **chronic stage 1 or stage 2 hypertension ($\text{BP} < 180/110\text{ mmHg}$) without acute target-organ damage is NOT an indication to postpone elective noncardiac surgery** [@halvorsen_2022; @thompson_2024].
+2. **Rational Morning Medication Plan:**
+   - **Continue** her oral **amlodipine 10 mg** on the morning of surgery with a sip of water.
+   - **Hold candesartan** on the morning of surgery (prescribed purely for hypertension; holding reduces intraoperative vasoplegic hypotension while remaining neutral on MACE per STOP-or-NOT [@legrand_2024_stopornot]).
+   - Do **not** administer aggressive IV antihypertensives (or sublingual nifedipine!) to chase an asymptomatic BP of 162/96 mmHg, as precipitous blood pressure drops invite intraoperative watershed ischemia. Restart candesartan postoperatively once oral intake resumes and BP is stable.
+:::
+
+---
+
+### Ten-Domain Perioperative Cardiology Safety Checklist
+
+| Domain | Actionable Bedside Verification |
+| :--- | :--- |
+| **1. Surgical Urgency Gate** | Classify accurately: Emergency ($< 2$ h $\rightarrow$ OR immediately), Urgent (2--24 h), Time-Sensitive ($\le 3$ mo), or Elective. |
+| **2. Five Active Cardiac Red Flags** | Defer elective NCS for ACS ($< 60$ d), ADHF, unstable arrhythmia, severe symptomatic AS/MS, or HTN emergency ($\ge 180/110$ + TOD). |
+| **3. Anti-Overtesting Discipline** | Refuse routine ECG, Echo, CXR, and stress testing in low-risk ($< 1\%$) surgery or stable patients with DASI $> 34$ / $\ge 4\text{ METs}$. |
+| **4. Quantitative Risk & Modifiers** | Calculate RCRI / NSQIP MICA and explicitly document 2024 modifiers: frailty, severe VHD, PH, recent PCI/CABG, and CIED. |
+| **5. Stent Timing & Aspirin Rule** | Respect safe DAPT windows (CCS DES 3--6 mo; ACS DES 6--12 mo; BMS 30 d; POBA 14 d) and **continue aspirin** in all stented patients. |
+| **6. Beta-Blocker & Statin Rule** | **Continue** chronic beta-blockers and statins; **never** start acute high-dose beta-blockers on the day of surgery (POISE). |
+| **7. RAASi & Clonidine Nuance** | Hold ACEi/ARB 24 h in uncomplicated HTN (or continue in stable HFrEF per STOP-or-NOT); **never stop chronic clonidine** abruptly. |
+| **8. Valvular & HTN Boundaries** | Do **not** cancel elective NCS for asymptomatic BP $< 180/110$; avoid single-shot spinal vasodilation in severe AS or HCM (use phenylephrine!). |
+| **9. CIED & Magnet Safety** | Verify CIED interrogation; remember a magnet disables **ICD shocks only** (pacemaker-dependent ICDs require formal VOO/DOO reprogramming!). |
+| **10. MINS POD 1--2 Surveillance** | Order hs-cTn H0, POD 1, and POD 2 in high-risk intermediate/high-risk NCS; treat confirmed MINS with **Aspirin + High-Intensity Statin** (+ consider Dabigatran 110 mg BID per MANAGE). |
+
+: Ten-domain perioperative cardiology safety checklist for ward and OR consultation. {#tbl-10domain-periop-checklist .striped .hover tbl-colwidths="[26,74]"}
+
+---
+
+### Board-Style Single-Best-Answer (SBA) Questions (ABIM / PAPDI)
+
+**Question 1.** A 68-year-old man with hypertension, T2DM on oral metformin, and prior NSTEMI (4 years ago) is scheduled for elective open right hemicolectomy. He has no history of heart failure or stroke, and his serum creatinine is $1.3\text{ mg/dL}$. He climbs two flights of stairs effortlessly (DASI score 41). Which preoperative test is most strongly recommended *against* (Class III — no benefit) by the 2024 AHA/ACC guideline?
+
+- A. Baseline 12-lead ECG
+- B. Preoperative hemoglobin and serum creatinine
+- C. Pharmacologic nuclear myocardial perfusion stress test
+- D. Postoperative hs-cTn surveillance on POD 1 and POD 2
+- E. Medication reconciliation confirming chronic beta-blocker and statin continuation
+
+::: {.callout-tip collapse="true" title="Answer & Rationale — Question 1"}
+**Correct Answer: C.** In an asymptomatic patient with stable CAD and good functional capacity ($\ge 4\text{ METs}$ / $\text{DASI} > 34$), routine preoperative noninvasive stress testing is **Class III (no benefit)** because it does not improve outcomes and risks harmful delays or futile prophylactic revascularization (CARP trial) [@mcfalls_2004_carp; @thompson_2024].
+:::
+
+**Question 2.** A 62-year-old man underwent PCI with a contemporary drug-eluting stent in the proximal RCA **7 weeks ago** for an acute NSTEMI. He is taking aspirin 80 mg and ticagrelor 90 mg BID. He is now referred for an **elective** laparoscopic repair of a painless, reducible umbilical hernia. What is the most appropriate recommendation?
+
+- A. Proceed next week; stop both aspirin and ticagrelor 5 days before surgery
+- B. Proceed next week; continue aspirin and hold ticagrelor for 3 days
+- C. Defer elective hernia repair until at least **6--12 months** after his ACS PCI
+- D. Switch ticagrelor to enoxaparin bridging and proceed next week
+- E. Order a dobutamine stress echocardiogram; if negative, proceed immediately off DAPT
+
+::: {.callout-tip collapse="true" title="Answer & Rationale — Question 2"}
+**Correct Answer: C.** Following DES implantation for an **acute coronary syndrome**, elective noncardiac surgery must be deferred for **12 months** (minimum 3--6 months only for urgent/time-sensitive operations such as malignancy) [@thompson_2024; @halvorsen_2022]. Heparin/enoxaparin bridging does *not* protect against platelet-mediated coronary stent thrombosis.
+:::
+
+**Question 3.** A 71-year-old man with peripheral artery disease, RCRI = 2, and no prior beta-blocker use is scheduled for open abdominal aortic aneurysm repair in 12 hours. To reduce perioperative cardiac risk, a trainee proposes starting extended-release metoprolol 100 mg orally 3 hours prior to induction. Which clinical outcome significantly *increased* with this exact regimen in the POISE randomized trial?
+
+- A. Postoperative surgical site infection
+- B. Perioperative ischemic stroke and 30-day all-cause mortality
+- C. Postoperative atrial fibrillation
+- D. Postoperative hypertensive crisis
+- E. Deep vein thrombosis
+
+::: {.callout-tip collapse="true" title="Answer & Rationale — Question 3"}
+**Correct Answer: B.** In the **POISE trial** ($n = 8,351$), acute preoperative initiation of high-dose extended-release metoprolol reduced nonfatal MI but significantly increased clinically significant hypotension, bradycardia, **stroke (HR 2.17)**, and **total 30-day mortality (HR 1.33)** [@devereaux_2008_poise].
+:::
+
+**Question 4.** A 67-year-old man with chronic hypertension (LVEF 60%, no heart failure) taking chronic ramipril 10 mg daily is scheduled for major abdominal surgery. Based on the **STOP-or-NOT randomized clinical trial (JAMA 2024)**, how does continuing ramipril until the day of surgery compare with stopping it 48 hours preoperatively?
+
+- A. Continuing ramipril significantly increased 28-day all-cause mortality
+- B. Continuing ramipril significantly reduced 28-day MINS and acute kidney injury
+- C. Stopping vs. continuing yielded **identical 28-day mortality and major postoperative complications**, though continuation increased intraoperative hypotension
+- D. Stopping ramipril caused a 3-fold surge in perioperative stroke
+- E. Continuing ramipril is Class III contraindicated in all patients
+
+::: {.callout-tip collapse="true" title="Answer & Rationale — Question 4"}
+**Correct Answer: C.** In **STOP-or-NOT** ($n = 2,222$), the composite of 28-day all-cause mortality and major postoperative complications was identical ($22\%$ vs. $22\%$) between continuation and discontinuation, while intraoperative hypotension occurred more frequently in the continuation group ($54\%$ vs. $41\%$) [@legrand_2024_stopornot]. Thus, holding 24 h pre-op remains reasonable for uncomplicated HTN, whereas continuing is reasonable in stable HFrEF.
+:::
+
+**Question 5.** A 75-year-old man with ischemic cardiomyopathy (LVEF 25%) and complete heart block has a dual-chamber **ICD** programmed DDDR (he is **100% pacemaker-dependent** with no underlying escape rhythm). He requires an urgent open right-upper-quadrant laparotomy (above the umbilicus) using monopolar electrocautery. An anesthesia resident suggests simply taping a **clinical magnet** over the ICD generator during surgery to handle both pacing and shocks. Why is this plan potentially lethal?
+
+- A. A magnet permanently drains the ICD battery within 30 minutes
+- B. A magnet over an ICD disables tachycardia shocks **only** and **does NOT convert pacing to asynchronous mode**, leaving a pacemaker-dependent patient vulnerable to EMI oversensing and asystole
+- C. A magnet increases the risk of ventricular fibrillation during electrocautery
+- D. A magnet triggers immediate inappropriate defibrillation shocks
+- E. Magnets have no effect on modern ICDs
+
+::: {.callout-tip collapse="true" title="Answer & Rationale — Question 5"}
+**Correct Answer: B.** Placing a magnet over an **ICD** suspends anti-tachycardia therapies (shocks/ATP) **without** altering bradycardia pacing mode [@crossley_2011_hrs; @glikson_2021]. Because this patient is **pacemaker-dependent** undergoing above-umbilicus monopolar cautery, he requires formal **preoperative device reprogramming** to asynchronous pacing (VOO/DOO) plus tachy-therapy suspension, alongside external pacing/defibrillation pads.
+:::
+
+**Question 6.** A 74-year-old woman with **asymptomatic severe aortic stenosis** ($\text{AVA}\ 0.75\text{ cm}^2$, mean gradient $48\text{ mmHg}$, LVEF $62\%$) undergoes urgent sigmoid resection for obstructing colon carcinoma. Immediately after anesthetic induction, her blood pressure drops from $134/76\text{ mmHg}$ to $78/42\text{ mmHg}$ with sinus tachycardia at $118\text{ bpm}$ and new ST-segment depression on telemetry. Which intravenous agent is the optimal immediate first-line hemodynamic rescue?
+
+- A. Intravenous nitroglycerin infusion
+- B. Intravenous dobutamine infusion
+- C. Intravenous **phenylephrine** bolus/infusion
+- D. Intravenous hydralazine 10 mg
+- E. Intravenous furosemide 40 mg
+
+::: {.callout-tip collapse="true" title="Answer & Rationale — Question 6"}
+**Correct Answer: C.** In severe aortic stenosis, sudden systemic hypotension collapses aortic diastolic pressure and coronary perfusion pressure ($\text{CPP} = \text{DBP} - \text{LVEDP}$), triggering subendocardial ischemia. **Phenylephrine** (pure $\alpha_1$-agonist) immediately restores SVR and aortic diastolic pressure while reflexively slowing heart rate—preserving diastolic filling and coronary perfusion. Vasodilators (nitroglycerin, hydralazine) and $\beta$-agonists (dobutamine) worsen hypotension/tachycardia and can precipitate cardiac arrest.
+:::
+
+**Question 7.** A 69-year-old man with chronic hypertension controlled on amlodipine 10 mg and **clonidine 0.1 mg three times daily** is scheduled for elective total knee arthroplasty tomorrow morning. Which perioperative instruction regarding clonidine is correct?
+
+- A. Hold clonidine for 48 hours before surgery to avoid intraoperative bradycardia
+- B. Hold clonidine on the morning of surgery and restart on POD 2
+- C. **Continue chronic clonidine** through the perioperative period to prevent severe rebound hypertension
+- D. Double the clonidine dose on the morning of surgery for myocardial protection
+- E. Substitute oral clonidine with sublingual nifedipine on the morning of surgery
+
+::: {.callout-tip collapse="true" title="Answer & Rationale — Question 7"}
+**Correct Answer: C.** While de novo clonidine should **never** be initiated perioperatively (POISE-2 demonstrated excess hypotension and nonfatal cardiac arrest), patients already taking chronic clonidine must **continue** it without abrupt interruption to avoid severe central sympathetic **rebound hypertensive crisis** [@thompson_2024].
+:::
+
+**Question 8.** A 70-year-old woman (RCRI = 2) undergoes elective open colectomy. Her preoperative hs-cTnT was $10\text{ ng/L}$ (99th percentile URL $14\text{ ng/L}$). On POD 1, she has **no chest pain or dyspnea** (receiving IV opioids), HR $86\text{ bpm}$, BP $128/76\text{ mmHg}$, Hb $10.6\text{ g/dL}$, afebrile, and normal chest exam. Surveillance hs-cTnT returns at **$52\text{ ng/L}$** ($\Delta = +42\text{ ng/L}$). ECG shows no ST elevation. Sepsis, PE, and ADHF are excluded. Which management plan is best supported by VISION and MANAGE?
+
+- A. Reassure and discharge without new therapy because she has no chest pain
+- B. Initiate intravenous thrombolysis immediately
+- C. Confirm surgical hemostasis, start **aspirin + high-intensity statin**, and evaluate adding **dabigatran 110 mg twice daily** once bleeding risk is low
+- D. Perform emergent coronary artery bypass grafting
+- E. Start high-dose oral ibuprofen for anti-inflammatory plaque stabilization
+
+::: {.callout-tip collapse="true" title="Answer & Rationale — Question 8"}
+**Correct Answer: C.** Over 80--90% of **MINS** episodes are clinically silent under postoperative analgesia, yet carry high 30-day mortality [@vision_2017]. Secondary prevention with **aspirin + high-intensity statin** is foundational, and the **MANAGE trial** showed that **dabigatran 110 mg BID** significantly lowers major vascular events in eligible MINS patients [@devereaux_2018_manage]. Fibrinolysis and NSAIDs are contraindicated.
+:::
+
+**Question 9.** A 63-year-old man with stable two-vessel coronary artery disease (75% mid-LAD and 80% mid-RCA stenoses on angiography 8 months ago; no left main disease, LVEF 58%, minimal CCS Class I exertional angina) is scheduled for elective open infrarenal abdominal aortic aneurysm repair. He is adherent to aspirin, atorvastatin 80 mg, and bisoprolol 5 mg. Based on the **CARP trial**, what is the most appropriate preoperative coronary strategy?
+
+- A. Perform prophylactic multivessel PCI 2 weeks prior to aneurysm repair
+- B. Perform prophylactic CABG prior to aneurysm repair
+- C. Proceed with aneurysm repair on **optimal medical therapy without prophylactic coronary revascularization**
+- D. Perform prophylactic balloon angioplasty of the mid-LAD lesion only
+- E. Cancel abdominal aortic aneurysm repair permanently
+
+::: {.callout-tip collapse="true" title="Answer & Rationale — Question 9"}
+**Correct Answer: C.** The **CARP randomized trial** demonstrated that prophylactic coronary revascularization (PCI or CABG) before elective major vascular surgery provides **zero reduction** in 30-day MI or long-term mortality in patients with stable CAD excluding left main stenosis $> 50\%$, severe LV dysfunction ($\text{LVEF} < 20\%$), or severe AS [@mcfalls_2004_carp; @thompson_2024].
+:::
+
+---
+
+### Core Reference Textbooks and Guidelines
+
+| Resource Category | Key Citation | Primary Chapter Application |
+| :--- | :--- | :--- |
+| **Perioperative Guidelines** | 2024 AHA/ACC Perioperative CV Management Guideline [@thompson_2024]; 2022 ESC Non-Cardiac Surgery Guideline [@halvorsen_2022]; Cohn 2025 CCJM Clinical Review [@cohn_2025] | Stepwise clearance algorithm, DASI/biomarkers, stent windows, drug management, MINS surveillance |
+| **Coronary & Valvular Guidelines** | 2023 ESC ACS [@byrne_2023]; 2025 ACC/AHA ACS [@rao_2025]; 2024 ESC CCS [@vrints_2024]; 2021 ESC/EACTS VHD [@vahanian_2022] | Independent revascularization indications, DAPT kinetics, severe AS/MS perioperative management |
+| **Heart Failure, Devices & Anesthesia** | 2021/2023 ESC HF [@mcdonagh_2021; @mcdonagh_2023]; 2021 ESC Pacing/CRT [@glikson_2021]; HRS/ASA CIED Consensus [@crossley_2011_hrs]; ASRA Regional Anesthesia [@horlocker_2018] | HFrEF RAAS governance, CIED magnet vs. reprogramming rules, neuraxial antithrombotic spacing |
+| **Pathophysiology & Transfusion/Antithrombotics** | Lilly's *Pathophysiology of Heart Disease* [@lilly_2021]; *Harrison's Principles of Internal Medicine* [@harrison_2022]; Marino's *The ICU Book* [@marino]; MINT Trial [@carson_2023]; ACG-CAG Guidance [@abraham_2022] | Supply--demand MINS physiology, AS CPP hemodynamics, ischemic transfusion threshold, periprocedural bleeding |
+
+: Core textbooks and clinical practice guidelines anchoring perioperative cardiovascular medicine. {#tbl-periop-cardio-references .striped .hover tbl-colwidths="[24,38,38]"}
+
+::: {.callout-tip title="Dual Coding & Spaced Repetition Mastery Strategy"}
+To turn perioperative cardiology consultation into a rapid, error-proof ward reflex:
+
+1. **Redraw the Two Core Risk Curves From Memory (Day 1 & Day 7):** Sketch `@fig-rcri-mace-mins` (linking RCRI 0, 1, 2, $\ge 3$ to 3.9%, 6.0%, 10.1%, and 15.0% MACE and the RCRI $\ge 1$ MINS surveillance threshold) alongside `@fig-stent-thrombosis-decay` (marking the **3-month**, **6-month**, and **12-month** DES windows).
+2. **Drill High-Stakes Binary Gates (Day 3 & Day 14):** Recall without notes the **5 Active Cardiac Conditions (`A-A-A-S-H`)**, the **P2Y12 hold windows** (clopidogrel 5 d, ticagrelor 3--5 d, prasugrel 7 d) while **keeping Aspirin**, the **POISE** prohibition against acute day-of-surgery beta-blockers, the **STOP-or-NOT** nuance for ACEi/ARB, and the **ICD vs. Pacemaker magnet distinction**.
+3. **Audit Your Own Consult Notes (Day 30):** On your next five hospital "ACC Operasi" consults, apply the 4 worked bedside equations (RCRI, DASI $\le 34$, MINS hs-cTn delta, and AS CPP audit) and verify that zero low-risk cataract/hernia patients receive wasteful stress tests or echocardiograms.
+:::

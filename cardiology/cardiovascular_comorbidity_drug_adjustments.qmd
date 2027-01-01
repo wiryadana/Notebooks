@@ -1,0 +1,968 @@
+# Systemic Drug Adjustments in Cardiovascular Comorbidities: Renal/Hepatic Cardiac Dosing, Drugs That Cause or Exacerbate HFrEF, QTcF Prolongation (Tisdale Score), and Fatal Cardiac Drug Interactions {#sec-cardiovascular-drug-adjustments}
+
+::: {.callout-note title="Four Strategic Bedside Questions Before Writing Any Prescription for a Cardiac Patient"}
+1. **Have I scrubbed the medication list of every HFrEF-exacerbating drug?** Before finalizing admission or discharge orders in any patient with heart failure with reduced ejection fraction ($\text{LVEF} \le 40\%$), actively hunt for and remove **NSAIDs/COX-2 inhibitors**, **non-dihydropyridine CCBs (diltiazem, verapamil)**, **thiazolidinediones (pioglitazone)**, **Class IC antiarrhythmics (flecainide, propafenone) or dronedarone**, **saxagliptin**, **cilostazol**, **itraconazole**, **high-sodium effervescent tablets**, and **sympathomimetic decongestants**.
+2. **Did I explicitly ask about PDE5 inhibitors before ordering sublingual or IV nitrates?** Never administer **isosorbide dinitrate (ISDN)** or **nitroglycerin** in the emergency department for chest pain or acute pulmonary edema without directly asking—privately and non-judgmentally—whether the patient ingested **sildenafil or vardenafil within 24 hours** or **tadalafil within 48 hours**.
+3. **Have I checked the baseline ECG QTcF and serum $\text{K}^+/\text{Mg}^{2+}$ before stacking QT-prolonging drugs?** Prior to ordering **levofloxacin, macrolides, azole antifungals, IV ondansetron, domperidone, IV haloperidol, amiodarone, or DR-TB agents (bedaquiline, clofazimine, delamanid)**, compute the **Fridericia QTcF** (applying the **Bogossian correction** in LBBB or paced rhythms), calculate the **Tisdale score**, and enforce the hard-stop ceiling ($\text{QTcF} > 500\text{ ms}$ or $\Delta\text{QTcF} > 60\text{ ms}$) alongside proactive repletion of $\text{K}^+ > 4.0\text{ mEq/L}$ and $\text{Mg}^{2+} > 2.0\text{ mg/dL}$.
+4. **Have I executed proactive dose cuts or safe substitutions for high-risk cardiac CYP/P-gp interactions?** Starting **amiodarone** mandates cutting **digoxin by 50%**, cutting **warfarin by 30--50%**, and capping **simvastatin at $\le 20\text{ mg/day}$** (or switching to rosuvastatin/pravastatin); prescribing **clopidogrel** requires **pantoprazole** rather than omeprazole; and pairing a **statin** with a fibrate strictly forbids **gemfibrozil** in favor of **fenofibrate**.
+:::
+
+Modern cardiovascular patients rarely present with a single organ pathology. The typical inpatient on an Indonesian internal medicine ward or intensive cardiac care unit (ICCU) simultaneously carries ischemic heart disease, HFrEF, atrial fibrillation, stage G3b--G4 chronic kidney disease (CKD), type 2 diabetes, or cirrhosis—and leaves each clinic visit with a growing stack of prescriptions from multiple specialists. When adverse cardiac events occur in this population, they are frequently not the inevitable progression of structural heart disease, but rather **preventable iatrogenic pharmacology**: a non-steroidal anti-inflammatory drug prescribed for knee osteoarthritis precipitating flash pulmonary edema, an intravenous bolus of diltiazem pushing an undiagnosed HFrEF patient into cardiogenic shock, or a routine combination of levofloxacin, ondansetron, and domperidone igniting *Torsades de Pointes* in a hypokalemic elder.
+
+This chapter serves as a bedside medication-reconciliation manual for cardiovascular multimorbidity, symmetrically structured alongside the renal, hepatic, pulmonary, hematologic, and endocrine drug-adjustment guides in this textbook. To avoid duplication, foundational vasopressor, inotrope, antiarrhythmic, and GDMT pharmacology are covered in the cardiovascular pharmacology chapter (`cardiology/cardiovascular_pharmacology.qmd`); amiodarone-induced thyrotoxicosis (AIT type 1 vs. type 2) is detailed in the endocrine drug-adjustment chapter (`endocrinology/endocrine_comorbidity_drug_adjustments.qmd`); beta-blocker selection in asthma/COPD and the complete 12-class rifampicin induction matrix appear in the pulmonary chapter (`respirology/pulmonary_comorbidity_drug_adjustments.qmd`); anticoagulation in thrombocytopenia, extreme obesity, and G6PD deficiency resides in the hematology chapter (`hematology/hematologic_comorbidity_drug_adjustments.qmd`); and anthracycline/targeted-therapy cardiotoxicity is addressed in cardio-oncology (`cardiology/cardio_oncology.qmd`). Here, we focus relentlessly on four high-stakes domains: **(1) cardiac drug dosing in advanced CKD and cirrhosis, (2) the AHA HFrEF contraindication matrix, (3) inpatient QTcF surveillance and Tisdale risk mitigation, and (4) fatal cardiovascular drug--drug interactions.**
+
+---
+
+## Pharmacokinetic & Electrophysiologic Foundations of hERG Channel Blockade, Negative Inotropy in HFrEF, and CYP3A4/P-gp/CYP2C19 Cascades {#sec-cardiac-ddi-foundations}
+
+Safe prescribing in cardiovascular disease begins by recognizing that fatal drug adverse events follow predictable molecular cascades rather than random bad luck [@lilly_2021; @harrison_2022]. Four mechanistic pillars govern virtually every catastrophic prescription error encountered on the medical ward.
+
+### Phase 3 Repolarization, hERG ($I_{\text{Kr}}$) Blockade, and *Torsades de Pointes*
+
+Ventricular action potential duration (APD) is governed by a finely balanced tug-of-war between inward depolarizing currents ($I_{\text{Na}}$ and L-type $I_{\text{Ca}}$) and outward repolarizing potassium currents—principally the **rapid delayed rectifier potassium current ($I_{\text{Kr}}$)** encoded by the *human ether-à-go-go-related gene* (**hERG**, *KCNH2*) and the slow delayed rectifier current ($I_{\text{Ks}}$) [@lilly_2021; @tisdale_2020_aha]. Because the inner pore cavity of the hERG channel is unusually wide and lined with aromatic amino acid residues (Tyr652 and Phe656), a remarkably diverse array of structurally unrelated non-cardiac medications—macrolides, fluoroquinolones, azole antifungals, antipsychotics, antiemetics, and antituberculosis agents—bind inside the channel vestibule and physically obstruct outward $\text{K}^+$ efflux.
+
+When $I_{\text{Kr}}$ is blocked, **phase 3 repolarization is delayed**, stretching the surface ECG QT interval. Prolonged plateau duration creates a permissive voltage window in which L-type calcium channels recover from inactivation and reopen prematurely, generating depolarizing membrane oscillations termed **early afterdepolarizations (EADs)** [@tisdale_2020_aha; @zeppenfeld_2022]. Because mid-myocardial M cells have intrinsically weaker $I_{\text{Ks}}$ reserve than epicardial or endocardial cells, drug-induced $I_{\text{Kr}}$ blockade amplifies **transmural dispersion of repolarization**. When an EAD reaches threshold potential during this vulnerable window—typically following a **short--long--short (pause-dependent)** R--R sequence triggered by a premature ventricular contraction—it initiates polymorphic reentrant excitation manifesting on telemetry as **Torsades de Pointes (TdP)**.
+
+Four clinical amplifiers dramatically lower the "repolarization reserve" required to trigger TdP:
+
+- **Hypokalemia ($\text{K}^+ \le 3.5\text{ mEq/L}$):** Paradoxically, lower extracellular $\text{K}^+$ accelerates inactivation of the hERG channel and enhances drug binding to the channel pore, simultaneously reducing $I_{\text{Kr}}$ conductance and deepening QT prolongation [@tisdale_2020_aha].
+- **Hypomagnesemia ($\text{Mg}^{2+} < 1.8\text{ mg/dL}$):** Magnesium functions as a physiological blocker of inward L-type $\text{Ca}^{2+}$ channels during late phase 2/phase 3; magnesium depletion removes this brake, permitting unopposed EAD generation.
+- **Bradycardia and Pauses:** Most $I_{\text{Kr}}$-blocking drugs exhibit **reverse use-dependence**—they prolong APD far more profoundly at slow heart rates than during tachycardia. Complete AV block, sinus bradycardia, or post-ectopic pauses markedly magnify TdP risk.
+- **Female Sex:** Testosterone upregulates $I_{\text{Kr}}$ and $I_{\text{Ks}}$ channel expression; consequently, post-pubertal women possess a longer baseline QTc (by ~10--15 ms) and roughly **twice the risk** of drug-induced TdP compared with men [@tisdale_2013; @tisdale_2020_aha].
+
+### Hemodynamic Decompensation in HFrEF: Prostaglandin Blockade and L-Type Calcium Channel Suppression
+
+The failing left ventricle ($\text{LVEF} \le 40\%$) operates on the flat, exhausted portion of the Frank--Starling curve and relies heavily on compensatory sympathetic drive, renal prostaglandin-mediated afferent arteriolar vasodilation, and carefully titrated preload [@lilly_2021; @page_2016]. Exogenous drugs destabilize this equilibrium through two dominant pathways:
+
+1. **Renal Prostaglandin Inhibition and Volume Expansion (NSAIDs, COX-2 Inhibitors, TZDs, and High-Sodium Formulations):** Under low-cardiac-output states, intense angiotensin II and norepinephrine release constrict the renal vasculature; glomerular perfusion is preserved only because locally synthesized **prostaglandins ($\text{PGE}_2$, $\text{PGI}_2$)** dilate the **afferent arteriole**. Non-steroidal anti-inflammatory drugs (NSAIDs) and selective COX-2 inhibitors abolish this vasodilatory shield, abruptly lowering GFR, increasing systemic vascular resistance (afterload), promoting proximal tubular sodium and water reabsorption, and directly antagonizing loop diuretic natriuresis [@page_2016; @lapi_2013]. Similarly, thiazolidinediones (pioglitazone) activate collecting-duct **PPAR-$\gamma$ receptors**, upregulating epithelial sodium channels (ENaC) and driving refractory plasma volume expansion.
+2. **Direct Negative Inotropy (Non-DHP CCBs, Class IC Antiarrhythmics, and Itraconazole):** Excitation--contraction coupling depends on calcium influx through sarcolemmal **L-type voltage-gated $\text{Ca}^{2+}$ channels** during phase 2 to trigger sarcoplasmic reticulum $\text{Ca}^{2+}$ release. **Verapamil** and **diltiazem** avidly bind cardiac L-type $\text{Ca}^{2+}$ channels, directly depressing myocardial contractility and stroke volume while failing to produce the offsetting peripheral arterial vasodilation seen with dihydropyridines (amlodipine, felodipine). In a ventricle with severely depressed systolic reserve, this negative inotropic hit precipitates rapid rises in left ventricular end-diastolic pressure, acute pulmonary edema, or cardiogenic shock [@page_2016; @mcdonagh_2021].
+
+### Prodrug Bioactivation via CYP2C19 and Dual CYP3A4 / P-gp / OATP1B1 Inhibition Cascades
+
+Cardiovascular polypharmacy is uniquely vulnerable to metabolic bottlenecks because narrow-therapeutic-index drugs share a small cluster of hepatic enzymes and membrane transporters [@wiggins_2016; @steffel_2021_ehra]:
+
+- **CYP2C19 Prodrug Activation (Clopidogrel):** Clopidogrel is an inactive thienopyridine prodrug; roughly 85% is hydrolyzed by esterases into an inactive carboxylic acid derivative, leaving only 15% to undergo **two-step hepatic oxidation** to its active thiol metabolite—a pathway critically dependent on **CYP2C19**. Proton pump inhibitors that potently inhibit CYP2C19 (**omeprazole** and **esomeprazole**) reduce generation of the active metabolite and blunt P2Y12 platelet inhibition, whereas **pantoprazole** and **rabeprazole** exert negligible CYP2C19 inhibition [@byrne_2023].
+- **Dual CYP3A4 and P-gp Inhibition (Amiodarone, Diltiazem, Verapamil, Macrolides, and Azoles):** **P-glycoprotein (P-gp)** is an ATP-dependent efflux pump lining enterocytes, hepatocytes, and renal proximal tubular cells that actively extrudes digoxin and direct oral anticoagulants (DOACs) back into the gut lumen or urine. Meanwhile, **CYP3A4** clears lipophilic statins (**simvastatin, lovastatin**, and to a lesser extent **atorvastatin**), **apixaban**, **rivaroxaban**, **ticagrelor**, and **tacrolimus**. When a dual inhibitor such as amiodarone, diltiazem, verapamil, clarithromycin, or itraconazole is introduced, oral bioavailability surges and systemic clearance collapses—producing multi-fold area-under-the-curve (AUC) spikes that culminate in digoxin toxicity, major hemorrhage, or fulminant rhabdomyolysis [@wiggins_2016; @steffel_2021_ehra].
+- **OATP1B1 and UGT1A1 Blockade (Gemfibrozil and Cyclosporine):** Even statins that bypass CYP3A4 (**rosuvastatin, pravastatin, pitavastatin**) require the hepatic uptake transporter **OATP1B1** to enter hepatocytes and glucuronidation (**UGT1A1/1A3**) for clearance. **Gemfibrozil** potently inhibits both OATP1B1 and statin glucuronidation (unlike **fenofibrate**), explaining why gemfibrozil increases systemic exposure across virtually every statin class and carries an extreme risk of fatal rhabdomyolysis [@wiggins_2016].
+
+```{r}
+#| label: fig-tisdale-risk-tiers
+#| fig-cap: "Validated inpatient risk of QTc prolongation across Tisdale Risk Score tiers (Low < 7, Moderate 7--10, High >= 11 points) alongside bedside action thresholds for Torsades de Pointes prevention. Adapted from Tisdale et al. (2013)."
+#| fig-width: 8.5
+#| fig-height: 4.8
+
+op <- par(no.readonly = TRUE)
+on.exit(par(op), add = TRUE)
+
+par(mar = c(5.2, 5.0, 4.2, 2.2), bg = "white", family = "sans")
+
+tiers <- c("Low Risk\n(Score < 7)", "Moderate Risk\n(Score 7--10)", "High Risk\n(Score >= 11)")
+inc_pct <- c(15, 37, 73)
+bar_cols <- c("#2E7D32", "#E68A00", "#C62828")
+
+bp <- barplot(
+  inc_pct,
+  names.arg = tiers,
+  ylim = c(0, 95),
+  col = bar_cols,
+  border = "#263238",
+  space = 0.55,
+  ylab = "Inpatient QTc Prolongation Incidence (%)",
+  main = "Tisdale QTc-Prolongation Risk Score Tiers & Hard-Stop Thresholds",
+  cex.names = 1.0,
+  cex.axis = 0.95,
+  cex.lab = 1.05,
+  cex.main = 1.15,
+  las = 1
+)
+
+grid(nx = NA, ny = NULL, col = "#E0E0E0", lty = 3)
+barplot(
+  inc_pct,
+  col = bar_cols,
+  border = "#263238",
+  space = 0.55,
+  add = TRUE,
+  axes = FALSE
+)
+
+text(
+  x = bp,
+  y = inc_pct + 4.5,
+  labels = paste0(inc_pct, "%"),
+  font = 2,
+  cex = 1.15,
+  col = "#212121"
+)
+
+actions <- c(
+  "Baseline ECG;\nroutine K+/Mg2+",
+  "Daily ECG; avoid\n>= 2 QT drugs",
+  "Telemetry; STOP culprit;\nK+ > 4.0, Mg2+ > 2.0"
+)
+text(
+  x = bp,
+  y = pmax(inc_pct / 2, 7.5),
+  labels = actions,
+  cex = 0.82,
+  col = "white",
+  font = 2
+)
+
+abline(h = 50, col = "#880E4F", lty = 2, lwd = 1.5)
+text(
+  x = 0.25,
+  y = 87,
+  labels = "HARD-STOP GATE: QTcF > 500 ms OR Delta QTcF > 60 ms -> Stop QT Drugs + Replete K+ (>4.0) & Mg2+ (>2.0)",
+  pos = 4,
+  cex = 0.84,
+  font = 2,
+  col = "#880E4F"
+)
+box(bty = "l", col = "#455A64")
+```
+
+```{r}
+#| label: fig-statin-ddi-spectrum
+#| fig-cap: "Statin CYP3A4 and OATP1B1 interaction safety matrix comparing lipophilic (simvastatin, atorvastatin) versus hydrophilic/non-CYP3A4 statins (rosuvastatin, pravastatin, pitavastatin) across six high-risk cardiovascular and antimicrobial interacting drugs. Adapted from AHA Scientific Statement (Wiggins et al., 2016)."
+#| fig-width: 9.0
+#| fig-height: 5.0
+
+op <- par(no.readonly = TRUE)
+on.exit(par(op), add = TRUE)
+
+par(mar = c(5.8, 9.2, 4.2, 2.0), bg = "white", family = "sans")
+
+statins <- c("Simvastatin\n(CYP3A4)", "Atorvastatin\n(CYP3A4)", "Rosuvastatin\n(OATP1B1)", "Pravastatin\n(Non-CYP)", "Pitavastatin\n(UGT/OATP)")
+interactors <- c("Gemfibrozil", "Cyclosporine", "Azoles (Itra/Vori)", "Clarithromycin", "Diltiazem / Verap.", "Amiodarone")
+
+# Risk codes: 4 = Contraindicated/Avoid, 3 = Strict Dose Cap, 2 = Caution/Monitor, 1 = Preferred/Safe
+mat <- matrix(c(
+  4, 4, 4, 4, 3, 3,  # Simvastatin
+  4, 4, 3, 3, 2, 1,  # Atorvastatin
+  4, 3, 1, 1, 1, 1,  # Rosuvastatin
+  4, 3, 1, 2, 1, 1,  # Pravastatin
+  4, 4, 1, 3, 1, 1   # Pitavastatin
+), nrow = 6, ncol = 5)
+
+lbls <- matrix(c(
+  "AVOID", "AVOID", "AVOID", "AVOID", "Max 10mg", "Max 20mg",
+  "AVOID", "AVOID", "Max 20mg", "Max 20mg", "Monitor", "Safe",
+  "AVOID", "Max 5mg", "Safe", "Safe", "Safe", "Safe",
+  "AVOID", "Max 20mg", "Safe", "Max 40mg", "Safe", "Safe",
+  "AVOID", "AVOID", "Safe", "Max 1mg", "Safe", "Safe"
+), nrow = 6, ncol = 5)
+
+col_map <- c("#C8E6C9", "#FFF9C4", "#FFE0B2", "#FFCDD2")
+txt_map <- c("#1B5E20", "#827717", "#E65100", "#B71C1C")
+
+plot(
+  NA,
+  xlim = c(0.5, 5.5),
+  ylim = c(0.5, 6.5),
+  xaxt = "n",
+  yaxt = "n",
+  xlab = "",
+  ylab = "",
+  main = "Statin Interaction Safety Spectrum Across High-Risk Co-Medications",
+  cex.main = 1.15
+)
+
+for (i in 1:6) {
+  for (j in 1:5) {
+    code <- mat[i, j]
+    rect(j - 0.48, i - 0.45, j + 0.48, i + 0.45, col = col_map[code], border = "#90A4AE", lwd = 1)
+    text(j, i, labels = lbls[i, j], col = txt_map[code], font = 2, cex = 0.85)
+  }
+}
+
+axis(1, at = 1:5, labels = statins, tick = FALSE, cex.axis = 0.88, line = 0.2)
+axis(2, at = 1:6, labels = interactors, tick = FALSE, las = 1, cex.axis = 0.90)
+
+legend(
+  "bottom",
+  inset = c(0, -0.25),
+  xpd = TRUE,
+  horiz = TRUE,
+  legend = c("Preferred / Safe", "Caution / Monitor", "Strict Dose Cap", "Avoid / Contraindicated"),
+  fill = col_map,
+  border = "#90A4AE",
+  bty = "n",
+  cex = 0.82
+)
+```
+
+---
+
+## Bedside Cardiac Medication Reconciliation, Reporting Templates, and Drug-Safety Workflow {#sec-cardiac-reconciliation-workflow}
+
+Medication errors in cardiac patients rarely stem from ignorance of an isolated drug fact; they occur because reconciliation is performed ad hoc rather than through a structured safety checklist. Use the four standardized templates below during admission, ward rounds, ICU handoffs, and discharge verification.
+
+::: {.panel-tabset}
+### (a) HFrEF Harmful-Drug Scrub Sheet
+
+```text
+========================================================================
+HFrEF ADMISSION / DISCHARGE "HARMFUL-DRUG SCRUB" (AHA Page 2016)
+========================================================================
+Patient / MRN : _______________________   LVEF: ____%   NYHA: I/II/III/IV
+Baseline BP   : ____/____ mmHg   HR: ___ bpm   SCr/eGFR: ___ / ___   K+: ___
+
+[1] DIRECT NEGATIVE INOTROPES & PROARRHYTHMICS
+  [ ] Non-DHP CCB (Diltiazem / Verapamil)      -> STOP -> Switch Amlodipine (HTN)
+                                                          or BB/Digoxin (AF rate)
+  [ ] Class IC (Flecainide / Propafenone)      -> STOP (CAST excess mortality)
+  [ ] Dronedarone / Sotalol (NYHA III-IV)      -> STOP -> Amiodarone if needed
+  [ ] Itraconazole (oral antifungal)           -> STOP -> Fluconazole/Terbinafine
+
+[2] VOLUME RETENTION & RENAL PROSTAGLANDIN BLOCKADE
+  [ ] NSAIDs / COX-2i (Diclofenac/Meloxicam)   -> STOP -> Paracetamol / Topical
+  [ ] Pioglitazone / Rosiglitazone (TZD)       -> STOP -> Empagliflozin/Dapagliflozin
+  [ ] Saxagliptin (DPP-4i)                     -> STOP -> Linagliptin / SGLT2i
+  [ ] Systemic Corticosteroids                 -> Taper/minimize; avoid if non-vital
+  [ ] High-Na Effervescent Tabs (PCT/NAC/VitC) -> STOP -> Standard non-effervescent
+
+[3] NEUROHORMONAL / VASCULAR / PDE3 HAZARDS
+  [ ] Cilostazol (PDE3i for PAD)               -> STOP -> Walking + Statin + AntiPLT
+  [ ] TNF-alpha inhibitor (NYHA III-IV)        -> HOLD -> Consult Rheumatology
+  [ ] Pseudoephedrine / Phenylephrine (OTC)    -> STOP -> Intranasal saline/steroid
+  [ ] Doxazosin / Prazosin / Moxonidine        -> STOP -> Optimize GDMT / Amlodipine
+
+AUDIT SIGN-OFF: All culprit classes cleared? [ ] YES  [ ] NO (Document rationale)
+========================================================================
+```
+
+### (b) Inpatient QTcF & Tisdale Audit Note
+
+```text
+========================================================================
+INPATIENT QTcF SURVEILLANCE & TISDALE AUDIT NOTE
+========================================================================
+Date/Time: _______________  Indication for QT Drug: ____________________
+ECG Lead : II / V5          HR: ___ bpm   RR: ____ s   QRS: ___ ms
+Measured QT: ___ ms   Corrected QTcF (QT / RR^0.333): ___ ms
+If LBBB / Ventricular Paced (QRS >= 120 ms):
+  Bogossian QT_mod = QT - (0.485 x QRS) = ___ ms -> QTcF_mod = ___ ms
+Delta QTcF from Baseline: +___ ms   (Hard-Stop Gate: >500 ms or Delta >60 ms)
+
+TISDALE RISK SCORE (Max 21):
+  [ ] Age >= 68 y (+1)        [ ] K+ <= 3.5 mEq/L (+2)   [ ] Heart Failure (+3)
+  [ ] Female sex (+1)         [ ] Adm QTc >= 450 (+2)    [ ] Sepsis (+3)
+  [ ] Loop diuretic (+1)      [ ] Acute MI (+2)          [ ] 1 QT drug (+3)
+                                                         [ ] >=2 QT drugs (+3 add.)
+  TOTAL TISDALE SCORE: ___ / 21  -> Tier: [ ] Low (<7) [ ] Mod (7-10) [ ] High (>=11)
+
+ELECTROLYTE TARGETS & CULPRIT AUDIT:
+  Current K+: ___ mEq/L (Target > 4.0)   Current Mg2+: ___ mg/dL (Target > 2.0)
+  Active QT Drugs: 1. ____________  2. ____________  3. ____________
+  Action Plan: [ ] Proceed + Daily ECG  [ ] Switch culprit to non-QT alternative
+               [ ] STOP ALL QT DRUGS (QTcF >500 ms) + Telemetry + IV K+/Mg2+
+========================================================================
+```
+
+### (c) Renal (CKD G3--5/HD) & Cirrhosis Cardiac Note
+
+```text
+========================================================================
+CARDIORENAL & CIRRHOSIS CARDIOVASCULAR DOSING RECONCILIATION
+========================================================================
+RENAL STATUS: SCr: ___ mg/dL  Cockcroft-Gault CrCl: ___ mL/min  eGFR: ___  HD: Y/N
+  [ ] RAASi / ARNI / SGLT2i Creatinine Check:
+      Delta SCr = (Current - Baseline) / Baseline = ___%
+      If <= 30% & K+ < 5.5 & no hypotension -> CONTINUE GDMT (Protective dip!)
+  [ ] Sotalol (CrCl < 40 -> STOP)        [ ] Dofetilide (CrCl < 20 -> STOP)
+  [ ] Digoxin (CKD G4-5/HD -> Cut dose / AVOID on HD; check trough 0.5-0.9 ng/mL)
+  [ ] Atenolol (Renally cleared) -> SWITCH to Bisoprolol / Carvedilol / Metoprolol
+  [ ] MRA (Spironolactone/Eplerenone): Hold/caution if eGFR < 30 or K+ > 5.0 mEq/L
+  [ ] Rosuvastatin: Cap <= 10 mg/day if CrCl < 30 mL/min (non-dialysis)
+  [ ] DOACs: Verify CrCl (CG) & weight/age criteria (Avoid Dabigatran if CrCl < 30)
+
+HEPATIC STATUS: Cirrhosis? Y/N   Child-Pugh Score: ___ (Class A / B / C)
+  [ ] NSBB Window Check (Propranolol/Carvedilol):
+      SBP < 90 mmHg? [ ]  MAP < 65? [ ]  Na+ < 130? [ ]  HRS-AKI? [ ]
+      -> If ANY YES: REDUCE or HOLD NSBB immediately!
+  [ ] Statins: CTP A/B -> CONTINUE (safe & reduces portal HTN); CTP C -> Hold/low dose
+  [ ] Ascites/HRS: AVOID ACEi, ARB, and NSAIDs strictly
+  [ ] DOACs: CTP B -> AVOID Rivaroxaban; CTP C -> ALL DOACs CONTRAINDICATED
+========================================================================
+```
+
+### (d) High-Risk Cardiac DDI Switch Order
+
+```text
+========================================================================
+HIGH-RISK CARDIAC DRUG-DRUG INTERACTION SWITCH ORDER
+========================================================================
+[1] AMIODARONE INITIATION BUNDLE (CYP2C9 / CYP3A4 / P-gp Inhibitor)
+    [ ] Digoxin     -> CUT DOSE 50% immediately (e.g., 0.25 -> 0.125 mg/day)
+    [ ] Warfarin    -> CUT DOSE 30-50% proactively + check INR q3-7 days x 4-6 wk
+    [ ] Simvastatin -> CAP <= 20 mg/day OR SWITCH to Rosuvastatin / Pravastatin
+
+[2] ANTIPLATELET INTERACTION SHIELD
+    [ ] Clopidogrel + Omeprazole/Esomeprazole -> SWITCH PPI to Pantoprazole 40 mg
+    [ ] Ticagrelor + Aspirin > 100 mg/day     -> REDUCE Aspirin to 80-100 mg/day
+    [ ] Ticagrelor + Clarithromycin/Rifampin  -> AVOID combination (switch ABx/P2Y12)
+
+[3] STATIN & FIBRATE / CCB / MACROLIDE SHIELD
+    [ ] ANY Statin + Gemfibrozil              -> STOP Gemfibrozil -> Fenofibrate
+    [ ] Simvastatin + Diltiazem/Verapamil     -> CAP <= 10 mg OR SWITCH Rosuvastatin
+    [ ] Simvastatin/Atorvastatin + Clarithro  -> HOLD Statin 5-7 d OR Switch Azithro
+
+[4] NITRATE-PDE5 INHIBITOR HARD LOCK
+    [ ] Sildenafil / Vardenafil < 24 h        -> STRICT NO NITRATES (ISDN/NTG)
+    [ ] Tadalafil < 48 h                      -> STRICT NO NITRATES (ISDN/NTG)
+========================================================================
+```
+:::
+
+Before initiating any high-risk antimicrobial, antiemetic, antipsychotic, or antiarrhythmic agent on the internal medicine ward, clinicians should follow a standardized electrocardiographic triage sequence to prevent progression from silent repolarization delay to *Torsades de Pointes* (@fig-mermaid-qtc-workflow).
+
+```{mermaid}
+%%| label: fig-mermaid-qtc-workflow
+%%| fig-cap: "Ward algorithm for QTcF calculation (including Bogossian adjustment in LBBB/paced rhythms), Tisdale risk stratification, electrolyte optimization, and Torsades de Pointes rescue."
+flowchart LR
+    A["Baseline 12-Lead ECG<br/>Compute QTcF = QT / RR^0.333<br/>LBBB/Paced -> Bogossian QT_mod"] --> B["Calculate Tisdale Score<br/>Check K+ and Mg2+<br/>Audit ALL QT Drugs"]
+    B --> C{"QTcF & Risk Tier"}
+    C -->|"QTcF < 470 ms<br/>Tisdale < 7"| D["Proceed with Single Agent<br/>Keep K+ > 4.0 & Mg2+ > 2.0<br/>Repeat ECG after 48-72 h"]
+    C -->|"QTcF 470-500 ms<br/>or Tisdale 7-10"| E["Avoid >= 2 QT Drugs<br/>Substitute Non-QT Option<br/>Daily ECG + Replete K+/Mg2+"]
+    C -->|"QTcF > 500 ms or<br/>Delta > 60 ms or Tisdale >= 11"| F["HARD STOP Culprit Drugs<br/>Continuous Telemetry<br/>IV K+ (>4.0) & Mg2+ (>2.0)"]
+    F -->|"TdP Occurs"| G["IV MgSO4 2 g Stat<br/>Defibrillate if Unstable<br/>Overdrive Pacing if Brady"]
+```
+
+---
+
+## Master Comorbidity Matrices: HFrEF Contraindication Matrix & Renal/Hepatic Cardiac Dosing {#sec-hfref-ckd-cirrhosis-matrices}
+
+### Master Matrix of Drugs That Cause or Exacerbate HFrEF
+
+The landmark American Heart Association (AHA) Scientific Statement by Page et al. cataloged medications capable of causing direct myocardial toxicity, depressing contractility, expanding intravascular volume, or antagonizing guideline-directed medical therapy [@page_2016]. On Indonesian wards and primary care clinics (*Puskesmas*), unrecognized exposure to NSAIDs, systemic corticosteroids, non-dihydropyridine calcium channel blockers, and effervescent over-the-counter preparations accounts for a major fraction of preventable heart failure readmissions. Every admission and discharge reconciliation in HFrEF ($\text{LVEF} \le 40\%$) must audit the 12 classes summarized in @tbl-hfref-harmful-drugs.
+
+| Drug Class & Culprit Agents | Mechanism of Harm in HFrEF | Clinical Risk & Evidence Tier | Safe Alternatives (Indonesian Fornas/BPJS) |
+| :--- | :--- | :--- | :--- |
+| **NSAIDs & COX-2 Inhibitors** (Diclofenac, meloxicam, ibuprofen, mefenamic acid, celecoxib) | Blocks renal afferent arteriolar vasodilatory prostaglandins; causes $\text{Na}^+$/water retention, rises in SVR, AKI, and loop-diuretic resistance [@page_2016; @lapi_2013] | **Major** (Level B); 2- to 10-fold rise in acute HF hospitalization; ESC Class III harm [@mcdonagh_2021] | Paracetamol (non-effervescent), topical diclofenac/capsaicin gel, tramadol (short course), physical therapy, intra-articular steroid for monoarthritis |
+| **Non-DHP CCBs** (Diltiazem, verapamil) | Direct myocardial L-type $\text{Ca}^{2+}$ channel blockade $\to$ potent negative inotropy without adequate afterload unloading [@page_2016] | **Major** (Level A/B); acute pulmonary edema, cardiogenic shock, excess mortality; ESC Class III [@mcdonagh_2021] | **HTN/Angina:** Amlodipine or felodipine (DHP CCB). **AF Rate Control:** Bisoprolol, carvedilol, digoxin, or IV amiodarone if unstable |
+| **Thiazolidinediones (TZDs)** (Pioglitazone, rosiglitazone) | PPAR-$\gamma$ upregulation of collecting-duct ENaC channels $\to$ marked $\text{Na}^+$ and fluid retention [@page_2016] | **Major** (Level A); doubled HF hospitalization risk; contraindicated in NYHA III--IV [@mcdonagh_2021] | **SGLT2i** (empagliflozin, dapagliflozin — Class IA HFrEF benefit!), metformin (if eGFR $\ge 30$), GLP-1 RA |
+| **Class IC & IA Antiarrhythmics** (Flecainide, propafenone, disopyramide) | Potent $I_{\text{Na}}$ blockade causing negative inotropy and lethal ventricular proarrhythmia in scarred myocardium [@echt_1991_cast] | **Major** (Level A); tripled arrhythmic mortality in CAST [@echt_1991_cast]; ESC Class III [@mcdonagh_2021] | Amiodarone (preferred rhythm agent in HFrEF), catheter ablation, or rate control with beta-blocker/digoxin |
+| **Dronedarone & Sotalol^a^** | Dronedarone depresses LV function and worsens HF death (ANDROMEDA); sotalol adds negative inotropy + high TdP risk [@kober_2008_andromeda] | **Major** (Level A); dronedarone doubled mortality in unstable HFrEF [@kober_2008_andromeda] | Amiodarone (neutral mortality in HFrEF); dofetilide only if CrCl $\ge 20$ and inpatient ECG initiation |
+| **Select DPP-4 Inhibitors** (Saxagliptin; caution alogliptin) | Unclear myocardial remodeling/sympathetic pathway; SAVOR-TIMI 53 showed 27% excess HF hospitalization [@scirica_2013_savor] | **Moderate--Major** (Level B); ESC Class III harm for saxagliptin [@mcdonagh_2021] | **SGLT2i** (first-line), **linagliptin** or **sitagliptin** (HF-neutral DPP-4i in CARMELINA/TECOS) |
+| **Phosphodiesterase-3 Inhibitors** (Cilostazol for PAD) | Increases intracellular cAMP $\to$ ventricular arrhythmias and excess mortality (class effect shared with oral milrinone) [@page_2016] | **Major** (Level B); FDA Black Box contraindication in any severity of HF [@gornik_2024] | Supervised walking program, high-intensity statin, aspirin 80 mg, or low-dose rivaroxaban 2.5 mg BID (COMPASS) [@mazzolai_2024] |
+| **Itraconazole** (Triazole antifungal) | Unique direct negative inotropic depression of myocardial contractility + potent CYP3A4 inhibition (raises eplerenone/statin) [@page_2016] | **Major** (Level C); FDA Boxed Warning against use in ventricular dysfunction | Fluconazole (monitor QTcF), terbinafine (onychomycosis), or voriconazole/echinocandin for invasive molds |
+| **TNF-$\alpha$ Inhibitors** (Infliximab, adalimumab, etanercept) | Paradoxical worsening of myocardial inflammation and LV dilation in moderate-to-severe systolic failure [@page_2016] | **Major** (Level A); increased death/HF hospitalization in NYHA III--IV (ATTACH/RENEWAL trials) | Non-biologic DMARDs (methotrexate, hydroxychloroquine), IL-6/IL-17/B-cell agents per rheumatology consult |
+| **Systemic Corticosteroids & Effervescent Tablets^b^** (Dexamethasone, prednisone, effervescent PCT/NAC/Vit C) | Mineralocorticoid-driven $\text{Na}^+$ retention; effervescent tablets deliver **300--500 mg hidden $\text{Na}^+$ per tablet** [@page_2016] | **Moderate--Major** (Level B/C); frequent silent trigger of ward and clinic decompensation | Use inhaled/topical steroids when feasible; switch immediately to standard non-effervescent tablets |
+| **Sympathomimetic Decongestants** (Pseudoephedrine, phenylephrine, ephedrine) | $\alpha_1$- and $\beta_1$-adrenergic stimulation $\to$ vasoconstriction, hypertension, tachycardia, and myocardial ischemia [@page_2016] | **Moderate** (Level C); precipitates hypertensive pulmonary edema and tachyarrhythmias | Intranasal saline spray, intranasal corticosteroids (fluticasone/mometasone), second-generation antihistamines |
+| **Central $\alpha_2$-Agonists & $\alpha_1$-Blockers** (Moxonidine; doxazosin, prazosin) | Moxonidine causes excess sympathetic rebound/mortality (MOXCON); $\alpha_1$-blockers cause fluid retention and reflex tachycardia (ALLHAT) [@page_2016] | **Major** (Level A/B); doubled HF risk with doxazosin in ALLHAT; excess mortality with moxonidine | Optimize ACEi/ARNI, beta-blocker, MRA, SGLT2i, and amlodipine; use tamsulosin (uroselective) for BPH |
+
+: Master matrix of 12 drug classes that cause or exacerbate heart failure with reduced ejection fraction (HFrEF), with mechanisms and safe Indonesian BPJS-aligned substitutions. ^a^Sotalol is avoided in decompensated or severe HFrEF (LVEF < 35%) and contraindicated when CrCl < 40 mL/min. ^b^Four effervescent paracetamol or N-acetylcysteine tablets can deliver nearly 2,000 mg of uncounted sodium in a single day, erasing dietary salt restriction. {#tbl-hfref-harmful-drugs .striped .hover tbl-colwidths="[22,28,22,28]"}
+
+### Cardiovascular Drug Adjustments in Severe CKD (G3b--G5/HD) and Liver Cirrhosis (Child-Pugh A--C)
+
+Altered renal and hepatic clearance transforms routine cardiac medications into cumulative toxins—yet conversely, **over-aggressive discontinuation of protective GDMT** in CKD is an equally pervasive clinical mistake. Two foundational principles protect patients across the cardiorenal and hepatocardiac axes:
+
+1. **The $\le 30\%$ Allowable Creatinine-Rise Rule in CKD:** Initiating an ACEi, ARB, ARNI, or SGLT2i predictably lowers intraglomerular filtration pressure—via efferent arteriolar vasodilation (RAASi) or restored tubuloglomerular feedback with afferent constriction (SGLT2i)—causing a transient **15--30% rise in serum creatinine** (or 10--25% dip in eGFR) during the first 2--4 weeks [@bakris_2000; @kdigo_ckd_2024; @mcdonagh_2021]. This functional dip reflects **glomerular pressure unloading, not structural tubular injury**, and correlates with slower long-term renal decline. Furthermore, the **STOP-ACEi trial** demonstrated that continuing RAASi in advanced CKD ($\text{eGFR} < 30\text{ mL/min/1.73 m}^2$) does not accelerate progression to dialysis while preserving cardiovascular protection [@bhandari_2022_stopacei]. Clinicians must **not panic-stop** ACEi/ARB/SGLT2i unless SCr rises $> 30\%$ without reversible volume depletion, refractory hyperkalemia ($\text{K}^+ > 5.5\text{ mEq/L}$) persists despite potassium binders/diuretics, or symptomatic hypotension ensues.
+2. **The Non-Selective Beta-Blocker (NSBB) "Window Hypothesis" in Cirrhosis:** In compensated cirrhosis and early ascites, **carvedilol** (preferred first-line for clinically significant portal hypertension per Baveno VII) or **propranolol** reduces portal venous inflow and prevents variceal hemorrhage [@de_franchis_2022]. However, in end-stage decompensated cirrhosis, patients lose cardiac chronotropic and inotropic reserve; when systemic blood pressure collapses, beta-blockade compromises renal perfusion and worsens mortality [@krag_2012_window; @easl_2018]. Consequently, NSBBs must be **dose-reduced or temporarily withheld** whenever **SBP $< 90\text{ mmHg}$**, **MAP $< 65\text{ mmHg}$**, **serum $\text{Na}^+ < 130\text{ mEq/L}$**, or **hepatorenal syndrome--AKI (HRS-AKI)** develops [@easl_2018; @de_franchis_2022].
+
+@tbl-ckd-cirrhosis-cardiac-dosing synthesizes bedside dosing thresholds across severe CKD/hemodialysis and Child-Pugh cirrhosis tiers.
+
+| Cardiovascular Drug / Class | Severe CKD (G4--G5 / CrCl < 30 mL/min) & Hemodialysis | Liver Cirrhosis (Child-Pugh Class A, B, and C) | Bedside Clinical Pearl & Monitoring |
+| :--- | :--- | :--- | :--- |
+| **ACEi / ARB / ARNI** (Ramipril, candesartan, sacubitril/valsartan) | **Continue** if tolerated in G4--G5 [@bhandari_2022_stopacei]; tolerate SCr rise **$\le 30\%$** [@bakris_2000; @kdigo_ckd_2024]; halve starting ARNI dose (24/26 mg BID) if eGFR $< 30$ | **CTP A:** Safe if HTN/HF. **Refractory ascites / HRS-AKI:** **AVOID** (precipitates renal hypoperfusion and shock) [@easl_2018] | Check SCr and $\text{K}^+$ within 2--4 weeks; hold temporarily during severe diarrhea/dehydration ("sick-day rule") |
+| **SGLT2 Inhibitors** (Empagliflozin, dapagliflozin) | Initiate down to **eGFR $\ge 20\text{ mL/min/1.73 m}^2$**; continue even below 20 until dialysis [@kdigo_ckd_2024; @mcdonagh_2023]; expect benign 10--20% eGFR dip | **CTP A/B:** Generally safe (emerging ascites data). **CTP C:** Limited data; avoid in unstable/hypotensive patients | Do not discontinue for modest initial eGFR dip; counsel on genital mycotic hygiene and euglycemic DKA risk |
+| **Beta-Blockers** (Atenolol vs. Bisoprolol / Carvedilol / Metoprolol) | **AVOID Atenolol** & Nadolol (renal excretion $\to$ severe bradycardia); **prefer Carvedilol, Metoprolol, or Bisoprolol** (hepatic/balanced clearance) | **NSBB Window:** Carvedilol/propranolol beneficial in CTP A/B; **STOP/reduce** if SBP $< 90$, $\text{Na}^+ < 130$, or HRS-AKI [@de_franchis_2022] | Carvedilol is non-dialyzable and ideal in CKD/HD; in CTP B/C start metoprolol/propranolol at reduced doses due to shunting |
+| **MRAs** (Spironolactone, eplerenone, finerenone) | **High hyperkalemia risk** if eGFR $< 30$ or $\text{K}^+ > 5.0\text{ mEq/L}$; avoid routine start in G4--G5 without close monitoring or $\text{K}^+$ binders [@kdigo_ckd_2024] | **Spironolactone is first-line** for cirrhotic ascites (100--400 mg/day with furosemide 40--160 mg); **HOLD** in AKI or $\text{K}^+ > 5.5$ [@easl_2018] | Never combine MRA with trimethoprim-sulfamethoxazole [@velazquez_1993] or NSAIDs; check $\text{K}^+$ at 1 and 4 weeks |
+| **Digoxin** | **Severe accumulation** (70--80% renal clearance; non-dialyzable); reduce to 0.0625--0.125 mg q48h in G4; **AVOID in HD** (excess mortality from dialysate $\text{K}^+$ shifts) [@chan_2010_digoxin_hd] | Minimal hepatic metabolism; standard loading/maintenance if renal function is intact (watch HRS-AKI!) | Target low trough **0.5--0.9 ng/mL**; toxicity occurs even at "normal" levels if hypokalemic or hypomagnesemic |
+| **Sotalol & Dofetilide** (Class III antiarrhythmics) | **Sotalol: CONTRAINDICATED if CrCl $< 40\text{ mL/min}$** (extreme TdP risk). **Dofetilide: CONTRAINDICATED if CrCl $< 20\text{ mL/min}$** [@zeppenfeld_2022] | No primary hepatic adjustment needed for sotalol/dofetilide, but avoid if cirrhosis-related QTc prolongation ($> 470\text{ ms}$) | Always calculate **Cockcroft-Gault CrCl** (not automated eGFR) before prescribing renally cleared antiarrhythmics |
+| **Statins** (Rosuvastatin, atorvastatin, simvastatin, pravastatin) | **Rosuvastatin: MAX 10 mg/day if CrCl $< 30\text{ mL/min}$** (non-HD). Atorvastatin needs no renal cut. Do not newly initiate statins on chronic HD, but **continue if already taking** [@kdigo_lipids_2013] | **CTP A/B: SAFE & protective** (lowers portal pressure and decompensation risk!). **CTP C:** **STOP or use low-dose hydrophilic statin** [@easl_2018] | Lipophilic statins (simvastatin, atorvastatin) accumulate sharply in CTP B/C; asymptomatic mild transaminitis in CTP A is NOT a contraindication |
+| **DOACs** (Apixaban, rivaroxaban, dabigatran, edoxaban)^a^ | **Dabigatran: CONTRAINDICATED if CrCl $< 30$**; rivaroxaban 15 mg if CrCl 15--49; apixaban 2.5 mg BID if CrCl 15--29 or $\ge 2$ criteria (age $\ge 80$, wt $\le 60\text{ kg}$, SCr $\ge 1.5$) [@steffel_2021_ehra; @pokorney_2022] | **CTP A:** Standard. **CTP B:** **AVOID rivaroxaban**; caution with apixaban/dabigatran. **CTP C:** **ALL DOACs CONTRAINDICATED** [@steffel_2021_ehra] | Use **Cockcroft-Gault CrCl** for all DOAC dosing; cross-reference hematology chapter for HD/thrombocytopenia details |
+
+: Systemic cardiovascular drug dosing adjustments in severe chronic kidney disease (CKD G4--G5 / hemodialysis) and liver cirrhosis (Child-Pugh Class A--C). ^a^In maintenance hemodialysis, randomized data (RENAL-AF, Valkyrie) show high bleeding rates with both warfarin and DOACs; individualize anticoagulation via shared decision-making [@pokorney_2022]. {#tbl-ckd-cirrhosis-cardiac-dosing .striped .hover tbl-colwidths="[20,28,28,24]"}
+
+---
+
+## Master Fatal Cardiac Drug--Drug Interactions & Indonesian QTcF-Prolonging Drug Matrices {#sec-fatal-ddi-qtc-matrices}
+
+### Master Matrix of 15 Fatal Cardiovascular Drug--Drug Interactions
+
+Unlike mild pharmacokinetic shifts that produce subtle laboratory drift, the 15 interactions cataloged in @tbl-fatal-cardiac-ddi carry immediate, life-threatening clinical consequences—complete heart block, refractory distributive shock, massive intracranial or gastrointestinal bleeding, stent thrombosis, or fulminant rhabdomyolysis. Memorizing the mechanism and exact Indonesian bedside substitute for each pair eliminates the majority of preventable cardiac medication catastrophes.
+
+| Interaction Pair | Pharmacokinetic / Pharmacodynamic Mechanism | Clinical Consequence | Mandatory Action & Safe Bedside Alternative |
+| :--- | :--- | :--- | :--- |
+| **1. Amiodarone + Digoxin** | Potent inhibition of renal and intestinal **P-gp** efflux pump reduces digoxin clearance by ~50% [@lilly_2021] | Severe digoxin toxicity: vomiting, junctional/complete AV block, bidirectional VT, hyperkalemia | **Cut digoxin dose by 50% proactively** when starting amiodarone; check trough level in 1--2 weeks (target 0.5--0.9 ng/mL) |
+| **2. Amiodarone + Warfarin** | Potent inhibition of **CYP2C9** (clears active S-warfarin) lasting months due to 40--55 day amiodarone $t_{1/2}$ | Supratherapeutic INR (6--12+), spontaneous intracranial or GI hemorrhage (peaks 1--4 weeks) | **Cut warfarin dose by 30--50% proactively**; monitor INR at day 3--5 and weekly for 4--6 weeks |
+| **3. Amiodarone + Simvastatin** | Inhibition of **CYP3A4** doubles simvastatin acid systemic exposure [@wiggins_2016] | Severe myopathy, rhabdomyolysis ($\text{CK} > 10,000\text{ U/L}$), myoglobinuric AKI | **Cap simvastatin at $\le 20\text{ mg/day}$** (lovastatin $\le 40\text{ mg}$); **better: switch to rosuvastatin, atorvastatin, or pravastatin** |
+| **4. Diltiazem / Verapamil + Simvastatin / Atorvastatin** | Moderate **CYP3A4** inhibition raises simvastatin AUC 3- to 5-fold [@wiggins_2016] | Dose-dependent rhabdomyolysis and acute renal failure | **Cap simvastatin at $\le 10\text{ mg/day}$** (or avoid); **prefer rosuvastatin or pravastatin**; monitor CK if using atorvastatin |
+| **5. Diltiazem / Verapamil + Beta-Blockers** | Synergistic pharmacodynamic depression of SA node automaticity and AV nodal conduction (L-type $\text{Ca}^{2+}$ + $\beta_1$ blockade) | Symptomatic sinus arrest, high-grade or **complete AV block**, cardiogenic shock (especially IV overlap) | **Avoid routine combination** (especially IV); if rate control remains inadequate on beta-blocker, add **digoxin** instead |
+| **6. Diltiazem / Verapamil + DOACs** (Apixaban, Rivaroxaban, Dabigatran) | Dual **CYP3A4 + P-gp** inhibition (verapamil raises dabigatran exposure 60--180%; diltiazem raises apixaban ~40%) [@steffel_2021_ehra] | Major GI or intracranial bleeding, especially when combined with CKD G3--G4 | Reduce dabigatran to 110 mg BID with verapamil (avoid in CrCl $< 50$); consider switching rate control to beta-blocker |
+| **7. Clopidogrel + Omeprazole / Esomeprazole** | Competitive inhibition of **CYP2C19** blocks two-step bioactivation of clopidogrel prodrug [@byrne_2023] | Reduced P2Y12 platelet inhibition; heightened concern for recurrent ACS or DES stent thrombosis | **Switch PPI immediately to pantoprazole 40 mg** (or rabeprazole / famotidine); equally available on BPJS |
+| **8. Ticagrelor + Aspirin $> 100\text{ mg/day}$** (or strong CYP3A4 inhibitors/inducers) | High-dose aspirin inhibits prostacyclin ($\text{PGI}_2$) and blunts ticagrelor efficacy (PLATO **FDA Boxed Warning**); CYP3A4 alters ticagrelor levels [@mahaffey_2011_plato] | Loss of ischemic protection / excess MACE with aspirin $> 100\text{ mg}$; major bleeding with clarithromycin/ketoconazole | **Strictly maintain aspirin 75--100 mg/day** (80--81 mg in Indonesia); **contraindicated** with strong CYP3A4 inhibitors or rifampicin |
+| **9. Organic Nitrates (ISDN / NTG) + PDE5 Inhibitors** | Dual cGMP surge: nitrates stimulate guanylate cyclase while sildenafil/tadalafil block cGMP breakdown | **Fatal refractory distributive hypotension**, coronary steal, myocardial infarction, cardiac arrest | **ABSOLUTE CONTRAINDICATION:** enforce washout **$\ge 24\text{ h}$ after sildenafil/vardenafil** and **$\ge 48\text{ h}$ after tadalafil** |
+| **10. Statins + Gemfibrozil** | Gemfibrozil potently blocks **OATP1B1** hepatic uptake and **UGT1A1/1A3** statin glucuronidation [@wiggins_2016] | **Extreme rhabdomyolysis risk** (15-fold higher than fenofibrate); severe myoglobinuric AKI | **CONTRAINDICATED** with simvastatin/lovastatin and avoid with ALL statins; **switch fibrate to fenofibrate** |
+| **11. Simvastatin / Atorvastatin + Clarithromycin / Erythromycin / Azoles** | Potent **CYP3A4** inhibition causes 5- to 10-fold spike in simvastatin plasma concentration [@wiggins_2016] | Acute rhabdomyolysis within 5--14 days of antibiotic or antifungal course | **Temporarily HOLD simvastatin/atorvastatin** during 5--7 d clarithromycin/azole course, OR **switch macrolide to azithromycin** (non-CYP3A4) |
+| **12. Statins + Cyclosporine (and Diltiazem + Tacrolimus)** | Cyclosporine inhibits **OATP1B1, BCRP, and CYP3A4**; diltiazem inhibits CYP3A4 clearance of tacrolimus [@wiggins_2016] | Rhabdomyolysis (statin); severe calcineurin nephrotoxicity, tremor, and PRES (tacrolimus) | **Avoid simvastatin/pitavastatin** with cyclosporine; use **pravastatin $\le 20\text{ mg}$** or **rosuvastatin $\le 5\text{ mg}$**; monitor tacrolimus trough closely |
+| **13. ACEi + Sacubitril/Valsartan (ARNI) $< 36\text{ h}$** | Dual blockade of bradykinin degradation by both ACE and neprilysin [@mcdonagh_2021] | **Life-threatening tongue/laryngeal angioedema** and airway obstruction | Enforce mandatory **36-hour washout** after the last ACEi dose before starting ARNI (no washout needed when switching from ARB) |
+| **14. Spironolactone / ACEi + Cotrimoxazole (TMP-SMX)** | Trimethoprim structurally mimics **amiloride**, blocking collecting-duct **ENaC** channels on top of hypoaldosteronism [@velazquez_1993] | **Sudden fatal hyperkalemia** ($\text{K}^+ > 6.5$--$8.0\text{ mEq/L}$) and sine-wave cardiac arrest within 4--7 days | **Avoid TMP-SMX** in patients on ACEi/ARB/MRA (use nitrofurantoin, fosfomycin, or cephalexin for UTI); if mandatory (PJP), monitor $\text{K}^+$ q48h |
+| **15. RAASi + Diuretic + NSAID ("Triple Whammy")** | Afferent constriction (NSAID) + efferent dilation (ACEi/ARB) + intravascular contraction (diuretic) collapse glomerular filtration [@lapi_2013] | Severe oliguric **AKI** (31% increased risk, highest in first 30 days) + hyperkalemia + HF decompensation | **Eliminate NSAID** completely; educate patients never to buy OTC diclofenac, ibuprofen, or jamu containing hidden NSAIDs |
+
+: Master matrix of 15 fatal cardiovascular drug--drug interactions encountered on internal medicine wards and emergency departments, with underlying mechanisms and mandatory substitutions. {#tbl-fatal-cardiac-ddi .striped .hover tbl-colwidths="[21,26,23,30]"}
+
+### Master Classification of QTcF-Prolonging Medications Most Common in Indonesia
+
+While more than 200 drugs carry CredibleMeds QT listings, **seven clinical classes** generate over 90% of inpatient QTcF $> 500\text{ ms}$ events and TdP episodes in Indonesian hospitals (@tbl-qtc-drugs-indonesia). Particularly unique to Indonesian practice is the widespread over-the-counter and ward use of **domperidone** (often stacked invisibly onto IV ondansetron) and the national scale-up of **all-oral drug-resistant tuberculosis (DR-TB)** regimens combining **bedaquiline, clofazimine, delamanid, and levofloxacin/moxifloxacin** [@who_drtb_2022; @nahid_2016_tb].
+
+| Drug Class | Highest-Risk Agents (Known TdP Risk) | Lower-Risk / Conditional Agents | Safer Non-QT Alternatives (BPJS-Available) |
+| :--- | :--- | :--- | :--- |
+| **1. Antiarrhythmics** | **Sotalol**, **dofetilide**, ibutilide, procainamide, quinidine, disopyramide | **Amiodarone^a^** (prolongs QTc markedly, but low intrinsic TdP rate ~0.5--1%), dronedarone | Beta-blockers (bisoprolol, metoprolol), digoxin (for AF rate control without QT effect) |
+| **2. Macrolide Antibiotics** | **Clarithromycin**, **erythromycin** (both block hERG AND inhibit CYP3A4) | **Azithromycin** (modest QTc risk, zero CYP3A4 inhibition) [@ray_2012_azithro] | **Doxycycline** (atypical CAP), **amoxicillin** (beta-lactam), metronidazole/bismuth regimens |
+| **3. Fluoroquinolones** | **Moxifloxacin** (highest hERG affinity), **levofloxacin** (widely used in CAP/UTI/TB) | **Ciprofloxacin** (lowest QT prolongation within class, yet still additive) | **Ceftriaxone** or **ampicillin-sulbactam** (CAP/sepsis); **fosfomycin/cefadroxil** (UTI) |
+| **4. Azole Antifungals** | **Fluconazole** (dose-dependent; high risk at $\ge 400\text{ mg}$/CKD), **voriconazole** | **Itraconazole** (conditional QT + CYP3A4 + negative inotrope in HFrEF) | **Echinocandins** (micafungin/caspofungin for invasive *Candida*), **nystatin** (oral thrush), **isavuconazole** (shortens QTc!) |
+| **5. Antipsychotics** | **IV Haloperidol** (high-dose/bolus), **chlorpromazine**, thioridazine | **Quetiapine**, risperidone, olanzapine (moderate/conditional) | Non-pharmacologic delirium bundle first; **low-dose oral olanzapine** or **aripiprazole** (minimal QTc effect); dexmedetomidine in ICU |
+| **6. Antiemetics & Prokinetics** | **IV Ondansetron** (dose-dependent, esp. $> 8\text{ mg}$ single bolus), **domperidone** (potent hERG blocker!) | Metoclopramide (conditional/lower QT risk; watch extrapyramidal symptoms) | **Dexamethasone** (if no HFrEF/infection contraindication), **dimenhidrinate**, **palonosetron**, or minimal-dose metoclopramide |
+| **7. Indonesian DR-TB Regimen Agents** | **Bedaquiline** (very long $t_{1/2}$ ~5.5 months!), **clofazimine**, **moxifloxacin** [@who_drtb_2022] | **Delamanid**, **levofloxacin** (preferred over moxifloxacin when paired with bedaquiline!) | Pair bedaquiline with **levofloxacin** (never moxifloxacin unless unavoidable) + **linezolid/cycloserine**; ECG at baseline, week 2, and monthly |
+
+: Classification of the seven QTcF-prolonging drug classes most frequently responsible for inpatient QTc prolongation and Torsades de Pointes in Indonesian practice. ^a^Amiodarone uniformly prolongs the action potential across all myocardial layers (minimal transmural dispersion), explaining its paradoxically lower TdP incidence compared with sotalol or dofetilide; however, stacking amiodarone with hypokalemia or levofloxacin/haloperidol still triggers TdP [@tisdale_2020_aha]. {#tbl-qtc-drugs-indonesia .striped .hover tbl-colwidths="[18,28,24,30]"}
+
+---
+
+## Quantitative Cardiac Drug-Safety & Four Worked Bedside Equations {#sec-cardiac-worked-equations}
+
+Qualitative warnings fail at the bedside unless clinicians can execute rapid quantitative audits. Master the following four calculations—each drawn directly from recurring ward and ICCU scenarios.
+
+### Equation 1: Tisdale Inpatient QTc-Prolongation Risk Score
+
+Derived and prospectively validated by Tisdale et al. in hospitalized cardiac patients, this 10-variable point system predicts inpatient QTc prolongation ($\ge 500\text{ ms}$ or $\Delta\text{QTc} \ge 60\text{ ms}$) with strong discrimination [@tisdale_2013]. Note that the **first** QTc-prolonging drug awards **+3 points**, and adding a **second or additional** QTc-prolonging drug awards an **extra +3 points** (cumulative **+6 points** for $\ge 2$ QTc drugs), reflecting the nonlinear jump in hERG occupancy.
+
+$$\text{Tisdale Score} = \text{Age}_{\ge 68}(1) + \text{Female}(1) + \text{Loop Diuretic}(1) + \text{K}^+_{\le 3.5}(2) + \text{QTc}_{\ge 450}(2) + \text{Acute MI}(2) + \text{HF}(3) + \text{Sepsis}(3) + \text{1 QT Drug}(3) + (\ge 2\text{ QT Drugs})(3)$$
+
+- **Risk Stratification (Max = 21 points):** Low Risk ($< 7$ points: ~15% incidence), Moderate Risk (7--10 points: ~37% incidence), High Risk ($\ge 11$ points: **~73% incidence**) [@tisdale_2013].
+
+**Worked Example 1 (Indonesian Ward Polypharmacy Trap):**
+A 72-year-old woman with HFrEF ($\text{LVEF} = 30\%$) on intravenous furosemide 40 mg BID is admitted for community-acquired pneumonia with nausea. Labs show serum $\text{K}^+ = 3.2\text{ mEq/L}$ and $\text{Mg}^{2+} = 1.6\text{ mg/dL}$. Admission 12-lead ECG demonstrates sinus rhythm with $\text{QTcF} = 465\text{ ms}$. The admitting physician orders **IV levofloxacin 750 mg daily** and **IV ondansetron 4 mg q8h**.
+
+1. **Tally Published Tisdale Points:**
+   - Age 72 years ($\ge 68$): $+1$
+   - Female sex: $+1$
+   - Loop diuretic (furosemide): $+1$
+   - Serum $\text{K}^+ = 3.2\text{ mEq/L}$ ($\le 3.5$): $+2$
+   - Admission QTcF $= 465\text{ ms}$ ($\ge 450$): $+2$
+   - Heart failure (HFrEF): $+3$
+   - First QTc-prolonging drug (levofloxacin): $+3$
+   - $\ge 2$ QTc-prolonging drugs (adding IV ondansetron): $+3$
+   - Acute MI (absent) $= 0$; Sepsis (absent) $= 0$
+2. **Total Score:**
+   $$\text{Tisdale Score} = 1 + 1 + 1 + 2 + 2 + 3 + 3 + 3 = \mathbf{16 / 21\text{ points (High Risk, }\ge 11\text{)}}$$
+3. **Bedside Risk-Reduction Re-Audit:** Switching levofloxacin to **ceftriaxone + doxycycline** ($-3$ points), discontinuing ondansetron ($-3$ points), and administering IV/oral KCl + IV $\text{MgSO}_4$ to raise $\text{K}^+ > 4.0\text{ mEq/L}$ ($-2$ points) slashes her Tisdale score from **16 down to 8 points**—eliminating every modifiable arrhythmic trigger before a single dose of a QT-prolonging agent enters her bloodstream.
+
+### Equation 2: Bogossian Modified QTcF Formula in Complete LBBB or Ventricular Paced Rhythm
+
+Standard automated ECG machines measure QT from QRS onset to T-wave end; consequently, whenever depolarization is widened by **complete left bundle branch block (LBBB)** or **right ventricular pacing** ($\text{QRS} \ge 120\text{ ms}$), the raw QTc is artificially inflated by ~40--80 ms—frequently causing clinicians to panic-stop essential antiarrhythmic or DR-TB medications [@rautaharju_2009; @bogossian_2014]. The **Bogossian formula** subtracts the excess depolarization width ($48.5\%$ of the QRS duration) before applying Fridericia rate correction:
+
+$$\text{QT}_{\text{mod}} = \text{QT}_{\text{measured}} - (0.485 \times \text{QRS})$$
+
+$$\text{QTcF}_{\text{mod}} = \frac{\text{QT}_{\text{mod}}}{\sqrt[3]{\text{RR}}}$$
+
+where $\text{QT}_{\text{measured}}$ and $\text{QRS}$ are in milliseconds and $\text{RR}$ is in seconds ($\text{RR} = 60 / \text{HR}$).
+
+**Worked Example 2 (Preventing Inappropriate Drug Cessation in LBBB):**
+A 65-year-old man with chronic complete LBBB ($\text{QRS} = 160\text{ ms}$) and multidrug-resistant pulmonary TB is scheduled to continue **bedaquiline + levofloxacin**. His routine 12-lead ECG at heart rate $60\text{ bpm}$ ($\text{RR} = 1.0\text{ s}$) displays an automated computer-read QTc of **$510\text{ ms}$**, prompting a ward alert to halt bedaquiline immediately.
+
+1. **Compute Bogossian Modified QT:**
+   $$\text{QT}_{\text{mod}} = 510 - (0.485 \times 160) = 510 - 77.6 = \mathbf{432.4\text{ ms}}$$
+2. **Apply Fridericia Rate Correction ($\text{RR} = 1.0\text{ s}$, so $\sqrt[3]{1.0} = 1.0$):**
+   $$\text{QTcF}_{\text{mod}} = \frac{432.4}{1.0} = \mathbf{432.4\text{ ms}}$$
+3. **Clinical Verdict:** True ventricular repolarization is **completely normal ($432.4\text{ ms} < 450\text{ ms}$)**—nearly 70 ms below the 500-ms stop threshold! Applying Bogossian's equation prevents the catastrophic interruption of life-saving DR-TB therapy.
+
+### Equation 3: Amiodarone Co-Therapy Proactive Dose-Cut Calculations
+
+Because amiodarone has a vast volume of distribution and a terminal elimination half-life of **40--55 days**, CYP2C9, CYP3A4, and P-gp inhibition builds relentlessly over weeks and persists for months after discontinuation. Waiting for toxicity to appear before adjusting interacting co-medications guarantees preventable hospital readmissions.
+
+**Worked Example 3 (The Triple Amiodarone Loading Audit):**
+A 68-year-old patient with persistent atrial fibrillation, HFrEF, and coronary artery disease currently takes **digoxin $0.25\text{ mg/day}$**, **warfarin $3.0\text{ mg/day}$** (stable INR 2.4), and **simvastatin $40\text{ mg/day}$**. Oral amiodarone loading (400 mg BID) is initiated for symptomatic AF.
+
+1. **Digoxin Adjustment (Mandatory 50% Reduction):**
+   $$\text{New Digoxin Dose} = 0.25\text{ mg/day} \times (1 - 0.50) = \mathbf{0.125\text{ mg/day}}$$
+   *(If concomitant CKD G3b--G4, reduce further to $0.125\text{ mg}$ every other day and verify trough in 7--14 days.)*
+2. **Warfarin Adjustment (Mandatory 30--50% Reduction):**
+   $$\text{New Warfarin Dose} = 3.0\text{ mg/day} \times (0.50\text{ to }0.70) = \mathbf{1.5\text{ to }2.1\text{ mg/day}}$$
+   *(Order **2 mg daily** or **alternating 2 mg / 1.5 mg**, recheck INR at day 4--5, then weekly for 4--6 weeks.)*
+3. **Simvastatin Adjustment (Hard Cap $\le 20\text{ mg/day}$ or Switch):**
+   - Current simvastatin $40\text{ mg/day}$ **exceeds the FDA/AHA safety ceiling of $20\text{ mg/day}$** [@wiggins_2016].
+   - **Optimal Action:** Switch directly to **atorvastatin 20--40 mg/day** or **rosuvastatin 10--20 mg/day** (retaining high-intensity LDL lowering without CYP3A4 myotoxicity).
+
+### Equation 4: ACEi / ARB / SGLT2i Allowable Creatinine-Rise Rule ($\le 30\%$)
+
+$$\Delta\text{SCr (\%)} = \frac{\text{SCr}_{\text{current}} - \text{SCr}_{\text{baseline}}}{\text{SCr}_{\text{baseline}}} \times 100\%$$
+
+**Worked Example 4 (Defending Cardiorenal GDMT Against Premature Discontinuation):**
+A 60-year-old man with HFrEF ($\text{LVEF} = 34\%$) and type 2 diabetes with albuminuria starts **ramipril 5 mg daily** and **empagliflozin 10 mg daily**. His baseline SCr is $1.3\text{ mg/dL}$. At his 2-week clinic follow-up, blood pressure is $118/72\text{ mmHg}$, he is euvolemic and asymptomatic, serum $\text{K}^+$ is $4.6\text{ mEq/L}$, and repeat SCr rises to $1.6\text{ mg/dL}$.
+
+1. **Calculate Fractional Creatinine Rise:**
+   $$\Delta\text{SCr (\%)} = \frac{1.6 - 1.3}{1.3} \times 100\% = \frac{0.3}{1.3} \times 100\% = \mathbf{23.1\%}$$
+2. **Apply KDIGO / Bakris-Weir Safety Gate:**
+   - $\Delta\text{SCr} = 23.1\% \le 30\%$ threshold [@bakris_2000; @kdigo_ckd_2024].
+   - Serum $\text{K}^+ = 4.6\text{ mEq/L}$ ($< 5.5\text{ mEq/L}$) and no symptomatic hypotension.
+3. **Clinical Verdict:** **CONTINUE both ramipril and empagliflozin without dose reduction.** Reassure the patient and clinical team that this 23.1% hemodynamic rise reflects successful intraglomerular decompression; recheck SCr and $\text{K}^+$ in 2--4 weeks to confirm stabilization. Only investigate for bilateral renal artery stenosis, overdiuresis, or occult NSAID use if SCr climbs **$> 30\%$** progressively.
+
+---
+
+## Evidence-Based Safe-Prescribing & Substitution Protocols {#sec-safe-prescribing-protocols}
+
+### Protocol 1: HFrEF Medication Scrub & Safe Substitutions
+
+Every inpatient admission and outpatient clinic review for HFrEF should follow a 4-step substitution protocol aligned with ESC/AHA heart failure guidelines and Indonesian BPJS availability [@page_2016; @mcdonagh_2021; @mcdonagh_2023]:
+
+1. **Pain and Osteoarthritis Control Without NSAIDs:** Eliminate oral diclofenac, meloxicam, ketorolac, piroxicam, ibuprofen, and celecoxib permanently. Substitute **non-effervescent paracetamol** (up to 2--3 g/day), **topical NSAID gels** (minimal systemic absorption), short-course **tramadol** for severe breakthrough pain, or targeted intra-articular steroid injections for localized knee osteoarthritis.
+2. **Hypertension, Angina, and AF Rate Control Without Non-DHP CCBs:** Remove diltiazem and verapamil immediately. For residual hypertension or stable angina despite beta-blockade and GDMT, add **amlodipine** (2.5--10 mg/day) or **felodipine**, both proven mortality-neutral in HFrEF (PRAISE/V-HeFT III). For rapid atrial fibrillation rate control in HFrEF, use **bisoprolol, carvedilol, or metoprolol succinate** when euvolemic, **digoxin** for acute or adjunct rate control, or **IV amiodarone** when hemodynamically tenuous [@mcdonagh_2021].
+3. **Glycemic Optimization Without TZDs or Saxagliptin:** Replace pioglitazone and saxagliptin immediately with **empagliflozin 10 mg** or **dapagliflozin 10 mg** (Class IA disease-modifying therapy across HFrEF and CKD). If an oral DPP-4 inhibitor is needed alongside or in lieu of other agents, choose **linagliptin** (no renal adjustment, HF-neutral in CARMELINA) or **sitagliptin** (renal-adjusted, HF-neutral in TECOS).
+4. **Peripheral Artery Disease (PAD) Claudication Without Cilostazol:** Never prescribe cilostazol in any patient with HFrEF. Substitute structured **supervised walking therapy**, high-intensity statin, and antiplatelet/vascular-dose antithrombotic therapy (**aspirin 80 mg** or **aspirin + rivaroxaban 2.5 mg BID** per COMPASS criteria in high-risk PAD without high bleeding risk) [@gornik_2024; @mazzolai_2024].
+
+### Protocol 2: Inpatient QTcF Surveillance & *Torsades de Pointes* Rescue
+
+1. **Baseline Gate:** Obtain a 12-lead ECG and serum $\text{K}^+$ and $\text{Mg}^{2+}$ before initiating any Known-Risk QT agent. Calculate **QTcF** manually in lead II or V5 (using the **tangent method** to exclude U waves); apply the **Bogossian correction** whenever $\text{QRS} \ge 120\text{ ms}$ due to LBBB or ventricular pacing [@rautaharju_2009; @bogossian_2014].
+2. **Proactive Electrolyte Shielding:** Before administering the first dose in moderate- or high-risk patients (Tisdale $\ge 7$), aggressively replete serum **$\text{K}^+$ to $> 4.0\text{ mEq/L}$** (ideally 4.0--4.5 mEq/L) and **$\text{Mg}^{2+}$ to $> 2.0\text{ mg/dL}$** [@tisdale_2020_aha].
+3. **De-Stacking Rule (Avoid $\ge 2$ QT Drugs):** Audit the entire medication administration record (MAR)—including PRN antiemetics and antipsychotics!
+   - Replace **levofloxacin/moxifloxacin** with **ceftriaxone + doxycycline** (CAP) or **fosfomycin/cefadroxil** (UTI).
+   - Replace **clarithromycin** with **doxycycline** or **amoxicillin**.
+   - Replace **IV ondansetron + domperidone** with **dimenhidrinate**, **palonosetron**, or minimal-dose metoclopramide (never combine ondansetron and domperidone simultaneously!).
+4. **Hard-Stop & Acute *Torsades de Pointes* Rescue:**
+   - **Hard-Stop Gate:** Discontinue all offending QT-prolonging drugs immediately if **$\text{QTcF} > 500\text{ ms}$** or **$\Delta\text{QTcF} > 60\text{ ms}$** from baseline; institute continuous telemetry.
+   - **Active TdP (Hemodynamically Unstable / Pulseless):** Immediate unsynchronized electrical defibrillation.
+   - **Active TdP (Hemodynamically Stable or Recurrent Storm):** Administer **IV Magnesium Sulfate ($\text{MgSO}_4$) 2 g over 1--2 minutes** (repeatable once after 10--15 minutes, followed by 0.5--1 g/h infusion), **even if baseline serum magnesium is normal** [@zeppenfeld_2022; @tisdale_2020_aha]. Magnesium suppresses EADs rapidly without shortening the QT interval directly.
+   - **Pause-/Bradycardia-Dependent Recurrent TdP:** Eliminate pauses by accelerating heart rate to **90--110 bpm** via **temporary transvenous overdrive pacing** (preferred) or cautious **IV isoproterenol** infusion (2--10 mcg/min, avoiding in acute coronary ischemia or congenital LQTS) [@zeppenfeld_2022].
+
+### Protocol 3: Safe Cardiac Drug--Drug Interaction Substitution (Indonesian BPJS Reality)
+
+1. **Clopidogrel + Gastroprotection:** Patients on dual antiplatelet therapy (DAPT) with GI bleeding risk factors (prior ulcer, age $> 65$, steroids, anticoagulation) require a PPI [@byrne_2023]. Always order **pantoprazole 40 mg daily** (or rabeprazole 20 mg / famotidine 20 mg BID); never default to omeprazole or esomeprazole when clopidogrel is on the profile.
+2. **Statin + Fibrate for Severe Hypertriglyceridemia ($\text{TG} > 500\text{ mg/dL}$):** **Gemfibrozil is strictly forbidden** alongside any statin [@wiggins_2016]. Prescribe **fenofibrate 100--160 mg daily** (dose-adjusted in CKD G3; avoid if eGFR $< 30$) or omega-3 ethyl esters, pairing preferentially with **atorvastatin, rosuvastatin, or pravastatin**.
+3. **Statin + Short-Course Clarithromycin/Azoles or Chronic Cyclosporine/Amiodarone:**
+   - For a **5--7 day course of clarithromycin** (*H. pylori* eradication or pneumonia), either **switch the antibiotic** (e.g., azithromycin for CAP; bismuth/tetracycline or levofloxacin-based *H. pylori* salvage) or **temporarily hold simvastatin/atorvastatin** for the duration of the 7-day antibiotic course (zero short-term cardiovascular penalty, 100% prevention of rhabdomyolysis).
+   - For **chronic co-therapy with amiodarone or diltiazem**, migrate off simvastatin onto **rosuvastatin** or **pravastatin** (or **pitavastatin**).
+   - For **chronic cyclosporine** (renal/cardiac transplant recipients), avoid simvastatin and pitavastatin completely; use **pravastatin $\le 20\text{ mg/day}$** or **rosuvastatin $\le 5\text{ mg/day}$** [@wiggins_2016].
+
+---
+
+## Complex Clinical Syndromes, Special Populations, and Indonesian Ward/ED Pitfalls {#sec-cardiac-ddi-pitfalls}
+
+### Refractory Distributive Shock From Nitrate + PDE5 Inhibitor ("Obat Kuat") Co-Ingestion
+
+Organic nitrates donate nitric oxide (NO), activating soluble guanylate cyclase to synthesize cyclic GMP (cGMP) in vascular smooth muscle. Phosphodiesterase-5 (PDE5) inhibitors (**sildenafil, vardenafil, tadalafil**) block cGMP degradation. Simultaneous administration triggers unrestrained cGMP accumulation, massive venous capacitance pooling, and precipitous arteriolar vasodilation—collapsing systolic blood pressure to 50--70 mmHg within minutes. In Indonesia, male patients frequently ingest non-prescription sildenafil or tadalafil—or herbal *"obat kuat"* (*jamu kuat*) clandestinely adulterated with undeclared sildenafil—and rarely volunteer this history in front of family members in a crowded emergency room.
+
+- **Emergency Rescue Protocol if Inadvertently Administered:** Place the patient immediately in the **Trendelenburg position**, remove any transdermal nitroglycerin patch or stop IV infusion, administer aggressive **isotonic crystalloid boluses** (500--1,000 mL, reassessing lungs carefully in acute MI/HF), and initiate a pure **$\alpha_1$-adrenergic vasoconstrictor (phenylephrine)** or **norepinephrine** infusion to restore coronary perfusion pressure until PDE5i clearance progresses [@marino; @byrne_2023]. Avoid aggressive $\beta_2$-agonist vasodilators (e.g., dobutamine) which further drop SVR.
+
+### Fulminant Statin Rhabdomyolysis & Myoglobinuric Acute Kidney Injury
+
+When simvastatin 40 mg/day encounters clarithromycin, itraconazole, gemfibrozil, or amiodarone, plasma statin concentrations surge 3- to 10-fold, causing acute sarcolemmal necrosis. Patients present 7--21 days later with severe proximal thigh/shoulder myalgia, weakness, tea-colored urine (dipstick positive for "blood" with **zero RBCs on microscopy**), serum **$\text{CK} > 10,000\text{--}50,000\text{ U/L}$**, hyperkalemia, hyperphosphatemia, and rapidly rising creatinine. Management mandates immediate discontinuation of both statin and inhibitor, aggressive isotonic saline resuscitation targeting urine output $200\text{--}300\text{ mL/h}$ (adjusted cautiously in HFrEF), strict potassium/calcium surveillance, and dialysis if refractory hyperkalemia or oliguric AKI develops.
+
+### Fatal Hyperkalemia From Spironolactone/ACEi + Cotrimoxazole and the "Triple Whammy"
+
+Two seemingly routine outpatient prescriptions routinely send Indonesian patients into cardiac arrest:
+1. **Cotrimoxazole (TMP-SMX) + RAASi/MRA:** Trimethoprim blocks collecting-duct ENaC sodium channels identically to amiloride, abolishing the lumen-negative electrical gradient required for $\text{K}^+$ secretion [@velazquez_1993]. Adding TMP-SMX for an uncomplicated UTI in an elderly patient on ramipril and spironolactone increases the odds of **sudden hyperkalemic death nearly 7-fold** within 7--14 days.
+2. **The "Triple Whammy" (ACEi/ARB + Diuretic + NSAID):** Nested case-control data confirm a **31% surge in acute kidney injury**—peaking within the first 30 days of combination exposure—when NSAIDs are added onto dual RAASi + diuretic regimens [@lapi_2013].
+
+### Hidden Sodium Bombs: Effervescent Formulations in HFrEF
+
+A frequently overlooked precipitant of "unexplained" acute decompensated heart failure on medical wards is **pharmaceutical sodium**. Effervescent tablets achieve fizz through sodium bicarbonate reactions: a single effervescent tablet of **paracetamol (500 mg)**, **N-acetylcysteine (600 mg)**, or **vitamin C (1,000 mg)** delivers **300--500 mg of elemental sodium**. A hospitalized HFrEF patient receiving effervescent paracetamol QID plus effervescent NAC BID unknowingly ingests **2,200--3,000 mg of extra sodium daily**—completely nullifying a 2-gram cardiac diet and escalating loop diuretic requirements [@page_2016].
+
+::: {.callout-warning title="Six Most Common Fatal Cardiac Prescribing Errors in Indonesian Hospitals"}
+1. **The Puskesmas Arthritis Trap (NSAID + Dexamethasone in HFrEF):** A stable HFrEF patient ($\text{LVEF} = 28\%$) visits a local clinic for knee osteoarthritis and receives oral **diclofenac/meloxicam + dexamethasone**; 72 hours later, the patient arrives in the ED with flash pulmonary edema and stage 3 AKI. *Fix: Educate every HFrEF patient on a written "Red Card" forbidding NSAIDs and steroids.*
+2. **IV Diltiazem for AF With RVR in Undiagnosed HFrEF:** Giving IV diltiazem to slow a heart rate of 140 bpm in a dyspneic patient with basal rales and LVEF 25% triggers immediate cardiogenic shock. *Fix: Perform focused bedside cardiac POCUS before administering non-DHP CCBs; default to IV amiodarone or digoxin if LV systolic function is unknown or reduced.*
+3. **Omeprazole + Clopidogrel After Coronary DES:** Discharging post-PCI patients on clopidogrel 75 mg alongside omeprazole 20--40 mg needlessly impairs CYP2C19 bioactivation when **pantoprazole** is widely stocked in Indonesian hospitals.
+4. **Simvastatin 40 mg + Clarithromycin / Gemfibrozil / Amiodarone:** Prescribing clarithromycin for pneumonia/*H. pylori*, gemfibrozil for hypertriglyceridemia, or amiodarone for AF without auditing baseline simvastatin precipitates preventable rhabdomyolysis and dialysis-requiring AKI.
+5. **The Inpatient QTcF Storm (> 550 ms):** Reflexively stacking **IV levofloxacin + IV ondansetron + oral domperidone + haloperidol/amiodarone** in an elderly patient with furosemide-induced hypokalemia ($\text{K}^+ = 3.1\text{ mEq/L}$) ignites fatal *Torsades de Pointes*.
+6. **Unasked "Obat Kuat" Before Sublingual ISDN in the ED:** Administering sublingual ISDN to a 58-year-old man with chest pain without privately asking about sildenafil/tadalafil or adulterated herbal *jamu kuat* ingested 6--18 hours earlier precipitates refractory 60/30 mmHg shock.
+:::
+
+---
+
+## Master Cardiovascular Substitution Table (BPJS Reality), Monitoring Protocol, and Dual-Coding Master Mnemonics {#sec-cardiac-substitution-mnemonics}
+
+### Master Cardiovascular Comorbidity & Interaction Substitution Reference (25+ Scenarios)
+
+@tbl-master-cardiac-substitutions consolidates over 25 high-frequency prescribing hazards across HFrEF, CKD, cirrhosis, QTc prolongation, and drug--drug interactions into a rapid ward substitution guide tailored to the Indonesian National Formulary (*Fornas* / BPJS).
+
+| Clinical Scenario / Hazard | Culprit Drug / Combination | Primary Risk | BPJS-Available Safe Alternative / Action |
+| :--- | :--- | :--- | :--- |
+| **1. HFrEF + Osteoarthritis pain** | Diclofenac, meloxicam, ibuprofen, celecoxib | Acute pulmonary edema, AKI, diuretic resistance | Non-effervescent **paracetamol**, topical gel, short-course tramadol |
+| **2. HFrEF + Hypertension / Angina** | Diltiazem, verapamil | Negative inotropy, cardiogenic shock | **Amlodipine** (2.5--10 mg) or felodipine + optimize GDMT |
+| **3. HFrEF + Rapid AF (unstable)** | IV Diltiazem or IV Verapamil | Hemodynamic collapse | **IV Amiodarone** (or synchronized cardioversion if shock) |
+| **4. HFrEF + Chronic AF rate control** | Oral Diltiazem / Verapamil | Worsening HF hospitalizations | **Bisoprolol / Carvedilol** (euvolemic) + **Digoxin** (trough 0.5--0.9) |
+| **5. HFrEF + Type 2 Diabetes** | Pioglitazone, saxagliptin | $\text{Na}^+$ retention, excess HF admissions | **Empagliflozin / Dapagliflozin** (Class IA) or **linagliptin** |
+| **6. HFrEF + PAD claudication** | Cilostazol (PDE3i) | Excess ventricular arrhythmias & mortality | Walking program + statin + **aspirin** (or rivaroxaban 2.5 mg BID) |
+| **7. HFrEF + Fungal infection** | Oral Itraconazole | Direct negative inotropy + CYP3A4 block | **Fluconazole** (check QTcF) or **terbinafine** (onychomycosis) |
+| **8. HFrEF + Nasal congestion** | Pseudoephedrine, phenylephrine | Hypertensive crisis, tachycardia, ischemia | **Intranasal saline** or intranasal corticosteroid |
+| **9. HFrEF + Fever / Mucolytic** | Effervescent paracetamol / NAC / Vit C | 300--500 mg hidden $\text{Na}^+$/tab $\to$ overload | Standard **non-effervescent tablets** or capsules |
+| **10. HFrEF + BPH / Hypertension** | Doxazosin, prazosin, moxonidine | Fluid retention, doubled HF hospitalization | **Tamsulosin** (for BPH); optimize GDMT/amlodipine (for HTN) |
+| **11. HFrEF + Rheumatoid arthritis (NYHA III--IV)** | Infliximab, adalimumab | Worsening LV dilation and mortality | Methotrexate, hydroxychloroquine, or non-TNF biologic |
+| **12. HFrEF + AF rhythm control** | Flecainide, propafenone, dronedarone | Lethal proarrhythmia (CAST/ANDROMEDA) | **Amiodarone** (or catheter ablation) |
+| **13. CKD G4--G5 + Hypertension/IHD** | Atenolol, nadolol | Renal accumulation $\to$ severe bradycardia | **Bisoprolol, carvedilol, or metoprolol** (non-renal) |
+| **14. CKD CrCl $< 40$ + Arrhythmia** | Sotalol (CrCl $< 40$), Dofetilide ($< 20$) | Severe QTc prolongation and TdP | **Amiodarone** or rate control with bisoprolol/carvedilol |
+| **15. Hemodialysis + AF rate control** | Digoxin | Dialysate $\text{K}^+$ shifts $\to$ excess mortality | **Carvedilol** or **bisoprolol** (avoid digoxin on HD if possible) |
+| **16. CKD CrCl $< 30$ (non-HD) + Lipids** | Rosuvastatin 20--40 mg | 3-fold drug accumulation $\to$ myopathy | Cap **rosuvastatin $\le 10\text{ mg}$** or switch to **atorvastatin** |
+| **17. CKD G3--G4 + RAASi/SGLT2i SCr rise 20%** | Premature discontinuation of ramipril/SGLT2i | Loss of cardiorenal survival protection | **CONTINUE GDMT** ($\Delta\text{SCr} \le 30\%$ & $\text{K}^+ < 5.5$ is protective) |
+| **18. Cirrhosis CTP C / HRS-AKI + Portal HTN** | Continuing high-dose propranolol/carvedilol | Renal hypoperfusion, shock, excess death | **HOLD/reduce NSBB** if SBP $< 90$, $\text{Na}^+ < 130$, or HRS-AKI |
+| **19. Cirrhosis CTP A/B + Dyslipidemia** | Withholding statins for mild LFT rise | Missed CV & portal HTN benefit | **Continue statins in CTP A/B**; hold/minimize only in CTP C |
+| **20. High Tisdale ($\ge 11$) + CAP** | Levofloxacin or Moxifloxacin | $\text{QTcF} > 500\text{ ms}$ $\to$ *Torsades de Pointes* | **Ceftriaxone + Doxycycline** (zero QTc prolongation) |
+| **21. High Tisdale + Nausea/Dyspepsia** | IV Ondansetron + Domperidone | Stacked hERG blockade $\to$ TdP | **Dimenhidrinate**, minimal metoclopramide, or **palonosetron** |
+| **22. DR-TB (Bedaquiline/Clofazimine) + FQ** | Moxifloxacin | Extreme additive QTcF prolongation | **Levofloxacin** (lower QT impact) + monthly ECG & $\text{K}^+/\text{Mg}^{2+}$ |
+| **23. Post-PCI DES on Clopidogrel + GERD** | Omeprazole or Esomeprazole | CYP2C19 inhibition $\to$ blunted antiplatelet | **Pantoprazole 40 mg** (or rabeprazole / famotidine) |
+| **24. ACS on Ticagrelor + Aspirin** | Aspirin 160--325 mg/day | Reduced ticagrelor efficacy (PLATO warning) | Strictly **Aspirin 80--100 mg/day** |
+| **25. Statin + Severe Hypertriglyceridemia** | Gemfibrozil + ANY statin | OATP1B1/UGT1A1 block $\to$ rhabdomyolysis | **Fenofibrate** + atorvastatin/rosuvastatin/pravastatin |
+| **26. Simvastatin 40 mg + Amiodarone / Diltiazem** | Unadjusted simvastatin 40 mg | CYP3A4 spike $\to$ rhabdomyolysis | Switch to **rosuvastatin** or **pravastatin** (or cap simva $\le 20 / 10\text{ mg}$) |
+| **27. Angina / ACS + Recent PDE5i** | ISDN / NTG within 24 h (sild) or 48 h (tad) | Fatal refractory distributive shock | **Hold all nitrates**; use morphine/beta-blocker/oxygen/reperfusion |
+| **28. HFrEF on Spironolactone/ACEi + UTI** | Cotrimoxazole (TMP-SMX) | ENaC block $\to$ fatal hyperkalemia | **Fosfomycin**, **nitrofurantoin** (if CrCl $> 30$), or **cefadroxil** |
+
+: Master cardiovascular comorbidity and drug-interaction substitution reference tailored to Indonesian Fornas/BPJS availability across 28 bedside scenarios. {#tbl-master-cardiac-substitutions .striped .hover tbl-colwidths="[25,24,23,28]"}
+
+### Structured Bedside Safety Monitoring Schedule
+
+| High-Risk Clinical Trigger | Immediate Baseline Check | Early Follow-Up Window | Ongoing Surveillance & Hard-Stop Criteria |
+| :--- | :--- | :--- | :--- |
+| **Initiating/Titrating ACEi, ARB, ARNI, or SGLT2i** | BP, SCr, eGFR, serum $\text{K}^+$ | Repeat SCr and $\text{K}^+$ at **2--4 weeks** | Continue if $\Delta\text{SCr} \le 30\%$ and $\text{K}^+ < 5.5\text{ mEq/L}$; hold if SCr $> 30\%$ rise with oliguria or refractory $\text{K}^+ > 5.5$ |
+| **Initiating Amiodarone (on Digoxin/Warfarin/Statin)** | 12-lead ECG (QTcF), INR, digoxin level, LFT, TSH/FT4, CXR | INR at **day 3--5**, then **weekly $\times$ 4--6 wk**; digoxin trough at **7--14 d** | Cut digoxin 50% and warfarin 30--50% up front; repeat ECG daily during IV/oral loading; stop if $\text{QTcF} > 500\text{ ms}$ |
+| **Starting Inpatient QT-Prolonging Drug (Tisdale $\ge 7$)** | 12-lead ECG (QTcF / Bogossian), serum $\text{K}^+$ and $\text{Mg}^{2+}$ | Repeat ECG **24--48 h** after initiation (or daily if Tisdale $\ge 11$) | Replete $\text{K}^+ > 4.0$ and $\text{Mg}^{2+} > 2.0$; **STOP** immediately if $\text{QTcF} > 500\text{ ms}$ or $\Delta\text{QTcF} > 60\text{ ms}$ |
+| **DR-TB Regimen (Bedaquiline + Clofazimine + FQ)** | 12-lead ECG (QTcF), $\text{K}^+$, $\text{Mg}^{2+}$, $\text{Ca}^{2+}$, albumin | Repeat ECG at **week 2**, then **monthly** throughout therapy | Hold bedaquiline/clofazimine/FQ if $\text{QTcF} > 500\text{ ms}$ on two consecutive ECGs; verify electrolytes immediately |
+| **Statin Co-Therapy With Moderate Inhibitor** | Baseline CK (if high-risk), ALT, SCr | Clinical myalgia check at **2--4 weeks** | Check urgent CK & SCr for proximal muscle pain/dark urine; **STOP** statin if $\text{CK} > 10\times$ ULN or myoglobinuria |
+
+: Structured monitoring timetable and hard-stop thresholds for high-risk cardiovascular therapies and drug interactions. {#tbl-cardiac-monitoring-protocol .striped .hover tbl-colwidths="[25,23,24,28]"}
+
+### Dual-Coding Master Mnemonics
+
+::: {.callout-tip title="Five High-Yield Visual Mnemonics for Bedside Cardiac Drug Safety"}
+1. **Visual Mnemonic — "NO-FAIL-PICS" (10 Forbidden Drug Classes in HFrEF):**
+   - **N**SAIDs & COX-2 inhibitors (renal prostaglandin shutdown)
+   - **O**TC decongestants (pseudoephedrine/phenylephrine) & **O**verloaded effervescent sodium tabs
+   - **F**lecainide / Propafenone (Class IC) & Dronedarone
+   - **A**lpha-1 blockers (doxazosin) & Moxonidine
+   - **I**traconazole (unique negative inotropic azole) & **I**nfliximab (TNF-$\alpha$ in NYHA III--IV)
+   - **L**ong-term systemic steroids
+   - **P**ioglitazone (TZD)
+   - **I**nhibitors of DPP-4: **S**axagliptin
+   - **C**CBs (Non-DHP: Diltiazem/Verapamil) & **C**ilostazol (PDE3i)
+   - **S**alt-retaining / sympathetic stressors — *picture a red padlock stamped **"NO-FAIL-PICS"** across every HFrEF medication sheet.*
+
+2. **Visual Mnemonic — "AMIO-50-40-20" (The Amiodarone Loading Rule):**
+   - Cut **Digoxin by 50%** (half the dose!)
+   - Cut **Warfarin by 30--50%** (average **40%** cut + weekly INR!)
+   - Cap **Simvastatin at $\le 20\text{ mg}$** (or switch to rosuvastatin/pravastatin!) — *visualize three decreasing speed-limit signs **"50 -- 40 -- 20"** hanging off every amiodarone vial.*
+
+3. **Visual Mnemonic — "500 / 60 / 4 / 2" (The QTcF Ward Firewall):**
+   - **500 ms:** Hard-stop QTcF ceiling
+   - **60 ms:** Hard-stop $\Delta\text{QTcF}$ jump from baseline
+   - **4.0 mEq/L:** Minimum target serum $\text{K}^+$
+   - **2.0 mg/dL (and 2 g IV):** Minimum target serum $\text{Mg}^{2+}$ and immediate stat IV $\text{MgSO}_4$ rescue dose for TdP — *imagine a cardiac defibrillator labeled **"500 / 60 / 4 / 2"**.*
+
+4. **Visual Mnemonic — "S-24, T-48" (Nitrate--PDE5 Inhibitor Blast Radius):**
+   - **S**ildenafil (and Vardenafil) = **24 hours** strict nitrate-free window
+   - **T**adalafil (long-acting *"weekend pill"*) = **48 hours** strict nitrate-free window — *picture an ED nitroglycerin bottle wrapped in yellow hazard tape reading **"ASK S-24 / T-48 FIRST!"**.*
+
+5. **Visual Mnemonic — "Panto-Plavix, Feno-Statin, 30%-Stay" (The Three Indonesian Ward Switches):**
+   - **Panto-Plavix:** Pair **Panto**prazole (never Omeprazole) with clopidogrel (**Plavix**)
+   - **Feno-Statin:** Pair **Feno**fibrate (never Gemfibrozil) with any **Statin**
+   - **30%-Stay:** Let ACEi/ARB/SGLT2i **Stay** on board when SCr rises $\le 30\%$ with $\text{K}^+ < 5.5$ — *visualize three green traffic lights guiding safe BPJS prescribing.*
+:::
+
+---
+
+## Landmark Guidelines, Evidence Summary, Key Controversies, and Four Clinical Algorithms {#sec-evidence-controversies-algorithms}
+
+### Landmark Guidelines and Clinical Evidence
+
+| Guideline / Landmark Study | Clinical Scope & Design | Key Findings & Practice-Changing Takeaway |
+| :--- | :--- | :--- |
+| **AHA Scientific Statement: Drugs That Cause or Exacerbate HF** [@page_2016] | Comprehensive expert consensus cataloging cardiovascular & non-cardiovascular culprit drugs | Codified mechanisms and magnitude of harm for NSAIDs, non-DHP CCBs, TZDs, Class IC, dronedarone, cilostazol, itraconazole, saxagliptin, TNF-$\alpha$i, and high-sodium effervescents |
+| **Tisdale Inpatient QTc Risk Score** [@tisdale_2013] | Prospective derivation ($n=900$) and validation ($n=300$) in cardiac care units | Validated 10-variable bedside score (max 21); QTc prolongation occurred in **15% (Low $<7$)**, **37% (Mod 7--10)**, and **73% (High $\ge 11$)** |
+| **Bogossian LBBB QTc Formula** [@bogossian_2014] | Electrophysiologic validation in patients with native narrow QRS vs. induced LBBB/pacing | Established $\text{QT}_{\text{mod}} = \text{QT} - 0.485 \times \text{QRS}$, eliminating false-positive QT prolongation diagnoses in complete LBBB and paced rhythms |
+| **COGENT Trial** [@bhatt_2010_cogent] | Double-blind RCT ($n=3,761$): clopidogrel + omeprazole vs. clopidogrel + placebo | Omeprazole reduced upper GI bleeding by 66% (HR 0.34) with no statistically significant increase in MACE (HR 0.99), though terminated early; pantoprazole remains preferred to eliminate PK interaction |
+| **PLATO Aspirin-Ticagrelor Analysis** [@mahaffey_2011_plato] | Prespecified subgroup analysis of PLATO RCT ($n=18,624$) | Maintenance aspirin $\ge 300\text{ mg/day}$ reversed ticagrelor's mortality advantage over clopidogrel $\to$ prompted **FDA Boxed Warning** restricting aspirin to $\le 100\text{ mg/day}$ |
+| **STOP-ACEi Trial** [@bhandari_2022_stopacei] | Multicenter open-label RCT ($n=411$) in advanced CKD ($\text{eGFR} < 30\text{ mL/min/1.73 m}^2$) | Stopping RAASi did **not** improve 3-year eGFR slope or delay kidney replacement therapy, while cardiovascular events trended higher $\to$ **continue RAASi below eGFR 30** |
+| **AHA Scientific Statement: Statin DDIs** [@wiggins_2016] | Consensus pharmacokinetic & clinical guidance on statin interactions in CVD | Established hard dose caps (simvastatin $\le 20\text{ mg}$ with amiodarone; $\le 10\text{ mg}$ with diltiazem/verapamil), absolute avoidance of gemfibrozil, and hydrophilic statin preferences |
+| **KDIGO 2024 CKD & ESC 2021/2023 HF Guidelines** [@kdigo_ckd_2024; @mcdonagh_2021; @mcdonagh_2023] | International cardiorenal & heart failure practice guidelines | Reinforced tolerating $\le 30\%$ SCr rise after RAASi/SGLT2i initiation, Class IA SGLT2i down to eGFR 20, and Class III harm ratings for NSAIDs, TZDs, saxagliptin, and non-DHP CCBs in HFrEF |
+
+: Landmark scientific statements, randomized trials, and scoring validations underpinning cardiovascular comorbidity drug-safety practice. {#tbl-cardiac-ddi-evidence .striped .hover tbl-colwidths="[25,27,48]"}
+
+### Key Clinical Controversies
+
+1. **Clinical Relevance of the Omeprazole--Clopidogrel Interaction (Pharmacodynamics vs. COGENT):** Ex vivo platelet-function assays unambiguously show that omeprazole inhibits CYP2C19-mediated clopidogrel activation, yet the randomized **COGENT trial** observed no excess cardiovascular events (HR 0.99) while demonstrating dramatic GI bleeding protection [@bhatt_2010_cogent]. Critics note COGENT was prematurely halted due to sponsor bankruptcy and used a proprietary timed-release formulation separating omeprazole and clopidogrel absorption. In Indonesian clinical practice, resolving this debate is effortless: **pantoprazole** carries identical BPJS formulary accessibility and cost with zero CYP2C19 inhibition, making pantoprazole (or rabeprazole) the pragmatic zero-regret standard whenever clopidogrel is prescribed [@byrne_2023].
+2. **Azithromycin vs. Clarithromycin/Erythromycin for QTcF and Statin Safety:** A landmark Tennessee Medicaid cohort reported a small absolute increase in 5-day cardiovascular death with azithromycin compared with amoxicillin, concentrated in patients with high baseline cardiovascular risk [@ray_2012_azithro]. Nevertheless, unlike clarithromycin and erythromycin—which potently inhibit **both** hERG channels and CYP3A4—**azithromycin does not inhibit CYP3A4** [@wiggins_2016]. Therefore, when a macrolide is strictly required in a patient taking statins, warfarin, apixaban, or calcium channel blockers, azithromycin is substantially safer metabolically than clarithromycin, provided baseline QTcF ($< 470\text{ ms}$) and electrolytes are verified.
+3. **Lower eGFR Boundary for Continuing RAASi, ARNI, and MRAs:** Historically, clinicians reflexively discontinued ACEi/ARBs once eGFR crossed below $30\text{ mL/min/1.73 m}^2$. The **STOP-ACEi trial** refuted this dogma by showing no renal salvage from discontinuation [@bhandari_2022_stopacei]. Today, KDIGO 2024 recommends **continuing ACEi/ARB/ARNI** across CKD G4--G5 unless refractory hyperkalemia ($\text{K}^+ > 5.5\text{ mEq/L}$ despite loop diuretics, bicarbonate, and potassium binders such as patiromer or sodium zirconium cyclosilicate [@weir_2015; @kosiborod_2014]), uremic symptoms, or hypotension intervenes. By contrast, steroidal MRAs (spironolactone/eplerenone) remain restricted below eGFR 30 unless rigorous $\text{K}^+$ monitoring and binder rescue are guaranteed.
+4. **Digoxin in Maintenance Hemodialysis Patients:** Although digoxin can control ventricular rate without dropping intradialytic blood pressure, large observational cohorts of dialysis patients demonstrate a **28% higher all-cause mortality** among digoxin users—driven by sudden lethal arrhythmias when low-potassium dialysate baths (e.g., 1--2 mEq/L $\text{K}^+$) abruptly strip serum $\text{K}^+$ while non-dialyzable digoxin remains bound to myocardial $\text{Na}^+/\text{K}^+$-ATPase [@chan_2010_digoxin_hd]. Whenever feasible, **avoid digoxin in hemodialysis** in favor of carvedilol or bisoprolol; if unavoidable, keep trough levels $< 0.8\text{ ng/mL}$ and avoid low-potassium dialysate.
+
+### Four Master Clinical Safety Algorithms
+
+```{mermaid}
+%%| label: fig-mermaid-hfref-scrub
+%%| fig-cap: "Algorithm 1: HFrEF admission and outpatient clinic harmful-drug scrub and safe BPJS substitution pathway."
+flowchart LR
+    A["HFrEF Patient<br/>LVEF <= 40%<br/>Full Med Reconciliation"] --> B{"Audit Culprit<br/>Drug Classes"}
+    B -->|"NSAID / COX-2i<br/>Steroid / Effervescent"| C["STOP Immediately<br/>Switch Paracetamol non-eff<br/>Topical Gel / Tramadol"]
+    B -->|"Diltiazem / Verapamil<br/>Flecainide / Dronedarone"| D["STOP Negative Inotrope<br/>HTN -> Amlodipine<br/>AF -> BB / Digoxin / Amio"]
+    B -->|"Pioglitazone / Saxagliptin<br/>Cilostazol / Itraconazole"| E["STOP Culprit<br/>DM -> SGLT2i / Linagliptin<br/>PAD -> Walk + Statin"]
+    C --> F["Optimize 4-Pillar GDMT<br/>Issue Patient Red Card"]
+    D --> F
+    E --> F
+```
+
+```{mermaid}
+%%| label: fig-mermaid-qtc-surveillance
+%%| fig-cap: "Algorithm 2: Inpatient QTcF surveillance, Bogossian LBBB adjustment, Tisdale triage, and Torsades de Pointes rescue."
+flowchart LR
+    A["Order QT Drug<br/>FQ / Macrolide / Azole<br/>Ondansetron / DR-TB"] --> B["Measure QTcF<br/>QRS >= 120 ms LBBB/Paced?<br/>Use Bogossian Formula"]
+    B --> C{"Tisdale Score &<br/>Baseline QTcF"}
+    C -->|"QTcF <= 470 ms<br/>Tisdale < 7"| D["Single Agent Permitted<br/>Keep K+ > 4.0 & Mg2+ > 2.0<br/>Recheck ECG 48-72 h"]
+    C -->|"QTcF 471-500 ms<br/>or Tisdale 7-10"| E["De-Stack >= 2 QT Drugs<br/>Switch Non-QT Agent<br/>Daily ECG + Replete K+/Mg2+"]
+    C -->|"QTcF > 500 ms or<br/>Delta > 60 ms or Tisdale >= 11"| F["HARD STOP All QT Drugs<br/>Telemetry + IV K+/Mg2+<br/>TdP -> IV MgSO4 2 g Stat"]
+```
+
+```{mermaid}
+%%| label: fig-mermaid-fatal-ddi-map
+%%| fig-cap: "Algorithm 3: Master fatal cardiovascular drug--drug interaction substitution map for amiodarone, statins, antiplatelets, and nitrates."
+flowchart LR
+    A["High-Risk Cardiac<br/>Co-Prescription Trigger"] --> B["Amiodarone Start<br/>Cut Digoxin 50%<br/>Cut Warfarin 30-50%<br/>Simva <= 20 or Rosuva"]
+    A --> C["Statin Co-Therapy<br/>Gemfibrozil -> Fenofibrate<br/>Clarithro -> Hold 7d / Azithro<br/>Diltiazem -> Rosuva / Prava"]
+    A --> D["Antiplatelet Shield<br/>Clopidogrel -> Pantoprazole<br/>Ticagrelor -> Aspirin <= 100<br/>No Strong CYP3A4 Mod"]
+    A --> E["Nitrate Request in ED<br/>Sildenafil < 24 h -> NO<br/>Tadalafil < 48 h -> NO<br/>Shock -> Fluids + Phenyleph"]
+```
+
+```{mermaid}
+%%| label: fig-mermaid-ckd-cirrhosis-dosing
+%%| fig-cap: "Algorithm 4: Cardiovascular drug-dosing decisions in severe CKD (CrCl < 30 mL/min / HD) and decompensated cirrhosis."
+flowchart LR
+    A["Cardiorenal or<br/>Cirrhotic Patient"] --> B{"Primary Organ<br/>Failure Pattern"}
+    B -->|"CKD G4-G5 / HD<br/>Check CG CrCl"| C["RAASi/SGLT2i Cr Rise <= 30%<br/>-> CONTINUE GDMT<br/>Stop Sotalol < 40 & Atenolol<br/>Avoid Digoxin on HD"]
+    B -->|"Cirrhosis CTP A/B<br/>Compensated"| D["Continue Statins Safely<br/>Carvedilol/Propranolol<br/>for Portal HTN"]
+    B -->|"Cirrhosis CTP C /<br/>HRS-AKI / SBP < 90"| E["STOP/Cut NSBB Window<br/>Avoid ACEi/ARB/NSAID<br/>Avoid ALL DOACs in CTP C"]
+```
+
+---
+
+## Clinical Synthesis & Mastery {#sec-cardiac-ddi-mastery}
+
+### Five Bedside Clinical Cases (Ward, Clinic, and ED)
+
+::: {.callout-note collapse="true" title="Case 1: The ED Diltiazem Trap in HFrEF With Rapid Atrial Fibrillation"}
+**Vignette:** A 64-year-old man with known ischemic cardiomyopathy ($\text{LVEF} = 27\%$) presents to the emergency department with 2 days of worsening orthopnea, bibasilar crackles, JVP $12\text{ cm }\text{H}_2\text{O}$, BP $104/68\text{ mmHg}$, and irregular tachycardia at **138 bpm**. The 12-lead ECG shows atrial fibrillation with rapid ventricular response. The junior ED physician prepares **IV diltiazem 20 mg bolus** for immediate rate control.
+
+**Critical Audit & Clinical Reasoning:**
+- **Immediate Error:** Non-dihydropyridine calcium channel blockers (**diltiazem** and **verapamil**) exert potent direct **negative inotropy** by blocking cardiac L-type $\text{Ca}^{2+}$ channels and are **strictly contraindicated (ESC Class III)** in HFrEF ($\text{LVEF} \le 40\%$) [@page_2016; @mcdonagh_2021]. Administering IV diltiazem in this congested, borderline-hypotensive patient risks abrupt left ventricular decompensation and cardiogenic shock.
+- **Correct Bedside Management:**
+  1. Treat the underlying precipitant simultaneously: administer **IV furosemide** to relieve congestion and reduce sympathetic drive.
+  2. For acute rate control in decompensated HFrEF, choose **IV amiodarone** (150 mg over 10 min followed by infusion) or **IV digoxin** (0.25 mg load, adjusting for renal function)—neither depresses myocardial contractility.
+  3. Reserve oral beta-blockers (**bisoprolol/carvedilol**) for gradual uptitration once pulmonary edema resolves, or perform immediate **synchronized electrical cardioversion** if hypotension/shock develops.
+:::
+
+::: {.callout-note collapse="true" title="Case 2: The Triple Amiodarone Catastrophe"}
+**Vignette:** A 70-year-old woman with HFrEF and persistent AF taking **digoxin 0.25 mg daily**, **warfarin 3 mg daily**, and **simvastatin 40 mg nightly** is started on oral **amiodarone 400 mg twice daily** at an outpatient clinic without altering her chronic medications. Ten days later, she presents to the ED with intractable vomiting, yellow-green visual halos, severe proximal thigh pain, dark brown urine, HR **38 bpm** (junctional escape rhythm), **INR 8.9**, serum **$\text{K}^+ = 5.9\text{ mEq/L}$**, **$\text{CK} = 14,200\text{ U/L}$**, and **SCr 2.8 mg/dL** (baseline 1.1).
+
+**Critical Audit & Clinical Reasoning:**
+- **Root Cause:** Amiodarone simultaneously triggered **three classic, 100% preventable interactions**:
+  1. **P-gp inhibition** doubled digoxin levels $\to$ vomiting, bradycardia, hyperkalemia, and xanthopsia.
+  2. **CYP2C9 inhibition** blocked S-warfarin clearance $\to$ life-threatening INR 8.9.
+  3. **CYP3A4 inhibition** elevated simvastatin exposure $\to$ fulminant rhabdomyolysis and myoglobinuric AKI.
+- **Immediate Rescue:** Hold digoxin, warfarin, simvastatin, and amiodarone; administer **digoxin-specific Fab fragments** (indicated for symptomatic bradycardia + $\text{K}^+ > 5.0\text{ mEq/L}$); give **oral/IV vitamin K** (plus 4F-PCC if bleeding develops); initiate cautious isotonic crystalloid hydration with close volume/electrolyte monitoring for rhabdomyolysis.
+- **Prevention Rule:** Apply **AMIO-50-40-20** on day 1 of amiodarone initiation: cut digoxin to **0.125 mg**, cut warfarin to **1.5--2.0 mg** with weekly INR checks, and switch simvastatin 40 mg to **rosuvastatin** or **atorvastatin** [@wiggins_2016].
+:::
+
+::: {.callout-note collapse="true" title="Case 3: The Hidden Tadalafil ("Obat Kuat") Nitrate Contraindication"}
+**Vignette:** A 59-year-old man with hypertension and diabetes arrives in the ED with 45 minutes of crushing substernal chest pain radiating to the left jaw. Vitals: BP $132/78\text{ mmHg}$, HR $92\text{ bpm}$, $\text{SpO}_2 = 98\%$. ECG shows 2-mm ST depressions in V3--V5. As the nurse prepares **sublingual isosorbide dinitrate (ISDN) 5 mg**, the attending physician asks the patient's family to step behind the curtain briefly and asks directly about any erectile dysfunction pills or herbal *"obat kuat"* taken in the last 2 days. The patient quietly admits taking **tadalafil 20 mg** 18 hours ago.
+
+**Critical Audit & Clinical Reasoning:**
+- **Immediate Save:** **STOP all nitrates immediately!** Because tadalafil has a prolonged half-life (~17.5 hours), the mandatory nitrate-free washout window is **at least 48 hours** (compared with **24 hours** for sildenafil/vardenafil) [@byrne_2023]. Giving sublingual ISDN at 18 hours post-tadalafil would trigger synergistic cGMP vasodilation, catastrophic hypotension (e.g., 60/30 mmHg), and worsened myocardial ischemia.
+- **Safe Anti-Ischemic Management:** Administer **aspirin 300 mg chewed**, **P2Y12 inhibitor**, **anticoagulation (heparin/fondaparinux)**, **high-intensity statin**, judicious **beta-blocker** (if no HF/shock), and **IV morphine** (2--4 mg) for refractory ischemic pain—with strict bedside signage forbidding nitrates until $> 48\text{ hours}$ post-tadalafil.
+:::
+
+::: {.callout-note collapse="true" title="Case 4: Ward QTcF Stacking Leading to *Torsades de Pointes*"}
+**Vignette:** A 74-year-old woman hospitalized for pneumonia and HFrEF ($\text{K}^+ = 3.0\text{ mEq/L}$, $\text{Mg}^{2+} = 1.5\text{ mg/dL}$, admission $\text{QTcF} = 475\text{ ms}$) receives **IV furosemide**, **IV levofloxacin**, **IV ondansetron**, and **IV haloperidol 5 mg** for nocturnal agitation. Four hours later, the telemetry alarm sounds: after a PVC and compensatory pause, the rhythm degenerates into twisting polymorphic ventricular tachycardia at 220 bpm (*Torsades de Pointes*) with lightheadedness and BP $76/44\text{ mmHg}$.
+
+**Critical Audit & Clinical Reasoning:**
+- **Tisdale Audit:** Age $\ge 68$ (+1), female (+1), loop diuretic (+1), $\text{K}^+ \le 3.5$ (+2), baseline QTc $\ge 450$ (+2), HF (+3), and 3 QTc-prolonging drugs (+6) = **16/21 points (Extreme Risk)**. Stacking three hERG blockers onto hypokalemia and hypomagnesemia guaranteed TdP.
+- **Immediate Rescue:**
+  1. Administer **IV $\text{MgSO}_4$ 2 g over 1--2 minutes stat** (defibrillate immediately if pulseless or unconscious) [@zeppenfeld_2022].
+  2. **STOP levofloxacin, ondansetron, and haloperidol** immediately; switch CAP coverage to **ceftriaxone + doxycycline**.
+  3. Aggressively replete **IV/oral KCl** (target $\text{K}^+ = 4.0\text{--}4.5\text{ mEq/L}$) and **$\text{Mg}^{2+} > 2.0\text{ mg/dL}$**.
+  4. If recurrent pause-dependent TdP occurs despite magnesium, initiate **temporary transvenous overdrive pacing** (target HR 90--110 bpm) rather than giving amiodarone or lidocaine alone.
+:::
+
+::: {.callout-note collapse="true" title="Case 5: Dual Outpatient Interaction After Coronary Stenting"}
+**Vignette:** A 61-year-old man who underwent percutaneous coronary intervention (PCI) with a drug-eluting stent to the proximal LAD 6 weeks ago visits an internal medicine clinic for dyspepsia and hypertriglyceridemia ($\text{TG} = 580\text{ mg/dL}$). His current regimen includes **aspirin 80 mg**, **clopidogrel 75 mg**, and **atorvastatin 40 mg**. The clinic physician prescribes **omeprazole 20 mg BID** and **gemfibrozil 600 mg BID**.
+
+**Critical Audit & Clinical Reasoning:**
+- **Two Major Preventable Interactions:**
+  1. **Clopidogrel + Omeprazole:** Omeprazole potently inhibits **CYP2C19**, impairing conversion of clopidogrel to its active P2Y12-blocking metabolite during the highest-risk window for early DES stent thrombosis [@byrne_2023].
+  2. **Atorvastatin + Gemfibrozil:** Gemfibrozil blocks **OATP1B1** hepatic uptake and statin glucuronidation, sharply escalating rhabdomyolysis risk [@wiggins_2016].
+- **Correct BPJS-Aligned Substitutions:**
+  1. Replace omeprazole with **pantoprazole 40 mg once daily** (zero CYP2C19 inhibition).
+  2. Replace gemfibrozil with **fenofibrate 160 mg once daily** (safe statin co-therapy; recheck CrCl and triglycerides in 6--8 weeks alongside strict glycemic and alcohol/carbohydrate control).
+:::
+
+### 10-Domain Cardiovascular Comorbidity & Drug-Interaction Safety Checklist
+
+1. **HFrEF Contraindication Scrub:** Every HFrEF medication list is cleared of NSAIDs, COX-2 inhibitors, diltiazem/verapamil, pioglitazone, saxagliptin, flecainide/propafenone, dronedarone, cilostazol, itraconazole, high-sodium effervescents, and decongestants.
+2. **Allowable 30% Creatinine-Rise Defense:** ACEi/ARB/ARNI/SGLT2i are continued—not panic-stopped—when SCr rises $\le 30\%$ with $\text{K}^+ < 5.5\text{ mEq/L}$ and stable blood pressure [@bakris_2000; @bhandari_2022_stopacei].
+3. **Renal Antiarrhythmic & Beta-Blocker Audit:** Cockcroft-Gault CrCl is calculated before prescribing sotalol (stop $< 40$), dofetilide (stop $< 20$), digoxin (cut in CKD, avoid in HD), rosuvastatin (max 10 mg if CrCl $< 30$), and DOACs; atenolol is replaced by bisoprolol/carvedilol/metoprolol.
+4. **Cirrhosis NSBB Window & Statin Stewardship:** Carvedilol/propranolol are reduced or held if SBP $< 90\text{ mmHg}$, $\text{Na}^+ < 130\text{ mEq/L}$, or HRS-AKI develops; statins are maintained in CTP A/B and avoided in decompensated CTP C; DOACs are avoided in CTP C (and rivaroxaban in CTP B).
+5. **QTcF Measurement Precision:** Manual Fridericia QTcF is computed in lead II/V5, and the **Bogossian formula** ($\text{QT} - 0.485 \times \text{QRS}$) is applied in complete LBBB or ventricular-paced rhythms [@bogossian_2014].
+6. **Tisdale Scoring & Electrolyte Firewall:** Tisdale score is computed before ordering inpatient QT-prolonging drugs; $\text{K}^+ > 4.0\text{ mEq/L}$ and $\text{Mg}^{2+} > 2.0\text{ mg/dL}$ are enforced, stacking $\ge 2$ QT drugs is avoided, and the **500 ms / $\Delta$ 60 ms** hard-stop gate is obeyed.
+7. **Amiodarone Loading Bundle (50-40-20):** Starting amiodarone triggers automatic 50% digoxin cut, 30--50% warfarin cut with weekly INR, and simvastatin cap $\le 20\text{ mg}$ (or switch to rosuvastatin/pravastatin).
+8. **Antiplatelet Safety Shield:** Clopidogrel is paired strictly with **pantoprazole** (never omeprazole/esomeprazole); ticagrelor is paired strictly with **aspirin $\le 100\text{ mg/day}$** and never with strong CYP3A4 inhibitors/inducers.
+9. **Statin--Fibrate & Macrolide/CCB Protection:** **Gemfibrozil** is never combined with any statin (use **fenofibrate**); simvastatin/atorvastatin are held during 5--7 day clarithromycin/azole courses or replaced with hydrophilic statins/azithromycin.
+10. **Nitrate--PDE5i Pre-Administration Lock:** Every ED patient receives a private, direct screen for sildenafil/vardenafil ($< 24\text{ h}$), tadalafil ($< 48\text{ h}$), and herbal *"obat kuat"* before sublingual or IV nitrates are given.
+
+### Nine Board-Style SBA Questions (ABIM / PAPDI)
+
+::: {.callout-tip collapse="true" title="Question 1: HFrEF Acute Decompensation Precipitant"}
+**Stem:** A 66-year-old man with stable HFrEF ($\text{LVEF} = 30\%$) on sacubitril/valsartan, bisoprolol, spironolactone, and empagliflozin develops acute pulmonary edema and a rise in SCr from 1.2 to 2.4 mg/dL five days after visiting an outpatient clinic for severe right knee osteoarthritis. Which newly prescribed medication is most likely responsible?
+
+A. Oral paracetamol 500 mg TID (standard non-effervescent tablet)
+B. Topical diclofenac 1% gel applied locally
+C. Oral meloxicam 15 mg daily
+D. Oral tramadol 50 mg PRN
+E. Intra-articular triamcinolone 40 mg single knee injection
+
+**Correct Answer: C (Oral meloxicam 15 mg daily)**
+
+- **C is correct:** Systemic NSAIDs and preferential COX-2 inhibitors such as meloxicam inhibit renal vasodilatory prostaglandins ($\text{PGE}_2/\text{PGI}_2$), causing afferent arteriolar vasoconstriction, sodium/water retention, loop-diuretic resistance, AKI ("Triple Whammy" with RAASi), and acute HF decompensation [@page_2016; @lapi_2013].
+- **A & D are incorrect:** Non-effervescent paracetamol and short-course tramadol do not block renal prostaglandins or depress myocardial contractility.
+- **B & E are incorrect:** Topical NSAID gel produces minimal systemic plasma exposure (~5% of oral), and a single localized intra-articular steroid injection carries far lower systemic sodium-retaining risk than oral NSAIDs.
+:::
+
+::: {.callout-tip collapse="true" title="Question 2: Bogossian QTc Correction in Complete LBBB"}
+**Stem:** A 62-year-old man with complete LBBB ($\text{QRS} = 160\text{ ms}$) is being treated with bedaquiline and levofloxacin for multidrug-resistant tuberculosis. His routine ECG at HR 60 bpm ($\text{RR} = 1.0\text{ s}$) shows a measured QT interval of 500 ms. Using the Bogossian formula, what is his modified QTcF and the most appropriate clinical action?
+
+A. 500 ms — stop bedaquiline and levofloxacin immediately
+B. 460 ms — reduce bedaquiline dose by 50%
+C. 422.4 ms — true repolarization is normal; continue DR-TB regimen with routine ECG monitoring
+D. 380 ms — shorten ECG monitoring to annually
+E. 512 ms — administer IV magnesium sulfate 2 g stat
+
+**Correct Answer: C (422.4 ms — true repolarization is normal; continue DR-TB regimen)**
+
+- **C is correct:** Applying Bogossian's equation [@bogossian_2014]: $\text{QT}_{\text{mod}} = 500 - (0.485 \times 160) = 500 - 77.6 = 422.4\text{ ms}$. Because $\text{RR} = 1.0\text{ s}$, $\text{QTcF}_{\text{mod}} = 422.4 / 1.0 = 422.4\text{ ms}$ (well within normal limits, $< 450\text{ ms}$). Continuing essential DR-TB therapy with scheduled surveillance is correct.
+- **A, B, D, & E are incorrect:** Relying on the uncorrected 500-ms readout falsely attributes LBBB depolarization delay to repolarization toxicity and would dangerously interrupt curative MDR-TB treatment.
+:::
+
+::: {.callout-tip collapse="true" title="Question 3: Allowable Creatinine Rise After RAASi + SGLT2i Initiation"}
+**Stem:** A 58-year-old woman with HFrEF ($\text{LVEF} = 35\%$) and type 2 diabetes starts ramipril 5 mg daily and dapagliflozin 10 mg daily. Two weeks later, she feels well, BP is 116/74 mmHg, SCr has risen from 1.2 to 1.48 mg/dL, and serum $\text{K}^+$ is 4.7 mEq/L. What is the most appropriate next step?
+
+A. Stop ramipril permanently and switch to hydralazine
+B. Stop dapagliflozin due to SGLT2i-induced acute tubular necrosis
+C. Continue both ramipril and dapagliflozin unchanged and recheck SCr and $\text{K}^+$ in 2--4 weeks
+D. Halve both medications and administer IV 0.9% NaCl 1 L bolus
+E. Order urgent renal biopsy to exclude acute interstitial nephritis
+
+**Correct Answer: C (Continue both ramipril and dapagliflozin unchanged and recheck SCr and $\text{K}^+$ in 2--4 weeks)**
+
+- **C is correct:** The creatinine rise is $(1.48 - 1.20) / 1.20 \times 100\% = \mathbf{23.3\%}$, which falls safely within the **$\le 30\%$ allowable hemodynamic dip** with normal $\text{K}^+$ ($< 5.5\text{ mEq/L}$) and stable BP [@bakris_2000; @kdigo_ckd_2024]. Both drugs lower intraglomerular pressure and confer long-term cardiorenal protection.
+- **A, B, D, & E are incorrect:** Prematurely stopping or cutting GDMT for a benign $< 30\%$ creatinine rise deprives HFrEF patients of proven mortality benefit; isotonic saline bolus is inappropriate in a euvolemic HFrEF patient.
+:::
+
+::: {.callout-tip collapse="true" title="Question 4: Safe Rate Control in HFrEF With Atrial Fibrillation"}
+**Stem:** A 68-year-old man with HFrEF ($\text{LVEF} = 25\%$) presents with decompensated dyspnea, bilateral rales, BP 102/64 mmHg, and AF with RVR at 142 bpm. Which agent is **strictly contraindicated** for rate control in this patient?
+
+A. IV amiodarone
+B. IV digoxin
+C. IV diltiazem
+D. IV furosemide (for congestion relief)
+E. Synchronized electrical cardioversion (if he becomes hypotensive)
+
+**Correct Answer: C (IV diltiazem)**
+
+- **C is correct:** Diltiazem is a non-dihydropyridine CCB with potent negative inotropic activity that is Class III contraindicated in HFrEF and precipitates cardiogenic shock [@page_2016; @mcdonagh_2021].
+- **A, B, D, & E are incorrect:** IV amiodarone and digoxin provide rate control without negative inotropy; IV furosemide treats congestion driving tachycardia; and electrical cardioversion is first-line if hemodynamic instability develops.
+:::
+
+::: {.callout-tip collapse="true" title="Question 5: Proactive Amiodarone Co-Therapy Adjustment"}
+**Stem:** A 71-year-old man with CAD, AF, and HFrEF taking digoxin 0.25 mg daily, warfarin 4 mg daily (INR 2.3), and simvastatin 40 mg daily is initiated on oral amiodarone for recurrent symptomatic AF. Which bundle of adjustments is most appropriate on day 1 of amiodarone therapy?
+
+A. Keep all three drugs unchanged and check levels only if symptoms arise
+B. Cut digoxin to 0.125 mg daily, cut warfarin to 2--2.5 mg daily with weekly INR, and switch simvastatin to rosuvastatin 10--20 mg daily
+C. Double digoxin dose, keep warfarin unchanged, and increase simvastatin to 80 mg
+D. Stop warfarin completely and keep digoxin 0.25 mg + simvastatin 40 mg
+E. Switch digoxin to verapamil and keep simvastatin 40 mg
+
+**Correct Answer: B (Cut digoxin 50%, cut warfarin 30--50% + weekly INR, switch simvastatin to rosuvastatin)**
+
+- **B is correct:** Amiodarone inhibits P-gp (requiring a **50% digoxin cut**), CYP2C9 (requiring a **30--50% warfarin cut** with weekly INR monitoring), and CYP3A4 (capping simvastatin at $\le 20\text{ mg}$ or switching to non-CYP3A4 rosuvastatin/pravastatin) [@wiggins_2016].
+- **A, C, D, & E are incorrect:** Failing to reduce doses leads to digoxin/warfarin/statin toxicity; stopping warfarin leaves an AF patient unprotected against stroke; and verapamil is contraindicated in HFrEF.
+:::
+
+::: {.callout-tip collapse="true" title="Question 6: Gastroprotection in Post-PCI Patients Taking Clopidogrel"}
+**Stem:** A 63-year-old woman with a history of duodenal ulcer underwent PCI with a drug-eluting stent 3 weeks ago and is taking aspirin 80 mg daily plus clopidogrel 75 mg daily. Which gastroprotective medication is the safest and most appropriate addition?
+
+A. Omeprazole 40 mg daily
+B. Esomeprazole 40 mg daily
+C. Pantoprazole 40 mg daily
+D. Sucralfate alone (avoiding all acid suppression)
+E. Discontinue clopidogrel and switch to aspirin monotherapy
+
+**Correct Answer: C (Pantoprazole 40 mg daily)**
+
+- **C is correct:** Patients on DAPT with prior peptic ulcer disease require PPI gastroprotection [@byrne_2023]. **Pantoprazole** (or rabeprazole) provides potent acid suppression with minimal CYP2C19 inhibition, preserving clopidogrel bioactivation.
+- **A & B are incorrect:** Omeprazole and esomeprazole strongly inhibit CYP2C19 and should be avoided alongside clopidogrel.
+- **D & E are incorrect:** Sucralfate is inferior to PPIs for preventing DAPT-related ulcer hemorrhage, and stopping clopidogrel 3 weeks after DES placement carries extreme risk of fatal stent thrombosis.
+:::
+
+::: {.callout-tip collapse="true" title="Question 7: Ticagrelor Boxed Warning Interaction"}
+**Stem:** A 55-year-old man is discharged after NSTEMI and DES implantation on **ticagrelor 90 mg BID**, atorvastatin 80 mg, bisoprolol 5 mg, and ramipril 5 mg. Which concurrent aspirin regimen is mandatory to preserve ticagrelor efficacy?
+
+A. Aspirin 325 mg daily indefinitely
+B. Aspirin 160 mg BID
+C. Aspirin 80--100 mg daily
+D. Aspirin 500 mg daily for the first month
+E. Aspirin is contraindicated with ticagrelor in the first 30 days
+
+**Correct Answer: C (Aspirin 80--100 mg daily)**
+
+- **C is correct:** Based on the PLATO trial interaction analysis [@mahaffey_2011_plato], ticagrelor carries an **FDA Boxed Warning** stating that maintenance aspirin doses **$> 100\text{ mg/day}$** reduce ticagrelor's anti-ischemic effectiveness; daily maintenance aspirin must be kept at **75--100 mg** (80--81 mg in Indonesia) [@byrne_2023].
+- **A, B, D, & E are incorrect:** High-dose aspirin blunts ticagrelor efficacy and increases GI bleeding, while omitting aspirin immediately after ACS/PCI is inappropriate unless enrolled in a specific delayed-de-escalation protocol after 1--3 months.
+:::
+
+::: {.callout-tip collapse="true" title="Question 8: Statin + Fibrate Rhabdomyolysis Prevention"}
+**Stem:** A 59-year-old man with type 2 diabetes and prior myocardial infarction on **atorvastatin 40 mg daily** has persistent fasting triglycerides of 640 mg/dL despite strict diet and glycemic control (eGFR 68 mL/min/1.73 $\text{m}^2$). Which triglyceride-lowering therapy is **contraindicated / unsafe** to combine with his statin due to OATP1B1 and glucuronidation inhibition?
+
+A. Fenofibrate 160 mg daily
+B. Icosapent ethyl 2 g BID
+C. Gemfibrozil 600 mg BID
+D. Adding SGLT2 inhibitor for improved metabolic control
+E. Alcohol cessation and carbohydrate restriction
+
+**Correct Answer: C (Gemfibrozil 600 mg BID)**
+
+- **C is correct:** **Gemfibrozil** potently inhibits hepatic **OATP1B1** uptake and **UGT1A1/1A3** statin glucuronidation, raising rhabdomyolysis risk ~15-fold compared with fenofibrate; it should never be combined with statins [@wiggins_2016].
+- **A, B, D, & E are incorrect:** **Fenofibrate** does not inhibit statin glucuronidation or OATP1B1 and is the fibrate of choice when combined with a statin; icosapent ethyl and lifestyle optimization are safe and evidence-based.
+:::
+
+::: {.callout-tip collapse="true" title="Question 9: Cirrhosis Non-Selective Beta-Blocker Window Hypothesis"}
+**Stem:** A 56-year-old man with Child-Pugh C cirrhosis, refractory ascites, and history of esophageal varices on **propranolol 40 mg BID** is admitted with spontaneous bacterial peritonitis and hepatorenal syndrome--AKI. His vitals show BP **84/52 mmHg** (MAP 63 mmHg), HR 62 bpm, serum $\text{Na}^+ = 126\text{ mEq/L}$, and SCr 2.6 mg/dL (baseline 1.0). What is the most appropriate adjustment to his propranolol?
+
+A. Increase propranolol to 80 mg BID to further lower portal pressure
+B. Switch propranolol to ramipril 5 mg daily
+C. Temporarily discontinue (hold) propranolol during hypotension, severe hyponatremia, and HRS-AKI
+D. Switch propranolol to sotalol 80 mg BID
+E. Continue propranolol 40 mg BID unchanged to maintain HR $< 65\text{ bpm}$
+
+**Correct Answer: C (Temporarily discontinue propranolol during hypotension, severe hyponatremia, and HRS-AKI)**
+
+- **C is correct:** Per the **NSBB Window Hypothesis** and EASL / Baveno VII guidelines [@krag_2012_window; @easl_2018; @de_franchis_2022], NSBBs lose survival benefit and worsen renal perfusion when **SBP $< 90\text{ mmHg}$**, **MAP $< 65\text{ mmHg}$**, **$\text{Na}^+ < 130\text{ mEq/L}$**, or **HRS-AKI** develops; propranolol must be held until hemodynamic stability and AKI resolve.
+- **A, B, D, & E are incorrect:** Escalating or continuing NSBB worsens shock and mortality; ACEi/ARBs are contraindicated in refractory ascites/HRS; and sotalol is renally cleared and proarrhythmic.
+:::
+
+### Key Textbooks & Authoritative Guidelines
+
+| Resource / Society Guideline | Focus Area & Primary Bedside Utility |
+| :--- | :--- |
+| **Lilly's *Pathophysiology of Heart Disease* (7th ed.)** [@lilly_2021] | Mechanistic electrophysiology ($I_{\text{Kr}}$/EADs), Frank--Starling inotropy, and cardiovascular pharmacology |
+| **Harrison's *Principles of Internal Medicine* (21st ed.)** [@harrison_2022] | Multisystem internal medicine integration across heart failure, CKD, and cirrhosis |
+| **Marino's *The ICU Book* (4th ed.)** [@marino] | Critical care rescue for refractory shock, *Torsades de Pointes*, and electrolyte emergencies |
+| **AHA Scientific Statements (Page 2016; Wiggins 2016; Tisdale 2020)** [@page_2016; @wiggins_2016; @tisdale_2020_aha] | Definitive matrices for HFrEF-exacerbating drugs, statin DDIs, and drug-induced arrhythmias |
+| **ESC 2021/2023 HF, 2022 VA/SCD, 2023 ACS, & 2021 EHRA NOAC Guidelines** [@mcdonagh_2021; @mcdonagh_2023; @zeppenfeld_2022; @byrne_2023; @steffel_2021_ehra] | Class I/III HFrEF safety gates, DAPT/PPI rules, TdP management, and renal/hepatic DOAC dosing |
+| **KDIGO 2024 CKD & EASL/Baveno VII Cirrhosis Guidelines** [@kdigo_ckd_2024; @easl_2018; @de_franchis_2022] | Cardiorenal GDMT stewardship ($\le 30\%$ SCr rule, STOP-ACEi) and NSBB window management |
+| **WHO 2022 Consolidated DR-TB Guidelines** [@who_drtb_2022] | QTcF surveillance schedules for Indonesian bedaquiline, clofazimine, delamanid, and fluoroquinolone regimens |
+
+: Core textbooks and international practice guidelines supporting systemic cardiovascular drug-safety adjustments. {#tbl-cardiac-ddi-references .striped .hover tbl-colwidths="[44,56]"}
+
+::: {.callout-important title="Dual Coding & Spaced Repetition Mastery Plan"}
+- **Dual Coding Anchor:** Pair every written rule with its mental visual anchor—the **Tisdale risk staircase** (@fig-tisdale-risk-tiers), the **color-coded statin safety grid** (@fig-statin-ddi-spectrum), and the **four horizontal workflow maps** (@fig-mermaid-hfref-scrub through @fig-mermaid-ckd-cirrhosis-dosing).
+- **Spaced Repetition Cadence (Day 1 -- Day 3 -- Day 7 -- Day 21):**
+  - *Day 1:* Recite **NO-FAIL-PICS** and **AMIO-50-40-20** aloud during morning ward reconciliation.
+  - *Day 3:* Manually compute **QTcF + Bogossian LBBB** and **Tisdale score** on two real ward ECGs.
+  - *Day 7:* Audit every inpatient taking **clopidogrel, statins, or RAASi/SGLT2i** for omeprazole, gemfibrozil, clarithromycin, or premature GDMT cessation.
+  - *Day 21:* Re-test all 9 board SBA questions without opening the rationales; review any missed mechanism immediately.
+:::
