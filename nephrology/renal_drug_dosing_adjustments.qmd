@@ -1,0 +1,896 @@
+# Systemic Drug Dosing Adjustments in AKI, CKD (G3--G5), Hemodialysis, Peritoneal Dialysis, and CRRT: Dialyzability, Kinetic eGFR, and Nephrotoxin Stewardship {#sec-renal-drug-dosing}
+
+::: {.callout-note title="Four High-Stakes Bedside Questions Before Prescribing in Kidney Disease & Dialysis"}
+1. **Did you protect the loading dose?** In a critically ill patient with septic shock and acute kidney injury (AKI) or end-stage kidney disease (ESKD), does reduced eGFR justify cutting the *first* dose of vancomycin, cefepime, or meropenem? **Never.** Extracellular fluid expansion and capillary leak enlarge the volume of distribution ($V_d$), making a **full weight-based loading dose** mandatory before modifying maintenance intervals [@kdigo_ckd_2024; @matzke_2011_kdigo].
+2. **Is this "uremic encephalopathy" or a stroke---or one of the Six Hidden HD-Ward Toxins?** Before ordering a head CT or attributing acute confusion, visual hallucinations, multifocal myoclonus, or brainstem-like coma in a hemodialysis (HD) patient to uremia, have you scrubbed the medication chart for **cefepime**, **acyclovir/valacyclovir**, **gabapentin/pregabalin**, **baclofen**, **morphine/codeine**, and **methotrexate**? All six mimic catastrophic neurologic disease and most reverse dramatically with drug cessation plus emergent high-flux hemodialysis [@ishida_2018; @payne_2017_cefepime; @muanda_2019_baclofen].
+3. **Are you accidentally starving a septic patient on CRRT of antibiotics?** Continuous renal replacement therapy (CRRT) runs 24 hours a day and delivers continuous solute clearance equivalent to a creatinine clearance ($\text{CrCl}$) of **25--50 mL/min**. Cutting meropenem to an anuric intermittent HD regimen (e.g., 500 mg q24h) during septic shock on CVVHDF guarantees subtherapeutic trough levels and fatal treatment failure [@matzke_2011_kdigo; @evans_2021].
+4. **Did you stop the 4-FDC tablet in your CKD G4--5 / HD tuberculosis patient?** Standard daily 4-drug fixed-dose combination (4-FDC) tablets cause severe ethambutol accumulation---triggering irreversible retrobulbar optic neuritis and blindness---and pyrazinamide-induced hyperuricemia. Separate the pills immediately: give **isoniazid and rifampin daily**, and move **pyrazinamide and ethambutol to 3 times weekly strictly after HD** [@nahid_2016_tb].
+:::
+
+## Pharmacokinetic Foundations of Renal Clearance, Kinetic eGFR in Unstable AKI, Dialyzability, and CRRT Sieving {#sec-renal-pk-foundations}
+
+Prescribing systemic medications in kidney failure is never a mechanical exercise of multiplying every dose by a fraction of serum creatinine. Kidney injury reshapes all four classical pharmacokinetic pillars---absorption, distribution, metabolism, and excretion---while simultaneously heightening target-organ pharmacodynamic vulnerability [@kdigo_ckd_2024; @nolin_2008_nonrenal]. Understanding the underlying physiology transforms dosing tables from brittle memorization lists into intuitive bedside reasoning.
+
+### Total Clearance, Loading Doses, Protein Binding, and Non-Renal Downregulation
+
+Total systemic clearance ($CL_T$) is the sum of non-renal elimination (predominantly hepatic metabolism and biliary excretion) and renal elimination, weighted by the fraction of the parent drug excreted unchanged in the urine ($f_e$):
+
+$$CL_T = CL_{\text{non-renal}} + f_e \cdot CL_{\text{renal}}$$
+
+When $f_e \ge 0.30$ (30% or more), declining glomerular filtration and proximal tubular secretion progressively prolong the elimination half-life ($t_{1/2} = \frac{0.693 \times V_d}{CL_T}$), causing drug accumulation if standard maintenance regimens are continued [@kdigo_ckd_2024; @harrison_2022]. Yet three physiological realities frequently overturn naive renal-dosing habits:
+
+* **The Golden Rule of Loading Doses:** The initial loading dose ($D_L$) required to reach a target therapeutic plasma concentration ($C_{\text{target}}$) depends exclusively on the volume of distribution ($V_d$) and oral bioavailability ($F$), *not* on renal clearance:
+  $$D_L = \frac{C_{\text{target}} \times V_d}{F}$$
+  In septic shock, heart failure, nephrotic edema, or aggressive crystalloid resuscitation, third-spacing expands the extracellular compartment and enlarges $V_d$ for hydrophilic antimicrobials ($\beta$-lactams, vancomycin, aminoglycosides) [@matzke_2011_kdigo; @marino]. Reducing the initial dose because "creatinine is 4.5 mg/dL" delays therapeutic exposure during the golden hours of sepsis, when time to steady state ($4\text{--}5 \times t_{1/2}$) is already stretched across days. **Always administer a full loading dose**, and apply renal adjustment only to subsequent maintenance doses or intervals [@kdigo_ckd_2024; @evans_2021].
+* **Uremic Suppression of Non-Renal Clearance:** Chronic uremia and acute septic AKI do not spare the liver. Circulating uremic retention solutes (indoxyl sulfate, $p$-cresyl sulfate), elevated parathyroid hormone, and inflammatory cytokines (IL-6, TNF-$\alpha$) downregulate hepatic and intestinal cytochrome P450 enzymes (notably CYP2C9, CYP2C19, and CYP3A4) by 40--85% and impair uptake/efflux transporters (OATP1B, P-gp/ABCB1, MRP2) [@nolin_2008_nonrenal]. Consequently, even hepatically cleared drugs with narrow therapeutic windows (e.g., warfarin, verapamil, metoclopramide, propranolol) exhibit higher oral bioavailability and slower clearance in CKD G5, an effect partially reversed within hours after a high-flux hemodialysis session clears dialyzable inhibitors [@nolin_2008_nonrenal].
+* **Hypoalbuminemia, Uremic Displacement, and Free-Fraction Traps:** Weakly acidic drugs (phenytoin, valproate, warfarin, furosemide) bind tightly to serum albumin. In advanced CKD and ESKD, hypoalbuminemia combines with organic uremic acids that competitively displace drugs from albumin binding sites, sharply raising the pharmacologically active unbound fraction ($f_u$) even when total measured serum concentration appears "low" or "normal" [@harrison_2022; @PK_2018]. For phenytoin in ESKD ($\text{CrCl} < 10\text{ mL/min}$ or HD), the Winter--Tozer adjustment uses a denominator coefficient of **0.1** rather than 0.2:
+  $$C_{\text{corrected}} = \frac{C_{\text{observed}}}{(0.1 \times \text{Albumin [g/dL]}) + 0.1}$$
+  Whenever available, measure **free (unbound) phenytoin** directly rather than escalating doses based on a falsely low total level.
+* **Blood--Brain Barrier Permeability and Active Metabolites:** Uremia increases blood--brain barrier permeability and impairs active CNS efflux pumps (such as organic anion transporter 3 [OAT3] and P-gp). Simultaneously, hepatic conjugation often produces water-soluble active or neurotoxic metabolites---most infamously **morphine-6-glucuronide (M6G)**, **morphine-3-glucuronide (M3G)**, **normeperidine**, and **9-carboxymethoxymethylguanine (CMMG)** from acyclovir---that rely strictly on renal excretion and precipitate severe encephalopathy or respiratory arrest at routine doses [@dean_2004_opioids; @brandariz_2021_acyclovir].
+
+### Kinetic eGFR in Unstable AKI vs. Augmented Renal Clearance (ARC) in the ICU
+
+Static estimating equations---Cockcroft--Gault ($\text{CrCl}$), MDRD, and race-free CKD-EPI 2021 [@inker_2021]---rely on one fragile assumption: **steady-state creatinine balance**, where daily creatinine generation equals daily renal excretion. In hospitalized patients, this assumption collapses at both extremes of critical illness:
+
+* **The Early AKI Lag Trap (Days 1--2):** Suppose a 70 kg man suffers ischemic acute tubular necrosis (ATN) during septic shock and his true GFR plummets abruptly from 85 mL/min to 10 mL/min. Because serum creatinine distributes across total body water (~42 L) and accumulates at a maximum rate of roughly 1.0--1.5 mg/dL per day, his creatinine on Day 1 may read only 1.8--2.2 mg/dL. Plugging 2.2 mg/dL into static CKD-EPI yields an eGFR of ~33 mL/min---more than **three times higher** than his actual filtration rate. Prescribing cefepime or vancomycin using that static number leads directly to toxic accumulation [@chen_2013_kegfr]. Conversely, during AKI recovery, creatinine lags *downward*, causing static formulas to underdose antibiotics when renal clearance has already rebounded. **Chen's Kinetic eGFR (KeGFR)** overcomes both lags by incorporating baseline function, mean creatinine, and the rate of creatinine change ($\Delta \text{Cr} / \Delta t$) relative to maximum daily creatinine accumulation [@chen_2013_kegfr].
+* **Augmented Renal Clearance (ARC):** At the opposite pole of ICU physiology sits the hyperdynamic young trauma, burn, neurocritical care, or early sepsis patient (typically age $< 50$ years, low baseline creatinine, high cardiac output, receiving vasopressors or aggressive fluids). Enhanced renal blood flow drives true glomerular filtration to **$> 130\text{ mL/min/1.73 m}^2$** (measured via 8- or 24-hour urinary creatinine clearance) [@udy_2010_arc]. In ARC, standard intermittent doses of hydrophilic $\beta$-lactams (cefepime, meropenem, piperacillin-tazobactam) and vancomycin are flushed out before the next dose, collapsing time above MIC ($\%fT_{>\text{MIC}}$) and driving clinical failure and antimicrobial resistance [@roberts_2014_dali]. Recognizing ARC requires **maximal or extended-infusion $\beta$-lactam dosing** (e.g., meropenem 1--2 g q8h infused over 3 hours) and early therapeutic drug monitoring (TDM).
+
+### Four Determinants of Dialyzability, Peritoneal Dialysis, and CRRT Sieving
+
+Extracorporeal clearance differs fundamentally across intermittent hemodialysis (IHD), peritoneal dialysis (PD), and continuous renal replacement therapy (CRRT):
+
+1. **Intermittent Hemodialysis (IHD) and the Four Rules of Dialyzability:** High-flux synthetic polysulfone dialyzers operating at high blood ($Q_b\text{ 300--400 mL/min}$) and dialysate ($Q_d\text{ 500--800 mL/min}$) flows rapidly strip drugs from plasma if four physicochemical criteria align: **(i) small molecular weight** ($< 500\text{ Da}$ for conventional low-flux; up to $1,500\text{--}15,000\text{ Da}$ for modern high-flux membranes), **(ii) low plasma protein binding** ($< 80\%$, since albumin at 66.5 kDa cannot cross dialyzer pores), **(iii) small volume of distribution** ($V_d < 1\text{ L/kg}$, keeping the drug in the intravascular compartment rather than sequestered in fat or tissue), and **(iv) high water solubility** [@matzke_2011_kdigo; @kdigo_ckd_2024]. Drugs meeting these criteria (e.g., cefepime, meropenem, aminoglycosides, acyclovir, gabapentin, pyrazinamide, ethambutol, baclofen) are heavily cleared during a 4-hour session and **must be administered immediately AFTER hemodialysis** on dialysis days (or given a supplemental post-HD dose). Conversely, highly protein-bound or high-$V_d$ drugs (e.g., ceftriaxone, digoxin, amiodarone, tricyclic antidepressants, apixaban) are virtually non-dialyzable.
+2. **Peritoneal Dialysis (CAPD and APD):** Because peritoneal blood and dialysate flows are gentle and continuous, systemic drug removal across the peritoneal membrane is modest, approximating anuric CKD G5 ($\text{eGFR} < 15\text{ mL/min}$) [@li_2022]. Two bedside caveats apply: first, **peritonitis is treated primarily via the intraperitoneal (IP) route** to achieve massive local concentrations; second, **residual renal function (RRF)**---defined by ISPD guidelines as urine output $> 100\text{ mL/day}$---markedly accelerates elimination of renally cleared antibiotics (cefazolin, ceftazidime, cefepime, vancomycin, aminoglycosides), requiring an empirical **25% dose increase** in non-anuric PD patients to prevent relapse [@li_2022].
+3. **Continuous Renal Replacement Therapy (CVVH, CVVHD, CVVHDF) and the Fatal ICU Underdosing Trap:** Unlike IHD (12 hours/week), CRRT operates continuously 24 hours/day, 7 days/week. Convective clearance (CVVH) scales with ultrafiltration rate ($Q_{\text{uf}}$) and the **sieving coefficient** ($S_c = C_{\text{ultrafiltrate}} / C_{\text{plasma}} \approx f_u$), while diffusive clearance (CVVHD) scales with dialysate flow ($Q_d$) and saturation coefficient ($S_d$). Combined CVVHDF sums both flows into the **total effluent rate** ($Q_{\text{eff}} = Q_{\text{uf}} + Q_d + Q_{\text{net UF}}$). At standard ICU prescriptions ($Q_{\text{eff}} = 25\text{--}35\text{ mL/kg/h}$), a 70 kg patient receives $1,750\text{--}2,450\text{ mL/h}$ of continuous filtration---an effective small-solute clearance of **29--41 mL/min** (plus non-renal clearance and any residual urine output), placing most hydrophilic antimicrobials firmly in the **$\text{CrCl}$ 25--50 mL/min dosing tier** [@matzke_2011_kdigo; @kdigo_aki_2012]. When replacement fluid is infused *pre-filter* (pre-dilution CVVH/CVVHDF), incoming blood is diluted prior to the hemofilter, slightly lowering effective clearance by the correction factor:
+   $$\text{CF}_{\text{predilution}} = \frac{Q_B}{Q_B + Q_{\text{pre}}}$$
+   Even after accounting for pre-dilution, **treating a septic shock patient on CRRT with an anuric IHD dose (such as meropenem 500 mg q24h) is a lethal error** that underdoses critically ill patients by 50--75%.
+
+```{r}
+#| label: fig-clearance-spectrum
+#| fig-cap: "Effective small-solute drug clearance spectrum across five clinical renal states. Continuous renal replacement therapy (CRRT at 25--35 mL/kg/h) delivers continuous clearance equivalent to CKD G3b (CrCl 25--50 mL/min), whereas ICU augmented renal clearance (ARC) exceeds 130 mL/min. Applying anuric IHD doses during CRRT or standard ward doses during ARC produces lethal antimicrobial underdosing."
+#| fig-width: 9.2
+#| fig-height: 4.8
+
+op <- par(no.readonly = TRUE)
+par(mar = c(5.2, 13.5, 3.6, 2.5), bg = "white", las = 1)
+
+states <- c(
+  "Anuric IHD\n(Interdialytic Baseline)",
+  "CAPD\n(4 x 2 L/day, Anuric)",
+  "CRRT: CVVHDF\n(25--35 mL/kg/h, 70 kg)",
+  "Normal Adult\nKidney Function",
+  "ICU Augmented Renal\nClearance (ARC)"
+)
+eff_gfr <- c(5, 10, 35, 100, 155)
+low_rng <- c(0, 7, 25, 90, 130)
+high_rng <- c(10, 14, 50, 120, 180)
+cols <- c("#B22222", "#D97706", "#0D9488", "#2563EB", "#7C3AED")
+
+bp <- barplot(
+  eff_gfr,
+  names.arg = states,
+  horiz = TRUE,
+  col = cols,
+  border = NA,
+  xlim = c(0, 205),
+  xlab = "Effective Drug Clearance Equivalent (mL/min)",
+  main = "Drug Clearance Spectrum Across Renal States & RRT Modalities",
+  cex.names = 0.88,
+  cex.axis = 0.9,
+  cex.lab = 0.95,
+  cex.main = 1.08
+)
+
+grid(nx = NULL, ny = NA, col = "#E5E7EB", lty = 2)
+barplot(eff_gfr, horiz = TRUE, col = cols, border = NA, add = TRUE, axes = FALSE, names.arg = rep("", 5))
+
+# Range whiskers
+segments(low_rng, bp, high_rng, bp, lwd = 2.4, col = "#111827")
+segments(low_rng, bp - 0.14, low_rng, bp + 0.14, lwd = 2.0, col = "#111827")
+segments(high_rng, bp - 0.14, high_rng, bp + 0.14, lwd = 2.0, col = "#111827")
+
+# Reference lines
+abline(v = 30, col = "#0F766E", lty = 3, lwd = 1.5)
+abline(v = 130, col = "#6D28D9", lty = 3, lwd = 1.5)
+
+# Value & clinical callout labels
+lbls <- c(
+  "~0--10 mL/min (Post-HD dosing)",
+  "~7--14 mL/min (CKD G5 tier)",
+  "~25--50 mL/min (DO NOT use anuric dose!)",
+  "90--120 mL/min (Standard dosing)",
+  ">130 mL/min (High-dose / extended infusion)"
+)
+text(high_rng + 4, bp, labels = lbls, adj = 0, cex = 0.78, font = 2, col = "#1F2937")
+
+mtext("Dashed vertical guides: 30 mL/min (CRRT/CKD G3b threshold) and 130 mL/min (ARC threshold)",
+      side = 3, line = 0.3, cex = 0.8, col = "#4B5563")
+par(op)
+```
+
+```{r}
+#| label: fig-encephalopathy-mimics
+#| fig-cap: "The Six 'Uremic Encephalopathy Mimics' on the Hemodialysis Ward: visual neurotoxicity profile, typical onset window, and emergent high-flux hemodialysis (HD) rescue efficacy. Five of the six culprits are readily cleared by emergent HD, whereas morphine-6-glucuronide exhibits slow CNS equilibration and prolonged rebound requiring naloxone infusion alongside supportive dialysis."
+#| fig-width: 9.4
+#| fig-height: 5.2
+
+op <- par(no.readonly = TRUE)
+par(mar = c(2.5, 1.0, 3.8, 1.0), bg = "white")
+
+plot(0, 0, type = "n", xlim = c(0, 100), ylim = c(0, 7.6), axes = FALSE, xlab = "", ylab = "")
+title(main = "The 6 'Uremic Encephalopathy Mimics' in HD Patients: Toxicity & Dialysis Rescue Map",
+      cex.main = 1.06, line = 1.6)
+mtext("Always scrub these 6 drug classes BEFORE labeling acute HD-ward delirium, myoclonus, or coma as 'uremia' or 'stroke'",
+      side = 3, line = 0.2, cex = 0.82, col = "#4B5563")
+
+# Column headers
+rect(1, 6.55, 22, 7.35, col = "#1E293B", border = NA)
+rect(22.5, 6.55, 55, 7.35, col = "#1E293B", border = NA)
+rect(55.5, 6.55, 70, 7.35, col = "#1E293B", border = NA)
+rect(70.5, 6.55, 99, 7.35, col = "#1E293B", border = NA)
+
+text(11.5, 6.95, "Culprit Drug", col = "white", font = 2, cex = 0.86)
+text(38.75, 6.95, "Signature Neurotoxicity / Mimic", col = "white", font = 2, cex = 0.86)
+text(62.75, 6.95, "Typical Onset", col = "white", font = 2, cex = 0.86)
+text(84.75, 6.95, "Emergent High-Flux HD Rescue", col = "white", font = 2, cex = 0.86)
+
+drugs <- c(
+  "1. Cefepime\n(Beta-lactam)",
+  "2. Acyclovir /\nValacyclovir",
+  "3. Gabapentin /\nPregabalin",
+  "4. Baclofen\n(EVEN 1--2 tabs!)",
+  "5. Morphine /\nCodeine (M6G)",
+  "6. Methotrexate\n(Low/High dose)"
+)
+tox <- c(
+  "Encephalopathy, multifocal myoclonus,\naphasia, non-convulsive status epilepticus (NCSE)",
+  "Vivid visual/auditory hallucinations, agitation,\ndysarthria, myoclonus, acute coma (CMMG toxin)",
+  "Somnolence, ataxia, asterixis, myoclonus,\nfalls, hip fracture, stupor (100% renal)",
+  "Sudden deep coma (GCS 3--6), flaccid areflexia,\nrespiratory arrest mimicking brainstem stroke",
+  "Prolonged narcosis, pinpoint pupils, apnea\nlasting 48--96h from M6G/M3G accumulation",
+  "Pancytopenia, severe mucositis, hepatotoxicity,\nacute encephalopathy (contraindicated CrCl <30)"
+)
+onset <- c(
+  "Days 2--5",
+  "24--72 h",
+  "24--96 h",
+  "4--24 h\n(VERY RAPID)",
+  "12--48 h",
+  "Days 3--10"
+)
+rescue <- c(
+  "HIGHLY DIALYZABLE (~70%)\nStop drug + emergent HD + EEG",
+  "HIGHLY DIALYZABLE (~60%)\nStop drug + emergent HD (awake 24--48h)",
+  "HIGHLY DIALYZABLE (~35--50%)\nStop drug + emergent HD",
+  "HIGHLY DIALYZABLE (~70--80%)\nEmergent HD = definitive lifesaver!",
+  "MODERATE / SLOW CNS REBOUND\nNaloxone drip + supportive HD",
+  "HIGH-FLUX HD + LEUCOVORIN\nHigh-dose rescue + glucarpidase if avail."
+)
+
+row_y <- c(5.55, 4.50, 3.45, 2.40, 1.35, 0.30)
+bg_drug <- c("#FEF2F2", "#FFF7ED", "#FEFCE8", "#FDF2F8", "#EFF6FF", "#F5F3FF")
+bg_resc <- c("#DCFCE7", "#DCFCE7", "#DCFCE7", "#BBF7D0", "#FEF3C7", "#E0E7FF")
+bd_col  <- "#CBD5E1"
+
+for (i in 1:6) {
+  y0 <- row_y[i]
+  y1 <- y0 + 0.92
+  rect(1, y0, 22, y1, col = bg_drug[i], border = bd_col)
+  rect(22.5, y0, 55, y1, col = "#FFFFFF", border = bd_col)
+  rect(55.5, y0, 70, y1, col = "#F8FAFC", border = bd_col)
+  rect(70.5, y0, 99, y1, col = bg_resc[i], border = bd_col)
+
+  text(11.5, (y0 + y1)/2, drugs[i], font = 2, cex = 0.80, col = "#111827")
+  text(23.3, (y0 + y1)/2, tox[i], adj = 0, cex = 0.74, col = "#1F2937")
+  text(62.75, (y0 + y1)/2, onset[i], font = 2, cex = 0.76, col = "#334155")
+  text(71.3, (y0 + y1)/2, rescue[i], adj = 0, font = 2, cex = 0.73, col = "#064E3B")
+}
+
+par(op)
+```
+
+## Bedside Renal Medication Reconciliation, Reporting Templates, and Drug-Safety Workflow {#sec-renal-med-rec-workflow}
+
+Accurate renal prescribing fails most often not from lack of reference tables, but from breakdown in **workflow**: failing to recognize that creatinine is still rising, failing to time post-HD orders with the dialysis shift nurse, or omitting a daily nephrotoxin sweep during ICU rounds. The four ready-to-use clinical templates below standardize reconciliation across the emergency department, general internal medicine ward, dialysis unit, and ICU.
+
+::: {.panel-tabset}
+
+### Unstable AKI (KeGFR) & CRRT Sepsis Order
+```text
+========================================================================
+UNSTABLE AKI / CRRT ANTIMICROBIAL ORDER & LOADING CHECKLIST
+========================================================================
+Patient Weight: [___] kg (IBW / TBW / AdjBW) | Urine Output: [___] mL/24h
+Renal Trajectory:
+  [ ] Unstable AKI (Rising SCr) -> Baseline SCr [___] to Current [___]
+      over [___] h -> Calculated Kinetic eGFR (KeGFR): [___] mL/min
+  [ ] Recovering AKI (Falling SCr) -> Re-escalate dose early!
+  [ ] ICU Augmented Renal Clearance (ARC: young/sepsis/trauma, CrCl >130)
+  [ ] Active CRRT -> Modality: [CVVH / CVVHD / CVVHDF]
+      Total Effluent Rate (Q_eff): [___] mL/h = [___] mL/kg/h
+      Estimated Continuous Clearance Equivalent: ~[25--50] mL/min
+
+MANDATORY LOADING DOSE (NEVER REDUCE FOR AKI/ESKD):
+  [ ] Beta-lactam full load (e.g., Meropenem 1--2 g / Cefepime 2 g IV)
+  [ ] Vancomycin full load: 25--30 mg/kg TBW IV (max 3 g) x 1 dose
+
+MAINTENANCE STRATEGY:
+  [ ] If on CRRT (25--35 mL/kg/h): Dose at CrCl 30--50 mL/min tier
+      (e.g., Meropenem 1 g q8--12h over 3h; Cefepime 1--2 g q8--12h).
+      DO NOT use anuric IHD dose (500 mg q24h)!
+  [ ] Re-evaluate KeGFR & effluent rate DAILY (07:00 ICU rounds).
+  [ ] Order TDM: Vancomycin AUC/MIC (target 400--600) or trough 15--20
+      before 4th dose (or random level at 24h in unstable AKI).
+========================================================================
+```
+
+### HD Ward Acute Delirium / Myoclonus Scrub
+```text
+========================================================================
+HEMODIALYSIS WARD ACUTE NEUROLOGIC DETERIORATION DRUG-TOXICITY SCRUB
+========================================================================
+Trigger: New confusion, hallucinations, asterixis, myoclonus, aphasia,
+         seizure, or unexplained coma in CKD G4--5 / IHD / PD patient.
+Rule: Complete this 6-drug audit BEFORE attributing to uremia or stroke.
+
+[ ] 1. CEFEPIME (or Imipenem/Ertapenem)?
+       -> Dose >1 g/day in HD? Myoclonus/NCSE risk!
+       -> ACTION: STOP immediately; switch to Ceftriaxone/Meropenem (HD
+          dose); order stat EEG + emergent high-flux HD.
+[ ] 2. ACYCLOVIR / VALACYCLOVIR (recent Herpes Zoster / HSV script)?
+       -> Hallucinations, dysarthria, agitation, coma (CMMG toxicity).
+       -> ACTION: STOP immediately + emergent high-flux HD.
+[ ] 3. GABAPENTIN / PREGABALIN (prescribed for neuropathy/pruritus)?
+       -> Dose >300 mg post-HD? Somnolence, falls, myoclonus.
+       -> ACTION: STOP immediately + emergent HD if comatose/depressed.
+[ ] 4. BACLOFEN (prescribed for hiccups, back pain, or muscle spasm)?
+       -> EVEN 1--2 tablets (10 mg) -> GCS 3--6 brainstem-like coma!
+       -> ACTION: STOP + EMERGENT HIGH-FLUX HD IMMEDIATELY.
+[ ] 5. OPIOIDS: MORPHINE, CODEINE, MEPERIDINE, OR TRAMADOL?
+       -> M6G narcosis / normeperidine or tramadol seizures/hypoglycemia.
+       -> ACTION: STOP; Naloxone IV drip if bradypnea; switch to Fentanyl.
+[ ] 6. METHOTREXATE (even weekly 7.5--15 mg for RA/psoriasis)?
+       -> Severe pancytopenia, mucositis, encephalopathy.
+       -> ACTION: STOP + High-dose Leucovorin + high-flux HD.
+========================================================================
+```
+
+### CKD G4--5 / HD Tuberculosis & Antiviral Sheet
+```text
+========================================================================
+CKD G4--5 / HEMODIALYSIS ANTI-TB & ANTIVIRAL RECONCILIATION SHEET
+========================================================================
+Patient Weight: [___] kg | HD Schedule: [Mon/Thu or Tue/Fri or Mon/Wed/Fri]
+
+TUBERCULOSIS REGIMEN (ATS/CDC/IDSA & Indonesian CKD-TB Safety Rule):
+  [ ] STOP ALL 4-FDC TABLETS IMMEDIATELY (prevents Ethambutol blindness!)
+  [ ] DAILY AGENTS (Hepatic clearance; give after HD on dialysis days):
+      - Isoniazid (H): 300 mg PO once daily (5 mg/kg)
+      - Rifampin (R):  450--600 mg PO once daily (10 mg/kg)
+      - Pyridoxine (B6): 50 mg PO once daily (mandatory neuropathy prophylaxis)
+  [ ] 3x/WEEK POST-HD AGENTS (Renal clearance; NEVER daily in G4--5/HD):
+      - Pyrazinamide (Z): [25--35 mg/kg] = [___] mg PO 3x/wk POST-HD
+      - Ethambutol (E):   [15--25 mg/kg] = [___] mg PO 3x/wk POST-HD
+  [ ] Baseline & monthly visual acuity + Ishihara color vision check.
+
+ANTIVIRAL & ANTIFUNGAL AUDIT:
+  [ ] Herpes Zoster -> Acyclovir 800 mg PO q12h (or 200--400 mg q12h +
+      post-HD supplemental in low-weight elderly; NEVER 5x800 mg!).
+  [ ] HIV / HBV -> Replace Tenofovir TDF with TAF (or Entecavir renally
+      adjusted for HBV; Abacavir/3TC renally adjusted if HLA-B*57:01 neg).
+  [ ] Invasive Aspergillosis -> Avoid IV Voriconazole (SBECD vehicle
+      accumulates at CrCl <50); use ORAL Voriconazole 200 mg q12h!
+========================================================================
+```
+
+### Nephrotoxin Stewardship Audit (NINJA)
+```text
+========================================================================
+DAILY NEPHROTOXIN STEWARDSHIP & SAFE ANALGESIA/GOUT AUDIT (NINJA MODEL)
+========================================================================
+High-Risk Nephrotoxin Count (>=3 concurrent toxins OR >=3 days IV
+aminoglycoside/vancomycin -> trigger daily SCr & pharmacist review):
+
+[ ] TRIPLE WHAMMY CHECK: Concurrent ACEi/ARB + Diuretic + NSAID?
+    -> ACTION: STOP NSAID immediately (including OTC mefenamic acid,
+       diclofenac, ketorolac, meloxicam, jamu pegal linu!).
+[ ] VANCOMYCIN + PIPERACILLIN-TAZOBAKTAM CHECK:
+    -> ACTION: Switch Pip-Tazo to Cefepime (strictly renally dosed!) or
+       Meropenem unless specific anaerobic/biliary indication requires it.
+[ ] SAFE ANALGESIA IN CKD G4--5 / HD:
+    - Mild-Moderate: Acetaminophen 500--650 mg q6--8h (max 2--3 g/day)
+    - Severe Pain:   Fentanyl IV/patch, Hydromorphone (low dose), or
+                     Buprenorphine. BAN Morphine, Codeine, Meperidine.
+[ ] SAFE GOUT IN CKD G4--5 / HD:
+    - Acute Flare: Prednisone 30--40 mg/day x 5 days OR intra-articular
+      steroid (avoid NSAIDs & repeated high-dose Colchicine!).
+    - Chronic ULT: Allopurinol START LOW 50--100 mg/day (HLA-B*58:01
+      awareness in Asians) OR Febuxostat 40--80 mg/day (no renal cut).
+[ ] BOWEL REGIMEN / ANTACID SAFETY:
+    - BAN Mg-hydroxide/Mg-sulfate & Sodium Phosphate (Fleet) enemas!
+    - USE Polyethylene Glycol (PEG), Lactulose, or Senna.
+========================================================================
+```
+
+:::
+
+```{mermaid}
+%%| label: fig-renal-dosing-workflow
+%%| fig-cap: "Four-step bedside medication reconciliation workflow across unstable AKI, stable CKD, intermittent hemodialysis, and continuous renal replacement therapy."
+flowchart LR
+    A["Step 1 Renal State Gate<br/>Unstable AKI use KeGFR<br/>Stable CKD use de-indexed eGFR<br/>IHD vs PD vs CRRT Effluent"] --> B["Step 2 Loading Dose Rule<br/>Severe Infection or Critical Illness<br/>GIVE FULL WEIGHT-BASED LOAD<br/>Never cut load for high SCr"]
+    B --> C["Step 3 Maintenance & Timing<br/>Check fe and Dialyzability<br/>IHD give dialyzable drugs POST-HD<br/>CRRT dose at CrCl 25--50 tier"]
+    C --> D["Step 4 Daily Safety Sweep<br/>Scrub 6 HD Neurotoxins<br/>Dismantle Triple Whammy<br/>Switch Vanc+Pip-Tazo & Stop 4-FDC"]
+
+    style A fill:#EFF6FF,stroke:#2563EB,color:#1E3A8A
+    style B fill:#FEF3C7,stroke:#D97706,color:#78350F
+    style C fill:#ECFDF5,stroke:#059669,color:#064E3B
+    style D fill:#FEF2F2,stroke:#DC2626,color:#7F1D1D
+```
+
+## Master Renal Dosing Matrix: Antimicrobials, Antituberculosis Drugs, Antivirals, and Antifungals {#sec-antimicrobial-renal-matrix}
+
+Infection is the second leading cause of death in ESKD and a primary driver of ICU admissions in AKI. Yet antimicrobial dosing in kidney failure walks a razor's edge: **overdosing** hydrophilic $\beta$-lactams, acyclovir, or ethambutol causes devastating neurotoxicity and blindness, while **underdosing** during CRRT or ARC causes unchecked septic shock [@matzke_2011_kdigo; @roberts_2014_dali].
+
+Four high-yield pharmacological pearls anchor @tbl-antimicrobial-renal-master:
+
+* **Cefepime vs. Carbapenems:** Cefepime is 85% renally excreted and is the single most common antibiotic cause of **encephalopathy, multifocal myoclonus, and non-convulsive status epilepticus (NCSE)** in CKD G4--5 and HD patients, especially when daily doses exceed 1--2 g [@payne_2017_cefepime]. Among carbapenems, **imipenem-cilastatin carries a markedly higher seizure risk** in renal failure (owing to accumulation of both parent drug and its open-lactam metabolite, plus GABA-A antagonism) than **meropenem**, making meropenem the preferred carbapenem in CKD and CNS-vulnerable patients [@kdigo_ckd_2024].
+* **Polymyxin B Over Colistin in CKD:** For carbapenem-resistant Gram-negative infections (*Acinetobacter*, *Klebsiella*, *Pseudomonas*), **colistin** is delivered as an inactive prodrug (colistimethate sodium, CMS) that is 70--80% renally cleared; in kidney failure, retained CMS converts relentlessly into active nephrotoxic colistin, requiring complex downward titration in CKD yet *upward* escalation during CRRT [@tsuji_2019_polymyxin]. By contrast, **polymyxin B** is administered in its active form and eliminated $> 95\%$ via non-renal pathways---requiring **zero dose adjustment across CKD, IHD, PD, and CRRT** and yielding lower rates of AKI [@tsuji_2019_polymyxin].
+* **TMP-SMX and Nitrofurantoin Traps:** Trimethoprim blocks epithelial sodium channels (ENaC) in the cortical collecting duct exactly like amiloride, provoking life-threatening **hyperkalemia** in CKD, while simultaneously blocking proximal tubular OCT2/MATE1 creatinine secretion---raising serum creatinine by 0.3--0.5 mg/dL without reducing true GFR (*pseudo-AKI*) [@velazquez_1993]. **Nitrofurantoin** fails to achieve bactericidal urinary concentrations when $\text{CrCl} < 30\text{ mL/min}$ while accumulating systemically to cause peripheral neuropathy and pulmonary fibrosis; it is **contraindicated below $\text{CrCl}$ 30 mL/min** [@ags_beers_2023].
+* **Voriconazole IV vs. Oral & Tenofovir TDF vs. TAF:** Intravenous voriconazole is solubilized in **sulfobutylether-$\beta$-cyclodextrin (SBECD)**, a carrier excreted exclusively by glomerular filtration that accumulates in $\text{CrCl} < 50\text{ mL/min}$. Because oral voriconazole has $> 90\%$ bioavailability and contains no SBECD, **switch to oral voriconazole** (or use an echinocandin/amphotericin liposomal formulation if IV therapy is mandatory) [@kdigo_ckd_2024]. Similarly, **tenofovir disoproxil fumarate (TDF)** accumulates via OAT1 in proximal tubular cells causing mitochondrial injury and Fanconi syndrome; replace TDF with **tenofovir alafenamide (TAF)** (safe down to HD) or renally adjusted entecavir/abacavir [@hall_2011].
+
+| Drug & Primary Route | CrCl 30--50 mL/min | CrCl 10--29 mL/min | IHD & Post-HD Timing | CAPD (Systemic / IP) | CRRT (25--35 mL/kg/h) |
+|---|---|---|---|---|---|
+| **Cefepime**^a^ (85% renal) | 2 g load, then 2 g q12h | 2 g load, then 1--2 g q24h | 1 g load, then 500 mg--1 g q24h (or 1--2 g 3x/wk **post-HD**) | 1 g IV/IP q24h | 2 g load, then **1--2 g q8--12h** (3h EI preferred) |
+| **Meropenem** (70% renal) | 1 g load, then 1 g q12h | 1 g load, then 500 mg q12h | 1 g load, then 500 mg q24h (**give post-HD**) | 500 mg IV q24h | 1--2 g load, then **1 g q8--12h** (3h EI) |
+| **Imipenem-Cilastatin**^b^ (70% renal) | 500 mg q6--8h | 250--500 mg q12h (seizure risk!) | 250 mg q12h (**post-HD**); prefer Meropenem | 250 mg q12h | 500 mg q6--8h (monitor neuro closely) |
+| **Piperacillin-Tazobactam**^c^ (70% renal) | 4.5 g q6h (full dose if CrCl $>$ 40; 3.375 g q6h if 20--40) | 2.25 g q6h (3.375 g q6h for *Pseudomonas*) | 2.25 g q8h + **0.75 g post-HD** | 2.25 g q8h | 4.5 g load, then **3.375--4.5 g q6--8h** |
+| **Ceftriaxone** (Biliary/Renal dual) | **No adjustment** (1--2 g q24h) | **No adjustment** (1--2 g q24h) | **No adjustment** (non-dialyzable) | **No adjustment** | **No adjustment** (1--2 g q24h) |
+| **Vancomycin**^d^ (85% renal) | Load 25--30 mg/kg; 15 mg/kg q24h by AUC | Load 25--30 mg/kg; 15 mg/kg q48--72h by TDM | Load 25 mg/kg; **500--1,000 mg post-HD** (pre-HD level 15--20) | IP 15--30 mg/kg q5--7d (dwell $\ge 6\text{h}$) | Load 25 mg/kg; **10--15 mg/kg q12--24h** by TDM |
+| **Gentamicin / Amikacin** (>90% renal) | Load 5--7 / 15--20 mg/kg; extend to q36--48h by TDM | Load full; redose only when trough $<$ 1 / $<$ 4 mg/L | Load 2--3 / 7.5 mg/kg; **1--1.5 / 5 mg/kg post-HD** | IP Gent 0.6 mg/kg/d; Amik 2 mg/kg/d (+25% if RRF) | Load full; **2.5--3.5 / 10 mg/kg q24--48h** by TDM |
+| **Polymyxin B** (>95% non-renal) | **No adjustment** (2.5 mg/kg load, 1.25--1.5 mg/kg q12h) | **No adjustment** (preferred over Colistin!) | **No adjustment** (non-dialyzable) | **No adjustment** | **No adjustment** (weight-based) |
+| **Colistin (CMS)** (Prodrug 80% renal) | Load 300 mg CBA; ~220 mg CBA/d div q12h | Load 300 mg CBA; ~130--160 mg CBA/d div q12h | 130 mg CBA/d + **40--50 mg post-HD** | 130 mg CBA/d div q12h | **High dose!** 300--440 mg CBA/d div q12h |
+| **Levofloxacin** (87% renal) | 750 mg load, then 750 mg q48h (or 500 q24--48h) | 750 mg load, then 500 mg q48h | 750 mg load, then **500 mg q48h** (no post-HD extra) | 750 mg load, then 500 mg q48h | 750 mg load, then **500--750 mg q24--48h** |
+| **Ciprofloxacin** (50% renal) | 400 mg IV q12h / 500 mg PO q12h | 400 mg IV q24h / 500 mg PO q24h | 200--400 mg IV or 250--500 mg PO q24h (**post-HD**) | 500 mg PO q24h (or IP 50 mg/L) | 400 mg IV q12h |
+| **TMP-SMX**^e^ (Renal + ENaC/OCT2) | Full dose (monitor $K^+$ q48h!) | **Reduce 50%** (CrCl 15--29); avoid if $<$ 15 | **Avoid if possible**; if PJP: 5 mg/kg TMP q24--48h post-HD | Avoid (high $K^+$ & marrow risk) | 5 mg/kg TMP q12h (for PJP; monitor $K^+$) |
+| **Nitrofurantoin** (Renal tubular) | 100 mg PO q12h (caution if 30--45) | **CONTRAINDICATED** (CrCl $<$ 30) | **CONTRAINDICATED** | **CONTRAINDICATED** | **CONTRAINDICATED** |
+| **Anti-TB (H, R, Z, E)**^f^ | Standard daily 4-FDC safe | **STOP 4-FDC!** H & R daily; **Z & E 3x/wk** | **STOP 4-FDC!** H+R+B6 daily; **Z & E 3x/wk post-HD** | H+R daily; Z & E 3x/wk | H+R daily; Z 25 mg/kg & E 15 mg/kg q24--48h |
+| **Acyclovir / Valacyclovir**^g^ (80% renal) | IV 10 mg/kg q12h; Vala 1 g q12h | IV 10 mg/kg q24h; Vala 1 g q24h (Zoster: Acy 800 q12h) | IV **2.5--5 mg/kg q24h post-HD**; PO Zoster 800 q12h (or 400 q12h) | IV 2.5--5 mg/kg q24h; PO 200--400 q12h | IV **5--10 mg/kg q12--24h** |
+| **Ganciclovir / Valganciclovir** (>90% renal) | Gan 2.5 mg/kg q12--24h; Valgan 450 mg q24h | Gan 1.25 mg/kg q24h; Valgan 450 mg q48h | Gan **1.25 mg/kg 3x/wk post-HD**; **AVOID Valganciclovir** | Gan 1.25 mg/kg 3x/wk; avoid Valgan | Gan **2.5 mg/kg q24h** (CBC daily!) |
+| **Oseltamivir** (>90% renal active metab.) | 30 mg PO q12h (CrCl 31--60) | 30 mg PO q24h (CrCl 10--30) | **30 mg immediately, then 30 mg post-HD** | 30 mg PO single dose (repeat at day 5 if needed) | 30--75 mg PO q12--24h |
+| **Fluconazole** (80% renal) | Full load, then **reduce 50%** (CrCl $\le 50$) | Full load, then **reduce 50%** | Full load, then **100% dose 3x/wk post-HD** | 50% daily (or 200 mg IP q24--48h) | Full load, then **400--800 mg q24h** (high CRRT clearance!) |
+| **Voriconazole**^h^ (Hepatic; IV=SBECD) | **AVOID IV** (SBECD); **ORAL full dose** (200 mg q12h) | **AVOID IV**; **ORAL full dose** | **AVOID IV**; **ORAL full dose** (non-dialyzable) | **ORAL full dose** | **ORAL preferred**; IV short-term only if CVVHDF clears SBECD |
+| **Tenofovir (TDF vs. TAF)** (Renal proximal) | TDF q48h; **SWITCH TO TAF 25 mg daily** | **STOP TDF**; use **TAF 25 mg daily** (CrCl $\ge 15$) | **STOP TDF**; **TAF 25 mg daily post-HD** | **STOP TDF**; Entecavir/TAF | **STOP TDF**; use TAF or Entecavir |
+
+: Master Renal Dosing Matrix for 20 High-Impact Antimicrobials, Antituberculosis Drugs, Antivirals, and Antifungals Across CKD, IHD, PD, and CRRT. {#tbl-antimicrobial-renal-master .striped .hover tbl-colwidths="[18,16,16,18,14,18]"}
+
+^a^ Cefepime daily doses $> 2\text{ g/day}$ in CKD G4--5 or IHD carry high risk of neurotoxicity and non-convulsive status epilepticus (NCSE); EI = extended infusion (3--4 hours). ^b^ Imipenem-cilastatin has the highest seizure liability among carbapenems in renal failure; avoid if CrCl $< 15$ unless on RRT. ^c^ Co-administration of Piperacillin-Tazobactam with Vancomycin increases observed AKI risk; switch to Cefepime (renally adjusted) or Meropenem when appropriate. ^d^ Target Vancomycin $\text{AUC}_{0\text{--}24}/\text{MIC} = 400\text{--}600$ per IDSA/ASHP 2020 consensus [@rybak_2020_vancomycin]. ^e^ TMP-SMX causes amiloride-like hyperkalemia and inhibits OCT2 tubular creatinine secretion. ^f^ H = Isoniazid, R = Rifampin, Z = Pyrazinamide, E = Ethambutol, B6 = Pyridoxine 50 mg/day; never use 4-FDC in CrCl $< 30$ mL/min [@nahid_2016_tb]. ^g^ Acyclovir metabolite CMMG precipitates acute hallucinations and coma in HD; lower oral Zoster dose to 200--400 mg q12h in frail elderly HD patients. ^h^ IV Voriconazole carrier SBECD accumulates at CrCl $< 50$ mL/min; switch to oral formulation ($> 90\%$ bioavailability).
+
+## Master Matrix for High-Risk CNS, Analgesic, Gout, Rheumatologic, and Bowel Agents (Plus Cross-Chapter Navigation) {#sec-non-antimicrobial-renal-matrix}
+
+Outside infectious disease, the deadliest iatrogenic prescriptions on Indonesian internal medicine and hemodialysis wards come from everyday symptom-relief medications---opioids for pain, gabapentinoids for uremic pruritus or neuropathy, baclofen for intractable hiccups or back spasm, colchicine for gout flares, and magnesium/phosphate bowel preparations for constipation. @tbl-cns-analgesic-gout-renal details exact renal boundaries and safe replacements.
+
+| Drug Class & Agent | Renal Excretion / Toxic Mechanism | CKD G4--5 (eGFR $<$ 30) | IHD & Dialyzability | Clinical Toxicity Signature | Safe Alternative in CKD G4--5 / HD |
+|---|---|---|---|---|---|
+| **Morphine & Codeine** | Hepatic glucuronidation to active **M6G & M3G** (100% renal) | **AVOID / CONTRAINDICATED** | **AVOID** (slow CNS clearance; prolonged rebound) | Deep narcosis, pinpoint pupils, fatal apnea lasting 2--4 days | **Fentanyl** (IV/patch), **Buprenorphine**, or low-dose **Hydromorphone** |
+| **Meperidine (Pethidine)** | Metabolized to **normeperidine** (renal; $t_{1/2}$ $>$ 30 h) | **CONTRAINDICATED** | **CONTRAINDICATED** | Tremor, multifocal myoclonus, refractory seizures | **Fentanyl** or **Acetaminophen** |
+| **Tramadol** | Parent & active O-desmethyl metabolite renally cleared | Max 50 mg q12h (AVOID ER); high caution | Max 50 mg q12h (**avoid if seizure/DM risk**) | **Seizures, serotonin syndrome, severe hypoglycemia** | **Acetaminophen** (max 2--3 g/d) or **Fentanyl** |
+| **Fentanyl / Buprenorphine / Methadone** | Hepatic metabolism; inactive metabolites | **SAFE** (start low, titrate slowly) | **SAFE** (non-dialyzable; no post-HD extra) | Standard opioid sedation (no toxic renal metabolite) | First-line opioids for severe pain in CKD G5/HD |
+| **Hydromorphone** | Hepatic to H3G (neuroexcitatory if high chronic dose) | **Use cautiously** (reduce dose 50%, extend interval) | Caution; H3G is dialyzable | Myoclonus/allodynia only at high cumulative doses | Acceptable 2nd-line if Fentanyl unavailable |
+| **Gabapentin**^a^ | 100% unchanged renal excretion | 100--300 mg q24--48h (CrCl 15--29) | **100--300 mg ONLY post-HD** (3x/wk; dialyzable) | Somnolence, dizziness, falls, hip fracture, myoclonus, coma | **Difelikefalin** (if avail.), emollients, or 100 mg post-HD only |
+| **Pregabalin**^a^ | 98% unchanged renal excretion | 25--75 mg q24h | **25--50 mg ONLY post-HD** (dialyzable) | Encephalopathy, ataxia, falls, respiratory depression | Ultra-low post-HD dose or topical/non-pharmacologic |
+| **Baclofen**^b^ | 70--85% unchanged renal excretion | **CONTRAINDICATED** (avoid below eGFR 60!) | **STRICTLY CONTRAINDICATED** (highly dialyzable!) | **Coma (GCS 3--6) after 1--2 tablets (10 mg)** mimicking brainstem stroke | **NEVER use in CKD G4--5/HD**; emergent HD if ingested |
+| **Colchicine** | Renal + hepatic CYP3A4/P-gp; narrow index | **AVOID** repeat/chronic use; single 0.5--0.6 mg flare max (q2wk) | **CONTRAINDICATED** (non-dialyzable!) | **Neuromyopathy, rhabdomyolysis, fatal pancytopenia** | **Prednisone 30--40 mg x 5d** or intra-articular steroid |
+| **Allopurinol**^c^ | Active metabolite **oxypurinol** 100% renally cleared | **Start 50--100 mg/day** (or 50 mg q48h in G5); titrate slowly | Start 50--100 mg **post-HD** (oxypurinol dialyzable) | **SJS/TEN / DRESS** (strongly linked to **HLA-B\*58:01** in Asians) | **Febuxostat 40--80 mg/day** (or Allopurinol *start-low* titration) |
+| **Febuxostat** | Hepatic glucuronidation/oxidation | **40--80 mg/day** (no adjustment to eGFR 15--30) | Limited data; 40 mg/day used widely in practice | Monitor LFTs & CV risk (CARES debate) | Preferred Asian CKD ULT when HLA-B\*58:01 unknown |
+| **Methotrexate** | 80--90% unchanged renal excretion | **CONTRAINDICATED** (CrCl $<$ 30 mL/min) | **CONTRAINDICATED** (high-flux HD clears partially) | **Severe pancytopenia, ulcerative mucositis, sepsis** | **Hydroxychloroquine**, **Sulfasalazine**, or **Leflunomide** (per rheum) |
+| **Lithium** | 100% renal (proximal tubule reabsorption like $Na^+$) | Reduce 50--75% or switch; narrow TDM (0.6--0.8) | Single post-HD dose ONLY with strict pre-HD levels | Coarse tremor, ataxia, nephrogenic AVP-R, coma (dialyzable!) | **Valproate** or **Quetiapine** (psychiatry co-management) |
+| **Mg & $\text{PO}_4$ Laxatives / Antacids** | 100% renal clearance of absorbed $\text{Mg}^{2+}$ and $\text{PO}_4^{3-}$ | **CONTRAINDICATED** (incl. Fleet Phospho-Soda, MgOH antacids) | **CONTRAINDICATED** | **Fatal hypermagnesemia** (areflexia, cardiac arrest) & **acute phosphate nephropathy** | **Polyethylene Glycol (PEG)**, **Lactulose**, **Senna**, **PPI/Ca-carbonate** |
+
+: Master Renal Safety Matrix for High-Risk CNS, Opioid, Gout, Rheumatologic, and Gastrointestinal Medications in CKD G4--5 and Hemodialysis. {#tbl-cns-analgesic-gout-renal .striped .hover tbl-colwidths="[16,18,16,17,17,16]"}
+
+^a^ In a landmark USRDS cohort of $> 140,000$ HD patients, gabapentin and pregabalin increased altered mental status, falls, and fractures in a steep dose-dependent manner [@ishida_2018]. ^b^ Even a single 10 mg tablet of baclofen in an ESKD patient can trigger profound flaccid coma requiring emergent hemodialysis [@muanda_2019_baclofen]. ^c^ Screen for HLA-B\*58:01 before allopurinol in Southeast Asian CKD patients when available; never start at 300 mg/day in CKD G3--5 [@stamp_2017_allopurinol].
+
+### Cross-Chapter Renal Dosing Navigation (Zero Duplication Bridge)
+
+To keep *The Wiryadana's Notebook* modular and free of redundant tables, organ-specific chronic medication adjustments in kidney disease are housed in their dedicated subspecialty chapters. Use @tbl-cross-chapter-bridge to jump directly to those detailed matrices during bedside rounds.
+
+| Medication Domain | Core Renal Principle (Quick Bedside Anchor) | Dedicated Reference Chapter |
+|---|---|---|
+| **Diuretics & Resistance** | Loop diuretics need *higher* ceiling doses in CKD (proximal OAT competition); chlorthalidone works down to eGFR 15; stop K-sparing agents if $K^+ > 5.0$ | Diuretics & Renal Pharmacology (`nephrology/diuretics_renal_pharmacology.qmd`) |
+| **Diabetes, Insulin & Bone (OAD/SGLT2i/Bisphosphonates)** | Stop metformin at eGFR $< 30$; reduce sulfonylureas (glipizide/gliclazide preferred over glibenclamide); continue SGLT2i until dialysis; ban IV zoledronate below CrCl 35 | Endocrine Comorbidity Drug Adjustments (`endocrinology/endocrine_comorbidity_drug_adjustments.qmd`) |
+| **Anticoagulants & Antiplatelets (DOACs/LMWH/UFH)** | Ban dabigatran/fondaparinux at CrCl $< 30$; enoxaparin reduced 50% (1 mg/kg q24h) below CrCl 30 or switch to UFH; apixaban ABC reduction criteria & HD evidence [@pokorney_2022] | Hematologic Comorbidity Drug Adjustments (`hematology/hematologic_comorbidity_drug_adjustments.qmd`) |
+| **Cardiovascular Drugs (RAASi, Digoxin, Antiarrhythmics, Statins)** | Never stop ACEi/ARB reflexively for SCr rise $< 30\%$; halve digoxin & monitor levels (non-dialyzable); avoid sotalol/dofetilide in CrCl $< 30$; atorvastatin needs no renal cut | Cardiovascular Comorbidity Drug Adjustments (`cardiology/cardiovascular_comorbidity_drug_adjustments.qmd`) |
+| **Chemotherapy & Targeted Oncology** | Carboplatin Calvert AUC dosing; cisplatin nephrotoxicity & hydration; methotrexate leucovorin/glucarpidase rescue; ICI acute interstitial nephritis | Onconephrology (`nephrology/onconephrology.qmd`) |
+
+: Cross-Chapter Navigation Bridge for Subspecialty-Specific Renal Drug Dosing Adjustments. {#tbl-cross-chapter-bridge .striped .hover tbl-colwidths="[25,45,30]"}
+
+## Quantitative Renal Pharmacokinetics and Four Worked Bedside Equations {#sec-renal-pk-equations}
+
+Every internal medicine resident and ICU fellow should be able to execute four bedside calculations rapidly without relying on static electronic health record alerts that often lag behind acute physiology.
+
+### Worked Calculation 1: Chen's Kinetic eGFR (KeGFR) in Rapidly Rising AKI
+
+In non-steady-state AKI, Chen's equation [@chen_2013_kegfr] estimates true instantaneous filtration by discounting baseline clearance according to how close the observed creatinine rise is to the maximum possible daily accumulation ($\text{Max }\Delta\text{SCr/day}$, typically $\approx 1.5\text{ mg/dL/day}$ in a 70 kg adult male with normal muscle mass, or $\approx 1.0\text{--}1.3\text{ mg/dL/day}$ in elderly/sarcopenic patients):
+
+$$\text{KeGFR} = \frac{\text{SCr}_{\text{baseline}} \times \text{eGFR}_{\text{baseline}}}{\text{Mean SCr}} \times \left(1 - \frac{24 \times \Delta\text{SCr}}{\Delta t \times \text{Max }\Delta\text{SCr/day}}\right)$$
+
+* **Clinical Scenario:** A 60-year-old 70 kg man with septic shock had a baseline $\text{SCr} = 1.0\text{ mg/dL}$ ($\text{eGFR}_{\text{baseline}} = 85\text{ mL/min}$). Exactly 24 hours after ICU admission, he is oliguric and his serum creatinine jumps to $2.2\text{ mg/dL}$. The lab computer prints a **static CKD-EPI 2021 eGFR of 33 mL/min**. The resident plans to prescribe cefepime 2 g q12h (the CrCl 30--50 mL/min dose).
+* **Step-by-Step Calculation:**
+  1. $\text{Mean SCr} = \frac{1.0 + 2.2}{2} = 1.6\text{ mg/dL}$.
+  2. $\Delta\text{SCr} = 2.2 - 1.0 = +1.2\text{ mg/dL}$ over $\Delta t = 24\text{ hours}$.
+  3. Baseline steady-state term: $\frac{1.0 \times 85}{1.6} = 53.125\text{ mL/min}$.
+  4. Kinetic rate discount factor: $1 - \frac{24 \times 1.2}{24 \times 1.5} = 1 - 0.80 = 0.20$.
+  5. $\text{KeGFR} = 53.125 \times 0.20 = \mathbf{10.6\text{ mL/min}}$.
+* **Bedside Decision:** Although the static lab printout reads 33 mL/min, the patient's true filtration rate is **10.6 mL/min** (borderline anuric). Give a **full 2 g IV loading dose of cefepime**, then drop maintenance immediately to the $\text{CrCl} < 15\text{ mL/min}$ tier (**1 g q24h**), avoiding iatrogenic cefepime-induced NCSE over the next 72 hours.
+
+### Worked Calculation 2: CRRT Effluent Rate to Effective Creatinine Clearance Conversion
+
+In CRRT, small hydrophilic drugs equilibrate readily across modern high-flux hemofilters ($S_c \approx f_u$). Total extracorporeal clearance approximates the prescribed **effluent flow rate** ($Q_{\text{eff}}$) converted from mL/hour to mL/minute, corrected for pre-dilution if pre-filter replacement fluid is used [@matzke_2011_kdigo]:
+
+$$CL_{\text{CRRT}} \approx \frac{Q_{\text{eff}}\text{ (mL/h)}}{60} \times S_c \times \left(\frac{Q_B}{Q_B + Q_{\text{pre}}}\right)$$
+
+* **Clinical Scenario:** A 70 kg patient with intra-abdominal septic shock and anuric AKI is initiated on **CVVHDF** with a prescribed effluent dose of **$30\text{ mL/kg/h}$** (post-filter replacement, $Q_{\text{pre}} = 0$). Because the patient makes 0 mL of urine, the ward resident cuts meropenem from 1 g q8h to **500 mg q24h**.
+* **Step-by-Step Calculation:**
+  1. Hourly effluent volume: $Q_{\text{eff}} = 30\text{ mL/kg/h} \times 70\text{ kg} = 2,100\text{ mL/h}$.
+  2. Minute effluent clearance: $\frac{2,100\text{ mL/h}}{60\text{ min/h}} = \mathbf{35.0\text{ mL/min}}$.
+  3. Meropenem has negligible protein binding ($f_u \approx 0.98$, $S_c \approx 0.95$): $CL_{\text{CRRT}} = 35.0 \times 0.95 = \mathbf{33.3\text{ mL/min}}$.
+  4. Adding meropenem's preserved non-renal clearance ($\sim 30\%$ of normal), total clearance corresponds solidly to the **CrCl 30--50 mL/min** tier (even if pre-dilution at $Q_B = 150\text{ mL/min}$ and $Q_{\text{pre}} = 15\text{ mL/min}$ reduced $CL_{\text{CRRT}}$ by $150/165 = 0.91$, clearance remains $\sim 30\text{ mL/min}$).
+* **Bedside Decision:** **CANCEL meropenem 500 mg q24h immediately.** Order a **1--2 g full loading dose** followed by **meropenem 1 g q8--12h** (preferring 3-hour extended infusion for high-MIC *Pseudomonas* or *Acinetobacter*).
+
+### Worked Calculation 3: Hemodialysis Tuberculosis Separate-Drug Conversion
+
+Per ATS/CDC/IDSA guidelines [@nahid_2016_tb], isoniazid and rifampin undergo hepatic metabolism and retain full daily dosing in ESKD, whereas **pyrazinamide** (active metabolite pyrazinoic acid) and **ethambutol** (80% renal excretion) require **extending the dosing interval to 3 times weekly after hemodialysis** while preserving high peak bactericidal doses (never reducing individual milligram doses, which breeds resistance).
+
+* **Clinical Scenario:** A 56 kg man on maintenance hemodialysis (Monday/Wednesday/Friday) is diagnosed with sputum AFB-positive pulmonary tuberculosis and arrives from a primary health clinic taking **4 tablets of 4-FDC daily**.
+* **Step-by-Step Conversion:**
+  1. **STOP 4-FDC immediately.**
+  2. **Isoniazid (target 5 mg/kg daily):** $5 \times 56 = 280\text{ mg} \to$ **300 mg PO once daily** (give post-HD on dialysis days).
+  3. **Rifampin (target 10 mg/kg daily):** $10 \times 56 = 560\text{ mg} \to$ **450--600 mg PO once daily** (600 mg standard adult capsule if tolerated).
+  4. **Pyridoxine (Vitamin B6):** **50 mg PO once daily** (higher than routine 25 mg due to dialytic vitamin B6 loss and uremic neuropathy).
+  5. **Pyrazinamide (target 25--35 mg/kg 3x/week post-HD):** $25 \times 56 = 1,400\text{ mg}$ to $35 \times 56 = 1,960\text{ mg} \to$ **1,500 mg (3 tablets of 500 mg) PO 3x/week strictly AFTER HD**.
+  6. **Ethambutol (target 15--25 mg/kg 3x/week post-HD):** $15 \times 56 = 840\text{ mg}$ to $25 \times 56 = 1,400\text{ mg} \to$ **1,000 mg (2 tablets of 500 mg, or 800--1,000 mg) PO 3x/week strictly AFTER HD**.
+* **Bedside Decision:** Document baseline Snellen visual acuity and Ishihara color vision; verify that ethambutol and pyrazinamide are dispensed directly by the HD nurse at the conclusion of each Mon/Wed/Fri session (integrated directly observed therapy).
+
+### Worked Calculation 4: Safe Hemodialysis Dose Reduction Margins for Cefepime, Acyclovir, and Gabapentin
+
+Comparing standard adult doses against safe IHD schedules demonstrates why "small prescription slips" cause massive cumulative overdoses on the dialysis ward:
+
+| Drug (Indication) | Normal Adult Regimen (Weekly Total) | Safe IHD Regimen (Weekly Total) | Weekly Dose Reduction | Consequence of Unadjusted Dosing |
+|---|---|---|---|---|
+| **Cefepime** (Severe pneumonia/sepsis) | 2 g IV q8h (**42 g/week**) | 1 g load, then 500 mg--1 g q24h or 1--2 g 3x/wk post-HD (**3.5--7 g/week**) | **83--92% reduction** | Neurotoxicity, multifocal myoclonus, NCSE coma by Day 3--5 [@payne_2017_cefepime] |
+| **Acyclovir PO** (Herpes Zoster) | 800 mg PO 5x/day (**28 g/week**) | 800 mg PO q12h (or 200--400 mg q12h + post-HD extra in frail elderly: **3.4--11.2 g/week**) | **60--88% reduction** | Vivid hallucinations, dysarthria, coma within 48--72 h [@brandariz_2021_acyclovir] |
+| **Gabapentin** (Neuropathy / Pruritus) | 300 mg PO TID (**6,300 mg/week**) | 100--300 mg PO **ONLY post-HD** 3x/wk (**300--900 mg/week**) | **86--95% reduction** | Somnolence, falls, hip fracture, myoclonus, stupor [@ishida_2018] |
+
+: Quantitative Weekly Exposure Reduction Required for Cefepime, Oral Acyclovir, and Gabapentin in Intermittent Hemodialysis. {#tbl-weekly-exposure-reduction .striped .hover tbl-colwidths="[18,20,24,14,24]"}
+
+## Evidence-Based Dosing, Toxicity-Rescue, and Nephrotoxin Stewardship Protocols {#sec-renal-protocols}
+
+### Protocol 1: Emergent Rescue of Drug-Induced Neurotoxicity on the Hemodialysis Ward
+
+When a patient with CKD G4--5 or ESKD develops acute delirium, visual hallucinations, myoclonus, asterixis, aphasia, or coma, **time to drug removal dictates survival and prevents unnecessary mechanical ventilation**:
+
+1. **Immediate Culprit Cessation & Bedside Rule-Outs:** Check fingerstick glucose immediately (tramadol or insulin hypoglycemia), review electrolytes/calcium, and halt any suspected neurotoxin (**cefepime, acyclovir/valacyclovir, gabapentin/pregabalin, baclofen, morphine/codeine, or methotrexate**). Order a stat non-contrast head CT *only* if focal deficits, trauma, or severe anticoagulation bleeding risk exist---never delay dialysis waiting for an MRI if baclofen or acyclovir ingestion is confirmed.
+2. **Emergent High-Flux Hemodialysis:** Because **cefepime** (~70% cleared in 3 hours), **acyclovir** (~60% cleared per 4-hour session), **gabapentin** (~35--50% cleared), and **baclofen** (~70--80% cleared) are small, water-soluble, low-protein-bound molecules, **initiating emergent high-flux hemodialysis (4 hours, high $Q_b$/$Q_d$, repeated on consecutive days if tissue rebound occurs)** is the definitive antidote [@payne_2017_cefepime; @muanda_2019_baclofen; @brandariz_2021_acyclovir]. Most patients with baclofen coma or acyclovir hallucinations awaken dramatically within 12--48 hours.
+3. **Adjunctive Antidotes & EEG Confirmation:**
+   * **Cefepime NCSE:** Obtain continuous or urgent EEG (classically showing generalized periodic discharges with triphasic morphology); brief benzodiazepines may suppress clinical myoclonus, but only drug cessation plus dialysis reverses the underlying encephalopathy.
+   * **Morphine/Codeine (M6G) Narcosis:** Because M6G equilibrates slowly across the blood--brain barrier, a single IV naloxone bolus wears off in 30--60 minutes while M6G persists for days; initiate a **continuous IV naloxone infusion** alongside supportive ventilation and daily dialysis until respiratory drive stabilizes [@dean_2004_opioids].
+   * **Methotrexate Toxicity in CKD/HD:** Administer **high-dose IV leucovorin rescue** immediately (guided by serum methotrexate levels if available, or empiric 15--25 mg IV q6h escalating to 100 mg/m$^2$ for high levels), aggressive folate/G-CSF support for pancytopenia, and **high-flux hemodialysis** (repeated daily to overcome intracellular tissue rebound; glucarpidase if available).
+
+### Protocol 2: Safe Analgesia and Gout Management in CKD G4--5 and Hemodialysis
+
+* **Stepwise Safe Analgesia:**
+  1. **First-line (Mild--Moderate Pain):** **Acetaminophen** 500--650 mg PO q6--8h (ceiling 2--3 g/day; zero nephrotoxicity and safe in HD). Add topical lidocaine or non-pharmacologic modalities. **Strictly prohibit all oral and parenteral NSAIDs** (ibuprofen, diclofenac, ketorolac, mefenamic acid, meloxicam, celecoxib) in CKD G3b--5 and in HD patients with residual urine output [@kdigo_ckd_2024; @ags_beers_2023].
+  2. **Neuropathic Pain / Uremic Pruritus:** Optimize dialysis adequacy ($Kt/V$) and phosphate control first. If gabapentin is needed, cap strictly at **100 mg PO post-HD** (maximum 300 mg post-HD) and monitor closely for dizziness/falls [@ishida_2018]. Avoid duloxetine at $\text{CrCl} < 30\text{ mL/min}$ [@ags_beers_2023].
+  3. **Severe Nociceptive or Cancer Pain:** Choose **fentanyl** (IV or transdermal patch), **buprenorphine** (transdermal/sublingual), or **methadone** (specialist supervision, QTc monitoring). Low-dose **hydromorphone** (0.5--1 mg PO or 0.2--0.5 mg IV q6--8h) is an acceptable second-line option if monitored for myoclonus [@dean_2004_opioids]. **Never prescribe morphine, codeine, or meperidine.**
+* **Safe Acute and Chronic Gout Management in CKD:**
+  1. **Acute Gout Flare:** **Oral corticosteroids** (prednisone or prednisolone **30--40 mg/day for 5 days**, or methylprednisolone 24--32 mg/day x 5 days) or **intra-articular triamcinolone injection** (for monoarticular flares) are the safest first-line therapies in CKD G4--5 and HD. Avoid NSAIDs entirely and avoid colchicine in CrCl $< 30$/HD (at most a single 0.5--0.6 mg dose not repeated within 14 days in non-dialysis G4 only if steroids are contraindicated and no CYP3A4/P-gp inhibitors like clarithromycin or cyclosporine are present).
+  2. **Chronic Urate-Lowering Therapy (ULT):** Do *not* withhold ULT in symptomatic tophaceous or recurrent gout because of CKD. Start **allopurinol** at **50--100 mg/day** (50 mg q48h in CKD G5/HD), screen for **HLA-B\*58:01** in Southeast Asian/Han Chinese/Indonesian patients when feasible to avert fatal SJS/TEN, and titrate slowly by 50--100 mg every 2--4 weeks toward serum urate $< 6.0\text{ mg/dL}$ [@stamp_2017_allopurinol]. Alternatively, **febuxostat 40--80 mg/day** requires no dose reduction down to eGFR 15--30 mL/min and carries minimal SJS/TEN risk [@kdigo_ckd_2024].
+
+### Protocol 3: Nephrotoxin Stewardship (The NINJA Framework)
+
+Inspired by the **Nephrotoxic Injury Negated by Just-in-Time Action (NINJA)** collaborative---which cut nephrotoxin-associated AKI intensity by $> 40\%$ through systematic daily screening [@goldstein_2016_ninja]---every inpatient ward and ICU should enforce four high-yield stewardship rules:
+
+1. **Dismantle the "Triple Whammy" Instantly:** Concurrent use of a **RAAS inhibitor (ACEi/ARB) + diuretic + NSAID** increases AKI risk by $> 30\%$ (peaking in the first 30 days) by combining afferent arteriolar vasoconstriction (NSAID), efferent arteriolar vasodilation (ACEi/ARB), and intravascular volume contraction (diuretic) [@lapi_2013]. Educate every CKD patient on **"Sick Day Rules"**: temporarily hold ACEi/ARB, diuretics, SGLT2i, and metformin during acute vomiting, diarrhea, or high fever until euvolemia returns [@kdigo_ckd_2024].
+2. **Audit Vancomycin + Piperacillin-Tazobactam:** Whenever broad-spectrum MRSA plus Gram-negative coverage is ordered, evaluate whether **vancomycin + cefepime** (strictly renally adjusted!) or **vancomycin + meropenem** is safer than vancomycin + piperacillin-tazobactam, particularly in patients with tenuous renal reserve. Always transition off vancomycin at 48 hours if MRSA nasal PCR and cultures are negative, and use **AUC/MIC-guided vancomycin dosing (target 400--600)** rather than aggressive 15--20 mg/L troughs to slash AKI incidence [@rybak_2020_vancomycin].
+3. **Cap Aminoglycosides & Replace Colistin:** Limit IV gentamicin/amikacin to $\le 48\text{--}72\text{ hours}$ of empirical synergy or single-dose therapy unless no alternative exists; favor **polymyxin B** over colistin for carbapenem-resistant infections in CKD [@tsuji_2019_polymyxin].
+4. **Ban Magnesium and Phosphate Bowel Agents:** Replace magnesium-containing antacids/laxatives and sodium phosphate enemas (Fleet Phospho-Soda) with **polyethylene glycol (PEG), lactulose, or senna**, and switch magnesium antacids to calcium carbonate or proton-pump inhibitors.
+
+## Complex Clinical Syndromes, Special Populations, and Indonesian ICU/HD Pitfalls {#sec-renal-pitfalls-indonesia}
+
+### The ACORN Trial Nuance: Choosing Between Cefepime and Piperacillin-Tazobactam in Sepsis
+
+For a decade, observational cohorts warned that combining vancomycin with piperacillin-tazobactam tripled AKI rates compared with vancomycin plus cefepime. The landmark randomized **ACORN trial** (*JAMA* 2023, $n = 2,511$ hospitalized adults with suspected infection) reframed this bedside trade-off [@qian_2023_acorn]:
+
+* **No Difference in Highest Stage of AKI or Death at Day 14** between cefepime and piperacillin-tazobactam (even among the ~77% receiving concomitant vancomycin).
+* **Significantly Higher Neurologic Dysfunction with Cefepime:** Patients randomized to cefepime experienced **fewer days alive and free of delirium and coma** (mean 11.9 vs. 12.2 days; OR 0.79, 95% CI 0.65--0.95) [@qian_2023_acorn].
+* **Bedside Synthesis:** Prospective cystatin C studies confirm that much of the early serum creatinine bump seen with vancomycin + piperacillin-tazobactam reflects **pseudo-AKI from competitive inhibition of proximal tubular OAT1/OAT3 creatinine secretion by piperacillin**, rather than true acute tubular necrosis [@miano_2022_vanc_ptz]. However, true synergistic nephrotoxicity can still occur with prolonged high-trough vancomycin exposure. **Clinical takeaway:** in an **elderly CKD G4--5 or HD patient with baseline cognitive impairment or delirium**, prefer **piperacillin-tazobactam (or meropenem)** over high-dose cefepime; conversely, in a **non-dialysis patient with fragile acute-on-chronic kidney function and intact mentation**, strictly renally dosed **cefepime** remains a clean partner to vancomycin.
+
+### High-Lethality Syndromes Often Missed on General Wards
+
+* **Tramadol-Induced Hypoglycemia and Seizures in CKD:** Beyond its serotonergic and seizure-lowering effects, tramadol inhibits hepatic gluconeogenesis and stimulates peripheral glucose uptake via $\mu$-opioid receptors. In CKD G4--5/HD (where renal gluconeogenesis is already lost and both tramadol and its active O-desmethyl metabolite accumulate), tramadol can precipitate **severe, refractory hypoglycemia** and generalized tonic-clonic seizures---even in non-diabetic patients.
+* **Single-Tablet Baclofen Coma in Hemodialysis:** Because 70--85% of baclofen is excreted unchanged by the kidneys, its half-life stretches from 3 hours to $> 40$ hours in ESKD. Prescribing a single 10 mg tablet twice daily for intractable uremic hiccups or musculoskeletal back pain routinely produces **flaccid areflexic coma (GCS 3--6), bradycardia, and apnea** within 12--24 hours, triggering costly stroke-code activations and ICU intubations when **4 hours of emergent high-flux HD** would wake the patient cleanly [@muanda_2019_baclofen].
+* **Fatal Hypermagnesemia & Acute Phosphate Nephropathy:** Over-the-counter antacids containing magnesium hydroxide/trisilicate and magnesium-based laxatives accumulate rapidly in CKD G5/HD, causing neuromuscular paralysis, loss of deep tendon reflexes, complete heart block, and cardiac arrest. Likewise, oral or enema **sodium phosphate (Fleet Phospho-Soda)** bowel preparations can induce massive hyperphosphatemia, hypocalcemic tetany, and irreversible **acute calcium-phosphate crystal nephropathy** in CKD G3--5.
+
+::: {.callout-warning title="Top 7 Real-World Pitfalls on Indonesian Internal Medicine, HD, and ICU Wards"}
+1. **Cefepime 2 g q8--12h on the HD Ward:** Ordered by default for hospital-acquired pneumonia in a dialysis patient; by Day 4 the patient develops arm jerking (myoclonus) and unresponsiveness, misdiagnosed as "uremic encephalopathy" despite a normal BUN after dialysis.
+2. **Oral Acyclovir 800 mg 5x/day for Herpes Zoster in HD:** Prescribed at a dermatology or primary clinic without checking eGFR; 48--72 hours later the patient arrives in the ED with vivid visual hallucinations, slurred speech, and coma.
+3. **Gabapentin 300 mg TID for Diabetic Neuropathy or Uremic Pruritus:** Causes profound somnolence, myoclonus, and bathroom falls leading to hip fracture and subdural hematoma in elderly HD patients [@ishida_2018].
+4. **Baclofen 10 mg for Hiccups or Back Pain in HD:** Precipitates sudden GCS 5 coma mimicking pontine hemorrhage; always ask families about muscle relaxants and *obat warung*!
+5. **Morphine, Codeine, or Unadjusted Tramadol in HD:** Triggers multi-day respiratory depression (M6G) or unexplained coma/hypoglycemia.
+6. **Daily 4-FDC Tablets for TB in CKD G4--5 / HD:** Commonly dispensed at *Puskesmas* or general wards when renal function is overlooked, causing irreversible **ethambutol optic neuritis** and painful gouty flares from pyrazinamide [@nahid_2016_tb].
+7. **The Fatal Indonesian ICU CRRT Error---Meropenem 500 mg q24h:** Residents reflexively apply the "anuria/HD" dose to a septic shock patient running 24-hour CVVHDF (30 mL/kg/h), guaranteeing subtherapeutic drug levels and death from uncontrolled sepsis!
+:::
+
+## Master Renal Dosing & Indonesian Fornas/BPJS Safe-Substitution Reference Table, Monitoring Protocol, and Dual-Coding Mnemonics {#sec-master-dosing-fornas}
+
+@tbl-master-fornas-renal consolidates 26 systemic medications frequently encountered on Indonesian internal medicine, hemodialysis, and ICU wards, pairing modality-specific adjustments with practical **Formularium Nasional (Fornas) / BPJS** safe alternatives.
+
+| Systemic Drug | Normal Adult Dose | CKD G4 (eGFR 15--29) | IHD & Post-HD Timing | CRRT (25--35 mL/kg/h) | Indonesian Fornas/BPJS Safe Substitution & Caveat |
+|---|---|---|---|---|---|
+| **Cefepime** | 2 g IV q8h | 1--2 g q24h | 500 mg--1 g q24h (**post-HD**) | **1--2 g q8--12h** (3h EI) | Watch myoclonus/NCSE; switch to **Ceftriaxone** or **Meropenem** if encephalopathic |
+| **Meropenem** | 1 g IV q8h | 500 mg q12h | 500 mg q24h (**post-HD**) | **1 g q8--12h** (3h EI) | Preferred carbapenem in CKD/HD; **NEVER cut to 500 mg q24h in CRRT!** |
+| **Imipenem-Cilastatin** | 500 mg IV q6h | 250--500 mg q12h | 250 mg q12h (**post-HD**) | 500 mg q6--8h | High seizure risk; substitute **Meropenem** (Fornas available) |
+| **Piperacillin-Tazobactam** | 4.5 g IV q6h | 2.25 g q6h | 2.25 g q8h + **0.75 g post-HD** | **3.375--4.5 g q6--8h** | Avoid pairing with Vancomycin if Cefepime/Meropenem viable |
+| **Ceftriaxone** | 1--2 g IV q24h | **No change** | **No change** (non-dialyzable) | **No change** | Workhorse safe cephalosporin across all CKD/HD/CRRT tiers |
+| **Cefotaxime** | 1--2 g IV q8h | 1 g q12h | 1 g q24h (**post-HD**) | 1--2 g q8--12h | Prefer **Ceftriaxone** (zero adjustment, once daily) |
+| **Ampicillin-Sulbactam** | 1.5--3 g IV q6h | 1.5--3 g q12h | 1.5--3 g q24h (**post-HD**) | 1.5--3 g q8--12h | High sodium load; watch volume overload in ESKD |
+| **Vancomycin** | 15--20 mg/kg q8--12h | Load 25 mg/kg; TDM | Load 25 mg/kg; **500--1,000 mg post-HD** | Load 25 mg/kg; **10--15 mg/kg q12--24h** | If TDM unavailable in regional hospitals, prefer **Linezolid 600 mg q12h** (zero renal cut!) |
+| **Linezolid** | 600 mg IV/PO q12h | **No change** | **No change** (give post-HD) | **No change** | Excellent MRSA option in CKD; monitor **platelets** if $> 14$ days |
+| **Levofloxacin** | 750 mg q24h | 750 load, 500 q48h | 750 load, **500 mg q48h** | 750 load, **500--750 q24--48h** | Watch QTc, dysglycemia, & delirium; **Moxifloxacin 400 mg q24h** needs zero renal cut |
+| **Ciprofloxacin** | 400 mg IV / 500 PO q12h | 400 IV / 500 PO q24h | 200--400 IV / 250--500 PO q24h (**post-HD**) | 400 mg IV q12h | Inhibits CYP1A2/3A4; watch tendonitis & CNS agitation |
+| **Metronidazole** | 500 mg IV/PO q8h | **No change** | **No change** (or q12h in severe ESKD; post-HD) | **No change** | Safe anaerobic partner across all renal states |
+| **Azithromycin / Clindamycin** | 500 q24h / 600 q8h | **No change** | **No change** (non-dialyzable) | **No change** | Hepatic clearance; zero renal adjustment needed |
+| **TMP-SMX (Cotrimoxazole)** | 160/800 mg q12h | **50% cut**; avoid $<$ 15 | **Avoid** (high $K^+$) | 5 mg/kg TMP q12h (PJP) | Check $K^+$ q48h; use **Atovaquone/Clindamycin+Primaquine** if PJP + severe hyperkalemia |
+| **Nitrofurantoin** | 100 mg PO q12h | **CONTRAINDICATED** | **CONTRAINDICATED** | **CONTRAINDICATED** | For cystitis in CKD G4, use **Fosfomycin 3 g single dose** (CrCl $>$ 10) or **Cefixime/Amox-Clav** |
+| **Anti-TB (4-FDC vs. Separate)** | 4-FDC daily | **STOP 4-FDC!** H/R daily; **Z/E 3x/wk** | H+R+B6 daily; **Z & E 3x/wk post-HD** | H+R daily; Z & E q24--48h | Request **separate single-drug OAT (Kombipak/lepasan)** via hospital DOTS/TB clinic |
+| **Acyclovir PO (Zoster)** | 800 mg 5x/day | 800 mg q12h | **800 mg q12h** (or 400 q12h + post-HD in frail) | IV 5--10 mg/kg q12--24h | Audit every dermatology script; **emergent HD** if hallucinating |
+| **Fluconazole** | 200--400 mg q24h | Load full; **50% cut** | Load full; **100% 3x/wk post-HD** | **400--800 mg q24h** | Echinocandins (**Micafungin / Anidulafungin**) need zero renal/CRRT cut! |
+| **Voriconazole** | 4 mg/kg IV / 200 PO q12h | **NO IV**; **PO 200 q12h** | **NO IV**; **PO 200 q12h** | **PO preferred** | Avoid IV SBECD carrier below CrCl 50; switch to **Oral Voriconazole** |
+| **Morphine / Codeine** | 5--10 mg q4h / 30 mg q6h | **CONTRAINDICATED** | **CONTRAINDICATED** | **CONTRAINDICATED** | Substitute **Fentanyl** (IV/patch; Fornas covered for severe/cancer pain) or **Paracetamol** |
+| **Tramadol** | 50--100 mg q6h | Max 50 mg q12h (no ER) | Max 50 mg q12h (**avoid if possible**) | Max 50 mg q12h | High seizure & hypoglycemia risk; prefer **Paracetamol** or **Fentanyl** |
+| **Gabapentin / Pregabalin** | 300 TID / 75--150 BID | 100--300 q24h / 25--75 q24h | **100--300 / 25--50 ONLY post-HD** | 200--300 q24h | Major cause of HD falls/myoclonus; start **100 mg post-HD only** |
+| **Baclofen** | 10 mg PO TID | **CONTRAINDICATED** | **CONTRAINDICATED** | **CONTRAINDICATED** | Zero safe dose in HD; for hiccups use **Chlorpromazine** or **Metoclopramide (50% cut)** |
+| **Colchicine** | 0.5--0.6 mg BID | Avoid repeat; max 0.5 x 1 | **CONTRAINDICATED** | **CONTRAINDICATED** | Substitute **Prednisone 30--40 mg x 5d** (Fornas) for acute gout flare |
+| **Allopurinol / Febuxostat** | Allo 100--300 / Feb 40--80 | Allo **start 50--100/d**; Feb **40--80/d** | Allo 50--100 post-HD; Feb 40/d | Allo 100/d; Feb 40/d | **Febuxostat** safer in Indonesian CKD if HLA-B\*58:01 testing unavailable |
+| **Metoclopramide / Ranitidine / Famotidine** | Meto 10 TID / Fam 20 BID | **50% cut** (Meto 5 TID; Fam 20 q24--48h) | **50% cut** (post-HD); watch dystonia/delirium | Standard--50% cut | Prefer **Ondansetron** (zero renal cut) & **Omeprazole/Pantoprazole** (zero renal cut) |
+
+: Master Bedside Renal Dosing and Indonesian Fornas/BPJS Safe-Substitution Reference Across 26 Frequently Prescribed Systemic Medications. {#tbl-master-fornas-renal .striped .hover tbl-colwidths="[16,14,15,17,15,23]"}
+
+### Structured Renal Drug-Safety Monitoring Protocol
+
+* **Unstable AKI & ICU CRRT:** Recalculate **KeGFR** and verify total CRRT effluent flow ($Q_{\text{eff}}$) every 24 hours; verify **vancomycin AUC/MIC** (or 24-hour random level in AKI) and aminoglycoside troughs before redosing; perform daily delirium/myoclonus screening (CAM-ICU) whenever cefepime or carbapenems are infused.
+* **Hemodialysis Ward:** Review the active outpatient and inpatient medication list at every monthly HD round and upon any hospital admission; confirm post-HD dispensing times with dialysis nurses for dialyzable antibiotics and TB drugs (**Z & E 3x/week**); perform monthly Snellen/Ishihara screening on ethambutol.
+* **Chronic CKD Outpatient Clinic:** Enforce annual/visit-based **de-indexed CKD-EPI 2021 eGFR** calculation, screen for OTC NSAIDs, *jamu pegal linu* (often adulterated with phenylbutazone/dexamethasone), and magnesium antacids, and issue written **Sick Day Rules** cards to every patient on RAASi, diuretics, SGLT2i, or metformin.
+
+### Five Dual-Coding Master Mnemonics
+
+::: {.callout-tip title="Visual Mnemonic 1: LOAD FULL, TRIM LATER (The ICU Loading Law)"}
+Picture a **wide empty swimming pool** ($V_d$ expanded by sepsis and edema) with a **clogged drain** (low eGFR). To bring the water up to swimming depth ($C_{\text{target}}$) immediately, you still need the **same full first tanker truck of water (100% Loading Dose)**---you only slow down the **refill hose afterward (Maintenance Dose/Interval)** so the pool does not overflow!
+:::
+
+::: {.callout-tip title="Visual Mnemonic 2: C-A-G-B-M-M (The 6 HD-Ward Encephalopathy Mimics)"}
+Before calling a confused, twitching, or comatose dialysis patient "uremic" or "stroke," scan **C-A-G-B-M-M**:
+
+* **C**efepime (myoclonus, aphasia, NCSE)
+* **A**cyclovir / Valacyclovir (vivid hallucinations, coma)
+* **G**abapentin / Pregabalin (somnolence, asterixis, falls)
+* **B**aclofen (1 tablet $\to$ GCS 4 brainstem-like coma)
+* **M**orphine / Codeine / Meperidine (M6G prolonged apnea / normeperidine seizures)
+* **M**ethotrexate (pancytopenia, mucositis, encephalopathy)
+
+*Rescue rule:* **5 of 6 wake up with emergent High-Flux HD** (Morphine/M6G needs continuous naloxone drip + dialysis).
+:::
+
+::: {.callout-tip title="Visual Mnemonic 3: S-L-S-W (The 4 Keys That Unlock the Dialyzer Membrane)"}
+A drug washes out during hemodialysis---and therefore **MUST be given AFTER HD**---if it passes the **S-L-S-W** filter gate:
+
+* **S**mall molecular weight ($< 500\text{--}1,500\text{ Da}$)
+* **L**ow plasma protein binding ($< 80\%$, high $f_u$)
+* **S**mall volume of distribution ($V_d < 1\text{ L/kg}$, stays in blood)
+* **W**ater-soluble (hydrophilic)
+:::
+
+::: {.callout-tip title="Visual Mnemonic 4: H-R Every Day, Z-E After HD (Stop 4-FDC in CKD-TB!)"}
+Imagine tearing a **4-FDC tablet in half** at the dialysis chair:
+
+* **H & R** (Isoniazid + Rifampin + B6) go to the **Liver** $\to$ take **Every Day**.
+* **Z & E** (Pyrazinamide + Ethambutol) wait for the **Kidney/Dialyzer** $\to$ take **3x/week ONLY AFTER HD** to save the patient's **E**yes (optic nerve) and joints (uric acid).
+:::
+
+::: {.callout-tip title="Visual Mnemonic 5: CRRT = CrCl 35 (Never Starve a Septic Filter!)"}
+Every time you see a CRRT machine running at 25--35 mL/kg/h in the ICU, mentally stick a bright green label on the hemofilter reading **"CrCl 35 mL/min — NOT ANURIC!"** Give **Meropenem 1 g q8--12h** or **Cefepime 1--2 g q8--12h**---never the 500 mg q24h anuric IHD dose.
+:::
+
+## Landmark Trials, Key Controversies, and Algorithmic Decision Pathways {#sec-renal-evidence-algorithms}
+
+### Landmark Guidelines and Clinical Studies
+
+| Study / Guideline | Year | Design / Scope | Key Quantitative Finding | Bedside Practice Impact |
+|---|---|---|---|---|
+| **KDIGO CKD Guideline** [@kdigo_ckd_2024] | 2024 | International CPG | Endorses race-free **de-indexed CKD-EPI 2021** ($\text{eGFR}_{\text{cr-cys}}$ for narrow-TI drugs) & structured nephrotoxin stewardship | Modernizes renal dosing away from legacy Cockcroft--Gault & formalizes Sick Day Rules |
+| **Chen Kinetic eGFR** [@chen_2013_kegfr] | 2013 | Mechanistic PK derivation (*JASN*) | Quantifies dynamic GFR from $\Delta\text{SCr}/\Delta t$; reclassifies drug dosing in ~20--30% of ICU AKI days | Prevents early-AKI overdosing and recovery-phase underdosing when SCr is unstable |
+| **ACORN Trial** [@qian_2023_acorn] | 2023 | Pragmatic RCT ($n=2,511$, *JAMA*) | Cefepime vs. Pip-Tazo: no difference in Day-14 AKI/death (OR 0.95), but **fewer delirium/coma-free days with Cefepime** (OR 0.79) | Balances cefepime neurotoxicity against pip-tazo AKI concerns in septic patients |
+| **Ishida USRDS Cohort** [@ishida_2018] | 2018 | Cohort ($n=140,899$ HD patients, *JASN*) | Gabapentin $> 300\text{ mg/d}$ raised altered mental status by **50%**, falls by **55%**, and fractures by **38%** | Establishes strict post-HD 100--300 mg ceiling for gabapentinoids in ESKD |
+| **Muanda Baclofen Study** [@muanda_2019_baclofen] | 2019 | Population cohort ($n=15,942$ CKD, *JAMA*) | Baclofen $\ge 20\text{ mg/d}$ in CKD (eGFR $< 60$) yielded **1.11% 30-day encephalopathy hospitalization** vs. 0.06% non-users (RR ~18) | Justifies strict avoidance of baclofen across advanced CKD and ESKD |
+| **NINJA Collaborative** [@goldstein_2016_ninja] | 2016 | Multicenter QI (*Kidney Int*) | Daily EHR surveillance + pharmacist nephrotoxin sweep cut high-risk exposure by **38%** and AKI rate by **64%** | Blueprint for hospital-wide inpatient nephrotoxin stewardship programs |
+| **ATS/CDC/IDSA TB Guideline** [@nahid_2016_tb] | 2016 | International CPG (*CID*) | Mandates interval extension (**3x/wk post-HD**) for Z and E while keeping full daily H and R in $\text{CrCl} < 30$ / HD | Eliminates 4-FDC dosing errors and prevents ethambutol optic neuritis in CKD-TB |
+| **Polymyxin Consensus** [@tsuji_2019_polymyxin] | 2019 | International CPG (*Pharmacotherapy*) | Recommends **Polymyxin B over Colistin** for invasive MDR infections; no renal adjustment required for Polymyxin B | Simplifies MDR Gram-negative dosing and lowers AKI risk in CKD/ICU |
+| **Stamp Allopurinol RCT** [@stamp_2017_allopurinol] | 2017 | RCT ($n=183$, *Ann Rheum Dis*) | Starting low (50--100 mg/d) and slowly escalating **above CrCl-capped doses** achieved target urate $< 6$ safely without excess SCAR | Overturns outdated strict CrCl ceiling caps once low-dose tolerance is established |
+| **KDIGO Drug-Dosing Conference** [@matzke_2011_kdigo] | 2011 | Global consensus (*Kidney Int*) | Quantified CRRT drug clearance (~CrCl 25--50 mL/min) and high-flux HD extraction; warned against anuric dosing in CRRT | Core reference for ICU CRRT antimicrobial regimens and full loading doses |
+
+: Landmark Guidelines, Clinical Trials, and Pharmacokinetic Studies Shaping Systemic Drug Dosing in Kidney Disease and Dialysis. {#tbl-landmark-renal-dosing .striped .hover tbl-colwidths="[18,7,18,30,27]"}
+
+### Four Active Clinical Controversies
+
+1. **Vancomycin + Piperacillin-Tazobactam: True Tubular AKI vs. OAT1/OAT3 *Pseudo-AKI*?** While retrospective cohorts repeatedly showed higher creatinine-defined AKI with vancomycin plus piperacillin-tazobactam, prospective biomarker analyses (measuring **cystatin C** and urinary tubular injury markers) and the randomized ACORN trial reveal that much of the creatinine rise reflects **benign competitive blockade of proximal tubular OAT1/OAT3 creatinine secretion by piperacillin** without true GFR collapse [@qian_2023_acorn; @miano_2022_vanc_ptz]. Yet clinicians should not grow complacent: prolonged high-exposure vancomycin remains intrinsically nephrotoxic, and cefepime carries a real neurotoxicity penalty in CKD. Individualize the partner $\beta$-lactam to the patient's neurological vs. renal vulnerability, and check **cystatin C** if creatinine rises unexpectedly without oliguria or muddy-brown casts.
+2. **De-Indexed CKD-EPI 2021 eGFR vs. Legacy Cockcroft--Gault CrCl:** Historic FDA drug labels and Beers criteria were built on Cockcroft--Gault CrCl, which systematically overestimates clearance under modern IDMS-traceable creatinine assays and distorts dosing in obese or sarcopenic patients. **KDIGO 2024** recommends transitioning to **de-indexed race-free CKD-EPI 2021 eGFR** ($\text{eGFR}_{\text{de-indexed}} = \text{eGFR}_{\text{indexed}} \times \frac{\text{BSA}}{1.73}$, expressed in mL/min), adding **cystatin C ($\text{eGFR}_{\text{cr-cys}}$)** at critical dosing cutoffs for narrow-therapeutic-index drugs (vancomycin, carboplatin, DOACs, methotrexate) [@kdigo_ckd_2024; @inker_2021].
+3. **Polymyxin B vs. Colistin in MDR Gram-Negative ICU Infections:** Although colistin achieves higher active urinary concentrations (making it marginally favored for isolated MDR lower urinary tract infection), **polymyxin B** exhibits predictable non-renal clearance across AKI, CKD, IHD, and CRRT and consistently causes less nephrotoxicity in systemic sepsis and VAP [@tsuji_2019_polymyxin]. Where both agents are stocked, polymyxin B is strongly preferred for systemic infections in kidney disease.
+4. **Allopurinol Dosing Above 300 mg/day in CKD:** Traditional tables capped allopurinol permanently at 100--200 mg/day in CKD G3--4, leaving most gout patients undertreated with persistent flares and tophi. Modern rheumatology and nephrology evidence shows that SJS/TEN risk is driven by the **initial starting dose** (and HLA-B\*58:01 carriage) during the first 8--12 weeks, *not* by the final maintenance ceiling; once initiated safely at 50--100 mg/day, allopurinol can be titrated slowly past 300 mg/day to reach serum urate $< 6.0\text{ mg/dL}$ [@stamp_2017_allopurinol].
+
+### Four Bedside Clinical Algorithms
+
+```{mermaid}
+%%| label: fig-alg-master-gate
+%%| fig-cap: "Algorithm 1: Master renal drug-dosing decision gate separating stable CKD, unstable AKI (KeGFR), ICU augmented renal clearance (ARC), intermittent hemodialysis, and continuous renal replacement therapy."
+flowchart LR
+    A["Assess Renal Stability<br/>Check SCr trend, UOP, RRT"] --> B["Unstable AKI<br/>Compute Chen KeGFR<br/>Recalculate daily"]
+    A --> C["Stable CKD G3--G5<br/>De-indexed CKD-EPI 2021<br/>Add Cystatin C if narrow TI"]
+    A --> D["Active RRT or ICU ARC<br/>Identify IHD vs PD vs CRRT<br/>Screen young sepsis for ARC"]
+    B --> E["Full Weight-Based Load<br/>Adjust maintenance to KeGFR<br/>Use TDM when available"]
+    C --> F["Check fe & Active Metab<br/>Adjust maintenance dose<br/>Avoid renal contraindications"]
+    D --> G["IHD Give dialyzable POST-HD<br/>CRRT Dose at CrCl 25--50 tier<br/>ARC Use max dose & 3h EI"]
+
+    style A fill:#EFF6FF,stroke:#2563EB,color:#1E3A8A
+    style E fill:#FEF3C7,stroke:#D97706,color:#78350F
+    style F fill:#ECFDF5,stroke:#059669,color:#064E3B
+    style G fill:#F5F3FF,stroke:#7C3AED,color:#4C1D95
+```
+
+```{mermaid}
+%%| label: fig-alg-hd-neuro-rescue
+%%| fig-cap: "Algorithm 2: Hemodialysis ward acute delirium, myoclonus, or coma drug-toxicity scrub and emergent high-flux dialysis rescue pathway."
+flowchart LR
+    A["HD Patient Acute Delirium<br/>Hallucinations Myoclonus<br/>or Unexplained Coma"] --> B["Stat Glucose & Electrolytes<br/>Scrub 6 Hidden HD Toxins<br/>Before Uremia or Stroke Label"]
+    B --> C["Cefepime Acyclovir<br/>Gabapentin or Baclofen<br/>Found on Med List"]
+    B --> D["Morphine Codeine<br/>or Methotrexate<br/>Found on Med List"]
+    C --> E["STOP Culprit Immediately<br/>Emergent High-Flux HD<br/>EEG if Cefepime NCSE"]
+    D --> F["Opioid Naloxone IV Drip<br/>plus Supportive HD<br/>MTX High-Dose Leucovorin+HD"]
+
+    style A fill:#FEF2F2,stroke:#DC2626,color:#7F1D1D
+    style B fill:#FEF3C7,stroke:#D97706,color:#78350F
+    style E fill:#DCFCE7,stroke:#16A34A,color:#14532D
+    style F fill:#EFF6FF,stroke:#2563EB,color:#1E3A8A
+```
+
+```{mermaid}
+%%| label: fig-alg-analgesia-gout
+%%| fig-cap: "Algorithm 3: Safe analgesic, opioid, and gout medication selector for patients with CKD G4--5 and maintenance hemodialysis."
+flowchart LR
+    A["Pain or Gout Flare<br/>in CKD G4--5 or HD"] --> B["Nociceptive or<br/>Neuropathic Pain"]
+    A --> C["Acute Gout Flare<br/>or Chronic ULT"]
+    B --> D["Mild Acetaminophen max 2--3g<br/>Severe Fentanyl or Buprenorphine<br/>BAN NSAID Morphine Baclofen"]
+    C --> E["Acute Prednisone 30--40mg x5d<br/>or Intra-Articular Steroid<br/>BAN NSAID & Repeat Colchicine"]
+    E --> F["Chronic ULT<br/>Allopurinol start 50--100mg<br/>or Febuxostat 40--80mg daily"]
+
+    style A fill:#EFF6FF,stroke:#2563EB,color:#1E3A8A
+    style D fill:#DCFCE7,stroke:#16A34A,color:#14532D
+    style E fill:#FEF3C7,stroke:#D97706,color:#78350F
+    style F fill:#ECFDF5,stroke:#059669,color:#064E3B
+```
+
+```{mermaid}
+%%| label: fig-alg-antimicrobial-stewardship
+%%| fig-cap: "Algorithm 4: Antimicrobial, tuberculosis, antiviral renal adjustment, and NINJA nephrotoxin stewardship pathway."
+flowchart LR
+    A["Inpatient Anti-Infective<br/>or Chronic CKD Med Review"] --> B["Tuberculosis in<br/>CKD G4--5 or HD"]
+    A --> C["Sepsis / Fungal / Viral<br/>Antimicrobial Selection"]
+    A --> D["Daily NINJA<br/>Nephrotoxin Sweep"]
+    B --> E["STOP 4-FDC Immediately<br/>H + R + B6 Daily<br/>Z & E 3x/wk POST-HD"]
+    C --> F["Prefer Polymyxin B & Oral Vori<br/>Adjust Acyclovir & Cefepime<br/>Full Dose Load + CRRT 35 tier"]
+    D --> G["Break Triple Whammy<br/>Review Vanc+Pip-Tazo Switch<br/>Ban Mg/PO4 Laxatives"]
+
+    style A fill:#EFF6FF,stroke:#2563EB,color:#1E3A8A
+    style E fill:#FEF2F2,stroke:#DC2626,color:#7F1D1D
+    style F fill:#ECFDF5,stroke:#059669,color:#064E3B
+    style G fill:#FEF3C7,stroke:#D97706,color:#78350F
+```
+
+## Clinical Synthesis and Mastery {#sec-renal-dosing-mastery}
+
+### Five Bedside Clinical Vignettes (Hemodialysis Ward & ICU)
+
+::: {.callout-important collapse="true" title="Case 1: Acute Confusion and Arm Myoclonus on Day 4 of Pneumonia Therapy in an HD Patient"}
+**Presentation:** A 64-year-old woman on thrice-weekly hemodialysis is admitted for hospital-acquired pneumonia and started empirically on **cefepime 2 g IV q12h** plus azithromycin. Her fever and oxygen requirement improve by Day 3. On Day 4 morning rounds, she becomes disoriented, stops speaking coherently, and develops repetitive, rhythmic jerking of both upper extremities (multifocal myoclonus), progressing to stupor (GCS 9). Post-dialysis BUN is 28 mg/dL, serum sodium is 138 mEq/L, glucose is 112 mg/dL, and non-contrast head CT shows no acute hemorrhage or infarct.
+
+**Clinical Analysis & Action:** Classic **cefepime-induced neurotoxicity / non-convulsive status epilepticus (NCSE)** caused by administering 4 g/day (fourfold above the safe HD ceiling of 500 mg--1 g/day). Cefepime crosses the uremic blood--brain barrier and competitively antagonizes GABA-A receptors. **Immediate management:** (1) **STOP cefepime immediately**; (2) switch to a renally safe agent such as **ceftriaxone 2 g IV q24h** (zero renal adjustment) or HD-adjusted **meropenem 500 mg IV q24h post-HD** if anti-pseudomonal coverage is still required; (3) obtain an urgent **EEG** to confirm generalized periodic discharges/NCSE; and (4) initiate **emergent high-flux hemodialysis** (clears ~70% of cefepime per session), with expected neurological recovery within 24--48 hours [@payne_2017_cefepime].
+:::
+
+::: {.callout-important collapse="true" title="Case 2: Vivid Visual Hallucinations and Dysarthria 72 Hours After Shingles Treatment"}
+**Presentation:** A 58-year-old man on chronic hemodialysis visits an outpatient clinic for painful thoracic dermatomal vesicles (Herpes Zoster) and is prescribed standard **oral acyclovir 800 mg five times daily**. Seventy-two hours later, his family brings him to the ED because he is agitated, seeing "insects crawling on the ceiling" (vivid visual hallucinations), speaking with slurred dysarthria, and unable to walk without assistance. He is afebrile, neck is supple, and non-contrast head CT is unremarkable.
+
+**Clinical Analysis & Action:** **Acyclovir neurotoxicity** driven by massive accumulation of acyclovir and its neurotoxic metabolite **9-carboxymethoxymethylguanine (CMMG)** (he received 4,000 mg/day instead of the HD-adjusted 800 mg q12h or 400 mg q12h + post-HD supplemental dose). Notably, acyclovir neurotoxicity lacks fever or meningismus, helping distinguish it from herpes zoster encephalitis (though lumbar puncture is considered only if fever/meningeal signs persist after dialysis). **Immediate management:** (1) **Hold acyclovir immediately**; (2) perform **emergent 4-hour high-flux hemodialysis** (removes ~60% of circulating acyclovir/CMMG; repeat the next day if symptoms persist); and (3) once mental status clears, complete zoster therapy at a strictly reduced renal schedule [@brandariz_2021_acyclovir].
+:::
+
+::: {.callout-important collapse="true" title="Case 3: Sudden Brainstem-Like Coma (GCS 6) After Low Back Pain Medications"}
+**Presentation:** A 61-year-old man on routine hemodialysis complains of lumbar muscle spasm and neuropathic leg pain during his Tuesday outpatient visit. A physician prescribes **baclofen 10 mg PO BID** and **gabapentin 300 mg PO TID**. Twenty-four hours later, after taking only two tablets of baclofen and three capsules of gabapentin, he is found unarousable at home and rushed to the ED. Examination shows GCS 6 (E1V1M4), blood pressure 105/64 mmHg, heart rate 52 bpm, respiratory rate 10 breaths/min, sluggish pupils, and generalized flaccid areflexia. Emergency head CT and CT angiography of the basilar artery are completely normal.
+
+**Clinical Analysis & Action:** Dual **baclofen + gabapentin intoxication**---the single most dramatic "brainstem stroke mimic" in dialysis patients. Both agents are almost exclusively renally excreted and synergistically depress CNS GABAergic signaling even after minimal doses [@ishida_2018; @muanda_2019_baclofen]. **Immediate management:** (1) Protect the airway if hypoventilation worsens; (2) **permanently discontinue baclofen** (strictly contraindicated in CKD G4--5/HD) and hold gabapentin; (3) initiate **emergent high-flux hemodialysis immediately** (clears 70--80% of baclofen and 35--50% of gabapentin), often restoring full consciousness within 12--24 hours without prolonged ICU ventilation.
+:::
+
+::: {.callout-important collapse="true" title="Case 4: Refractory Abdominal Septic Shock on CVVHDF --- The Lethal Meropenem Cut"}
+**Presentation:** A 54-year-old, 70 kg man with perforated appendicitis and septic shock develops anuric Stage 3 AKI and is started on **CVVHDF at an effluent rate of 30 mL/kg/h (2,100 mL/h)**. His blood cultures grow ESBL-producing *Klebsiella pneumoniae* (meropenem MIC 1 mg/L). During evening sign-out, noting 0 mL urine output, a junior resident adjusts his **meropenem from 1 g IV q8h down to 500 mg IV q24h**. Over the next 36 hours, norepinephrine requirements climb from 0.15 to 0.65 $\mu$g/kg/min and serum lactate rises from 3.1 to 6.8 mmol/L despite adequate surgical source control.
+
+**Clinical Analysis & Action:** **Fatal CRRT antimicrobial underdosing.** At 30 mL/kg/h effluent rate, CVVHDF delivers continuous small-solute clearance of **35 mL/min** ($2,100 / 60$), clearing meropenem ($S_c \approx 0.95$) continuously around the clock alongside preserved non-renal metabolism. Dosing meropenem at 500 mg q24h (an anuric IHD regimen) leaves plasma concentrations below the pathogen MIC for $> 60\%$ of the dosing interval [@matzke_2011_kdigo; @evans_2021]. **Immediate management:** Give an immediate **1--2 g IV re-loading dose of meropenem**, then escalate maintenance to **meropenem 1 g IV q8h (infused over 3 hours)** to guarantee $100\%\,fT_{>4\times\text{MIC}}$ across continuous CVVHDF filtration.
+:::
+
+::: {.callout-important collapse="true" title="Case 5: Active Pulmonary Tuberculosis in a Hemodialysis Patient Sent Home on Daily 4-FDC"}
+**Presentation:** A 52-year-old, 56 kg man on Mon/Wed/Fri hemodialysis presents with 6 weeks of productive cough, night sweats, and a right upper-lobe cavitary infiltrate. Sputum GeneXpert detects *Mycobacterium tuberculosis* (rifampin-susceptible). At his local *Puskesmas*, he is started on **4 tablets of 4-FDC daily** (RHZE). He presents to his nephrologist 5 days later for routine dialysis complaining of mild blurred vision and painful swelling of the right first metatarsophalangeal joint.
+
+**Clinical Analysis & Action:** Daily 4-FDC in ESKD causes rapid accumulation of **ethambutol** (80% renal clearance $\to$ dose-dependent retrobulbar optic neuritis and irreversible red-green dyschromatopsia/blindness) and **pyrazinamide** (retained pyrazinoic acid $\to$ severe hyperuricemia and acute gouty arthritis) [@nahid_2016_tb]. **Immediate management:** (1) **STOP 4-FDC immediately**; (2) convert to separate single-agent formulations: **isoniazid 300 mg + rifampin 450--600 mg + pyridoxine 50 mg PO daily** (post-HD on dialysis days), plus **pyrazinamide 1,500 mg (27 mg/kg) and ethambutol 1,000 mg (18 mg/kg) PO 3x/week strictly AFTER hemodialysis**; (3) perform urgent ophthalmology/Ishihara assessment (hold ethambutol permanently if optic neuritis is confirmed); and (4) treat the acute gout flare safely with **prednisone 30 mg/day for 5 days** (avoiding NSAIDs and colchicine).
+:::
+
+### Ten-Domain Renal Drug Dosing & Nephrotoxin Stewardship Safety Checklist
+
+1. **Renal Stability Verification:** Distinguish steady-state CKD (de-indexed CKD-EPI 2021) from unstable AKI (**Chen's KeGFR**) and ICU hyperfiltration (**ARC $> 130\text{ mL/min}$**) before selecting any dosing tier.
+2. **Loading-Dose Protection:** Always prescribe a **full weight-based loading dose** for life-threatening infections regardless of baseline serum creatinine or dialysis dependence.
+3. **CRRT Non-Underdosing Rule:** Convert hourly effluent rate ($Q_{\text{eff}}$) to mL/min ($\approx 25\text{--}50\text{ mL/min}$) and never apply anuric IHD dosing to patients on continuous CVVH/CVVHD/CVVHDF.
+4. **Post-HD Timing Alignment:** Schedule all dialyzable drugs (low MW, low protein binding, small $V_d$, hydrophilic) strictly **after hemodialysis** on dialysis days.
+5. **Six-Toxin Neurologic Scrub:** Audit **cefepime, acyclovir, gabapentin/pregabalin, baclofen, morphine/codeine, and methotrexate** in every HD patient with new delirium, myoclonus, or coma---and initiate emergent high-flux HD rapidly.
+6. **Zero-4-FDC TB Policy:** Ban 4-FDC tablets at $\text{CrCl} < 30\text{ mL/min}$ or HD; separate into daily H+R+B6 and 3x/week post-HD Z+E with monthly vision checks.
+7. **Safe Analgesia & Gout Standard:** Prohibit NSAIDs, morphine, codeine, meperidine, baclofen, and repeated colchicine in CKD G4--5/HD; use acetaminophen, fentanyl/buprenorphine, short-course prednisone, and start-low allopurinol or febuxostat.
+8. **IV-to-Oral & Non-Renal Substitutions:** Switch IV voriconazole (SBECD) to **oral voriconazole**, TDF to **TAF**, colistin to **polymyxin B**, and nitrofurantoin to safe UTI alternatives at $\text{CrCl} < 30\text{ mL/min}$.
+9. **Daily NINJA Nephrotoxin Sweep:** Dismantle *Triple Whammy* combinations, audit vancomycin + piperacillin-tazobactam duration, enforce AUC/MIC vancomycin TDM, and ban magnesium/phosphate laxatives.
+10. **Patient Sick Day Rules Counseling:** Equip every CKD patient with written instructions to temporarily pause RAASi, diuretics, SGLT2i, and metformin during acute dehydrating illness and to avoid OTC NSAIDs and *jamu*.
+
+### Board-Style Single-Best-Answer Review Questions (ABIM / PAPDI Level)
+
+::: {.callout-note collapse="true" title="Question 1: Unstable AKI Kinetic eGFR vs. Static CKD-EPI"}
+A 66-year-old, 70 kg man with baseline SCr 1.0 mg/dL (eGFR 80 mL/min) is admitted with urosepsis and oliguria. Twenty-four hours later, his SCr has risen to 2.2 mg/dL, and the laboratory computer reports a static CKD-EPI eGFR of 31 mL/min. Assuming $\text{Max }\Delta\text{SCr/day} = 1.5\text{ mg/dL/day}$, what is the most appropriate next step for dosing his IV cefepime?
+
+A. Give cefepime 500 mg IV load followed by 500 mg q24h to prevent neurotoxicity  
+B. Give cefepime 2 g IV full loading dose, then maintain at 2 g q12h based on the static eGFR of 31 mL/min  
+C. Give cefepime 2 g IV full loading dose, then maintain at 1 g q24h based on his Kinetic eGFR (~10 mL/min)  
+D. Switch to imipenem-cilastatin 500 mg q6h to avoid cephalosporin neurotoxicity  
+E. Switch to nitrofurantoin 100 mg PO q12h once blood cultures clear  
+
+**Correct Answer: C**
+
+* **Rationale:** Using Chen's KeGFR, $\text{Mean SCr} = 1.6\text{ mg/dL}$ and $\Delta\text{SCr} = +1.2\text{ mg/dL/24h}$, giving $\text{KeGFR} = \frac{1.0 \times 80}{1.6} \times (1 - \frac{1.2}{1.5}) = 50 \times 0.2 = \mathbf{10\text{ mL/min}}$. Regardless of severe AKI, septic patients require a **full loading dose (2 g)** due to expanded $V_d$, followed by maintenance adjusted to true kinetic filtration (1 g q24h) (**C**). Cutting the load (**A**) delays therapeutic levels in sepsis. Using static eGFR 31 (**B**) causes cefepime overdosing and NCSE. Imipenem (**D**) carries an even higher seizure risk at full dose in severe AKI, and nitrofurantoin (**E**) is contraindicated below CrCl 30 mL/min.
+:::
+
+::: {.callout-note collapse="true" title="Question 2: Septic Shock on CRRT Antibiotic Dosing"}
+A 75 kg woman with septic shock from necrotizing pneumonia is anuric and receiving CVVHDF at an effluent rate of 30 mL/kg/h. Which meropenem regimen is most appropriate?
+
+A. 500 mg IV q24h because the patient is anuric  
+B. 500 mg IV q48h after a 500 mg loading dose  
+C. 1 g IV loading dose followed by 1 g IV q8--12h (extended 3-hour infusion)  
+D. 250 mg IV q12h plus supplemental dosing only if urine output returns  
+E. Avoid meropenem completely because it is non-dialyzable in CRRT  
+
+**Correct Answer: C**
+
+* **Rationale:** At 30 mL/kg/h in a 75 kg patient, $Q_{\text{eff}} = 2,250\text{ mL/h} = 37.5\text{ mL/min}$. Meropenem has minimal protein binding ($S_c \approx 0.95$) and is continuously cleared by CVVHDF at a rate equivalent to CrCl 30--50 mL/min. Therefore, a **1 g loading dose followed by 1 g q8--12h** (ideally 3-hour extended infusion) is required (**C**). Anuric IHD regimens (**A**, **B**, **D**) cause fatal septic underdosing, and meropenem is readily cleared by CRRT (**E** is false).
+:::
+
+::: {.callout-note collapse="true" title="Question 3: Acute Coma After Muscle Relaxant in Hemodialysis"}
+A 59-year-old man on chronic hemodialysis takes two 10 mg tablets of baclofen for intractable hiccups and presents 14 hours later with GCS 5, bradycardia, hypoventilation, and areflexia. Head CT and glucose are normal. What is the single most effective definitive intervention?
+
+A. Intravenous flumazenil 0.5 mg bolus  
+B. Intravenous naloxone 2 mg bolus followed by continuous drip  
+C. Supportive observation with scheduled routine hemodialysis in 48 hours  
+D. Emergent 4-hour high-flux hemodialysis  
+E. Intravenous levetiracetam 1,500 mg loading dose  
+
+**Correct Answer: D**
+
+* **Rationale:** Baclofen (MW 213 Da, 30% protein-bound, 70--85% renally excreted) causes catastrophic flaccid coma even after 10--20 mg in ESKD. **Emergent high-flux hemodialysis** rapidly clears 70--80% of serum baclofen and reverses coma within 12--24 hours (**D**). Flumazenil (**A**) reverses benzodiazepines (and risks seizures), naloxone (**B**) reverses opioids, waiting 48 hours (**C**) prolongs coma and ventilator-associated complications, and levetiracetam (**E**) treats seizures rather than GABA-B agonist toxicity.
+:::
+
+::: {.callout-note collapse="true" title="Question 4: Tuberculosis Regimen in CKD G5 on Hemodialysis"}
+A 60 kg woman on Mon/Wed/Fri hemodialysis is diagnosed with drug-susceptible pulmonary tuberculosis. Which regimen is recommended by ATS/CDC/IDSA guidelines?
+
+A. Standard 4-FDC 4 tablets daily taken 2 hours before dialysis  
+B. Standard 4-FDC 2 tablets daily (50% dose reduction of all four drugs)  
+C. Isoniazid and rifampin daily (plus pyridoxine); pyrazinamide and ethambutol 3 times weekly strictly after hemodialysis  
+D. Pyrazinamide and ethambutol daily; isoniazid and rifampin 3 times weekly after hemodialysis  
+E. Replace rifampin and ethambutol with daily levofloxacin 750 mg plus linezolid  
+
+**Correct Answer: C**
+
+* **Rationale:** Isoniazid and rifampin are hepatically metabolized and given **daily** (with pyridoxine 50 mg/day), whereas renally cleared **pyrazinamide and ethambutol must be extended to 3 times weekly post-HD** at full milligram peak doses (**C**). Daily 4-FDC (**A**) causes ethambutol optic neuritis; halving all doses (**B**) produces subtherapeutic peaks and drug resistance; reversing the hepatic/renal pairs (**D**) worsens toxicity; and second-line MDR drugs (**E**) are unwarranted for drug-susceptible TB.
+:::
+
+::: {.callout-note collapse="true" title="Question 5: Safe Opioid Selection in Hemodialysis"}
+A 68-year-old man on maintenance hemodialysis has severe metastatic bone pain inadequately controlled by acetaminophen 2 g/day. Which opioid is safest to initiate?
+
+A. Oral morphine sulfate extended-release  
+B. Oral codeine 30 mg q6h  
+C. Intravenous meperidine 50 mg q6h  
+D. Transdermal fentanyl (or titrated IV fentanyl)  
+E. Extended-release tramadol 200 mg daily  
+
+**Correct Answer: D**
+
+* **Rationale:** **Fentanyl** undergoes hepatic metabolism to inactive norfentanyl without toxic renal metabolite accumulation, making it a first-line opioid in ESKD (**D**). Morphine (**A**) and codeine (**B**) accumulate M6G/M3G causing multi-day narcosis and apnea; meperidine (**C**) accumulates normeperidine causing seizures; and extended-release tramadol (**E**) is contraindicated below CrCl 30 mL/min due to seizures and hypoglycemia.
+:::
+
+::: {.callout-note collapse="true" title="Question 6: Invasive Aspergillosis in CKD G4"}
+A 55-year-old kidney transplant recipient with stable CKD G4 (eGFR 22 mL/min) develops invasive pulmonary aspergillosis. He can take oral medications reliably. Which antifungal prescription is most appropriate?
+
+A. Intravenous voriconazole 4 mg/kg q12h indefinitely  
+B. Oral voriconazole 200 mg q12h (after oral loading dose)  
+C. Intravenous amphotericin B deoxycholate 1 mg/kg/day  
+D. Oral fluconazole 400 mg daily  
+E. Oral nitrofurantoin plus caspofungin  
+
+**Correct Answer: B**
+
+* **Rationale:** Intravenous voriconazole contains the solubilizing vehicle **SBECD**, which accumulates at CrCl $< 50\text{ mL/min}$ (**A** is discouraged when oral therapy is feasible). Because voriconazole is hepatically cleared with $> 90\%$ oral bioavailability and **oral tablets contain zero SBECD**, **oral voriconazole** at standard full dose is first-line (**B**). Amphotericin B deoxycholate (**C**) is severely nephrotoxic, fluconazole (**D**) has zero activity against *Aspergillus*, and nitrofurantoin (**E**) is an antibacterial.
+:::
+
+::: {.callout-note collapse="true" title="Question 7: Carbapenem-Resistant Acinetobacter in CKD G4"}
+An ICU patient with CKD G4 (eGFR 19 mL/min) develops ventilator-associated pneumonia caused by carbapenem-resistant *Acinetobacter baumannii* susceptible only to polymyxins. Why is **polymyxin B** preferred over **colistin (CMS)**?
+
+A. Polymyxin B is 100% cleared by glomerular filtration and dialyzable  
+B. Polymyxin B is administered in active form, cleared $>$ 95% non-renally, requires no renal dose adjustment, and causes less AKI  
+C. Colistin achieves higher plasma peaks without requiring a loading dose  
+D. Polymyxin B protects proximal tubular cells by blocking OAT1  
+E. Colistin is contraindicated in all patients receiving mechanical ventilation  
+
+**Correct Answer: B**
+
+* **Rationale:** Unlike colistin (administered as the renally excreted prodrug CMS), **polymyxin B** is given in its active form, eliminated $> 95\%$ via non-renal pathways, requires **no renal or CRRT dose adjustment**, and demonstrates consistently lower nephrotoxicity in clinical studies (**B**) [@tsuji_2019_polymyxin].
+:::
+
+::: {.callout-note collapse="true" title="Question 8: Acute Gout Flare and Urate-Lowering Therapy in CKD G4"}
+A 62-year-old Indonesian man with CKD G4 (eGFR 20 mL/min) presents with his third acute podagra flare this year (serum urate 9.6 mg/dL). Which strategy for acute flare relief and subsequent chronic urate-lowering therapy (ULT) is safest?
+
+A. Indomethacin 50 mg TID x 5 days, then start allopurinol 300 mg/day  
+B. Colchicine 1.2 mg followed by 0.6 mg TID x 5 days, then probenecid 500 mg BID  
+C. Prednisone 35 mg/day x 5 days, then start allopurinol 50--100 mg/day (with slow titration / HLA-B\*58:01 awareness) or febuxostat 40 mg/day  
+D. Ketorolac 30 mg IV q6h, then withhold all ULT permanently because eGFR $<$ 30  
+E. High-dose aspirin 1 g q6h, then start allopurinol 300 mg/day  
+
+**Correct Answer: C**
+
+* **Rationale:** Short-course **oral prednisone** (30--40 mg x 5 days) avoids NSAID nephrotoxicity and colchicine neuromyopathy/pancytopenia; chronic ULT is indicated for recurrent flares using either **start-low allopurinol (50--100 mg/day)** with slow titration (mindful of Southeast Asian HLA-B\*58:01 SJS/TEN risk) or **febuxostat 40 mg/day** (**C**). NSAIDs (**A**, **D**), repeated colchicine and probenecid (**B**; ineffective below CrCl 30), and starting allopurinol at 300 mg/day (**A**, **E**) are dangerous in CKD G4.
+:::
+
+::: {.callout-note collapse="true" title="Question 9: Interpreting the ACORN Trial and Vancomycin + Pip-Tazo"}
+A 74-year-old man with CKD G4 (eGFR 21 mL/min) and baseline mild vascular dementia is admitted with severe healthcare-associated pneumonia requiring empirical MRSA plus anti-pseudomonal therapy. Which bedside reasoning best integrates the ACORN trial and cystatin C biomarker data?
+
+A. Cefepime 2 g q8h should be given without adjustment because ACORN showed zero neurologic risk  
+B. Piperacillin-tazobactam (renally adjusted) plus AUC-guided vancomycin is a reasonable choice given his high delirium risk, while monitoring both creatinine (watching for OAT1/3 pseudo-AKI) and urine output/cystatin C  
+C. Vancomycin should be omitted entirely because it cannot be dosed in CKD G4  
+D. Cefepime caused significantly higher Day-14 mortality than piperacillin-tazobactam in ACORN  
+E. Piperacillin-tazobactam completely prevents vancomycin nephrotoxicity  
+
+**Correct Answer: B**
+
+* **Rationale:** In the randomized ACORN trial, cefepime and piperacillin-tazobactam had similar Day-14 AKI/death outcomes (**D** is false), while **cefepime resulted in fewer delirium- and coma-free days** (**A** is false) [@qian_2023_acorn]. Furthermore, cystatin C studies show part of the creatinine rise with pip-tazo reflects OAT1/3 tubular secretion blockade (*pseudo-AKI*) [@miano_2022_vanc_ptz]. In an elderly CKD G4 patient with baseline cognitive vulnerability, renally adjusted **piperacillin-tazobactam** (or meropenem) paired with AUC-guided vancomycin and close renal surveillance is clinically sound (**B**).
+:::
+
+### Core Textbooks, Clinical Guidelines, and Reference Compendia
+
+| Resource / Guideline | Scope & Primary Bedside Role | Citation |
+|---|---|---|
+| **KDIGO 2024 CKD Clinical Practice Guideline** | Global standard for de-indexed CKD-EPI 2021 dosing, Sick Day Rules, and nephrotoxin stewardship | [@kdigo_ckd_2024] |
+| **KDIGO Drug Dosing in Acute & Chronic Kidney Disease** | Foundational PK/PD framework for loading doses, high-flux HD extraction, and CRRT effluent clearance | [@matzke_2011_kdigo] |
+| **Surviving Sepsis Campaign 2021 & DALI Study** | ICU antimicrobial loading doses, extended $\beta$-lactam infusions, and ARC management | [@evans_2021; @roberts_2014_dali] |
+| **ATS/CDC/IDSA Drug-Susceptible TB Guidelines** | Definitive CKD G4--5 / HD separate-drug TB conversion (daily H+R; 3x/wk post-HD Z+E) | [@nahid_2016_tb] |
+| **ISPD 2022 Peritonitis Guidelines** | Intraperitoneal antibiotic dosing in CAPD/APD and 25% RRF dose-escalation rule | [@li_2022] |
+| **ASHP/IDSA 2020 Vancomycin TDM Consensus** | AUC/MIC (400--600) dosing and monitoring across AKI, CKD, HD, and CRRT | [@rybak_2020_vancomycin] |
+| **International Polymyxin Consensus Guidelines** | Polymyxin B vs. Colistin PK/PD and CRRT escalation regimens | [@tsuji_2019_polymyxin] |
+| **AGS 2023 Beers Criteria (Table 6: Renal Cutoffs)** | High-risk geriatric renal contraindications (baclofen, gabapentinoids, nitrofurantoin, tramadol) | [@ags_beers_2023] |
+| **Harrison's Principles & Marino's The ICU Book** | Core internal medicine and critical care pharmacology synthesis | [@harrison_2022; @marino] |
+
+: Core Textbooks, Practice Guidelines, and Consensus Compendia Supporting Systemic Renal Drug Dosing. {#tbl-renal-dosing-references .striped .hover tbl-colwidths="[34,50,16]"}
+
+::: {.callout-tip title="Dual Coding & Spaced Repetition Mastery Plan"}
+* **Dual Coding Drill (5 Minutes):** Sketch from memory the **Clearance Spectrum bar** (IHD 5 $\to$ CAPD 10 $\to$ CRRT 35 $\to$ Normal 100 $\to$ ARC 155 mL/min) alongside the **C-A-G-B-M-M 6-drug HD neurotoxin rescue grid**. Linking visual position on the clearance axis with each clinical mimic locks in both underdosing (CRRT/ARC) and overdosing (IHD) reflexes.
+* **Spaced Repetition Schedule:**
+  * **Day 1 (Post-Call):** Practice one live **Chen KeGFR** calculation and one **CRRT effluent-to-CrCl** conversion on ICU rounds.
+  * **Day 7:** Audit every active medication chart on one hemodialysis shift for the **6 HD Neurotoxins**, **4-FDC TB tablets**, and **Mg/$\text{PO}_4$ laxatives**.
+  * **Day 30:** Re-test all 9 ABIM/PAPDI board questions above without opening the collapsible answer rationales; target $\ge 8/9$ accuracy before rotating off Nephrology/ICU.
+:::
