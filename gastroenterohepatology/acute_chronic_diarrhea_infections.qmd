@@ -1,1 +1,776 @@
-# New
+# Acute Infectious Diarrhea, Clostridioides difficile Infection (CDI), and Chronic Watery/Inflammatory Diarrhea: Rehydration Physics, Stool Osmotic Gap, Antibiotic Stewardship, and Microscopic Colitis {#sec-diarrhea-infections}
+
+::: {.callout-note title="Four Strategic Bedside Questions Before Writing a Diarrhea Prescription"}
+Before ordering empiric antibiotics, antidiarrheals, stool panels, or colonoscopy in the emergency department, inpatient ward, or outpatient clinic, pause and answer four high-stakes questions:
+
+1. **In acute watery diarrhea without high fever or blood, is WHO low-osmolarity oral rehydration solution (ORS) your primary prescription—and have you withheld reflexive ciprofloxacin and loperamide?** Over 80% of acute episodes are viral or self-limited; when selective empiric antibiotics *are* indicated in Southeast Asia (febrile dysentery, severe traveler's diarrhea, sepsis), **azithromycin**—not a fluoroquinolone—is first-line, while antibiotics and loperamide are strictly contraindicated in suspected **STEC O157:H7** (risk of hemolytic uremic syndrome).
+2. **In suspected *Clostridioides difficile* infection (CDI), have you verified liquid stool (Bristol Type 6--7), chosen oral vancomycin (reconstituted from IV vials if capsules are unavailable) or fidaxomicin instead of oral metronidazole, and enforced soap-and-water handwashing?** Never test formed stool, never order a post-treatment "test of cure," and remember that alcohol hand rubs do **not** kill *C. difficile* spores.
+3. **In chronic watery diarrhea (>4 weeks) with a visually normal colonoscopy, were tiered random right- and left-sided colonic biopsies taken and was a stool osmotic gap calculated?** Microscopic colitis (collagenous and lymphocytic) looks 100% normal endoscopically and can only be diagnosed histologically.
+4. **In confirmed intestinal amebiasis (*Entamoeba histolytica*), have you paired metronidazole or tinidazole with a follow-up luminal agent (paromomycin, iodoquinol, or diloxanide)?** Treating with metronidazole alone leaves intraluminal cysts alive, inviting symptomatic relapse or future amebic liver abscess.
+:::
+
+Diarrhea—objectively defined as the passage of $\ge$ 3 unformed stools per 24 hours or stool weight $>$ 200 g/day—is a physiological warning light signaling disrupted intestinal ion transport, direct microbial or toxin-mediated mucosal injury, or unabsorbed intraluminal solutes [@riddle_2016_acg_diarrhea; @harrison_2022]. Clinically, duration immediately narrows the diagnostic horizon: **acute diarrhea** ($<$ 14 days) is overwhelmingly infectious and self-limited, **persistent diarrhea** (14--30 days) points toward protozoal pathogens or post-infectious enteropathy, and **chronic diarrhea** ($>$ 4 weeks) demands a structured organic workup centered on inflammatory markers, stool electrolytes, and targeted mucosal histology [@shane_2017_idsa_diarrhea; @smalley_2019_aga_cd].
+
+This chapter focuses exclusively on **acute and tropical infectious diarrhea, *Clostridioides difficile* infection (CDI), and chronic watery or inflammatory diarrhea** (including stool osmotic gap analysis, microscopic colitis, bile acid diarrhea, and drug/factitious diarrhea). For malabsorption syndromes, celiac disease, SIBO, lactose intolerance, and irritable bowel syndrome (IBS/FODMAP), refer to the companion chapter (`malabsorption_celiac_sibo_ibs.qmd`). Inflammatory bowel disease and intestinal tuberculosis (`ibd_intestinal_tb.qmd`), ischemic colitis (`mesenteric_ischemia_vascular_gi.qmd`), neutropenic enterocolitis/CMV/ICI colitis (`immunocompromised_ici_gi_disorders.qmd`), amebic liver abscess (`intra_abdominal_abscesses.qmd`), and secretory neuroendocrine tumors (`endocrinology/nets_men_aps.qmd`) are addressed in their respective dedicated chapters.
+
+---
+
+## Physiological Foundations of Intestinal Ion Transport (SGLT1), Cholera/CDI Exotoxins, and Stool Osmotic Gap {#sec-diarrhea-physiology}
+
+### The Nine-Liter Daily Fluid Balance and SGLT1 Survival Physics
+
+Every 24 hours, approximately **9 liters of fluid** enter the adult gastrointestinal lumen—roughly 2 liters from oral intake and 7 liters from salivary, gastric, biliary, pancreatic, and intestinal secretions. The small intestine absorbs nearly 7.5--8 liters, leaving the colon to salvage another 1--1.5 liters so that only 100--200 mL exits in formed stool. Because maximal colonic absorptive capacity tops out at approximately 4--5 liters/day, any small-bowel secretory surge or osmotic load exceeding this ceiling triggers profuse watery diarrhea [@harrison_2022].
+
+The physiological foundation of modern rehydration rests on the spatial separation between **villus absorption** and **crypt secretion**:
+
+* **Enterotoxin-Driven Crypt Secretion (Cholera & ETEC):** *Vibrio cholerae* and enterotoxigenic *Escherichia coli* (ETEC) secrete enterotoxins that irreversibly activate the $\text{G}_{\alpha s}$ subunit of adenylyl cyclase in intestinal crypt cells. Intracellular **cyclic adenosine monophosphate (cAMP)** surges, locking open the apical **cystic fibrosis transmembrane conductance regulator (CFTR)** chloride channel. Massive $\text{Cl}^-$ efflux into the lumen pulls $\text{Na}^+$ and water paracellularly while halting electroneutral NaCl absorption, generating up to 10--20 liters/day of isotonic, bicarbonate- and potassium-rich "rice-water" stool.
+* **The Unbreakable SGLT1 Co-Transporter:** Crucially, the apical **sodium--glucose co-transporter 1 (SGLT1)** located on mature villus enterocytes is **completely insensitive to cAMP**. By coupling the active uptake of $\text{Na}^+$ and glucose in a strict **1:1 molar ratio**, SGLT1 creates a local osmotic gradient that pulls water back into the bloodstream even during fulminant cholera. **WHO low-osmolarity ORS (245 mOsm/L; 75 mmol/L $\text{Na}^+$, 75 mmol/L glucose)** exploits this exact pump—maximizing water absorption while avoiding the luminal osmotic drag of older hyperosmolar (311 mOsm/L) formulations [@who_diarrhoea_2005].
+
+### *Clostridioides difficile* Exotoxins and Pseudomembrane Formation
+
+*Clostridioides difficile* is a spore-forming, anaerobic, Gram-positive bacillus that cannot proliferate in a healthy colon because commensal anaerobes convert primary bile acids into secondary bile acids that suppress vegetative growth. Broad-spectrum antibiotics—chiefly **clindamycin, fluoroquinolones, third- and fourth-generation cephalosporins, and carbapenems**—wipe out this microbial shield, while proton pump inhibitors (PPIs) blunt gastric acid defenses. Alcohol-resistant spores ingested from the hospital environment germinate in the small bowel upon exposure to primary bile salts (taurocholate) and colonize the colon [@kelly_2021_acg_cdi].
+
+Toxigenic strains release **Toxin A (TcdA)** and **Toxin B (TcdB)**, which enter colonocytes and **glucosylate Rho-family GTPases** (Rho, Rac, Cdc42). Inactivation of Rho GTPases collapses the actin cytoskeleton, unzips epithelial tight junctions, triggers enterocyte apoptosis, and unleashes an intense IL-8--driven neutrophilic influx. Necrotic epithelial debris, fibrin, mucus, and neutrophils erupt from focal mucosal ulcerations ("volcano lesions"), coalescing into adherent yellow-white **pseudomembranes** that characterize severe pseudomembranous colitis [@kelly_2021_acg_cdi; @harrison_2022].
+
+### Physics of the Stool Osmotic Gap and Microscopic Colitis Pathology
+
+Because colonic epithelium is freely permeable to water, stool water equilibrates with plasma osmolality at approximately **290 mOsm/kg**. Measuring stool sodium and potassium reveals which solutes account for that 290 mOsm/kg:
+
+* **Secretory Diarrhea (SOG $<$ 50 mOsm/kg):** Active mucosal ion secretion fills the lumen with electrolytes ($\text{Na}^+$, $\text{K}^+$, and their accompanying anions $\text{Cl}^-$ and $\text{HCO}_3^-$). Consequently, $2 \times ([\text{Na}^+] + [\text{K}^+])$ accounts for nearly all 290 mOsm/kg, leaving a tiny unmeasured gap ($<$ 50 mOsm/kg). Because secretion is driven by intrinsic mucosal pathways or secretagogues rather than ingested food, diarrhea **persists unabated during fasting and awakens the patient at night**.
+* **Osmotic Diarrhea (SOG $>$ 100--125 mOsm/kg):** Poorly absorbed ingested solutes (lactose, sorbitol, magnesium salts, polyethylene glycol) trap water in the lumen and dilute luminal $\text{Na}^+$ and $\text{K}^+$. The unmeasured osmotically active molecules create a wide gap ($>$ 100--125 mOsm/kg), and diarrhea **stops promptly during a 48--72 hour fast** once oral solute intake ceases [@smalley_2019_aga_cd; @abdullah_2013_chronic].
+* **Microscopic Colitis Pathogenesis:** In **collagenous colitis** (thickened subepithelial collagen band $>$ 10 $\mu$m) and **lymphocytic colitis** ($>$ 20 intraepithelial lymphocytes per 100 surface epithelial cells), immune-mediated barrier dysfunction and downregulated epithelial sodium channels (ENaC) impair net colonic water absorption while sparing gross mucosal architecture—producing a secretory-type chronic watery diarrhea with a **100% macroscopically normal colonoscopy** [@nguyen_2016_mc].
+
+```{r}
+#| label: fig-sog-continuum
+#| fig-cap: "Stool Osmotic Gap (SOG) diagnostic continuum paired with fasting stool volume response. A low SOG (<50 mOsm/kg) with persistent fasting output identifies secretory diarrhea (microscopic colitis, bile acid diarrhea, VIPoma, stimulant laxatives), whereas a high SOG (>100--125 mOsm/kg) that ceases on fasting identifies osmotic diarrhea (lactose, sorbitol, magnesium)."
+#| fig-width: 9.0
+#| fig-height: 4.6
+
+op <- par(mfrow = c(1, 2), mar = c(4.6, 4.4, 3.2, 1.0), bg = "white")
+
+# Panel A: SOG Diagnostic Zones
+plot(NA, xlim = c(0, 200), ylim = c(0, 5), yaxt = "n",
+     xlab = "Stool Osmotic Gap = 290 - 2 x (Na+ + K+) [mOsm/kg]",
+     ylab = "", main = "A. Stool Osmotic Gap Continuum")
+
+rect(0, 0, 50, 5, col = "#E3F2FD", border = NA)
+rect(50, 0, 100, 5, col = "#F5F5F5", border = NA)
+rect(100, 0, 200, 5, col = "#FFF3E0", border = NA)
+abline(v = c(50, 100, 125), lty = c(2, 2, 3), col = c("#1565C0", "#555555", "#E65100"), lwd = 1.4)
+
+text(25, 4.65, "SECRETORY\n(<50)", font = 2, cex = 0.80, col = "#0D47A1")
+text(75, 4.65, "MIXED\n(50-100)", font = 2, cex = 0.76, col = "#424242")
+text(150, 4.65, "OSMOTIC\n(>100-125)", font = 2, cex = 0.80, col = "#BF360C")
+
+segments(8, 3.6, 44, 3.6, lwd = 7, col = "#1976D2")
+text(26, 3.95, "Microscopic Colitis / BAD", cex = 0.72, col = "#0D47A1", font = 2)
+
+segments(12, 2.6, 46, 2.6, lwd = 7, col = "#5E35B1")
+text(29, 2.95, "VIPoma / Stimulant Laxative", cex = 0.72, col = "#4527A0")
+
+segments(56, 1.8, 94, 1.8, lwd = 7, col = "#757575")
+text(75, 2.15, "Mixed / Mild Malabsorption", cex = 0.70, col = "#424242")
+
+segments(110, 1.0, 188, 1.0, lwd = 7, col = "#E65100")
+text(149, 1.35, "Lactose / Sorbitol / Mg2+ / PEG", cex = 0.72, col = "#BF360C", font = 2)
+
+box()
+
+# Panel B: Fasting Volume Response
+mat <- rbind(
+  Fed    = c(1550, 1100, 900),
+  Fasted = c(1320, 140, 160)
+)
+colnames(mat) <- c("Secretory\n(SOG <50)", "Osmotic\n(SOG >125)", "Functional /\nIBS-D")
+
+barplot(mat, beside = TRUE, col = c("#1976D2", "#E65100"),
+        ylim = c(0, 1900), ylab = "24-Hour Stool Volume (mL/day)",
+        main = "B. Stool Volume: Fed vs. 48-72h Fast", las = 1,
+        cex.names = 0.80, border = NA)
+abline(h = 200, lty = 2, col = "#444444", lwd = 1.2)
+text(8.2, 260, "Normal <200 mL/d", cex = 0.72, font = 3, col = "#333333")
+legend("topright", legend = c("Fed State", "During 48-72h Fast"),
+       fill = c("#1976D2", "#E65100"), bty = "n", cex = 0.82)
+par(op)
+```
+
+```{r}
+#| label: fig-incubation-timeline
+#| fig-cap: "Incubation-time signature of acute foodborne gastroenteritis (1--120 hours, logarithmic scale). Symptom onset under 6 hours with predominant vomiting points to preformed toxins (S. aureus, B. cereus), 8--16 hours indicates enterotoxin production in vivo (C. perfringens), and 1--5 days reflects viral or invasive bacterial replication."
+#| fig-width: 8.8
+#| fig-height: 4.5
+
+op <- par(mar = c(4.5, 9.5, 3.2, 1.5), bg = "white")
+pathogens <- c("Shigella / STEC", "Campylobacter", "Salmonella (non-typhoid)",
+               "Vibrio cholerae", "Norovirus", "C. perfringens",
+               "B. cereus / S. aureus")
+low_h  <- c(24, 24, 12,  6, 12,  8, 1)
+high_h <- c(96, 120, 72, 72, 48, 16, 6)
+cols   <- c("#C62828", "#C62828", "#D84315", "#1565C0", "#2E7D32", "#EF6C00", "#6A1B9A")
+
+plot(NA, xlim = c(1, 140), ylim = c(0.5, 7.8), log = "x", yaxt = "n",
+     xlab = "Time From Contaminated Ingestion to Symptom Onset (Hours, Log Scale)",
+     ylab = "", main = "Incubation-Time Signature of Acute Foodborne Diarrhea")
+
+rect(1, 0.5, 6, 7.8, col = "#F3E5F5", border = NA)
+rect(6, 0.5, 24, 7.8, col = "#FFF8E1", border = NA)
+rect(24, 0.5, 140, 7.8, col = "#FFEBEE", border = NA)
+abline(v = c(6, 24), lty = 2, col = "#666666", lwd = 1.2)
+
+text(2.4, 7.5, "<6 h\nPreformed Toxin", cex = 0.72, font = 2, col = "#4A148C")
+text(12, 7.5, "6-24 h\nIn-Vivo Toxin / Viral", cex = 0.72, font = 2, col = "#E65100")
+text(60, 7.5, "1-5 Days\nInvasive / Replication", cex = 0.72, font = 2, col = "#B71C1C")
+
+for (i in seq_along(pathogens)) {
+  segments(low_h[i], i, high_h[i], i, lwd = 8, col = cols[i])
+  points(c(low_h[i], high_h[i]), c(i, i), pch = 19, col = cols[i], cex = 0.9)
+}
+
+axis(2, at = seq_along(pathogens), labels = pathogens, las = 1, cex.axis = 0.85, font = 2)
+box()
+par(op)
+```
+
+---
+
+## Acute Triage, CDI Testing Stewardship, Reporting Templates, and Clinical Workflow {#sec-diarrhea-workflow}
+
+Bedside triage of diarrhea rests on three disciplined habits: **first, quantify volume depletion** (orthostatic vital signs, capillary refill, axillary dryness, and mental status [@mcgee_1999; @who_diarrhoea_2005]); **second, gate microbiologic testing strictly to high-yield indications** (fever $\ge 38.5^\circ$C, bloody/mucoid stools, severe abdominal pain, dehydration/sepsis, symptoms $>$ 7 days, recent antibiotics/hospitalization, or immunocompromised host [@shane_2017_idsa_diarrhea]); and **third, interrogate the medication list and stool phenotype** before ordering invasive endoscopy in chronic cases [@smalley_2019_aga_cd].
+
+### Structured Clinical Reporting Templates
+
+::: {.panel-tabset}
+
+#### Acute Diarrhea ED Triage & Stewardship Note
+```text
+ACUTE DIARRHEA ED TRIAGE & ANTIBIOTIC STEWARDSHIP NOTE
+------------------------------------------------------------------
+Onset & Duration   : [X] hours/days (<14 d) | [Watery / Bloody-Dysenteric]
+Incubation Clue    : [<6h preformed toxin / 8-16h C. perf / 1-5d invasive]
+Epidemiology       : [Coastal/Seafood / Street Food / Outbreak / Travel / HIV]
+Dehydration Class  : [WHO Plan A (None) / Plan B (Some) / Plan C (Severe Shock)]
+Vital Signs        : BP [ / ] | HR [ ] | Temp [ ] C | CRT [ ] s | Mental [ ]
+STEC Safety Check  : Bloody stool WITHOUT high fever? [YES -> HOLD ABX & LOPERAMIDE]
+
+REHYDRATION ORDERS
+- Fluid Protocol   : [WHO Low-Osmolarity ORS 245 mOsm/L (Plan A/B)] OR
+                     [IV Ringer Lactate Plan C: 30 mL/kg in 30 min, then
+                      70 mL/kg in 2.5 h] + 1:1 ongoing stool loss replacement
+- Labs (if severe) : CBC, Na, K, Cl, HCO3, BUN/Cr, Lactate; replace K+ once UO OK
+
+STEWARDSHIP & TARGETED ANTIMICROBIALS
+- Stool Culture/O&P: [DEFERRED (uncomplicated watery)] / [ORDERED (dysentery,
+                      severe, sepsis, >7 d, immunocompromised)]
+- Empiric Abx      : [WITHHELD (>80% viral/self-limited or STEC risk)] OR
+                     [STARTED: Azithromycin 500 mg PO q24h x3d (SE Asia 1st-line)
+                      / Cholera: Doxycycline 300 mg PO single dose]
+- Loperamide       : [HELD (fever >=38.5 C or blood)] / [Permitted for mild watery]
+```
+
+#### *C. difficile* Infection (CDI) Order Set
+```text
+CLOSTRIDIOIDES DIFFICILE INFECTION (CDI) WARD/ICU ORDER SET
+------------------------------------------------------------------
+Specimen Gate      : >=3 liquid stools (Bristol Type 6-7) in 24h [VERIFIED]
+Inciting Factors   : [Clindamycin / FQ / 3rd-4th gen Ceph / Carbapenem / PPI]
+2-Step Assay       : Step 1 GDH [+/-] + Toxin A/B EIA [+/-] | Reflex NAAT [+/-]
+Severity Tier      : [ ] NON-SEVERE (WBC <15,000 AND Cr <=1.5 mg/dL)
+                     [ ] SEVERE     (WBC >=15,000 OR Cr >1.5 mg/dL)
+                     [ ] FULMINANT  (Hypotension/Shock, Ileus, or Megacolon >6 cm)
+
+MANDATORY INTERVENTIONS
+1. Infection Ctrl  : Contact isolation + SOAP & WATER handwashing ONLY
+                     (alcohol handrub does NOT eradicate C. difficile spores).
+2. Stewardship     : STOP inciting antibiotic immediately; discontinue PPI if
+                     no strict indication (e.g., active ulcer/severe esophagitis).
+3. Anti-CDI Therapy:
+   - Non-Severe/Severe : Fidaxomicin 200 mg PO q12h x10d (ideal) OR
+                         Oral Vancomycin 125 mg PO/NGT q6h x10d (BPJS protocol:
+                         dissolve 500 mg IV vial in 20 mL water -> give 5 mL q6h).
+   - Fulminant         : Vancomycin 500 mg PO/NGT q6h + Metronidazole 500 mg IV
+                         q8h + Vancomycin retention enema (500 mg in 100 mL NS
+                         PR q6h if ileus) + EARLY SURGICAL CONSULTATION.
+4. Hard Bans       : NO antimotility agents in untreated/fulminant CDI.
+                     NO repeat CDI testing as "test of cure" after resolution.
+```
+
+#### Chronic Diarrhea Systematic Workup Consult
+```text
+CHRONIC DIARRHEA (>4 WEEKS) SYSTEMATIC WORKUP NOTE
+------------------------------------------------------------------
+Duration & Pattern : [X] months | Nocturnal awakening? [Y/N] | Fasting effect? [ ]
+Stool Phenotype    : [Watery / Inflammatory (blood/pus) / Fatty (steatorrhea)]
+Alarm Features     : Age >50 [Y/N] | Weight loss [Y/N] | Anemia [Y/N] | Blood [Y/N]
+Drug/Laxative Scrub: Metformin / Colchicine / PPI / NSAID / SSRI / Olmesartan /
+                     Mg2+ antacids / Sorbitol / Senna (surreptitious?)
+
+TIER 1 BIOMARKERS (AGA 2019)
+- Inflammatory     : Fecal Calprotectin [ ] mcg/g (or Lactoferrin) | FIT [+/-]
+- Infectious       : Giardia stool antigen EIA / O&P x3 | C. difficile (if risk)
+- Systemic/Blood   : CBC, CRP, CMP, Albumin, TSH (hyperthyroidism), HIV (if risk)
+- Stool Chemistry  : Stool Na [ ] | Stool K [ ] -> SOG = 290 - 2(Na+K) = [ ] mOsm/kg
+                     Measured Stool Osmolality [ ] (<250 = water dilution/factitious)
+
+NEXT DIAGNOSTIC BRANCH
+- Calprotectin High: Ileocolonoscopy + biopsies (exclude IBD, TB, CRC, infectious)
+- Steatorrhea      : Refer to Malabsorption / Celiac / SIBO / EPI pathway
+- Watery Secretory : Colonoscopy + RANDOM right/left biopsies (Microscopic Colitis)
+                     and/or empiric Cholestyramine trial (Bile Acid Diarrhea)
+```
+
+#### Microscopic Colitis & Bile Acid Diarrhea (BAD) Note
+```text
+MICROSCOPIC COLITIS & BILE ACID DIARRHEA CLINIC NOTE
+------------------------------------------------------------------
+Clinical Profile   : [Woman >50-60 yr with nocturnal watery diarrhea] OR
+                     [Post-cholecystectomy / terminal ileal resection watery diarrhea]
+Endoscopy Finding  : Macroscopically 100% NORMAL colonic mucosa
+Histology Result   : [ ] Collagenous Colitis (subepithelial collagen >10 um)
+                     [ ] Lymphocytic Colitis (>20 IELs / 100 epithelial cells)
+                     [ ] Normal histology -> Proceed to empiric BAD trial
+
+MANAGEMENT PLAN
+1. Microscopic Colitis:
+   - STOP triggers : Discontinue NSAIDs, PPIs, SSRIs (sertraline), aspirin if safe;
+                     counsel smoking cessation.
+   - Induction     : Oral Budesonide 9 mg PO once daily x 8 weeks.
+   - Follow-up     : Reassess stool frequency at 4 & 8 weeks; consider low-dose
+                     maintenance budesonide (3-6 mg/d) if relapsing.
+2. Bile Acid Diarrhea (BAD):
+   - Empiric Trial : Cholestyramine 4 g PO once daily with meals, titrate to
+                     4 g BID-TID based on response (or Colesevelam if available).
+   - Drug Spacing  : Take ALL other oral drugs >=1 h BEFORE or >=4 h AFTER
+                     cholestyramine to prevent luminal binding.
+```
+
+:::
+
+### Chronic Diarrhea (>4 Weeks) Diagnostic Architecture
+
+```{mermaid}
+%%| label: fig-chronic-diarrhea-workflow
+%%| fig-cap: "Systematic AGA 2019 diagnostic algorithm for chronic diarrhea (>4 weeks) anchored on fecal calprotectin, stool phenotype, stool osmotic gap, and mandatory random colonic biopsies."
+flowchart LR
+    A["Chronic Diarrhea >4 Weeks<br/>History + Drug Scrub + Alarm Check"] --> B["Fecal Calprotectin / Lactoferrin<br/>Giardia Ag + CBC/CRP/TSH"]
+    B -- "Calprotectin Elevated<br/>or Blood / Pus" --> C["Inflammatory Track<br/>Ileocolonoscopy + Biopsies<br/>IBD, Intestinal TB, CRC, CDI"]
+    B -- "Normal Calprotectin<br/>Greasy / Weight Loss" --> D["Fatty / Steatorrhea Track<br/>Refer to Malabsorption,<br/>Celiac, SIBO & EPI Chapter"]
+    B -- "Normal Calprotectin<br/>Watery Stool" --> E["Calculate Stool Osmotic Gap<br/>SOG <50 Secretory vs >100 Osmotic"]
+    E -- "SOG <50 Secretory" --> F["Scope + Random Biopsies (MC)<br/>Empiric Cholestyramine (BAD)<br/>Consider NETs / Stimulant Laxative"]
+    E -- "SOG >100 Osmotic" --> G["Fasting Test -> Stops<br/>Lactose / Sorbitol / Mg2+ Audit<br/>Screen Laxatives / Factitious"]
+```
+
+---
+
+## Classification Matrix: Major Acute & Tropical Infectious Diarrhea Pathogens in Indonesia {#sec-acute-pathogens-matrix}
+
+In Indonesia's emergency departments and outpatient clinics, distinguishing self-limited viral gastroenteritis from cholera, fluoroquinolone-resistant bacillary dysentery, STEC, and two-stage intestinal amebiasis prevents both antibiotic overuse and fatal complications [@shane_2017_idsa_diarrhea; @riddle_2016_acg_diarrhea].
+
+: Comparative Clinical Matrix of the Eight Major Acute and Tropical Diarrheal Pathogens in Indonesia [@riddle_2016_acg_diarrhea; @shane_2017_idsa_diarrhea; @harrison_2022]. {#tbl-acute-pathogens .striped .hover tbl-colwidths="[16,22,18,22,22]"}
+
+| Pathogen | Classic Clinical Presentation | When to Test & Best Assay | Targeted First-Line Therapy | Critical Safety Prohibition / Complication |
+| :--- | :--- | :--- | :--- | :--- |
+| **Norovirus / Rotavirus** | Acute watery diarrhea, prominent vomiting, low-grade fever, 1--3 d duration | Usually **clinical**; no routine stool test in immunocompetent adults | **WHO low-osmolarity ORS**; early refeeding | **NO antibiotics**; avoid reflexive ciprofloxacin |
+| ***Vibrio cholerae*** | Sudden painless massive **"rice-water" watery stools** (10--20 L/d), rapid hypovolemic shock, muscle cramps | Severe watery shock, coastal/flooding outbreak; TCBS culture, dark-field, or RDT | **Aggressive RL (WHO Plan C) + ORS** + **Doxycycline 300 mg PO once** (or Azithromycin 1 g once) | Delaying IV RL for lab results causes fatal AKI and shock |
+| ***Shigella* spp.** | High fever, severe cramps, tenesmus, scant mucoid **bloody stools** (bacillary dysentery) | Febrile dysentery; stool culture / multiplex PCR | **Azithromycin 500 mg PO daily $\times$ 3 d** or **Ceftriaxone** IV (SE Asia FQ resistance $>$ 60%) | **AVOID loperamide** (prolongs toxin contact, risks toxic megacolon) |
+| ***Campylobacter jejuni*** | Fever, severe RLQ cramps (mimics appendicitis), watery $\to$ bloody diarrhea (poultry exposure) | Febrile dysentery or severe cramps; microaerophilic stool culture / PCR | Supportive if mild; **Azithromycin 500 mg daily $\times$ 3 d** if severe/early (avoid FQ) | Monitor for **post-infectious Guillain--Barr{\'e} syndrome** [@leonhard_2019] and reactive arthritis |
+| **Non-typhoidal *Salmonella*** | Fever, abdominal cramps, watery or bloody diarrhea (eggs/poultry; 12--72 h onset) | Severe illness, sepsis, age $>$ 50, HIV, vascular graft; stool + blood cultures | Supportive in healthy adults; **Ceftriaxone** or **Azithromycin** ONLY if severe or high-risk host | Antibiotics in healthy mild cases prolong asymptomatic fecal carriage |
+| **STEC / EHEC (O157:H7)** | Severe crampy **bloody diarrhea WITHOUT high fever** (undercooked beef, leafy greens) | Bloody non-febrile diarrhea; Shiga toxin EIA/PCR + sorbitol-MacConkey | **Early IV isotonic fluids ONLY**; monitor daily CBC, LDH, smear, Cr for HUS | **STRICT BAN on antibiotics AND loperamide** (precipitate **HUS**!) |
+| ***Entamoeba histolytica*** | Subacute bloody/mucoid stools, mild fever, weight loss (1--4 wk); tropical endemicity | Persistent bloody stool; stool antigen EIA/PCR or fresh wet-mount (**erythrophagocytic trophozoites**) | **2-STEP RULE:** **Metronidazole 500--750 mg TID $\times$ 7--10 d** (or Tinidazole) **FOLLOWED BY** **Paromomycin** (luminal agent) | Omitting luminal agent leaves cysts alive $\to$ relapse or amebic liver abscess |
+| ***Giardia lamblia*** | Foul-smelling, greasy, floating non-bloody stools, severe bloating, flatulence ($>$ 7--14 d) | Persistent/chronic watery-greasy diarrhea; **Giardia stool antigen EIA** (best) or O&P $\times$ 3 | **Tinidazole 2 g PO single dose** or **Metronidazole 250 mg PO TID $\times$ 5--7 d** | Can trigger secondary post-infectious lactase deficiency |
+
+---
+
+## Classification Matrices: CDI Severity & Recurrence Ladder and Chronic Watery Diarrhea {#sec-cdi-chronic-matrices}
+
+Accurate bedside staging of CDI separates patients manageable with standard oral vancomycin from those requiring immediate ICU resuscitation, intravenous metronidazole, rectal vancomycin enemas, and emergency colectomy [@johnson_2021_cdi; @kelly_2021_acg_cdi].
+
+: Official *Clostridioides difficile* Infection (CDI) Severity Stratification & Recurrence Ladder (IDSA/SHEA 2021 & ACG 2021) [@johnson_2021_cdi; @kelly_2021_acg_cdi]. {#tbl-cdi-ladder .striped .hover tbl-colwidths="[16,24,32,28]"}
+
+| CDI Clinical Tier | Objective Diagnostic Criteria | First-Line International vs. Indonesian BPJS Regimen | Escalation & Prevention Notes |
+| :--- | :--- | :--- | :--- |
+| **Initial Non-Severe** | $\ge$ 3 liquid stools/24 h (Bristol 6--7), 2-step test positive; **WBC $<$ 15,000/$\mu$L AND Cr $\le$ 1.5 mg/dL** | **IDSA 2021 #1:** Fidaxomicin 200 mg PO q12h $\times$ 10 d.<br>**BPJS Standard:** Oral Vancomycin **125 mg PO q6h $\times$ 10 d** (from IV vial).^a^ | Stop inciting antibiotic & unnecessary PPI; contact isolation + **soap & water** handwashing. |
+| **Initial Severe** | **WBC $\ge$ 15,000/$\mu$L OR Cr $>$ 1.5 mg/dL** (no shock, ileus, or megacolon) | **Oral Vancomycin 125 mg PO q6h $\times$ 10 d** OR Fidaxomicin 200 mg PO q12h $\times$ 10 d. **NEVER oral metronidazole monotherapy.** | Daily WBC, Cr, abdominal exam; extend vancomycin to **$\ge$ 14 d** if concurrent IBD flare. |
+| **Fulminant CDI** | Severe CDI **PLUS** **hypotension/shock, paralytic ileus, OR toxic megacolon** (colon $>$ 6 cm) | **Vancomycin 500 mg PO/NGT q6h** **PLUS** **Metronidazole 500 mg IV q8h**. Add **Vancomycin retention enema** (500 mg in 100 mL NS PR q6h) if ileus present. | **Immediate ICU + early surgical consult** (subtotal colectomy or diverting loop ileostomy + colonic lavage); watch lactate $>$ 5 mmol/L. |
+| **First Recurrence** | Return of liquid diarrhea + positive test within 8--12 wk of initial cure | **Fidaxomicin 200 mg BID $\times$ 10 d** (standard or extended-pulsed) OR **Vancomycin taper--pulse** (125 mg QID $\times$ 10--14 d $\to$ BID $\times$ 7 d $\to$ QD $\times$ 7 d $\to$ q2--3 d $\times$ 2--8 wk). | Consider **Bezlotoxumab** (10 mg/kg IV once) in high-risk hosts (age $\ge$ 65, severe, immunocompromised) where available.^b^ |
+| **Multiple Recurrences ($\ge$ 2)** | Second or subsequent recurrent episode | **Fecal Microbiota Transplantation (FMT)** via colonoscopy or capsules (or FDA-approved live biotherapeutics: oral **VOWST** / rectal **Rebyota**). | If FMT unavailable (Indonesian regional hospital): prolonged **vancomycin taper--pulse** or low-dose suppressive vancomycin (125 mg QD). |
+
+^a^ Oral metronidazole (500 mg PO TID $\times$ 10 d) is strictly a last-resort fallback for non-severe CDI ONLY when neither fidaxomicin nor any form of oral vancomycin (including reconstituted IV vials) can be obtained.
+^b^ Bezlotoxumab carries a heart failure precaution and faced commercial discontinuation in 2025 in several markets, increasing reliance on fidaxomicin, tapered vancomycin, and microbiota restoration.
+
+: Differential Diagnosis Matrix of Chronic Watery Diarrhea ($>$ 4 Weeks, Normal Fecal Calprotectin, No Steatorrhea) [@smalley_2019_aga_cd; @nguyen_2016_mc; @arasaradnam_2018_bsg]. {#tbl-chronic-watery-diff .striped .hover tbl-colwidths="[18,16,22,22,22]"}
+
+| Disorder | SOG & Fasting Pattern | Classic Clinical & Endoscopic Clues | Diagnostic Confirmation | Targeted Therapy |
+| :--- | :--- | :--- | :--- | :--- |
+| **Microscopic Colitis (Collagenous / Lymphocytic)** | **Secretory** (SOG $<$ 50); persists with fasting, nocturnal | **Women $>$ 50--60 yr**, watery non-bloody stools; **NSAID, PPI, SSRI (sertraline), aspirin**; **colonoscopy 100% normal** | **Tiered random right & left colonic biopsies** (collagen band $>$ 10 $\mu$m or $>$ 20 IELs/100 cells) | **Stop inciting drug** + **Oral Budesonide 9 mg daily $\times$ 8 wk** |
+| **Bile Acid Diarrhea (BAD)** | **Secretory** (SOG $<$ 50); often postprandial urgency | Post-cholecystectomy, terminal ileal resection ($<$ 100 cm), Crohn ileitis, or idiopathic | $^{75}\text{SeHCAT}$ ($<$ 10%), serum C4 (rare in Indonesia); **empiric Cholestyramine trial** | **Cholestyramine 4 g 1--3$\times$/d** (space other drugs 1--4 h) or Colesevelam |
+| **Osmotic / Carbohydrate / $\text{Mg}^{2+}$** | **Osmotic** (SOG $>$ 100--125); **stops with fasting**, non-nocturnal | Bloating, flatulence; dairy (lactose), sugar-free gum (sorbitol), Mg antacids/laxatives | 48--72 h fasting resolution; stool Mg / osmotic gap; dietary elimination | Withdraw offending solute / dietary adjustment (see companion chapter) |
+| **Drug-Induced & Factitious Laxative Abuse** | **Osmotic** (Mg/$\text{PO}_4$) OR **Secretory** (senna/bisacodyl) | Metformin, colchicine, olmesartan (villous atrophy); healthcare worker, severe hypokalemia, **melanosis coli** | Medication scrub; stool laxative screen; **measured stool osmolality $<$ 250 mOsm/kg** (water dilution) | Discontinue offending drug; non-confrontational psychiatric support for factitious abuse |
+| **Secretory NETs (VIPoma, Carcinoid, Gastrinoma)** | **Profuse Secretory** (SOG $<$ 50; often $>$ 3 L/d); persists fasting | VIPoma: WDHA (**hypokalemia, achlorhydria**); Carcinoid: flushing, wheezing | Plasma VIP, 24 h urine 5-HIAA, fasting gastrin, cross-sectional imaging | Octreotide / resection (see `endocrinology/nets_men_aps.qmd`) |
+
+---
+
+## Quantitative Diarrhea & Rehydration Assessment: Four Worked Bedside Equations {#sec-quantitative-diarrhea}
+
+### Worked Calculation 1: Stool Osmotic Gap (SOG) & Factitious Water-Dilution Check
+
+**Formula:**
+$$\text{SOG (mOsm/kg)} = 290 - 2 \times \left([\text{Stool Na}^+] + [\text{Stool K}^+]\right)$$
+
+*(Always use the constant 290 mOsm/kg rather than measured stool osmolality, because bacterial fermentation of carbohydrates in the collection cup artificially inflates measured osmolality after defecation [@PK_2018].)*
+
+* **Patient A (Secretory Profile):** Stool $\text{Na}^+ = 95$ mmol/L, Stool $\text{K}^+ = 40$ mmol/L:
+  $$\text{SOG}_A = 290 - 2 \times (95 + 40) = 290 - 270 = \mathbf{20\text{ mOsm/kg}} \quad (<50\text{ mOsm/kg})$$
+  *Interpretation:* **Secretory diarrhea** (e.g., microscopic colitis, bile acid diarrhea, VIPoma, or stimulant laxatives). Diarrhea will persist during fasting.
+* **Patient B (Osmotic Profile):** Stool $\text{Na}^+ = 35$ mmol/L, Stool $\text{K}^+ = 25$ mmol/L:
+  $$\text{SOG}_B = 290 - 2 \times (35 + 25) = 290 - 120 = \mathbf{170\text{ mOsm/kg}} \quad (>125\text{ mOsm/kg})$$
+  *Interpretation:* **Osmotic diarrhea** (e.g., lactose intolerance, sorbitol, magnesium laxatives, or PEG). Diarrhea will halt upon fasting.
+* **Factitious Dilution Alert:** If **measured stool osmolality is $<$ 250 mOsm/kg**, the patient has added **tap water or hypotonic urine** directly to the stool specimen (physiologic colonic stool cannot be hypotonic to plasma).
+
+### Worked Calculation 2: WHO Plan C Severe Dehydration / Cholera IV Rehydration Math
+
+**Clinical Scenario:** A **60 kg** adult arrives in hypovolemic shock from suspected *Vibrio cholerae* ("rice-water" diarrhea, BP 78/48 mmHg, sunken eyes, impalpable radial pulse, very slow skin pinch). Under **WHO Plan C** [@who_diarrhoea_2005; @pringle_2011]:
+
+1. **Total Initial IV Deficit (100 mL/kg Ringer's Lactate over 3 hours):**
+   $$\text{Total Initial RL} = 100\text{ mL/kg} \times 60\text{ kg} = \mathbf{6,000\text{ mL}}$$
+2. **Phase 1 -- Immediate Shock Reversal (First 30 minutes = 30 mL/kg):**
+   $$\text{Phase 1} = 30\text{ mL/kg} \times 60\text{ kg} = \mathbf{1,800\text{ mL over 30 minutes}} \quad (3,600\text{ mL/h via two 16G--18G IV lines})$$
+   *(Reassess radial pulse at 30 minutes; if still weak or impalpable, repeat the 1,800 mL bolus immediately.)*
+3. **Phase 2 -- Deficit Completion (Next 2.5 hours = 70 mL/kg):**
+   $$\text{Phase 2} = 70\text{ mL/kg} \times 60\text{ kg} = \mathbf{4,200\text{ mL over 2.5 hours}} \quad (1,680\text{ mL/h})$$
+4. **Ongoing Loss Replacement (1:1 Match):** Measure stool output on a cholera cot (or weighed pads) and replace **mL-for-mL** with additional RL or WHO ORS ($\ge$ 5 mL/kg/h = 300 mL/h) as soon as the patient is alert enough to drink safely.
+
+### Worked Calculation 3: Indonesian BPJS Oral Vancomycin Solution from IV Vials
+
+**Clinical Context:** Commercial oral vancomycin capsules (125 mg) and fidaxomicin are rarely stocked in Indonesian district hospitals, yet **IV Vancomycin HCl 500 mg vials** are universally covered by BPJS/Fornas. Because vancomycin is a massive glycopeptide ($\sim$ 1,450 Da) with negligible enteral absorption ($<$ 5%), drinking the reconstituted IV solution delivers identical therapeutic colonic concentrations ($>$ 1,000 $\mu$g/g stool) at a fraction of the cost [@kelly_2021_acg_cdi].
+
+1. **Reconstitution:** Dissolve **1 vial Vancomycin IV 500 mg** in **20 mL** of sterile water or drinking water (add a splash of flavored syrup immediately before drinking to mask bitterness):
+   $$\text{Concentration} = \frac{500\text{ mg}}{20\text{ mL}} = \mathbf{25\text{ mg/mL}}$$
+2. **Non-Severe / Severe CDI Dose (125 mg PO/NGT every 6 hours $\times$ 10 days):**
+   $$\text{Volume per Dose} = \frac{125\text{ mg}}{25\text{ mg/mL}} = \mathbf{5\text{ mL (1/4 vial) PO/NGT q6h}}$$
+   *Practical Ward Math:* Exactly **1 vial = 4 doses = 1 full day** (store refrigerated at $2\text{--}8^\circ$C; stable 24--48 h). A full 10-day course uses just **10 vials**.
+3. **Fulminant CDI Dose:** Administer **1 full vial (20 mL = 500 mg) PO/NGT every 6 hours** **plus** **Metronidazole 500 mg IV q8h**, and if ileus is present, instill **500 mg in 100 mL 0.9% NaCl** gently as a rectal retention enema every 6 hours (clamped 60 minutes).
+
+### Worked Calculation 4: Severe & Fulminant CDI Objective Threshold Verification (IDSA 2021)
+
+At the bedside, verify three objective cutoffs immediately upon positive 2-step CDI confirmation [@johnson_2021_cdi; @kelly_2021_acg_cdi]:
+
+$$\text{Severe CDI} \iff \text{WBC} \ge 15,000/\mu\text{L} \quad \mathbf{OR} \quad \text{Serum Creatinine} > 1.5\text{ mg/dL}$$
+
+$$\text{Fulminant CDI} \iff \text{Severe CDI} \quad \mathbf{PLUS} \quad \left(\text{Hypotension/Shock} \;\lor\; \text{Ileus} \;\lor\; \text{Megacolon } [>6\text{ cm}]\right)$$
+
+* **Audit Example:** A 68-year-old inpatient has WBC **19,400/$\mu$L**, Cr **1.9 mg/dL** (KDIGO AKI Stage 1--2 [@kdigo_aki_2012]), BP 118/74 mmHg, and soft non-distended abdomen. Both severe thresholds are crossed ($\ge$ 15,000 and $>$ 1.5), classifying **Severe CDI** (no fulminant features yet) $\to$ **Oral Vancomycin 125 mg q6h $\times$ 10 d** (never oral metronidazole). If BP later drops to 80/50 mmHg or transverse colon dilates to 8 cm, immediately reclassify as **Fulminant CDI** and escalate to triple therapy + surgery.
+
+---
+
+## Evidence-Based Acute, CDI, and Chronic Diarrhea Management Protocols {#sec-management-protocols}
+
+### Acute Infectious Diarrhea Protocol (IDSA 2017 & WHO)
+
+1. **Rehydration & Early Nutrition:** Administer **WHO low-osmolarity ORS (245 mOsm/L)** for mild-to-moderate dehydration and **balanced crystalloid (Ringer's Lactate)** for severe hypovolemia or septic shock [@who_diarrhoea_2005; @evans_2021]. Resume age-appropriate oral nutrition promptly once rehydrated; prolonged fasting delays mucosal regeneration.
+2. **Selective Empiric Antibiotics (Southeast Asia Rule):** Over 80% of acute watery episodes need **no antibiotics**. Prescribe empiric therapy ONLY for: (a) febrile dysentery (bloody/mucoid stools + fever $\ge 38.5^\circ$C), (b) severe sepsis or volume depletion, (c) elderly ($>$ 70 yr) or immunocompromised hosts, (d) incapacitating traveler's diarrhea, or (e) suspected cholera.
+   * **First-Line Empiric Agent in Indonesia:** **Azithromycin 1,000 mg PO single dose** (or **500 mg PO daily $\times$ 3 days** for dysentery), because *Campylobacter* and *Shigella* fluoroquinolone resistance across Southeast Asia exceeds 60--80% [@riddle_2016_acg_diarrhea; @shane_2017_idsa_diarrhea].
+   * **Cholera:** Aggressive RL/ORS + **Doxycycline 300 mg PO single dose** (or Azithromycin 1 g single dose in pregnancy/children).
+   * **Intestinal Amebiasis (*E. histolytica*):** Mandatory 2-step eradication—**Metronidazole 500--750 mg PO TID $\times$ 7--10 days** (or Tinidazole 2 g QD $\times$ 3 days) **followed by** a luminal agent (**Paromomycin 25--35 mg/kg/day divided TID $\times$ 7 days**, or iodoquinol/diloxanide) to kill intraluminal cysts.
+   * **Giardiasis:** **Tinidazole 2 g PO single dose** or **Metronidazole 250 mg PO TID $\times$ 5--7 days**.
+3. **Antimotility Safety Rule:** **Loperamide** (4 mg initial, then 2 mg per loose stool, max 16 mg/d) is safe ONLY in afebrile, non-bloody watery diarrhea. It is **strictly contraindicated** in febrile dysentery, suspected STEC, and untreated or fulminant CDI.
+
+### *Clostridioides difficile* Infection Protocol (IDSA/SHEA 2021 & ACG 2021)
+
+1. **Immediate Stewardship & Infection Control:** Stop the offending systemic antibiotic immediately (or switch to a lower-risk class such as doxycycline/TMP-SMX if ongoing infection requires coverage), discontinue unnecessary PPIs, and enforce contact precautions with **soap-and-water handwashing** (alcohol hand rubs fail against spores) [@kelly_2021_acg_cdi].
+2. **Initial Episode (Non-Severe & Severe):**
+   * **Ideal First-Line (IDSA 2021):** **Fidaxomicin 200 mg PO BID $\times$ 10 days** (preserves commensal anaerobes and lowers 30-day recurrence) [@johnson_2021_cdi].
+   * **Pragmatic Indonesian BPJS Standard:** **Oral Vancomycin 125 mg PO QID $\times$ 10 days** (reconstituted from IV vials when capsules are unavailable). Extend to **$\ge$ 14 days** in patients with active IBD flares [@kelly_2021_acg_cdi].
+3. **Fulminant CDI (Shock, Ileus, or Toxic Megacolon):** Immediately administer **Vancomycin 500 mg PO/NGT q6h** **plus** **Metronidazole 500 mg IV q8h** **plus** **Vancomycin retention enema (500 mg in 100 mL NS PR q6h)** if ileus is present. Obtain **early surgical consultation** for subtotal colectomy with end ileostomy or diverting loop ileostomy with intraoperative colonic lavage before serum lactate exceeds 5 mmol/L or WBC exceeds 50,000/$\mu$L [@johnson_2021_cdi; @kelly_2021_acg_cdi].
+4. **Recurrent CDI (rCDI):**
+   * **First Recurrence:** **Fidaxomicin 200 mg BID $\times$ 10 days** (standard or extended-pulsed) OR **tapered-pulsed oral Vancomycin** over 6--8 weeks.
+   * **Second or Subsequent Recurrence ($\ge$ 2):** **Fecal microbiota transplantation (FMT)** via colonoscopy or capsules (80--90% durable cure) [@van_nood_2013_fmt], or standardized live biotherapeutics (**VOWST** oral capsules or **Rebyota** rectal suspension) where available [@feuerstadt_2022_vowst].
+
+### Chronic Watery Diarrhea Protocol (AGA 2019 & BSG)
+
+* **Microscopic Colitis:** Withdraw offending medications (**NSAIDs, PPIs, SSRIs [especially sertraline], aspirin**) and advise smoking cessation. Induce clinical remission with **Oral Budesonide 9 mg once daily for 8 weeks** ($>$ 80% remission rate with minimal systemic steroid toxicity due to 90% hepatic first-pass clearance) [@nguyen_2016_mc].
+* **Bile Acid Diarrhea (BAD):** Initiate an empiric trial of **Cholestyramine 4 g PO once to three times daily** with meals (or Colesevelam 1,875 mg BID if available). Always separate cholestyramine from all other oral medications by at least 1 hour before or 4 hours after to prevent drug malabsorption [@smalley_2019_aga_cd; @arasaradnam_2018_bsg].
+* **Refractory Unexplained Chronic Diarrhea:** Re-verify fecal calprotectin, screen for celiac disease and SIBO (see companion chapter), audit surreptitious laxatives (stool Mg/$\text{PO}_4$, measured osmolality), and evaluate secretory NETs if stool volume exceeds 1--3 L/day during fasting.
+
+---
+
+## Complex Clinical Syndromes, Special Populations, and Indonesian Ward Pitfalls {#sec-special-pitfalls}
+
+### Hemolytic Uremic Syndrome (HUS) After Antibiotics in STEC O157:H7
+
+When a patient presents with severe crampy **bloody diarrhea without high fever**, administering empiric ciprofloxacin, TMP-SMX, or beta-lactams triggers the bacterial SOS response in *E. coli* O157:H7, lysing bacteria and releasing massive bursts of **Shiga toxin 2** into the circulation. Within 5--10 days, endothelial injury precipitates **HUS**: microangiopathic hemolytic anemia (schistocytes, elevated LDH, low haptoglobin), thrombocytopenia, and acute kidney injury. Early isotonic volume expansion—and strict avoidance of antibiotics and loperamide—is the sole proven nephroprotective intervention [@shane_2017_idsa_diarrhea].
+
+### Surreptitious Laxative Abuse (Factitious Diarrhea) & Melanosis Coli
+
+Suspect surreptitious laxative ingestion in patients (frequently healthcare workers or patients with eating disorders) presenting with chronic unexplained watery diarrhea, refractory hypokalemia, and normal infectious/inflammatory workups. Two classic bedside clues unlock the diagnosis:
+
+1. **Melanosis Coli:** Endoscopic dark brown-black "tiger-stripe" or "crocodile-skin" colonic pigmentation caused by lipofuscin accumulation in lamina propria macrophages from chronic **anthraquinone stimulant laxative** use (senna, cascara, aloe).
+2. **Stool Osmolality & Chemistry:** Stimulant laxatives yield a **secretory SOG ($<$ 50 mOsm/kg)**, whereas magnesium/phosphate laxatives produce an **osmotic SOG ($>$ 125 mOsm/kg)**. A **measured stool osmolality $<$ 250 mOsm/kg** proves direct dilution with tap water or urine [@harrison_2022].
+
+### Fulminant CDI Without Diarrhea (Paralytic Ileus Trap)
+
+A dangerous ICU trap occurs when severe CDI progresses to **paralytic ileus or toxic megacolon** and **diarrhea abruptly ceases**—or never appears externally. Suspect occult fulminant CDI in any antibiotic-exposed inpatient who develops unexplained **extreme leukocytosis (WBC 25,000--50,000/$\mu$L)**, rising creatinine/lactate, fever, and progressive abdominal distension. Obtain an urgent CT abdomen (showing marked pancolonic wall thickening, "accordion sign," and megacolon) and initiate fulminant triple therapy + surgical consultation immediately [@kelly_2021_acg_cdi]. Also watch for **rectal trauma/ulceration** when fecal management systems (Flexi-Seal) are left in place for prolonged periods in ICU diarrhea patients [@sparks_2010; @shaker_2014; @bordeianou_2023].
+
+::: {.callout-warning title="Five Daily Pitfalls in Indonesian Emergency Departments and Wards"}
+1. **Reflexive Ciprofloxacin for Every Acute Diarrhea:** Over 80% of acute cases are viral, and Southeast Asian *Campylobacter* and *Shigella* exhibit $>$ 60--80% fluoroquinolone resistance—promoting CDI and delaying tuberculosis diagnosis. Use **azithromycin** ONLY when strict antibiotic criteria are met.
+2. **Prescribing Loperamide in Febrile Bloody Dysentery:** Slowing gut motility traps invasive bacteria and Shiga/Shigella toxins against the colonic wall, precipitating toxic megacolon, bacteremia, or HUS.
+3. **Treating Amebiasis with Metronidazole Alone:** Stopping after 7 days of metronidazole without a follow-up **luminal agent (paromomycin/iodoquinol)** leaves viable *E. histolytica* cysts in the colon, guaranteeing relapse or invasive hepatic spread.
+4. **Treating Severe CDI with Oral Metronidazole While IV Vancomycin Vials Sit in the Pharmacy:** Oral metronidazole fails in $\sim$ 24% of severe CDI cases; reconstituting a 500 mg IV vancomycin vial in 20 mL water (giving 5 mL = 125 mg PO q6h) is fully BPJS-covered, safe, and dramatically more effective [@zar_2007_vanco].
+5. **Alcohol Handrubs in CDI Isolation & Ordering "Test of Cure":** Alcohol gel does **not** kill *C. difficile* spores—mandate **soap and water** for all staff and visitors. Never repeat CDI stool tests after clinical resolution; asymptomatic shedding persists for weeks [@kelly_2021_acg_cdi].
+:::
+
+---
+
+## Diarrhea & CDI Pharmacotherapy Table, Monitoring Protocol, and Dual-Coding Master Mnemonics {#sec-pharmacology-mnemonics}
+
+: Comprehensive Pharmacotherapy for Acute Infectious Diarrhea, CDI, Microscopic Colitis, and Bile Acid Diarrhea with Indonesian BPJS/Fornas Reality [@who_diarrhoea_2005; @riddle_2016_acg_diarrhea; @johnson_2021_cdi; @kelly_2021_acg_cdi]. {#tbl-pharmacology-diarrhea-inf .striped .hover tbl-colwidths="[16,18,22,22,22]"}
+
+| Drug (Class) | Primary Indication | Adult Dosing Regimen | Key Adverse Effects & Guardrails | Indonesian BPJS / Fornas Reality |
+| :--- | :--- | :--- | :--- | :--- |
+| **WHO Low-Osmolarity ORS** | Acute watery diarrhea (Plans A--B) | 200--400 mL per loose stool (Plan B: 75 mL/kg over 4 h) | 245 mOsm/L (75 Na / 75 glucose); sip slowly if nauseated | **Universally available (Fornas / Puskesmas)**; Oralit 200 mL sachets |
+| **Ringer's Lactate (RL)** | WHO Plan C severe dehydration / cholera shock | 100 mL/kg over 3 h (30 mL/kg in 30 min + 70 mL/kg in 2.5 h) + 1:1 loss | Preferred over 0.9% NaCl (replaces $\text{HCO}_3^-$ & $\text{K}^+$); monitor volume overload in elderly | **Universally available (Fornas)** |
+| **Azithromycin** (Macrolide) | **SE Asia 1st-line** febrile dysentery, *Shigella*, *Campylobacter*, severe TD | 500 mg PO daily $\times$ 3 d (or 1,000 mg PO single dose) | QTc prolongation, mild GI upset; avoid in suspected STEC | **Available in Fornas** (hospital & referral clinics) |
+| **Doxycycline** (Tetracycline) | Severe ***Vibrio cholerae*** (adjunct to RL/ORS) | **300 mg PO single dose** | Esophagitis (take upright with water), photosensitivity; avoid in pregnancy (use Azithromycin) | **Widely available (Fornas)**; very inexpensive |
+| **Metronidazole + Paromomycin** | **Intestinal Amebiasis** (*E. histolytica* 2-step) | Metro 500--750 mg PO TID $\times$ 7--10 d, **then** Paromomycin 25--35 mg/kg/d div TID $\times$ 7 d | Disulfiram reaction with alcohol, metallic taste, neuropathy; luminal step mandatory | **Metro universally in Fornas**; Paromomycin/Iodoquinol often requires tertiary pharmacy sourcing |
+| **Tinidazole** (Nitroimidazole) | **Giardiasis** (1st-line) or Amebiasis tissue phase | Giardia: **2 g PO single dose**.<br>Amebiasis: 2 g PO daily $\times$ 3 d (+ luminal agent) | Metallic taste, alcohol avoidance for 72 h; better tolerated than metronidazole | **Limited / non-BPJS** (Metronidazole 250 mg TID $\times$ 5--7 d is BPJS alternative for Giardia) |
+| **Vancomycin Oral** (Glycopeptide) | **Pragmatic 1st-line CDI** (Non-Severe, Severe, Fulminant) | Non-Severe/Severe: **125 mg PO q6h $\times$ 10 d**.<br>Fulminant: **500 mg PO/NGT q6h** + enema 500 mg/100 mL NS q6h | Minimal absorption ($<$ 5%); bitter taste (mix with syrup). **NEVER give IV vancomycin for CDI.** | **IV 500 mg vials universally in Fornas**; reconstitute in 20 mL water $\to$ 5 mL = 125 mg PO |
+| **Fidaxomicin** (Macrocyclic) | **IDSA 2021 #1 CDI** (initial & 1st recurrence) | 200 mg PO q12h $\times$ 10 d (or extended-pulsed over 25 d) | Minimal systemic absorption; spares commensal anaerobes $\to$ lowest recurrence | **Not in Fornas / unavailable** in most Indonesian hospitals (very high cost) |
+| **Metronidazole IV** (Nitroimidazole) | **Fulminant CDI adjunct ONLY** (with high-dose oral/NGT vancomycin) | **500 mg IV every 8 hours** | Peripheral neuropathy if prolonged; penetrates inflamed colon via biliary/serosal route during ileus | **Universally available (Fornas)** |
+| **Bezlotoxumab** (Anti-TcdB mAb) | High-risk CDI recurrence prevention (historical IDSA 2021) | 10 mg/kg IV single infusion during CDI antibiotics | Precaution in congestive heart failure; discontinued commercially in 2025 in several markets | **Unavailable in Indonesia** |
+| **Budesonide** (Topical enteric steroid) | **Microscopic Colitis** (collagenous & lymphocytic) | **9 mg PO once daily $\times$ 8 weeks** | 90% first-pass hepatic clearance $\to$ minimal systemic steroid toxicity | **Tertiary BPJS / specialist formulary** |
+| **Cholestyramine** (Bile acid binder) | **Bile Acid Diarrhea (BAD)** | 4 g PO 1--3$\times$/day with meals | Bloating, constipation; **binds oral drugs & vancomycin** (space 1--4 h; ban during CDI therapy) | **Available (referral clinics)**; inexpensive |
+| **Loperamide** ($\mu$-opioid agonist) | Mild **afebrile, non-bloody** watery diarrhea ONLY | 4 mg initial, then 2 mg per loose stool (max 16 mg/d) | **STRICTLY CONTRAINDICATED** in febrile dysentery, STEC, untreated/fulminant CDI | **Universally available (Fornas / OTC)** |
+| **Bismuth Subsalicylate** | Mild traveler's diarrhea / prophylaxis | 524 mg (2 tabs) PO q30--60 min PRN (max 8 doses/d) | Black tongue & black stools (mimics melena!), salicylate toxicity/Reye risk | **OTC / non-Fornas** |
+
+### Monitoring Protocol
+
+* **Severe Acute Diarrhea / Cholera:** Track hourly urine output (target $\ge$ 0.5 mL/kg/h), pulse strength, mental status, and serum $\text{K}^+$ and $\text{HCO}_3^-$ every 4--6 hours during Plan C resuscitation.
+* **Hospitalized CDI:** Daily Bristol stool chart, abdominal girth/tenderness check, daily WBC and creatinine; trigger urgent abdominal X-ray/CT and surgical review if diarrhea abruptly stops while pain, distension, or lactate rises.
+* **Microscopic Colitis & BAD:** Reassess stool frequency and nocturnal awakening at 4 and 8 weeks; monitor for relapse after budesonide cessation and verify medication spacing in cholestyramine users.
+
+### Dual-Coding Master Mnemonics
+
+::: {.callout-tip title="Visual Mnemonic 1 -- WHO ORS Physiology: 'SGLT1 Survives the Cholera Storm'"}
+Picture a flooded intestinal street where crypt hydrants (CFTR) are blasting water out, yet one golden villus sump pump (**SGLT1**) keeps working undisturbed as long as you feed it **1 Sodium + 1 Glucose** (**245 mOsm/L WHO ORS**).
+:::
+
+::: {.callout-tip title="Visual Mnemonic 2 -- CDI Severity Ladder: '15 -- 1.5 -- SHOCK-ILEUS'"}
+Visualize three rising alarm bells at the bedside:
+
+* **Non-Severe:** $\text{WBC} < \mathbf{15},000$ and $\text{Cr} \le \mathbf{1.5}$ $\to$ Oral Vancomycin 125 mg q6h (5 mL reconstituted IV vial).
+* **Severe:** $\text{WBC} \ge \mathbf{15},000$ **OR** $\text{Cr} > \mathbf{1.5}$ $\to$ Still Oral Vancomycin 125 mg q6h (NEVER oral metronidazole).
+* **Fulminant:** **SHOCK, ILEUS, or Megacolon ($>$ 6 cm)** $\to$ **Vanco 500 mg NGT + Metro 500 mg IV + Vanco Enema + Surgery**.
+:::
+
+::: {.callout-tip title="Visual Mnemonic 3 -- Stool Osmotic Gap: 'Low Secrete, High Osmose, Under-250 Is Hose'"}
+Picture a three-zone laboratory ruler:
+
+* **SOG $<$ 50 mOsm/kg:** **S**ecretory (**S**tays watery during fasting, **S**leepless nights).
+* **SOG $>$ 100--125 mOsm/kg:** **O**smotic (**O**ff when fasting, **O**ral unabsorbed solutes).
+* **Measured Osmolality $<$ 250 mOsm/kg:** **"Hose"**—tap water or urine added to the specimen (**factitious diarrhea**).
+:::
+
+::: {.callout-tip title="Visual Mnemonic 4 -- Microscopic Colitis Triggers: 'N-P-S Makes the Normal Colon Weep'"}
+Picture a clean, pink colonoscope screen in a 60-year-old woman with nocturnal watery diarrhea:
+
+* **N** -- **NSAIDs** (and aspirin)
+* **P** -- **PPIs** (omeprazole/lansoprazole)
+* **S** -- **SSRIs** (sertraline) & **Smoking**
+* *Action:* **Random right + left biopsies** $\to$ Stop triggers + **Budesonide 9 mg $\times$ 8 wk**.
+:::
+
+::: {.callout-tip title="Visual Mnemonic 5 -- Amebiasis Two-Step Rule: 'Metro Kills the Invader, Paromomycin Sweeps the Cysts'"}
+Picture clearing a castle: **Metronidazole** kills the tissue-invading **trophozoites** inside the colonic wall, but if you do not follow with **Paromomycin** (luminal agent), dormant **cysts** in the moat survive and relaunch the attack.
+:::
+
+---
+
+## Landmark Guidelines, Trials, Key Controversies, and Four Clinical Algorithms {#sec-evidence-algorithms}
+
+### Landmark Guidelines and Trials
+
+: Foundational Guidelines and Landmark Randomized Trials Shaping Diarrhea and CDI Practice. {#tbl-landmark-diarrhea-trials .striped .hover tbl-colwidths="[18,22,22,38]"}
+
+| Guideline / Trial | Scope & Design | Key Intervention / Standard | Practice-Changing Takeaway |
+| :--- | :--- | :--- | :--- |
+| **WHO Diarrhoea Manual** [@who_diarrhoea_2005] | Global evidence-based rehydration standard | Low-osmolarity ORS (245 mOsm/L) & Plan A/B/C RL protocols | Reduced stool volume, vomiting, and need for unscheduled IV fluids compared with older 311 mOsm/L ORS. |
+| **Zar et al. (2007)** [@zar_2007_vanco] | 150 hospitalized CDI patients, double-blind RCT stratified by severity | Oral Vancomycin 125 mg QID vs. Oral Metronidazole 250 mg QID | In **severe CDI**, clinical cure was **97% with vancomycin vs. 76% with metronidazole** ($p=0.02$), ending oral metronidazole for severe CDI. |
+| **van Nood et al. (NEJM 2013)** [@van_nood_2013_fmt] | 43 patients with recurrent CDI, RCT stopped early for efficacy | Short vancomycin + duodenal **FMT** vs. standard vancomycin | **81% cure after first FMT** (94% after repeat) vs. **31% with vancomycin alone** ($p<0.001$); established FMT for multiple rCDI. |
+| **IDSA Infectious Diarrhea Guideline (2017)** [@shane_2017_idsa_diarrhea] | Comprehensive GRADE guideline (Shane et al.) | Selective stool diagnostics, STEC HUS safety, azithromycin stewardship | Codified strict withholding of antibiotics/loperamide in STEC and selective testing only for dysentery, severe, or high-risk hosts. |
+| **EXTEND Trial (Lancet ID 2018)** [@guery_2018_extend] | 364 hospitalized adults $\ge$ 60 yr with CDI, multicenter RCT | **Extended-pulsed Fidaxomicin** (25 d) vs. standard Vancomycin (10 d) | Sustained clinical cure at 30 d post-therapy was **70% vs. 59%** ($p=0.03$) with markedly lower recurrence (6% vs. 19%). |
+| **AGA Chronic Diarrhea Guideline (2019)** [@smalley_2019_aga_cd] | Evidence-based diagnostic guideline (Smalley et al.) | Fecal calprotectin, Giardia Ag, celiac screen, bile acid testing | Endorsed **fecal calprotectin** over ESR/CRP to screen for IBD and structured non-invasive testing before colonoscopy. |
+| **IDSA/SHEA & ACG CDI Guidelines (2021)** [@johnson_2021_cdi; @kelly_2021_acg_cdi] | Focused update & comprehensive CDI guidelines (Johnson / Kelly) | 2-step testing, fidaxomicin/vancomycin, fulminant triple therapy, FMT | Preferred fidaxomicin (vancomycin acceptable alternative), recommended **against routine probiotics**, and banned "test of cure." |
+
+### Key Clinical Controversies
+
+1. **Routine Probiotics (*Saccharomyces boulardii* / *Lactobacillus*) for CDI Prevention & Acute Diarrhea:** Both the **2020 AGA Probiotics Guideline** and **2021 ACG CDI Guideline** explicitly **recommend against routine probiotics** for primary or secondary prevention of CDI due to weak/inconsistent RCT evidence (e.g., negative PLACIDE trial), added cost, and documented risk of *Saccharomyces* fungemia or *Lactobacillus* bacteremia in ICU patients with central venous catheters [@kelly_2021_acg_cdi; @su_2020_aga_probiotics].
+2. **Fidaxomicin vs. Oral Vancomycin Under BPJS Budget Constraints:** Although IDSA/SHEA 2021 favors fidaxomicin to curb 30-day recurrence, initial clinical cure rates are virtually identical ($\sim$ 88%), and fidaxomicin remains unavailable in Indonesia's Fornas. **Reconstituted IV-to-oral vancomycin** delivers maximal clinical value per rupiah for initial non-severe and severe CDI.
+3. **Multiplex Stool PCR Panels (*BioFire GI Panel*) vs. Traditional Diagnostics:** Multiplex PCR detects 20+ pathogens within 2 hours, but frequently uncovers **asymptomatic colonization** (e.g., *C. difficile*, enteropathogenic *E. coli* [EPEC], or multiple co-detected organisms) without providing antimicrobial susceptibility—driving unnecessary antibiotic prescriptions unless interpreted strictly alongside clinical severity [@shane_2017_idsa_diarrhea].
+4. **Fecal Calprotectin Cutoffs ($<$ 50 vs. $>$ 250 $\mu$g/g) for Triaging Colonoscopy:** A fecal calprotectin **$<$ 50 $\mu$g/g** has a $>$ 95% negative predictive value for IBD, safely avoiding unnecessary colonoscopy in young patients without alarm features; values **$>$ 250 $\mu$g/g** strongly predict active mucosal inflammation requiring ileocolonoscopy, whereas the **50--250 $\mu$g/g gray zone** (common with NSAIDs, mild microscopic colitis, or recent infection) warrants repeat testing or clinical correlation [@smalley_2019_aga_cd].
+
+### Four Core Clinical Decision Algorithms
+
+```{mermaid}
+%%| label: fig-alg-acute-ed-triage
+%%| fig-cap: "Algorithm 1: Acute diarrhea (<14 days) ED triage integrating WHO hydration plans, red-flag stool testing gate, STEC prohibition, and Southeast Asian azithromycin stewardship."
+flowchart LR
+    A["Acute Diarrhea <14 Days<br/>WHO Hydration Assessment"] --> B["Plan A/B Mild-Mod<br/>WHO Low-Osmolarity ORS"]
+    A --> C["Plan C Severe Shock<br/>IV RL 100 mL/kg over 3h"]
+    B --> D{"Red Flags? Fever >=38.5 C,<br/>Blood, Sepsis, Elderly"}
+    C --> D
+    D -- "No (Uncomplicated Watery)" --> E["Supportive ORS Only<br/>NO Abx / Loperamide OK"]
+    D -- "Bloody + NO High Fever" --> F["Suspect STEC O157:H7<br/>IV Fluids ONLY - BAN Abx & Loperamide"]
+    D -- "Febrile Dysentery / Severe" --> G["Stool Culture/PCR + O&P<br/>Azithromycin 500mg x3d (SE Asia)"]
+```
+
+```{mermaid}
+%%| label: fig-alg-cdi-two-step
+%%| fig-cap: "Algorithm 2: Clostridioides difficile (CDI) two-step diagnostic pathway and severity-guided therapy incorporating Indonesian IV-to-oral vancomycin compounding and FMT for recurrences."
+flowchart LR
+    A["Liquid Stool >=3/24h<br/>Bristol 6-7 Only"] --> B["2-Step Assay<br/>GDH + Toxin A/B EIA<br/>(NAAT if Discordant)"]
+    B -- "Negative / Colonized" --> C["Withhold CDI Abx<br/>Seek Alternate Cause"]
+    B -- "Active CDI Confirmed" --> D{"Severity Tier<br/>WBC >=15k / Cr >1.5?"}
+    D -- "Non-Severe or Severe" --> E["Stop Offending Abx + Soap/Water<br/>PO Vanco 125mg q6h x10d<br/>(5mL Reconstituted IV Vial)"]
+    D -- "Fulminant<br/>Shock, Ileus, Megacolon" --> F["Vanco 500mg NGT q6h<br/>+ Metro 500mg IV q8h<br/>+ Enema + Early Surgery"]
+    E --> G["Recurrence >=2x<br/>Taper-Pulse Vanco or FMT"]
+```
+
+```{mermaid}
+%%| label: fig-alg-chronic-tree
+%%| fig-cap: "Algorithm 3: Chronic diarrhea (>4 weeks) systematic tree anchored on fecal calprotectin, stool osmotic gap (<50 vs. >100 mOsm/kg), microscopic colitis, and bile acid diarrhea."
+flowchart LR
+    A["Chronic Diarrhea >4 Weeks<br/>Drug Scrub + Calprotectin"] --> B["Calprotectin Elevated<br/>or Hematochezia"]
+    A --> C["Normal Calprotectin<br/>Fatty / Steatorrhea"]
+    A --> D["Normal Calprotectin<br/>Watery Stool"]
+    B --> B1["Ileocolonoscopy + Biopsy<br/>IBD, Intestinal TB, CRC"]
+    C --> C1["Malabsorption Workup<br/>Celiac / SIBO / EPI Chapter"]
+    D --> D1["SOG <50 (Secretory)<br/>Scope + Random Biopsy (MC)<br/>Empiric Cholestyramine (BAD)"]
+    D --> D2["SOG >100 (Osmotic)<br/>Fasting Stops Diarrhea<br/>Lactose / Sorbitol / Mg2+"]
+```
+
+```{mermaid}
+%%| label: fig-alg-tropical-selector
+%%| fig-cap: "Algorithm 4: Tropical invasive and secretory diarrhea selector for Indonesian practice (Cholera Plan C, fluoroquinolone-resistant Shigella/Campylobacter, and mandatory 2-step amebiasis therapy)."
+flowchart LR
+    A["Tropical Infectious Diarrhea<br/>Stool & Exposure Pattern"] --> B["Profuse Rice-Water Shock<br/>Vibrio cholerae"]
+    A --> C["High Fever + Bloody Mucus<br/>Shigella / Campylobacter"]
+    A --> D["Subacute Blood + Trophozoites<br/>Entamoeba histolytica"]
+    B --> B1["IV RL Plan C 100 mL/kg<br/>+ ORS + Doxycycline 300mg Once"]
+    C --> C1["Azithromycin 500mg x3d<br/>(Avoid FQ & Loperamide)"]
+    D --> D1["Step 1 Metro 500-750mg TID x7-10d<br/>Step 2 Paromomycin Luminal Agent"]
+```
+
+---
+
+## Clinical Synthesis & Mastery {#sec-clinical-synthesis}
+
+### Five High-Yield Clinical Cases (ED, Ward, and Outpatient Clinic)
+
+::: {.callout-note collapse="true" title="Case 1 (Indonesian District Hospital Ward): Severe CDI Without Fidaxomicin or Oral Vancomycin Capsules"}
+**Vignette:** A 68-year-old man on hospital day 6 of IV ceftriaxone plus clindamycin for aspiration pneumonia develops 8 episodes/day of foul-smelling liquid stool (Bristol 7). Vital signs: BP 122/76 mmHg, HR 94/min, T $37.9^\circ$C; abdomen is soft with mild lower tenderness. Labs: WBC **19,400/$\mu$L**, serum creatinine rises from **1.0 $\to$ 1.9 mg/dL**. Stool GDH and Toxin A/B EIA are both positive. The hospital pharmacy carries neither fidaxomicin nor commercial oral vancomycin capsules, only IV vancomycin 500 mg vials and oral/IV metronidazole.
+
+**Clinical Reasoning & Management:**
+1. **Severity Classification:** **Severe CDI** (WBC $\ge 15,000$/$\mu$L and Cr $> 1.5$ mg/dL; no shock, ileus, or megacolon).
+2. **Pragmatic BPJS Therapy:** **Do NOT prescribe oral metronidazole** (high treatment failure in severe CDI). Reconstitute **1 vial of Vancomycin IV 500 mg in 20 mL sterile/drinking water (25 mg/mL)** and administer **5 mL (125 mg) PO every 6 hours for 10 days**.
+3. **Infection Control & Stewardship:** Stop clindamycin/ceftriaxone (or narrow if still needed), enforce **soap-and-water handwashing** (ban alcohol handrub reliance), and do **not** order a repeat *C. difficile* test after diarrhea resolves.
+:::
+
+::: {.callout-note collapse="true" title="Case 2 (Outpatient GI Clinic): Chronic Nocturnal Watery Diarrhea With a '100% Normal' Colonoscopy"}
+**Vignette:** A 64-year-old woman presents with 6 months of 5--7 watery, non-bloody stools daily, frequently waking her at 2 AM. She takes **omeprazole**, **sertraline**, and daily **ibuprofen** for knee osteoarthritis. Labs: Hb 12.8 g/dL, CRP normal, fecal calprotectin 32 $\mu$g/g, stool O&P negative. Complete colonoscopy to the terminal ileum appears **100% macroscopically normal**.
+
+**Clinical Reasoning & Management:**
+1. **Diagnostic Imperative:** Never stop at a visually normal colonoscopy in an older woman with chronic nocturnal watery diarrhea. **Tiered random biopsies from both right and left colon** demonstrate a $16\ \mu$m subepithelial collagen band, establishing **collagenous microscopic colitis**.
+2. **Management:** Withdraw **ibuprofen**, transition off **omeprazole** (if no strict indication), collaborate with psychiatry to switch **sertraline**, and start **Oral Budesonide 9 mg daily for 8 weeks** ($>$ 80% clinical remission).
+:::
+
+::: {.callout-note collapse="true" title="Case 3 (Emergency Department): Coastal Rice-Water Shock"}
+**Vignette:** A 32-year-old man (weight 60 kg) returning from a flooded coastal fishing village presents with 15 episodes/day of painless, cloudy white "rice-water" diarrhea and calf cramps. BP is **78/48 mmHg**, HR 132/min, radial pulse barely palpable, eyes deeply sunken, and skin pinch retracts very slowly.
+
+**Clinical Reasoning & Management:**
+1. **Diagnosis:** Suspected severe **cholera (*Vibrio cholerae*)** with **WHO Plan C severe dehydration**.
+2. **Immediate Resuscitation:** Place two large-bore IV lines and infuse **Ringer's Lactate 100 mL/kg = 6,000 mL over 3 hours** (**1,800 mL in the first 30 minutes**, then **4,200 mL over the next 2.5 hours**) plus 1:1 replacement of ongoing stool losses and WHO low-osmolarity ORS once able to drink.
+3. **Adjunctive Antibiotic:** Once vomiting subsides, give **Doxycycline 300 mg PO single dose** (halves stool volume and shedding duration).
+:::
+
+::: {.callout-note collapse="true" title="Case 4 (Tropical Medicine Clinic): Incomplete Treatment of Intestinal Amebiasis"}
+**Vignette:** A 41-year-old man presents with 2 weeks of bloody, mucoid diarrhea and mild fever ($37.7^\circ$C). Fresh warm stool microscopy reveals motile trophozoites containing ingested red blood cells (**erythrophagocytic *Entamoeba histolytica***). He was prescribed only oral metronidazole 500 mg TID for 7 days at an outside clinic.
+
+**Clinical Reasoning & Management:**
+1. **Critical Error Identified:** Metronidazole eradicates tissue-invading trophozoites but is rapidly absorbed in the proximal gut and **fails to eradicate intraluminal cysts** in up to 40--60% of patients.
+2. **Complete 2-Step Protocol:** Complete **Metronidazole 500--750 mg PO TID $\times$ 7--10 days**, immediately **followed by a luminal agent** (**Paromomycin 25--35 mg/kg/day divided TID $\times$ 7 days**, or iodoquinol) to prevent symptomatic relapse and future amebic liver abscess.
+:::
+
+::: {.callout-note collapse="true" title="Case 5 (Internal Medicine Clinic): Decoding Stool Electrolytes and Fasting Response"}
+**Vignette:** A 39-year-old man reports 3 months of watery, non-bloody diarrhea (6 stools/day) without fever or weight loss. Fecal calprotectin is 18 $\mu$g/g and Giardia antigen is negative. Stool chemistry reveals $\text{Na}^+ = 30$ mmol/L, $\text{K}^+ = 20$ mmol/L, and measured stool osmolality 298 mOsm/kg. During a 48-hour supervised fast, his diarrhea **stops completely**.
+
+**Clinical Reasoning & Management:**
+1. **Quantitative Calculation:** $\text{SOG} = 290 - 2 \times (30 + 20) = 290 - 100 = \mathbf{190\text{ mOsm/kg}}$ ($>$ 125 mOsm/kg).
+2. **Diagnosis & Next Step:** Classic **osmotic diarrhea** (high SOG + complete resolution during fasting + normal measured osmolality ruling out water dilution). Perform a targeted dietary and medication audit for **adult lactose intolerance, sorbitol/fructose ingestion, or magnesium-containing antacids/laxatives** (and cross-reference the Malabsorption/IBS chapter).
+:::
+
+---
+
+### Ten-Domain Acute/Chronic Diarrhea & CDI Safety Checklist
+
+1. **WHO Rehydration Priority:** Grade dehydration (Plans A--C) and initiate low-osmolarity ORS (245 mOsm/L) or Ringer's Lactate before awaiting stool microbiology.
+2. **STEC HUS Guardrail:** In acute bloody diarrhea without high fever, strictly ban empiric antibiotics and loperamide; give early IV isotonic fluids and monitor CBC/Cr.
+3. **Southeast Asian Antibiotic Rule:** Reserve empiric antibiotics for febrile dysentery, sepsis, severe TD, or cholera; choose **azithromycin** over ciprofloxacin for dysentery.
+4. **Amebiasis Two-Step Mandate:** Always follow metronidazole/tinidazole with a **luminal cyst-eradicating agent** (paromomycin/iodoquinol).
+5. **CDI Specimen Discipline:** Enforce the Bristol 6--7 liquid stool gate ($\ge$ 3/24 h) and prohibit post-treatment "test-of-cure" assays.
+6. **Soap-and-Water Isolation:** Mandate soap-and-water handwashing for all CDI rooms; never rely on alcohol handrubs for spores.
+7. **Indonesian BPJS Oral Vancomycin Protocol:** Compound oral vancomycin (125 mg q6h) from IV 500 mg vials rather than prescribing oral metronidazole for severe CDI.
+8. **Fulminant Ileus Recognition:** Treat abrupt cessation of diarrhea with rising WBC/lactate and abdominal distension as fulminant CDI $\to$ Vanco 500 mg NGT + Metro IV + Vanco enema + surgery.
+9. **Random Biopsy Rule:** Always obtain right- and left-sided random colonic biopsies during a macroscopically normal colonoscopy for chronic watery diarrhea.
+10. **Stool Osmotic Gap & Dilution Check:** Pair SOG ($<$ 50 secretory vs. $>$ 100--125 osmotic) with fasting behavior and check measured stool osmolality ($<$ 250 mOsm/kg) to catch factitious water dilution.
+
+---
+
+### Nine Board-Style Single-Best-Answer (SBA) Questions (ABIM / PAPDI)
+
+::: {.callout-note collapse="true" title="Question 1: Acute Bloody Diarrhea Without High Fever"}
+A 26-year-old man presents 3 days after eating undercooked beef with severe crampy abdominal pain and 7 bloody stools/day. Temp is $37.1^\circ$C, BP 118/74 mmHg, HR 94/min. Which is the most appropriate immediate management?
+
+A. Azithromycin 500 mg PO daily $\times$ 3 days  
+B. Ciprofloxacin 500 mg PO BID $\times$ 5 days  
+C. Loperamide 4 mg PO now plus oral metronidazole  
+D. IV isotonic crystalloids and stool Shiga toxin assay; withhold antibiotics and loperamide  
+E. Urgent colonoscopy with random biopsies  
+
+**Correct Answer: D**
+
+* **Rationale:** Severe crampy bloody diarrhea **without high fever** is the hallmark of **STEC/EHEC**. Antibiotics (A, B, C) and loperamide (C) trigger bacteriophage-mediated Shiga toxin release and precipitate **hemolytic uremic syndrome (HUS)**. Early IV crystalloids protect renal perfusion.
+:::
+
+::: {.callout-note collapse="true" title="Question 2: Southeast Asian Empiric Therapy for Febrile Dysentery"}
+A 45-year-old man in Bali presents with 2 days of fever ($39.1^\circ$C), tenesmus, severe abdominal cramps, and 10 scant bloody mucoid stools/day after eating street poultry. He is mildly orthostatic. After starting Ringer's Lactate and sending stool cultures, which empiric antibiotic is most appropriate?
+
+A. Ciprofloxacin 500 mg PO BID $\times$ 5 days  
+B. Azithromycin 500 mg PO daily $\times$ 3 days  
+C. Oral vancomycin 125 mg PO QID $\times$ 10 days  
+D. Oral metronidazole 500 mg PO TID $\times$ 7 days  
+E. Loperamide 4 mg PO followed by 2 mg per loose stool  
+
+**Correct Answer: B**
+
+* **Rationale:** High-fever dysentery warrants empiric therapy; in Southeast Asia, fluoroquinolone resistance in *Campylobacter* and *Shigella* exceeds 60--80%, making **azithromycin** the clear first-line choice over ciprofloxacin (A) [@riddle_2016_acg_diarrhea]. Loperamide (E) is contraindicated in febrile dysentery.
+:::
+
+::: {.callout-note collapse="true" title="Question 3: Foodborne Incubation-Time Signature"}
+Four hours after attending a wedding buffet with cream pastries and fried rice, six guests simultaneously develop abrupt, severe projectile vomiting and mild watery diarrhea without fever. Which pathogen is most likely?
+
+A. *Shigella sonnei*  
+B. *Campylobacter jejuni*  
+C. Preformed enterotoxin of *Staphylococcus aureus* or *Bacillus cereus*  
+D. *Clostridium perfringens*  
+E. *Vibrio cholerae*  
+
+**Correct Answer: C**
+
+* **Rationale:** Symptom onset **under 6 hours** with predominant vomiting is the classic signature of **preformed heat-stable enterotoxins** from *S. aureus* (cream/mayonnaise) or emetic *B. cereus* (reheated fried rice). *C. perfringens* (D) presents at 8--16 hours with cramps/diarrhea; invasive bacteria (A, B) require 1--5 days.
+:::
+
+::: {.callout-note collapse="true" title="Question 4: Two-Step Eradication of Intestinal Amebiasis"}
+A 38-year-old farmer completes 10 days of oral metronidazole for confirmed *Entamoeba histolytica* dysentery (erythrophagocytic trophozoites on fresh stool). His diarrhea has resolved. What is the mandatory next step?
+
+A. No further therapy is needed  
+B. Repeat metronidazole for another 14 days  
+C. Administer a luminal agent (paromomycin 25--35 mg/kg/day divided TID $\times$ 7 days)  
+D. Start oral budesonide 9 mg daily $\times$ 8 weeks  
+E. Perform screening colonoscopy  
+
+**Correct Answer: C**
+
+* **Rationale:** Metronidazole clears tissue trophozoites but leaves **intraluminal cysts** intact in 40--60% of cases. A **luminal agent (paromomycin, iodoquinol, or diloxanide)** is mandatory after tissue therapy to prevent relapse and future amebic liver abscess.
+:::
+
+::: {.callout-note collapse="true" title="Question 5: Severe CDI in an Indonesian BPJS Hospital"}
+A 72-year-old inpatient develops 9 liquid stools/day on day 7 of IV ceftriaxone. WBC is 21,500/$\mu$L, Cr is 2.0 mg/dL (baseline 1.0), BP 120/72 mmHg. Stool GDH and Toxin A/B EIA are positive. The hospital lacks fidaxomicin and oral vancomycin capsules, but has IV vancomycin 500 mg vials and metronidazole. What is the best regimen?
+
+A. Oral metronidazole 500 mg PO TID $\times$ 10 days  
+B. IV vancomycin 1 g IV q12h $\times$ 10 days  
+C. Reconstitute IV vancomycin 500 mg in 20 mL water and give 5 mL (125 mg) PO q6h $\times$ 10 days  
+D. IV metronidazole 500 mg IV q8h monotherapy $\times$ 10 days  
+E. *Saccharomyces boulardii* probiotic plus loperamide  
+
+**Correct Answer: C**
+
+* **Rationale:** This patient meets **severe CDI** criteria (WBC $\ge$ 15,000 and Cr $>$ 1.5). Oral vancomycin is far superior to oral metronidazole (A) [@zar_2007_vanco], and **IV vancomycin (B) does not enter the colonic lumen**. Drinking the reconstituted IV vancomycin vial (C) achieves full therapeutic colonic concentrations safely and under BPJS coverage.
+:::
+
+::: {.callout-note collapse="true" title="Question 6: Fulminant CDI With Paralytic Ileus"}
+A 69-year-old ICU patient with CDI abruptly stops passing stool on day 2 of oral vancomycin 125 mg QID. Her abdomen becomes tense and distended, BP drops to 76/44 mmHg, lactate is 5.4 mmol/L, and abdominal X-ray reveals an 8.8 cm transverse colon. Which antimicrobial escalation is indicated alongside surgical consult?
+
+A. Continue oral vancomycin 125 mg QID and add cholestyramine  
+B. Switch to fidaxomicin 200 mg BID alone  
+C. Vancomycin 500 mg NGT q6h + Metronidazole 500 mg IV q8h + Vancomycin retention enema 500 mg PR q6h  
+D. IV vancomycin 1 g q12h + IV meropenem  
+E. Add loperamide to prevent further fluid loss  
+
+**Correct Answer: C**
+
+* **Rationale:** Shock, ileus, and toxic megacolon define **fulminant CDI**, requiring **high-dose enteral vancomycin (500 mg q6h) + IV metronidazole (500 mg q8h) + rectal vancomycin retention enemas** plus urgent surgical evaluation [@johnson_2021_cdi; @kelly_2021_acg_cdi]. Cholestyramine (A) binds and inactivates vancomycin.
+:::
+
+::: {.callout-note collapse="true" title="Question 7: CDI Infection Control & Post-Treatment Policy"}
+A patient with non-severe CDI completes 10 days of oral vancomycin and now passes one formed stool daily (Bristol Type 4). Which infection control and follow-up plan is correct?
+
+A. Order a repeat stool NAAT "test of cure" before lifting contact precautions  
+B. Instruct staff that alcohol-based handrubs are sufficient for CDI rooms  
+C. Enforce soap-and-water handwashing during active illness and do NOT order a test-of-cure assay  
+D. Prescribe daily *Lactobacillus* probiotics for 3 months to prevent recurrence  
+E. Continue oral vancomycin for 14 more days until stool Toxin EIA turns negative  
+
+**Correct Answer: C**
+
+* **Rationale:** Alcohol handrubs do **not** kill *C. difficile* spores—**soap and water** is mandatory. Post-treatment shedding persists for weeks despite complete clinical cure, so **"test-of-cure" assays are strictly prohibited** [@kelly_2021_acg_cdi]. Routine probiotics (D) are recommended against by ACG 2021.
+:::
+
+::: {.callout-note collapse="true" title="Question 8: Microscopic Colitis Diagnosis & Therapy"}
+A 61-year-old woman taking lansoprazole, sertraline, and naproxen has 5 months of watery nocturnal diarrhea (6--8$\times$/day). Fecal calprotectin is 28 $\mu$g/g and complete colonoscopy appears entirely normal. What is the single most important next diagnostic and therapeutic sequence?
+
+A. Reassure as IBS-D and start loperamide  
+B. Obtain tiered random right- and left-sided colonic biopsies; if microscopic colitis confirmed, stop triggers and start oral budesonide 9 mg daily $\times$ 8 weeks  
+C. Start empiric metronidazole for *Giardia*  
+D. Start systemic prednisone 60 mg daily for 3 months  
+E. Order plasma VIP and 24-hour urine 5-HIAA immediately  
+
+**Correct Answer: B**
+
+* **Rationale:** Older women on **NSAIDs, PPIs, or SSRIs** with chronic nocturnal watery diarrhea and a **normal-appearing colonoscopy** classically have **microscopic colitis**, diagnosed ONLY by **random right and left biopsies** and treated by drug withdrawal plus **oral budesonide 9 mg/d $\times$ 8 weeks** [@nguyen_2016_mc].
+:::
+
+::: {.callout-note collapse="true" title="Question 9: Factitious Diarrhea Recognition"}
+A 33-year-old nurse is admitted for 6 months of unexplained watery diarrhea and hypokalemia ($\text{K}^+$ 2.7 mEq/L). Colonoscopy shows dark brown-black mucosal pigmentation throughout the colon without ulceration. Stool electrolytes show $\text{Na}^+ = 25$ mmol/L, $\text{K}^+ = 15$ mmol/L, and **measured stool osmolality is 180 mOsm/kg**. What do these findings prove?
+
+A. Collagenous microscopic colitis  
+B. Bile acid malabsorption  
+C. Chronic anthraquinone stimulant laxative use (melanosis coli) plus direct water dilution of the stool specimen  
+D. Exocrine pancreatic insufficiency  
+E. VIPoma  
+
+**Correct Answer: C**
+
+* **Rationale:** Dark colonic pigmentation (**melanosis coli**) is pathognomonic for chronic **anthraquinone laxative** (senna/cascara) ingestion, while a **measured stool osmolality $<$ 250 mOsm/kg** (here 180 mOsm/kg) proves direct addition of hypotonic water or urine to the stool cup (**factitious diarrhea**) [@harrison_2022].
+:::
+
+---
+
+### Core Textbooks & Clinical Guidelines Reference Matrix
+
+: Foundational Textbooks and International Clinical Guidelines for Acute/Chronic Diarrhea and CDI. {#tbl-core-diarrhea-refs .striped .hover tbl-colwidths="[26,22,52]"}
+
+| Reference / Guideline | Year / Edition | Core Clinical Scope & Utility |
+| :--- | :--- | :--- |
+| **WHO Manual: Treatment of Diarrhoea** [@who_diarrhoea_2005] | 4th rev. (2005) | Definitive SGLT1 physiology, low-osmolarity ORS (245 mOsm/L), and Plan A/B/C resuscitation protocols for cholera. |
+| **IDSA Infectious Diarrhea Guidelines** [@shane_2017_idsa_diarrhea] | 2017 | Selective stool microbiology, STEC HUS guardrails, and antimicrobial stewardship for acute/persistent infectious diarrhea. |
+| **ACG Acute Diarrheal Infections Guideline** [@riddle_2016_acg_diarrhea] | 2016 | Southeast Asian fluoroquinolone resistance guidance favoring azithromycin and strict loperamide safety rules. |
+| **IDSA/SHEA & ACG CDI Guidelines** [@johnson_2021_cdi; @kelly_2021_acg_cdi] | 2021 | 2-step testing algorithm, severity staging, fidaxomicin/vancomycin, fulminant triple therapy, FMT, and probiotic bans. |
+| **AGA Chronic Diarrhea & Microscopic Colitis Guidelines** [@smalley_2019_aga_cd; @nguyen_2016_mc] | 2016 / 2019 | Fecal calprotectin screening, stool osmotic gap application, BAD evaluation, and budesonide for microscopic colitis. |
+| **Harrison's Principles of Internal Medicine** [@harrison_2022] | 21st ed. (2022) | Mechanistic pathophysiology of intestinal water--electrolyte transport, enterotoxins, and factitious diarrhea. |
+
+::: {.callout-tip title="Dual Coding & Spaced Repetition Mastery Plan"}
+Lock this chapter into rapid bedside recall before ward rounds and PAPDI/ABIM board exams:
+
+* **Day 1 (Visual Sketching):** Redraw the **Stool Osmotic Gap Continuum** (@fig-sog-continuum) and the **Incubation-Time Signature** (@fig-incubation-timeline) from memory on a blank sheet.
+* **Day 3 (Bedside Math Drill):** Re-derive the **60 kg Cholera Plan C RL order** (1,800 mL in 30 min $\to$ 4,200 mL in 2.5 h) and the **Indonesian BPJS IV-to-Oral Vancomycin compounding** (500 mg in 20 mL $\to$ 5 mL = 125 mg q6h) without notes.
+* **Day 7 & Day 21 (Spaced Retrieval):** Re-attempt all 9 SBA questions and recite the 5 Visual Mnemonics (*SGLT1 Survives the Storm*, *15--1.5--SHOCK-ILEUS*, *Low Secrete/High Osmose/Under-250 Hose*, *N-P-S Makes the Colon Weep*, *Metro Invader/Paromomycin Cysts*) during morning report.
+:::

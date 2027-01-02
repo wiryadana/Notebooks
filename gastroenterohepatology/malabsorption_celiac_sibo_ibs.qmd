@@ -1,1 +1,780 @@
-# New
+# Malabsorption Syndromes, Celiac Disease, SIBO, Carbohydrate Intolerance, and Irritable Bowel Syndrome (IBS): Serologic Traps, Breath Testing, Rome IV, and Low-FODMAP/Neuromodulator Therapy {#sec-malabsorption-celiac-ibs}
+
+::: {.callout-note title="Four Strategic Bedside Questions Before Investigating Malabsorption or IBS"}
+Before ordering celiac serologies, breath tests, fecal elastase, or repeat colonoscopies in the outpatient clinic or inpatient ward, pause and answer four high-stakes questions:
+
+1. **Before ordering tTG-IgA or duodenal biopsies for suspected celiac disease, have you confirmed the patient is STILL consuming gluten—and ordered Total Serum IgA simultaneously?** Starting a gluten-free diet prematurely drives both serology and duodenal histology into false negativity, while selective IgA deficiency (present in 2--3% of celiac patients) blinds tTG-IgA unless Total IgA is co-tested.
+2. **When duodenal biopsy reveals villous atrophy but tTG-IgA and DGP-IgG are negative, have you systematically hunted for seronegative mimics?** Olmesartan-induced enteropathy, tropical sprue, Whipple disease (*Tropheryma whipplei*), common variable immunodeficiency (CVID), and *Giardia lamblia* can each flatten duodenal villi without a single positive celiac antibody.
+3. **In a young adult meeting Rome IV criteria for irritable bowel syndrome (IBS) without alarm features, are you applying a positive diagnostic strategy rather than ordering repetitive colonoscopies?** Pairing limited baseline screening (CBC, CRP, fecal calprotectin in IBS-D, celiac serology, and an adult lactose-intolerance screen in Indonesia) with confident positive reassurance accelerates effective therapy and spares unnecessary invasive procedures.
+4. **Before prescribing eluxadoline for IBS-D, have you explicitly ruled out prior cholecystectomy, heavy alcohol use (>3 drinks/day), and history of pancreatitis?** Eluxadoline triggers sphincter of Oddi spasm and acute pancreatitis in patients without a gallbladder—a preventable, potentially fatal iatrogenic error.
+:::
+
+Chronic digestive complaints—steatorrhea, unexplained iron-deficiency anemia, relentless postprandial bloating, and recurrent abdominal pain with altered bowel habits—occupy a massive share of internal medicine and gastroenterology clinic volume. Yet these presentations sit along a deceptive clinical spectrum: a 33-year-old woman with fatigue and loose stools may harbor silent autoimmune villous destruction (celiac disease), a 61-year-old diabetic with prior abdominal surgery may suffer from small intestinal bacterial overgrowth (SIBO) deconjugating his bile salts, and a 28-year-old teacher with cramping relieved by defecation may have a classic disorder of gut--brain interaction (irritable bowel syndrome, IBS) compounded by primary adult hypolactasia.
+
+This chapter provides a complete, mechanistic, and guideline-aligned framework for **malabsorption syndromes, celiac disease and its seronegative mimics (tropical sprue, Whipple disease, olmesartan enteropathy), SIBO and intestinal methanogen overgrowth (IMO), carbohydrate intolerance, and Rome IV IBS** [@rubio_tapia_2023_celiac; @pimentel_2020_sibo; @lacy_2021_acg_ibs; @lembo_2022_aga_ibsd; @chang_2022_aga_ibsc]. To maintain crisp cross-chapter boundaries, acute infectious diarrhea, *Clostridioides difficile* infection, stool osmotic gap physics, microscopic colitis, and isolated bile acid diarrhea are covered in the companion chapter (`acute_chronic_diarrhea_infections.qmd`); inflammatory bowel disease and intestinal tuberculosis appear in `ibd_intestinal_tb.qmd`; chronic pancreatitis and detailed PERT dosing protocols reside in `pancreatitis_disorders.qmd`; short bowel syndrome and post-bariatric anatomy are addressed in `diverticulitis_short_bowel_postsurgical_gi.qmd`; and functional dyspepsia/gastroparesis are detailed in `functional_motility_vomiting_gi.qmd`.
+
+---
+
+## Physiological Foundations of Regional Small-Bowel Absorption, Transglutaminase Villous Injury, and the Brain--Gut Axis in IBS {#sec-malabsorption-physiology}
+
+### Regional Small-Bowel Nutrient Absorption Architecture
+
+The human small intestine is not a uniform absorptive tube; rather, it is a highly specialized, regionally segmented conveyor belt whose mucosal surface area is amplified nearly 600-fold by valvulae conniventes, villi, and apical microvilli (the brush border). Understanding *where* each micronutrient is absorbed allows the internist to localize mucosal or luminal disease from a routine complete blood count and nutritional panel before an endoscope ever crosses the pylorus [@harrison_2022].
+
+In the **duodenum and proximal jejunum**, iron, folate, calcium, and the bulk of hydrolyzed carbohydrates, amino acids, and fat-soluble vitamins (A, D, E, K) are transported across the enterocyte brush border. Iron absorption depends strictly on duodenal cytochrome B reducing ferric iron ($\text{Fe}^{3+}$) to ferrous iron ($\text{Fe}^{2+}$) for uptake via divalent metal transporter 1 (DMT1); consequently, any proximal enteropathy—most famously celiac disease—destroys the exact anatomic segment responsible for iron and calcium transport, producing **iron-deficiency anemia refractory to oral iron** and **early metabolic bone disease (osteopenia/osteoporosis)** even when overt diarrhea is absent [@rubio_tapia_2023_celiac]. Folate is similarly absorbed in the proximal jejunum via the proton-coupled folate transporter after brush-border conjugase cleaves dietary polyglutamates.
+
+By contrast, the **terminal ileum** performs two irreplaceable, anatomically restricted tasks: the active receptor-mediated endocytosis of the **vitamin B12--intrinsic factor (IF) complex** via the cubilin--amnionless (cubam) receptor, and the active sodium-dependent reuptake of **conjugated bile acids** via the apical sodium-dependent bile acid transporter (ASBT), which sustains the enterohepatic circulation (recycling the bile acid pool 6--10 times daily). When terminal ileal disease (Crohn ileitis, intestinal tuberculosis, or ileal resection) disrupts this distal segment, vitamin B12 deficiency and megaloblastic anemia develop alongside bile acid depletion; if resection exceeds 100 cm, hepatic synthesis can no longer compensate for fecal bile acid loss, impairing micelle formation and precipitating frank steatorrhea [@harrison_2022].
+
+Malabsorption itself must be divided mechanistically into three sequential phases. **Luminal maldigestion** occurs when digestive enzymes or bile salts fail to break down macromolecules despite a structurally intact mucosa—exemplified by exocrine pancreatic insufficiency (EPI, where loss of $>90\%$ of pancreatic lipase capacity halts triglyceride hydrolysis) and SIBO (where bacterial deconjugation of bile salts destroys micellar fat solubilization). **Mucosal malabsorption** occurs when intraluminal digestion is normal, but diffuse enterocyte injury or villous blunting prevents transcellular transport—exemplified by celiac disease, tropical sprue, and giardiasis. Finally, **post-mucosal (lymphatic) malabsorption** arises when chylomicrons assembled inside healthy enterocytes cannot exit into the systemic circulation due to obstructed lacteals or mesenteric lymphatics—as seen in primary intestinal lymphangiectasia, Whipple disease, retroperitoneal lymphoma, or severe constrictive pericarditis—producing the classic triad of steatorrhea, **protein-losing enteropathy (hypoalbuminemia)**, and **lymphopenia** [@harrison_2022; @PK_2018].
+
+### Celiac Disease: Tissue Transglutaminase (tTG2) Deamidation and HLA-DQ2/DQ8 Autoimmunity
+
+Celiac disease is a uniquely well-characterized autoimmune enteropathy in which both the environmental trigger (dietary gluten) and the genetic susceptibility locus (**HLA-DQ2** in $\sim$ 90--95% of patients and **HLA-DQ8** in the remaining 5--10%) are known with molecular precision. Gluten proteins—specifically gliadin in wheat, hordein in barley, and secalin in rye—are unusually rich in proline and glutamine residues, rendering them resistant to complete degradation by human gastric, pancreatic, and brush-border proteases. Intact immunogenic gliadin peptides (such as the 33-mer peptide) cross the epithelial barrier into the lamina propria via paracellular leak or transcellular retro-transport.
+
+Once inside the lamina propria, gliadin encounters **tissue transglutaminase 2 (tTG2)**, a ubiquitous calcium-dependent enzyme released during minor mucosal stress or infection. tTG2 catalyzes the **deamidation** of neutral glutamine residues into negatively charged glutamic acid residues. This subtle electrostatic shift transforms gliadin into a high-affinity ligand that snaps tightly into the positively charged peptide-binding groove of **HLA-DQ2 or HLA-DQ8** molecules on antigen-presenting cells. Activated $\text{CD4}^+$ helper T cells then unleash a dual inflammatory cascade: they drive B-cell clonal expansion producing **anti-tTG2 IgA** and **anti-deamidated gliadin peptide (DGP)** autoantibodies, while simultaneously secreting interferon-$\gamma$ and IL-15. IL-15 reprograms cytotoxic **intraepithelial lymphocytes (IELs)** to express natural killer receptors (NKG2D) that directly recognize stressed enterocytes and induce massive apoptosis. Over months, the normal tall finger-like villi flatten completely (**villous atrophy**) while regenerative crypts elongate (**crypt hyperplasia**)—the classic **Marsh 3** histologic lesion [@rubio_tapia_2023_celiac; @harrison_2022].
+
+### SIBO and IMO: Bacterial Fermentation, Bile Salt Deconjugation, and Gas Physiology
+
+The normal human small intestine maintains a remarkably low bacterial density ($<10^3$ CFU/mL in the proximal bowel) compared with the colon ($10^{11}\text{--}10^{12}$ CFU/mL). Four physiological guardrails preserve this sterility gradient: gastric acid kills ingested microbes, pancreatic and biliary secretions exert antimicrobial activity, the **migrating motor complex (MMC)** sweeps luminal debris aborally every 90--120 minutes during fasting, and the **ileocecal valve** blocks colonic reflux. Whenever structural stasis (jejunal diverticula, strictures, surgical blind loops, adhesions), motility failure (diabetic autonomic neuropathy, systemic sclerosis/scleroderma, chronic opioids), or profound hypochlorhydria (long-term PPI therapy) breaches these defenses, colonic-type Gram-negative aerobes and anaerobes colonize the small bowel [@pimentel_2020_sibo].
+
+Overgrown bacteria immediately compete with the host for luminal nutrients and disrupt digestion through three linked mechanisms. First, bacteria rapidly ferment ingested carbohydrates into short-chain fatty acids and copious volumes of **hydrogen ($\text{H}_2$)** and carbon dioxide, generating severe postprandial bloating, distension, and flatulence. Second, anaerobic bacteria express bile salt hydrolases that **deconjugate primary bile salts** into insoluble free bile acids; these free bile acids are passively absorbed in the proximal jejunum before reaching the ileum, collapsing the critical micellar concentration needed for fat absorption and inducing steatorrhea and fat-soluble vitamin deficiency (vitamins A, D, E, K). Third, bacteria avidly consume host **vitamin B12** while simultaneously **synthesizing de novo folic acid**, creating the classic board-exam biochemical paradox of SIBO: **low serum B12 paired with normal or elevated serum folate**. In a distinct subset of patients, archaea—predominantly *Methanobrevibacter smithii*—consume $\text{H}_2$ to generate **methane ($\text{CH}_4$)**; because methane directly slows small-bowel and colonic smooth-muscle transit, **intestinal methanogen overgrowth (IMO)** clinically manifests with **constipation and bloating** rather than diarrhea [@pimentel_2020_sibo].
+
+### The Brain--Gut Axis and Visceral Hypersensitivity in IBS
+
+Irritable bowel syndrome (IBS) is no longer viewed as a vague diagnosis of exclusion or a purely psychological complaint; under the **Rome IV framework**, it is defined as a **disorder of gut--brain interaction (DGBI)** driven by bidirectional neuro-immune dysregulation between the enteric nervous system and the central nervous system [@lacy_2016_rome4; @lacy_2021_acg_ibs]. Approximately **95% of the body's serotonin (5-HT)** is synthesized and stored in intestinal enterochromaffin cells, where it acts on $5\text{-HT}_3$ and $5\text{-HT}_4$ receptors to coordinate peristaltic reflexes, epithelial chloride secretion, and primary visceral afferent firing.
+
+In IBS, a convergence of low-grade mucosal immune activation (frequently initiated by an acute episode of bacterial or viral gastroenteritis—**post-infectious IBS**), altered luminal microbiota, subtle tight-junction permeability defects, and stress-induced hypothalamic--pituitary--adrenal (HPA) axis activation sensitizes spinal dorsal horn neurons. This phenomenon—**visceral hypersensitivity**—lowers the sensory pain threshold so that normal physiological luminal distension from postprandial gas or gastrocolic contractions is amplified in the anterior cingulate and insular cortices as intense cramping pain. Simultaneously, dysregulated serotonergic and autonomic efferent signaling accelerates colonic transit in **IBS-D** or retards transit in **IBS-C**. This mechanistic understanding directly explains why central neuromodulators such as **low-dose amitriptyline** (which enhance descending noradrenergic/serotonergic pain inhibition at the spinal dorsal horn while exerting mild peripheral anticholinergic transit slowing) achieve robust clinical efficacy independent of comorbid depression [@ford_2023_atlantis].
+
+```{r}
+#| label: fig-regional-absorption-map
+#| fig-cap: "Regional small-bowel nutrient absorption map and clinical deficiency signatures. Proximal enteropathies (celiac disease, tropical sprue, giardiasis) selectively impair duodenal/jejunal iron, folate, calcium, and fat-soluble vitamin uptake, whereas terminal ileal disease impairs vitamin B12 and bile acid recycling; SIBO uniquely produces low B12 paired with normal/high bacterial-synthesized folate."
+#| fig-width: 9.2
+#| fig-height: 4.8
+
+op <- par(mar = c(3.2, 1.2, 3.2, 1.2), bg = "white")
+plot(NA, xlim = c(0, 100), ylim = c(0, 10), axes = FALSE,
+     xlab = "", ylab = "",
+     main = "Regional Small-Bowel Absorption Map & Malabsorption Deficiency Signatures")
+
+# Draw anatomic segments
+rect(2, 6.2, 26, 8.6, col = "#DCEEFB", border = "#1B4F72", lwd = 2)
+rect(26, 6.2, 64, 8.6, col = "#E8F5E9", border = "#1E7E34", lwd = 2)
+rect(64, 6.2, 98, 8.6, col = "#FFF3E0", border = "#B9770E", lwd = 2)
+
+text(14, 7.9, "DUODENUM", font = 2, cex = 0.95, col = "#154360")
+text(14, 7.0, "Iron (Fe2+), Calcium\nFolate, Fat-Sol. Vit", cex = 0.76, col = "#1B4F72")
+
+text(45, 7.9, "JEJUNUM (Main Absorptive Surface)", font = 2, cex = 0.95, col = "#145A32")
+text(45, 7.0, "Carbohydrates, Amino Acids, Fats\nFolate, Water-Soluble Vitamins", cex = 0.76, col = "#1E7E34")
+
+text(81, 7.9, "TERMINAL ILEUM", font = 2, cex = 0.95, col = "#7E5109")
+text(81, 7.0, "Vitamin B12-IF (Cubam)\nConjugated Bile Acids (ASBT)", cex = 0.76, col = "#9A5B00")
+
+# Clinical Signature Boxes below
+rect(2, 2.8, 32, 5.4, col = "#FDECEA", border = "#B71C1C", lwd = 1.6)
+text(17, 4.9, "PROXIMAL ENTEROPATHY", font = 2, cex = 0.82, col = "#8B0000")
+text(17, 3.8, "Celiac / Tropical Sprue / Giardia\n-> Refractory Iron-Def. Anemia\n-> Low Folate, Low Vit D / Osteoporosis", cex = 0.72, col = "#222222")
+
+rect(35, 2.8, 65, 5.4, col = "#F3E5F5", border = "#6A1B9A", lwd = 1.6)
+text(50, 4.9, "SIBO BIOCHEMICAL PARADOX", font = 2, cex = 0.82, col = "#4A148C")
+text(50, 3.8, "Bacterial Consumption + Synthesis\n-> LOW Vitamin B12 + HIGH Folate\n-> Bile Salt Deconjugation (Steatorrhea)", cex = 0.72, col = "#222222")
+
+rect(68, 2.8, 98, 5.4, col = "#FFF8E1", border = "#E65100", lwd = 1.6)
+text(83, 4.9, "DISTAL ILEAL DISEASE", font = 2, cex = 0.82, col = "#BF360C")
+text(83, 3.8, "Crohn / Intestinal TB / Resection\n-> LOW Vitamin B12 (Megaloblastic)\n-> Bile Acid Diarrhea (<100cm) or\n    Steatorrhea (>100cm Resection)", cex = 0.70, col = "#222222")
+
+# Arrows connecting segments to boxes
+arrows(14, 6.1, 14, 5.5, length = 0.08, lwd = 1.8, col = "#B71C1C")
+arrows(48, 6.1, 48, 5.5, length = 0.08, lwd = 1.8, col = "#6A1B9A")
+arrows(82, 6.1, 82, 5.5, length = 0.08, lwd = 1.8, col = "#E65100")
+
+# Bottom summary bar for EPI vs Lymphatic
+rect(2, 0.4, 98, 2.1, col = "#F4F6F7", border = "#566573", lwd = 1.3, lty = 2)
+text(50, 1.55, "NON-MUCOSAL STEATORRHEA:  EPI (Lipase Loss -> FE-1 <200 mcg/g, Normal Xylose/Villi)  |  LYMPHATIC (Whipple / Lymphangiectasia -> Hypoalbuminemia + Lymphopenia)",
+     font = 2, cex = 0.72, col = "#2C3E50")
+par(op)
+```
+
+```{r}
+#| label: fig-breath-test-curves
+#| fig-cap: "Glucose/lactulose breath-test diagnostic curves (ACG 2020 SIBO Guideline). A rise in breath hydrogen (H2) >= 20 ppm above baseline within 90 minutes confirms hydrogen-predominant SIBO (red), whereas a methane (CH4) level >= 10 ppm at any time point confirms intestinal methanogen overgrowth (IMO, purple), which correlates with constipation."
+#| fig-width: 8.8
+#| fig-height: 4.6
+
+op <- par(mar = c(4.6, 4.6, 3.2, 1.5), bg = "white")
+time_min <- c(0, 15, 30, 45, 60, 75, 90, 105, 120, 150, 180)
+h2_normal <- c(4, 5, 5, 6, 7, 8, 10, 18, 28, 36, 34)
+h2_sibo   <- c(5, 8, 15, 29, 44, 52, 48, 42, 55, 60, 52)
+ch4_imo   <- c(14, 15, 17, 19, 22, 24, 23, 25, 27, 26, 24)
+
+plot(time_min, h2_sibo, type = "n", xlim = c(0, 180), ylim = c(0, 68),
+     xlab = "Time After Oral Substrate Ingestion (Minutes)",
+     ylab = "Exhaled Breath Gas Concentration (ppm)",
+     main = "Breath-Test Diagnostic Signatures: Normal vs. SIBO (H2) vs. IMO (CH4)",
+     las = 1)
+
+# Shaded 0-90 min small bowel window
+rect(0, 0, 90, 68, col = "#F4F8FB", border = NA)
+abline(v = 90, lty = 2, col = "#34495E", lwd = 1.6)
+text(45, 64, "Small-Bowel Window (<= 90 min)", font = 2, cex = 0.80, col = "#1B4F72")
+text(135, 64, "Colonic Fermentation (> 90 min)", font = 2, cex = 0.80, col = "#566573")
+
+# Threshold lines
+abline(h = 25, lty = 3, col = "#C0392B", lwd = 1.3)
+text(150, 27.5, "SIBO Cutoff: Delta H2 >= 20 ppm", cex = 0.72, col = "#C0392B", font = 2)
+abline(h = 10, lty = 3, col = "#7D3C98", lwd = 1.3)
+text(150, 12.2, "IMO Cutoff: CH4 >= 10 ppm (Any Time)", cex = 0.72, col = "#7D3C98", font = 2)
+
+# Curves
+lines(time_min, h2_normal, type = "o", pch = 19, lwd = 2.4, col = "#1E8449")
+lines(time_min, h2_sibo,   type = "o", pch = 17, lwd = 2.6, col = "#C0392B")
+lines(time_min, ch4_imo,   type = "o", pch = 15, lwd = 2.4, col = "#7D3C98")
+
+legend("topleft",
+       legend = c("H2-Predominant SIBO (Diarrhea/Bloating)",
+                  "Methane IMO (Constipation/Bloating)",
+                  "Normal (Colonic Peak Only >90 min)"),
+       col = c("#C0392B", "#7D3C98", "#1E8449"),
+       pch = c(17, 15, 19), lwd = 2.4, bty = "n", cex = 0.80)
+box()
+par(op)
+```
+
+---
+
+## Diagnostic Workup, Diet Counseling, Reporting Templates, and Management Workflow {#sec-malabsorption-workflow}
+
+Evaluating chronic malabsorption and IBS in an outpatient internal medicine or gastroenterology clinic requires two parallel skills: **pattern recognition** (matching micronutrient deficiencies, stool character, and alarm features to the right tier of testing) and **diagnostic restraint** (avoiding costly, low-yield repeat endoscopies in uncomplicated Rome IV IBS while never missing silent celiac disease, olmesartan enteropathy, or Whipple disease).
+
+### Structured Clinical Reporting Templates
+
+::: {.panel-tabset}
+
+#### Malabsorption & Steatorrhea Localization Note
+```text
+MALABSORPTION & STEATORRHEA LOCALIZATION WORKUP NOTE
+------------------------------------------------------------------
+Patient & Duration : [Age/Sex] | Duration: [X] months | Weight loss: [X] kg
+Stool Phenotype    : [Pale, bulky, greasy, floating, foul-smelling / Watery]
+Nutritional Clues  : Iron-deficiency anemia [Y/N] | Megaloblastic MCV >100 [Y/N]
+                     Edema / Hypoalbuminemia [Y/N] | Bone pain / Fractures [Y/N]
+                     Glossitis / Cheilitis / Night blindness / Bruising [Y/N]
+Relevant History   : Prior GI/biliary surgery [ ] | Chronic alcohol/pancreatitis [ ]
+                     Tropical residence/travel [ ] | Medication list (Olmesartan?)
+
+PHASE 1: QUANTITATIVE & LOCALIZING LABS
+- Micronutrients   : CBC + smear, Ferritin/TSAT, Vitamin B12, Serum Folate,
+                     25-OH Vitamin D, Calcium, Magnesium, Albumin, INR/PT, Zinc
+- Steatorrhea Test : [Spot Sudan III qualitative stain] OR [72-hr fecal fat on
+                      100 g/day fat diet: abnormal >7 g/day (CFA <93%)]
+- Luminal (EPI)    : Fecal Elastase-1 (FE-1) -> COLLECT FROM SOLID STOOL ONLY!
+                     (Normal >200 mcg/g; Moderate EPI 100-200; Severe <100)
+- Mucosal (Celiac) : tTG-IgA + Total Serum IgA (CONFIRM GLUTEN-CONTAINING DIET!)
+- Infectious       : Giardia stool antigen EIA / O&P x3; HIV serology if risk
+
+PHASE 2: TARGETED IMAGING & ENDOSCOPY
+- EGD + Biopsies   : >=4-6 duodenal biopsies (1-2 bulb + 4 D2) for villous atrophy,
+                     PAS stain (Whipple), or trophozoites (Giardia)
+- Breath Test / CT : Glucose/Lactulose H2/CH4 breath test (SIBO) | CT pancreas
+```
+
+#### Celiac Disease & Seronegative Mimic Audit Note
+```text
+CELIAC DISEASE & SERONEGATIVE VILLOUS ATROPHY AUDIT NOTE
+------------------------------------------------------------------
+Dietary Status     : Patient currently consuming gluten? [YES / NO -> GLUTEN TRAP!]
+                     (If already on GFD: check HLA-DQ2/DQ8 first; if positive,
+                      plan 3-10 g/day gluten challenge x 2-8 wk before biopsy)
+Serologic Panel    : tTG-IgA [ ] U/mL | Total Serum IgA [ ] mg/dL
+                     - If Total IgA <7 mg/dL (Selective IgA Deficiency):
+                       Reflex to DGP-IgG [ ] AND tTG-IgG [ ]
+Endoscopy/Biopsy   : EGD duodenal bulb (2) + D2 (4) biopsies -> Marsh Stage [0-3c]
+                     - Marsh 3a/b/c (villous atrophy + crypt hyperplasia + IELs)
+Extra-Intestinal   : Refractory IDA [Y/N] | Dermatitis herpetiformis [Y/N]
+                     Elevated AST/ALT [Y/N] | Early osteopenia/osteoporosis [Y/N]
+
+SERONEGATIVE VILLOUS ATROPHY CHECKLIST (If Marsh 3 + Negative Serology)
+[ ] Olmesartan / ARB medication exposure? -> STOP Olmesartan immediately
+[ ] Tropical Sprue? (Indonesia/tropics + megaloblastic B12/folate) -> Doxy + Folate
+[ ] Whipple Disease? (Arthralgias, CNS, PAS+ foamy macrophages) -> Ceftriaxone/TMP-SMX
+[ ] CVID? (Absent plasma cells on biopsy, low IgG/IgA/IgM, recurrent sinopulm infx)
+[ ] Giardiasis / Autoimmune enteropathy / HIV enteropathy / NSAIDs / Crohn
+
+LIFELONG CELIAC MANAGEMENT BUNDLE (ACG 2023)
+1. Strict lifelong Gluten-Free Diet (GFD) + registered dietitian referral.
+2. Replete Fe, Folate, B12, Vit D, Ca, Zinc; baseline DEXA BMD scan.
+3. Pneumococcal vaccination (PCV20) for functional hyposplenism.
+4. Repeat tTG-IgA at 6 and 12 months to verify adherence; Dapsone if DH present.
+```
+
+#### SIBO / IMO Breath-Test & Management Note
+```text
+SIBO & INTESTINAL METHANOGEN OVERGROWTH (IMO) CLINIC NOTE
+------------------------------------------------------------------
+Predisposing Risks : [ ] Prior GI surgery / blind loop / adhesions / stricture
+                     [ ] Systemic sclerosis / Diabetic gastroparesis / Opioids
+                     [ ] Chronic PPI use (review indication & deprescribe!)
+                     [ ] Jejunal diverticulosis / Chronic pancreatitis
+Clinical Clues     : Postprandial bloating, distension, flatulence, steatorrhea
+Biochemical Clue   : Vitamin B12 [ ] pg/mL (LOW) | Folate [ ] ng/mL (NORMAL/HIGH)
+
+DIAGNOSTIC BREATH TEST (ACG 2020 CRITERIA)
+- Substrate Used   : [Glucose 75 g (higher specificity) / Lactulose 10 g]
+- Hydrogen (H2)    : Rise >=20 ppm above baseline within <=90 min? [YES = SIBO]
+- Methane (CH4)    : Level >=10 ppm at ANY time point? [YES = IMO -> Constipation]
+- Note (Indonesia) : If breath test unavailable, document high pretest probability
+                     and consider structured empiric antibiotic trial.
+
+THERAPEUTIC PLAN
+1. H2-SIBO         : Rifaximin 550 mg PO TID x 14 days (first-line, non-absorbable).
+   BPJS Alternative: Metronidazole 250-500 mg TID OR Amoxicillin-Clavulanate
+                     875/125 mg BID OR Ciprofloxacin 500 mg BID x 10-14 days.
+2. Methane IMO     : Rifaximin 550 mg TID + Neomycin 500 mg BID (or Metronidazole
+                     250 mg TID) x 14 days.
+3. Relapse Control : Discontinue unnecessary PPI/opioids; correct structural stasis;
+                     replete B12 and fat-soluble vitamins; consider prokinetic.
+```
+
+#### IBS Rome IV, Low-FODMAP, & ATLANTIS Note
+```text
+IRRITABLE BOWEL SYNDROME (ROME IV) MANAGEMENT NOTE
+------------------------------------------------------------------
+Rome IV Criteria   : Recurrent abdominal pain >=1 day/week (past 3 mo, onset >=6 mo)
+                     associated with >=2 of: [ ] Defecation [ ] Stool frequency
+                     [ ] Stool form (Bristol Stool Form Scale Type [1-7])
+Subtype            : [ ] IBS-D (>25% Type 6-7)  [ ] IBS-C (>25% Type 1-2)
+                     [ ] IBS-M (>25% both)      [ ] IBS-U
+Alarm Feature Scrub: Age >=45-50 [N] | Rectal bleeding [N] | Weight loss [N]
+                     Anemia [N] | Nocturnal diarrhea [N] | FHx IBD/CRC/Celiac [N]
+Limited Baseline   : CBC [Normal] | CRP [Normal] | Fecal Calprotectin [ ] (<50)
+                     tTG-IgA + Total IgA [Neg] | Lactose elimination trial [ ]
+Colonoscopy Gate   : [DEFERRED -- Positive Rome IV diagnosis, NO alarm features]
+
+MULTIMODAL THERAPY (BPJS-ALIGNED & EVIDENCE-BASED)
+1. Positive Framing: Validated DGBI (gut-brain axis hypersensitivity); benign course.
+2. Diet & Lifestyle: Soluble fiber (Psyllium 10-20 g/d; AVOID insoluble wheat bran);
+                     3-Phase Low-FODMAP (2-6 wk elim -> reintro -> personalize;
+                     Indonesian adaptation: cut excess shallots/garlic, dairy, jackfruit);
+                     regular aerobic exercise +/- gut-directed CBT/hypnotherapy.
+3. Pharmacotherapy :
+   - IBS-D / Pain  : Low-dose Amitriptyline (ATLANTIS): 10 mg PO QHS -> titrate
+                     q2wk to 20-30 mg QHS x >=6 mo; Loperamide PRN; Hyoscine/Mebeverine
+                     PRN; Cholestyramine if BAD overlap; Rifaximin 550 mg TID x14d.
+                     (Eluxadoline CONTRAINDICATED if no gallbladder/alcohol/pancreatitis!)
+   - IBS-C         : Psyllium + PEG 3350 17 g daily; Linaclotide 290 mcg QD or
+                     Lubiprostone / Prucalopride if refractory; SSRI if comorbid anxiety.
+```
+
+:::
+
+### Celiac Disease Diagnostic Algorithm
+
+```{mermaid}
+%%| label: fig-celiac-diagnostic-gate
+%%| fig-cap: "ACG 2023 Celiac Disease diagnostic algorithm emphasizing the mandatory gluten-containing diet rule, simultaneous Total IgA co-testing, duodenal biopsy confirmation, and seronegative villous atrophy workup."
+flowchart LR
+    A["Suspected Celiac Disease<br/>CONFIRM Gluten-Containing Diet"] --> B["Order tTG-IgA<br/>+ Total Serum IgA"]
+    B -- "Total IgA Low<br/>(Selective IgA Def.)" --> C["Reflex DGP-IgG<br/>& tTG-IgG"]
+    B -- "tTG-IgA Positive<br/>(Normal Total IgA)" --> D["EGD + 4-6 Duodenal<br/>Biopsies (Bulb + D2)"]
+    C --> D
+    D -- "Marsh 3 + Serology (+)" --> E["Confirmed Celiac<br/>Lifelong GFD + DEXA + PCV20"]
+    D -- "Marsh 3 + Serology (-)" --> F["Seronegative Mimics<br/>Olmesartan, Tropical Sprue,<br/>Whipple, CVID, Giardia"]
+```
+
+---
+
+## Classification Matrices: Malabsorption Syndromes & IBS Subtype Management {#sec-classification-matrices}
+
+### Six Core Malabsorption Syndromes
+
+: Comparative Matrix of the Six Major Malabsorption Syndromes and Seronegative Villous Atrophy Mimics [@rubio_tapia_2023_celiac; @pimentel_2020_sibo; @harrison_2022]. {#tbl-malabsorption-six .striped .hover tbl-colwidths="[16,18,18,24,24]"}
+
+| Syndrome | Primary Mechanism | Deficiency Signature (Fe / Folate / B12) | Gold-Standard / Practical Diagnosis | Definitive Management |
+| :--- | :--- | :--- | :--- | :--- |
+| **Celiac Disease** | Autoimmune T-cell mucosal villous injury to gluten (HLA-DQ2/DQ8) | **Low Fe** (refractory IDA), **Low Folate**, Low Vit D/Ca; B12 usually normal | **tTG-IgA + Total IgA** (on gluten diet) + **duodenal biopsy** (Marsh 3: villous atrophy, IELs) | **Lifelong strict GFD**; replete Fe/Vit D/Ca; DEXA BMD; **PCV20 vaccine**; Dapsone if DH |
+| **Tropical Sprue** | Post-infectious chronic small-bowel enteropathy (tropical Asia/Indonesia) | **Low Folate + Low B12** (**megaloblastic anemia**), steatorrhea | Exclusion of celiac/parasites + duodenal/ileal villous blunting in tropical resident/traveler | **Tetracycline 250 mg QID** (or **Doxycycline 100 mg/d**) + **Folic acid 5 mg/d $\times$ 3--6 mo** (+ B12) |
+| **Whipple Disease** | *Tropheryma whipplei* invading lamina propria & blocking lymphatics | Low Fe/albumin, **lymphopenia**, steatorrhea + **arthralgias & CNS signs** | Duodenal biopsy: **PAS-positive, diastase-resistant foamy macrophages** (AFB negative) + PCR | **Ceftriaxone 2 g IV daily $\times$ 14 d**, then **TMP-SMX DS BID $\times$ 1 year** (watch IRIS!) |
+| **SIBO / IMO** | Colonic-type bacterial overgrowth deconjugating bile salts & fermenting carbs | **LOW Vitamin B12 + NORMAL/HIGH Folate** (bacterial synthesis!); steatorrhea | **Glucose/Lactulose $\text{H}_2$/$\text{CH}_4$ breath test** ($\Delta\text{H}_2 \ge$ 20 ppm $\le$ 90 min; $\text{CH}_4 \ge$ 10 ppm) | **Rifaximin 550 mg TID $\times$ 14 d** (+ Neomycin/Metro for IMO); BPJS: Metro/Amox-Clav/Cipro; stop PPI |
+| **Exocrine Pancreatic Insufficiency (EPI)** | Luminal maldigestion ($>$ 90% loss of pancreatic lipase capacity) | Severe steatorrhea ($>$ 14 g/d), **fat-soluble Vit A/D/E/K**; normal mucosa | **Fecal Elastase-1 $<$ 200 $\mu$g/g** (**SOLID stool only!**) + pancreatic CT/MRCP | **PERT** with all meals/snacks (detailed dosing in `pancreatitis_disorders.qmd`) + stop alcohol/smoking |
+| **Primary Lactose Intolerance** | Adult-onset brush-border lactase deficiency ($>$ 80% Indonesian adults) | **No nutritional deficiency**; pure osmotic bloating/gas/watery stool after dairy | Clinical **2-week lactose elimination trial** or lactose $\text{H}_2$ breath test | Reduce milk/ice cream (yogurt & aged hard cheeses usually tolerated) or oral **lactase enzyme** |
+
+### Rome IV IBS Subtype-Directed Management Matrix
+
+: Subtype-Directed Management of Irritable Bowel Syndrome (Rome IV, ACG 2021, AGA 2022, & ATLANTIS 2023) [@lacy_2021_acg_ibs; @lembo_2022_aga_ibsd; @chang_2022_aga_ibsc; @ford_2023_atlantis]. {#tbl-ibs-subtype-matrix .striped .hover tbl-colwidths="[15,21,28,36]"}
+
+| IBS Subtype | Rome IV Stool Pattern^a^ | First-Line & BPJS-Covered Indonesian Regimen | Second-Line / Specialist & Non-BPJS Options |
+| :--- | :--- | :--- | :--- |
+| **IBS-D** (Diarrhea-predominant) | $>$ 25% Bristol Type 6--7 (mushy/watery) **and** $<$ 25% Type 1--2 | **3-phase Low-FODMAP diet**, **Psyllium** (soluble fiber), **Loperamide** PRN, **Low-dose Amitriptyline (10--30 mg QHS -- ATLANTIS)**, **Cholestyramine** (if BAD overlap) | **Rifaximin** 550 mg TID $\times$ 14 d (TARGET 1--3); **Eluxadoline** 75--100 mg BID (BAN if no gallbladder/alcohol/pancreatitis); **Alosetron** (severe refractory women only; ischemic colitis risk). **Avoid SSRIs.** |
+| **IBS-C** (Constipation-predominant) | $>$ 25% Bristol Type 1--2 (hard/lumpy) **and** $<$ 25% Type 6--7 | **Psyllium** (soluble fiber) + **PEG 3350** 17 g/d (preferred over lactulose), **Bisacodyl/Senna** rescue; **SSRI** (e.g., sertraline) if comorbid anxiety/depression + pain | **Linaclotide** 290 $\mu$g QD (strongest RCT evidence for pain + CSBMs), **Plecanatide** 3 mg QD, **Lubiprostone** 8 $\mu$g BID, **Prucalopride** 2 mg QD (prokinetic). |
+| **IBS-M** (Mixed bowel habits) | $>$ 25% Type 1--2 **and** $>$ 25% Type 6--7 | **Psyllium** (normalizes both diarrhea and constipation), **3-phase Low-FODMAP**, **Antispasmodics** (hyoscine/mebeverine/enteric peppermint oil), **Low-dose Amitriptyline** | Gut-directed cognitive behavioral therapy (CBT) or hypnotherapy; tailor PRN loperamide or PEG during predominant phase. |
+| **Global Pain / Refractory IBS** | Severe cramping impairing QoL across any subtype | **Low-dose TCA (Amitriptyline 10--30 mg QHS)**, enteric-coated peppermint oil, regular aerobic exercise | Gut-directed psychotherapy (CBT / gut-directed hypnotherapy); SNRI (duloxetine) if severe central sensitization or fibromyalgia overlap. |
+
+^a^ Evaluated on days with at least one abnormal bowel movement (off laxatives/antidiarrheals).
+
+---
+
+## Quantitative Malabsorption & IBS Assessment: Four Worked Bedside Audits {#sec-quantitative-malabsorption}
+
+### Worked Audit 1: The SIBO Biochemical Paradox (Low Vitamin B12 + Elevated Folate)
+
+**Clinical Context:** A 61-year-old man with a history of small-bowel resection for trauma 10 years ago and 4 years of daily omeprazole presents with progressive postprandial bloating, greasy foul-smelling stools, and fatigue. Laboratory results show Hb 10.4 g/dL, **MCV 106 fL** (macrocytic), **Vitamin B12 = 140 pg/mL (Low; normal 200--900)**, and **Serum Folate = 22 ng/mL (Elevated; normal 3--17)**.
+
+**Mechanistic Verification:**
+1. **Why is B12 low?** Overgrown small-bowel bacteria competitively bind and consume the host's dietary vitamin B12--intrinsic factor complex before it reaches the terminal ileum.
+2. **Why is Folate paradoxically high?** Unlike human enterocytes, proliferating small-bowel bacteria **actively synthesize folic acid** as a metabolic byproduct, which is then absorbed across the intact jejunal mucosa into the host's bloodstream.
+3. **Diagnostic Verdict:** The triad of **predisposing stasis/PPI + macrocytic anemia with Low B12 + High Folate** is the classic biochemical fingerprint of **SIBO** (whereas tropical sprue lowers *both* folate and B12, and proximal celiac disease lowers folate and iron while usually sparing B12). Confirm with a glucose or lactulose breath test ($\Delta\text{H}_2 \ge$ 20 ppm within 90 minutes) and treat with rifaximin (or BPJS alternative) plus parenteral B12 repletion [@pimentel_2020_sibo; @PK_2018].
+
+### Worked Audit 2: The Fecal Elastase-1 (FE-1) Dilution Trap in Watery Diarrhea
+
+**Clinical Context:** A 48-year-old man with chronic watery diarrhea (Bristol Type 7) has a spot stool **Fecal Elastase-1 (FE-1)** ordered from a liquid specimen. The lab reports **FE-1 = 115 $\mu$g/g** (reference: $>200\ \mu$g/g normal; $100\text{--}200$ moderate EPI; $<100$ severe EPI).
+
+**Quantitative Audit:**
+$$\text{Measured FE-1 (}\mu\text{g/g stool)} = \frac{\text{Total Pancreatic Elastase Secreted (}\mu\text{g)}}{\text{Total Stool Mass Including Excess Water (g)}}$$
+
+* **The Dilution Trap:** Fecal elastase-1 is measured as a **concentration per gram of stool**. If a patient with completely normal pancreatic function passes 1,500 g/day of watery diarrhea instead of 200 g/day of formed stool, the same normal mass of elastase is diluted into 7.5$\times$ more water—falsely dragging FE-1 below 200 $\mu$g/g and triggering unnecessary, expensive lifelong pancreatic enzyme replacement therapy (PERT) [@PK_2018].
+* **Mandatory Bedside Rule:** **NEVER interpret a low FE-1 obtained from liquid (Bristol 6--7) stool** as definitive EPI. Always collect FE-1 from a **formed or semi-solid stool** (or lyophilize the specimen if the lab supports it) and correlate with pancreatic cross-sectional imaging (CT/MRCP).
+
+### Worked Audit 3: Celiac Disease IgA-Deficiency & Gluten-Challenge Diagnostic Audit
+
+**Clinical Context:** A 31-year-old woman adopted a strict gluten-free diet (GFD) 6 months ago based on internet advice for bloating and fatigue. She now requests definitive testing for celiac disease. Her primary physician orders tTG-IgA, which returns **negative (1.5 U/mL)** with normal Total IgA (185 mg/dL).
+
+**Step-by-Step Resolution (ACG 2023):**
+1. **Recognize the False-Negative Trap:** Six months of GFD normalizes tTG-IgA in $>70\%$ of celiac patients and heals duodenal villi, making both serology and biopsy uninterpretable [@rubio_tapia_2023_celiac].
+2. **Step 1 -- HLA-DQ2 / HLA-DQ8 Genotyping (Does NOT Require Gluten):** Order HLA-DQ2 and HLA-DQ8. Because virtually 100% of celiac patients carry one or both alleles, a **negative HLA-DQ2/DQ8 result has a negative predictive value $>99\%$** and permanently rules out celiac disease without making the patient sick.
+3. **Step 2 -- Structured Gluten Challenge (Only if HLA-DQ2/DQ8 Positive):** If HLA is positive and the patient desires a definitive diagnosis, instruct her to consume **3--10 g of gluten daily** (equivalent to **1--3 slices of wheat bread/day**) for **2--8 weeks** (longer if tolerated), then repeat **tTG-IgA + Total IgA** and perform **EGD with 4--6 duodenal biopsies** (bulb + D2).
+
+### Worked Audit 4: ATLANTIS Low-Dose Amitriptyline Titration Schedule (Indonesian BPJS IBS Standard)
+
+**Clinical Context:** In the landmark **ATLANTIS Phase 3 RCT (Lancet 2023)**, low-dose titrated **amitriptyline** outperformed placebo across primary-care IBS patients with an excellent safety profile—and costs only pennies per tablet under Indonesian **BPJS Kesehatan** [@ford_2023_atlantis].
+
+**Structured Bedside Titration Protocol:**
+$$\text{Week 1--2: } \mathbf{10\text{ mg PO QHS}} \;\xrightarrow{\text{if partial response \& tolerated}}\; \text{Week 3--4: } \mathbf{20\text{ mg PO QHS}} \;\xrightarrow{\text{max dose}}\; \text{Week 5+: } \mathbf{30\text{ mg PO QHS}}$$
+
+* **Mechanistic Synergy:** At 10--30 mg (well below antidepressant doses of 75--150 mg), amitriptyline inhibits presynaptic norepinephrine and serotonin reuptake in descending spinal pain pathways (blunting visceral hypersensitivity) while exerting gentle peripheral antimuscarinic slowing of colonic transit (ideal for **IBS-D** and painful **IBS-M**).
+* **Counseling Pearl:** Explicitly tell the patient: *"I am prescribing a tiny dose of amitriptyline not because your pain is in your head, but because it turns down the volume knob on hypersensitive gut nerves."* Continue for **at least 6 months** if effective, and check a baseline ECG in patients $>50$ years or with cardiac disease to exclude QTc prolongation.
+
+---
+
+## Evidence-Based Dietary, Antimicrobial, and Neuromodulator Protocols {#sec-management-protocols}
+
+### Celiac Disease: Lifelong Gluten-Free Architecture and Preventive Care (ACG 2023)
+
+The cornerstone and sole definitive therapy for celiac disease is a **strict, lifelong gluten-free diet (GFD)** eliminating all wheat, barley, rye, and cross-contaminated oats (pure, certified gluten-free oats are safe for most patients) [@rubio_tapia_2023_celiac]. In Indonesian clinical practice, patients actually enjoy a major cultural advantage: staple Indonesian carbohydrates—**white/brown rice, corn (*jagung*), cassava (*singkong*), sweet potato, and sago**—are 100% naturally gluten-free. The hidden traps in Indonesia are wheat-based noodles (*mie instan*, *bakmi*), fried flour coatings (*gorengan*), bread/pastries, and **sweet soy sauce (*kecap manis*) or regular soy sauce** brewed with fermented wheat; structured dietitian counseling is essential to audit these hidden sources.
+
+Managing newly diagnosed celiac disease extends far beyond handing out a diet sheet. At baseline, clinicians must systematically screen for and replete **iron, folate, vitamin B12, 25-OH vitamin D, calcium, and zinc**, as proximal mucosal destruction depletes these stores long before clinical wasting appears. Because secondary hyperparathyroidism and calcium/vitamin D malabsorption drive rapid bone loss, obtain a baseline **DEXA bone mineral density (BMD) scan** in adults with newly diagnosed celiac disease (especially those with weight loss, severe villous atrophy, or postmenopausal status). Equally important—and frequently overlooked—celiac disease causes **functional hyposplenism** in up to one-third of adults, predisposing them to overwhelming encapsulated bacterial sepsis; therefore, **pneumococcal vaccination (PCV20)** is recommended for all adult celiac patients [@rubio_tapia_2023_celiac].
+
+Follow-up monitoring relies on both clinical symptom tracking and objective serologic healing. Repeat **tTG-IgA at 6 and 12 months** after initiating a GFD, and annually thereafter; a steady decline toward normalization confirms dietary adherence, whereas persistently elevated tTG-IgA signals inadvertent gluten exposure (the #1 cause of "non-responsive celiac disease"). For patients presenting with **dermatitis herpetiformis**—intensely pruritic, symmetric papulovesicular plaques over the elbows, knees, and buttocks driven by epidermal transglutaminase (tTG3) IgA deposits—start **oral Dapsone** (50--100 mg/day after checking **G6PD** levels to prevent hemolysis) for rapid itch relief while the GFD gradually clears the rash over months.
+
+### Tropical Sprue and Whipple Disease: Curative Antimicrobial Protocols
+
+In Indonesia and across tropical Asia, **tropical sprue** remains a vital diagnostic consideration in residents or long-term travelers presenting with chronic diarrhea, steatorrhea, weight loss, and **megaloblastic anemia (combined folate and vitamin B12 deficiency)** alongside seronegative villous blunting. Unlike celiac disease, tropical sprue does *not* respond to a gluten-free diet; instead, it responds dramatically to combined antimicrobial and hematinic therapy: **Tetracycline 250 mg PO QID** (or the more convenient, better-tolerated **Doxycycline 100 mg PO once or twice daily**) paired with **Folic acid 5 mg PO daily** (plus parenteral vitamin B12 1,000 $\mu$g IM weekly $\times$ 4 weeks, then monthly if deficient) for **3 to 6 months** until diarrhea resolves, weight normalizes, and mucosal architecture recovers [@harrison_2022].
+
+**Whipple disease** (*Tropheryma whipplei*) is universally fatal if untreated, yet curable with prolonged CNS-penetrating antibiotics. Because *T. whipplei* frequently seeds the central nervous system even in patients without overt neurologic deficits, induction therapy must cross the blood--brain barrier: administer **Ceftriaxone 2 g IV once daily for 14 days** (or Meropenem 1 g IV q8h in beta-lactam intolerance), immediately followed by **Trimethoprim--sulfamethoxazole (TMP-SMX) 160/800 mg PO twice daily for 1 full year** (alternative: Doxycycline 100 mg BID plus Hydroxychloroquine 200 mg TID $\times$ 1 year) [@harrison_2022]. Clinicians must monitor closely during the first few weeks of induction therapy for **Immune Reconstitution Inflammatory Syndrome (IRIS)**—manifesting as recrudescent high fever, worsening arthritis, pleuritis, or erythema nodosum—particularly in patients previously misdiagnosed with seronegative rheumatoid arthritis and treated with corticosteroids or TNF-$\alpha$ inhibitors; severe IRIS requires short-course systemic corticosteroids while continuing antibiotics.
+
+### SIBO, IMO, and Lactose Intolerance: Eradication and Stasis Correction
+
+Effective management of **SIBO** follows a three-pillar strategy: **eradicate overgrown bacteria, correct nutritional deficiencies, and fix the underlying anatomic or motility defect** [@pimentel_2020_sibo]. For hydrogen-predominant SIBO, **Rifaximin 550 mg PO TID for 14 days** is the evidence-based first-line agent because it is virtually non-absorbable ($<0.4\%$), achieves high intraluminal concentrations across the small bowel, and carries a minimal risk of systemic resistance or *C. difficile* colitis. For **methane-predominant IMO** (associated with constipation), *Methanobrevibacter smithii* responds poorly to rifaximin monotherapy; combining **Rifaximin 550 mg TID plus Neomycin 500 mg BID** (or **Metronidazole 250 mg TID**) for 14 days significantly improves both breath-test normalization and constipation [@pimentel_2020_sibo].
+
+In Indonesian BPJS clinics where rifaximin is out-of-pocket and often unaffordable, clinicians should deploy well-studied systemic alternatives for 10--14 days—specifically **Metronidazole 250--500 mg TID**, **Amoxicillin--clavulanate 875/125 mg BID**, or **Ciprofloxacin 500 mg BID**—while actively deprescribing unnecessary PPIs and opioids that perpetuate small-bowel stasis. Because SIBO recurs in up to 40% of patients within 9 months when underlying dysmotility persists (e.g., scleroderma or diabetic neuropathy), adding a low-dose nighttime prokinetic (such as prucalopride or low-dose erythromycin where appropriate) helps restore fasting MMC sweeping waves. For **primary adult lactose intolerance**—affecting $>80\%$ of Indonesian adults—reassure the patient that total dairy exile is rarely required; reducing liquid cow's milk, sweetened condensed milk (*susu kental manis*), and ice cream while retaining fermented **yogurt** and aged hard cheeses (or using over-the-counter **oral lactase enzyme** tablets with dairy meals) eliminates symptoms while preserving calcium intake.
+
+### Irritable Bowel Syndrome: Positive Diagnosis, 3-Phase Low-FODMAP, and Subtype Pharmacotherapy
+
+The single most therapeutic intervention in IBS occurs during the first 10 minutes of the consultation: **delivering a confident, empathetic positive diagnosis** based on Rome IV criteria and normal limited screening (CBC, CRP, fecal calprotectin in IBS-D, celiac serology), rather than trapping the patient in a cycle of repetitive normal colonoscopies and CT scans [@lacy_2021_acg_ibs]. Explaining the gut--brain axis—that the intestinal nerves are physically intact but "wired too sensitively"—validates the patient's suffering and builds adherence to dietary and neuromodulator therapy.
+
+First-line non-pharmacologic therapy centers on **soluble fiber** and a **time-limited 3-phase Low-FODMAP diet**. **Psyllium (ispaghula husk, 10--20 g/day titrated slowly with ample water)** is strongly recommended across all IBS subtypes because its viscous gel absorbs excess free water in IBS-D while softening hard stools in IBS-C; by contrast, **insoluble fiber (wheat bran)** undergoes rapid bacterial fermentation and consistently worsens abdominal pain and bloating [@lacy_2021_acg_ibs]. The **Low-FODMAP diet** (reducing Fermentable Oligosaccharides, Disaccharides, Monosaccharides, and Polyols) must strictly follow **three phases**: (1) **Elimination** for 2--6 weeks only, (2) **Structured Reintroduction** testing one FODMAP group at a time to identify individual triggers, and (3) **Long-Term Personalization** re-expanding all tolerated foods. In Indonesia, practical Low-FODMAP counseling targets excess shallots (*bawang merah*), garlic (*bawang putih*), jackfruit (*nangka*), cabbage (*kol*), apples/watermelon, cow's milk, and sorbitol-sweetened candies, while encouraging rice, tofu/tempe (in moderate portions), spinach, carrots, bananas (unripe), eggs, chicken, and fish.
+
+When diet and fiber yield incomplete relief, escalate cleanly by **IBS subtype** [@lembo_2022_aga_ibsd; @chang_2022_aga_ibsc]:
+
+* **IBS-D:** Pair PRN **loperamide** (2--4 mg before meals or social events) and **antispasmodics** (hyoscine butylbromide, mebeverine, or enteric-coated peppermint oil for postprandial cramping) with **low-dose Amitriptyline (10--30 mg QHS)** per the ATLANTIS trial [@ford_2023_atlantis]. If symptoms overlap with post-cholecystectomy urgency, add a **cholestyramine** trial. In specialist/non-BPJS settings, **Rifaximin 550 mg TID $\times$ 14 days** improves global IBS-D symptoms and bloating and can be safely repeated up to twice upon relapse (TARGET-3) [@lembo_2016_target3]. **Eluxadoline** (75--100 mg BID) is reserved for patients *with an intact gallbladder*, no heavy alcohol use, and no pancreatitis history; **Alosetron** is restricted to women with severe refractory IBS-D due to ischemic colitis risk. **SSRIs are recommended against in IBS-D.**
+* **IBS-C:** Start **Psyllium + PEG 3350** (17 g daily, superior to lactulose due to far less bloating) with PRN bisacodyl/senna rescue. For persistent pain and constipation, **Linaclotide 290 $\mu$g QD** (taken 30 minutes before breakfast) carries the strongest RCT evidence for simultaneously relieving abdominal pain and increasing complete spontaneous bowel movements (CSBMs) [@chang_2022_aga_ibsc]; alternatives include **Plecanatide 3 mg QD**, **Lubiprostone 8 $\mu$g BID**, or **Prucalopride 2 mg QD**. In BPJS clinics where secretagogues are unavailable, an **SSRI** (e.g., sertraline or citalopram) is a rational option for IBS-C patients with prominent abdominal pain and comorbid anxiety/depression because SSRIs modestly accelerate colonic transit while modulating central pain.
+
+---
+
+## Complex Clinical Syndromes, Special Populations, and Indonesian Clinic Pitfalls {#sec-special-pitfalls}
+
+### Olmesartan-Induced Sprue-Like Enteropathy: The Great Celiac Imposter
+
+First recognized at the Mayo Clinic in 2012, **olmesartan-induced enteropathy** is a severe, immune-mediated drug reaction that histologically mimics celiac disease down to subtotal duodenal villous atrophy and intraepithelial lymphocytosis [@rubio_tapia_2012_olmesartan]. Crucially, the onset is notoriously delayed—patients often tolerate olmesartan for **months to several years** before developing explosive watery diarrhea, profound weight loss (often 10--20 kg), severe hypokalemia, metabolic acidosis, and acute kidney injury. Because **tTG-IgA and DGP-IgG are completely negative** and a strict gluten-free diet produces zero clinical improvement, these patients are frequently mislabeled as "seronegative refractory celiac disease" and exposed to unnecessary systemic steroids or immunosuppressants. A single 30-second medication audit identifying olmesartan—followed by immediate discontinuation and switching to an alternative antihypertensive class—produces dramatic clinical remission within days to weeks and complete villous regeneration on follow-up biopsy.
+
+### Delayed Whipple Disease Masquerading as Seronegative Rheumatoid Arthritis
+
+Whipple disease is one of internal medicine's most punishing diagnostic traps because **migratory, seronegative oligo- or polyarthralgias** precede gastrointestinal symptoms by an average of **6 to 8 years**. Patients—classically middle-aged men—are routinely diagnosed with seronegative rheumatoid arthritis or spondyloarthritis and placed on corticosteroids, methotrexate, or **anti-TNF biologics**. Immunosuppression catastrophically accelerates *Tropheryma whipplei* proliferation, precipitating fulminant malabsorptive diarrhea, profound weight loss, skin hyperpigmentation, mesenteric lymphadenopathy, and irreversible CNS injury (cognitive decline, supranuclear ophthalmoplegia, and pathognomonic oculomasticatory myorhythmia). Any patient with "steroid-refractory seronegative arthritis" who subsequently develops chronic diarrhea or weight loss warrants urgent EGD with duodenal biopsy and **PAS staining plus *T. whipplei* PCR** [@harrison_2022].
+
+### Refractory Celiac Disease (RCD) Type I vs. Type II and EATL Lymphoma
+
+When a biopsy-proven celiac patient fails to improve—or relapses—despite 12 months of a GFD, the first step is always auditing **inadvertent gluten exposure** (accounting for $>$ 50% of non-responsive cases), followed by excluding coexisting microscopic colitis, SIBO, lactose intolerance, or EPI. True **Refractory Celiac Disease (RCD)** is defined by persistent Marsh 3 villous atrophy despite verified strict gluten exclusion for $\ge$ 12 months and is stratified by intraepithelial lymphocyte immunophenotyping:
+
+* **RCD Type I:** Polyclonal, phenotypically normal IELs ($\text{CD3}^+\text{CD8}^+$); carries a favorable prognosis and responds to **open-capsule oral budesonide** (9 mg/day) plus azathioprine.
+* **RCD Type II:** Clonal expansion of aberrant IELs (intracellular $\text{CD3}^+$ but **loss of surface CD3 and CD8**, monoclonal TCR-$\gamma$ gene rearrangement). RCD Type II is a **pre-malignant low-grade intraepithelial lymphoma** carrying a 40--50% 5-year risk of progression to **Enteropathy-Associated T-Cell Lymphoma (EATL)**, requiring oncology referral, PET-CT staging, and intensive nutritional support [@rubio_tapia_2023_celiac; @da_silva_2020].
+
+### Orthorexia and Malnutrition From Prolonged Strict Low-FODMAP Diets
+
+While the elimination phase of the Low-FODMAP diet provides rapid relief for 50--75% of IBS patients, failing to guide patients into **Phase 2 (reintroduction)** and **Phase 3 (personalization)** creates serious iatrogenic harm. Remaining on a strict Phase 1 elimination diet for months depletes beneficial *Bifidobacterium* populations, provokes micronutrient deficiencies (calcium, iron, B vitamins), and can trigger **avoidant/restrictive food intake disorder (ARFID)** or orthorexia—particularly in anxious young adults or frail elderly patients [@volkert_2019]. Clinicians must set a firm 2--6 week calendar stop-date for Phase 1 on day one.
+
+::: {.callout-warning title="Five High-Frequency Indonesian Clinic Pitfalls in Malabsorption & IBS"}
+1. **Ordering Celiac Serology After the Patient Has Already Been Gluten-Free for Months:** Advising a patient to "try cutting out wheat/noodles first" and then ordering tTG-IgA 3 months later guarantees a false-negative result. Always draw **tTG-IgA + Total IgA BEFORE** any gluten elimination.
+2. **Omitting Total Serum IgA Alongside tTG-IgA:** Selective IgA deficiency occurs in 2--3% of celiac patients; an isolated negative tTG-IgA without verifying normal Total IgA misses true celiac disease completely.
+3. **Ordering Fecal Elastase-1 on Watery (Bristol 7) Stool:** Liquid stool dilutes elastase concentration below 200 $\mu$g/g, creating a false-positive EPI diagnosis and wasting millions of rupiah on unnecessary PERT.
+4. **Repeating Colonoscopy Three Times in Young IBS Patients Without Alarm Features:** Performing repetitive endoscopies in a 28-year-old woman with normal CBC, normal fecal calprotectin, and zero alarm features reinforces health anxiety while delaying high-value BPJS therapy (**Psyllium + Low-FODMAP + low-dose Amitriptyline**).
+5. **Forgetting Primary Adult Lactose Intolerance in Indonesia:** Over 80% of Indonesian adults are lactase non-persistent; diagnosing "refractory IBS-D" or "SIBO" without first trialing a 2-week elimination of milk, *es kopi susu*, and ice cream misses the simplest, cheapest cure in the clinic.
+:::
+
+---
+
+## Malabsorption, SIBO, & IBS Pharmacotherapy Table, Monitoring Protocol, and Dual-Coding Master Mnemonics {#sec-pharmacology-mnemonics}
+
+: Comprehensive Pharmacotherapy for Malabsorption, Celiac Disease, SIBO, and IBS with Indonesian BPJS/Fornas Reality [@rubio_tapia_2023_celiac; @pimentel_2020_sibo; @lacy_2021_acg_ibs; @lembo_2022_aga_ibsd; @chang_2022_aga_ibsc; @ford_2023_atlantis]. {#tbl-pharmacology-malabs-ibs .striped .hover tbl-colwidths="[16,18,22,22,22]"}
+
+| Drug / Intervention | Primary Indication | Adult Dosing Regimen | Key Adverse Effects & Guardrails | Indonesian BPJS / Fornas Reality |
+| :--- | :--- | :--- | :--- | :--- |
+| **Strict Gluten-Free Diet (GFD)** | **Celiac Disease** (sole definitive therapy) | Lifelong elimination of wheat, barley, rye; dietitian-guided | Hidden gluten in *kecap manis*, *mie*, *gorengan*; check Fe, Vit D, Ca, B12 | **Indonesian rice/corn/cassava staples** are naturally 100% gluten-free |
+| **Dapsone** (Sulfone) | **Dermatitis Herpetiformis** (celiac rash) | 50--100 mg PO once daily (taper as GFD takes effect) | **Check G6PD first** (hemolytic anemia, methemoglobinemia), agranulocytosis | **Available in Fornas** (hospital/leprosy-dermatology supply) |
+| **Doxycycline + Folic Acid** | **Tropical Sprue** | Doxycycline 100 mg PO daily (or Tetracycline 250 mg QID) + Folic acid 5 mg/d $\times$ 3--6 mo | Esophagitis, photosensitivity; avoid in pregnancy; add B12 IM if deficient | **Universally available (Fornas)**; very low cost |
+| **Ceftriaxone IV $\to$ TMP-SMX** | **Whipple Disease** (*T. whipplei*) | Ceftriaxone 2 g IV daily $\times$ 14 d $\to$ TMP-SMX 160/800 mg PO BID $\times$ 1 year | **Monitor for IRIS** during induction; hyperkalemia/rash/cytopenia on TMP-SMX | **Universally available (Fornas)** |
+| **Rifaximin** (Non-absorbable rifamycin) | **H2-SIBO** (1st-line) & **IBS-D** (TARGET 1--3) | 550 mg PO TID $\times$ 14 days (safe to repeat up to 2$\times$ in IBS-D relapse) | Minimal systemic absorption ($<0.4\%$); rare nausea, peripheral edema | **Non-BPJS / out-of-pocket** at tertiary pharmacies (high cost) |
+| **Metronidazole / Amox-Clav / Cipro** | **SIBO BPJS Alternative** (and Metro + Rifaximin for IMO) | Metro 250--500 mg TID OR Amox-Clav 875/125 mg BID OR Cipro 500 mg BID $\times$ 10--14 d | GI upset, neuropathy (chronic Metro), tendinopathy/CDI risk (Cipro) | **Universally available (Fornas)** |
+| **Pancreatic Enzymes (PERT)** | **Exocrine Pancreatic Insufficiency (EPI)** | 40,000--50,000 U lipase/meal; 20,000--25,000 U/snack (with food) | Take *during* meals; verify FE-1 on **solid stool** first (details in `pancreatitis_disorders.qmd`) | **Tertiary BPJS / specialist formulary** |
+| **Psyllium / Ispaghula** (Soluble fiber) | **IBS-D, IBS-C, IBS-M** (first-line across subtypes) | 10--20 g/day divided with plenty of water (titrate slowly) | Mild transient bloating; **AVOID insoluble wheat bran** | **Widely available (OTC / clinic)**; inexpensive |
+| **PEG 3350** (Osmotic laxative) | **IBS-C** & chronic constipation (1st-line) | 17 g dissolved in 240 mL water PO once daily | Dose-dependent loose stools; far less gas/bloating than lactulose | **Available (Fornas / OTC)** |
+| **Loperamide** ($\mu$-opioid agonist) | **IBS-D** stool frequency & urgency | 2--4 mg PO PRN (or pre-meal; usually 2--4 mg/d in IBS-D) | Constipation, cramping; improves stool form but limited effect on pain | **Universally available (Fornas / OTC)** |
+| **Amitriptyline** (Low-dose TCA) | **IBS-D & painful IBS** (**ATLANTIS** 1st-line neuromodulator) | Start **10 mg PO QHS**, titrate q2wk to **20--30 mg QHS** $\times$ $\ge$ 6 mo | Dry mouth, drowsiness, constipation, QTc prolongation (ECG if $>50$ yr) | **Universally available (Fornas)**; cornerstone BPJS IBS therapy |
+| **Hyoscine / Mebeverine / Peppermint Oil** | Acute postprandial IBS cramping (antispasmodics) | Hyoscine 10--20 mg PRN; Mebeverine 135 mg TID; Enteric peppermint oil 180--200 mg TID | Anticholinergic dry mouth/constipation (hyoscine); GERD/heartburn (peppermint) | **Hyoscine/Mebeverine in Fornas**; peppermint OTC |
+| **Linaclotide / Lubiprostone** | **IBS-C** (strongest RCT evidence for pain + CSBMs) | Linaclotide: **290 $\mu$g QD** (30 min pre-breakfast).<br>Lubiprostone: 8 $\mu$g BID | Linaclotide: diarrhea (16%), avoid $<18$ yr.<br>Lubiprostone: nausea (take with food) | **Non-BPJS / limited private tertiary availability** |
+| **Eluxadoline** (Mixed opioid modulator) | Refractory **IBS-D** (specialist) | 100 mg PO BID with food (75 mg BID if mild hepatic impairment) | **CONTRAINDICATED** if **no gallbladder**, alcohol $>3$ drinks/d, or prior pancreatitis | **Unavailable / non-BPJS** in Indonesia |
+
+### Monitoring Protocol
+
+* **Celiac Disease:** Repeat **tTG-IgA at 6 and 12 months**, then annually; recheck iron/ferritin, vitamin D, and B12 at 6--12 months; repeat DEXA BMD in 1--2 years if baseline osteopenia/osteoporosis was present.
+* **SIBO & Tropical Sprue:** Reassess bloating, stool consistency, weight, and CBC/B12/folate at 4--8 weeks post-antibiotics; if SIBO relapses rapidly, investigate structural stasis (CT/MR enterography) or dysmotility.
+* **IBS (ATLANTIS & Low-FODMAP):** Reassess symptom diary and Bristol stool form at 2--4 weeks (to guide amitriptyline titration from 10 $\to$ 20 $\to$ 30 mg and transition out of Low-FODMAP Phase 1 by week 6), then every 3 months.
+
+### Dual-Coding Master Mnemonics
+
+::: {.callout-tip title="Visual Mnemonic 1 -- Celiac Diagnostic Golden Rules: 'GLUTEN-A-4'"}
+Picture a golden bakery sign before drawing blood or scoping:
+
+* **GLUTEN:** Patient **MUST** still be eating gluten (never test after months of GFD!).
+* **A:** Always co-order **Total IgA** with **tTG-IgA** (catch the 2--3% with selective IgA deficiency $\to$ switch to DGP-IgG).
+* **4:** Take **$\ge$ 4--6 duodenal biopsies** (bulb + D2) to catch patchy Marsh 3 villous atrophy.
+:::
+
+::: {.callout-tip title="Visual Mnemonic 2 -- Seronegative Villous Atrophy Mimics: 'O-T-W-C-G'"}
+Visualize a flat duodenal biopsy with a big red "tTG-IgA NEGATIVE" stamp:
+
+* **O** -- **Olmesartan** enteropathy (stop the ARB!)
+* **T** -- **Tropical sprue** (folate + B12 megaloblastic anemia $\to$ doxycycline + folate)
+* **W** -- **Whipple disease** (arthralgias + CNS + PAS-positive macrophages)
+* **C** -- **CVID** (absent plasma cells, low immunoglobulins)
+* **G** -- **Giardiasis** (trophozoites on brush border)
+:::
+
+::: {.callout-tip title="Visual Mnemonic 3 -- SIBO Biochemical Paradox: 'Bacteria Eat B12, Bake Folate'"}
+Picture tiny microbes partying in the small bowel: they greedily **eat all the Vitamin B12** (Low B12) while **baking fresh Folate** (Normal/High Folate) and chopping up bile salts (Steatorrhea).
+:::
+
+::: {.callout-tip title="Visual Mnemonic 4 -- Breath-Test Cutoffs (ACG 2020): '20 in 90 for H2, 10 Anytime for Methane'"}
+Picture two speedometers on a breath-test console:
+
+* **Hydrogen ($\text{H}_2$) SIBO (Diarrhea):** Jump of **$\ge$ 20 ppm** within **$\le$ 90 minutes**.
+* **Methane ($\text{CH}_4$) IMO (Constipation):** Level **$\ge$ 10 ppm** at **ANY time** (even baseline!).
+:::
+
+::: {.callout-tip title="Visual Mnemonic 5 -- Eluxadoline Hard Contraindications: 'No Gallbladder, No Booze, No Pancreatitis'"}
+Picture a warning padlock on an eluxadoline bottle: **Never unlock** if the patient has had a **cholecystectomy**, drinks **$>3$ alcoholic beverages/day**, or has a history of **pancreatitis** (sphincter of Oddi spasm risk).
+:::
+
+---
+
+## Landmark Trials, Practice Guidelines, Key Controversies, and Four Clinical Algorithms {#sec-evidence-algorithms}
+
+### Landmark Trials and Clinical Guidelines
+
+: Foundational Guidelines and Landmark Clinical Trials Shaping Malabsorption, Celiac, SIBO, and IBS Care. {#tbl-landmark-malabs-ibs .striped .hover tbl-colwidths="[18,22,22,38]"}
+
+| Guideline / Trial | Population & Design | Key Intervention / Standard | Practice-Changing Takeaway |
+| :--- | :--- | :--- | :--- |
+| **Olmesartan Enteropathy Cohort (2012)** [@rubio_tapia_2012_olmesartan] | 22 patients with severe seronegative villous atrophy (Mayo Clinic) | Discontinuation of **Olmesartan** after GFD failure | Established olmesartan as a major reversible cause of severe seronegative sprue-like enteropathy; 100% clinical improvement after drug withdrawal. |
+| **TARGET 1, 2, & 3 Trials (2011 / 2016)** [@pimentel_2011_target12; @lembo_2016_target3] | $>$ 1,800 IBS-D patients across 3 multicenter Phase 3 RCTs | **Rifaximin 550 mg TID $\times$ 14 d** (and repeat courses in TARGET-3) vs. placebo | Significantly improved global IBS-D symptoms, bloating, and stool consistency; TARGET-3 proved **repeat 14-day courses are safe and effective** without inducing CDI. |
+| **ACG SIBO Guideline (2020)** [@pimentel_2020_sibo] | GRADE clinical guideline (Pimentel et al.) | Standardized $\text{H}_2$/$\text{CH}_4$ breath-test cutoffs & IMO terminology | Codified **$\Delta\text{H}_2 \ge$ 20 ppm $\le$ 90 min** for SIBO, introduced **IMO ($\text{CH}_4 \ge$ 10 ppm)** for methane-constipation, and endorsed rifaximin. |
+| **ACG IBS Guideline (2021)** [@lacy_2021_acg_ibs] | Comprehensive GRADE guideline (Lacy et al.) | Positive Rome IV strategy, limited testing, Low-FODMAP, soluble fiber | Strongly endorsed **positive IBS diagnosis** (no routine colonoscopy $<$ 45 yr without alarms), **soluble fiber (psyllium)** over bran, and limited Low-FODMAP trials. |
+| **AGA IBS-D & IBS-C Guidelines (2022)** [@lembo_2022_aga_ibsd; @chang_2022_aga_ibsc] | Separate subtype-focused GRADE guidelines (Lembo / Chang) | Subtype-specific pharmacotherapy recommendations | Strong recommendation for **linaclotide** in IBS-C; conditional support for rifaximin, eluxadoline, loperamide, and TCAs in IBS-D; recommended **against SSRIs in IBS-D**. |
+| **ACG Celiac Disease Guideline (2023)** [@rubio_tapia_2023_celiac] | Updated GRADE guideline (Rubio-Tapia et al.) | tTG-IgA + Total IgA, biopsy confirmation, PCV20, GFD monitoring | Reinforced **gluten-containing diet** during testing, routine duodenal biopsy confirmation in adults, **pneumococcal vaccination**, and seronegative mimic workup. |
+| **ATLANTIS Trial (Lancet 2023)** [@ford_2023_atlantis] | 463 primary-care IBS patients, pragmatic double-blind RCT (UK) | **Low-dose titrated Amitriptyline (10--30 mg QHS)** vs. placebo $\times$ 6 mo | Reduced IBS-SSS by **$-27.0$ points** ($p=0.0079$) with high tolerability; cemented low-dose amitriptyline as an accessible, inexpensive BPJS-ready IBS standard. |
+
+### Key Clinical Controversies
+
+1. **Lactulose vs. Glucose Breath Testing for SIBO:** Although lactulose is widely used because it reaches the distal ileum, **rapid orocecal transit** frequently delivers lactulose to the cecum in under 90 minutes, generating **high false-positive SIBO rates** compared with the **glucose breath test** (which is absorbed in the proximal small bowel and offers higher specificity, though lower sensitivity for distal ileal SIBO) [@pimentel_2020_sibo]. Clinicians should interpret borderline lactulose tests cautiously in patients with rapid transit.
+2. **Non-Celiac Gluten Sensitivity (NCGS) vs. Fructan (FODMAP) Intolerance:** Many patients who report dramatic symptom relief on a gluten-free diet despite negative celiac serology and normal duodenal histology actually react not to gluten protein, but to **fructans**—fermentable oligosaccharides (FODMAPs) abundant in wheat, onions, and garlic. Double-blind crossover trials demonstrate that purified fructans reproduce bloating and pain far more consistently than purified gluten, making a structured Low-FODMAP reintroduction more rational than lifelong strict wheat avoidance.
+3. **Biopsy-Free Adult Celiac Diagnosis at tTG-IgA $\ge 10\times$ ULN:** While pediatric ESPGHAN guidelines permit a no-biopsy diagnosis when tTG-IgA exceeds $10\times$ the upper limit of normal with positive EMA-IgA, the **2023 ACG guideline still recommends confirmatory EGD with duodenal biopsies in adults** (unless endoscopy is contraindicated), because baseline histology establishes a reference standard if the patient later develops non-responsive or refractory celiac disease [@rubio_tapia_2023_celiac].
+4. **Role of Probiotics in IBS:** Despite heavy commercial marketing in Indonesia, both the ACG 2021 and AGA 2020 guidelines note that probiotic evidence in IBS is highly heterogeneous, strain-specific, and of low certainty—preventing a blanket recommendation for routine probiotic use in IBS [@lacy_2021_acg_ibs].
+
+### Four Core Clinical Decision Algorithms
+
+```{mermaid}
+%%| label: fig-alg-steatorrhea-localization
+%%| fig-cap: "Algorithm 1: Steatorrhea and malabsorption localization tree separating luminal EPI (solid-stool FE-1), mucosal celiac disease (tTG-IgA + Total IgA), and SIBO/tropical sprue/Whipple."
+flowchart LR
+    A["Steatorrhea / Weight Loss<br/>Micronutrient Panel (Fe, B12, Folate)"] --> B["Fecal Elastase-1<br/>SOLID Stool Only"]
+    A --> C["tTG-IgA + Total IgA<br/>(On Gluten Diet)"]
+    B -- "FE-1 <200 mcg/g" --> B1["Exocrine Pancreatic Insufficiency<br/>CT/MRCP + PERT Chapter"]
+    C -- "Positive" --> C1["EGD + 4-6 Duodenal Biopsies<br/>Celiac -> Lifelong GFD + PCV20"]
+    C -- "Negative" --> D["EGD + Biopsy / Breath Test / O&P<br/>SIBO (Low B12/High Folate),<br/>Tropical Sprue, Whipple, Giardia"]
+```
+
+```{mermaid}
+%%| label: fig-alg-celiac-gate
+%%| fig-cap: "Algorithm 2: Celiac disease diagnostic gate handling both gluten-consuming patients and patients already on an empiric gluten-free diet."
+flowchart LR
+    A["Suspected Celiac Disease"] --> B{"Currently Eating<br/>Gluten Daily?"}
+    B -- "Yes" --> C["tTG-IgA + Total IgA<br/>(If IgA Low -> DGP-IgG)"]
+    B -- "No (Already GFD)" --> D["HLA-DQ2 / HLA-DQ8<br/>Negative -> Celiac Ruled Out >99%"]
+    D -- "HLA Positive" --> E["Gluten Challenge 3-10 g/d<br/>x 2-8 wk -> Serology + Biopsy"]
+    C -- "Positive" --> F["EGD Duodenal Biopsy (Bulb+D2)<br/>Marsh 3 -> Lifelong GFD"]
+    C -- "Negative + Marsh 3" --> G["Seronegative Mimics<br/>Olmesartan, Tropical Sprue,<br/>Whipple, CVID, Giardia"]
+```
+
+```{mermaid}
+%%| label: fig-alg-sibo-imo
+%%| fig-cap: "Algorithm 3: SIBO and IMO breath-test diagnostic pathway and antibiotic selector integrating Indonesian BPJS alternatives and underlying motility correction."
+flowchart LR
+    A["Bloating, Gas, Steatorrhea<br/>Low B12 + High Folate / Stasis"] --> B["Glucose or Lactulose<br/>H2 / CH4 Breath Test"]
+    B -- "Delta H2 >=20 ppm <=90 min<br/>(H2-SIBO)" --> C["Rifaximin 550mg TID x14d<br/>(BPJS: Metro / Amox-Clav / Cipro)"]
+    B -- "CH4 >=10 ppm Any Time<br/>(Methane IMO)" --> D["Rifaximin + Neomycin<br/>or Metronidazole x14d"]
+    C --> E["Fix Root Cause<br/>Stop Unneeded PPI/Opioids<br/>Replete B12 + Prokinetic"]
+    D --> E
+```
+
+```{mermaid}
+%%| label: fig-alg-ibs-rome4
+%%| fig-cap: "Algorithm 4: Rome IV positive IBS diagnosis, alarm-feature colonoscopy gate, and subtype-directed therapy highlighting Indonesian BPJS ATLANTIS amitriptyline."
+flowchart LR
+    A["Rome IV Pain >=1d/wk x3mo<br/>Related to Defecation/Stool"] --> B{"Alarm Features?<br/>Age >=45-50, Blood, Wt Loss,<br/>Anemia, Nocturnal, FHx"}
+    B -- "Yes" --> C["Colonoscopy + Biopsies<br/>Exclude IBD, CRC, MC"]
+    B -- "No (Positive Strategy)" --> D["CBC, CRP, Calprotectin,<br/>Celiac Screen, Lactose Trial"]
+    D -- "IBS-D" --> E["Low-FODMAP + Psyllium<br/>Loperamide + Amitriptyline 10-30mg<br/>(Rifaximin / Cholestyramine)"]
+    D -- "IBS-C" --> F["Psyllium + PEG 3350<br/>Bisacodyl Rescue / SSRI<br/>(Linaclotide / Prucalopride)"]
+```
+
+---
+
+## Clinical Synthesis & Mastery {#sec-clinical-synthesis}
+
+### Five High-Yield Outpatient and Inpatient Cases
+
+::: {.callout-note collapse="true" title="Case 1 (Internal Medicine Clinic): Refractory Iron-Deficiency Anemia and Pruritic Elbows With 'Negative' tTG-IgA"}
+**Vignette:** A 33-year-old woman presents with 18 months of fatigue, mild postprandial bloating, and intensely itchy, symmetric papulovesicular blisters over both elbows and knees that she scratches into crusted erosions. Despite 6 months of oral ferrous sulfate, her Hb remains 9.4 g/dL (MCV 72 fL, ferritin 6 ng/mL). She consumes bread and noodles daily. Her primary clinic ordered an isolated tTG-IgA, which returned negative (1.1 U/mL). Repeat testing with **Total Serum IgA** reveals **Total IgA $<$ 5 mg/dL (severely low)**.
+
+**Clinical Reasoning & Management:**
+1. **Serologic Trap Identified:** The negative tTG-IgA is a **false negative caused by selective IgA deficiency** (present in 2--3% of celiac patients). Her symmetric pruritic elbow/knee vesicles are classic **dermatitis herpetiformis**, the cutaneous manifestation of celiac disease.
+2. **Confirmation:** Order **DGP-IgG and tTG-IgG** (both return strongly positive) and perform **EGD with 4--6 duodenal biopsies** (bulb + D2), which confirms **Marsh 3b villous atrophy**.
+3. **Definitive Therapy:** Initiate a **strict lifelong gluten-free diet** with dietitian counseling, check **G6PD** and start **oral Dapsone 50 mg/day** for rapid skin relief, administer IV iron (or replete once mucosa heals), check 25-OH vitamin D/DEXA BMD, and give **PCV20 pneumococcal vaccination**.
+:::
+
+::: {.callout-note collapse="true" title="Case 2 (Gastroenterology Ward): Severe Seronegative Villous Atrophy in a Hypertensive Man"}
+**Vignette:** A 66-year-old man is admitted for 6 months of profuse watery diarrhea, 14 kg unintentional weight loss, and recurrent hypokalemia ($\text{K}^+$ 2.5 mEq/L, Cr 1.6 mg/dL). His only chronic medication is **olmesartan 40 mg daily**, which he has taken uneventfully for hypertension for 2 years. EGD with duodenal biopsies shows severe **subtotal villous atrophy and intraepithelial lymphocytosis**. However, **tTG-IgA, DGP-IgG, Total IgA, and HLA-DQ2/DQ8 are all negative**, stool O&P/Giardia is negative, and a strict 2-month gluten-free diet produced zero relief.
+
+**Clinical Reasoning & Management:**
+1. **Diagnosis:** **Olmesartan-induced sprue-like enteropathy**—a delayed, immune-mediated drug enteropathy that histologically mimics celiac disease while remaining seronegative and GFD-refractory [@rubio_tapia_2012_olmesartan].
+2. **Definitive Action:** Immediately **discontinue olmesartan** and transition to an alternative antihypertensive (e.g., amlodipine or telmisartan/losartan). Replete IV potassium and fluids; diarrhea resolves dramatically within 1--2 weeks, with full histologic recovery of duodenal villi on follow-up.
+:::
+
+::: {.callout-note collapse="true" title="Case 3 (Internal Medicine Ward): 'Steroid-Refractory Seronegative Arthritis' Progressing to Diarrhea and Confusion"}
+**Vignette:** A 52-year-old man has been treated for 3 years for migratory, seronegative knee and ankle arthralgias with prednisone and methotrexate, yet his symptoms have worsened. Over the past 6 months, he developed chronic greasy diarrhea, 12 kg weight loss, diffuse skin hyperpigmentation, mesenteric lymphadenopathy on CT, and mild cognitive slowing. Vital signs: T $37.8^\circ$C, BP 108/68 mmHg. Labs show Hb 10.1 g/dL, albumin 2.5 g/dL, and lymphopenia. EGD with duodenal biopsy reveals blunted villi distended by **foamy macrophages packed with PAS-positive, diastase-resistant granules** (acid-fast Ziehl--Neelsen stain negative).
+
+**Clinical Reasoning & Management:**
+1. **Diagnosis:** **Whipple disease (*Tropheryma whipplei*)**, unmasked and accelerated by years of empiric immunosuppression for misdiagnosed "seronegative RA." Negative AFB staining rules out *Mycobacterium avium* complex (MAC).
+2. **Definitive Therapy:** Stop methotrexate and start CNS-penetrating induction with **Ceftriaxone 2 g IV once daily for 14 days**, immediately followed by **TMP-SMX 160/800 mg PO twice daily for 1 full year**. Monitor closely during the first few weeks for **IRIS** (fever/arthritis flare), which may require a short steroid taper while continuing antibiotics.
+:::
+
+::: {.callout-note collapse="true" title="Case 4 (Outpatient GI Clinic): Post-Surgical Bloating and the B12--Folate Paradox"}
+**Vignette:** A 61-year-old man who underwent partial small-bowel resection for trauma 8 years ago and has taken omeprazole 20 mg daily for 5 years presents with severe postprandial bloating, loud borborygmi, flatulence, and 4 greasy floating stools/day. Labs reveal Hb 10.8 g/dL, MCV 105 fL, **Vitamin B12 = 130 pg/mL (low)**, and **Serum Folate = 24 ng/mL (elevated)**. Fecal elastase-1 on a semi-solid sample is 420 $\mu$g/g (normal) and tTG-IgA is negative. A glucose hydrogen breath test shows a **38 ppm rise in $\text{H}_2$ at 60 minutes**.
+
+**Clinical Reasoning & Management:**
+1. **Diagnosis:** **Hydrogen-predominant Small Intestinal Bacterial Overgrowth (SIBO)** driven by post-surgical stasis/adhesions and chronic PPI-induced hypochlorhydria—classically signaled by **low B12 + high folate** and confirmed by $\Delta\text{H}_2 \ge$ 20 ppm within 90 minutes.
+2. **Management:** Prescribe **Rifaximin 550 mg PO TID $\times$ 14 days** (or **Metronidazole / Amoxicillin--clavulanate $\times$ 10--14 days** under BPJS constraints), **discontinue omeprazole** (no ongoing ulcer/GERD indication), and administer **Vitamin B12 1,000 $\mu$g IM** repletion.
+:::
+
+::: {.callout-note collapse="true" title="Case 5 (BPJS Outpatient Clinic): Positive Rome IV IBS-D Diagnosis and ATLANTIS Therapy"}
+**Vignette:** A 28-year-old female accountant presents with 1 year of recurrent crampy lower abdominal pain occurring 3 days/week, reliably relieved after defecation, accompanied by loose watery stools (Bristol Type 6) during workdays. She denies nocturnal awakening, rectal bleeding, weight loss, fever, or family history of IBD/CRC. Physical exam is normal. Baseline screening shows normal CBC, CRP $<2$ mg/L, **fecal calprotectin 18 $\mu$g/g**, and negative tTG-IgA (normal Total IgA). A 2-week lactose elimination trial only mildly reduced bloating.
+
+**Clinical Reasoning & Management:**
+1. **Diagnosis:** Meets **Rome IV criteria for IBS-D** with zero alarm features and normal limited screening. **Do NOT order a colonoscopy** [@lacy_2021_acg_ibs].
+2. **BPJS-Aligned Management:** Deliver empathetic positive reassurance explaining gut--brain visceral hypersensitivity; initiate **Psyllium 10--15 g/day** (soluble fiber) and a **3-phase Indonesian-adapted Low-FODMAP diet** (2--6 week elimination $\to$ reintroduction $\to$ personalization). For persistent cramping and urgency, start **low-dose Amitriptyline 10 mg PO QHS**, titrating up to 20--30 mg QHS per the **ATLANTIS trial** [@ford_2023_atlantis], with **loperamide** PRN.
+:::
+
+---
+
+### Ten-Domain Malabsorption, Celiac, SIBO, & IBS Safety Checklist
+
+1. **Regional Localization First:** Map iron/folate/calcium deficits to proximal small bowel (celiac/tropical sprue) and B12/bile-acid deficits to terminal ileum (Crohn/TB/resection).
+2. **Gluten-Containing Rule:** Never draw celiac serology or perform duodenal biopsy after months of an empiric gluten-free diet; use **HLA-DQ2/DQ8** first if already gluten-free.
+3. **Total IgA Co-Testing:** Always pair **Total Serum IgA** with **tTG-IgA** to catch the 2--3% of celiac patients with selective IgA deficiency ($\to$ reflex to DGP-IgG).
+4. **Seronegative Mimic Audit:** When Marsh 3 villous atrophy occurs with negative serology, explicitly exclude **Olmesartan, Tropical Sprue, Whipple disease, CVID, and Giardia**.
+5. **Solid-Stool FE-1 Rule:** Never diagnose EPI from a low Fecal Elastase-1 collected from liquid (Bristol 6--7) stool due to water dilution.
+6. **Celiac Preventive Bundle:** Pair lifelong GFD with dietitian referral, micronutrient repletion, baseline **DEXA BMD**, **PCV20 pneumococcal vaccine**, and 6--12 month tTG-IgA monitoring.
+7. **SIBO Breath-Test & Root-Cause Fix:** Apply ACG 2020 cutoffs ($\Delta\text{H}_2 \ge$ 20 ppm $\le$ 90 min; $\text{CH}_4 \ge$ 10 ppm any time) and deprescribe unnecessary PPIs/opioids alongside antibiotic therapy.
+8. **Indonesian Lactose First-Pass:** Screen for primary adult hypolactasia ($>80\%$ Indonesian adults) before escalating to expensive SIBO/IBS diagnostics.
+9. **Positive Rome IV & Low-FODMAP Stop-Date:** Avoid unnecessary colonoscopies in IBS patients $<45$ years without alarm features, prescribe **psyllium** (not wheat bran), and cap Low-FODMAP Phase 1 at 2--6 weeks.
+10. **Pharmacotherapy Guardrails:** Utilize **low-dose Amitriptyline (10--30 mg QHS -- ATLANTIS)** as a BPJS-ready IBS-D/pain cornerstone, and strictly ban **eluxadoline** in patients without a gallbladder, heavy alcohol users, or prior pancreatitis.
+
+---
+
+### Nine Board-Style Single-Best-Answer (SBA) Questions (ABIM / PAPDI)
+
+::: {.callout-note collapse="true" title="Question 1: Celiac Serology Trap in Selective IgA Deficiency"}
+A 29-year-old woman eating a regular gluten-containing diet presents with chronic fatigue, iron-deficiency anemia refractory to oral iron, and symmetric pruritic vesicles on both elbows. Labs show **tTG-IgA 0.9 U/mL (normal $<15$)** and **Total Serum IgA 3 mg/dL (normal 70--400)**. What is the most appropriate next step?
+
+A. Reassure the patient that celiac disease is excluded and diagnose IBS-D  
+B. Start a strict gluten-free diet immediately without further testing  
+C. Order DGP-IgG (and/or tTG-IgG) and proceed to EGD with 4--6 duodenal biopsies  
+D. Order a lactulose hydrogen breath test for SIBO  
+E. Prescribe oral budesonide 9 mg daily for microscopic colitis  
+
+**Correct Answer: C**
+
+* **Rationale:** **Selective IgA deficiency** (Total IgA $<7$ mg/dL) occurs in 2--3% of celiac patients and produces a **false-negative tTG-IgA**. The clinician must reflex to **IgG-based serology (DGP-IgG/tTG-IgG)** and obtain **duodenal biopsies (bulb + D2)** while the patient still eats gluten [@rubio_tapia_2023_celiac].
+* **Why other options are wrong:** (A) Falsely rules out celiac disease despite classic dermatitis herpetiformis and refractory IDA. (B) Starting GFD before biopsy prevents histologic confirmation. (D) SIBO does not cause dermatitis herpetiformis or isolated refractory iron deficiency. (E) Microscopic colitis causes chronic watery diarrhea in older adults, not pruritic elbow vesicles.
+:::
+
+::: {.callout-note collapse="true" title="Question 2: Patient Already on a Gluten-Free Diet"}
+A 35-year-old man has followed a strict gluten-free diet for 8 months on his own and asks whether he truly has celiac disease. His tTG-IgA and Total IgA are normal. What is the most appropriate initial test to exclude celiac disease without immediately provoking symptoms?
+
+A. Repeat tTG-IgA in 6 months  
+B. Perform EGD with duodenal biopsies today  
+C. Order HLA-DQ2 and HLA-DQ8 genotyping  
+D. Order fecal elastase-1  
+E. Order anti-endomysial IgA (EMA-IgA)  
+
+**Correct Answer: C**
+
+* **Rationale:** **HLA-DQ2/DQ8 genotyping** is independent of dietary gluten intake and carries a **negative predictive value $>99\%$**; if negative, celiac disease is permanently excluded without requiring a gluten challenge [@rubio_tapia_2023_celiac].
+* **Why other options are wrong:** (A) and (E) Both tTG-IgA and EMA-IgA normalize on a GFD and remain falsely negative. (B) Duodenal villi heal during 8 months of GFD, yielding false-negative histology. (D) Fecal elastase-1 evaluates pancreatic exocrine function, not celiac disease.
+:::
+
+::: {.callout-note collapse="true" title="Question 3: Seronegative Villous Atrophy in a Hypertensive Patient"}
+A 64-year-old man taking olmesartan for 3 years presents with 5 months of profuse watery diarrhea, 12 kg weight loss, and hypokalemia. Duodenal biopsy shows subtotal villous atrophy, but tTG-IgA, DGP-IgG, and HLA-DQ2/DQ8 are negative, and a GFD failed. What is the most appropriate management?
+
+A. Start oral budesonide 9 mg daily for refractory celiac disease  
+B. Discontinue olmesartan and switch to an alternative antihypertensive class  
+C. Start ceftriaxone IV for 14 days followed by TMP-SMX for 1 year  
+D. Start doxycycline plus folic acid for 6 months  
+E. Start azathioprine and prednisone for autoimmune enteropathy  
+
+**Correct Answer: B**
+
+* **Rationale:** Severe diarrhea, weight loss, and **seronegative duodenal villous atrophy** after months/years of **olmesartan** is diagnostic of **olmesartan-induced sprue-like enteropathy**, which resolves completely upon stopping the drug [@rubio_tapia_2012_olmesartan].
+* **Why other options are wrong:** (A) and (E) Unnecessary immunosuppression for a reversible drug-induced enteropathy. (C) Whipple disease requires PAS-positive foamy macrophages, not olmesartan exposure. (D) Tropical sprue is not the primary cause when olmesartan exposure explains the presentation.
+:::
+
+::: {.callout-note collapse="true" title="Question 4: Tropical Sprue vs. Celiac Disease"}
+A 44-year-old Indonesian man living in rural Sumatra presents with 7 months of greasy chronic diarrhea, glossitis, and 8 kg weight loss. Labs show Hb 8.9 g/dL, **MCV 112 fL**, **folate 1.8 ng/mL (low)**, and **Vitamin B12 110 pg/mL (low)**. Celiac serologies and stool parasites are negative; duodenal biopsy shows blunted villi. What is the most effective therapy?
+
+A. Strict lifelong gluten-free diet  
+B. Doxycycline 100 mg PO daily (or tetracycline 250 mg QID) plus folic acid 5 mg/day for 3--6 months (plus B12 repletion)  
+C. Rifaximin 550 mg TID for 14 days alone  
+D. Oral vancomycin 125 mg QID for 10 days  
+E. Pancreatic enzyme replacement therapy (PERT)  
+
+**Correct Answer: B**
+
+* **Rationale:** Chronic steatorrhea, **megaloblastic anemia (combined low folate + low B12)**, and seronegative villous blunting in a tropical Asia resident define **tropical sprue**, cured by **tetracycline/doxycycline + folic acid for 3--6 months** [@harrison_2022].
+* **Why other options are wrong:** (A) Tropical sprue does not respond to a GFD. (C) Short-course rifaximin treats SIBO (where folate is *elevated*, not low). (D) Oral vancomycin treats *C. difficile*. (E) PERT treats EPI, which does not cause villous blunting or combined folate/B12 deficiency.
+:::
+
+::: {.callout-note collapse="true" title="Question 5: Whipple Disease Diagnosis and Induction"}
+A 54-year-old man with 4 years of migratory seronegative arthralgias (unresponsive to steroids) develops chronic diarrhea, 10 kg weight loss, and mild cognitive decline. Duodenal biopsy reveals lamina propria expansion by **PAS-positive, diastase-resistant foamy macrophages** (Ziehl--Neelsen AFB stain negative). What is the recommended first-line regimen?
+
+A. Oral doxycycline + folic acid for 3 months  
+B. IV ceftriaxone 2 g daily for 14 days, followed by oral TMP-SMX DS BID for 1 year  
+C. Clarithromycin + ethambutol for 12 months  
+D. Oral budesonide 9 mg daily for 8 weeks  
+E. Oral metronidazole 500 mg TID for 10 days  
+
+**Correct Answer: B**
+
+* **Rationale:** Migratory arthralgias + chronic diarrhea + CNS decline + **PAS-positive, AFB-negative foamy macrophages** are pathognomonic for **Whipple disease (*Tropheryma whipplei*)**, requiring CNS-penetrating **IV ceftriaxone $\times$ 14 days** followed by **TMP-SMX $\times$ 1 year** [@harrison_2022].
+* **Why other options are wrong:** (A) Regimen for tropical sprue, not Whipple disease. (C) Regimen for disseminated MAC (which is **AFB-positive**). (D) Treats microscopic colitis. (E) Inadequate for *T. whipplei* and lacks CNS eradication.
+:::
+
+::: {.callout-note collapse="true" title="Question 6: SIBO Biochemical Paradox and Breath Testing"}
+A 59-year-old woman with systemic sclerosis (scleroderma) and chronic PPI use develops severe postprandial bloating and greasy stools. Labs show **Vitamin B12 135 pg/mL (low)** and **Serum Folate 23 ng/mL (high)**. A glucose breath test demonstrates a **28 ppm rise in hydrogen at 60 minutes** and methane 3 ppm throughout. Which diagnosis and treatment are most appropriate?
+
+A. Methane-predominant IMO; rifaximin plus neomycin  
+B. Hydrogen-predominant SIBO; rifaximin 550 mg TID $\times$ 14 days (or BPJS alternative) + B12 repletion + PPI review  
+C. Celiac disease; lifelong gluten-free diet  
+D. Exocrine pancreatic insufficiency; high-dose PERT  
+E. Terminal ileal Crohn disease; infliximab  
+
+**Correct Answer: B**
+
+* **Rationale:** Systemic sclerosis impairs the migrating motor complex, causing **H2-predominant SIBO**—evidenced by **low B12 + elevated bacterial-synthesized folate** and $\Delta\text{H}_2 \ge$ 20 ppm within 90 minutes [@pimentel_2020_sibo]. Treat with **rifaximin** (or metronidazole/amoxicillin--clavulanate in BPJS), B12 repletion, and PPI deprescribing.
+* **Why other options are wrong:** (A) Methane is $<10$ ppm (not IMO). (C) Celiac disease causes *low* folate and iron, not elevated folate. (D) EPI does not produce an early breath $\text{H}_2$ surge or elevated folate. (E) Terminal ileal Crohn lowers B12 without generating an early 60-minute glucose breath $\text{H}_2$ peak.
+:::
+
+::: {.callout-note collapse="true" title="Question 7: Fecal Elastase-1 Dilution Pitfall"}
+A 42-year-old woman with 4 months of watery diarrhea (Bristol Type 7) has a spot **Fecal Elastase-1 (FE-1)** collected from a liquid stool sample that returns **130 $\mu$g/g**. CT abdomen shows a completely normal pancreas without calcifications or ductal dilation. What is the best interpretation?
+
+A. Confirm moderate EPI and start lifelong PERT immediately  
+B. Likely false-positive low FE-1 caused by watery stool dilution; repeat FE-1 only on a formed/semi-solid stool and evaluate watery diarrhea causes  
+C. Diagnose chronic pancreatitis and schedule ERCP  
+D. Diagnose celiac disease and start a gluten-free diet  
+E. Diagnose Whipple disease  
+
+**Correct Answer: B**
+
+* **Rationale:** **Fecal Elastase-1** is measured as a concentration ($\mu$g/g stool); liquid Bristol 7 stool dilutes normal elastase below 200 $\mu$g/g, creating a classic **false-positive EPI** result [@PK_2018].
+* **Why other options are wrong:** (A) and (C) Unjustified lifelong PERT or invasive ERCP with a normal pancreas on CT and diluted specimen. (D) and (E) Low FE-1 does not diagnose celiac or Whipple disease.
+:::
+
+::: {.callout-note collapse="true" title="Question 8: ATLANTIS Evidence for IBS-D Neuromodulation"}
+A 31-year-old woman with confirmed Rome IV IBS-D (normal CBC, CRP, fecal calprotectin 15 $\mu$g/g, negative celiac serology, no alarm features) continues to have bothersome abdominal cramping and loose stools despite psyllium and a 3-phase Low-FODMAP diet. She asks for an affordable BPJS-covered medication with strong Phase 3 RCT evidence. Which is best?
+
+A. Fluoxetine 20 mg PO daily  
+B. Low-dose Amitriptyline 10 mg PO at bedtime, titrated up to 20--30 mg as tolerated  
+C. Wheat bran 25 g PO daily  
+D. Repeat colonoscopy with random biopsies  
+E. Lactulose 30 mL PO daily  
+
+**Correct Answer: B**
+
+* **Rationale:** The **ATLANTIS Phase 3 RCT (Lancet 2023)** proved that **low-dose titrated amitriptyline (10--30 mg QHS)** significantly reduces global IBS severity and abdominal pain while slowing transit in IBS-D—and is universally available on Indonesia's BPJS formulary [@ford_2023_atlantis].
+* **Why other options are wrong:** (A) SSRIs are recommended *against* in IBS-D [@lembo_2022_aga_ibsd]. (C) Insoluble wheat bran worsens IBS bloating and pain. (D) Routine colonoscopy is unnecessary in a 31-year-old without alarm features. (E) Lactulose is an osmotic laxative that worsens IBS-D and bloating.
+:::
+
+::: {.callout-note collapse="true" title="Question 9: Eluxadoline Contraindication in IBS-D"}
+A 49-year-old woman with refractory IBS-D who underwent laparoscopic **cholecystectomy** 4 years ago for gallstones asks to start **eluxadoline 100 mg twice daily**. Why must eluxadoline be avoided in this patient?
+
+A. High risk of ischemic colitis  
+B. High risk of sphincter of Oddi spasm and acute pancreatitis in patients without a gallbladder  
+C. High risk of *Clostridioides difficile* infection  
+D. Complete lack of efficacy in female patients  
+E. Severe QTc prolongation  
+
+**Correct Answer: B**
+
+* **Rationale:** **Eluxadoline** (a mixed $\mu$/$\kappa$-opioid agonist and $\delta$-opioid antagonist) is **strictly contraindicated in patients without a gallbladder**, heavy alcohol users ($>3$ drinks/day), or those with prior pancreatitis due to **sphincter of Oddi spasm precipitating acute pancreatitis** [@lembo_2022_aga_ibsd].
+* **Why other options are wrong:** (A) Ischemic colitis is the hallmark boxed warning of **alosetron**, not eluxadoline. (C) Eluxadoline does not cause CDI. (D) Eluxadoline is active in both sexes (with an intact gallbladder). (E) QTc prolongation is a concern with TCAs/macrolides, not eluxadoline.
+:::
+
+---
+
+### Core Textbooks & Clinical Guidelines Reference Matrix
+
+: Foundational Textbooks and International Clinical Guidelines for Malabsorption, Celiac Disease, SIBO, and IBS. {#tbl-core-malabs-refs .striped .hover tbl-colwidths="[26,22,52]"}
+
+| Reference / Guideline | Year / Edition | Core Clinical Scope & Utility |
+| :--- | :--- | :--- |
+| **ACG Celiac Disease Guideline** [@rubio_tapia_2023_celiac] | 2023 | Gold-standard tTG-IgA + Total IgA testing rules, gluten-containing diet mandate, adult duodenal biopsy, DEXA, and PCV20 vaccination. |
+| **ACG SIBO Clinical Guideline** [@pimentel_2020_sibo] | 2020 | Standardized $\text{H}_2$/$\text{CH}_4$ breath-test thresholds, IMO definition, and rifaximin/combination antibiotic protocols. |
+| **ACG & AGA IBS Guidelines** [@lacy_2021_acg_ibs; @lembo_2022_aga_ibsd; @chang_2022_aga_ibsc] | 2021--2022 | Positive Rome IV diagnostic strategy, soluble fiber/Low-FODMAP evidence, and subtype-directed IBS-D and IBS-C pharmacotherapy. |
+| **ATLANTIS Trial (The Lancet)** [@ford_2023_atlantis] | 2023 | Landmark pragmatic Phase 3 RCT establishing low-dose titrated amitriptyline (10--30 mg QHS) as an effective, low-cost second-line IBS therapy. |
+| **Rome IV Bowel Disorders** [@lacy_2016_rome4] | 2016 | Definitive diagnostic criteria for IBS subtypes, functional diarrhea, and disorders of gut--brain interaction. |
+| **Harrison's Principles of Internal Medicine** [@harrison_2022] | 21st ed. (2022) | Mechanistic pathophysiology of regional small-bowel absorption, tropical sprue, Whipple disease, and lymphatic malabsorption. |
+
+::: {.callout-tip title="Dual Coding & Spaced Repetition Mastery Plan"}
+To cement this chapter for PAPDI/ABIM board examinations and outpatient GI clinics:
+
+* **Day 1 (Visual Encoding):** Redraw the **Regional Small-Bowel Absorption Map** (@fig-regional-absorption-map) and the **SIBO/IMO Breath-Test Curves** (@fig-breath-test-curves) from memory on a blank sheet.
+* **Day 3 (Active Clinical Recall):** Recite the 5 Visual Mnemonics (*GLUTEN-A-4*, *O-T-W-C-G*, *Bacteria Eat B12/Bake Folate*, *20 in 90 / 10 Anytime*, *No Gallbladder/Booze/Pancreatitis*) and write out the **ATLANTIS 10 $\to$ 20 $\to$ 30 mg** amitriptyline counseling script.
+* **Day 7 & Day 21 (Spaced Retrieval):** Re-attempt all 9 SBA questions above, explicitly explaining why each of the 4 distractors is incorrect before revealing the key.
+:::
