@@ -1,0 +1,869 @@
+# Sepsis and Septic Shock in the ICU: Surviving Sepsis Campaign 2021, Hour-1 Bundle, Fluid-vs-Vasopressor Strategy (CLOVERS/CLASSIC), Adjunctive Steroids, and Tropical Sepsis Mimics {#sec-sepsis-septic-shock}
+
+::: {.callout-note title="Four Hour-1 Emergency Questions at the Bedside of Suspected Sepsis"}
+Before ordering another liter of fluid or waiting for a complete microbiology panel, answer four time-critical questions within the first 60 minutes:
+
+1. **Septic Shock / Definite Sepsis (<1 Hour) vs. Possible Sepsis Without Shock ($\le$ 3-Hour Gate):** Is the patient hypotensive or clearly septic (mandating **broad-spectrum IV antimicrobials within 1 hour**), or hemodynamically stable with diagnostic uncertainty (permitting a **rapid $\le$ 3-hour workup** to exclude non-infectious mimics)? Have **2 sets of blood cultures** been drawn without delaying antimicrobial infusion beyond 45 minutes?
+2. **Emergent Source Control (<6--12 Hours):** Is there an anatomical reservoir of infection that antibiotics alone will *never* cure---such as an obstructed infected ureteral stone, perforated viscus, ascending cholangitis, necrotizing soft-tissue infection, thoracic empyema, or infected central venous catheter---requiring immediate surgical, urologic, or interventional radiology activation?
+3. **Balanced Fluids, Fluid Tolerance, and Early Peripheral Norepinephrine:** Have we selected a **balanced crystalloid** (Lactated Ringer's or Plasma-Lyte) titrated dynamically to **fluid tolerance** rather than a blind 3-liter bolus, initiated **early peripheral norepinephrine** when hypotension persists, and strictly banned **hydroxyethyl starch (HES)** and **high-dose IV Vitamin C**?
+4. **Refractory Escalation and Tropical Sepsis Mimics:** Once norepinephrine reaches **$\ge$ 0.25 mcg/kg/min**, have we escalated to **fixed-dose vasopressin (0.03 U/min) plus IV hydrocortisone 200 mg/day** ($\pm$ fludrocortisone), and---in Indonesian EDs and ICUs---actively screened for **melioidosis, severe dengue, severe *Plasmodium falciparum* malaria, Weil's disease, or typhoid perforation**?
+:::
+
+---
+
+## Immunopathological Foundations of Dysregulated Host Response, Endothelial Glycocalyx Shedding, and Vasoplegia {#sec-sepsis-immunopath}
+
+Sepsis is not merely an invasive infection; it is a catastrophic failure of host homeostatic control. Under the **Sepsis-3 International Consensus Definitions** [@singer_2016], **sepsis** is defined as life-threatening organ dysfunction caused by a dysregulated host response to infection, operationalized clinically as an acute increase in the Sequential Organ Failure Assessment (SOFA) score of **$\Delta\text{SOFA} \ge$ 2 points** (conferring an in-hospital mortality risk of approximately 10% in general hospital populations). The outdated term "severe sepsis" was retired as redundant. **Septic shock** represents a profound circulatory and cellular-metabolic subset of sepsis characterized by persistent hypotension requiring **vasopressors to maintain a mean arterial pressure (MAP) $\ge$ 65 mmHg AND a serum lactate $>$ 2 mmol/L** despite adequate volume resuscitation---a clinical state carrying an in-hospital mortality exceeding **40%** [@singer_2016; @evans_2021].
+
+Although Sepsis-3 originally proposed the bedside **quick SOFA (qSOFA)** score (respiratory rate $\ge$ 22 breaths/min, altered mentation with GCS $<$ 15, systolic BP $\le$ 100 mmHg) to flag high-risk ward and ED patients, subsequent large prospective validations revealed a critical flaw: while qSOFA $\ge$ 2 is highly specific for mortality, its **sensitivity for early sepsis is unacceptably low (27%--53%)**, missing up to half of patients who subsequently deteriorate into shock. Consequently, the **Surviving Sepsis Campaign (SSC) 2021 guidelines issue a strong recommendation *against* using qSOFA as a single screening tool** compared with **NEWS2, MEWS, SIRS, or structured clinical evaluation** [@evans_2021]. In daily clinical practice, qSOFA should be regarded as a late warning sign of imminent collapse, never as a rule-out screen.
+
+### Simultaneous Hyperinflammation, Immunothrombosis, and Immunoparalysis
+
+The biological cascade of sepsis begins when invading microbes release **pathogen-associated molecular patterns (PAMPs)**---such as Gram-negative lipopolysaccharide (LPS) or Gram-positive peptidoglycan---while injured host cells simultaneously shed **damage-associated molecular patterns (DAMPs)** such as HMGB1 and mitochondrial DNA. Binding of PAMPs and DAMPs to pattern-recognition receptors---principally **Toll-like receptor 4 (TLR4)** on macrophages, neutrophils, and endothelial cells---activates nuclear factor kappa-B (**NF-$\kappa$B**), unleashing a storm of early proinflammatory cytokines including **tumor necrosis factor-alpha (TNF-$\alpha$)**, **interleukin-1 beta (IL-1$\beta$)**, and **interleukin-6 (IL-6)** [@harrison_2022].
+
+Rather than progressing linearly from hyperinflammation to recovery, human sepsis triggers two opposing arms simultaneously:
+
+- **Hyperinflammation and Immunothrombosis:** Activated neutrophils extrude chromatin-and-protease webs termed **neutrophil extracellular traps (NETosis)** designed to ensnare bacteria. Combined with endothelial tissue factor expression, depletion of natural anticoagulants (antithrombin, activated protein C), and plasminogen activator inhibitor-1 (PAI-1)-mediated fibrinolytic shutdown, NETosis generates widespread **microvascular immunothrombosis**. This heterogeneous plugging of capillary beds creates microcirculatory shunting and cellular dysoxia even after global blood pressure is restored [@marino].
+- **Concurrent T-Cell Immunoparalysis:** Within hours of onset, massive apoptosis of CD4^+^/CD8^+^ T lymphocytes, B cells, and dendritic cells occurs alongside marked downregulation of monocyte **HLA-DR** expression and upregulation of inhibitory checkpoints (PD-1/PD-L1). This early **immunoparalysis** explains why ICU survivors of initial septic shock frequently succumb during weeks 2--3 to secondary nosocomial infections (*Acinetobacter*, *Pseudomonas*, *Candida*, or cytomegalovirus reactivation).
+
+### Endothelial Glycocalyx Shedding and the Peril of Unchecked Fluid Boluses
+
+Lining the luminal surface of every healthy capillary is the **endothelial glycocalyx**, a fragile, negatively charged, 0.5--2.0 $\mu$m gel layer composed of membrane-bound proteoglycans (syndecan-1, glypican), heparan sulfate glycosaminoglycans, and bound plasma albumin. Under the **revised Starling principle** [@woodcock_2012], the oncotic gradient that opposes fluid filtration acts across this subglycocalyx space rather than across the entire interstitial matrix; importantly, intact capillaries do *not* meaningfully reabsorb interstitial fluid back into the venular end.
+
+In sepsis, TNF-$\alpha$, reactive oxygen species, heparanase, and matrix metalloproteinases rapidly cleave the glycocalyx, exposing bare intercellular junctions and causing massive **capillary leak**. Crucially, **rapid high-volume crystalloid boluses further accelerate glycocalyx destruction**: acute atrial stretch releases **atrial natriuretic peptide (ANP)**, which directly sheds syndecan-1 and increases vascular permeability [@woodcock_2012]. Once the glycocalyx is stripped, over 80%--95% of infused isotonic crystalloid extravasates into the interstitium within hours, driving alveolar flooding, bowel wall edema, elevated intra-abdominal pressure, and renal capsular congestion ("renal compartment syndrome") that worsens acute kidney injury (AKI) rather than curing it [@marino].
+
+### Pathogenesis of Refractory Vasoplegia and Septic Cardiomyopathy
+
+Septic hypotension is fundamentally a disorder of vascular smooth muscle failure (**vasoplegia**) compounded by relative hypovolemia and myocardial depression. Three converging molecular mechanisms render arterioles hyporesponsive to endogenous and exogenous catecholamines:
+
+1. **Inducible Nitric Oxide Synthase (iNOS) Induction:** Inflammatory cytokines massively upregulate vascular **iNOS**, generating sustained, supraphysiologic quantities of **nitric oxide (NO)**. NO activates soluble guanylyl cyclase, elevating intracellular cyclic GMP (cGMP) and forcing relentless smooth muscle relaxation.
+2. **ATP-Sensitive Potassium ($K_{\text{ATP}}$) Channel Activation:** Intracellular acidosis, tissue hypoxia, and excess NO open vascular smooth muscle **$K_{\text{ATP}}$ channels**. Potassium efflux hyperpolarizes the cell membrane, closing voltage-gated L-type calcium channels and blocking calcium entry required for vasoconstriction---even when $\alpha_1$-adrenergic receptors are saturated with high-dose norepinephrine.
+3. **Neuroendocrine Exhaustion (Vasopressin Depletion & CIRCI):** While plasma arginine vasopressin initially surges during early hypotension, neurohypophyseal stores become rapidly depleted within hours, creating **relative vasopressin deficiency**. Simultaneously, $\alpha_1$-adrenergic receptors undergo phosphorylation and downregulation, while cytokine-mediated suppression of the hypothalamic-pituitary-adrenal (HPA) axis and peripheral glucocorticoid receptor resistance produce **critical illness-related corticosteroid insufficiency (CIRCI)**.
+
+Beyond the vasculature, approximately 40%--60% of patients with septic shock develop **reversible septic cardiomyopathy** within the first 48 hours. Driven by circulating myocardial depressant factors (TNF-$\alpha$, IL-1$\beta$, NO, peroxynitrite) and mitochondrial dysfunction rather than epicardial coronary occlusion, this syndrome manifests as acute biventricular systolic and/or diastolic dysfunction with paradoxical ventricular dilation. Remarkably, because the myocytes remain structurally viable, ejection fraction typically returns completely to baseline within 7--10 days if the patient survives the shock state. (Macrocirculatory $DO_2/VO_2$ coupling, bedside RUSH POCUS assessment, and peripheral perfusion monitoring via capillary refill time and $\text{P(v-a)CO}_2$ gap are detailed in the dedicated hemodynamic monitoring chapter.)
+
+```{r}
+#| label: fig-sepsis-abx-delay
+#| fig-cap: "Relationship between antimicrobial delay and in-hospital mortality in septic shock versus non-shock sepsis, illustrating the Surviving Sepsis Campaign (SSC) 2021 two-tier timing gate: immediate IV antimicrobials within 1 hour for septic shock or definite sepsis, versus a time-limited diagnostic window of up to 3 hours for possible sepsis without shock to exclude non-infectious mimics. Adapted conceptually from Kumar et al. and SSC 2021 guidelines."
+#| fig-width: 8.5
+#| fig-height: 4.8
+#| echo: false
+
+op <- par(mar = c(4.6, 4.6, 3.2, 1.5), bg = "white", las = 1)
+
+hours <- seq(0, 12, by = 0.25)
+mort_shock <- 100 * (1 - 0.80 * exp(-0.145 * hours))
+mort_nonshock <- ifelse(hours <= 3, 12 + 1.2 * hours, 15.6 + 3.2 * (hours - 3))
+
+plot(hours, mort_shock, type = "n", xlim = c(0, 12), ylim = c(0, 100),
+     xlab = "Time from Recognition / Hypotension Onset to Effective IV Antimicrobials (Hours)",
+     ylab = "Estimated In-Hospital Mortality (%)",
+     main = "Antimicrobial Delay vs. Mortality & SSC 2021 Two-Tier Timing Gate",
+     cex.main = 1.08, cex.lab = 0.95, cex.axis = 0.9, xaxt = "n")
+axis(1, at = seq(0, 12, by = 1), cex.axis = 0.9)
+
+# SSC 2021 Timing Gate Zones
+rect(0, 0, 1, 100, col = rgb(0.85, 0.18, 0.18, 0.15), border = NA)
+rect(1, 0, 3, 100, col = rgb(0.95, 0.68, 0.10, 0.16), border = NA)
+
+# Subtle horizontal grid
+abline(h = seq(20, 80, by = 20), col = "gray88", lty = 3)
+abline(v = c(1, 3), col = c("#B22222", "#B8860B"), lty = 2, lwd = 1.4)
+
+# Mortality curves
+lines(hours, mort_shock, col = "#B22222", lwd = 3.2)
+lines(hours, mort_nonshock, col = "#1B4F72", lwd = 2.6, lty = 1)
+
+# Key data markers
+pts_h <- c(0.5, 1, 3, 6, 12)
+pts_y <- 100 * (1 - 0.80 * exp(-0.145 * pts_h))
+points(pts_h, pts_y, pch = 19, col = "#B22222", cex = 1.1)
+text(pts_h, pts_y + c(5, 5, 5, 5, 5),
+     labels = paste0(round(pts_y), "%"),
+     col = "#8B0000", cex = 0.82, font = 2)
+
+# Gate labels
+text(0.5, 95, "<1h\nSHOCK", col = "#8B0000", cex = 0.78, font = 2)
+text(2.0, 95, "1--3h RAPID EVAL\n(Non-Shock)", col = "#8B6508", cex = 0.78, font = 2)
+
+# Clinical annotations
+arrows(4.8, 76, 2.2, 43, length = 0.08, col = "#B22222", lwd = 1.3)
+text(6.9, 80, "~7%--8% hourly mortality rise\nwith delayed effective Abx in shock",
+     col = "#8B0000", cex = 0.82, font = 3)
+
+arrows(6.8, 12, 2.3, 14.5, length = 0.08, col = "#1B4F72", lwd = 1.3)
+text(8.8, 10, "Flat early slope in stable non-shock:\n3h window prevents Abx overuse",
+     col = "#1B4F72", cex = 0.82, font = 3)
+
+legend("bottomright",
+       legend = c("Septic Shock / Definite Sepsis (<1h Gate)",
+                  "Possible Sepsis WITHOUT Shock (<=3h Eval Gate)"),
+       col = c("#B22222", "#1B4F72"),
+       lwd = c(3.2, 2.6), bg = "white", cex = 0.82, box.col = "gray75")
+
+par(op)
+```
+
+```{r}
+#| label: fig-sepsis-vasopressor-ladder
+#| fig-cap: "Stepwise ICU bedside escalation ladder for septic shock vasopressors, adjunctive corticosteroids, inotropes, and refractory rescue therapies calibrated to norepinephrine (NE) dose equivalents (mcg/kg/min). When IV vasopressin is unavailable (common in regional Indonesian hospitals), escalate directly from NE >= 0.25 mcg/kg/min to IV hydrocortisone plus epinephrine or dobutamine."
+#| fig-width: 8.8
+#| fig-height: 4.9
+#| echo: false
+
+op <- par(mar = c(4.6, 1.2, 3.3, 1.2), bg = "white")
+
+plot(0, 0, type = "n", xlim = c(0, 0.78), ylim = c(0.4, 5.8),
+     xlab = "Norepinephrine (NE) Dose Equivalent (mcg/kg/min) [Target MAP >= 65 mmHg]",
+     ylab = "", yaxt = "n", xaxt = "n",
+     main = "Septic Shock Bedside Escalation Ladder: Vasopressors & Adjunctive Steroids",
+     cex.main = 1.06, cex.lab = 0.94, bty = "n")
+
+axis(1, at = seq(0, 0.75, by = 0.05),
+     labels = sprintf("%.2f", seq(0, 0.75, by = 0.05)), cex.axis = 0.82)
+
+# Shaded refractory zone
+rect(0.25, 0.45, 0.50, 5.6, col = rgb(0.96, 0.76, 0.26, 0.14), border = NA)
+rect(0.50, 0.45, 0.78, 5.6, col = rgb(0.85, 0.22, 0.22, 0.12), border = NA)
+
+# Vertical threshold gates
+abline(v = 0.25, col = "#C0392B", lty = 2, lwd = 1.8)
+abline(v = 0.50, col = "#7B241C", lty = 2, lwd = 1.6)
+
+# Tier 1: Norepinephrine
+rect(0.01, 0.72, 0.76, 1.38, col = "#1F4E79", border = "#102A43", lwd = 1.2)
+text(0.025, 1.05, "TIER 1: Norepinephrine (First-Line) -- Early peripheral IV safe temporarily; titrate to MAP >= 65 mmHg",
+     col = "white", adj = 0, cex = 0.82, font = 2)
+
+# Tier 2: Vasopressin
+rect(0.25, 1.68, 0.76, 2.34, col = "#117A65", border = "#0B5345", lwd = 1.2)
+text(0.262, 2.01, "TIER 2: Add Vasopressin 0.03 U/min FIXED (No titration) -- Spare catecholamine toxicity",
+     col = "white", adj = 0, cex = 0.80, font = 2)
+
+# Tier 3: Hydrocortisone +/- Fludrocortisone
+rect(0.25, 2.64, 0.76, 3.30, col = "#B9770E", border = "#7E5109", lwd = 1.2)
+text(0.262, 2.97, "TIER 3: IV Hydrocortisone 50 mg q6h (200 mg/d) +/- Fludrocortisone 50 mcg/d (if NE >= 0.25 for >= 4h)",
+     col = "white", adj = 0, cex = 0.77, font = 2)
+
+# Tier 4: Epinephrine or Dobutamine
+rect(0.45, 3.60, 0.76, 4.26, col = "#C0392B", border = "#78281F", lwd = 1.2)
+text(0.462, 3.93, "TIER 4: Epinephrine (3rd Pressor) OR\nDobutamine (if Septic Cardiomyopathy)",
+     col = "white", adj = 0, cex = 0.76, font = 2)
+
+# Tier 5: Refractory Rescue
+rect(0.55, 4.56, 0.76, 5.22, col = "#6C3483", border = "#4A235A", lwd = 1.2)
+text(0.562, 4.89, "TIER 5: Angiotensin II /\nMethylene Blue / BICAR-ICU",
+     col = "white", adj = 0, cex = 0.75, font = 2)
+
+# Threshold annotations at top
+text(0.25, 5.52, "KEY GATE: NE >= 0.25 mcg/kg/min\n(= 11.25 mL/h of 4mg/50mL in 60-kg adult)",
+     col = "#922B21", cex = 0.78, font = 2, pos = 4)
+text(0.01, 4.55, "BPJS / Regional ICU Pearl:\nIf IV Vasopressin is unavailable,\nescalate directly from NE >= 0.25\nto IV Hydrocortisone 50 mg q6h\n+ Epinephrine (or Dobutamine).",
+     col = "#2C3E50", cex = 0.76, adj = 0, font = 3)
+
+# Re-audit callout box on left
+rect(0.005, 1.72, 0.23, 3.25, col = "#F4F6F7", border = "#ABB2B9", lty = 1)
+text(0.015, 2.48, "At NE >= 0.25, ALWAYS re-audit:\n1. Missed source control?\n2. Wrong Abx / Melioidosis?\n3. Septic cardiomyopathy?\n4. Severe acidosis (pH <= 7.20)?",
+     col = "#1C2833", adj = 0, cex = 0.74, font = 2)
+
+par(op)
+```
+
+---
+
+## Hour-1 Bundle Execution, Source-Control Triage, Reporting Templates, and ICU Workflow {#sec-sepsis-workflow}
+
+The Surviving Sepsis Campaign replaced its legacy 3-hour and 6-hour bundles with the **Hour-1 Bundle** to reflect a core operational truth: sepsis resuscitation is a single uninterrupted emergency starting at **Time Zero** (ED triage presentation or ward deterioration recognition), not a leisurely sequence of staged checklists [@evans_2021]. However, SSC 2021 refined this urgency with clinical precision by introducing a **probability-and-shock stratified antimicrobial gate**:
+
+- **Definite or Probable Sepsis (with or without shock), OR Possible Sepsis WITH Shock:** Administer broad-spectrum IV antimicrobials **immediately, ideally within 1 hour** of recognition [@evans_2021; @kumar_2006].
+- **Possible Sepsis WITHOUT Shock:** Perform a **time-limited rapid diagnostic investigation** (focused history, bedside ultrasound, urinalysis, chest imaging, lactate) to differentiate true infection from acute non-infectious mimics (diabetic ketoacidosis, acute pancreatitis, pulmonary embolism, adrenal crisis, drug fever, macrophage activation syndrome). If concern for infection persists, initiate antimicrobials **within 3 hours**; if a non-infectious cause is established, defer antibiotics under close observation to curb antimicrobial resistance and *Clostridioides difficile* colitis [@evans_2021].
+
+Obtain **at least 2 sets of blood cultures** (aerobic and anaerobic bottles, $\ge$ 20 mL blood per set from two separate venipuncture sites, plus one set via any indwelling central catheter suspected of line infection) **prior to antimicrobial infusion**, but **never delay antibiotics beyond 45 minutes** waiting for difficult phlebotomy [@evans_2021; @marino]. Empiric coverage must be targeted rather than reflexively maximal: add **anti-MRSA therapy** (vancomycin or teicoplanin/linezolid) *only* when MRSA risk factors exist; add **double Gram-negative coverage** *only* in patients with septic shock at high risk for multidrug-resistant (MDR) pathogens or *Pseudomonas aeruginosa* (de-escalating immediately once susceptibilities return); and add **empiric antifungal therapy** (echinocandin) *only* in patients with high risk of invasive *Candida* (neutropenia, total parenteral nutrition, abdominal perforation, prolonged ICU/broad-spectrum exposure) [@evans_2021].
+
+Above all, remember a foundational maxim of critical care: **no antibiotic regimen in existence will cure septic shock if an undrained, obstructed, or necrotic focus remains in the body.** Emergent anatomical **source control** must be identified rapidly and executed within **6--12 hours** (and far sooner for necrotizing fasciitis or obstructive pyonephrosis) [@evans_2021].
+
+::: {.panel-tabset}
+
+### Hour-1 Septic Shock Order Set
+
+```text
+========================================================================
+ICU / ED HOUR-1 SEPTIC SHOCK RESUSCITATION ORDER SET (TIME ZERO: __:__)
+========================================================================
+1. DIAGNOSTICS & CULTURES (Do NOT delay antibiotics >45 minutes):
+   - STAT Arterial/Venous Blood Gas + Serum Lactate (repeat q2--4h if >2 mmol/L)
+   - CBC, CMP, Bilirubin, Creatinine, Coagulation panel (PT/INR, aPTT, D-dimer)
+   - Blood Cultures x 2 sets (aerobic + anaerobic, 2 separate sites, >=20 mL/set)
+   - Site-specific cultures (urine, sputum/ETA, wound/ascitic fluid) + Tropical panel
+     (Malaria RDT/smear, Dengue NS1/IgM, Leptospira IgM if endemic/atypical)
+
+2. ANTIMICROBIALS (<1 HOUR FOR SHOCK / DEFINITE SEPSIS):
+   - Empiric Antipseudomonal/ESBL Backbone (Administer FIRST, STAT loading dose):
+     [ ] Meropenem 1 g IV (or 2 g for CNS/melioidosis)  [ ] Piperacillin-Tazo 4.5 g IV
+     [ ] Cefepime 2 g IV  [ ] Ceftazidime 2 g IV (if melioidosis suspected)
+   - Conditional Add-Ons (Check ONLY if risk factors present):
+     [ ] Anti-MRSA: Vancomycin 25--30 mg/kg IV loading dose (if MRSA risk/CVC/SSTI)
+     [ ] Dual Gram-Negative: Amikacin 15--20 mg/kg IV x1 (if high MDR/Pseudomonas shock)
+     [ ] Antifungal: Micafungin 100 mg IV (if high Candida risk / GI perforation)
+
+3. HEMODYNAMIC RESUSCITATION (FLUID-TOLERANT + EARLY VASOPRESSOR):
+   - Fluid of Choice: Balanced Crystalloid (Lactated Ringer's / Plasma-Lyte)
+     * STRICTLY AVOID Hydroxyethyl Starch (HES / Voluven) and routine 0.9% NaCl
+     * Administer 250--500 mL aliquots; reassess lung ultrasound / PLR / CRT after each
+     * Ceiling: Caution with blind 30 mL/kg in HFrEF, anuric CKD, ARDS, or obesity (use IBW)
+   - Vasopressor (Early Peripheral IV Permitted if MAP <65 mmHg persists):
+     * Norepinephrine (4 mg in 50 mL D5W = 80 mcg/mL) via proximal >=18--20G IV
+       Start 0.05 mcg/kg/min, titrate to MAP >= 65 mmHg; transition to CVC when feasible
+     * Place arterial line as soon as practical for continuous MAP monitoring
+
+4. SOURCE CONTROL & ICU DISPOSITION:
+   - Immediate bedside POCUS (lungs, IVC, cardiac contractility, hydronephrosis, biliary)
+   - Urgent Surgery / Urology / IR consult if drainable/obstructive focus suspected (<6--12h)
+   - Target ICU admission within 6 hours of recognition
+========================================================================
+```
+
+### Source-Control Emergency Audit
+
+```text
+========================================================================
+EMERGENCY SOURCE-CONTROL CONSULTATION & AUDIT NOTE (<6--12 HOUR TARGET)
+========================================================================
+Patient: [Name / Age / Weight]   Time of Shock Onset: __:__   NE Dose: ___ mcg/kg/min
+
+ANATOMIC SOURCE AUDIT (Check All Evaluated):
+[ ] Urinary Tract: Bedside renal US for hydronephrosis / obstructing stone?
+    -> IF YES: STAT Urology consult for DJ stent or percutaneous nephrostomy (<6h)
+[ ] Hepatobiliary / Intra-Abdominal: Free air, peritonitis, cholangitis, abscess?
+    -> IF YES: STAT General Surgery / GI-ERCP / IR percutaneous drainage (<6--12h)
+[ ] Soft Tissue / Perineum: Severe pain out of proportion, bullae, crepitus, rapid spread?
+    -> IF YES: STAT Surgical debridement (do NOT wait for MRI/CT if unstable!)
+[ ] Pleural / Mediastinal: Loculated pleural effusion pH <7.20 or frank pus?
+    -> IF YES: Urgent tube thoracostomy / VATS drainage
+[ ] Indwelling Devices: CVC, dialysis catheter, port, Foley, prosthetic hardware?
+    -> IF YES: Establish alternative access -> REMOVE suspected infected CVC promptly
+
+SOURCE-CONTROL INTERVENTION PLAN:
+- Consulting Service Contacted: _______________ at Time: __:__
+- Planned Procedure & Scheduled Time: ______________________________
+- Pre-procedure resuscitation: Correct severe coagulopathy only if active bleeding;
+  DO NOT delay emergent surgery/decompression attempting to "fully normalize" shock!
+========================================================================
+```
+
+### Refractory Shock Escalation Order
+
+```text
+========================================================================
+REFRACTORY SEPTIC SHOCK ESCALATION ORDER (NE >= 0.25 mcg/kg/min)
+========================================================================
+TRIGGER: Norepinephrine >= 0.25 mcg/kg/min (e.g., >=11.25 mL/h of 4 mg/50 mL
+         in a 60-kg patient) persisting >= 4 hours OR rapidly escalating.
+
+1. SECOND-LINE VASOPRESSOR (Catecholamine-Sparing):
+   - [ ] Vasopressin 0.03 Units/min continuous IV infusion (FIXED dose; do NOT titrate)
+   - [ ] BPJS / Regional Fallback (if Vasopressin unavailable): Escalate directly to
+         IV Hydrocortisone + Epinephrine (0.01--0.1 mcg/kg/min) as 2nd pressor
+
+2. ADJUNCTIVE CORTICOSTEROIDS (ADRENAL / APROCCHSS / SSC 2021):
+   - [ ] IV Hydrocortisone 50 mg IV q6h (200 mg/day) OR 200 mg/24h continuous infusion
+   - [ ] PLUS Fludrocortisone 50 mcg PO/NGT q24h (if enteral access & drug available)
+   - Duration: 7 days or until vasopressors discontinued; monitor glucose (target 140--180)
+
+3. INOTROPE FOR SEPTIC CARDIOMYOPATHY (Bedside Echo Confirmed):
+   - [ ] Dobutamine 2.5--10 mcg/kg/min if low cardiac output + persistent hypoperfusion
+         (high lactate / prolonged CRT / low ScvO2) despite adequate preload & MAP >=65
+
+4. SEVERE METABOLIC ACIDEMIA + AKI (BICAR-ICU CRITERIA):
+   - Check eligibility: Arterial pH <= 7.20 AND KDIGO AKI Stage 2--3 (ensure adequate ventilation)
+   - [ ] Sodium Bicarbonate 4.2% 125--250 mL IV over 30 min (or 50--100 mEq 8.4% diluted 1:1
+         in D5W/sterile water); target pH >= 7.30; max 500 mEq/24h; monitor iCa2+ and K+
+
+5. BANNED / ABANDONED ADJUNCTS (DO NOT ORDER):
+   - [X] High-dose IV Vitamin C / HAT cocktail (harm demonstrated in LOVIT NEJM 2022)
+   - [X] Hydroxyethyl starch (HES / Voluven)   [X] Routine IVIG / Polymyxin B hemoperfusion
+========================================================================
+```
+
+### Indonesian Tropical Sepsis Bundle
+
+```text
+========================================================================
+INDONESIAN TROPICAL SEPSIS DIFFERENTIAL & EMPIRIC BUNDLE NOTE
+========================================================================
+Epidemiologic Triggers: Farming/soil-water exposure, floodwater, diabetes mellitus,
+Sumatra/Kalimantan/Sulawesi/Papua/NTT/Java endemicity, fever + cytopenia/jaundice.
+
+1. MELIOIDOSIS (Burkholderia pseudomallei -- High Priority in Diabetic Sepsis):
+   - Clues: Cavitating pneumonia, liver/spleen/parotid abscesses, failure on Ceftriaxone
+   - Action: IMMEDIATE Meropenem 1--2 g IV q8h OR Ceftazidime 2 g IV q8h (>=14d intensive)
+   - Trap: Intrinsically resistant to Ceftriaxone, Aminoglycosides, and Colistin!
+
+2. SEVERE MALARIA (Plasmodium falciparum -- Papua, NTT, Maluku, Kalimantan):
+   - Clues: Coma, severe anemia, jaundice, hypoglycemia, ARDS, blackwater urine
+   - Action: STAT Thick/Thin smear & RDT -> IV Artesunate 2.4 mg/kg at 0, 12, 24h, then q24h
+
+3. DENGUE SHOCK SYNDROME (DSS -- Endemic Nationwide):
+   - Clues: Narrow pulse pressure (<=20 mmHg), rising Hct (>20% baseline), platelets <100k
+   - Action: Isotonic crystalloid 10--20 mL/kg/h guided strictly by serial Hct;
+     TAPER FLUIDS aggressively in reabsorption phase to prevent flash pulmonary edema!
+
+4. WEIL'S DISEASE (Severe Leptospirosis -- Flood/Rodent Exposure):
+   - Clues: Conjunctival suffusion, calf tenderness, conjugated hyperbilirubinemia,
+     non-oliguric/hypokalemic AKI, pulmonary hemorrhage
+   - Action: IV Ceftriaxone 1--2 g q24h (or Penicillin G) + lung-protective ventilation
+
+5. TYPHOID INTESTINAL PERFORATION:
+   - Clues: Prolonged fever (>7--10d), relative bradycardia, sudden acute abdomen/free air
+   - Action: IV Ceftriaxone/Carbapenem + Metronidazole + EMERGENT surgical laparotomy
+========================================================================
+```
+
+:::
+
+```{mermaid}
+%%| label: fig-ssc-2021-master-workflow
+%%| fig-cap: "Surviving Sepsis Campaign 2021 master clinical workflow from bedside screening to Hour-1 antimicrobial gating, fluid-tolerant resuscitation with early norepinephrine, emergent source control, and refractory shock escalation."
+flowchart LR
+    A["Suspected Infection<br/>Screen with NEWS2 / SIRS<br/>(Avoid qSOFA alone)"] --> B{"Septic Shock OR<br/>Definite Sepsis?"}
+    B -->|"Yes"| C["Hour-1 Emergency Gate<br/>2x Blood Cultures + Lactate<br/>Broad IV Abx < 1 Hour"]
+    B -->|"Possible, No Shock"| D["3-Hour Rapid Evaluation<br/>Exclude Non-Infectious Mimics<br/>IV Abx <= 3h if Likely"]
+    C --> E["Balanced Crystalloid (RL)<br/>Dynamic Fluid Tolerance<br/>Early Peripheral NE (MAP >= 65)"]
+    D --> E
+    E --> F["Source Control < 6--12h<br/>Drain / Decompress / Debride<br/>Remove Infected CVC"]
+    F --> G{"NE >= 0.25 mcg/kg/min<br/>Persisting >= 4 Hours?"}
+    G -->|"Yes"| H["Add Vasopressin 0.03 U/min<br/>+ Hydrocortisone 200 mg/d<br/>Screen Tropical Mimics"]
+    G -->|"No"| I["Daily Culture & PCT Audit<br/>De-Escalate 48--72h<br/>De-Resuscitate Fluids"]
+```
+
+---
+
+## Classification Matrices: SSC 2016--2021 Paradigm Shift and Emergent Source Control {#sec-sepsis-matrices}
+
+Between 2016 and 2026, critical care underwent a decisive shift away from rigid, one-size-fits-all sepsis mandates toward physiology-guided, individualized care. The publication of SSC 2021 [@evans_2021], followed by the landmark fluid-restriction trials **CLASSIC** [@meyhoff_2022], **CLOVERS** [@shapiro_2023], and **ARISE FLUIDS** [@peake_2026], alongside the **LOVIT** Vitamin C trial [@lamontagne_2022], overturned several entrenched ICU habits. @tbl-ssc-evolution contrasts the major practice evolutions every internist and intensivist must apply at the bedside.
+
+| Clinical Domain | Legacy SSC 2016 Practice | Modern SSC 2021 + CLOVERS/CLASSIC Paradigm | Clinical Rationale & Bedside Impact |
+| :--- | :--- | :--- | :--- |
+| **Sepsis Screening Tool** | qSOFA widely adopted as rapid standalone ED/ward screen | **Strong recommendation AGAINST qSOFA alone**; use NEWS2, MEWS, or SIRS [@evans_2021] | qSOFA sensitivity is only 27%--53%; relying on it misses early sepsis before shock ensues |
+| **Antimicrobial Timing** | Uniform $<$ 1-hour IV antibiotic mandate for all suspected sepsis | **Two-tier gate:** $<$ 1 h for shock/definite sepsis; **$\le$ 3 h rapid evaluation** for possible sepsis *without* shock [@evans_2021] | Preserves survival in shock while preventing unnecessary broad-spectrum Abx in mimics (DKA, PE, pancreatitis) |
+| **Initial Fluid Volume** | Strong recommendation for $\ge$ 30 mL/kg crystalloid within 3 hours | **Downgraded to weak suggestion**; restrictive fluid + early NE validated as safe [@meyhoff_2022; @shapiro_2023; @peake_2026] | Avoids pulmonary edema and glycocalyx injury in HFrEF, CKD, ARDS, and ventilator-scarce settings [@andrews_2017] |
+| **Crystalloid Selection** | Normal saline (0.9% NaCl) or balanced crystalloids considered equivalent | **Balanced crystalloids (RL / Plasma-Lyte) preferred** over 0.9% NaCl [@semler_2018; @self_2018] | Reduces hyperchloremic metabolic acidosis, renal vasoconstriction, and major adverse kidney events (MAKE30) |
+| **Vasopressor Vascular Access** | Central venous catheter (CVC) strictly awaited before starting NE | **Peripheral IV NE endorsed temporarily** (proximal $\ge$ 18--20G) while awaiting CVC [@evans_2021] | Eliminates hazardous hypotensive delays while inserting central access; low extravasation risk when monitored |
+| **Adjunctive Steroids** | Weakly suggested only if fluids and vasopressors completely failed | **Suggested for ongoing vasopressor requirement** (NE $\ge$ 0.25 mcg/kg/min for $\ge$ 4 h) [@evans_2021; @venkatesh_2018; @annane_2018] | Accelerates shock reversal (ADRENAL) and reduces 90-day mortality when paired with fludrocortisone (APROCCHSS) |
+| **Abandoned / Banned Adjuncts** | HES banned; IV Vitamin C (HAT cocktail) gained widespread off-label use | **IV Vitamin C recommended AGAINST** (harm in LOVIT); HES, routine IVIG, Polymyxin B, EPO banned [@evans_2021; @lamontagne_2022] | High-dose IV Vitamin C increased death or persistent organ dysfunction; HES increases AKI and mortality [@perner_2012] |
+
+: Evolution of Sepsis and Septic Shock Management from SSC 2016 to SSC 2021 and Post-2022 Landmark Trials. {#tbl-ssc-evolution .striped .hover tbl-colwidths="[18,24,30,28]"}
+
+### Mandatory Emergent Source-Control Foci (<6--12 Hours)
+
+Antimicrobial penetration into walled-off abscesses, obstructed high-pressure lumens, ischemic necrotic tissue, and biofilm-coated intravascular hardware is fundamentally impaired by low local pH, high bacterial inoculum, and absent capillary perfusion. @tbl-source-control outlines the six high-mortality infectious emergencies where delaying source control beyond 6--12 hours virtually guarantees refractory shock.
+
+| Anatomic Focus | Classic Bedside & Imaging Clues | Emergent Intervention (<6--12 h) | Critical Clinical Trap to Avoid |
+| :--- | :--- | :--- | :--- |
+| **Obstructed Infected Urolithiasis (Pyonephrosis)** | Fever, flank pain, septic shock + **bedside renal US showing hydronephrosis** | **Urgent ureteral DJ stent** or **percutaneous nephrostomy** (<6 h) | Treating with IV antibiotics alone; intrarenal pressure blocks renal antibiotic delivery and drives fulminant bacteremia |
+| **Intra-Abdominal Sepsis / Perforation / Cholangitis** | Peritonitis, free subdiaphragmatic air, Charcot/Reynolds pentad, dilated CBD | **Emergent laparotomy**, percutaneous drainage, or **urgent ERCP biliary decompression** | Waiting 24 hours to "stabilize hemodynamics" before surgery; shock will not resolve until ongoing fecal/biliary soilage stops |
+| **Necrotizing Soft-Tissue Infection (NSTI / Fournier)** | Pain out of proportion to skin exam, hemorrhagic bullae, crepitus, rapid border spread | **Immediate radical surgical debridement** + broad Abx + clindamycin/linezolid (antitoxin) | Delaying OR for MRI or formal CT scan in an unstable patient; NSTI is a clinical surgical diagnosis |
+| **Thoracic Empyema & Mediastinitis** | Loculated pleural effusion, pleural fluid pH $<$ 7.20, glucose $<$ 40 mg/dL, or frank pus | **Tube thoracostomy** (image-guided) or **urgent VATS decortication** | Relying on repeated small-volume thoracentesis; septated pus requires definitive continuous drainage |
+| **Infected Intravascular Catheter (CLABSI)** | Erythema/purulence at exit site, differential time to positivity $>$ 2 h, septic shock on CVC | Establish alternate vascular access $\to$ **promptly remove suspected catheter** [@evans_2021] | Attempting "antibiotic lock salvage" in septic shock, *S. aureus*, *Pseudomonas*, or *Candida* candidemia |
+| **Deep Visceral / Hepatic / Splenic / Epidural Abscess** | Persistent bacteremia despite appropriate Abx, RUQ/LUQ mass, focal spinal pain/deficit | **CT/US-guided percutaneous drainage** or emergent neurosurgical decompression | Missing multifocal liver/splenic microabscesses caused by **melioidosis** or hypervirulent *Klebsiella pneumoniae* in Indonesia |
+
+: Six High-Priority Anatomic Foci Requiring Emergent Source Control Within 6--12 Hours in Sepsis and Septic Shock. {#tbl-source-control .striped .hover tbl-colwidths="[22,26,26,26]"}
+
+---
+
+## Tropical Sepsis and Sepsis Mimics in Indonesian ICUs {#sec-tropical-sepsis}
+
+Applying Western European or North American sepsis guidelines uncritically in Indonesia carries a lethal blind spot: a substantial proportion of community-acquired septic shock presenting to Indonesian emergency departments is driven by **tropical pathogens** that are either **intrinsically resistant to standard empiric ceftriaxone/levofloxacin** or **non-bacterial organisms** requiring specific antiparasitic or plasma-leak resuscitation rather than indiscriminate fluid boluses. @tbl-tropical-sepsis synthesizes the five mandatory tropical diagnoses every clinician practicing in Indonesia must recognize on Day 1.
+
+| Tropical Syndrome & Pathogen | Key Indonesian Epidemiology & Bedside Clues | Fatal Empiric Management Trap | Definitive Life-Saving Therapy |
+| :--- | :--- | :--- | :--- |
+| **Melioidosis** (*Burkholderia pseudomallei*) [@wiersinga_2018] | Farmers, soil/muddy water exposure (Sumatra, Kalimantan, Sulawesi, Java); **diabetes mellitus**; cavitating pneumonia, liver/spleen/parotid abscesses, rapid septic shock | Empiric **ceftriaxone, cefotaxime, aminoglycosides, or colistin**---*B. pseudomallei* is **intrinsically resistant** to all of these! | **IV Meropenem (1--2 g q8h)** (preferred in ICU shock) or **IV Ceftazidime (2 g q8h)** for $\ge$ 14 days intensive phase, then oral TMP-SMX eradication (3--6 mo) |
+| **Dengue Shock Syndrome (DSS)** [@who_dengue_2009] | Endemic nationwide; defervescence on Day 4--6 accompanied by **narrow pulse pressure ($\le$ 20 mmHg)**, cold extremities, **hemoconcentration ($\uparrow$ Hct $>$ 20%)**, platelets $<$ 100,000/$\mu$L | Treating with blind 30 mL/kg crystalloid boluses without Hct tracking, or **continuing IV fluids into convalescent reabsorption phase** $\to$ flash pulmonary edema | Isotonic crystalloid titrated strictly to **serial Hct & pulse pressure** (colloids/dextran/gelatin only for refractory shock per WHO); **stop/taper IVF** promptly as plasma reabsorbs |
+| **Severe *P. falciparum* Malaria** [@who_malaria_2023] | Eastern Indonesia (Papua, NTT, Maluku), Kalimantan, or travel history; coma (cerebral malaria), severe anemia, jaundice, **hypoglycemia**, ARDS, blackwater urine | Delaying blood smear/RDT while giving antibacterial therapy alone, or administering oral antimalarials / IV quinine first-line | **STAT IV Artesunate 2.4 mg/kg** at 0, 12, and 24 hours, then q24h until able to tolerate full oral ACT course; aggressive dextrose monitoring; cautious fluids (ARDS risk!) |
+| **Severe Leptospirosis (Weil's Disease)** [@haake_2015] | Floodwater/rice-field/rodent exposure; **conjunctival suffusion**, severe calf myalgia, **deep conjugated jaundice** (disproportionate to mild AST/ALT), **hypokalemic/non-oliguric AKI**, pulmonary hemorrhage | Mistaking jaundice + AKI for biliary sepsis or hepatorenal syndrome; missing **diffuse alveolar hemorrhage** until sudden hemoptysis and hypoxemia | **IV Ceftriaxone 1--2 g q24h** (or IV Penicillin G / Doxycycline); early lung-protective ventilation for pulmonary hemorrhage; cautious fluid balance and early RRT if anuric |
+| **Typhoid Intestinal Perforation** (*Salmonella* Typhi) | Prolonged step-ladder fever $>$ 7--10 days, relative bradycardia, rose spots, followed by **sudden acute abdominal pain, guarding, shock, and free air on X-ray** | Continuing conservative medical antibiotics alone without emergent surgical consultation | **Emergent surgical laparotomy** (repair/resection + peritoneal lavage) PLUS **IV Ceftriaxone or Carbapenem + Metronidazole** (watch for MDR/XDR *S.* Typhi) |
+
+: Comparative Matrix of Five Major Tropical Sepsis Syndromes and Mimics Encountered in Indonesian Emergency Departments and ICUs. {#tbl-tropical-sepsis .striped .hover tbl-colwidths="[20,27,26,27]"}
+
+---
+
+## Quantitative Sepsis Resuscitation: Four Worked Bedside Equations {#sec-sepsis-equations}
+
+Precision at the ICU bedside requires converting guideline thresholds into exact infusion rates, body-weight ceilings, and biomarker stopping rules. Below are four verified calculations encountered daily during septic shock rounds.
+
+### Equation 1: Ideal and Adjusted Body Weight Fluid Ceiling vs. Dynamic Restriction in Obesity
+
+**Clinical Scenario:** A 58-year-old man (height 165 cm, **actual body weight [ABW] = 110 kg**, BMI 40.4 kg/m^2^) with borderline reduced left ventricular function presents in septic shock (BP 78/46 mmHg, MAP 57 mmHg, lactate 4.4 mmol/L). A junior clinician calculates 30 mL/kg using actual weight. Verify the safe fluid ceiling using Ideal Body Weight (IBW) and Adjusted Body Weight (AdjBW).
+
+1. **Convert Height to Inches and Compute Male Devine IBW:**
+   $$\text{Height (in)} = \frac{165}{2.54} = 65.0\text{ inches}$$
+   $$\text{IBW}_{\text{male}} = 50 + 2.3 \times (65.0 - 60) = 50 + 11.5 = 61.5\text{ kg} \approx 62\text{ kg}$$
+
+2. **Compute Adjusted Body Weight (AdjBW, 40% excess-weight factor):**
+   $$\text{AdjBW} = \text{IBW} + 0.4 \times (\text{ABW} - \text{IBW}) = 62 + 0.4 \times (110 - 62) = 62 + 19.2 = 81.2\text{ kg}$$
+
+3. **Compare 30 mL/kg Fluid Volumes:**
+   - **Dangerous ABW Calculation:** $30\text{ mL/kg} \times 110\text{ kg} = \mathbf{3,300\text{ mL}}$ (high risk of acute pulmonary edema and glycocalyx shedding).
+   - **IBW-Based Target:** $30\text{ mL/kg} \times 62\text{ kg} = \mathbf{1,860\text{ mL}}$.
+   - **AdjBW-Based Upper Ceiling:** $30\text{ mL/kg} \times 81.2\text{ kg} = \mathbf{2,436\text{ mL}}$ ($\approx 2,400\text{ mL}$).
+
+4. **Bedside Verdict:** **Never infuse 3,300 mL blindly.** Administer **Lactated Ringer's in 250--500 mL aliquots** up to a cautious ceiling of **1,500--2,400 mL** *only* while dynamic fluid responsiveness is positive and lung ultrasound shows no emerging B-lines; if MAP remains $<$ 65 mmHg after 1,000 mL, start **early peripheral norepinephrine** per CLOVERS/CLASSIC [@shapiro_2023; @meyhoff_2022].
+
+### Equation 2: Norepinephrine Escalation Threshold ($\ge$ 0.25 mcg/kg/min) for Vasopressin & Hydrocortisone
+
+**Clinical Scenario:** A **60-kg** adult in septic shock is receiving standard Indonesian ICU norepinephrine preparation (**4 mg [4,000 mcg] diluted in 50 mL D5W**). At what exact syringe-pump rate (mL/h) does the patient cross the SSC 2021 threshold of **0.25 mcg/kg/min** triggering second-line vasopressin and adjunctive hydrocortisone?
+
+1. **Calculate Drug Concentration in Syringe:**
+   $$C_{\text{NE}} = \frac{4,000\text{ mcg}}{50\text{ mL}} = 80\text{ mcg/mL}$$
+
+2. **Calculate Minute and Hourly Dose at 0.25 mcg/kg/min:**
+   $$\text{Dose}_{\text{min}} = 0.25\text{ mcg/kg/min} \times 60\text{ kg} = 15\text{ mcg/min}$$
+   $$\text{Dose}_{\text{hour}} = 15\text{ mcg/min} \times 60\text{ min/h} = 900\text{ mcg/h} = 0.90\text{ mg/h}$$
+
+3. **Convert to Syringe Pump Infusion Rate:**
+   $$\text{Rate} = \frac{900\text{ mcg/h}}{80\text{ mcg/mL}} = \mathbf{11.25\text{ mL/h}}$$
+
+4. **Bedside Verdict:** When a 60-kg patient requires **$\ge$ 11.25 mL/h** of standard 4 mg/50 mL norepinephrine (or rapidly escalates toward 0.25--0.50 mcg/kg/min), **do not wait for massive catecholamine doses** (which induce arrhythmias and digital ischemia). Add **fixed-dose Vasopressin 0.03 U/min** immediately, and if NE $\ge$ 0.25 mcg/kg/min persists for **$\ge$ 4 hours**, initiate **IV Hydrocortisone 50 mg q6h (200 mg/day)** $\pm$ **Fludrocortisone 50 mcg PO/NGT daily** [@evans_2021; @annane_2018].
+
+### Equation 3: BICAR-ICU Sodium Bicarbonate Eligibility and Dosing Verification
+
+**Clinical Scenario:** A 61-year-old man with abdominal septic shock has arterial **pH 7.14**, $\text{HCO}_3^-$ **10 mmol/L**, $\text{PaCO}_2$ **30 mmHg**, and **KDIGO Stage 3 AKI** (serum creatinine rose from 1.0 to 3.6 mg/dL with oliguria $<$ 0.3 mL/kg/h for 24 hours). Verify eligibility under **BICAR-ICU** [@jaber_2018] and compute a safe infusion protocol using Indonesian hospital 8.4% sodium bicarbonate (*Meylon*).
+
+1. **Audit Respiratory Compensation (Winter's Formula):**
+   $$\text{Expected PaCO}_2 = (1.5 \times 10) + 8 \pm 2 = 23 \pm 2\text{ mmHg}$$
+   Because measured $\text{PaCO}_2$ is **30 mmHg** ($>$ 25 mmHg), a superimposed **respiratory acidosis** is present; ensure mechanical ventilation or ventilatory reserve can clear additional $\text{CO}_2$ generated by bicarbonate buffering.
+
+2. **Verify BICAR-ICU Subgroup Eligibility [@jaber_2018]:**
+   - Severe metabolic acidemia (**pH $\le$ 7.20**, $\text{PaCO}_2 \le$ 45 mmHg, $\text{HCO}_3^- \le$ 20 mmol/L): **MET** (pH 7.14).
+   - Concomitant **AKI Stage 2--3** (AKIN/KDIGO 2--3): **MET** (Stage 3 AKI).
+
+3. **Translate BICAR-ICU 4.2% Protocol to Indonesian 8.4% Preparation:**
+   - BICAR-ICU protocol: **4.2% $\text{NaHCO}_3$** (0.5 mEq/mL), 125--250 mL over 30 min (= **62.5--125 mEq** per infusion), maximum 1,000 mL (500 mEq) in 24 hours, titrated to **arterial pH $\ge$ 7.30**.
+   - Local dilution equivalent: Mix **50--100 mL of 8.4% $\text{NaHCO}_3$ (50--100 mEq)** with **50--100 mL sterile water or D5W** (yielding ~4.2% half-strength solution) and infuse over 30 minutes, rechecking ABG, ionized calcium ($Ca^{2+}$), and potassium ($K^+$) after 1--2 hours.
+
+4. **Bedside Verdict:** Unlike uncomplicated lactic acidosis with pH $>$ 7.15--7.20 (where routine bicarbonate is *not* indicated), this patient fulfills the exact **BICAR-ICU pH $\le$ 7.20 + AKI Stage 2--3 subgroup** in which buffered sodium bicarbonate significantly reduced 28-day mortality (46% vs. 63%) and the need for renal replacement therapy [@jaber_2018].
+
+### Equation 4: Procalcitonin (PCT) Guided Safe Antibiotic Discontinuation Cutoff
+
+**Clinical Scenario:** A 64-year-old woman admitted with septic shock from community-acquired pneumonia is clinically stable on **Day 5**: afebrile for 48 hours, off norepinephrine for 72 hours, and extubated. Peak serum procalcitonin on Day 1 was **18.0 ng/mL**; repeat PCT on Day 5 is **1.6 ng/mL**. Is it safe to discontinue antibiotics even though absolute PCT remains above 0.5 ng/mL?
+
+1. **Calculate Relative PCT Decline from Peak:**
+   $$\text{\% Decline} = \frac{\text{PCT}_{\text{peak}} - \text{PCT}_{\text{current}}}{\text{PCT}_{\text{peak}}} \times 100\% = \frac{18.0 - 1.6}{18.0} \times 100\% = \frac{16.4}{18.0} \times 100\% = \mathbf{91.1\%}$$
+
+2. **Compare Against SSC 2021 & SAPS Trial Discontinuation Criteria [@evans_2021; @de_jong_2016]:**
+   - Safe cessation trigger: Clinical stability + adequate source control **AND** either **PCT drop $\ge$ 80% from peak** *OR* **absolute PCT $<$ 0.5 ng/mL**.
+   - Patient achieved a **91.1% reduction** (exceeding the $\ge$ 80% threshold).
+
+3. **Bedside Verdict:** **Discontinue antimicrobials on Day 5.** Note that SSC 2021 explicitly advises *against* using PCT to decide whether to *start* antibiotics in suspected sepsis (sensitivity is insufficient), but *suggests* combining PCT with clinical evaluation to **safely shorten antibiotic duration**, thereby lowering *C. difficile* infection, nephrotoxicity, and ICU MDR selection pressure [@evans_2021; @de_jong_2016].
+
+---
+
+## Evidence-Based Acute Hour-1 to Day-7 Sepsis Protocols {#sec-sepsis-protocols}
+
+### Phase 1: Hour-1 Emergency Stabilization (Time Zero to 60 Minutes)
+
+1. **Immediate Recognition & Risk Stratification:** Activate the hospital sepsis pathway using **NEWS2, MEWS, or SIRS plus clinical gestalt**---never wait for qSOFA $\ge$ 2 [@evans_2021]. Measure baseline **serum lactate** immediately; if $>$ 2 mmol/L, mandate serial remeasurement every 2--4 hours.
+2. **Cultures & Antimicrobials Without Delay:** Draw **2 sets of blood cultures** (plus site cultures) before infusion, capping collection time at 45 minutes. Deliver full-dose **broad-spectrum IV antimicrobials within 1 hour** for septic shock or definite sepsis (utilizing an initial IV loading bolus followed by extended/prolonged beta-lactam infusions as detailed in the ICU PK/PD chapter). For possible sepsis *without* shock, execute a rapid $\le$ 3-hour diagnostic sweep to exclude non-infectious mimics before committing to empiric antibiotics [@evans_2021].
+3. **Fluid-Tolerant Balanced Crystalloid & Early Peripheral Norepinephrine:** Resuscitate with **Lactated Ringer's or Plasma-Lyte** rather than 0.9% NaCl [@semler_2018; @self_2018]; **never administer hydroxyethyl starch (HES)** [@perner_2012]. While SSC 2021 retains 30 mL/kg within 3 hours as a weak suggestion, incorporate **CLASSIC**, **CLOVERS**, and **ARISE FLUIDS** principles [@meyhoff_2022; @shapiro_2023; @peake_2026]: infuse in **250--500 mL boluses**, pause immediately if lung B-lines or venous congestion appear, and initiate **early norepinephrine** via a reliable proximal peripheral IV ($\ge$ 18--20G, proximal to the antecubital fossa for short-term bridging) to restore **MAP $\ge$ 65 mmHg** rather than forcing 3--4 liters of crystalloid into a vasodilated circulation.
+4. **Source-Control Activation:** Perform immediate bedside imaging (POCUS for hydronephrosis, biliary dilation, free fluid; portable chest X-ray) and engage surgery, urology, or interventional radiology to achieve definitive source control **within 6--12 hours** [@evans_2021].
+
+### Phase 2: Hours 2--24 (Persistent and Refractory Septic Shock)
+
+1. **Dynamic Perfusion-Guided Titration:** Guide all subsequent fluid boluses strictly by **dynamic fluid responsiveness** (passive leg raising, pulse pressure variation, stroke volume variation) coupled with **capillary refill time (CRT $\le$ 3 s)** and lactate clearance rather than static CVP [@hernandez_2019; @douglas_2020_fresh]. Consider **adjunctive IV albumin (5% or 20%)** *only* in patients who have already required very large volumes of crystalloids [@evans_2021; @caironi_2014].
+2. **Vasopressor Ladder & Corticosteroids:** Target **MAP $\ge$ 65 mmHg** (higher targets of 80--85 mmHg did not improve survival in SEPSISPAM and increased atrial fibrillation, though a transient trial may be explored in chronic severe hypertensives with oliguria) [@asfar_2014]. Once norepinephrine reaches **0.25--0.50 mcg/kg/min**, add **fixed-dose vasopressin (0.03 U/min)** rather than pushing norepinephrine to toxic levels [@evans_2021; @russell_2008]. If norepinephrine remains **$\ge$ 0.25 mcg/kg/min for $\ge$ 4 hours**, start **IV hydrocortisone 200 mg/day** (50 mg IV q6h or continuous infusion) **$\pm$ oral/enteral fludrocortisone 50 mcg/day** [@venkatesh_2018; @annane_2018].
+3. **Inotropes & Severe Acidemia Rescue:** Perform focused echocardiography if shock persists or lactate fails to clear. If **septic cardiomyopathy** (low cardiac output with persistent hypoperfusion despite MAP $\ge$ 65 mmHg and adequate preload) is confirmed, add **dobutamine (2.5--10 mcg/kg/min)** or switch/add **epinephrine** [@evans_2021]. If arterial **pH $\le$ 7.20 AND KDIGO AKI Stage 2--3** coexist, administer buffered **sodium bicarbonate** targeting pH $\ge$ 7.30 [@jaber_2018]. **Strictly prohibit high-dose IV Vitamin C** [@lamontagne_2022].
+4. **Supportive ICU Pillars:** Maintain **lung-protective ventilation** ($V_T$ 6 mL/kg PBW, $P_{\text{plat}} \le$ 30 cmH$_2$O) in sepsis-induced ARDS, target blood glucose **140--180 mg/dL**, transfuse RBCs at a restrictive threshold of **Hb $<$ 7.0 g/dL** (absent active hemorrhage or acute myocardial ischemia), and provide VTE and stress-ulcer prophylaxis [@evans_2021].
+
+### Phase 3: Days 2--7 (Antimicrobial Stewardship and Active De-Resuscitation)
+
+1. **Daily Antimicrobial De-Escalation Audit (48--72 Hours):** Review all microbiology cultures and clinical trajectories every morning. Narrow broad-spectrum empiric regimens (e.g., stop vancomycin if MRSA is absent; step down carbapenem to targeted beta-lactam once susceptibilities confirm sensitivity), and discontinue antimicrobials immediately if a non-infectious mimic is proven [@evans_2021].
+2. **Short-Course Therapy & PCT Stopping Rules:** Once adequate source control is accomplished, **5--7 days of antimicrobial therapy** suffices for most bacteremias, pneumonias, intra-abdominal infections, and urinary tract sepsis (exceptions include *S. aureus* bacteremia, endocarditis, undrained abscesses, osteomyelitis, and **melioidosis**). Use **PCT drop $\ge$ 80% from peak or $<$ 0.5 ng/mL** alongside clinical stability to terminate uncertain courses [@evans_2021; @de_jong_2016].
+3. **Active Fluid De-Resuscitation:** As endothelial integrity recovers and vasopressors are weaned off, shift aggressively from fluid resuscitation to **negative fluid balance ("de-resuscitation")** using IV loop diuretics (or ultrafiltration if on RRT) to clear third-spaced pulmonary and renal interstitial edema, shorten mechanical ventilation, and accelerate ICU liberation [@marino].
+
+---
+
+## Complex Clinical Syndromes, Special Populations, and Indonesian ICU/ED Pitfalls {#sec-sepsis-pitfalls}
+
+### Reversible Septic Cardiomyopathy
+
+Unlike classic cardiogenic shock from myocardial infarction, **septic cardiomyopathy** is often masked during the first 12 hours by profoundly reduced afterload (low systemic vascular resistance), which allows a severely depressed left ventricle to eject an apparently "normal" EF of 50%--55%. Once norepinephrine restores afterload (MAP $\ge$ 65 mmHg), the unmasked LV ejection fraction may plummet to 20%--30% alongside RV dilation. Recognize this phenomenon early via serial bedside echocardiography: over-infusing fluids in septic cardiomyopathy causes rapid pulmonary flooding, whereas adding modest **dobutamine (2.5--5 mcg/kg/min)** or **epinephrine** stabilizes tissue perfusion while the myocardium spontaneously recovers over 7--10 days.
+
+### Overwhelming Post-Splenectomy Infection (OPSI)
+
+Asplenic or functionally hyposplenic patients (post-trauma splenectomy, thalassemia major---highly prevalent in Indonesia---or sickle cell disease) lack splenic marginal-zone B cells and opsonized clearance of encapsulated bacteria (*Streptococcus pneumoniae*, *Haemophilus influenzae*, *Neisseria meningitidis*, and *Capnocytophaga canimorsus* after dog bites). **OPSI** begins deceptively as a mild flu-like prodrome with fever or rigors, yet progresses within **6--12 hours** to fulminant septic shock, profound hypoglycemia, symmetric peripheral gangrene, **disseminated intravascular coagulation (DIC)**, and **purpura fulminans** (Waterhouse-Friderichsen adrenal hemorrhage) with mortality exceeding 50%. Any febrile asplenic patient demands **immediate Hour-1 IV ceftriaxone (2 g) + vancomycin** even before laboratory results return, plus low-threshold **IV hydrocortisone** if hypotension develops.
+
+### Culture-Negative Sepsis (30%--40% of ICU Cases)
+
+Roughly one-third to 40% of patients meeting Sepsis-3 septic shock criteria yield sterile blood and site cultures [@marino]. Common causes include pre-hospital oral antibiotics (extremely widespread in Indonesia due to over-the-counter antibiotic access), inadequate blood culture volume ($<$ 20 mL/set), fastidious organisms, viral sepsis (severe influenza, dengue, SARS-CoV-2), invasive fungi, and **endemic tropical infections** (*Burkholderia pseudomallei* misidentified by automated systems as *Pseudomonas* or contaminant, *Leptospira*, and *Orientia tsutsugamushi* scrub typhus). When cultures remain negative at 72 hours and the patient fails to improve, systematically re-evaluate: (1) undrained deep source, (2) **tropical mimics** (perform eschar exam, *Leptospira* serology, malaria smear, abdominal CT for splenic/hepatic melioidosis abscesses), and (3) non-infectious shock mimics (adrenal crisis, hemophagocytic lymphohistiocytosis, catastrophic antiphospholipid syndrome, lymphoma).
+
+### Convalescent Fluid Overload in Dengue Shock Syndrome (DSS)
+
+In Indonesian ICUs, **Dengue Shock Syndrome** is the quintessential sepsis mimic where textbook bacterial septic shock fluid protocols cause iatrogenic tragedy [@who_dengue_2009]. During the critical plasma-leak phase (Days 4--6), intravascular volume depletes rapidly while hematocrit climbs. However, after 24--48 hours, endothelial permeability abruptly seals and massive third-spaced pleural/ascitic fluid surges back into the vasculature (the **convalescent reabsorption phase**). If clinicians fail to recognize falling hematocrit, widening pulse pressure, and returning diuresis---and continue running maintenance or bolus IV fluids---patients rapidly develop **fatal flash pulmonary edema** and respiratory arrest [@who_dengue_2009].
+
+### Five Critical Sepsis Lessons for Indonesian Hospitals (BPJS & Regional ICU Reality)
+
+::: {.callout-warning title="Five High-Stakes Sepsis Lessons Specific to Indonesian EDs and ICUs"}
+1. **The Hazard of Blind "30 mL/kg for Everyone" Without Ready ICU Ventilators:** In the landmark Zambian **Andrews JAMA 2017** trial [@andrews_2017], protocolized aggressive fluid boluses in resource-limited settings without immediate mechanical ventilation **significantly increased hospital mortality** (48.1% vs. 33.0%) due to acute pulmonary edema. In Indonesian regional hospitals (*RSUD tipe B/C*) where ICU ventilator beds are scarce, **never force a blind 3-liter crystalloid bolus** into septic patients with HFrEF, anuric CKD, or bilateral lung crackles---assess fluid tolerance continuously and start **early peripheral norepinephrine**!
+2. **Never Miss Melioidosis (*Burkholderia pseudomallei*) in Indonesian Diabetic Sepsis:** In any diabetic patient, farmer, or outdoor worker from Sumatra, Kalimantan, Sulawesi, or Java presenting with severe cavitating pneumonia, liver/splenic abscesses, or parotid suppuration who deteriorates after 24--48 hours of **ceftriaxone + levofloxacin**, suspect **melioidosis** immediately [@wiersinga_2018] and switch to **IV Meropenem or Ceftazidime**!
+3. **Pragmatic BPJS Escalation When IV Vasopressin Is Out of Stock:** Although SSC 2021 recommends fixed-dose **vasopressin (0.03 U/min)** as the second-line vasopressor, IV vasopressin is frequently unavailable or uncovered under regional **BPJS/Fornas** formularies. Do not stall on escalating norepinephrine alone: escalate directly from **NE $\ge$ 0.25 mcg/kg/min $\to$ IV Hydrocortisone 50 mg q6h** (inexpensive and universally stocked across Indonesia) **$\to$ Epinephrine (as second-line pressor) or Dobutamine (if septic cardiomyopathy)**!
+4. **Eradicate Hydroxyethyl Starch (HES / Voluven) and High-Dose IV Vitamin C (Marik/HAT Protocol):** Both HES colloids and high-dose IV Vitamin C remain inappropriately prescribed in some local ICUs. **HES** increases AKI, RRT, and mortality [@perner_2012], while **high-dose IV Vitamin C** increased death or persistent organ dysfunction in **LOVIT (NEJM 2022)** [@lamontagne_2022]. Remove both from sepsis order sets permanently.
+5. **Fight the Indonesian ICU ESBL / CRE Crisis With Daily De-Escalation:** Carbapenem-resistant *Acinetobacter baumannii* (CRAB) and *Klebsiella pneumoniae* (CRE) devastate Indonesian ICUs. Enforcing **SSC 2021 3-hour diagnostic gates** for stable non-shock patients, **48--72 hour culture de-escalation**, and **PCT-guided 5--7 day stopping rules** [@evans_2021; @de_jong_2016] is essential to preserve Meropenem efficacy for genuine shock and melioidosis.
+:::
+
+---
+
+## Sepsis Pharmacotherapy Table (Indonesian BPJS/Fornas Reality), Monitoring, and Visual Mnemonics {#sec-sepsis-pharm}
+
+@tbl-sepsis-drugs consolidates the core resuscitation fluids, vasoactive drugs, corticosteroids, targeted antimicrobials, and strictly contraindicated agents for septic shock, aligned with **Indonesian BPJS/Fornas** availability.
+
+| Agent & Class | Standard ICU Dose & Route | Primary Sepsis / Shock Indication | Key Monitoring & Toxicity Guardrails | Indonesian BPJS / Fornas Reality |
+| :--- | :--- | :--- | :--- | :--- |
+| **Lactated Ringer's / Plasma-Lyte** (Balanced Crystalloid) | 250--500 mL dynamic aliquots; guided by fluid tolerance | First-line resuscitation fluid in sepsis & septic shock [@semler_2018] | Monitor lung B-lines, net balance, $K^+$, lactate trend | **RL universally available & BPJS-covered**; Plasma-Lyte limited to tertiary/private ICUs |
+| **Human Albumin 5% / 20%** (Natural Colloid) | 20% 100 mL (20 g) or 5% 250--500 mL IV | Selective adjunct ONLY after very large crystalloid volumes [@evans_2021; @caironi_2014] | Avoid 4% albumin in TBI (SAFE trial); monitor for volume overload | **BPJS-covered under strict restriction** (albumin $<$ 2.5 g/dL, cirrhotic SBP/HRS, refractory shock) |
+| **Norepinephrine** (First-Line Vasopressor) | 0.05--0.5+ mcg/kg/min IV (4 mg/50 mL = 80 mcg/mL) | First-line vasopressor for septic shock (target MAP $\ge$ 65 mmHg); early peripheral IV safe briefly | Monitor arterial MAP, digital perfusion, extravasation (if peripheral), arrhythmias | **Universally available & fully BPJS-covered** across all hospital tiers |
+| **Vasopressin** (Non-Adrenergic Pressor) | **0.03 Units/min FIXED** continuous IV (do NOT titrate) | Second-line pressor added at NE 0.25--0.5 mcg/kg/min [@evans_2021; @russell_2008] | Digital/mesenteric ischemia, hyponatremia; avoid $>$ 0.04 U/min | **Often unavailable in regional RSUD / non-Fornas**; substitute Hydrocortisone + Epinephrine if absent |
+| **Epinephrine** (Mixed $\alpha/\beta$ Agent) | 0.01--0.5 mcg/kg/min IV | Third-line pressor (or second-line if Vasopressin absent) / bradycardic shock | Tachyarrhythmias, **$\beta_2$-driven hyperlactatemia** (confounds lactate clearance!), hyperglycemia | **Universally available & BPJS-covered** |
+| **Dobutamine** (Inotrope) | 2.5--10 mcg/kg/min IV (max 20) | **Septic cardiomyopathy** (low CO + persistent hypoperfusion despite MAP $\ge$ 65) | Worsening hypotension (vasodilation), tachycardia, myocardial ischemia | **Universally available & BPJS-covered** |
+| **Hydrocortisone IV** ($\pm$ **Fludrocortisone**) | **50 mg IV q6h** (200 mg/d) $\pm$ Fludrocortisone 50 mcg PO/NGT q24h | Refractory septic shock (**NE $\ge$ 0.25 mcg/kg/min for $\ge$ 4 h**) for 7 days [@venkatesh_2018; @annane_2018] | Hyperglycemia (target 140--180 mg/dL), hypernatremia, GI bleeding | **Hydrocortisone IV cheap & universally BPJS-covered**; oral Fludrocortisone scarce (special access) |
+| **Sodium Bicarbonate** (Buffer) | 4.2% 125--250 mL IV over 30 min (or 50--100 mEq 8.4% diluted 1:1); max 500 mEq/24h | **BICAR-ICU criteria ONLY:** arterial **pH $\le$ 7.20 + KDIGO AKI Stage 2--3** [@jaber_2018] | Ensure adequate ventilation ($\text{CO}_2$ clearance); monitor $iCa^{2+}$, $K^+$, hypernatremia | **8.4% Meylon universally available & BPJS-covered** (dilute 1:1 before infusion) |
+| **Meropenem** / **Ceftazidime** (Antipseudomonal / Melioidosis) | Meropenem 1--2 g IV q8h; Ceftazidime 2 g IV q8h (extended infusion after bolus) | Septic shock with ESBL/MDR risk; **first-line therapy for Melioidosis** [@wiersinga_2018] | Seizure risk (high-dose carbapenem in renal failure); daily de-escalation audit | **BPJS-covered** (Meropenem requires PPRA/specialist restriction in Fornas; Ceftazidime widely stocked) |
+| **Piperacillin-Tazobactam** / **Vancomycin** | Pip-Tazo 4.5 g IV q6h; Vancomycin 25--30 mg/kg load then 15 mg/kg q8--12h | Broad empiric Gram-negative/anaerobic backbone; add Vancomycin **ONLY if MRSA risk** | Pip-Tazo + Vancomycin combo increases AKI risk (prefer Cefepime/Meropenem + Vanc); AUC/trough monitoring | **Both BPJS-covered** in Type A/B hospitals (Vancomycin restricted for suspected/proven MRSA) |
+| **Artesunate IV** (Antimalarial) | **2.4 mg/kg IV** at 0, 12, 24 h, then q24h (min 3 doses $\to$ oral ACT) | **Severe *P. falciparum* malaria** (tropical septic shock mimic) [@who_malaria_2023] | Delayed post-artesunate hemolysis (check Hb Days 7, 14, 21, 28) | **Free Government Program (Kemenkes Malaria Program)** in endemic & referral hospitals |
+| **Ceftriaxone IV** / **Doxycycline** | Ceftriaxone 1--2 g IV q24h; Doxycycline 100 mg PO/IV q12h | **Severe Leptospirosis (Weil's)** [@haake_2015], OPSI, typhoid; **NEVER for Melioidosis!** | Jarisch-Herxheimer reaction (transient hypotension after first dose) | **Universally available & BPJS-covered** |
+| **RED LIST: HES (Voluven) & High-Dose IV Vitamin C** | **CONTRAINDICATED / DO NOT USE** | **BANNED in sepsis & septic shock** [@evans_2021; @perner_2012; @lamontagne_2022] | HES: AKI, RRT, bleeding, mortality; Vitamin C: $\uparrow$ death / organ failure (LOVIT) | Remove permanently from local ICU sepsis kits |
+
+: Core Pharmacotherapy Matrix for Sepsis, Septic Shock, and Indonesian Tropical Sepsis Mimics with BPJS/Fornas Context. {#tbl-sepsis-drugs .striped .hover tbl-colwidths="[18,20,22,20,20]"}
+
+### Bedside ICU Sepsis Monitoring Protocol
+
+- **Minutes 0--60:** Continuous ECG/$\text{SpO}_2$, automated BP q5--15 min (transition to arterial line promptly on vasopressors), baseline lactate, CRT ($\le$ 3 s), urine output (Foley target $\ge$ 0.5 mL/kg/h), and lung ultrasound B-line audit before/after each fluid bolus.
+- **Hours 1--24:** Serial lactate q2--4 h until $<$ 2 mmol/L, arterial MAP continuous, hourly NE dose in **mcg/kg/min** (flagging the 0.25 mcg/kg/min trigger), daily SOFA trajectory, bedside echocardiography if shock persists, point-of-care glucose q2--4 h on hydrocortisone (target 140--180 mg/dL), and ionized calcium/ABG if administering BICAR-ICU sodium bicarbonate.
+- **Days 2--7:** Daily microbiology/antibiogram review (48--72 h de-escalation), procalcitonin on Day 3--5 for duration stewardship, cumulative 24-h fluid balance tracking (targeting negative balance during de-resuscitation), and screening for post-sepsis weakness/delirium.
+
+### Dual-Coding Master Visual Mnemonics
+
+1. **Visual Mnemonic — "1-vs-3 GATE" (SSC 2021 Antimicrobial Timing):** Picture a two-lane emergency tollgate. **Lane 1 (Red Flashing Light = Shock or Definite Sepsis):** Barrier flies open immediately—**$<$ 1 hour IV broad-spectrum antibiotics** after 2 blood culture sets. **Lane 3 (Amber Inspection Bay = Possible Sepsis, NO Shock):** Pull aside for a **$\le$ 3-hour rapid mimic check** (DKA, PE, pancreatitis, drug fever) before committing to antibiotics.
+2. **Visual Mnemonic — "0.25 = V + H" (Refractory Shock Double-Lock):** Imagine the norepinephrine syringe pump crossing **0.25 mcg/kg/min** (11.25 mL/h of 4 mg/50 mL in a 60-kg patient) and tripping a dual alarm: **V** = fixed-dose **Vasopressin 0.03 U/min** + **H** = **Hydrocortisone 200 mg/day** ($\pm$ Fludrocortisone 50 mcg/day).
+3. **Visual Mnemonic — "SCALP-6" (Six Source-Control Emergencies $<$ 6--12 Hours):** **S**tone (obstructed infected ureter $\to$ DJ stent/nephrostomy), **C**holangitis/perforated bowel (ERCP/laparotomy), **A**bscess (liver/spleen/epidural drain), **L**ine (infected CVC out!), **P**us in pleura (empyema tube/VATS), and **6**th = **Necrotizing soft-tissue infection** (immediate OR debridement).
+4. **Visual Mnemonic — "B-A-N-D" (Banned & Selective Fluid/Adjunct Rules):** **B**alanced crystalloid (RL) first; **A**lbumin only after massive crystalloid volume; **N**o **HES** (kills kidneys) and **N**o **High-Dose Vitamin C** (LOVIT harm); **D**ynamic fluid tolerance + early peripheral NE (CLOVERS/CLASSIC).
+5. **Visual Mnemonic — "Me-De-Ma-We-Ty" (Five Indonesian Tropical Sepsis Mimics):** **Me**lioidosis (DM farmer, fails ceftriaxone $\to$ **Meropenem/Ceftazidime**!), **De**ngue shock (rising Hct, narrow PP $\to$ taper fluids in reabsorption!), **Ma**laria *P. falciparum* (smear + **IV Artesunate**!), **We**il's leptospirosis (jaundice + hypokalemic AKI + lung bleed $\to$ Ceftriaxone!), **Ty**phoid perforation (free air $\to$ laparotomy!).
+
+---
+
+## Landmark Sepsis Trials, Key Controversies, and Four Clinical Algorithms {#sec-sepsis-trials}
+
+Modern septic shock management rests on a series of rigorous multicenter randomized trials that dismantled dogma and refined precision resuscitation. @tbl-sepsis-trials summarizes the cornerstone evidence base.
+
+| Landmark Trial / Guideline | Population & Intervention | Primary Outcome & Key Finding | Practice-Changing Takeaway |
+| :--- | :--- | :--- | :--- |
+| **SSC 2021 Guidelines** [@evans_2021] | International multidisciplinary evidence synthesis (GRADE) | 93 recommendations updating screening, antimicrobials, fluids, pressors, steroids, & post-ICU care | **No qSOFA alone**; 1h vs. 3h Abx gate; 30 mL/kg downgraded to weak; balanced crystalloids; early peripheral NE; **against IV Vit C** |
+| **CLASSIC (NEJM 2022)** [@meyhoff_2022] | 1,554 ICU patients with Sepsis-3 septic shock ($\ge$ 1 L pre-fluid): restrictive IVF (only for severe hypoperfusion) vs. standard IVF | 90-day mortality **42.3% vs. 42.1%** ($p = 0.96$); median 24-h IVF 500 vs. 1,300 mL; no excess AKI | Restrictive ICU fluid strategy is safe and non-inferior without worsening kidney injury |
+| **CLOVERS (NEJM 2023)** [@shapiro_2023] | 1,563 ED/ward patients with sepsis-induced hypotension (after 1--3 L fluid): restrictive fluid + early NE vs. liberal fluid (up to 3 L extra) | 90-day mortality before discharge **14.0% vs. 14.9%** ($p = 0.61$); median 24-h IVF 1,267 vs. 3,400 mL | Early peripheral vasopressor + restrictive fluids matches liberal fluids safely, ideal for fluid-intolerant patients |
+| **ARISE FLUIDS (NEJM 2026)** [@peake_2026] | 1,000 adult ED septic shock patients (after $\ge$ 1 L fluid): restricted fluid + early vasopressor vs. higher fluid + delayed vasopressor | Median days alive & out of hospital at Day 90: **76 vs. 76 days** ($p = 1.00$); **pulmonary edema 0.6% vs. 5.0%** ($p < 0.001$) | Confirms CLOVERS/CLASSIC while proving early vasopressor + fluid restriction **cuts acute pulmonary edema by >80%** |
+| **ADRENAL (NEJM 2018)** [@venkatesh_2018] | 3,800 ventilated septic shock patients: continuous IV hydrocortisone 200 mg/d for 7 d vs. placebo | 90-day mortality **27.9% vs. 28.8%** ($p = 0.50$); **faster shock resolution** (3 vs. 4 d, $p < 0.001$) & shorter initial ventilation | Hydrocortisone reliably accelerates hemodynamic recovery and vasopressor liberation |
+| **APROCCHSS (NEJM 2018)** [@annane_2018] | 1,241 severe refractory septic shock patients: IV hydrocortisone 50 mg q6h **+ oral fludrocortisone 50 mcg/d** for 7 d vs. placebo | 90-day mortality **43.0% vs. 49.1%** ($p = 0.03$, NNT $\approx$ 17); more vasopressor-free & organ-failure-free days | Demonstrated **mortality reduction** in severe refractory septic shock using hydrocortisone + fludrocortisone |
+| **LOVIT (NEJM 2022)** [@lamontagne_2022] | 872 ICU sepsis patients on vasopressors: high-dose IV Vitamin C (50 mg/kg q6h x 96 h) vs. placebo | Composite 28-day death or persistent organ dysfunction **44.5% vs. 38.5%** (RR 1.21, $p = 0.01$) | **High-dose IV Vitamin C causes net harm**; definitively ended the Marik/HAT protocol era |
+| **SMART (NEJM 2018)** [@semler_2018] | 15,802 critically ill adults (including sepsis subgroup): balanced crystalloids (RL/Plasma-Lyte) vs. 0.9% NaCl | Lower MAKE30 (**14.3% vs. 15.4%**, $p = 0.04$); **strongest benefit in sepsis subgroup** (lower 30-d mortality & AKI) | Established balanced crystalloids as first-line resuscitation fluid in ICU sepsis |
+| **BICAR-ICU (Lancet 2018)** [@jaber_2018] | 389 ICU patients with severe metabolic acidemia (**pH $\le$ 7.20**): 4.2% $\text{NaHCO}_3$ (target pH $\ge$ 7.30) vs. control | Overall primary outcome neutral; **prespecified AKI Stage 2--3 subgroup: 28-d mortality 46% vs. 63%** ($p = 0.028$) & less RRT | Targeted $\text{NaHCO}_3$ saves lives and reduces dialysis specifically when **pH $\le$ 7.20 + AKI Stage 2--3** coexist |
+| **Andrews (JAMA 2017)** [@andrews_2017] | 209 septic hypotensive adults in Zambia (scarce ICU ventilators): protocolized aggressive IVF + dopamine vs. usual care | In-hospital mortality **48.1% vs. 33.0%** ($p = 0.03$) driven by worsening respiratory failure/edema | Critical warning for LMIC/regional hospitals without ventilators: aggressive unselected fluid boluses kill |
+| **VASST (NEJM 2008)** [@russell_2008] | 778 septic shock patients on NE $\ge$ 5 mcg/min: add fixed vasopressin (0.01--0.03 U/min) vs. NE alone | Overall 28-d mortality 35.4% vs. 39.3% ($p = 0.26$); less severe shock subgroup (NE 5--14 mcg/min) **26.5% vs. 35.7%** ($p = 0.05$) | Established safe catecholamine-sparing role of fixed-dose **vasopressin 0.03 U/min** before extreme NE doses |
+
+: Landmark Randomized Controlled Trials and Guidelines Shaping Contemporary Sepsis and Septic Shock Care. {#tbl-sepsis-trials .striped .hover tbl-colwidths="[18,27,28,27]"}
+
+### Active Bedside Controversies in Sepsis Management
+
+1. **Adding Fludrocortisone 50 mcg/day to IV Hydrocortisone:** Why did **APROCCHSS** [@annane_2018] reduce 90-day mortality while **ADRENAL** [@venkatesh_2018] was mortality-neutral? Two mechanisms explain the divergence: APROCCHSS enrolled sicker patients (control mortality 49.1% vs. 28.8%) and co-administered enteral **fludrocortisone 50 mcg/day**, adding mineralocorticoid receptor activation that restores renal sodium retention and vascular tone. Although the smaller **COIITSS** trial [@coiitss_2010] found no statistically significant mortality difference when adding fludrocortisone directly to hydrocortisone, contemporary network meta-analyses favor **hydrocortisone + fludrocortisone** over hydrocortisone monotherapy in severe septic shock whenever enteral access and the drug are available.
+2. **Ultra-Early Vasopressin ($<$ 0.25 mcg/kg/min) vs. SSC Threshold (0.25--0.50 mcg/kg/min):** Retrospective cohorts and the **VASST** subgroup signal [@russell_2008] suggest that initiating vasopressin at lower norepinephrine doses (0.10--0.20 mcg/kg/min) may lower atrial fibrillation and preserve renal perfusion compared with waiting until NE exceeds 0.50 mcg/kg/min. Until dedicated randomized trials confirm survival superiority, initiating vasopressin promptly at **NE 0.25 mcg/kg/min** strikes the optimal balance between catecholamine sparing and cost stewardship.
+3. **Early Methylene Blue in Refractory Vasoplegia:** By inhibiting inducible nitric oxide synthase and soluble guanylyl cyclase, **methylene blue** directly reverses NO-driven vasoplegia. In a randomized trial by **Ibarra-Estrada et al. (Crit Care 2023)** [@ibarra_estrada_2023], early adjunctive methylene blue (100 mg IV over 6 hours daily x 3 days) accelerated vasopressor discontinuation (median 69 vs. 94 hours, $p < 0.001$) and shortened ICU stay without methemoglobinemia. While not yet a routine SSC guideline recommendation, it is an increasingly favored rescue option (strictly avoiding patients on serotonergic SSRIs/SNRIs/linezolid due to **serotonin syndrome**, and patients with **G6PD deficiency**).
+4. **Routine vs. Selective 20% Albumin Supplementation:** The **ALBIOS** trial [@caironi_2014] randomized 1,818 septic patients to 20% albumin (targeting serum albumin $\ge$ 30 g/L) plus crystalloids versus crystalloids alone, finding neutral overall 28-day mortality (31.8% vs. 32.0%) but a post-hoc mortality reduction in the **septic shock subgroup** (43.6% vs. 49.9%, $p = 0.03$). Accordingly, SSC 2021 reserves albumin strictly for patients requiring **large volumes of crystalloids** rather than routine first-line resuscitation [@evans_2021].
+
+### Four Bedside Clinical Algorithms
+
+```{mermaid}
+%%| label: fig-algo-hour1-gate
+%%| fig-cap: "Algorithm 1: SSC 2021 Hour-1 Sepsis Bundle and probability-stratified antimicrobial timing gate (1-hour shock/definite sepsis vs. 3-hour diagnostic evaluation for non-shock possible sepsis)."
+flowchart LR
+    A["Acute Deterioration<br/>NEWS2 >= 5 or SIRS >= 2<br/>Check Lactate + SOFA"] --> B{"Shock Present OR<br/>Sepsis Definite?"}
+    B -->|"Yes (Shock or Definite)"| C["Draw 2x Blood Cultures<br/>(Max Delay 45 min)<br/>Broad IV Abx < 1 Hour"]
+    B -->|"Possible, No Shock"| D["Rapid 3-Hour Audit<br/>Imaging + Labs + POCUS<br/>Rule Out DKA / PE / Drug"]
+    D --> E{"Infection Still<br/>Likely at <= 3h?"}
+    E -->|"Yes"| F["Start Targeted IV Abx<br/>Within 3 Hours"]
+    E -->|"No (Mimic Found)"| G["Defer Antibiotics<br/>Treat Mimic + Observe"]
+    C --> H["Add MRSA / Dual GNB /<br/>Antifungal ONLY if<br/>Specific Risk Factors"]
+```
+
+```{mermaid}
+%%| label: fig-algo-fluid-pressor
+%%| fig-cap: "Algorithm 2: Modern fluid-vs-vasopressor resuscitation integrating balanced crystalloids, CLOVERS/CLASSIC/ARISE FLUIDS early peripheral norepinephrine, and mandatory emergent source control."
+flowchart LR
+    A["Sepsis Hypotension<br/>MAP < 65 or Lactate > 2<br/>Check Fluid Tolerance"] --> B["Balanced Crystalloid (RL)<br/>250--500 mL Aliquots<br/>ZERO HES / Avoid 0.9% NaCl"]
+    B --> C{"MAP < 65 After 1 L OR<br/>Pulmonary Edema Risk?"}
+    C -->|"Yes (CLOVERS / ARISE)"| D["Start Early Peripheral NE<br/>Proximal >= 18--20G IV<br/>Titrate to MAP >= 65"]
+    C -->|"No (Fluid Responsive)"| E["Guided RL Boluses<br/>Stop if B-Lines / No PLR<br/>Use IBW in Obesity"]
+    D --> F["Urgent Source Control<br/>Execute Within 6--12h<br/>Stent / OR / Drain / Line Out"]
+    E --> F
+```
+
+```{mermaid}
+%%| label: fig-algo-refractory-shock
+%%| fig-cap: "Algorithm 3: Stepwise escalation for refractory septic shock at the NE >= 0.25 mcg/kg/min threshold, incorporating vasopressin, ADRENAL/APROCCHSS steroids, septic cardiomyopathy, BICAR-ICU, and Indonesian BPJS fallback."
+flowchart LR
+    A["Persistent Septic Shock<br/>NE >= 0.25 mcg/kg/min<br/>(>= 11.25 mL/h in 60 kg)"] --> B["Add Vasopressin 0.03 U/min<br/>FIXED Dose (No Titration)<br/>(If Stock Out -> Go Direct to C)"]
+    B --> C["NE >= 0.25 for >= 4 Hours<br/>IV Hydrocortisone 50 mg q6h<br/>+/- Fludrocortisone 50 mcg/d"]
+    C --> D{"Refractory Shock OR<br/>Low CO / Acidemia?"}
+    D -->|"Low EF / Low ScvO2"| E["Add Dobutamine<br/>2.5--10 mcg/kg/min<br/>(or Epinephrine)"]
+    D -->|"pH <= 7.20 + AKI 2--3"| F["BICAR-ICU Protocol<br/>NaHCO3 Target pH >= 7.30<br/>Prepare CRRT"]
+    D -->|"Pure Vasoplegia"| G["3rd Pressor Epinephrine<br/>Consider Methylene Blue<br/>Re-Audit Source & Abx"]
+```
+
+```{mermaid}
+%%| label: fig-algo-tropical-mimics
+%%| fig-cap: "Algorithm 4: Indonesian tropical sepsis differential and empiric rescue pathway for melioidosis, dengue shock syndrome, severe P. falciparum malaria, and Weil's disease."
+flowchart LR
+    A["Indonesian ICU/ED Sepsis<br/>Atypical Clues or<br/>Failing Ceftriaxone"] --> B{"DM Farmer + Cavity<br/>Lung / Spleen Abscess?"}
+    B -->|"Yes (Melioidosis)"| C["STAT IV Meropenem<br/>or Ceftazidime (>= 14d)<br/>Drain Accessible Abscesses"]
+    A --> D{"Narrow PP <= 20 +<br/>Rising Hct + Low Plt?"}
+    D -->|"Yes (Dengue Shock)"| E["Hct-Guided Isotonic IVF<br/>Taper Early in Reabsorption<br/>Avoid Flash Edema"]
+    A --> F{"Endemic Travel + Coma /<br/>Anemia / Hypoglycemia?"}
+    F -->|"Yes (Severe Malaria)"| G["STAT Smear & RDT<br/>IV Artesunate 2.4 mg/kg<br/>Cautious Fluids (ARDS Risk)"]
+    A --> H{"Flood Exposure + Deep<br/>Jaundice + AKI + Hemoptysis?"}
+    H -->|"Yes (Weil's Disease)"| I["IV Ceftriaxone 1--2 g q24h<br/>Lung-Protective Ventilation<br/>Early RRT if Anuric"]
+```
+
+---
+
+## Clinical Synthesis & Mastery {#sec-sepsis-mastery}
+
+### Five High-Yield Indonesian ICU/ED Clinical Cases
+
+::: {.callout-tip collapse="true" title="Case 1: Diabetic Farmer from Kalimantan Failing Ceftriaxone + Levofloxacin"}
+**Vignette:** A 56-year-old rice farmer from Central Kalimantan with poorly controlled type 2 diabetes mellitus (HbA1c 10.4%) is transferred to a tertiary ICU in septic shock (BP 76/44 mmHg on NE 0.22 mcg/kg/min, T 39.4 $^\circ$C, lactate 4.8 mmol/L). He received **IV ceftriaxone 2 g q24h plus levofloxacin 750 mg q24h** for 48 hours at a district hospital for "severe CAP," yet his oxygenation and shock worsened. Chest CT reveals a **right upper-lobe cavitating pneumonia**, and abdominal ultrasound demonstrates **multiple hypoechoic splenic abscesses**.
+
+**Step-by-Step Analysis:**
+1. **Recognize the Tropical Killer:** Diabetic agricultural worker in endemic Indonesia + cavitating pneumonia + multiple splenic abscesses + complete clinical failure on ceftriaxone/fluoroquinolones is the classic signature of disseminated **melioidosis (*Burkholderia pseudomallei*)** [@wiersinga_2018].
+2. **Immediate Antimicrobial Rescue:** *B. pseudomallei* is **intrinsically resistant** to ceftriaxone, cefotaxime, aminoglycosides, and colistin, and responds poorly to fluoroquinolones. Immediately switch to **IV Meropenem 1--2 g q8h** (preferred over ceftazidime in ICU septic shock) for at least **14 days** (up to 4--8 weeks for deep abscesses), followed by a mandatory **3--6 month oral eradication phase** with trimethoprim-sulfamethoxazole (TMP-SMX) to prevent fatal relapse [@wiersinga_2018].
+3. **Diagnostic & Source-Control Action:** Alert the microbiology lab (biosafety hazard; prevent misidentification as *Pseudomonas* contaminant), obtain blood, sputum, and urine cultures, and evaluate accessible large abscesses for percutaneous drainage while continuing hemodynamic support.
+:::
+
+::: {.callout-tip collapse="true" title="Case 2: Urosepsis With an Obstructing Right Ureteral Stone"}
+**Vignette:** A 67-year-old woman presents to the ED with 2 days of fever, rigors, and severe right flank pain. Vitals: BP 74/44 mmHg (MAP 54 mmHg), HR 128/min, RR 28/min, T 39.1 $^\circ$C, GCS 14. Labs: WBC 24,500/$\mu$L, creatinine 2.6 mg/dL, serum lactate 5.2 mmol/L, urinalysis packed with leukocytes and bacteria. Bedside POCUS reveals **moderate-to-severe right hydronephrosis** with an echogenic obstructing proximal ureteral stone. The admitting team orders meropenem and plans to consult urology "tomorrow morning once her blood pressure stabilizes."
+
+**Step-by-Step Analysis:**
+1. **Identify the Lethal Error:** Waiting until morning to decompress an **infected obstructed kidney (pyonephrosis)** is a classic fatal pitfall. High intrarenal hydrostatic pressure impairs glomerular filtration and blocks antibiotic penetration into the infected pelvicalyceal system while forcing bacteria continuously into the renal veins.
+2. **Correct Hour-1 + Source-Control Action:** Draw 2 blood culture sets + urine culture, infuse **broad-spectrum IV antimicrobials within $<$ 1 hour**, resuscitate with balanced crystalloid + early peripheral norepinephrine to MAP $\ge$ 65 mmHg, and trigger **emergent urology/interventional radiology consultation NOW** for **urgent retrograde ureteral DJ stenting or percutaneous nephrostomy within $<$ 6 hours** [@evans_2021]. Definitive stone fragmentation (URS/PCNL) is deferred until sepsis completely resolves.
+:::
+
+::: {.callout-tip collapse="true" title="Case 3: Refractory Septic Shock at NE 0.35 mcg/kg/min for 5 Hours"}
+**Vignette:** A 63-year-old man (70 kg) in the ICU with postoperative peritonitis following emergent source-control laparotomy remains in vasoplegic shock. Despite balanced crystalloid optimization (passive leg raise negative; lung ultrasound shows mild basal B-lines) and appropriate carbapenem therapy, his **norepinephrine requirement has climbed to 0.35 mcg/kg/min for the past 5 hours** to hold MAP at 65 mmHg. A colleague proposes adding high-dose IV Vitamin C (1.5 g q6h) plus thiamine.
+
+**Step-by-Step Analysis:**
+1. **Trigger the SSC 2021 Dual Escalation Gate:** Having crossed **NE $\ge$ 0.25 mcg/kg/min for $\ge$ 4 hours**, initiate TWO evidence-based interventions immediately [@evans_2021]:
+   - Add **fixed-dose IV Vasopressin 0.03 Units/min** (do not titrate upward) to restore non-adrenergic V1a vascular tone [@russell_2008].
+   - Start **IV Hydrocortisone 50 mg q6h (200 mg/day)** (plus **oral/NGT Fludrocortisone 50 mcg daily** if available) to accelerate shock reversal and reduce mortality per **ADRENAL/APROCCHSS** [@venkatesh_2018; @annane_2018].
+2. **Reject High-Dose IV Vitamin C:** Firmly decline the Vitamin C/HAT cocktail; **LOVIT (NEJM 2022)** proved that high-dose IV Vitamin C increases 28-day death or persistent organ dysfunction [@lamontagne_2022].
+3. **BPJS Regional Hospital Adaptation:** If IV vasopressin is out of stock, start **IV hydrocortisone 50 mg q6h immediately** and prepare **epinephrine** (or **dobutamine** if bedside echo reveals septic cardiomyopathy).
+:::
+
+::: {.callout-tip collapse="true" title="Case 4: Septic Shock in HFrEF (EF 25%) and CKD — Preventing Iatrogenic Pulmonary Edema"}
+**Vignette:** A 70-year-old woman (65 kg) with ischemic cardiomyopathy (**LVEF 25%**) and Stage 4 CKD presents to a regional hospital ED (no spare ICU ventilator currently available) with pneumonia and septic shock: BP 80/48 mmHg (MAP 59 mmHg), HR 116/min, RR 30/min, $\text{SpO}_2$ 91% on 4 L/min nasal cannula, bibasilar crackles, and diffuse B-lines on lung ultrasound. An intern writes an order for a rapid bolus of **3,000 mL of 0.9% NaCl** to satisfy "30 mL/kg."
+
+**Step-by-Step Analysis:**
+1. **Three Simultaneous Hazards Identified:** (a) Calculating 3,000 mL exceeds even 30 mL/kg ($30 \times 65 = 1,950\text{ mL}$); (b) selecting **0.9% NaCl** increases hyperchloremic acidosis and AKI risk compared with balanced crystalloids [@semler_2018]; and (c) forcing aggressive fluid boluses into a patient with **LVEF 25% and diffuse lung B-lines** in a ventilator-constrained hospital risks fatal pulmonary edema [@andrews_2017; @peake_2026].
+2. **CLOVERS / CLASSIC / ARISE FLUIDS Execution:** Cancel the 3-liter saline bolus. Give **broad-spectrum IV antibiotics $<$ 1 hour**, perform a cautious **250 mL Lactated Ringer's** test *only* if dynamic preload assessment suggests responsiveness (or withhold further boluses if fluid-intolerant), and start **early peripheral norepinephrine** via a proximal 18G IV to restore MAP $\ge$ 65 mmHg immediately [@shapiro_2023; @meyhoff_2022; @peake_2026]. Perform bedside echocardiography to evaluate whether low cardiac output also warrants low-dose **dobutamine**.
+:::
+
+::: {.callout-tip collapse="true" title="Case 5: Severe Septic Metabolic Acidemia (pH 7.13) With Anuric Stage 3 AKI"}
+**Vignette:** A 59-year-old man with ascending cholangitis (post-ERCP decompression 3 hours ago) is intubated in the ICU on norepinephrine 0.28 mcg/kg/min and hydrocortisone. His arterial blood gas shows **pH 7.13**, $\text{PaCO}_2$ **32 mmHg**, $\text{HCO}_3^-$ **9 mmol/L**, serum lactate 6.4 mmol/L, potassium 5.6 mmol/L, and serum creatinine 4.1 mg/dL (baseline 0.9 mg/dL) with **anuria for 14 hours** (KDIGO Stage 3 AKI). Ventilator minute ventilation is optimized. Should sodium bicarbonate be administered?
+
+**Step-by-Step Analysis:**
+1. **Apply BICAR-ICU Criteria [@jaber_2018]:** While SSC 2021 recommends *against* routine sodium bicarbonate for hypoperfusion-induced lactic acidemia when pH $>$ 7.15--7.20 without severe AKI, this patient meets the exact **BICAR-ICU prespecified AKI Stage 2--3 subgroup** (**pH $\le$ 7.20 + KDIGO Stage 3 AKI**) in which bicarbonate therapy lowered 28-day mortality and reduced need for emergent RRT [@jaber_2018; @evans_2021].
+2. **Bedside Execution:** Infuse buffered **4.2% sodium bicarbonate** (125--250 mL over 30 min; locally prepared by diluting 50--100 mL of 8.4% $\text{NaHCO}_3$ 1:1 with sterile water/D5W) titrated to **arterial pH $\ge$ 7.30** (maximum 500 mEq/24 h), monitor ionized calcium ($Ca^{2+}$) and potassium ($K^+$) closely, and simultaneously prepare for **continuous renal replacement therapy (CRRT)** given refractory anuria and hyperkalemia.
+:::
+
+### 10-Domain Sepsis & Septic Shock ICU Safety Checklist
+
+1. **Screening Integrity:** Used NEWS2, MEWS, SIRS, or clinical judgment---*never* relied on qSOFA alone to rule out sepsis [@evans_2021].
+2. **Two-Tier Antibiotic Gate:** Broad-spectrum IV antimicrobials infused **within $<$ 1 hour** for septic shock/definite sepsis, or within **$\le$ 3 hours** after rapid mimic exclusion for non-shock possible sepsis.
+3. **Blood Cultures Without Delay:** $\ge$ 2 blood culture sets ($\ge$ 20 mL/set) drawn *before* antibiotics without delaying infusion $>$ 45 minutes.
+4. **Emergent Source-Control Audit:** Anatomic foci (obstructed ureteral stone, intra-abdominal perforation, cholangitis, NSTI, empyema, infected CVC) identified and scheduled for intervention within **6--12 hours**.
+5. **Balanced Crystalloids & Zero Banned Agents:** Lactated Ringer's/Plasma-Lyte selected over 0.9% NaCl; **HES (Voluven)** and **high-dose IV Vitamin C** strictly excluded.
+6. **Fluid Tolerance & Early Peripheral NE:** Fluid boluses guided by dynamic responsiveness and lung tolerance (IBW/AdjBW in obesity); **peripheral norepinephrine** started early if MAP $<$ 65 mmHg persists.
+7. **0.25 mcg/kg/min Escalation Trigger:** At **NE $\ge$ 0.25 mcg/kg/min**, added **Vasopressin 0.03 U/min** (fixed) and **IV Hydrocortisone 200 mg/day** ($\pm$ Fludrocortisone 50 mcg/day; BPJS fallback: Hydrocortisone + Epinephrine).
+8. **Myocardial & Acid-Base Rescue:** Checked bedside echocardiography for **septic cardiomyopathy** (dobutamine if low CO + hypoperfusion) and applied **BICAR-ICU** ($\text{NaHCO}_3$) *only* if pH $\le$ 7.20 + AKI Stage 2--3.
+9. **Indonesian Tropical Sepsis Screen:** Actively ruled out **melioidosis** (DM/farmer failing ceftriaxone $\to$ Meropenem/Ceftazidime), **dengue shock**, **severe malaria** (IV Artesunate), **Weil's disease**, and **typhoid perforation**.
+10. **Daily Stewardship & De-Resuscitation:** Audited cultures daily for 48--72 h de-escalation, applied PCT stopping rules ($\ge$ 80% drop or $<$ 0.5 ng/mL), and initiated active diuretic de-resuscitation once off vasopressors.
+
+---
+
+### Board-Style Single-Best-Answer (SBA) Questions (ABIM / PAPDI Standard)
+
+::: {.callout-note collapse="true" title="Question 1: Sepsis-3 Screening & SSC 2021 Guideline Change"}
+A 68-year-old man with poorly controlled diabetes presents to the ED with fever (38.9 $^\circ$C), heart rate 118/min, respiratory rate 20/min, BP 112/68 mmHg, and intact mentation (GCS 15). His qSOFA score is 0, while his NEWS2 score is 6. Labs reveal serum creatinine rose acutely from 0.9 to 2.2 mg/dL and platelets fell to 88,000/$\mu$L. Which statement best reflects the **Surviving Sepsis Campaign 2021** recommendation regarding sepsis screening?
+
+A. Sepsis is excluded because qSOFA is 0; discharge with oral antibiotics.  
+B. qSOFA is strongly recommended as the preferred single screening tool over NEWS2 and SIRS.  
+C. SSC 2021 strongly recommends *against* using qSOFA as a single screening tool compared with SIRS, NEWS, or MEWS, and this patient meets Sepsis-3 criteria ($\Delta\text{SOFA} \ge$ 2).  
+D. Serum procalcitonin must exceed 2.0 ng/mL before diagnosing sepsis or starting antimicrobials.  
+E. The patient meets criteria for septic shock because he has two acute organ dysfunctions.
+
+**Correct Answer: C**
+
+- **Rationale (C):** SSC 2021 issued a **strong recommendation against using qSOFA as a single screening tool** because of its poor sensitivity (27%--53%) for early sepsis [@evans_2021]. This patient has $\Delta\text{SOFA} =$ 4 points (creatinine 2.2 mg/dL = 2 points; platelets 88,000/$\mu$L = 2 points) confirming Sepsis-3 sepsis despite qSOFA = 0!
+- **Why A & B are incorrect:** Relying on qSOFA alone misses early organ dysfunction and delays life-saving therapy.
+- **Why D is incorrect:** SSC 2021 explicitly advises *against* using PCT to decide when to *initiate* antimicrobials.
+- **Why E is incorrect:** Septic shock requires vasopressors to maintain MAP $\ge$ 65 mmHg *and* lactate $>$ 2 mmol/L despite fluid resuscitation [@singer_2016].
+:::
+
+::: {.callout-note collapse="true" title="Question 2: SSC 2021 Probability-Based Antimicrobial Timing"}
+A 52-year-old woman presents to the ED with epigastric pain, fever 38.4 $^\circ$C, HR 106/min, RR 22/min, and BP 124/76 mmHg (MAP 92 mmHg). Lactate is 1.5 mmol/L. Both acute biliary pancreatitis and early cholecystitis are on the differential diagnosis, and she shows no signs of shock. According to **SSC 2021**, what is the most appropriate antimicrobial timing strategy?
+
+A. Infuse meropenem + vancomycin immediately within 15 minutes before any imaging.  
+B. Conduct a rapid diagnostic evaluation (lipase, RUQ ultrasound) within a **3-hour window**; initiate IV antibiotics within 3 hours only if concern for infection persists.  
+C. Withhold all antibiotics for 24 hours until blood cultures finalize.  
+D. Administer IV hydrocortisone immediately to prevent progression to septic shock.  
+E. Administer 30 mL/kg of 6% hydroxyethyl starch while awaiting CT imaging.
+
+**Correct Answer: B**
+
+- **Rationale (B):** A major update in SSC 2021 is the **$\le$ 3-hour rapid evaluation window** for patients with *possible sepsis WITHOUT shock* [@evans_2021]. This allows clinicians to rapidly differentiate infectious causes from non-infectious mimics (like sterile acute pancreatitis), preventing harmful antibiotic overuse while maintaining safety.
+- **Why A is incorrect:** Immediate $<$ 1-hour empiric antibiotics apply to **septic shock** or **definite/probable sepsis**, not stable diagnostic uncertainty.
+- **Why C is incorrect:** Waiting 24 hours is unsafe if acute cholangitis/cholecystitis is confirmed within the first 3 hours.
+- **Why D is incorrect:** Prophylactic hydrocortisone in non-shock sepsis (HYPRESS trial) does not prevent shock and increases hyperglycemia.
+- **Why E is incorrect:** HES is strictly contraindicated in sepsis [@perner_2012].
+:::
+
+::: {.callout-note collapse="true" title="Question 3: Fluid-Restrictive & Early Vasopressor Strategy (CLOVERS / ARISE FLUIDS)"}
+A 72-year-old man with HFrEF (EF 30%) presents to the ED with septic shock from pneumonia (BP 76/48 mmHg, MAP 57 mmHg, lactate 3.6 mmol/L). After receiving 1,000 mL of Lactated Ringer's and IV antibiotics, his MAP remains 58 mmHg, and bedside lung ultrasound shows emerging bilateral B-lines. No central line has been placed yet. What is the best next step supported by **SSC 2021, CLOVERS, and ARISE FLUIDS**?
+
+A. Rapidly infuse an additional 2,000 mL of 0.9% NaCl to strictly complete 30 mL/kg before any vasopressor.  
+B. Start **norepinephrine via a reliable proximal peripheral IV** (target MAP $\ge$ 65 mmHg) and adopt a fluid-restrictive strategy while arranging central venous access.  
+C. Start dopamine infusion via peripheral IV because norepinephrine cannot be infused peripherally.  
+D. Delay vasopressors until an internal jugular CVC is placed and confirmed on chest X-ray.  
+E. Administer 500 mL of 6% hydroxyethyl starch (Voluven) to expand plasma volume with less lung edema.
+
+**Correct Answer: B**
+
+- **Rationale (B):** **CLOVERS (NEJM 2023)**, **CLASSIC (NEJM 2022)**, and **ARISE FLUIDS (NEJM 2026)** established that restrictive fluid resuscitation paired with **early vasopressor initiation** yields equivalent 90-day survival while dramatically reducing acute pulmonary edema [@shapiro_2023; @meyhoff_2022; @peake_2026]. SSC 2021 specifically endorses **short-term peripheral norepinephrine** via a proximal vein ($\ge$ 18--20G) so hypotension is corrected immediately without waiting for CVC insertion [@evans_2021].
+- **Why A & D are incorrect:** Forcing 2 L more of 0.9% NaCl into a patient with HFrEF and B-lines precipitates pulmonary edema and hyperchloremic AKI; delaying vasopressors prolongs organ hypoperfusion.
+- **Why C is incorrect:** Dopamine increases tachyarrhythmias and mortality in septic shock compared with norepinephrine.
+- **Why E is incorrect:** HES increases AKI, RRT, and death [@perner_2012].
+:::
+
+::: {.callout-note collapse="true" title="Question 4: Refractory Septic Shock Vasopressor & Steroid Escalation"}
+A 60-kg woman in ICU septic shock from perforated diverticulitis (post-laparotomy) requires **norepinephrine at 0.32 mcg/kg/min** for the past 5 hours to maintain MAP 65 mmHg. Cardiac output on bedside echo is hyperdynamic (EF 65%). Which combination represents the strongest evidence-based escalation?
+
+A. Increase norepinephrine alone to 1.2 mcg/kg/min before adding any second agent.  
+B. Add **fixed-dose Vasopressin 0.03 U/min** PLUS **IV Hydrocortisone 50 mg q6h** ($\pm$ oral Fludrocortisone 50 mcg/day).  
+C. Add high-dose IV Vitamin C (50 mg/kg q6h) + IV thiamine + hydrocortisone.  
+D. Switch norepinephrine to phenylephrine monotherapy to eliminate $\beta_1$ stimulation.  
+E. Perform an ACTH (cosyntropin) stimulation test and withhold hydrocortisone until cortisol levels return.
+
+**Correct Answer: B**
+
+- **Rationale (B):** SSC 2021 recommends adding **fixed-dose vasopressin (0.03 U/min)** when NE reaches 0.25--0.50 mcg/kg/min and initiating **IV hydrocortisone 200 mg/day** (with optional fludrocortisone 50 mcg/day per **APROCCHSS**) when NE $\ge$ 0.25 mcg/kg/min persists for $\ge$ 4 hours [@evans_2021; @venkatesh_2018; @annane_2018].
+- **Why A is incorrect:** Pushing NE to extreme doses increases arrhythmias and mesenteric/digital ischemia without addressing relative vasopressin depletion or CIRCI.
+- **Why C is incorrect:** High-dose IV Vitamin C caused harm in **LOVIT (NEJM 2022)** [@lamontagne_2022].
+- **Why D is incorrect:** Phenylephrine decreases stroke volume and is not recommended over norepinephrine/vasopressin.
+- **Why E is incorrect:** ACTH stimulation testing does not reliably guide steroid responsiveness in septic shock and must never delay hydrocortisone.
+:::
+
+::: {.callout-note collapse="true" title="Question 5: Indonesian Melioidosis (*Burkholderia pseudomallei*)"}
+A 54-year-old male palm-oil plantation worker from South Sumatra with type 2 diabetes presents with septic shock, severe right-lobe cavitating pneumonia, and multiple hepatic microabscesses. He has received 36 hours of **IV ceftriaxone + azithromycin** with progressive worsening. Blood cultures grow Gram-negative rods with bipolar "safety-pin" staining, oxidase-positive, initially resistant to gentamicin and colistin. What is the mandatory immediate antimicrobial change?
+
+A. Switch to IV amikacin + colistin.  
+B. Escalate to **IV Meropenem (1--2 g q8h)** or **IV Ceftazidime (2 g q8h)** for $\ge$ 14 days intensive therapy.  
+C. Switch to IV levofloxacin monotherapy.  
+D. Add IV vancomycin while continuing ceftriaxone.  
+E. Switch to IV artesunate + doxycycline.
+
+**Correct Answer: B**
+
+- **Rationale (B):** Bipolar "safety-pin" Gram-negative bacilli resistant to gentamicin and colistin in an Indonesian diabetic agricultural worker with cavitating pneumonia and hepatic abscesses is diagnostic of **melioidosis (*Burkholderia pseudomallei*)** [@wiersinga_2018]. *B. pseudomallei* is **intrinsically resistant** to ceftriaxone, aminoglycosides, and colistin; **IV Meropenem** (preferred in ICU shock) or **IV Ceftazidime** is mandatory for $\ge$ 14 days, followed by 3--6 months of oral TMP-SMX eradication.
+- **Why A, C, D, & E are incorrect:** Aminoglycosides, colistin, ceftriaxone, vancomycin, and antimalarials have no reliable clinical efficacy against acute septicemic melioidosis.
+:::
+
+::: {.callout-note collapse="true" title="Question 6: Source Control Priority in Obstructive Urosepsis"}
+A 69-year-old man with diabetes presents with fever 39.5 $^\circ$C, left flank pain, BP 72/42 mmHg, and lactate 4.9 mmol/L. Ultrasound demonstrates severe left hydronephrosis caused by an 8-mm obstructing proximal ureteral calculus. He has received 2 blood culture sets, IV meropenem within 30 minutes, 1,000 mL Lactated Ringer's, and peripheral norepinephrine. What is the single most critical intervention to prevent death?
+
+A. Add IV vancomycin and micafungin for broader coverage.  
+B. Perform **emergent urinary decompression (ureteral DJ stent or percutaneous nephrostomy)** within $<$ 6 hours.  
+C. Administer IV furosemide 80 mg to flush out the ureteral stone.  
+D. Perform immediate extracorporeal shock-wave lithotripsy (ESWL) in the acute shock phase.  
+E. Switch Lactated Ringer's to 20% albumin infusion.
+
+**Correct Answer: B**
+
+- **Rationale (B):** Obstructed infected urolithiasis (pyonephrosis) is an absolute **source-control emergency** [@evans_2021]. Antibiotics alone fail to sterilize an obstructed high-pressure renal pelvis; urgent **DJ stenting or percutaneous nephrostomy** within $<$ 6 hours is life-saving.
+- **Why A & E are incorrect:** Neither broader antibiotics nor albumin relieves mechanical obstruction.
+- **Why C & D are incorrect:** Loop diuretics worsen intrarenal pressure in complete obstruction, and definitive lithotripsy during active urosepsis triggers catastrophic bacterial showering and worsened septic shock.
+:::
+
+::: {.callout-note collapse="true" title="Question 7: BICAR-ICU Sodium Bicarbonate Eligibility"}
+Which septic shock patient meets the evidence-based **BICAR-ICU (Lancet 2018)** indication for buffered IV sodium bicarbonate targeting arterial pH $\ge$ 7.30?
+
+A. Arterial pH 7.26, $\text{HCO}_3^-$ 14 mmol/L, lactate 5.0 mmol/L, normal creatinine (0.8 mg/dL).  
+B. Arterial pH 7.16, $\text{PaCO}_2$ 68 mmHg, $\text{HCO}_3^-$ 24 mmol/L, normal creatinine.  
+C. Arterial **pH 7.14**, $\text{PaCO}_2$ 31 mmHg, $\text{HCO}_3^-$ 10 mmol/L, and **KDIGO Stage 3 AKI** (creatinine 3.8 mg/dL, oliguria) with adequate ventilation.  
+D. Arterial pH 7.22, $\text{HCO}_3^-$ 13 mmol/L, KDIGO Stage 1 AKI (creatinine 1.4 mg/dL).  
+E. All septic shock patients with serum lactate $>$ 4.0 mmol/L regardless of pH.
+
+**Correct Answer: C**
+
+- **Rationale (C):** In **BICAR-ICU**, sodium bicarbonate improved 28-day survival and reduced RRT specifically in patients with **severe metabolic acidemia (pH $\le$ 7.20, $\text{PaCO}_2 \le$ 45 mmHg, $\text{HCO}_3^- \le$ 20 mmol/L) PLUS KDIGO/AKIN AKI Stage 2--3** [@jaber_2018; @evans_2021].
+- **Why A, D, & E are incorrect:** Routine bicarbonate for pH $>$ 7.20 or mild lactic acidosis without Stage 2--3 AKI provides no survival benefit and risks intracellular acidosis, hypocalcemia, and sodium overload.
+- **Why B is incorrect:** This is pure hypercapnic respiratory acidosis ($\text{PaCO}_2$ 68 mmHg); sodium bicarbonate will worsen $\text{CO}_2$ retention rather than fixing ventilation.
+:::
+
+::: {.callout-note collapse="true" title="Question 8: Abandoned Sepsis Therapies (LOVIT & 6S Trials)"}
+During ICU morning rounds in an Indonesian hospital, a resident reviews four adjunctive orders written overnight for a 62-year-old man in septic shock: (1) Lactated Ringer's, (2) IV hydrocortisone 50 mg q6h (NE 0.30 mcg/kg/min), (3) **6% hydroxyethyl starch (Voluven) 500 mL**, and (4) **IV Vitamin C 1.5 g q6h**. Which orders must be **discontinued immediately** based on randomized trial evidence of patient harm?
+
+A. Order (1) only.  
+B. Order (2) only.  
+C. Orders (3) and (4) — both **HES** and **high-dose IV Vitamin C** have demonstrated increased harm in landmark RCTs.  
+D. Order (3) only; high-dose IV Vitamin C is strongly recommended by SSC 2021.  
+E. Orders (2) and (4).
+
+**Correct Answer: C**
+
+- **Rationale (C):** **HES (6S & CHEST trials)** increases AKI, renal replacement therapy, and 90-day mortality [@perner_2012], while **high-dose IV Vitamin C (LOVIT, NEJM 2022)** significantly increased the composite risk of 28-day death or persistent organ dysfunction (44.5% vs. 38.5%, $p = 0.01$) [@lamontagne_2022]. Both are recommended *against* by SSC 2021 [@evans_2021].
+- **Why A, B, D, & E are incorrect:** Balanced crystalloids (RL) and low-dose IV hydrocortisone for refractory septic shock are both evidence-based pillars of SSC 2021.
+:::
+
+::: {.callout-note collapse="true" title="Question 9: Tropical Sepsis Mimics — Dengue Shock vs. Severe Malaria"}
+A 29-year-old man returns from Papua, Indonesia, and presents to the ED with 4 days of high fever, progressive obtundation (GCS 10), BP 82/50 mmHg, jaundice (total bilirubin 7.4 mg/dL), hemoglobin 6.8 g/dL, random blood glucose **42 mg/dL**, and lactate 5.8 mmol/L. Rapid diagnostic test and thick blood smear confirm heavy ***Plasmodium falciparum*** parasitemia (8%). What is the most urgent specific therapy alongside IV dextrose and cautious hemodynamic support?
+
+A. Immediate **IV Artesunate 2.4 mg/kg** at 0, 12, and 24 hours, then daily, with **cautious/restrictive fluid resuscitation** due to high ARDS risk.  
+B. Oral dihydroartemisinin-piperaquine via nasogastric tube + aggressive 30 mL/kg crystalloid bolus.  
+C. IV quinine loading dose alone + routine 20% albumin infusion.  
+D. IV ceftriaxone monotherapy until blood cultures return.  
+E. High-dose IV dexamethasone for cerebral malaria edema.
+
+**Correct Answer: A**
+
+- **Rationale (A):** **IV Artesunate (2.4 mg/kg at 0, 12, 24 h, then q24h)** is the undisputed first-line life-saving treatment for severe *P. falciparum* malaria, slashing mortality by ~35% compared with IV quinine [@who_malaria_2023]. Critically, adults with severe malaria are extremely prone to non-cardiogenic pulmonary edema/ARDS; **avoid aggressive 30 mL/kg fluid boluses** and correct hypoglycemia immediately. (Empiric broad-spectrum antibacterial coverage is often co-administered initially if concomitant bacterial sepsis cannot be excluded, but never *instead* of IV artesunate.)
+- **Why B, C, D, & E are incorrect:** Oral antimalarials are contraindicated in severe malaria; IV quinine is inferior to artesunate and exacerbates hypoglycemia; dexamethasone increases gastrointestinal bleeding and prolongs coma in cerebral malaria.
+:::
+
+---
+
+### Core Textbooks & International Guidelines Reference Table
+
+| Reference Resource | Core Contribution to This Chapter |
+| :--- | :--- |
+| **Surviving Sepsis Campaign (SSC) 2021 Guidelines** [@evans_2021] | Authoritative GRADE framework for screening (no qSOFA alone), 1h vs. 3h antimicrobial gates, balanced crystalloids, peripheral NE, steroids, source control, PCT stewardship, and banned adjuncts |
+| **Sepsis-3 Consensus Definitions (JAMA 2016)** [@singer_2016] | Modern definitions of sepsis ($\Delta\text{SOFA} \ge$ 2) and septic shock (vasopressors for MAP $\ge$ 65 + lactate $>$ 2 mmol/L) |
+| ***Marino's The ICU Book*** [@marino] | Bedside pathophysiology of microvascular shunting, crystalloid extravasation, glycocalyx disruption, and pragmatic ICU fluid de-resuscitation |
+| ***Harrison's Principles of Internal Medicine*** [@harrison_2022] | Immunopathology of PAMP/DAMP signaling, immunothrombosis, OPSI, and systemic infectious disease host responses |
+| **WHO Guidelines for Malaria (2023) & Dengue (2009)** [@who_malaria_2023; @who_dengue_2009] | Definitive tropical critical care protocols for IV artesunate in severe *P. falciparum* malaria and hematocrit-guided fluid tapering in Dengue Shock Syndrome |
+| **Wiersinga et al. (*Nat Rev Dis Primers* / *NEJM*) & Haake et al.** [@wiersinga_2018; @haake_2015] | Essential Southeast Asian / Indonesian clinical guidance for **melioidosis** (Meropenem/Ceftazidime) and **severe leptospirosis / Weil's disease** |
+
+: Core Textbooks and International Guidelines Underpinning Sepsis, Septic Shock, and Tropical Sepsis Care. {#tbl-sepsis-refs .striped .hover tbl-colwidths="[38,62]"}
+
+::: {.callout-important title="Dual Coding & Spaced Repetition Mastery Plan"}
+- **Visual Anchoring (Dual Coding):** Pair **@fig-sepsis-abx-delay** (the steep mortality cliff of delayed antibiotics in shock vs. the flat 3-hour diagnostic bay in non-shock) with **@fig-sepsis-vasopressor-ladder** (the **0.25 mcg/kg/min = V + H** staircase) until you can sketch both from memory on an ICU rounding sheet.
+- **Spaced Repetition Schedule:**
+  - **Day 1 (Tonight):** Recite the **1-vs-3 GATE**, **0.25 = V + H** (and calculate 11.25 mL/h for a 60-kg adult), and **SCALP-6** source-control emergencies.
+  - **Day 3:** Drill the **5 Indonesian Tropical Sepsis Mimics** (**Me-De-Ma-We-Ty**), specifically why ceftriaxone fails in melioidosis and why fluids kill in dengue reabsorption.
+  - **Day 7:** Re-test **Questions 1--9** without looking at rationales, focusing on **CLOVERS/CLASSIC/ARISE FLUIDS**, **BICAR-ICU** (pH $\le$ 7.20 + AKI 2--3), and **LOVIT** (Vitamin C harm).
+  - **Day 30:** Apply the **10-Domain Sepsis ICU Safety Checklist** prospectively during your next ED or ICU night shift.
+:::
