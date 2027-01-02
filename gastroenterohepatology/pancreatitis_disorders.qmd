@@ -1,62 +1,702 @@
-Saya sedang menyusun buku ajar Ilmu Penyakit Dalam berbasis Quarto Book berjudul **"The Wiryadana's Notebook"** (penulis: Kadek Adit Wiryadana, dipublikasikan ke GitHub Pages HTML dengan tema `zephyr`/`darkly`, `body-width: 920px`, `table-layout: fixed`, `toc-depth: 3`, serta dikompilasi ke PDF via `scrreprt` dan `pdfLaTeX`).
+# Acute, Chronic, and Autoimmune Pancreatitis: ACG 2024 Moderate Resuscitation (WATERFALL), Early Enteral Feeding, Step-Up Necrosis Management, PERT, and IgG4-Related AIP {#sec-pancreatitis}
 
-Tolong bertindak sebagai asisten penerbitan Quarto sekaligus rekan penulis buku ajar kedokteran setara residen **Ilmu Penyakit Dalam (PAPDI/ABIM)**, **Gastroenterologi**, dan **Kegawatdaruratan/ICU**.
+::: {.callout-note title="Hour-1 Strategic Bedside Audit: Four Questions Before Writing Orders"}
+1. **Acute Pancreatitis Day-1 Resuscitation, Imaging, and Feeding:** Have I prescribed **moderate, goal-directed Lactated Ringer's** ($1.5\text{ mL/kg/h}$, with a $10\text{ mL/kg}$ bolus *only* if clinically hypovolemic, per WATERFALL and ACG 2024) rather than aggressive $0.9\%$ saline flooding, withheld premature contrast CT ($<72\text{ hours}$) and prophylactic antibiotics, and planned **early low-fat oral feeding within 24--48 hours** instead of prolonged fasting?
+2. **Biliary Acute Pancreatitis Gatekeeping:** Have I separated concomitant **acute cholangitis or persistent common bile duct obstruction** (mandating urgent ERCP within 24 hours) from uncomplicated biliary acute pancreatitis—where urgent ERCP is withheld (APEC trial) while **index-admission laparoscopic cholecystectomy** is scheduled before discharge in mild disease (PONCHO trial)?
+3. **Necrotizing Pancreatitis Discipline:** If necrosis is identified, am I respecting the **4-week maturation rule**—treating sterile necrosis conservatively without antibiotics, and treating infected necrosis with carbapenems first while delaying drainage until **$\ge 4$ weeks (walled-off necrosis)** for a minimally invasive **endoscopic or percutaneous step-up** approach?
+4. **Focal Pancreatic Mass with Elevated IgG4:** Before starting a diagnostic corticosteroid trial for suspected **autoimmune pancreatitis (AIP)**, have I secured **EUS-guided fine-needle biopsy (EUS-FNB)** to exclude pancreatic ductal adenocarcinoma (PDAC), which shares an identical radiographic silhouette and elevates serum IgG4 in up to $10\%$ of cases?
+:::
 
-### Target Bab (Gelombang 1 — Bridge Chapter 1: Luminal GI)
-- **Berkas:** `gastroenterohepatology/gastroenterology_hepatology.qmd`
-- **Judul:** `# Foundations of Luminal Gastroenterology: GI Motility, Enteric Hormones, Mucosal Immunity, and Syndromic Diagnostic Approach {#sec-luminal-gi-foundations}`
-- **Peran Bab:** Merombak draf lama menjadi **bab fondasi pertama** untuk `part: Gastroenterohepatology` yang membedah fisiologi saluran cerna luminal dari esofagus hingga kolon (motilitas, hormon enterik, absorpsi mikronutrien regional, sawar mukosa & mikrobioma, sumbu usus--otak), pendekatan sindromik gejala luminal (disfagia, mual--muntah kronik, nyeri abdomen kronik, perubahan pola BAB), interpretasi uji feses/napas non-invasif, serta strategi pemanfaatan endoskopi secara rasional. *(Catatan: draf lama hemoroid pada berkas ini dipindahkan ke `lower_gi_bleeding_anorectal_ischemia.qmd`, sehingga TIDAK ditulis di sini.)*
+---
 
-### Batasan Lintas Bab (WAJIB Hindari Duplikasi!)
-- JANGAN mengulang patofisiologi & tes kimia hati, bilirubin, *R-factor*, fibrosis hati, atau amilase/lipase (dibahas penuh di bab fondasi pasangan: `gastroenterohepatology/hepatobiliary_foundations.qmd`).
-- JANGAN mengulang pemeriksaan fisik rongga mulut (`mouth_exam.qmd`), palpasi abdomen/ACNES/appendisitis (`abdominal_exam.qmd`), DRE/anorektal (`anorectal_exam.qmd`), maupun teknis akuisisi EGD/kolonoskopi/EUS (`uppergi_endoscopy.qmd`, `lowergi_endoscopy.qmd`, `eus.qmd`).
-- JANGAN mengulang protokol resusitasi UGIB/Forrest/Baveno VII (`gastroenterohepatology/upper_gi_bleeding.qmd`), protokol eradikasi *H. pylori* rinci (`peptic_ulcer_dyspepsia_hpylori.qmd`), detail GERD/akalasia (`esophageal_disorders.qmd`), CDI/IBS rinci (`diarrhea_malabsorption_ibs.qmd`), atau terapi IBD/TB usus (`ibd_intestinal_tb.qmd`); fokuskan di sini pada **prinsip fisiologi luminal universal, diferensiasi sindromik awal, dan peta navigasi menuju bab-bab luminal**.
+## Pathophysiological Foundations of Premature Trypsinogen Activation, Capillary-Leak SIRS, Stellate-Cell Fibrosis, and IgG4 Storiform Injury {#sec-pancreatitis-pathophysiology}
 
-### Bahasa, Gaya Prosa, & Nuansa Klinis Indonesia
-- Diskusi di luar blok kode menggunakan **Bahasa Indonesia**; seluruh isi file `.qmd` ditulis dalam **Bahasa Inggris medis** bergaya buku ajar klasik ***Pathophysiology of Heart Disease* (Leonard S. Lilly)**: prosa mengalir sebab-akibat yang mendalam (*mechanistic storytelling*), tidak terpotong menjadi catatan telegrafis, dipadukan dengan elemen referensi cepat.
-- **Integrasi Alami Nuansa Klinis Indonesia:**
-  - **Realitas diagnostik luminal di RS Indonesia:** keterbatasan akses **kalprotektin feses**, ***hydrogen/methane breath test***, **manometri esofagus resolusi tinggi (HRM)**, **kapsul endoskopi**, serta antrean panjang **EGD/kolonoskopi** di layanan BPJS daerah—berikan panduan triase berbasis *alarm features* yang tegas agar endoskopi diprioritaskan pada pasien yang benar-benar membutuhkannya (mis. disfagia progresif, penurunan BB, anemia defisiensi besi, usia onset >45--50 tahun, atau perdarahan saluran cerna).
-  - **Nuansa klinis khas bangsal/poli Indonesia:** **paparan kronik *jamu pegal linu*/NSAID OTC** yang mengacaukan uji kalprotektin feses (positif palsu!) & memicu enteropati usus halus; **prevalensi sangat tinggi malabsorpsi laktosa dewasa di populasi Asia/Indonesia** (sering keliru dilabeli IBS/dispepsia kronik); **peran *abdominal wall pain* (ACNES / tanda Carnett)** yang kerap memicu endoskopi dan CT berulang tanpa hasil; serta **pola *over-prescribing* PPI kronik** di poliklinik tanpa evaluasi indikasi maupun strategi depreskripsi.
+The human pancreas is an anatomical paradox: a retroperitoneal factory synthesizing kilograms of potent proteolytic, lipolytic, and amylolytic enzymes each week, separated from self-destruction only by compartmentalization, inactive proenzyme (zymogen) packaging, and intrapancreatic protease inhibitors. When those safeguards collapse, the resulting injury follows one of three distinct biological trajectories—explosive enzymatic autodigestion in **acute pancreatitis (AP)**, relentless stellate-cell-driven fibrotic replacement in **chronic pancreatitis (CP)**, or fibroinflammatory lymphoplasmacytic infiltration in **autoimmune pancreatitis (AIP)** [@harrison_2022; @tenner_2024; @gardner_2020].
 
-### Struktur Wajib 10 Bagian
-1. **Header & Kotak Strategis:** Header `# ... {#sec-luminal-gi-foundations}` diikuti `.callout-note` berisi **4 pertanyaan strategis/gawat darurat** sebelum memulai evaluasi gejala GI luminal (mis. apakah ada *red flags* emergensi bedah/vaskular [peritonitis, iskemia mesenterika, obstruksi strangulata, perdarahan masif]; apakah nyeri berasal dari organ viseral vs. dinding abdomen [tanda Carnett] vs. rujukan ekstra-abdomen [MI inferior, DKA, porfiria, krisis adrenal]; apakah ada *alarm features* yang menuntut endoskopi segera vs. uji terapi empiris; dan apakah obat pasien [NSAID/*jamu*, PPI, opioid, metformin, antibiotik] menjadi akar gejala luminal).
-2. **Section 1 — Physiological Foundations of Luminal Motility, Enteric Endocrinology, Regional Absorption, and Gut--Brain Axis:**
-   - Uraikan sistem saraf enterik (pleksus mienterikus Auerbach vs. submukosa Meissner), gelombang lambat sel interstisial Cajal & *Migrating Motor Complex* (MMC fase I--III, peran motilin), fisiologi hormon GI utama (gastrin, sekretin, CCK, somatostatin, GIP/GLP-1, VIP, ghrelin, serotonin 5-HT), regulasi sekresi asam sel parietal (histamin H2, asetilkolin M3, gastrin CCK-B $\to$ $\text{H}^+/\text{K}^+$-ATPase), peta absorpsi regional spesifik (besi/kalsium/folat di duodenum--jejunum proksimal; vitamin B12--faktor intrinsik & asam empedu di **ileum terminal**; air/elektrolit/SCFA di kolon), sawar epitel & GALT/IgA sekretorik, serta patobiologi *gut--brain interaction* (hipersensitivitas viseral).
-   - Sertakan **2 grafik vektor native base-R murni** (tanpa package eksternal, tanpa `expression()` kompleks):
-     1. *Regional GI Luminal pH, Fluid Flux, and Nutrient Absorption Map* (profil dari lambung $\to$ duodenum $\to$ jejunum $\to$ ileum terminal $\to$ kolon menampilkan kurva pH luminal [1.5 $\to$ 7.4] dan neraca fluks cairan harian [~9 L masuk: 2 L oral + 7 L sekresi endogen $\to$ ~8.9 L direabsorpsi $\to$ 0.1--0.2 L feses] beserta lokasi absorpsi Fe/Ca/Folat vs. B12/Asam Empedu).
-     2. *Non-Invasive Luminal Biomarker Discrimination: Fecal Calprotectin & Stool Osmotic Gap Zones* (panel ganda: distribusi probabilitas IBD vs. IBS pada rentang kalprotektin feses <50, 50--250, >250 mcg/g, berdampingan dengan spektrum *stool osmotic gap* sekretorik <50 vs. osmotik >100--125 mOsm/kg).
-3. **Section 2 — Clinical Presentation, Syndromic Triage, Reporting Templates, and Diagnostic Workflow:**
-   - Sertakan `::: {.panel-tabset}` berisi **4 template laporan klinis**: (a) *Dysphagia (Oropharyngeal vs. Esophageal) & Endoscopy Triage Note*, (b) *Chronic Nausea, Vomiting, & Motility Workup Note*, (c) *Chronic Abdominal Pain (Visceral vs. ACNES vs. Organic Alarm) Consult Note*, dan (d) *GI Non-Invasive Stool/Breath Testing & PPI Rational Deprescribing Note*.
-   - Sertakan **1 diagram `{mermaid}` `flowchart LR`** tentang triase sindromik gejala luminal (Disfagia, Nyeri Kronik, Mual--Muntah, Perubahan BAB) menuju uji non-invasif vs. endoskopi **di luar `panel-tabset`**.
-4. **Section 3 & 4 — Pathophysiological Classification, Syndromic Differentiation, & Comparative Matrices:**
-   - Bagian 3: Tabel komparatif **Hormon Gastrointestinal Utama** (sel asal, stimulus, aksi fisiologis, dan korelasi penyakit klinis seperti ZES, VIPoma, somatostatinoma, gastroparesis) + klasifikasi **Disfagia** (orofaringeal/transfer vs. esofageal mekanis [padat dulu] vs. motilitas [padat & cair sejak awal]) serta **Mual--Muntah Kronik** (obstruksi mekanis, gastroparesis, vestibuler/SSP, metabolik/endokrin, *cannabinoid hyperemesis*, *rumination*).
-   - Bagian 4: Matriks uji diagnostik luminal non-invasif & invasif (**kalprotektin feses, laktoferin, FIT vs. gFOBT [larangan gFOBT rawat inap!], elastase-1 pankreas, *stool osmotic gap*, *hydrogen/methane breath test*, EGD, kolonoskopi, CT/MR enterografi, kapsul endoskopi, HRM**) + peta navigasi menuju bab-bab luminal di `gastroenterohepatology/`.
-5. **Section 5 — Quantitative Luminal Gastroenterology & 4 Worked Bedside Equations:**
-   - Sajikan **4 perhitungan klinis terverifikasi langkah demi langkah**:
-     1. *Stool Osmotic Gap (SOG) & Surreptitious Water-Addition Audit* ($\text{SOG} = 290 - 2 \times ([\text{Na}^+]_{\text{feses}} + [\text{K}^+]_{\text{feses}})$, membedakan sekretorik <50 vs. osmotik >100--125 mOsm/kg, dan jebakan osmolalitas feses terukur <250 mOsm/kg akibat pengenceran air/urin!).
-     2. *Bayesian Post-Test Probability Using Fecal Calprotectin* (menghitung perubahan probabilitas IBD dari pra-uji 15% menjadi <1% saat kalprotektin <50 mcg/g [LR- $\approx 0.05$] vs. >65% saat >250 mcg/g [LR+ $\approx 10$], serta kewaspadaan positif palsu akibat NSAID/infeksi).
-     3. *Hydrogen & Methane Breath Test Interpretation* (kenaikan $\Delta\text{H}_2 \ge 20\text{ ppm}$ dari *baseline* dalam 90 menit untuk SIBO / pasca-laktosa untuk intoleransi laktosa; atau $\text{CH}_4 \ge 10\text{ ppm}$ kapan saja untuk *Intestinal Methanogen Overgrowth* [IMO]).
-     4. *High-Output GI Fluid & Electrolyte Replacement Matching* (menghitung defisit & komposisi penggantian cairan IV pada kehilangan cairan lambung/NGT 2.5 L/hari [kaya $\text{Cl}^-/\text{H}^+/\text{K}^+$ $\to$ NaCl 0.9% + KCl] vs. *high-output ileostomy*/diare 3.0 L/hari [kaya $\text{Na}^+/\text{HCO}_3^-/\text{K}^+/\text{Mg}^{2+}$ $\to$ Ringer Laktat/bikarbonat + penggantian $\text{K}^+/\text{Mg}^{2+}$]).
-6. **Section 6 — Principles of Acute Luminal Triage, Rational Endoscopy, & Antisecretory/Prokinetic Stewardship:**
-   - Indikasi endoskopi emergensi vs. elektif vs. tunda (pedoman ASGE/ESGE), prinsip *bowel preparation* aman untuk kolonoskopi (hati-hati fosfat oral pada PGK/lansia—wajib PEG *split-dose*!), **stewardship & depreskripsi PPI** (siapa yang WAJIB PPI jangka panjang [Barrett, esofagitis LA C/D, ZES, riwayat ulkus berdarah pada NSAID/antiplatelet] vs. siapa yang wajib di-*taper* untuk mencegah *rebound acid hypersecretion* serta risiko CDI/hipomagnesemia/fraktur/AIN), dan prinsip antiemetik berbasis reseptor (5-HT3, D2, NK1, H1/M1).
-7. **Section 7 — Complex Clinical Syndromes, Special Populations, and Indonesian Ward/Clinic Pitfalls:**
-   - **Short Bowel Syndrome (SBS)** & malabsorpsi asam empedu pasca-reseksi ileum terminal (diare kolereik responsif kolestiramin + risiko batu oksalat ginjal & batu empedu!), **opioid-induced constipation (OIC) & narcotic bowel syndrome**, **ACNES & gangguan dinding abdomen** (`scheltinga_2018`, `kamboj_2019`), **defisiensi nutrisi pasca-gastrektomi/bariatrik** (B12, besi, tembaga, tiamin), serta **jebakan bangsal/poli Indonesia** (memesan **FOBT** di bangsal/IGD untuk anemia tanpa indikasi skrining CRC `lee_2020`, memberi PPI dosis ganda seumur hidup pada dispepsia fungsional ringan, melupakan penghentian NSAID/*jamu* minimal 2 minggu sebelum tes kalprotektin feses, dan memberi loperamid pada diare berdarah/demam).
-8. **Section 8 — Foundational Luminal Pharmacotherapy Table (with Indonesian Formulary Reality), Monitoring Protocol, and Dual-Coding Master Mnemonics:**
-   - Tabel lengkap kelas obat luminal dasar (PPI [omeprazol, lansoprazol, pantoprazol, esomeprazol], P-CAB [vonoprazan], H2RA [famotidin], antiemetik [ondansetron, metoklopramid, domperidon], prokinetik/sekretagog, laksatif osmotik [PEG, laktulosa] vs. stimulan [bisakodil/senna], antidiare [loperamid, bismut subsalisilat], sekuestran asam empedu [kolestiramin], antispasmodik [hiosin butilbromida, mebeverin]) disertai mekanisme, bahaya utama (QTc domperidon/ondansetron, diskinesia tardif metoklopramid), dan **realitas BPJS/Fornas Indonesia**.
-   - **5 Visual Mnemonic** (WAJIB berlabel **"Visual Mnemonic"**).
-9. **Section 9 — Evidence-Based Diagnostic Performance/Trials Table, Key Controversies, and 4 `{mermaid}` Algorithms:**
-   - Tabel kinerja diagnostik & studi kunci (kalprotektin feses pada IBD vs. IBS, akurasi *gFOBT* rawat inap `lee_2020`, tanda Carnett pada ACNES `kamboj_2019`, efektivitas *split-dose* PEG kolonoskopi, uji COMPASS keamanan PPI jangka panjang Moayyedi 2019).
-   - Kontroversi: kausalitas sejati efek samping PPI jangka panjang (studi observasional vs. RCT COMPASS yang hanya mengonfirmasi kenaikan infeksi enterik!), posisi P-CAB (vonoprazan) vs. PPI di era biaya BPJS, nilai klinis *breath test* SIBO yang rentan positif palsu pada transit cepat, dan peran probiotik/mikrobioma pada praktik harian.
-   - **4 diagram `{mermaid}` `flowchart LR` (DI LUAR `panel-tabset`)**: (1) *Dysphagia Mechanistic Localization (Oropharyngeal vs. Mechanical vs. Motility)*, (2) *Chronic Abdominal Pain Triage (Red Flags, Carnett Wall Pain, & Organic vs. DGBI)*, (3) *Rational PPI Indications & Stepwise Deprescribing Protocol*, (4) *Regional Malabsorption Localization (Duodenum vs. Terminal Ileum vs. Pancreas)*.
-10. **Section 10 — Clinical Synthesis & Mastery:**
-    - **5 Kasus Klinis Poli/Bangsal** (`collapse="true"`): (1) Wanita 36 tahun nyeri perut kanan bawah tajam lokal 8 bulan, EGD/kolonoskopi/CT normal, nyeri makin hebat saat mengangkat kepala (tanda Carnett positif $\to$ ACNES!), (2) Pria 58 tahun pasca-reseksi 120 cm ileum terminal akibat TB usus/Crohn datang dengan diare berair kronik, anemia makrositik B12, dan batu ginjal oksalat, (3) Pasien rawat inap anemia mikrositik diberi gFOBT negatif lalu dokter menunda kolonoskopi (jebakan `lee_2020`!), (4) Pasien pasca-gastrektomi/NGT *suction* 3 L/hari jatuh ke alkalosis metabolik hipokloremik hipokalemik (penggantian cairan rasional), (5) Lansia 71 tahun minum omeprazol 40 mg 2x/hari selama 6 tahun tanpa riwayat ulkus/Barrett datang dengan $\text{Mg}^{2+} = 1.1$ mg/dL dan diare berulang (protokol depreskripsi PPI).
-    - **10-Domain Luminal Gastroenterology Safety & Stewardship Checklist**.
-    - **9 Soal *Board* SBA (ABIM/PAPDI)** dengan pembahasan rasional tiap opsi (`collapse="true"`).
-    - **Tabel Referensi Buku & Pedoman Utama** + callout *Dual Coding* & *Spaced Repetition*.
+### Premature Intra-Acinar Trypsinogen Activation and Acid-Sensitive Zymogen Injury
 
-### Spesifikasi Teknis Quarto & `pdfLaTeX` (WAJIB DIPATUHI)
-- Keluarkan seluruh file `.qmd` dalam **satu blok kode utuh** berpagar 4 backtick (````markdown ... ````), diikuti blok **entri BibTeX baru** yang bebas duplikasi, lalu cuplikan `_quarto.yml`.
-- **Anti-duplikasi BibTeX:** Kunci berikut SUDAH ADA di `references.bib` (sitasi langsung, JANGAN buat ulang): `harrison_2022`, `marino`, `PK_2018`, `merck_gi_eval`, `koop_2016`, `scheltinga_2018`, `kamboj_2019`, `lee_2020`, `srygley_2012`, `gralnek_2021`, `laine_2021`, `malfertheiner_2022`, `who_diarrhoea_2005`, `william_2014`, `da_silva_2020`, `mcgee_2018`, `wald_2014`, `rahnemai_azar_2014`.
-- **Aturan `{mermaid}`:** Selalu `flowchart LR`, maks 3--4 kolom kedalaman, bungkus teks node dengan `"..."`, potong baris pakai `<br/>`, hindari `:` mentah atau kurung tak seimbang, dan DILARANG di dalam `::: {.panel-tabset}`.
-- **Aturan Tabel Markdown:** Caption, ID `#tbl-...`, kelas `.striped .hover`, `tbl-colwidths="[...]"` (total = 100, maks 5--6 kolom), 1 baris kosong sebelum & sesudah `: Caption.`, gunakan superskrip `^a^`, `^b^` alih-alih `*` mentah di sel.
-- **Keamanan `pdfLaTeX`:** Jangan pakai en-dash Unicode di dalam math mode (tulis `50--250 mcg/g` atau `$\ge$ 20 ppm`), jangan menempelkan angka tepat sesudah `$` penutup, dan hindari klaim "audited" tak terverifikasi.
+Under physiological conditions, trypsinogen remains inert until it reaches the duodenal brush border, where enterokinase cleaves its activation peptide. Acute pancreatitis begins when an upstream insult—whether transient ampullary impaction by a migrating gallstone raising intraductal pressure, non-oxidative ethanol metabolites (**fatty acid ethyl esters, FAEEs**) destabilizing acinar membranes, or sustained cytosolic calcium ($\text{Ca}^{2+}$) overload—arrests apical zymogen exocytosis [@forsmark_2016; @tenner_2024]. Trapped zymogen granules fuse with lysosomes inside the acinar cell, allowing lysosomal **cathepsin B** to cleave trypsinogen into active **trypsin** prematurely. Once intracellular trypsin overwhelms **serine protease inhibitor Kazal-type 1 (SPINK1)**, a domino cascade activates chymotrypsin, elastase, carboxypeptidase, and phospholipase $\text{A}_2$, digesting acinar membranes, dissolving peripancreatic fat (saponification that sequesters serum calcium), and eroding local microvascular walls.
+
+In **hypertriglyceridemia-induced acute pancreatitis (HTG-AP)**—typically triggered when serum triglycerides exceed $1,000\text{ mg/dL}$—the mechanism adds a distinct lipotoxic dimension [@de_pretis_2018]. Excess triglyceride-rich chylomicrons and VLDL particles sluggishly perfuse the pancreatic capillary bed, where locally released pancreatic lipase hydrolyzes them into massive concentrations of **free fatty acids (FFAs)**. Once serum albumin's binding capacity is saturated, unbound FFAs form cytotoxic micelles that directly lyse acinar and endothelial membranes, induce local acidosis, and provoke microvascular thrombosis and ischemic necrosis.
+
+### NF-$\kappa$B, Capillary-Leak SIRS, and Why Lactated Ringer's Outperforms Normal Saline
+
+Parallel to trypsin activation, acinar injury triggers nuclear factor-$\kappa$B ($\text{NF-}\kappa\text{B}$) transcription, flooding the retroperitoneum and systemic circulation with **interleukin-6 (IL-6)**, **tumor necrosis factor-$\alpha$ (TNF-$\alpha$)**, and **IL-1$\beta$**. This sterile cytokine storm dismantles the endothelial glycocalyx, producing massive third-space capillary leak, hemoconcentration, and microcirculatory shunting. Crucially, the systemic inflammatory response syndrome (SIRS) observed during the first 48--72 hours is a **sterile inflammatory cascade**, not bacterial sepsis—a mechanistic distinction that explains why empiric antibiotics on hospital day 1 fail to alter outcomes.
+
+This cellular biology also explains two cornerstones of modern resuscitation. First, **acidic extracellular pH accelerates cathepsin B-mediated trypsinogen activation** and sensitizes acinar cells to necrosis. High-volume $0.9\%$ sodium chloride induces hyperchloremic metabolic acidosis [@semler_2018; @self_2018], whereas **Lactated Ringer's (LR)** preserves physiological pH and supplies lactate anions that downregulate macrophage inflammasome signaling, lowering C-reactive protein (CRP) and SIRS rates [@tenner_2024]. Second, because capillary permeability is markedly increased, **overly aggressive fluid administration** ($20\text{ mL/kg}$ bolus plus $3\text{ mL/kg/h}$) does not force more oxygen into ischemic pancreatic capillaries; instead, it extravasates into the pulmonary interstitium, pleural spaces, and retroperitoneum, precipitating respiratory failure and intra-abdominal hypertension—precisely the harm uncovered by the landmark **WATERFALL trial** [@de_madaria_2022].
+
+### From Sentinel Acute Pancreatitis Event (SAPE) to Stellate-Cell Fibrosis, EPI, and Type 3c Diabetes
+
+Chronic pancreatitis rarely arises from a single isolated injury. Under the **Sentinel Acute Pancreatitis Event (SAPE)** hypothesis, an initial episode of acinar necrosis recruits macrophages and cytokines (TGF-$\beta$, PDGF) that awaken quiescent **pancreatic stellate cells (PSCs)** into myofibroblast-like cells [@gardner_2020; @lohr_2017]. When toxic drivers persist—most potently the **synergistic toxicity of alcohol and tobacco smoke** (including Indonesian *kretek* cigarettes), or genetic susceptibility mutations in *PRSS1*, *SPINK1*, *CFTR*, or *CTRC*—activated PSCs lay down dense collagen bands that strangle acini, distort ducts into a *"chain of lakes"* configuration, and encase intrapancreatic sensory nerves (neuropathic remodeling that explains severe, opioid-refractory chronic pain).
+
+Because the healthy pancreas possesses immense functional redundancy, overt **exocrine pancreatic insufficiency (EPI)** with steatorrhea and weight loss does not manifest clinically until **$>90\%$ of exocrine secretory capacity is destroyed** [@lohr_2017; @gardner_2020]. By that late stage, the burned-out gland can no longer mount a serum enzyme spike, which is why **serum lipase and amylase are frequently normal in advanced CP**. Simultaneously, progressive fibrosis obliterates the islets of Langerhans. Unlike type 1 or type 2 diabetes, **Type 3c (pancreatogenic) diabetes mellitus** destroys both insulin-secreting **$\beta$-cells** and counter-regulatory glucagon-secreting **$\alpha$-cells** (plus pancreatic polypeptide). Without endogenous glucagon to rescue falling glucose, patients with Type 3c diabetes exhibit extreme glycemic lability (**"brittle diabetes"**) and face life-threatening iatrogenic hypoglycemia even on modest insulin doses [@gardner_2020].
+
+### Immunopathogenesis of Autoimmune Pancreatitis (Type 1 IgG4-RD vs. Type 2 IDCP)
+
+Autoimmune pancreatitis diverges sharply from enzymatic autodigestion. **Type 1 AIP** is the pancreatic manifestation of systemic **IgG4-related disease (IgG4-RD)**, driven by oligoclonal expansions of cytotoxic $\text{CD4}^+$ T cells and T-follicular helper cells that stimulate B-cell class switching toward IgG4 and activate fibroblasts [@shimosegawa_2011; @omiyale_2016]. Histologically, this produces **lymphoplasmacytic sclerosing pancreatitis (LPSP)** characterized by dense periductal lymphoplasmacytic infiltrates ($>10\text{ IgG4}^+$ plasma cells per high-power field), swirling **storiform fibrosis**, and **obliterative phlebitis**—changes that diffusely enlarge the gland into a featureless *"sausage-shaped"* organ or form a focal mass mimicking PDAC, yet melt dramatically under corticosteroid therapy. By contrast, **Type 2 AIP (idiopathic duct-centric pancreatitis, IDCP)** is a pancreas-restricted, IgG4-negative disorder defined by neutrophilic invasion and destruction of the ductal epithelium (**granulocytic epithelial lesions, GELs**), typically affecting younger adults and frequently coexisting with inflammatory bowel disease [@shimosegawa_2011].
+
+```{r}
+#| label: fig-waterfall-atlanta
+#| fig-cap: "Dual-panel pathophysiological and clinical management framework for acute pancreatitis. (A) The WATERFALL randomized trial demonstrated a more than three-fold increase in fluid overload with aggressive versus moderate Lactated Ringer's resuscitation without reducing moderately severe or severe disease. (B) Revised Atlanta 4-week structural evolution dictating conservative observation during weeks 1--3 and delayed step-up intervention at >=4 weeks once collections encapsulate."
+#| fig-width: 9.2
+#| fig-height: 4.3
+
+par(mfrow = c(1, 2), mar = c(4.5, 4.2, 3.2, 1.5), family = "sans")
+
+# Panel A: WATERFALL Outcomes
+outcomes <- matrix(c(20.5, 6.3, 22.1, 17.3), nrow = 2, byrow = TRUE)
+colnames(outcomes) <- c("Aggressive LR\n(20 mL/kg + 3 mL/kg/h)", "Moderate LR\n(10 mL/kg* + 1.5 mL/kg/h)")
+rownames(outcomes) <- c("Fluid Overload (Safety)", "Mod-Severe / Severe AP")
+
+bp <- barplot(outcomes, beside = TRUE, ylim = c(0, 29),
+              col = c("#C0392B", "#2980B9"),
+              ylab = "Incidence (%)",
+              main = "A. WATERFALL Trial (NEJM 2022)",
+              cex.names = 0.82, cex.axis = 0.85, cex.lab = 0.9, cex.main = 0.98)
+text(bp, outcomes + 1.3, labels = paste0(outcomes, "%"), cex = 0.82, font = 2)
+legend("topright", legend = c("Fluid Overload (p = 0.004)", "Mod-Severe / Severe AP (NS)"),
+       fill = c("#C0392B", "#2980B9"), bty = "n", cex = 0.78)
+mtext("*Bolus given ONLY if hypovolemic", side = 1, line = 3.2, cex = 0.72, col = "gray35")
+
+# Panel B: 4-Week Atlanta Timeline
+plot(c(0, 8), c(0, 10), type = "n", xlab = "Weeks From Symptom Onset",
+     ylab = "", yaxt = "n", main = "B. Revised Atlanta 4-Week Maturation Rule",
+     cex.axis = 0.85, cex.lab = 0.9, cex.main = 0.98)
+rect(0, 0.5, 4, 9.5, col = rgb(0.95, 0.85, 0.85, 0.55), border = NA)
+rect(4, 0.5, 8, 9.5, col = rgb(0.85, 0.93, 0.88, 0.55), border = NA)
+abline(v = 4, lty = 2, lwd = 2, col = "#2C3E50")
+
+# Interstitial track
+rect(0.2, 6.2, 3.8, 8.4, col = "#AED6F1", border = "#2980B9", lwd = 1.5)
+text(2.0, 7.3, "APFC (<4 wk)\nNo wall; Observe", cex = 0.78, font = 2)
+arrows(3.85, 7.3, 4.15, 7.3, length = 0.08, lwd = 1.8)
+rect(4.2, 6.2, 7.8, 8.4, col = "#5DADE2", border = "#1B4F72", lwd = 1.5)
+text(6.0, 7.3, "Pseudocyst (>=4 wk)\nDrain ONLY if symptomatic", cex = 0.76, font = 2)
+
+# Necrotizing track
+rect(0.2, 2.0, 3.8, 4.8, col = "#F5B7B1", border = "#C0392B", lwd = 1.5)
+text(2.0, 3.4, "ANC (<4 wk)\nSterile: No Abx\nInfected: Abx & Delay!", cex = 0.76, font = 2)
+arrows(3.85, 3.4, 4.15, 3.4, length = 0.08, lwd = 1.8)
+rect(4.2, 2.0, 7.8, 4.8, col = "#E67E22", border = "#7E5109", lwd = 1.5)
+text(6.0, 3.4, "WON (>=4 wk)\nMature Wall:\nEndoscopic/Perc Step-Up", cex = 0.75, font = 2, col = "white")
+
+text(4, 9.2, "Week 4 Wall Maturation", cex = 0.75, font = 2, col = "#2C3E50")
+```
+
+```{r}
+#| label: fig-cp-natural-history
+#| fig-cap: "Natural history of chronic pancreatitis over 15 years. Functional exocrine reserve declines progressively via stellate-cell fibrosis, yet overt steatorrhea and malabsorption (EPI) emerge only after >90% of reserve is lost—explaining why serum lipase is frequently normal in burned-out chronic pancreatitis. Parallel destruction of both beta- and alpha-cells precipitates brittle Type 3c diabetes."
+#| fig-width: 8.6
+#| fig-height: 4.1
+
+par(mar = c(4.5, 4.5, 3.0, 1.5), family = "sans")
+yrs <- seq(0, 15, by = 0.25)
+exocrine <- 100 * exp(-0.23 * yrs)
+endocrine <- 100 * exp(-0.15 * yrs)
+
+plot(yrs, exocrine, type = "l", lwd = 2.8, col = "#1F618D",
+     ylim = c(0, 108), xlim = c(0, 15),
+     xlab = "Years Since Sentinel Acute Pancreatitis Event (SAPE) / Chronic Injury",
+     ylab = "Residual Pancreatic Functional Reserve (%)",
+     main = "Chronic Pancreatitis Progression: Exocrine Burnout (>90% Loss) & Type 3c Diabetes",
+     cex.axis = 0.88, cex.lab = 0.92, cex.main = 0.98)
+lines(yrs, endocrine, lwd = 2.5, col = "#D35400", lty = 2)
+
+# Steatorrhea threshold
+abline(h = 10, col = "#C0392B", lty = 3, lwd = 1.8)
+rect(0, 0, 15, 10, col = rgb(0.9, 0.2, 0.2, 0.12), border = NA)
+text(4.8, 5.2, "Overt Steatorrhea / EPI Threshold (<10% Exocrine Reserve; Normal Serum Lipase!)",
+     col = "#922B21", cex = 0.80, font = 2)
+
+# Clinical milestones
+points(c(2, 6, 10, 12.5), c(63, 25, 10, 15), pch = 19, col = c("#2C3E50", "#1F618D", "#C0392B", "#D35400"), cex = 1.1)
+text(2.1, 74, "Recurrent Pain &\nEarly EUS Changes", cex = 0.78, adj = 0)
+text(5.8, 36, "Calcifications &\nDuctal Dilatation", cex = 0.78, adj = 0)
+text(10.0, 21, "Start PERT\n40-50k U/meal", cex = 0.78, font = 2, col = "#1F618D", adj = 0)
+text(11.3, 42, "Type 3c Brittle DM\n(Beta + Alpha Loss)", cex = 0.78, font = 2, col = "#D35400", adj = 0)
+
+legend("topright",
+       legend = c("Exocrine Reserve (Acinar Cells)", "Endocrine Reserve (Beta + Alpha Islets)"),
+       col = c("#1F618D", "#D35400"), lwd = c(2.8, 2.5), lty = c(1, 2), bty = "n", cex = 0.82)
+```
+
+---
+
+## Clinical Assessment, Severity Triage, Reporting Templates, and Management Workflow {#sec-pancreatitis-workflow}
+
+Diagnosing acute pancreatitis requires fulfilling at least **two of three Revised Atlanta criteria**: (1) characteristic acute, severe epigastric pain often radiating straight through to the back; (2) **serum lipase (or amylase) $\ge 3\times$ the upper limit of normal (ULN)**; and (3) characteristic findings on cross-sectional imaging [@banks_2013; @tenner_2024]. **Serum lipase is strongly preferred over amylase** because it rises earlier, remains elevated for 7--14 days, and offers superior pancreatic specificity (whereas amylase is confounded by salivary disease, bowel ischemia, and macroamylasemia). Once the diagnosis is established, **never order daily serial lipase or amylase levels**—enzyme concentrations do not track severity, resolution, or readiness to eat [@tenner_2024]. Similarly, **do not order contrast-enhanced CT within the first 48--72 hours** when clinical and biochemical criteria are already met, as pancreatic necrosis does not fully demarcate until 72--96 hours after onset; early CT both underestimates necrosis and exposes hypovolemic kidneys to unnecessary iodinated contrast [@davenport_2020; @tenner_2024].
+
+Early etiologic workup on admission must include a focused alcohol, medication, and trauma history, liver biochemistries (**ALT $>150\text{ U/L}$ carries $>95\%$ specificity for biliary AP**), fasting serum **triglycerides** (checked as early as possible before fasting artificially lowers levels), corrected or ionized **serum calcium**, and a **transabdominal right upper quadrant ultrasound** in every patient to identify gallstones, biliary sludge, or common bile duct (CBD) dilatation [@tenner_2024].
+
+Simultaneously, the clinician must triage severity. **Persistent organ failure ($>48\text{ hours}$)**—defined by a **Modified Marshall score $\ge 2$** in the respiratory, cardiovascular, or renal system—is the single strongest determinant of mortality ($35\text{--}45\%$) [@banks_2013]. Bedside predictors that demand early high-dependency or ICU escalation include a **BISAP score $\ge 3$**, **persistent SIRS at 48 hours**, admission **hematocrit $>44\%$** failing to fall with hydration, and **rising BUN** ($>20\text{ mg/dL}$ or an increase of $\ge 5\text{ mg/dL}$ within 24 hours).
+
+::: {.panel-tabset}
+
+### Hour-1 AP Admission Order
+```text
+ACUTE PANCREATITIS — HOUR-1 ADMISSION & RESUSCITATION ORDER (ACG 2024 / WATERFALL)
+===================================================================================
+1. DIAGNOSIS & TRIAGE:
+   - Revised Atlanta (2/3 met): [ ] Epigastric pain to back  [ ] Lipase >=3x ULN  [ ] Imaging
+   - Baseline Severity: BISAP = ___/5 | SIRS = ___/4 | Modified Marshall = ___ (Resp/CV/Renal)
+   - Disposition: [ ] Medical Ward (BISAP 0-2, stable)  [ ] HCU/ICU (BISAP >=3, organ failure)
+
+2. GOAL-DIRECTED MODERATE FLUID RESUSCITATION (WATERFALL PROTOCOL):
+   - Fluid choice: Lactated Ringer's (LR) — AVOID 0.9% NaCl (unless hypercalcemic AP)
+   - Hypovolemia check (SBP <90, HR >110, Cr >1.1, BUN >20, Hct >44%):
+     [ ] Hypovolemic: LR bolus 10 mL/kg (___ mL) over 2 h, then 1.5 mL/kg/h (___ mL/h)
+     [ ] Euvolemic:   NO bolus; start LR 1.5 mL/kg/h (___ mL/h)
+   - Mandatory Reassessment q12h: Check UOP (>=0.5 mL/kg/h), HR, MAP, lung auscultation,
+     BUN, Hct. De-escalate/stop IV fluids once oral intake tolerated & perfusion restored.
+
+3. ANALGESIA & ANTIEMETICS:
+   - Multimodal: IV Paracetamol 1 g q8h + IV Fentanyl 25-50 mcg PRN (or Morphine/Hydromorphone)
+   - Ondansetron 4-8 mg IV q8h PRN nausea/vomiting
+
+4. NUTRITION (NO PROLONGED BOWEL REST!):
+   - Start low-fat soft/solid oral diet within 24-48 h as soon as pain/nausea improve
+   - DO NOT wait for serum lipase to normalize; DO NOT order daily lipase/amylase
+   - If unable to tolerate oral by 48-72 h (or severe AP): insert NGT for polymeric enteral feed
+
+5. DIAGNOSTICS & STEWARDSHIP:
+   - Etiology labs: ALT, AST, ALP, Bilirubin, Triglycerides, Calcium, Albumin, RUQ Ultrasound
+   - NO routine contrast CT <72 h (reserve for diagnostic uncertainty or failure to improve >=72 h)
+   - NO prophylactic antibiotics (even if WBC elevated or fever from early sterile SIRS)
+   - DVT prophylaxis: Enoxaparin 40 mg SC daily (or UFH 5,000 U SC q8-12h if CrCl <30)
+```
+
+### Biliary & Necrotizing Escalation
+```text
+BILIARY & NECROTIZING ACUTE PANCREATITIS — ESCALATION & INTERVENTION NOTE
+===================================================================================
+1. BILIARY GATEKEEPING (APEC & PONCHO PROTOCOLS):
+   - Concomitant Acute Cholangitis (Fever + Jaundice/Bili rise + CBD dilation)?
+     [ ] YES -> Urgent ERCP + biliary sphincterotomy within 24 hours + IV Piperacillin-Tazobactam
+     [ ] NO  -> WITHHOLD urgent ERCP (APEC trial); observe & obtain MRCP/EUS only if
+                persistent cholestasis / suspected retained CBD stone
+   - Cholecystectomy Timing:
+     [ ] Mild Biliary AP -> Schedule laparoscopic cholecystectomy DURING SAME ADMISSION (PONCHO)
+     [ ] Necrotizing/Severe AP -> Defer cholecystectomy >=6 weeks until collections resolve/mature
+
+2. NECROTIZING PANCREATITIS (>=72-96h CECT CONFIRMED):
+   - Collection Stage: [ ] <4 wk: ANC (non-encapsulated)   [ ] >=4 wk: WON (mature fibrous wall)
+   - Infection Assessment (Clinical sepsis deterioration >7-10 d OR extraluminal gas on CT):
+     [ ] Sterile Necrosis -> Conservative care ONLY; STOP/AVOID prophylactic antibiotics!
+     [ ] Suspected/Confirmed Infected Necrosis -> Start pancreatic-penetrating carbapenem
+         (Meropenem 1 g IV q8h or Imipenem 500 mg IV q6h); routine CT-FNA NOT required
+
+3. STEP-UP INTERVENTION TIMING (POINTER / TENSION / PANTER):
+   - Hemodynamically stable on antibiotics? -> DELAY drainage until >=4 weeks (WON maturation)
+   - Indications for Step-Up Drainage: refractory sepsis despite Abx, persistent organ failure,
+     or symptomatic mature WON (gastric outlet/biliary obstruction, intractable pain)
+   - Modality Selection:
+     [ ] Tertiary Center (EUS available): Endoscopic Step-Up (EUS-guided LAMS -> DEN if needed)
+     [ ] Regional/BPJS Hospital: USG/CT-guided Percutaneous Catheter Drainage -> VARD if needed
+   - AVOID early open surgical necrosectomy!
+```
+
+### HTG-AP & Post-ERCP Prophylaxis
+```text
+METABOLIC (HTG-AP) & POST-ERCP PANCREATITIS (PEP) PROTOCOL NOTE
+===================================================================================
+A. HYPERTRIGLYCERIDEMIA-INDUCED ACUTE PANCREATITIS (TG >1,000 mg/dL):
+   - Admission TG: _____ mg/dL | Baseline Glucose: _____ mg/dL | Baseline K+: _____ mEq/L
+   - First-Line Therapy (Available in all Indonesian hospitals):
+     * IV Regular Insulin infusion: 0.1-0.2 U/kg/h (_____ U/h)
+     * Dextrose Co-Infusion: Start D5W or D10W (50-100 mL/h) once capillary BG <200-250 mg/dL
+       to maintain BG 150-200 mg/dL so insulin remains active to stimulate LPL!
+     * Monitoring: Capillary BG q1-2h | Serum K+ q4-6h (replete if K+ <4.0) | TG q12-24h
+     * Endpoint: Discontinue IV insulin once TG <500 mg/dL (typically 24-48 hours)
+   - Plasmapheresis (TPE) Reserved ONLY For: Severe lactic acidosis, hypocalcemia,
+     worsening organ failure refractory to insulin, or severe HTG-AP in pregnancy
+   - Discharge Secondary Prevention: Strict low-fat diet, alcohol abstinence, glycemic
+     control, Fenofibrate 160-200 mg/d + Omega-3 fatty acids 4 g/d
+
+B. POST-ERCP PANCREATITIS (PEP) PROPHYLAXIS (HIGH-RISK ERCP):
+   - Mandatory Pharmacoprophylaxis: Rectal Indomethacin 100 mg (or Diclofenac 100 mg)
+     suppository immediately before or after ERCP (unless NSAID allergy/severe AKI/UGIB)
+   - Hydration: Periprocedural Lactated Ringer's (moderate hydration; avoid overload)
+   - Mechanical: Prophylactic 5-Fr pancreatic duct stent if inadvertent MPD cannulation
+     or very high-risk patient (SVI Trial 2024)
+```
+
+### Chronic & Autoimmune Clinic Note
+```text
+CHRONIC PANCREATITIS (CP) & AUTOIMMUNE PANCREATITIS (AIP) — OUTPATIENT CLINIC NOTE
+===================================================================================
+A. CHRONIC PANCREATITIS (TIGAR-O ETIOLOGY: ________________________):
+   1. Lifestyle & Pain Pillar:
+      - Alcohol abstinence: [ ] Counseled  |  Smoking/Kretek cessation: [ ] MANDATORY (counseled)
+      - Stepwise Analgesia: Paracetamol -> Pregabalin (titrate 75-300 mg BID) -> Tramadol
+      - Obstructive MPD (>5-7 mm with stones) + intractable pain -> Early surgery consult (ESCAPE)
+   2. Exocrine Insufficiency (EPI) Pillar:
+      - Symptoms: Steatorrhea / weight loss / bloating | Fecal Elastase-1: _____ mcg/g (<200 = EPI)
+      - PERT Order: 40,000-50,000 USP U lipase WITH EACH MAIN MEAL + 20,000-25,000 U per snack
+        (Indonesian 10,000 U capsules = 4-5 capsules/meal, split at first bite & mid-meal!)
+      - Micronutrients & Bone: Check Vit A, 25-OH Vit D, E, INR (Vit K); order baseline DEXA scan
+   3. Endocrine (Type 3c Brittle DM) Pillar:
+      - Annual HbA1c & fasting glucose; titrate insulin cautiously (high severe hypoglycemia risk!)
+
+B. AUTOIMMUNE PANCREATITIS (ICDC / HISORt ASSESSMENT):
+   - Imaging: [ ] Diffuse "sausage-shaped" + capsule halo   [ ] Focal mass (PDAC mimic!)
+   - Serum IgG4: _____ mg/dL (ULN 140; >=2x ULN = >=280 mg/dL) | OOI (cholangitis/RPF/salivary)
+   - MANDATORY PDAC EXCLUSION: EUS-FNB completed? [ ] YES (Neg malignancy)  [ ] PENDING (HOLD STEROID!)
+   - Induction (once PDAC excluded): Prednisone 0.6 mg/kg/d (30-40 mg/d) x 2-4 weeks, then taper
+     5 mg q1-2 weeks; repeat CT/MRI & IgG4 at Week 4 to confirm radiographic resolution
+   - Relapse (Type 1 AIP): Rituximab (preferred if available) or Azathioprine 2 mg/kg/d
+```
+
+:::
+
+```{mermaid}
+%%| label: fig-ap-master-workflow
+%%| fig-cap: "ACG 2024 Acute Pancreatitis Master Management Workflow from Hour-1 Diagnosis through Late Complication Triage."
+flowchart LR
+    A["Revised Atlanta 2/3<br/>Pain + Lipase >=3x ULN<br/>RUQ USG, ALT, TG, Ca"] --> B["Hour-1 WATERFALL<br/>Moderate LR 1.5 mL/kg/h<br/>10 mL/kg bolus ONLY<br/>if hypovolemic"]
+    B --> C["24-48h Core Ward Care<br/>Early Low-Fat Oral Diet<br/>or NGT; Multimodal Pain;<br/>NO Prophylactic Abx"]
+    C --> D["Etiology & Complication<br/>Biliary: APEC / PONCHO<br/>HTG: IV Insulin <500<br/>WON >=4wk: Step-Up"]
+```
+
+---
+
+## Classification Matrices: Revised Atlanta Local Complications and AP Prognostic Scores {#sec-pancreatitis-classifications}
+
+Accurate radiological and clinical nomenclature prevents premature surgical intervention and unifies communication between internists, radiologists, gastroenterologists, and surgeons. The Revised Atlanta Classification separates local collections along two strict axes: **time from symptom onset ($<4$ weeks vs. $\ge 4$ weeks)** and **histological content (pure fluid in interstitial edematous pancreatitis vs. solid necrotic debris in necrotizing pancreatitis)** [@banks_2013; @tenner_2024].
+
+| Collection Type | Onset Timing | Underlying AP Subtype | Wall & CT Morphology | Management & Intervention Trigger |
+| :--- | :--- | :--- | :--- | :--- |
+| **APFC** (Acute Peripancreatic Fluid Collection) | $<4$ weeks | Interstitial edematous | Homogeneous fluid density; **no definable wall**; conforms to retroperitoneal planes | **Observe conservatively.** Most resolve spontaneously; do not aspirate or drain (risk of iatrogenic infection)^a^ |
+| **Pancreatic Pseudocyst** | $\ge 4$ weeks | Interstitial edematous | Homogeneous fluid without solid debris; **well-defined non-epithelialized fibrous wall** | **Observe if asymptomatic** regardless of size. Drain (EUS-guided cystogastrostomy) **only** if symptomatic (pain, obstruction, infection) |
+| **ANC** (Acute Necrotic Collection) | $<4$ weeks | Necrotizing AP | Heterogeneous fluid + solid pancreatic/peripancreatic necrotic debris; **no mature wall** | **Sterile:** conservative care, **no antibiotics**. **Infected:** carbapenem + delay drainage until $\ge 4$ weeks unless refractory shock |
+| **WON** (Walled-Off Necrosis) | $\ge 4$ weeks | Necrotizing AP | Heterogeneous solid/liquid necrotic debris enclosed by a **mature, thickened enhancing wall** | **Asymptomatic:** observe. **Infected or symptomatic:** **Step-Up approach** (EUS-LAMS $\to$ DEN or percutaneous catheter $\to$ VARD) |
+
+: Revised Atlanta Classification of Local Pancreatic Collections and Intervention Thresholds. ^a^Routine diagnostic FNA of sterile fluid collections is discouraged because clinical sepsis and extraluminal gas on CT reliably identify infection. {#tbl-atlanta-collections .striped .hover tbl-colwidths="[18,12,16,26,28]"}
+
+Clinical severity scores complement rather than replace dynamic bedside reassessment. While Ranson criteria require 48 hours to complete and APACHE II is cumbersome on general wards, **BISAP** and **persistent SIRS at 48 hours** provide immediate triage power, while the **Modified Marshall Score** formally defines organ failure for Revised Atlanta staging [@banks_2013; @papachristou_2010].
+
+| Scoring System | Core Parameters | Scoring & High-Risk Cutoff | Primary Clinical Utility | Key Limitation |
+| :--- | :--- | :--- | :--- | :--- |
+| **BISAP** (Day 1) | **B**UN $>25$, **I**mpaired mentation (GCS $<15$), **S**IRS $\ge 2$, **A**ge $>60$, **P**leural effusion | $0\text{--}5$ points; **$\ge 3$** predicts mortality $>15\text{--}20\%$ | Rapid ED/Hour-1 bedside triage for HCU/ICU admission | Single snapshot; must pair with 24--48h trends |
+| **Modified Marshall** | $\text{PaO}_2/\text{FiO}_2$ (Resp), Creatinine (Renal), SBP + pH (Cardiovascular) | Score **$\ge 2$** in any system = organ failure; **$>48\text{ h}$** = Severe AP | Gold standard for Revised Atlanta severity grading | Requires ABG for exact $\text{PaO}_2/\text{FiO}_2$ if hypoxic |
+| **Persistent SIRS** | Temp $>38$ or $<36^\circ\text{C}$, HR $>90$, RR $>20$, WBC $>12\text{k}$ or $<4\text{k}$ | $\ge 2$ criteria persisting **$>48\text{ hours}$** | High sensitivity for predicting persistent organ failure & mortality | Low specificity on day 1 (transient SIRS is common) |
+| **Modified CTSI** | Pancreatic inflammation, % necrosis ($<30\%$ vs. $>30\%$), extrapancreatic findings | $0\text{--}10$ points; **$\ge 8$** = severe radiologic disease | Maps necrosis extent & local complications **at $\ge 72\text{--}96\text{ h}$** | Inaccurate if ordered $<48\text{--}72\text{ h}$; not superior to clinical scores for early triage |
+
+: Comparison of Acute Pancreatitis Prognostic and Severity Scoring Systems [@banks_2013; @papachristou_2010]. {#tbl-ap-scores .striped .hover tbl-colwidths="[16,26,20,20,18]"}
+
+---
+
+## Differential Matrices: Acute vs. Chronic vs. Autoimmune Pancreatitis vs. PDAC & CP Management Pillars {#sec-pancreatitis-differentials}
+
+Because pancreatic inflammation and pancreatic malignancy share the same retroperitoneal real estate, misclassifying focal AIP as PDAC results in an unnecessary Whipple pancreaticoduodenectomy, while misclassifying PDAC as AIP or chronic pancreatitis forfeits the narrow window for curative resection [@shimosegawa_2011; @omiyale_2016].
+
+| Feature | Acute Pancreatitis | Chronic Pancreatitis | Type 1 AIP (LPSP / IgG4-RD) | Type 2 AIP (IDCP / GEL) | Pancreatic Cancer (PDAC) |
+| :--- | :--- | :--- | :--- | :--- | :--- |
+| **Demographics & Risk** | All ages; gallstones, alcohol, HTG, drugs | Middle-aged; **alcohol + smoking**, genetic, tropical | Elderly males ($>60\text{ yr}$); systemic IgG4-RD | Younger adults ($30\text{--}40\text{ yr}$); **IBD ($15\text{--}30\%$)** | Older adults ($>60\text{ yr}$); smoking, CP, new-onset DM |
+| **Dominant Presentation** | Sudden severe epigastric pain to back | Chronic/relapsing pain, steatorrhea, weight loss | **Painless obstructive jaundice** $\pm$ mild discomfort | Acute pancreatitis episodes or focal mass | Painless jaundice, severe cachexia, back pain |
+| **Serum Lipase & IgG4** | **Lipase $\ge 3\times$ ULN**; IgG4 normal | Lipase **often normal** (burnout); IgG4 normal | Lipase normal/mild; **IgG4 $\ge 2\times$ ULN ($>280\text{ mg/dL}$)**^a^ | Lipase variable; **IgG4 normal** | Lipase normal; **CA 19-9 high**; IgG4 high in $10\%$! |
+| **Cross-Sectional CT/MRCP** | Edema, fat stranding, necrosis ($\ge 72\text{ h}$) | Calcifications, atrophy, *"chain of lakes"* MPD | Diffuse **"sausage-shaped"** + capsule halo; long MPD narrowing | Focal/diffuse enlargement; no upstream MPD dilation | Hypodense mass, abrupt **MPD cutoff** + upstream dilation, vascular encasement |
+| **Histology & Definitive Therapy** | Neutrophilic autodigestion; supportive + etiology | Stellate-cell fibrosis; lifestyle, PERT, ESCAPE | **IgG4+ plasma cells, storiform fibrosis**; **Prednisone** (relapse 30--50% $\to$ Rituximab) | **Granulocytic epithelial lesions (GEL)**; **Prednisone** (rare relapse $<10\%$) | Malignant glands; **EUS-FNB** $\to$ resection/chemo |
+
+: Comparative Matrix of Acute Pancreatitis, Chronic Pancreatitis, Type 1 and Type 2 Autoimmune Pancreatitis, and Pancreatic Ductal Adenocarcinoma [@shimosegawa_2011; @gardner_2020; @omiyale_2016]. ^a^Serum IgG4 alone never excludes PDAC; EUS-FNB is mandatory for any focal mass. {#tbl-pancreatitis-differential .striped .hover tbl-colwidths="[14,16,17,19,17,17]"}
+
+Once chronic pancreatitis is established via cross-sectional imaging (calcifications, ductal dilatation) or EUS Rosemont criteria, long-term outpatient care rests on **three synchronized pillars** [@gardner_2020; @lohr_2017].
+
+| Management Pillar | Diagnostic Confirmation | First-Line Medical & Lifestyle Strategy | Escalation / Interventional Pathway | Critical Indonesian Pitfall |
+| :--- | :--- | :--- | :--- | :--- |
+| **1. Chronic Pain & Etiology** | Clinical pain pattern + CT/MRCP for MPD stricture/stones; TIGAR-O audit | **Complete alcohol AND tobacco/*kretek* cessation**; stepwise paracetamol $\to$ **pregabalin** $\to$ weak opioids | **Obstructive MPD ($>5\text{--}7\text{ mm}$ with stones):** **Early surgical drainage (ESCAPE trial)** outperforms endoscopy-first; TPIAT in selected centers | Continuing *kretek* smoking accelerates calcification and doubles PDAC risk |
+| **2. Exocrine Insufficiency (EPI)** | Steatorrhea, weight loss, **Fecal Elastase-1 $<200\text{ mcg/g}$** (formed stool)^a^ | **PERT 40,000--50,000 USP U lipase per main meal** + 20,000--25,000 U per snack; no extreme fat restriction | Add **PPI** if steatorrhea persists (prevents gastric acid inactivation); screen **Vit A/D/E/K** & **DEXA scan** for osteoporosis | Prescribing 1 capsule ($10,000\text{ U}$) *before* meals instead of 4--5 capsules *during* meals |
+| **3. Endocrine (Type 3c DM)** | Annual fasting glucose & HbA1c; low C-peptide + absent islet autoantibodies | Metformin first-line if mild hyperglycemia (also lowers PDAC risk); early **basal-bolus insulin** if overt deficiency | Careful low-dose insulin titration with frequent SMBG; avoid sulfonylureas (profound hypoglycemia risk) | Treating like Type 2 DM with aggressive insulin/sulfonylureas $\to$ **severe hypoglycemia** (absent glucagon!) |
+
+: The Three Pillars of Chronic Pancreatitis Management (ACG 2020 / HaPanEU Guidelines) [@gardner_2020; @lohr_2017; @issa_2020]. ^a^Watery diarrhea dilutes Fecal Elastase-1 and causes false-positive low results; always sample formed or semi-formed stool. {#tbl-cp-pillars .striped .hover tbl-colwidths="[16,18,24,22,20]"}
+
+---
+
+## Quantitative Pancreatology: Four Worked Bedside Calculations {#sec-pancreatitis-calculations}
+
+### 1. WATERFALL Moderate Goal-Directed Lactated Ringer's vs. Old Aggressive Protocol
+
+**Scenario:** A 68 kg man presents 6 hours after onset of severe epigastric pain radiating to the back, with serum lipase $1,840\text{ U/L}$, heart rate $114\text{ bpm}$, BUN $26\text{ mg/dL}$, and hematocrit $46\%$ (mild clinical hypovolemia).
+
+$$\text{WATERFALL Initial Bolus (Hypovolemic Only)} = 10\text{ mL/kg} \times 68\text{ kg} = 680\text{ mL over 2 hours}$$
+
+$$\text{WATERFALL Maintenance Rate} = 1.5\text{ mL/kg/h} \times 68\text{ kg} = 102\text{ mL/h}$$
+
+$$\text{Total 24-Hour WATERFALL Volume} = 680\text{ mL} + (102\text{ mL/h} \times 22\text{ h}) = 680 + 2,244 = \mathbf{2,924\text{ mL}} \ (\approx 2.9\text{--}3.0\text{ L})$$
+
+**Contrast with the Obsolete Aggressive Protocol ($20\text{ mL/kg}$ bolus $+ 3\text{ mL/kg/h}$):**
+
+$$\text{Obsolete Aggressive 24-Hour Volume} = (20 \times 68) + (3 \times 68 \times 22) = 1,360 + 4,488 = \mathbf{5,848\text{ mL}} \ (\text{up to } 6.26\text{ L if 24 h post-bolus})$$
+
+**Bedside Takeaway:** Moderate resuscitation cuts first-day crystalloid exposure in half, preventing the three-fold surge in pulmonary edema and fluid overload documented in WATERFALL while maintaining renal and splanchnic perfusion [@de_madaria_2022]. Reassess BUN, hematocrit, urine output, and lung bases every 12 hours, and stop IV fluids once oral intake is established.
+
+### 2. BISAP Score (0--5) and Modified Marshall Organ-Failure Verification
+
+**Scenario:** A 66-year-old woman admitted with acute pancreatitis has BUN $31\text{ mg/dL}$, new confusion (GCS 13), temperature $38.6^\circ\text{C}$, HR $118\text{ bpm}$, RR $26\text{ breaths/min}$, WBC $17,400/\mu\text{L}$, and a left pleural effusion on chest radiography. On hospital day 3 (hour 54), her $\text{PaO}_2$ is $96\text{ mmHg}$ on $\text{FiO}_2$ $0.40$, creatinine is $1.1\text{ mg/dL}$, and SBP is $112\text{ mmHg}$.
+
+1. **BISAP Tally (Hour 1--24):**
+   - **B**UN $>25\text{ mg/dL}$ ($31\text{ mg/dL}$): **$+1$**
+   - **I**mpaired mental status (GCS 13 $<15$): **$+1$**
+   - **S**IRS $\ge 2$ criteria (4/4 criteria met): **$+1$**
+   - **A**ge $>60$ years (66 years): **$+1$**
+   - **P**leural effusion on imaging (left effusion): **$+1$**
+   - **Total BISAP = $5/5$** $\to$ predicted in-hospital mortality $>20\%$; **immediate ICU transfer mandatory**.
+2. **Modified Marshall Verification (Hour 54):**
+   $$\frac{\text{PaO}_2}{\text{FiO}_2} = \frac{96}{0.40} = \mathbf{240\text{ mmHg}}$$
+   - A $\text{PaO}_2/\text{FiO}_2$ ratio between $201\text{--}300\text{ mmHg}$ equals a **Modified Marshall respiratory score of 2** ($\ge 2$ defines organ failure).
+   - Because respiratory failure has persisted **$>48$ hours**, this patient formally meets Revised Atlanta criteria for **Severe Acute Pancreatitis** [@banks_2013].
+
+### 3. Hypertriglyceridemia-Induced AP (HTG-AP): IV Regular Insulin & Dextrose Math
+
+**Scenario:** A 70 kg man with uncontrolled type 2 diabetes presents with acute pancreatitis, lipemic ("milky") serum, serum triglycerides **$2,850\text{ mg/dL}$**, blood glucose $240\text{ mg/dL}$, and serum potassium $4.2\text{ mEq/L}$ at a regional Indonesian hospital without plasmapheresis.
+
+$$\text{IV Regular Insulin Rate} = (0.1\text{ to }0.2\text{ U/kg/h}) \times 70\text{ kg} = \mathbf{7\text{ to }14\text{ U/h}} \quad (\text{initiate at } 0.1\text{ U/kg/h} = 7\text{ U/h})$$
+
+1. **Mechanism & Dextrose Clamp:** Continuous IV insulin activates endothelial **lipoprotein lipase (LPL)**, accelerating chylomicron clearance by $50\text{--}70\%$ within 24--48 hours. Because baseline glucose is already $240\text{ mg/dL}$, **immediately start a parallel $\text{D5W}$ ($100\text{--}150\text{ mL/h}$) or $\text{D10W}$ ($50\text{--}100\text{ mL/h}$) infusion** once capillary glucose drops below $200\text{--}250\text{ mg/dL}$. Never turn off the insulin merely because glucose normalizes; instead, adjust dextrose to clamp glucose at $150\text{--}200\text{ mg/dL}$ so LPL remains maximally stimulated.
+2. **Electrolyte & Endpoint Monitoring:** Check capillary glucose every 1--2 hours, serum $\text{K}^+$ every 4--6 hours (replete aggressively to keep $\text{K}^+ >4.0\text{ mEq/L}$), and serum triglycerides every 12--24 hours. **Stop the insulin infusion once serum TG falls $<500\text{ mg/dL}$** [@de_pretis_2018; @tenner_2024].
+
+### 4. PERT Meal-Based Lipase Dosing and Indonesian Capsule-Count Audit
+
+**Scenario:** A 58-year-old man with calcific chronic pancreatitis and Fecal Elastase-1 of $58\text{ mcg/g}$ has persistent steatorrhea despite taking "1 capsule of pancreatic enzyme before breakfast, lunch, and dinner." The pharmacy dispenses enteric-coated microsphere capsules containing **$10,000\text{ USP units}$ of lipase per capsule**.
+
+$$\text{Target Lipase per Main Meal} = \mathbf{40,000\text{ to }50,000\text{ USP units}}$$
+
+$$\text{Required Indonesian Capsules per Main Meal} = \frac{40,000\text{--}50,000\text{ U}}{10,000\text{ U/capsule}} = \mathbf{4\text{ to }5\text{ capsules per main meal}}$$
+
+$$\text{Required Capsules per Snack} = \frac{20,000\text{--}25,000\text{ U}}{10,000\text{ U/capsule}} = \mathbf{2\text{ to }3\text{ capsules per snack}}$$
+
+$$\text{Total Daily Pill Burden (3 Meals + 2 Snacks)} = (4\text{--}5 \times 3) + (2\text{--}3 \times 2) = \mathbf{16\text{ to }21\text{ capsules/day}}$$
+
+**Clinical Audit:** The patient's prior prescription delivered only $10,000\text{ U/meal}$—one-quarter of the physiological minimum—and taking it *before* eating caused the microspheres to empty into the duodenum ahead of dietary fat. Instruct the patient to take **half the dose with the first bite and half mid-meal**, and add a once-daily **proton pump inhibitor (PPI)** if steatorrhea persists despite optimized dosing [@gardner_2020; @lohr_2017].
+
+---
+
+## Evidence-Based Acute, Necrotizing, Chronic, and Autoimmune Protocols {#sec-pancreatitis-protocols}
+
+### Acute Pancreatitis Core Protocol (ACG 2024 & IAP/APA 2025)
+
+1. **Moderate Goal-Directed Resuscitation:** Start **Lactated Ringer's at $1.5\text{ mL/kg/h}$**, adding a **$10\text{ mL/kg}$ bolus over 2 hours only if hypovolemic** [@de_madaria_2022; @tenner_2024]. The sole exception where $0.9\%$ saline is preferred over LR is **hypercalcemia-induced AP** (because LR contains $2.7\text{--}3\text{ mEq/L}$ of calcium). Reassess volume status every 12 hours using BUN, hematocrit, urine output ($\ge 0.5\text{ mL/kg/h}$), and bedside lung ultrasound; aggressively de-escalate IV fluids by 24--48 hours as oral intake resumes.
+2. **Multimodal Analgesia:** Severe pancreatic pain drives sympathetic surge and splinting atelectasis. Combine scheduled **IV paracetamol** with titrated **IV opioids (fentanyl, hydromorphone, or morphine)**. *Myth debunked:* clinical trials show **no evidence that morphine worsens pancreatitis outcomes via sphincter of Oddi spasm**; withholding effective opioid analgesia in severe AP is outdated and harmful.
+3. **Early Oral and Enteral Nutrition ($<24\text{--}48\text{ Hours}$):** Abandon the historical dogma of *"NPO until lipase normalizes."* In mild AP, begin a **low-fat soft or solid diet within 24--48 hours** as soon as pain and nausea subside (starting directly with soft solids shortens length of stay compared to clear-liquid step-ups) [@tenner_2024]. In predicted severe AP or patients unable to eat by 48--72 hours, initiate **polymeric enteral nutrition via a standard nasogastric tube (NGT)**—randomized trials confirm NGT feeding is as safe and effective as nasojejunal (NJT) feeding, while preserving gut barrier integrity and slashing infected necrosis rates compared to total parenteral nutrition (TPN) [@bakker_2014]. Reserve TPN strictly for true enteral intolerance (refractory ileus, abdominal compartment syndrome, or bowel ischemia).
+4. **Strict Antimicrobial Stewardship:** **Never prescribe prophylactic antibiotics** for interstitial AP or sterile necrotizing pancreatitis, even in the presence of fever ($38.5^\circ\text{C}$) and leukocytosis ($18,000/\mu\text{L}$) during week 1 [@tenner_2024]. Reserve pancreatic-penetrating IV antibiotics (**meropenem $1\text{ g}$ q8h**, **imipenem-cilastatin $500\text{ mg}$ q6h**, or **ciprofloxacin + metronidazole**) strictly for **suspected or confirmed infected necrosis** (clinical sepsis deterioration after day 7--10 or gas within necrosis on CT) or extrapancreatic infection (cholangitis, pneumonia, bacteremia). Routine antifungal prophylaxis is not recommended.
+
+### Biliary AP, HTG-AP, and Post-ERCP Pancreatitis (PEP) Protocols
+
+- **Acute Biliary Pancreatitis:** Guided by the **APEC trial**, **withhold urgent ERCP ($<24\text{--}72\text{ hours}$)** in both mild and predicted severe biliary AP *without* acute cholangitis or persistent CBD obstruction [@schepers_2020; @tenner_2024]. Perform urgent ERCP ($<24\text{ hours}$) **only** when acute cholangitis or persistent biliary obstruction is present. Once mild biliary AP resolves, perform **laparoscopic cholecystectomy during the same index hospitalization** (the **PONCHO trial** proved same-admission surgery reduces recurrent gallstone complications by $75\text{--}85\%$) [@da_costa_2015]. In necrotizing biliary AP, delay cholecystectomy for at least 6 weeks until peripancreatic inflammation subsides.
+- **HTG-AP:** Initiate **continuous IV regular insulin ($0.1\text{--}0.2\text{ U/kg/h}$) plus dextrose** until TG $<500\text{ mg/dL}$. Reserve therapeutic plasma exchange (plasmapheresis) for severe lactic acidosis, symptomatic hypocalcemia, pregnancy, or organ failure failing to respond to insulin. Transition to **fenofibrate**, omega-3 fatty acids, strict glycemic control, and alcohol abstinence at discharge.
+- **Post-ERCP Pancreatitis (PEP) Prophylaxis:** Administer **rectal indomethacin $100\text{ mg}$ (or diclofenac $100\text{ mg}$) suppository** immediately before or after high-risk ERCP [@elmunzer_2012], paired with moderate periprocedural LR hydration and a temporary prophylactic pancreatic duct stent in very high-risk cannulations [@elmunzer_2024].
+
+### Necrotizing Pancreatitis Step-Up Protocol ($\ge 4$ Weeks)
+
+When infected necrosis is diagnosed, start **IV carbapenems and enteral nutrition first**. Guided by the **POINTER trial**, delay invasive drainage until **$\ge 4$ weeks** after symptom onset whenever the patient remains stable—allowing liquefaction and fibrous wall formation (**WON**), and permitting nearly **$39\%$ of patients to resolve on antibiotics alone without any procedure** [@boxhoorn_2021]. When drainage is required for refractory sepsis or symptomatic mature WON, apply the **minimally invasive step-up approach**:
+1. **Endoscopic Step-Up (Preferred when technically accessible, TENSION trial):** EUS-guided transmural drainage using a **lumen-apposing metal stent (LAMS)** or multiple plastic stents, escalating to **direct endoscopic necrosectomy (DEN)** only if sepsis persists after 48--72 hours [@van_brunschot_2018].
+2. **Percutaneous/Surgical Step-Up (Essential in regional Indonesian hospitals without EUS):** Ultrasound- or CT-guided retroperitoneal **percutaneous catheter drainage (PCD)**, escalating to **video-assisted retroperitoneal debridement (VARD)** only if drainage fails [@van_santvoort_2010]. Avoid early open surgical necrosectomy, which carries prohibitive hemorrhage and mortality rates.
+
+### Chronic Pancreatitis and Autoimmune Pancreatitis Protocols
+
+- **Chronic Pancreatitis:** Enforce **absolute cessation of both alcohol and tobacco/*kretek***—smoking independently drives pancreatic calcification and doubles pancreatic cancer risk. Manage pain stepwise (paracetamol $\to$ **pregabalin** for central neuropathic sensitization $\to$ tramadol/opioids) while referring patients with painful **obstructive MPD dilatation ($>5\text{--}7\text{ mm}$) and intraductal stones** for **early surgical drainage (Frey or Puestow procedure)** rather than prolonged serial endoscopic stenting (**ESCAPE trial**) [@issa_2020]. Treat EPI with **PERT $40,000\text{--}50,000\text{ U}$ lipase per main meal**, replace fat-soluble vitamins (A, D, E, K), and obtain a baseline **DEXA scan** to screen for osteopenia/osteoporosis [@gardner_2020]. Manage **Type 3c diabetes** with cautious insulin titration and strict hypoglycemia education.
+- **Autoimmune Pancreatitis (Type 1 & Type 2):** First, **exclude PDAC via EUS-FNB** in every patient with a focal mass or indeterminate imaging [@shimosegawa_2011]. Once malignancy is ruled out, induce remission with **oral prednisone $0.6\text{ mg/kg/day}$ (typically $30\text{--}40\text{ mg/day}$) for 2--4 weeks**, followed by a gradual taper of $5\text{ mg}$ every 1--2 weeks. **Repeat cross-sectional CT/MRI and serum IgG4 at 2--4 weeks**: true AIP demonstrates dramatic radiographic shrinkage; lack of response mandates immediate re-evaluation for missed PDAC. Because Type 1 AIP relapses in $30\text{--}50\%$ of patients, treat relapsing disease with **rituximab** (anti-CD20 B-cell depletion, highest remission durability) or **azathioprine ($2\text{ mg/kg/day}$)** as a steroid-sparing maintenance agent in BPJS-constrained settings [@omiyale_2016].
+
+---
+
+## Complex Clinical Syndromes, Special Populations, and Indonesian Ward Pitfalls {#sec-pancreatitis-pitfalls}
+
+### High-Mortality Vascular, Ductal, and Serosal Complications
+
+- **Pseudoaneurysm Hemorrhage (*Hemosuccus Pancreaticus*):** Elastase-mediated enzymatic erosion of the **splenic artery** (most common), **gastroduodenal artery (GDA)**, or pancreaticoduodenal arcades creates a fragile pseudoaneurysm within a pseudocyst or WON. Suspect it immediately when a patient with AP/CP develops a **sudden drop in hemoglobin, unexplained hemodynamic shock, or intermittent upper GI bleeding** (blood tracking through the pancreatic duct into the duodenum). **Order emergent CT angiography (CTA) and urgent transcatheter arterial embolization (TAE)**—never attempt blind emergency laparotomy, which carries catastrophic exsanguination risk.
+- **Isolated Splenic Vein Thrombosis (Left-Sided Portal Hypertension):** Peripancreatic inflammation frequently thromboses the adjacent splenic vein, diverting splenic outflow through short gastric veins and generating **isolated gastric fundal varices (IGV1)** in the absence of cirrhosis. Monitor clinically; reserve endoscopic cyanoacrylate glue injection or splenectomy for active variceal hemorrhage.
+- **Disconnected Pancreatic Duct Syndrome (DPDS):** Central parenchymal necrosis can completely sever the main pancreatic duct, leaving a viable upstream pancreatic tail that continuously secretes enzyme-rich juice into the retroperitoneum. DPDS causes **relentlessly recurring pseudocysts or persistent external pancreaticocutaneous fistulas** after percutaneous drainage. Definitive management requires leaving **indwelling transmural double-pigtail plastic stents** indefinitely (replacing a LAMS after WON resolution) to maintain internal drainage into the stomach.
+- **Pancreatic Pleural Effusion and Pancreatic Ascites:** Posterior disruption of the pancreatic duct allows secretions to track through the aortic or esophageal hiatus into the pleural space (typically left-sided) or freely into the peritoneum. Diagnosis is clinched by **pleural or ascitic fluid amylase $>1,000\text{--}5,000\text{ U/L}$** (far exceeding serum levels) with high protein ($>3\text{ g/dL}$). Treat with enteral nutrition (or brief TPN if high-output), subcutaneous **octreotide**, and **ERCP with a bridging pancreatic duct stent**.
+- **Abdominal Compartment Syndrome (ACS):** Sustained intra-abdominal pressure (IAP) **$>20\text{ mmHg}$** (measured via bladder catheter) with new organ failure—often iatrogenically worsened by excessive crystalloid resuscitation. Treat initially with nasogastric decompression, neuromuscular blockade, diuresis/ultrafiltration, and percutaneous ascites drainage before considering decompressive laparotomy.
+
+### Tropical Indonesian Etiologies and Six Common Ward Pitfalls
+
+In Indonesian internal medicine practice, clinicians must remain alert to **pancreatobiliary ascariasis**: adult ***Ascaris lumbricoides*** worms can migrate from the duodenum across the ampulla of Vater into the CBD or main pancreatic duct, triggering acute biliary-like pancreatitis. Bedside abdominal ultrasound reveals the pathognomonic **"strip sign"**—a mobile, linear, echogenic, non-shadowing tubular structure with a central anechoic digestive tract inside a dilated duct. Management combines **ERCP worm extraction** (avoiding premature sphincterotomy when possible to prevent recurrent worm entry) with **oral albendazole $400\text{ mg}$ single dose** once acute obstruction clears. Equally important, severe **dengue** and **leptospirosis** in Indonesia frequently cause acute acalculous cholecystitis, epigastric pain, and mild-to-moderate lipase elevation—always verify tropical serologies and platelet/hematocrit trajectories before labeling a febrile thrombocytopenic patient as primary AP.
+
+::: {.callout-warning title="Six Most Common Acute and Chronic Pancreatitis Pitfalls on Indonesian IPD Wards"}
+1. **The "5-Day NPO + Daily Lipase" Ritual:** Keeping mild AP patients fasting for a week while checking daily morning lipase levels ("waiting for lipase to normalize before feeding") starves enterocytes, promotes gut bacterial translocation, and doubles hospital stay. Feed a low-fat soft diet within 24--48 hours!
+2. **Aggressive $0.9\%$ Saline Flooding ($5\text{--}6\text{ L/day}$):** Reflexively running high-rate normal saline in mild AP induces hyperchloremic acidosis, pleural effusions, and acute respiratory failure (directly contradicting WATERFALL). Use **moderate LR at $1.5\text{ mL/kg/h}$**.
+3. **Day-1 Prophylactic Meropenem or Ceftriaxone + Metronidazole:** Treating early sterile SIRS (fever + WBC $18,000/\mu\text{L}$) with broad-spectrum antibiotics drives MDR Gram-negative selection and fungal superinfection without preventing necrosis infection.
+4. **Discharging Mild Biliary AP for "Interval Cholecystectomy in 3 Months":** Up to $25\text{--}30\%$ of patients return to the ED within weeks with recurrent, sometimes fatal necrotizing pancreatitis. Arrange **same-admission laparoscopic cholecystectomy (PONCHO)**.
+5. **Subtherapeutic PERT Prescriptions ($1\times 10,000\text{ U}$ Before Meals):** A single $10,000\text{ U}$ capsule before eating fails completely in EPI. Prescribe **4--5 capsules ($40,000\text{--}50,000\text{ U}$) split during every main meal**.
+6. **Waiting for Unavailable Tertiary Procedures in BPJS Regional Hospitals:** Do not delay HTG-AP therapy waiting for plasmapheresis transfer—**IV regular insulin + dextrose** is immediately available everywhere and equally effective for most patients. Similarly, when EUS-LAMS is unavailable for infected WON ($\ge 4$ weeks), **ultrasound/CT-guided percutaneous catheter drainage** is a guideline-endorsed, life-saving step-up first step.
+:::
+
+---
+
+## Pharmacotherapy, Monitoring Protocol, and Dual-Coding Master Mnemonics {#sec-pancreatitis-pharmacology}
+
+| Agent / Intervention | Primary Pancreatitis Indication | Standard Dose & Administration | Key Adverse Effects & Guardrails | Indonesian BPJS / Fornas Reality |
+| :--- | :--- | :--- | :--- | :--- |
+| **Lactated Ringer's (LR)** | First-line AP fluid resuscitation (WATERFALL) | $1.5\text{ mL/kg/h}$; $10\text{ mL/kg}$ bolus **only** if hypovolemic | Fluid overload, pulmonary edema; avoid in hypercalcemic AP | **Fornas Tier 1 (Universal)**; cheap & available in all EDs |
+| **Fentanyl / Morphine + Paracetamol** | Multimodal AP analgesia | Paracetamol $1\text{ g}$ IV q8h + Fentanyl $25\text{--}50\text{ mcg}$ IV PRN | Respiratory depression, ileus; **morphine is safe** in AP | **Fornas Tier 1--2**; widely available in inpatient wards |
+| **Indomethacin / Diclofenac Suppository** | High-risk **PEP prophylaxis** | **$100\text{ mg}$ per rectum** immediately pre- or post-ERCP | AKI, GI bleed (avoid if CrCl $<30$ or active UGIB) | **Diclofenac supp $100\text{ mg}$** widely available (Indomethacin supp limited—use Diclofenac) |
+| **Regular Insulin IV + D5W/D10W** | First-line **HTG-AP** ($\text{TG} >1,000\text{ mg/dL}$) | $0.1\text{--}0.2\text{ U/kg/h}$ IV + dextrose when BG $<200\text{--}250$ until **TG $<500$** | Hypoglycemia, **hypokalemia** (check $\text{K}^+$ q4--6h) | **Fornas Tier 1 (Universal)**; eliminates urgent plasmapheresis need in most RSUDs |
+| **Fenofibrate + Omega-3** | Secondary prevention after HTG-AP | Fenofibrate $160\text{--}200\text{ mg/d}$ + Omega-3 $4\text{ g/d}$ | Myopathy, hepatotoxicity, Cr elevation (adjust in CKD) | **Fenofibrate on Fornas**; high-dose purified Omega-3 often out-of-pocket |
+| **Meropenem / Imipenem** (or Cipro + Metro) | **Infected pancreatic necrosis ONLY** (or cholangitis) | Meropenem $1\text{ g}$ IV q8h (high pancreatic tissue penetration) | MDR selection, *C. difficile*; **prohibited in sterile necrosis** | **Fornas Tier 3 (Restricted)**; requires clinical/radiologic sepsis justification |
+| **Octreotide** | Pancreatic pleural effusion, ascites, or high-output fistula | $100\text{ mcg}$ SC q8h (adjunct to ERCP stenting) | Cholelithiasis, dysglycemia; **ineffective for routine AP** | **Fornas Tier 3** (tertiary hospitals; variceal/GI indication) |
+| **PERT (Enteric Microspheres)** | Chronic pancreatitis with **EPI** (Fecal Elastase $<200$) | **$40,000\text{--}50,000\text{ U}$ lipase/meal** + $20,000\text{--}25,000\text{ U}$/snack | Fibrosing colonopathy (extreme doses); **take WITH food** | **Limited Fornas / Often Out-of-Pocket**; $10,000\text{ U}$ capsules require 4--5 caps/meal |
+| **Pregabalin** | Neuropathic chronic pain in CP | Start $75\text{ mg}$ BID, titrate up to $300\text{ mg}$ BID | Somnolence, dizziness, peripheral edema; renal dose-adjust | **Fornas Tier 2--3** (neuropathic pain indication) |
+| **Vitamins A, D, E, K** | Micronutrient deficiency in EPI / CP | Guided by levels (Vit D3 $1,000\text{--}4,000\text{ IU/d}$, Vit K if INR high) | Hypervitaminosis A/D if unmonitored; pair with DEXA | Standard formulations widely available; serum Vit A/E assays tertiary-only |
+| **Prednisone / Rituximab / Azathioprine** | **Autoimmune Pancreatitis** (after EUS-FNB excludes PDAC) | Prednisone $0.6\text{ mg/kg/d}$ x 2--4 wk then taper; relapse: Rituximab or AZA $2\text{ mg/kg/d}$ | Hyperglycemia, infection, bone loss; HBV reactivation (Rituximab) | **Prednisone & AZA on Fornas**; Rituximab restricted/off-label for IgG4-RD under BPJS |
+| **Albendazole** | *Ascaris lumbricoides* pancreatitis | $400\text{ mg}$ PO single dose (after ERCP extraction) | Mild transaminitis; avoid in 1st-trimester pregnancy | **Fornas Tier 1 (Universal)** |
+
+: Pharmacotherapy and Procedural Adjuncts in Acute, Chronic, and Autoimmune Pancreatitis with Indonesian BPJS/Fornas Formulary Context [@tenner_2024; @gardner_2020; @shimosegawa_2011]. {#tbl-pancreatitis-pharmacology .striped .hover tbl-colwidths="[16,18,22,22,22]"}
+
+### Bedside Monitoring Protocol
+- **First 48 Hours of Acute Pancreatitis:** Vital signs and pain score every 4 hours; strict hourly urine output (target $\ge 0.5\text{ mL/kg/h}$); BUN, creatinine, hematocrit, and electrolytes every 12 hours; daily lung auscultation or POCUS B-line check to catch early fluid overload; BISAP at admission and Modified Marshall score at 24 and 48 hours.
+- **Infected Necrosis / ICU Phase:** Daily CRP/procalcitonin trend (interpreted strictly alongside clinical hemodynamics), intra-abdominal pressure (bladder transducer) every 6 hours if tense abdomen or oliguria, and contrast CT repeated only if clinical deterioration occurs.
+- **Chronic Pancreatitis & AIP Follow-Up:** Annual fasting glucose, HbA1c, BMI, fat-soluble vitamins, and DEXA every 2 years; for AIP, repeat CT/MRI and serum IgG4 at **week 2--4** of prednisone therapy to verify objective mass regression.
+
+### Five Dual-Coding Master Mnemonics
+
+> **Visual Mnemonic 1 — "WATERFALL 1.5" (Modern AP Resuscitation):** Imagine a gentle mountain stream (**1.5 mL/kg/h of Lactated Ringer's**) instead of a destructive floodgate ($3\text{ mL/kg/h}$). Only open a small **10 mL/kg** sluice gate if the riverbed is visibly dry (clinical hypovolemia).
+>
+> **Visual Mnemonic 2 — "BISAP = Big ICU Signal At Presentation":** **B**UN $>25$, **I**mpaired mentation, **S**IRS $\ge 2$, **A**ge $>60$, **P**leural effusion. Score **$\ge 3$** flashes a red beacon for HCU/ICU transfer on Day 1.
+>
+> **Visual Mnemonic 3 — "4 Weeks Build a Wall (Atlanta Rule)":** Before week 4, fluid (**APFC**) and necrosis (**ANC**) are loose, uncontained mudslides—*touching them causes disaster*. At **$\ge 4$ weeks**, brick walls harden (**Pseudocyst** and **WON**), finally allowing safe **Step-Up** tunneling.
+>
+> **Visual Mnemonic 4 — "4-5 Capsules Inside the Meal" (Indonesian PERT Rule):** Picture a plate of *nasi campur* with **2 enzyme capsules buried in the first spoonful and 2--3 capsules buried in the middle** ($40,000\text{--}50,000\text{ U}$ lipase)—never 1 lonely capsule swallowed on an empty stomach.
+>
+> **Visual Mnemonic 5 — "FNB Before Prednisone for the Sausage" (AIP Rule):** A **sausage-shaped pancreas** with high IgG4 looks appetizing for steroids, but a **cancerous wolf (PDAC)** can wear the exact same sausage costume—always pierce it with **EUS-FNB** first before prescribing **Prednisone**.
+
+---
+
+## Landmark Evidence, Clinical Controversies, and Visual Algorithms {#sec-pancreatitis-evidence}
+
+| Trial / Guideline | Design & Population | Core Intervention vs. Comparator | Landmark Finding & Clinical Impact |
+| :--- | :--- | :--- | :--- |
+| **ACG 2024 AP Guideline** [@tenner_2024] | Comprehensive GRADE guideline | Moderate LR, early oral/NGT diet, no prophylactic Abx, APEC/PONCHO | Codified the post-WATERFALL era; banned routine early CT & prophylactic antibiotics |
+| **WATERFALL Trial** (NEJM 2022) [@de_madaria_2022] | Multicenter RCT ($n=249$, stopped early) | Aggressive LR ($20\text{ mL/kg} + 3\text{ mL/kg/h}$) vs. Moderate LR ($10\text{ mL/kg}^* + 1.5\text{ mL/kg/h}$) | **Fluid overload $20.5\%$ vs. $6.3\%$** ($p=0.004$) with no reduction in severe AP $\to$ ended aggressive hydration |
+| **APEC Trial** (Lancet 2020) [@schepers_2020] | Multicenter RCT ($n=232$), predicted severe biliary AP without cholangitis | Urgent ERCP + sphincterotomy ($<24\text{ h}$) vs. Conservative therapy | Major complications/mortality $38\%$ vs. $44\%$ (NS) $\to$ **NO urgent ERCP without cholangitis** |
+| **PONCHO Trial** (Lancet 2015) [@da_costa_2015] | Multicenter RCT ($n=266$), mild gallstone AP | Same-admission vs. Interval cholecystectomy | Recurrent gallstone events/mortality **$5\%$ vs. $17\%$** ($p=0.002$) $\to$ **operate before discharge** |
+| **PANTER** [@van_santvoort_2010], **TENSION** [@van_brunschot_2018], & **POINTER** [@boxhoorn_2021] | Dutch Pancreatitis Study Group RCTs (NEJM / Lancet) | Step-up (PCD/EUS) vs. Open necrosectomy; Immediate vs. Postponed drainage | Step-up slashed major morbidity; **POINTER** proved delaying drainage $\ge 4\text{ wk}$ reduced procedures & **$39\%$ healed on Abx alone** |
+| **ESCAPE Trial** (JAMA 2020) [@issa_2020] | Multicenter RCT ($n=88$), painful obstructive CP | Early surgery vs. Endoscopy-first approach | Lower 18-month Izbicki pain score ($37$ vs. $49$, $p=0.02$) with fewer procedures $\to$ **early surgery wins** |
+| **Elmunzer (NEJM 2012) & SVI (Lancet 2024)** [@elmunzer_2012; @elmunzer_2024] | Multicenter RCTs, high-risk ERCP | Rectal indomethacin $100\text{ mg}$ vs. placebo; Indomethacin + PD stent vs. Indomethacin alone | Indomethacin cut PEP from $16.9\%$ to $9.2\%$; **SVI** showed adding a PD stent remains superior in very high-risk cases |
+
+: Landmark Clinical Trials and Guidelines Defining Modern Pancreatology. ^*In WATERFALL, the $10\text{ mL/kg}$ bolus in the moderate arm was given only if hypovolemic. {#tbl-pancreatitis-trials .striped .hover tbl-colwidths="[22,18,26,34]"}
+
+### Contemporary Clinical Controversies
+1. **Immediate vs. Postponed Drainage in Infected Necrosis:** While early sepsis used to provoke immediate catheter placement, the **POINTER trial** (NEJM 2021) demonstrated no advantage to immediate drainage ($<24\text{ h}$) over postponed drainage ($\ge 4\text{ weeks}$); postponed patients required significantly fewer interventions ($2.6$ vs. $4.4$) and **$39\%$ recovered completely on antibiotics alone** [@boxhoorn_2021]. Early percutaneous drainage is therefore reserved strictly for patients deteriorating into refractory septic shock despite maximal antimicrobials.
+2. **IV Regular Insulin vs. Therapeutic Plasma Exchange (TPE) in HTG-AP:** Although TPE rapidly filters chylomicrons within hours, randomized trials (Bi-TPAI) and systematic analyses (alongside the ongoing ELEFANT framework) show that **continuous IV regular insulin achieves comparable triglyceride clearance ($50\text{--}70\%$ in 24--48 hours) and clinical outcomes** without central venous catheter complications or high cost—making IV insulin the unequivocal first-line standard across Indonesian hospitals [@de_pretis_2018; @tenner_2024].
+3. **Anticoagulation for Isolated Splenic Vein Thrombosis (SVT) After AP:** Unlike portal or superior mesenteric vein thrombosis, isolated peripancreatic SVT carries a low risk of bowel ischemia and a high risk of bleeding from adjacent pseudoaneurysms or necrosectomy tracts. Most contemporary hepatopancreatobiliary guidelines favor **clinical observation without systemic anticoagulation** for isolated SVT unless thrombus extends into the main portal or mesenteric vein.
+4. **Prophylactic Pancreatic Stenting on Top of Rectal Indomethacin:** The **SVI trial** (Lancet 2024) overturned the assumption that rectal indomethacin alone rendered pancreatic duct stents obsolete, proving that **combining rectal indomethacin with a temporary pancreatic stent** significantly lowers PEP in very high-risk ERCP patients [@elmunzer_2024].
+
+```{mermaid}
+%%| label: fig-alg-ap-48h
+%%| fig-cap: "Algorithm 1: Acute Pancreatitis Hour-1 to 48-Hour Core Management Pathway."
+flowchart LR
+    A["Suspected AP<br/>Check 2/3 Atlanta<br/>Lipase >=3x ULN"] --> B["Stratify & Hydrate<br/>BISAP & SIRS<br/>LR 1.5 mL/kg/h"]
+    B --> C["Hold Unnecessary Care<br/>NO CT <72h<br/>NO Daily Lipase<br/>NO Prophylactic Abx"]
+    C --> D["24-48h Nutrition<br/>Low-Fat Oral Diet<br/>or NGT if Severe"]
+```
+
+```{mermaid}
+%%| label: fig-alg-biliary-htg
+%%| fig-cap: "Algorithm 2: Etiology-Specific Triage for Biliary Acute Pancreatitis (APEC/PONCHO) and Hypertriglyceridemic AP."
+flowchart LR
+    A["Etiology Confirmed<br/>RUQ USG + ALT + TG"] --> B["Biliary AP<br/>Cholangitis or<br/>CBD Obstruction?"]
+    B -->|"Yes"| C["Urgent ERCP <24h<br/>+ IV Antibiotics"]
+    B -->|"No (APEC)"| D["No Urgent ERCP<br/>Same-Admission Chole<br/>if Mild (PONCHO)"]
+    A --> E["HTG-AP<br/>Serum TG >1000"] --> F["IV Regular Insulin<br/>0.1-0.2 U/kg/h + D10W<br/>Target TG <500"]
+```
+
+```{mermaid}
+%%| label: fig-alg-necrosis-stepup
+%%| fig-cap: "Algorithm 3: Necrotizing Pancreatitis 4-Week Maturation and Minimally Invasive Step-Up Algorithm."
+flowchart LR
+    A["CECT >=72-96h<br/>Pancreatic Necrosis"] --> B["Infected?<br/>Gas on CT or Sepsis<br/>After Day 7-10"]
+    B -->|"No (Sterile)"| C["Conservative Care<br/>NO Antibiotics<br/>Enteral Nutrition"]
+    B -->|"Yes (Infected)"| D["IV Carbapenem First<br/>Delay Drainage >=4wk<br/>Until WON (POINTER)"]
+    D --> E["Persistent Sepsis<br/>at >=4wk WON?<br/>EUS-LAMS or PCD"]
+```
+
+```{mermaid}
+%%| label: fig-alg-cp-aip
+%%| fig-cap: "Algorithm 4: Chronic Pancreatitis Three-Pillar Pathway and Focal Autoimmune Pancreatitis (AIP) Safety Gate."
+flowchart LR
+    A["Chronic or Mass-Forming<br/>Pancreatic Disease"] --> B["Chronic Pancreatitis<br/>Stop Alcohol & Smoke<br/>PERT 40-50k + Type 3c"]
+    B --> C["Painful Dilated MPD<br/>With Stones?<br/>Early Surgery (ESCAPE)"]
+    A --> D["Suspected AIP<br/>Sausage / Focal Mass<br/>High Serum IgG4"] --> E["Mandatory EUS-FNB<br/>Exclude PDAC First<br/>Then Prednisone 40mg"]
+```
+
+---
+
+## Clinical Synthesis, Mastery Cases, Safety Checklist, and Board Review {#sec-pancreatitis-synthesis}
+
+### Five Bedside Clinical Cases
+
+::: {.callout-tip title="Case 1: Mild Biliary Acute Pancreatitis — Correcting Five Outdated Ward Orders" collapse="true"}
+**Presentation:** A 46-year-old woman (weight $64\text{ kg}$) presents to an Indonesian ED with 8 hours of severe epigastric pain radiating to the back, lipase $1,450\text{ U/L}$, ALT $260\text{ U/L}$, total bilirubin $1.8\text{ mg/dL}$, temperature $37.2^\circ\text{C}$, HR $88\text{ bpm}$, BP $124/78\text{ mmHg}$, BUN $14\text{ mg/dL}$, and RUQ ultrasound showing multiple gallstones with a normal $5\text{ mm}$ CBD. A junior resident drafts orders for immediate contrast abdominal CT, strict NPO for 5 days, LR $300\text{ mL/h}$, urgent ERCP tomorrow, and outpatient cholecystectomy in 2 months.
+
+**Guideline-Directed Correction (ACG 2024 / WATERFALL / APEC / PONCHO):**
+1. **Cancel immediate contrast CT:** Diagnosis is already confirmed (2/3 Atlanta criteria) and early CT $<72\text{ hours}$ misses evolving necrosis.
+2. **Switch fluids to WATERFALL moderate LR:** She is euvolemic (no bolus needed); infuse LR at $1.5\text{ mL/kg/h} = \mathbf{96\text{ mL/h}}$, avoiding the $300\text{ mL/h}$ overload order.
+3. **Cancel 5-day NPO:** Start a **low-fat soft oral diet within 24--48 hours** as soon as pain and nausea ease; do not trend daily lipase.
+4. **Cancel urgent ERCP (APEC):** She has no cholangitis and no persistent CBD obstruction; early ERCP adds PEP risk without benefit.
+5. **Schedule same-admission laparoscopic cholecystectomy (PONCHO):** Operating before discharge cuts her recurrent gallstone pancreatitis risk by $75\text{--}85\%$.
+:::
+
+::: {.callout-tip title="Case 2: Day-12 Sterile Necrotizing Pancreatitis — Stopping Prophylactic Carbapenems and Premature Surgery" collapse="true"}
+**Presentation:** A 52-year-old man on hospital day 12 of alcohol-induced necrotizing pancreatitis undergoes contrast CT showing a $9\text{ cm}$ peripancreatic acute necrotic collection (ANC) without extraluminal gas. He is afebrile ($37.1^\circ\text{C}$), BP $118/74\text{ mmHg}$, HR $86\text{ bpm}$, WBC $11,800/\mu\text{L}$, tolerating NGT polymeric feeds. The on-call physician starts meropenem $1\text{ g}$ IV q8h "to prevent infection" and requests urgent open surgical necrosectomy.
+
+**Guideline-Directed Management:** This is **sterile ANC ($<4\text{ weeks}$)** in a clinically stable patient. **Discontinue prophylactic meropenem immediately** (antibiotics do not prevent secondary infection of sterile necrosis and breed MDR organisms). **Cancel open necrosectomy**—asymptomatic sterile necrosis requires no intervention regardless of size, and operating before week 4 on unencapsulated necrosis carries catastrophic bleeding and mortality. Continue enteral nutrition and watchful observation.
+:::
+
+::: {.callout-tip title="Case 3: Hypertriglyceridemia-Induced AP (TG 3,200 mg/dL) in a Regional Hospital Without Plasmapheresis" collapse="true"}
+**Presentation:** A 39-year-old man ($75\text{ kg}$) with poorly controlled type 2 diabetes presents to a district hospital (*RSUD*) with severe epigastric pain, lipase $980\text{ U/L}$, lipemic serum, **triglycerides $3,200\text{ mg/dL}$**, glucose $280\text{ mg/dL}$, and $\text{K}^+$ $4.1\text{ mEq/L}$. Plasmapheresis is unavailable within 6 hours.
+
+**Guideline-Directed Management:** Do not delay therapy for transfer. Initiate **moderate LR resuscitation ($112\text{ mL/h}$)** and **continuous IV regular insulin at $0.1\text{--}0.2\text{ U/kg/h}$ ($7.5\text{--}15\text{ U/h}$)**. As soon as capillary glucose falls $<200\text{--}250\text{ mg/dL}$, co-infuse **$\text{D5W}$ or $\text{D10W}$** to clamp glucose at $150\text{--}200\text{ mg/dL}$ while insulin continues stimulating lipoprotein lipase. Monitor $\text{K}^+$ every 4--6 hours and triglycerides every 12--24 hours, discontinuing IV insulin once **TG $<500\text{ mg/dL}$**. Discharge on fenofibrate, strict glycemic control, and low-fat diet.
+:::
+
+::: {.callout-tip title="Case 4: Burned-Out Chronic Pancreatitis with Normal Lipase, Severe EPI, and Brittle Type 3c Diabetes" collapse="true"}
+**Presentation:** A 58-year-old man with a 25-year history of heavy alcohol use and *kretek* smoking presents with $14\text{ kg}$ weight loss, oily floating stools, diffuse pancreatic calcifications on CT, **normal serum lipase ($38\text{ U/L}$)**, Fecal Elastase-1 of **$58\text{ mcg/g}$**, and HbA1c $8.6\%$ complicated by recurrent severe hypoglycemia ($42\text{ mg/dL}$) on premixed insulin.
+
+**Guideline-Directed Management:** Normal serum lipase reflects **acinar burnout ($>90\%$ loss)**, not absence of pancreatic disease. Enforce absolute alcohol and *kretek* cessation. Initiate **PERT $40,000\text{--}50,000\text{ USP U}$ lipase per main meal** (4--5 Indonesian $10,000\text{ U}$ capsules split at the start and middle of each meal) and $20,000\text{--}25,000\text{ U}$ per snack, check fat-soluble vitamins (A, D, E, K), and order a **DEXA scan** for osteoporosis. Recognize **Type 3c brittle diabetes** (loss of both $\beta$- and $\alpha$-cells): switch from erratic premixed insulin to cautious, low-dose basal-bolus insulin with frequent glucose monitoring and strict hypoglycemia precautions.
+:::
+
+::: {.callout-tip title="Case 5: Focal "Sausage-Shaped" Pancreatic Head Mass with IgG4 510 mg/dL — Avoiding an Unnecessary Whipple" collapse="true"}
+**Presentation:** A 65-year-old man presents with painless obstructive jaundice (bilirubin $9.2\text{ mg/dL}$). Contrast CT shows a diffusely enlarged, *"sausage-shaped"* pancreatic head with a hypodense capsule-like halo and no abrupt upstream MPD dilation. Serum **IgG4 is $510\text{ mg/dL}$** ($>3.5\times$ ULN). Surgery proposes immediate Whipple resection for presumed PDAC, while an internist proposes starting prednisone today without biopsy.
+
+**Guideline-Directed Management:** Both reflexes carry severe risk. Up to $10\%$ of PDAC patients have elevated serum IgG4, so **never start an empiric steroid trial for a mass lesion without tissue sampling**. Conversely, rushing to Whipple surgery without biopsy risks resecting benign **Type 1 AIP**. Perform **EUS-FNB first** to exclude PDAC (and assess for LPSP features). Once malignancy is excluded, initiate **oral prednisone $40\text{ mg/day}$ ($0.6\text{ mg/kg/day}$) for 2--4 weeks**, repeat CT and IgG4 at week 4 to confirm rapid radiographic regression, and taper slowly—sparing the patient a major operation.
+:::
+
+### Ten-Domain Acute, Chronic, and Autoimmune Pancreatitis Safety Checklist
+
+1. **Revised Atlanta Confirmation:** Confirm $\ge 2/3$ criteria; never trend daily lipase/amylase once diagnosed.
+2. **WATERFALL Resuscitation:** Use moderate Lactated Ringer's ($1.5\text{ mL/kg/h}$; $10\text{ mL/kg}$ bolus *only* if hypovolemic) with q12h fluid-overload reassessment.
+3. **Imaging Discipline:** Obtain RUQ ultrasound on admission; withhold contrast CT $<72\text{ hours}$ unless diagnosis is uncertain.
+4. **Early Enteral Feeding:** Start low-fat soft oral diet within 24--48 hours (or NGT feeding within 48--72 hours if severe); avoid TPN unless enteral route fails.
+5. **Antibiotic Stewardship:** Zero prophylactic antibiotics in mild AP or sterile necrosis; carbapenems reserved for infected necrosis or cholangitis.
+6. **Biliary Gatekeeping:** No urgent ERCP without cholangitis/obstruction (APEC); same-admission laparoscopic cholecystectomy for mild biliary AP (PONCHO).
+7. **Necrosis Maturation ($\ge 4$ Weeks):** Delay drainage of stable infected necrosis until WON forms ($\ge 4$ weeks); use endoscopic or percutaneous step-up.
+8. **HTG-AP & PEP Prevention:** Start IV regular insulin + dextrose for TG $>1,000\text{ mg/dL}$ (target $<500$); give rectal NSAID ($100\text{ mg}$) for high-risk ERCP.
+9. **Chronic Pancreatitis 3-Pillar Audit:** Mandate alcohol + smoking cessation; dose PERT at $40,000\text{--}50,000\text{ U}$ *during* meals; screen DEXA/vitamins; guard against Type 3c hypoglycemia.
+10. **AIP Cancer Guardrail:** Always obtain EUS-FNB to exclude PDAC before prednisone induction, and verify radiographic regression at week 2--4.
+
+### Board-Style Review Questions (SBA — ABIM / PAPDI Level)
+
+::: {.callout-note title="Q1. Initial Fluid Resuscitation in Acute Pancreatitis (WATERFALL)" collapse="true"}
+A 54-year-old woman ($70\text{ kg}$) is admitted with epigastric pain radiating to the back and serum lipase $2,100\text{ U/L}$. BP is $128/80\text{ mmHg}$, HR $92\text{ bpm}$, BUN $15\text{ mg/dL}$, Hct $40\%$. Which initial IV fluid order best aligns with ACG 2024 guidelines?
+
+- A. $0.9\%$ NaCl $1,400\text{ mL}$ bolus over 2 hours, then $210\text{ mL/h}$
+- B. Lactated Ringer's $1,400\text{ mL}$ bolus over 2 hours, then $210\text{ mL/h}$
+- C. Lactated Ringer's $105\text{ mL/h}$ without an initial bolus, reassessed every 12 hours
+- D. $6\%$ Hydroxyethyl starch $500\text{ mL}$ bolus, then $0.9\%$ NaCl $100\text{ mL/h}$
+
+**Correct Answer: C.**
+*Rationale:* Under WATERFALL and ACG 2024, euvolemic AP patients receive **moderate Lactated Ringer's at $1.5\text{ mL/kg/h}$ ($1.5 \times 70 = 105\text{ mL/h}$) without an initial bolus** (a $10\text{ mL/kg}$ bolus is reserved strictly for hypovolemia). Aggressive $20\text{ mL/kg} + 3\text{ mL/kg/h}$ (A, B) triples fluid overload without improving outcomes; hydroxyethyl starch (D) increases AKI and mortality.
+:::
+
+::: {.callout-note title="Q2. Timing of ERCP in Predicted Severe Biliary AP Without Cholangitis (APEC)" collapse="true"}
+A 61-year-old man with gallstone pancreatitis has BISAP 4, temperature $37.4^\circ\text{C}$, ALT $310\text{ U/L}$, total bilirubin $2.1\text{ mg/dL}$, and no CBD dilatation on ultrasound. What is the most appropriate biliary intervention during the first 24 hours?
+
+- A. Urgent ERCP with biliary sphincterotomy within 24 hours
+- B. Conservative medical management without urgent ERCP
+- C. Immediate percutaneous transhepatic biliary drainage (PTBD)
+- D. Emergency open cholecystectomy with CBD exploration
+
+**Correct Answer: B.**
+*Rationale:* The **APEC trial** proved that urgent ERCP ($<24\text{ h}$) does not reduce mortality or major complications in predicted severe biliary AP *without* concomitant acute cholangitis or persistent CBD obstruction (A, C). Cholecystectomy (D) is deferred in severe/necrotizing disease until inflammation resolves.
+:::
+
+::: {.callout-note title="Q3. Cholecystectomy Timing After Mild Gallstone Pancreatitis (PONCHO)" collapse="true"}
+A 42-year-old woman recovers completely from mild gallstone pancreatitis on hospital day 3 and is tolerating a low-fat diet. Ultrasound shows cholelithiasis with a normal CBD. What is the optimal timing for laparoscopic cholecystectomy?
+
+- A. During the current index hospitalization prior to discharge
+- B. In 6 weeks after pancreatic inflammation fully resolves
+- C. In 3 months if she develops recurrent biliary colic
+- D. Defer indefinitely and perform ERCP sphincterotomy instead
+
+**Correct Answer: A.**
+*Rationale:* The **PONCHO trial** demonstrated that **same-admission laparoscopic cholecystectomy** in mild biliary AP reduces recurrent gallstone-related complications and readmissions by $75\text{--}85\%$ compared to interval surgery (B, C). ERCP sphincterotomy alone (D) is reserved only for non-surgical candidates.
+:::
+
+::: {.callout-note title="Q4. Nutritional Support in Severe Acute Pancreatitis" collapse="true"}
+A 58-year-old man with severe necrotizing pancreatitis remains unable to tolerate oral food on hospital day 3 due to severe pain and nausea, though bowel sounds are present and he is hemodynamically stable. Which nutritional strategy is preferred?
+
+- A. Continue NPO and IV fluids until serum lipase falls below $3\times$ ULN
+- B. Start total parenteral nutrition (TPN) via central line to enforce "pancreatic rest"
+- C. Initiate polymeric enteral nutrition via a nasogastric tube (NGT)
+- D. Require fluoroscopic nasojejunal tube (NJT) placement before any enteral feeding
+
+**Correct Answer: C.**
+*Rationale:* Early **enteral nutrition within 48--72 hours** preserves gut mucosal integrity and lowers infected necrosis and mortality compared to TPN (B) or prolonged fasting (A). Randomized trials show **NGT feeding is as safe and effective as NJT feeding** (D), avoiding procedural delays.
+:::
+
+::: {.callout-note title="Q5. Timing and Modality of Intervention in Infected Pancreatic Necrosis (POINTER / TENSION)" collapse="true"}
+A 55-year-old man on day 18 of necrotizing pancreatitis develops fever ($38.9^\circ\text{C}$), WBC $21,000/\mu\text{L}$, and gas bubbles within a poorly demarcated $10\text{ cm}$ peripancreatic necrotic collection on CT. His BP is $116/72\text{ mmHg}$ without vasopressors. What is the best immediate step?
+
+- A. Start IV meropenem and postpone drainage until $\ge 4$ weeks if he remains stable
+- B. Perform emergency open surgical necrosectomy today
+- C. Perform routine CT-guided FNA first and hold antibiotics until culture returns
+- D. Start IV fluconazole plus vancomycin alone
+
+**Correct Answer: A.**
+*Rationale:* Extraluminal gas on CT confirms **infected pancreatic necrosis** (making FNA unnecessary, C). Per **POINTER** and ACG 2024, start broad-spectrum pancreatic-penetrating antibiotics (**meropenem**) immediately and **delay drainage until $\ge 4$ weeks (WON maturation)** if stable; nearly $39\%$ resolve on antibiotics alone. Open necrosectomy (B) carries prohibitive mortality, and empiric antifungals (D) are not recommended.
+:::
+
+::: {.callout-note title="Q6. Sudden Hemodynamic Collapse and Melena in a Patient with Pancreatic Pseudocyst" collapse="true"}
+A 49-year-old man with chronic pancreatitis and a $7\text{ cm}$ pancreatic tail pseudocyst suddenly develops severe epigastric pain, melena, BP $78/46\text{ mmHg}$, HR $132\text{ bpm}$, and a hemoglobin drop from $11.4$ to $6.8\text{ g/dL}$. After resuscitation, what is the definitive diagnostic and therapeutic sequence?
+
+- A. Immediate EUS-guided cystogastrostomy with LAMS placement
+- B. Emergent CT angiography (CTA) followed by transcatheter arterial embolization (TAE)
+- C. Intravenous octreotide and observation for 48 hours
+- D. Urgent diagnostic laparoscopy
+
+**Correct Answer: B.**
+*Rationale:* Acute shock, hemoglobin drop, and GI bleeding in a patient with a pseudocyst/WON indicate **ruptured splenic or gastroduodenal artery pseudoaneurysm (*hemosuccus pancreaticus*)**. **CTA + urgent TAE** is the gold-standard lifesaving intervention. Puncturing a pseudoaneurysm via EUS (A) causes fatal exsanguination.
+:::
+
+::: {.callout-note title="Q7. Pancreatic Enzyme Replacement Therapy (PERT) Failure in Chronic Pancreatitis" collapse="true"}
+A 60-year-old man with calcific chronic pancreatitis and Fecal Elastase-1 of $45\text{ mcg/g}$ continues to have 5 oily stools/day while taking one $10,000\text{ U}$ lipase enteric-coated capsule 30 minutes before each meal. What is the best adjustment?
+
+- A. Switch to a zero-fat diet and stop PERT
+- B. Increase to $40,000\text{--}50,000\text{ U}$ lipase (4--5 capsules) taken *during* each main meal
+- C. Order serum lipase weekly to titrate enzyme capsules
+- D. Double the dose only at bedtime
+
+**Correct Answer: B.**
+*Rationale:* Adult EPI requires **$40,000\text{--}50,000\text{ USP U}$ of lipase per main meal**, split at the beginning and middle of eating so microspheres mix with chyme. Severe fat restriction (A) worsens malnutrition; serum lipase (C) does not monitor PERT efficacy; bedtime dosing (D) misses dietary triglycerides.
+:::
+
+::: {.callout-note title="Q8. Painful Obstructive Chronic Pancreatitis (ESCAPE Trial)" collapse="true"}
+A 51-year-old abstinent man with chronic pancreatitis has daily debilitating pain requiring opioids. MRCP shows a $9\text{ mm}$ dilated main pancreatic duct obstructed by multiple impacted stones in the pancreatic head. According to the ESCAPE trial, which approach offers superior long-term pain relief with fewer procedures?
+
+- A. Early surgical pancreatic duct drainage (e.g., Frey or Puestow procedure)
+- B. Serial ERCP plastic stent exchanges for 2 years before considering surgery
+- C. High-dose oral corticosteroids for 4 weeks
+- D. Routine diagnostic laparoscopy
+
+**Correct Answer: A.**
+*Rationale:* The **ESCAPE trial** (JAMA 2020) proved that **early surgical drainage** yields lower pain scores and fewer total interventions than an endoscopy-first strategy in painful obstructive CP with dilated MPD and stones.
+:::
+
+::: {.callout-note title="Q9. Suspected Focal Autoimmune Pancreatitis vs. Pancreatic Cancer" collapse="true"}
+A 64-year-old man presents with painless jaundice, a $3.2\text{ cm}$ focal mass in the pancreatic head on CT, and serum IgG4 of $310\text{ mg/dL}$ (ULN $140\text{ mg/dL}$). What is the mandatory next step before initiating prednisone?
+
+- A. Start oral prednisone $40\text{ mg/day}$ immediately and check bilirubin in 1 week
+- B. Perform EUS-guided fine-needle biopsy (EUS-FNB) to exclude pancreatic ductal adenocarcinoma
+- C. Refer directly for neoadjuvant chemotherapy
+- D. Start rituximab monotherapy
+
+**Correct Answer: B.**
+*Rationale:* Because **up to $10\%$ of PDAC cases have elevated serum IgG4**, focal mass-forming lesions require **EUS-FNB to exclude malignancy** before any corticosteroid trial (A) or immunosuppression (D). Conversely, chemotherapy (C) requires confirmed malignant histology.
+:::
+
+### Core Textbooks and Primary Guideline References
+
+| Resource / Society | Key Scope in This Chapter | Reference |
+| :--- | :--- | :--- |
+| **ACG 2024 Acute Pancreatitis Guideline** | Moderate LR, early oral/NGT diet, no prophylactic Abx, biliary/necrosis triage | [@tenner_2024] |
+| **Revised Atlanta Classification** | 2/3 diagnostic criteria, Modified Marshall organ failure, 4-week local collections | [@banks_2013] |
+| **WATERFALL Trial (NEJM 2022)** | Moderate ($1.5\text{ mL/kg/h}$) vs. aggressive ($3\text{ mL/kg/h}$) LR resuscitation | [@de_madaria_2022] |
+| **APEC, PONCHO, PANTER, TENSION, POINTER** | Biliary ERCP gate, index cholecystectomy, delayed ($\ge 4\text{ wk}$) step-up WON care | [@schepers_2020; @da_costa_2015; @van_santvoort_2010; @van_brunschot_2018; @boxhoorn_2021] |
+| **ACG 2020 & HaPanEU CP Guidelines + ESCAPE** | TIGAR-O, EPI/PERT ($40\text{--}50\text{k U}$), Type 3c DM, early surgical drainage | [@gardner_2020; @lohr_2017; @issa_2020] |
+| **ICDC Autoimmune Pancreatitis Consensus** | Type 1 (IgG4/LPSP) vs. Type 2 (IDCP), EUS-FNB PDAC gate, prednisone/rituximab | [@shimosegawa_2011; @omiyale_2016] |
+| **Harrison's Principles & Marino's ICU Book** | Foundational pancreatology, ICU fluid/hemodynamic physiology | [@harrison_2022; @marino] |
+
+: Core References and Evidence Guidelines for Acute, Chronic, and Autoimmune Pancreatitis. {#tbl-pancreatitis-refs .striped .hover tbl-colwidths="[34,46,20]"}
+
+::: {.callout-tip title="Dual Coding & Spaced Repetition Strategy"}
+Review **@fig-waterfall-atlanta** and **@fig-cp-natural-history** alongside the four `{mermaid}` algorithms at **Day 1, Day 7, Day 21, and Day 60**. On ward rounds, actively recite the **WATERFALL $1.5\text{ mL/kg/h}$ calculation**, the **4-week Atlanta wall rule**, and the **4--5 capsule Indonesian PERT conversion** whenever admitting a pancreatitis patient.
+:::
