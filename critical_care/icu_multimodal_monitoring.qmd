@@ -1,765 +1,796 @@
-# Emergency & Intensive Care Medicine
+# Comprehensive Invasive and Non-Invasive ICU Monitoring: Pulse Oximetry, Capnography, Arterial & CVP Waveforms, Transpulmonary Thermodilution, Intra-Abdominal Pressure, and Neuromonitoring {#sec-icu-monitoring}
 
-## Approach to Critical Ill Patients
-
-#### Assesment of illness severity
-
-Important for:
-
-::: {.callout-note title="Importance of Illness Severity Assessment"}
-- Resource allocation
-- Hospital administrative policies
-- Assess quality of care
+::: {.callout-note title="Four Strategic Questions Before Acting on Any Number on an ICU Monitor"}
+1. **Is the arterial blood pressure real—or a transducer/damping illusion?** Before escalating norepinephrine to $0.5\ \mu\text{g/kg/min}$ or treating an apparent hypertensive crisis, verify transducer leveling at the **phlebostatic axis** (each $10\text{ cm}$ vertical error shifts readings by $7.4\text{ mmHg}$), perform a **fast-flush square-wave test** (excluding underdamped "whip" or overdamped blunting), and check for a **radial-to-femoral pressure gradient** in high-dose septic shock.
+2. **Does the pulse oximeter tell the biochemical truth?** Whenever $\text{SpO}_2$ locks stubbornly near **$85\%$** despite $100\%$ oxygen (especially with chocolate-brown blood) or reads a reassuring **$98\%\text{--}100\%$** in a smoke-inhalation victim, never trust two-wavelength oximetry—inspect the plethysmographic waveform and order immediate **co-oximetry arterial blood gas** to detect **methemoglobinemia (MetHb)** or **carboxyhemoglobinemia (COHb)**.
+3. **What is the capnography waveform showing in the first 5 seconds of acute desaturation?** On any intubated patient, glance at **$\text{EtCO}_2$** before the $\text{SpO}_2$ drops: a sudden **flat line** flags accidental extubation, circuit disconnection, or cardiac arrest instantly; a sloping **shark-fin** reveals severe bronchospasm or endotracheal tube (ETT) obstruction; a **curare cleft** warns of neuromuscular-blocker wear-off; and a widening **$\text{PaCO}_2 - \text{EtCO}_2$ gradient** signals massive alveolar dead space from pulmonary embolism or abrupt cardiac-output collapse.
+4. **Are we reading pressure waveforms at end-expiration and inspecting morphology—not just staring at digital averages?** Both **CVP** and **Kron bladder IAP** must be read strictly at **end-expiration**, while **CVP a--c--v deflections** (giant v-wave, cannon a-wave, blunted y-descent) and **ICP P1--P2--P3 waves** ($P_2 > P_1$ heralding exhausted intracranial compliance) reveal life-threatening physiology long before single digital numbers cross alarm limits.
 :::
 
-::: {.callout-important title="Red Flag"}
-Patient with RR > 22/min, GCS Decreased, atau SBP < 100 mmHg has high mortality.
+## Biophysical and Physiological Foundations of Spectrophotometry, Capnography, Fluid-Filled Transducer Damping, and Pressure Waveforms {#sec-mon-foundations}
+
+An intensive care monitor does not directly display physiology; it displays the electrical output of physical sensors subject to optical physics, fluid mechanics, and signal-processing assumptions [@marino; @harrison_2022]. Clinicians who treat bedside digits as infallible ground truth inevitably over-resuscitate artifacts, overdose catecholamines, or miss silent catastrophe behind a reassuring number. Mastering ICU monitoring begins with the biophysics that separates true biological signals from mechanical distortion.
+
+### Pulse Oximetry Spectrophotometry (660 nm vs. 940 nm) and Dyshemoglobin Blind Spots
+
+Conventional pulse oximeters exploit the **Beer--Lambert law** across two light-emitting diode (LED) wavelengths: **red light ($660\text{ nm}$)**, which is strongly absorbed by deoxyhemoglobin (HHb), and **infrared light ($940\text{ nm}$)**, which is preferentially absorbed by oxyhemoglobin ($\text{O}_2\text{Hb}$) [@marino]. By isolating only the pulsatile arterial component (AC) from static tissue and venous absorption (DC), the monitor computes a red-to-infrared absorption ratio ($R = \text{AC}_{660}/\text{DC}_{660} \div \text{AC}_{940}/\text{DC}_{940}$) and maps it onto an empirical calibration curve derived from healthy volunteers (where $R \approx 0.4$ corresponds to $100\%$ saturation, $R \approx 1.0$ to $85\%$, and $R \approx 3.4$ to $0\%$). The ratio of pulsatile to non-pulsatile infrared light is additionally reported as the **Perfusion Index (PI, normal $1.4\%\text{--}10\%$)**; a falling PI ($<0.4\%\text{--}0.6\%$) reflects severe peripheral vasoconstriction and warns that the $\text{SpO}_2$ reading may be unreliable [@marino].
+
+Because two wavelengths can mathematically solve for only *two* hemoglobin species, dyshemoglobins systematically deceive standard pulse oximeters:
+- **Carboxyhemoglobin (COHb):** Absorbs red light at $660\text{ nm}$ almost identically to oxyhemoglobin while showing negligible absorption at $940\text{ nm}$. Consequently, a victim of enclosed-space fire or generator-exhaust carbon monoxide poisoning can harbor $35\%$ COHb yet display a falsely reassuring **$\text{SpO}_2$ of $98\%\text{--}100\%$** [@marino; @harrison_2022].
+- **Methemoglobin (MetHb):** Oxidized ferric ($\text{Fe}^{3+}$) hemoglobin absorbs light *equally* at both $660\text{ nm}$ and $940\text{ nm}$, forcing the red-to-infrared ratio $R$ relentlessly toward **$1.0$**. Regardless of whether true arterial $\text{PaO}_2$ is $45\text{ mmHg}$ or $450\text{ mmHg}$, $\text{SpO}_2$ locks in a classic plateau around **$85\%$**—creating a diagnostic **saturation gap ($>5\%$)** between calculated ABG $\text{SaO}_2$, pulse oximetry $\text{SpO}_2$, and multi-wavelength **co-oximetry** [@marino].
+- **Melanin Pigmentation Bias (*Occult Hypoxemia*):** Epidermal melanin attenuates red light differently from infrared light; landmark multicenter validation proved that Black and darkly pigmented patients experience **nearly threefold higher rates of occult hypoxemia** (true $\text{SaO}_2 < 88\%$ despite $\text{SpO}_2\ 92\%\text{--}96\%$) [@sjoding_2020]. Other classic artifacts include profound vasoconstriction or hypothermia, dark nail polish (blue/black/green), intravenous dyes (methylene blue transiently drops $\text{SpO}_2$ to $\sim 65\%$ for minutes!), severe venous pulsations in tricuspid regurgitation, and **circulation delay** (central hypoxemia appears $30\text{--}60\text{ seconds}$ later at a cold fingertip than at an earlobe or forehead sensor).
+
+### Four-Phase Capnography ($\text{EtCO}_2$) and Bohr--Enghoff Dead Space
+
+Infrared capnography measures exhaled carbon dioxide continuously at $4.26\ \mu\text{m}$—either directly at the airway adapter (**mainstream**, zero transit delay, heavier on the ETT) or via a narrow sampling tube (**sidestream**, lighter, $2\text{--}3\text{ s}$ delay, prone to moisture occlusion) [@marino]. Every normal breath generates a rectangular four-phase time capnogram:
+- **Phase I (Inspiratory baseline / anatomical dead space):** Near $0\text{ mmHg}$ as gas from the conducting airways exits first. An elevated Phase I baseline ($>0\text{ mmHg}$) indicates **$\text{CO}_2$ rebreathing** (exhausted soda lime or stuck expiratory valve).
+- **Phase II (Expiratory upstroke):** Steep rise as alveolar gas mixes rapidly with anatomical dead space.
+- **Phase III (Alveolar plateau):** Flat, gently rising horizontal shelf representing emptying of well-matched alveoli; its peak end-point is the **end-tidal $\text{CO}_2$ ($\text{EtCO}_2$, normal $35\text{--}45\text{ mmHg}$)**. Sloping upward into a **"shark-fin" profile** signifies heterogeneous, delayed emptying of obstructed alveolar units (acute asthma, COPD exacerbation, bronchospasm, kinked or mucus-plugged ETT). A sharp downward indentation cutting into Phase III (**"curare cleft"**) denotes spontaneous diaphragmatic inspiratory effort breaking through waning neuromuscular blockade.
+- **Phase 0 (Inspiratory downstroke):** Crisp vertical drop back to zero as fresh $\text{CO}_2$-free gas enters.
+
+Under normal ventilation--perfusion ($\dot{V}/\dot{Q}$) matching, $\text{EtCO}_2$ tracks $\text{PaCO}_2$ closely with a normal **$\text{PaCO}_2 - \text{EtCO}_2$ gradient of $2\text{--}5\text{ mmHg}$**. By the **Bohr--Enghoff physiological dead-space principle**, whenever ventilated alveoli lose pulmonary capillary perfusion—as in **massive pulmonary embolism**, abrupt **low cardiac output/shock**, or overdistending **high-PEEP ARDS**—$\text{CO}_2$-free gas from unperfused alveoli dilutes exhaled alveolar gas, causing $\text{EtCO}_2$ to plummet while $\text{PaCO}_2$ climbs, dramatically widening the $\text{PaCO}_2 - \text{EtCO}_2$ gradient [@marino]. Conversely, during cardiopulmonary resuscitation, $\text{EtCO}_2$ serves as a real-time surrogate of pulmonary blood flow: an abrupt surge to **$>35\text{--}40\text{ mmHg}$** is often the earliest bedside herald of **return of spontaneous circulation (ROSC)**, whereas persistent $\text{EtCO}_2 < 10\text{ mmHg}$ after $20\text{ minutes}$ of high-quality CPR signals dismal perfusion and poor survival.
+
+### Fluid-Filled Transducer Physics: Natural Frequency, Damping, and Hydrostatic Leveling
+
+An invasive arterial or venous pressure monitoring kit—catheter, non-compliant pressure tubing ($\le 122\text{ cm}$), saline flush column pressurized to **$300\text{ mmHg}$** (delivering $2\text{--}4\text{ mL/h}$ to prevent clotting), and a Wheatstone-bridge strain-gauge transducer—behaves physically as a **damped harmonic oscillator** defined by two constants: **natural resonant frequency ($f_n$)** and **damping coefficient ($\zeta$)** [@marino; @saugel_2020_art]. To reproduce crisp systolic upstrokes without distortion, $f_n$ should exceed $15\text{--}20\text{ Hz}$ (requiring short, stiff, wide-bore, bubble-free tubing) and $\zeta$ should sit between $0.5$ and $0.7$.
+- **Underdamped ("whip" or resonant) system ($\zeta < 0.4$):** Caused by excessively long, stiff tubing or extra stopcocks; exaggerates high-frequency components, producing **falsely high systolic blood pressure (SBP $+15\text{--}30\text{ mmHg}$)**, falsely low diastolic pressure, and $>2$ ringing oscillations on the fast-flush square-wave test—yet **MAP remains relatively accurate** because the area under the curve averages out.
+- **Overdamped system ($\zeta > 1.0$):** Caused by **air bubbles**, blood clots, kinked catheter, loose connections, or a deflated pressure bag ($<300\text{ mmHg}$); blunts the systolic peak (**falsely low SBP**), elevates DBP, erases the dicrotic notch, and yields zero bounce oscillations on the square-wave test.
+
+Equally critical is hydrostatic leveling: because mercury is $13.6\times$ denser than water/blood ($\text{1 mmHg} = 1.36\text{ cmH}_2\text{O}$), placing the transducer even $10\text{ cm}$ below the **phlebostatic axis** (fourth intercostal space at the mid-axillary line, corresponding to the right atrium) adds **$+7.4\text{ mmHg}$** of false hydrostatic pressure to every arterial and CVP readout [@saugel_2020_art; @marino].
+
+### Central Venous (a--c--v), Intracranial (P1--P2--P3), and Bladder IAP Waveforms
+
+- **Central Venous Pressure (CVP) Waveform:** While static CVP numbers fail to predict fluid responsiveness (AUC $\approx 0.55$) [@marik_2008], the CVP *waveform* is a high-resolution window into right-heart mechanics [@marino]: **a-wave** (atrial systole at end-diastole; *absent* in atrial fibrillation; tall **"cannon a-waves"** when the atrium contracts against a closed tricuspid valve in complete AV block or VT); **c-wave** (isovolumetric RV bulging of the tricuspid leaflets); **x-descent** (atrial relaxation and downward systolic pull of the tricuspid annulus); **v-wave** (venous filling against a closed tricuspid valve; fused **"giant c--v waves"** in severe tricuspid regurgitation); and **y-descent** (rapid early-diastolic RV emptying; **absent/blunted in cardiac tamponade** because intrapericardial pressure restricts diastolic filling, versus steep and sharp **"M/W" rapid x- and y-descents in constrictive pericarditis**). Always measure CVP at the **base/peak of the a-wave at end-expiration**, when pleural pressure sits closest to zero [@marino].
+- **Intracranial Pressure (ICP) Compliance Waves:** Every arterial pulse entering the rigid cranium generates three ICP sub-peaks: **$P_1$ (Percussion wave)** from arterial systolic ejection, **$P_2$ (Tidal wave)** reflecting cerebral parenchymal compliance/rebound, and **$P_3$ (Dicrotic wave)** after aortic valve closure. Normally **$P_1 > P_2 > P_3$**; when intracranial compliance nears exhaustion (Monro--Kellie curve inflection), **$P_2$ rises above $P_1$ ($P_2 > P_1$)**—an ominous early warning of impending herniation even while mean ICP still hovers near $15\text{--}18\text{ mmHg}$.
+- **Intra-Abdominal Pressure (IAP) Pascal Transmission:** Because the abdomen behaves as a closed fluid-filled compartment obeying **Pascal's law**, intravesical pressure measured through a Foley catheter after instilling **$\le 25\text{ mL}$ of sterile isotonic saline** accurately mirrors intra-abdominal pressure at end-expiration; instilling larger volumes ($50\text{--}100\text{ mL}$) stretches the detrusor wall and triggers reflex contractions that create false-positive abdominal compartment syndrome [@kirkpatrick_2013_wsacs; @malbrain_2020].
+
+```{r}
+#| label: fig-capnography-atlas
+#| fig-cap: "Clinical Time-Capnography (EtCO2) Waveform Atlas: (A) Normal Rectangular 4-Phase Capnogram (Phases I, II, III, 0); (B) Sloping Shark-Fin Pattern of Severe Bronchospasm, COPD, or Kinked ETT; (C) Phase III Curare Cleft Signaling Spontaneous Diaphragmatic Effort / NMBA Wear-Off; (D) Sudden Flat-Line Drop (Dislodged ETT / Circuit Disconnect / Cardiac Arrest) vs. Abrupt Low-Plateau Fall (Massive Pulmonary Embolism)."
+#| fig-width: 10.6
+#| fig-height: 6.0
+
+par(mfrow = c(2, 2), mar = c(4.0, 4.2, 3.0, 1.2), bg = "white")
+
+# Helper function for normal single breath wave
+make_normal <- function(x_start, h = 38) {
+  x <- c(x_start, x_start + 0.6, x_start + 0.9, x_start + 2.5, x_start + 2.75, x_start + 3.8)
+  y <- c(0, 0, h - 2, h, 0, 0)
+  list(x = x, y = y)
+}
+
+# --- Panel A: Normal 4-Phase Capnogram ---
+plot(NA, xlim = c(0, 8.2), ylim = c(-3, 52), xlab = "Time (seconds)", ylab = "EtCO2 (mmHg)",
+     main = "A. Normal Rectangular Capnogram (35-45 mmHg)", cex.main = 0.95, cex.axis = 0.85)
+grid(col = "#E2E8F0", lty = 3)
+b1 <- make_normal(0.2, 38); b2 <- make_normal(4.1, 38)
+lines(c(b1$x, b2$x), c(b1$y, b2$y), col = "#16A34A", lwd = 2.6)
+text(0.45, 4.5, "I", font = 2, cex = 0.82, col = "#0F172A")
+text(1.25, 20, "II", font = 2, cex = 0.82, col = "#0F172A")
+text(1.9, 43, "Phase III (Alveolar Plateau)", font = 2, cex = 0.72, col = "#15803D")
+text(3.25, 20, "0", font = 2, cex = 0.82, col = "#0F172A")
+points(2.7, 38, pch = 19, col = "#DC2626", cex = 0.9)
+text(3.15, 48, "EtCO2 Peak = 38", cex = 0.72, font = 2, col = "#B91C1C")
+box()
+
+# --- Panel B: Shark-Fin (Bronchospasm / Obstruction) ---
+plot(NA, xlim = c(0, 8.2), ylim = c(-3, 52), xlab = "Time (seconds)", ylab = "EtCO2 (mmHg)",
+     main = "B. Shark-Fin Pattern (Bronchospasm / COPD / ETT Plug)", cex.main = 0.95, cex.axis = 0.85)
+grid(col = "#E2E8F0", lty = 3)
+xs1 <- seq(0.8, 3.0, length.out = 30)
+ys1 <- 44 * ((xs1 - 0.8) / 2.2)^0.55
+xs2 <- seq(4.6, 6.8, length.out = 30)
+ys2 <- 45 * ((xs2 - 4.6) / 2.2)^0.55
+lines(c(0.2, 0.8, xs1, 3.25, 4.0, 4.6, xs2, 7.05, 8.0),
+      c(0, 0, ys1, 0, 0, 0, ys2, 0, 0), col = "#EA580C", lwd = 2.6)
+text(4.1, 48, "Prolonged Phase II + Upsloping Phase III", cex = 0.72, font = 2, col = "#C2410C")
+text(4.1, 6, "Heterogeneous Emptying of Obstructed Alveoli", cex = 0.68, col = "#7C2D12")
+box()
+
+# --- Panel C: Curare Cleft (NMBA Wear-Off / Spontaneous Effort) ---
+plot(NA, xlim = c(0, 8.2), ylim = c(-3, 52), xlab = "Time (seconds)", ylab = "EtCO2 (mmHg)",
+     main = "C. Curare Cleft (Spontaneous Breath / NMBA Wear-Off)", cex.main = 0.95, cex.axis = 0.85)
+grid(col = "#E2E8F0", lty = 3)
+xc1 <- c(0.2, 0.8, 1.1, 1.9, 2.15, 2.4, 2.9, 3.15, 4.0)
+yc1 <- c(0, 0, 36, 37.5, 22, 38, 39, 0, 0)
+xc2 <- c(4.0, 4.6, 4.9, 5.7, 5.95, 6.2, 6.7, 6.95, 8.0)
+yc2 <- c(0, 0, 36, 37.5, 20, 38, 39, 0, 0)
+lines(c(xc1, xc2), c(yc1, yc2), col = "#2563EB", lwd = 2.6)
+arrows(2.15, 11, 2.15, 20.5, length = 0.08, col = "#DC2626", lwd = 1.6)
+text(2.15, 7, "Curare Cleft", cex = 0.74, font = 2, col = "#B91C1C")
+text(5.9, 47, "Diaphragmatic Effort Dip in Phase III", cex = 0.72, font = 2, col = "#1D4ED8")
+box()
+
+# --- Panel D: Sudden Drop to Zero vs Massive PE ---
+plot(NA, xlim = c(0, 8.2), ylim = c(-3, 52), xlab = "Time (seconds)", ylab = "EtCO2 (mmHg)",
+     main = "D. Sudden Drop: Flat-Line (Dislodged ETT) vs PE", cex.main = 0.95, cex.axis = 0.85)
+grid(col = "#E2E8F0", lty = 3)
+# Normal breath then flat line (Red) vs Low plateau PE (Purple dashed)
+b0 <- make_normal(0.2, 37)
+lines(c(b0$x, 8.0), c(b0$y, 0), col = "#DC2626", lwd = 2.8)
+b_pe <- make_normal(4.3, 15)
+lines(b_pe$x, b_pe$y, col = "#7C3AED", lwd = 2.2, lty = 2)
+text(5.6, 46, "Sudden Flat-Line = 0 mmHg", cex = 0.74, font = 2, col = "#B91C1C")
+text(5.6, 39, "Extubation / Disconnect / Arrest", cex = 0.68, col = "#7F1D1D")
+text(5.8, 22, "Low Plateau (~15 mmHg)\nMassive PE / Low CO", cex = 0.68, font = 2, col = "#6D28D9")
+box()
+```
+
+```{r}
+#| label: fig-cvp-icp-waveforms
+#| fig-cap: "Invasive Pressure Waveform Mastery: (A) Normal CVP (a-c-x-v-y) Contrasted with Severe Tricuspid Regurgitation (Giant c-v Wave) and Cardiac Tamponade (Elevated Pressure with Blunted y-Descent); (B) Normal Intracranial Pressure Pulse Compliance (P1 > P2 > P3) Contrasted with Exhausted Intracranial Compliance (P2 > P1 Warning Before Refractory ICP Surge)."
+#| fig-width: 10.6
+#| fig-height: 4.7
+
+par(mfrow = c(1, 2), mar = c(4.4, 4.4, 3.2, 1.3), bg = "white")
+
+# --- Panel A: CVP Waveforms ---
+t_c <- seq(0, 1.0, length.out = 200)
+# Normal CVP (mean ~6 mmHg): a at 0.15, c at 0.28, x at 0.45, v at 0.68, y at 0.85
+cvp_norm <- 5.5 + 3.0*exp(-((t_c-0.15)/0.06)^2) + 1.4*exp(-((t_c-0.28)/0.045)^2) -
+            2.4*exp(-((t_c-0.46)/0.08)^2) + 2.3*exp(-((t_c-0.68)/0.07)^2) -
+            1.8*exp(-((t_c-0.86)/0.07)^2)
+# Giant v-wave (Severe TR, mean ~14 mmHg)
+cvp_tr <- 12.0 + 1.2*exp(-((t_c-0.15)/0.06)^2) + 9.5*exp(-((t_c-0.55)/0.14)^2) -
+          2.0*exp(-((t_c-0.86)/0.08)^2)
+# Cardiac Tamponade (Elevated ~17 mmHg, intact x, absent/blunted y)
+cvp_tamp <- 17.5 + 2.0*exp(-((t_c-0.15)/0.06)^2) - 3.0*exp(-((t_c-0.45)/0.08)^2) +
+            1.0*exp(-((t_c-0.68)/0.08)^2)
+
+plot(t_c, cvp_norm, type = "n", xlim = c(0, 1.0), ylim = c(0, 26),
+     xlab = "Single Cardiac Cycle (Normalized Time)", ylab = "Central Venous Pressure (mmHg)",
+     main = "A. CVP Waveform Diagnostics", cex.main = 0.96, cex.axis = 0.86)
+grid(col = "#E2E8F0", lty = 3)
+lines(t_c, cvp_norm, col = "#16A34A", lwd = 2.6)
+lines(t_c, cvp_tr, col = "#DC2626", lwd = 2.4, lty = 2)
+lines(t_c, cvp_tamp, col = "#2563EB", lwd = 2.4, lty = 3)
+text(0.15, 9.7, "a", font = 2, cex = 0.8, col = "#15803D")
+text(0.28, 7.9, "c", font = 2, cex = 0.8, col = "#15803D")
+text(0.46, 2.0, "x", font = 2, cex = 0.8, col = "#15803D")
+text(0.68, 9.0, "v", font = 2, cex = 0.8, col = "#15803D")
+text(0.86, 2.6, "y", font = 2, cex = 0.8, col = "#15803D")
+text(0.56, 23.2, "Giant c-v Wave (Severe TR)", cex = 0.72, font = 2, col = "#B91C1C")
+text(0.80, 19.6, "Blunted y (Tamponade)", cex = 0.70, font = 2, col = "#1D4ED8")
+legend("bottomleft", bty = "n", cex = 0.70,
+       legend = c("Normal CVP", "Severe TR (Giant v)", "Tamponade (No y)"),
+       col = c("#16A34A", "#DC2626", "#2563EB"), lwd = c(2.6, 2.4, 2.4), lty = c(1, 2, 3))
+box()
+
+# --- Panel B: ICP Compliance Waves (P1, P2, P3) ---
+t_i <- seq(0, 1.0, length.out = 200)
+# Normal compliance: mean ~10 mmHg, P1 > P2 > P3
+icp_norm <- 7.5 + 5.8*exp(-((t_i-0.22)/0.07)^2) + 3.6*exp(-((t_i-0.44)/0.09)^2) +
+            2.1*exp(-((t_i-0.68)/0.09)^2)
+# Exhausted compliance: mean ~18 mmHg, P2 >> P1
+icp_bad <- 13.5 + 4.8*exp(-((t_i-0.22)/0.07)^2) + 10.5*exp(-((t_i-0.44)/0.10)^2) +
+           4.0*exp(-((t_i-0.68)/0.09)^2)
+
+plot(t_i, icp_norm, type = "n", xlim = c(0, 1.0), ylim = c(4, 29),
+     xlab = "Single Cardiac Cycle (Normalized Time)", ylab = "Intracranial Pressure (mmHg)",
+     main = "B. ICP Waveform Compliance Shift (P1-P2-P3)", cex.main = 0.96, cex.axis = 0.86)
+grid(col = "#E2E8F0", lty = 3)
+abline(h = 20, col = "#991B1B", lty = 2, lwd = 1.2)
+lines(t_i, icp_norm, col = "#0284C7", lwd = 2.6)
+lines(t_i, icp_bad, col = "#DC2626", lwd = 2.6)
+text(0.22, 14.5, "P1", font = 2, cex = 0.82, col = "#0369A1")
+text(0.44, 12.3, "P2", font = 2, cex = 0.82, col = "#0369A1")
+text(0.68, 10.8, "P3", font = 2, cex = 0.82, col = "#0369A1")
+text(0.22, 19.6, "P1", font = 2, cex = 0.82, col = "#B91C1C")
+text(0.44, 25.6, "P2 >> P1 (Low Compliance!)", font = 2, cex = 0.78, col = "#B91C1C")
+text(0.68, 18.8, "P3", font = 2, cex = 0.82, col = "#B91C1C")
+text(0.86, 20.9, "ICP 20 mmHg", cex = 0.68, font = 2, col = "#991B1B")
+legend("bottomleft", bty = "n", cex = 0.72,
+       legend = c("Normal Compliance (P1 > P2 > P3)", "Exhausted Compliance (P2 > P1)"),
+       col = c("#0284C7", "#DC2626"), lwd = 2.6)
+box()
+```
+
+## Shift Calibration Audits, Bedside Setup, Reporting Templates, and Troubleshooting Workflow {#sec-mon-templates}
+
+Data reliability in critical care begins with disciplined shift-start calibration and structured documentation. The four bedside templates below convert signal verification into reproducible 2-minute habits for physicians and ICU nurses.
+
+::: {.panel-tabset}
+
+### A-Line & Square-Wave Audit
+
+```text
+========================================================================
+SHIFT-START INVASIVE PRESSURE CALIBRATION & ARTERIAL WAVEFORM AUDIT
+========================================================================
+Date / Shift : [YYYY-MM-DD] | [07:00 / 15:00 / 23:00] | Bed #: [___]
+Line Site    : [ ] R/L Radial  [ ] R/L Femoral  [ ] Dorsalis Pedis
+CVP Site     : [ ] R/L IJ      [ ] Subclavian   [ ] Femoral
+------------------------------------------------------------------------
+1. ZEROING, LEVELING, & FLUSH INTEGRITY (CHECK EVERY 8 HOURS)
+   [ ] Transducer leveled strictly at Phlebostatic Axis (ICS 4 mid-ax)
+       (Verify re-leveling after ANY bed-height or backrest change!)
+   [ ] Zeroed to atmospheric pressure (stopcock open to air -> "0")
+   [ ] Pressure infusion bag strictly at 300 mmHg; zero air bubbles
+   [ ] High-pressure tubing length <= 122 cm; no extra loose stopcocks
+
+2. FAST-FLUSH SQUARE-WAVE TEST & DAMPING VERDICT
+   [ ] Optimal (1-2 oscillations, crisp dicrotic notch) -> TRUST SBP/MAP
+   [ ] Underdamped (>2-3 ringing spikes; SBP falsely HIGH) -> Check whip
+   [ ] Overdamped (0 bounce, flat/slurred; SBP falsely LOW) -> Flush
+       clot/air bubbles, un-kink wrist, re-check 300 mmHg bag
+
+3. RADIAL-TO-FEMORAL GRADIENT & DISTAL PERFUSION SCREEN
+   - Vasopressor Dose: NE [____ mcg/kg/min] | Brachial NIBP MAP: [___]
+   - Radial A-Line MAP: [___] | Discrepancy >= 10 mmHg? [No / Yes ->
+     Consider Femoral Arterial Line to prevent pressor overdose!]
+   - Distal Hand/Finger Check: Warm, CRT < 2s, pink, intact SpO2 [Yes]
+========================================================================
+Nurse Audit : ______________________  MD Co-Verify: ____________________
+```
+
+### EtCO2 & SpO2 Co-Oximetry Note
+
+```text
+========================================================================
+WAVEFORM CAPNOGRAPHY (EtCO2) & PULSE OXIMETRY DISCREPANCY NOTE
+========================================================================
+Patient / Bed # : [Name / Bed __] | Airway: [ETT ___ cm / Trach / NIV]
+------------------------------------------------------------------------
+1. PULSE OXIMETRY & CO-OXIMETRY VERIFICATION
+   - Monitor SpO2 : [___ %] | Pleth Waveform Quality: [Crisp / Damped]
+   - Perfusion Index (PI): [___ %] (< 0.4% = poor peripheral signal)
+   - Red Flags Triggering Mandatory Co-Oximetry ABG:
+     [ ] Smoke inhalation / CO exposure (SpO2 falsely normal 98-100%)
+     [ ] SpO2 locked ~85% refractory to FiO2 1.0 + chocolate blood (MetHb)
+     [ ] Dark skin pigmentation + SpO2 90-94% (screen occult hypoxemia)
+   - Co-Oximetry Results: SaO2 [__%] | COHb [__%] | MetHb [__%] | Gap: [__%]
+
+2. CONTINUOUS WAVEFORM CAPNOGRAPHY (EtCO2) AUDIT
+   - Sampling Mode: [ ] Mainstream  [ ] Sidestream (water trap clear?)
+   - EtCO2 Value  : [___ mmHg] | Paired PaCO2: [___ mmHg]
+   - PaCO2 - EtCO2 Gradient: [___ mmHg] (Normal 2-5; >10-15 = dead space!)
+   - Waveform Morphology:
+     [ ] Normal Rectangular 4-Phase     [ ] Shark-Fin (Bronchospasm/Plug)
+     [ ] Curare Cleft (NMBA Wear-Off)   [ ] Elevated Phase I (Rebreathing)
+     [ ] Sudden Flat-Line (DISCONNECT / EXTUBATION / ARREST -> ACT NOW!)
+========================================================================
+Clinician : ________________________  Action Taken: ____________________
+```
+
+### WSACS Kron Bladder IAP Note
+
+```text
+========================================================================
+STANDARDIZED WSACS KRON INTRA-ABDOMINAL PRESSURE (IAP) AUDIT SHEET
+========================================================================
+Date / Time : [YYYY-MM-DD HH:MM] | Indication: [Trauma/Pancreatitis/Sepsis]
+------------------------------------------------------------------------
+1. MANDATORY WSACS MEASUREMENT CHECKLIST (PREVENT FALSE HIGH IAP!)
+   [ ] Patient positioned strictly SUPINE (0 deg head elevation)
+   [ ] Abdominal muscle contractions absent (adequate analgesia/sedation)
+   [ ] Foley catheter completely drained; drainage tubing clamped distal
+   [ ] Instilled EXACTLY <= 25 mL sterile 0.9% NaCl via 3-way stopcock
+       (NEVER instill 50-100 mL -> triggers false detrusor spasm!)
+   [ ] Waited 30-60 seconds post-instillation for detrusor relaxation
+   [ ] Transducer / Manometer zeroed at Mid-Axillary Line (Iliac Crest)
+   [ ] Value read strictly at END-EXPIRATION
+
+2. QUANTITATIVE RESULT & ABDOMINAL PERFUSION PRESSURE (APP)
+   - Method Used: [ ] Pressure Transducer (mmHg)
+                  [ ] Manual cmH2O Ruler -> [___ cmH2O] / 1.36 = [___ mmHg]
+   - Measured IAP: [___ mmHg]
+     * Normal: 5-7 mmHg | Grade I: 12-15 | Grade II: 16-20
+     * Grade III: 21-25 | Grade IV: >25 mmHg
+   - Concurrent MAP: [___ mmHg] -> APP (MAP - IAP) = [___ mmHg] (Goal >=60)
+   - New Organ Dysfunction (Oliguria / High Ppeak / Shock) + IAP >20?
+     [ ] NO (IAH -> Medical decompression) [ ] YES (ACS -> Urgent Surgery!)
+   [ ] Unclamp Foley drainage tubing & subtract 25 mL from hourly UOP!
+========================================================================
+Measured By : ______________________  MD Review: _______________________
+```
+
+### Multimodal Neuromonitoring
+
+```text
+========================================================================
+MULTIMODAL ICU NEUROMONITORING & AWARENESS-PREVENTION SHEET
+========================================================================
+Date / Time : [YYYY-MM-DD HH:MM] | Primary Neuro Dx: [TBI / ICH / Post-ROSC]
+------------------------------------------------------------------------
+1. INVASIVE ICP / CPP & COMPLIANCE MORPHOLOGY (IF EVD / BOLT PRESENT)
+   - Transducer Zero Reference: External Auditory Meatus (Tragus) [Verified]
+   - Mean ICP: [___ mmHg] (Threshold < 20-22) | MAP (at tragus): [___ mmHg]
+   - CPP (MAP - ICP): [___ mmHg] (Target 60-70 mmHg in severe TBI)
+   - Pulse Waveform Compliance:
+     [ ] Normal (P1 > P2 > P3)   [ ] EXHAUSTED COMPLIANCE (P2 > P1 -> ALERT!)
+
+2. NON-INVASIVE BEDSIDE NEUROMONITORING (TIER C/B/A ADAPTABLE)
+   - Neurological Exam: GCS [___] (E_V_M_) | FOUR Score [___ / 16]
+   - Automated Pupillometry (if available):
+     Right NPi [___] / Size [___ mm] | Left NPi [___] / Size [___ mm]
+     (NPi < 3.0 or bilateral asymmetry >= 0.7 = abnormal!)
+   - Bedside Ocular POCUS ONSD (3 mm posterior to retina, bilateral mean):
+     Right [___ mm] | Left [___ mm] | Mean [___ mm] (> 5.0-5.7 mm = High ICP)
+   - Processed EEG / BIS (MANDATORY if continuous NMBA infusion active!):
+     BIS Value [___] (Target 40-60) | SQI [___%] | EMG artifact low? [Y/N]
+========================================================================
+Clinician : ________________________  Escalation Plan: _________________
+```
+
 :::
 
-Two most commonly used scoring systems:
+When an ICU monitor alarm sounds, never treat the screen before touching the patient and validating waveform physics (@fig-monitor-troubleshooting-flow).
 
-1.  SOFA (Sequential Organ Failure Assessment)
+```{mermaid}
+%%| label: fig-monitor-troubleshooting-flow
+%%| fig-cap: "Universal Bedside ICU Monitor Alarm Troubleshooting and Signal-Validation Algorithm."
+flowchart LR
+  A["Monitor Alarm Fires<br/>Abnormal Vital Sign<br/>or Pressure Digit"] --> B["Look at Patient First<br/>Airway / Pulse / Color<br/>Check Clinical Distress"]
+  B -- "Unstable / Crisis" --> C["Immediate Rescue Rx<br/>ABCDE + Check EtCO2<br/>Verify NIBP / Pulse"]
+  B -- "Clinically Stable" --> D["Inspect Raw Waveform<br/>Pleth / EtCO2 / ECG<br/>Square-Wave & Level"]
+  D -- "Artifact Found" --> E["Re-Level / Re-Zero<br/>Flush / Change Sensor<br/>Adjust Individual Limits"]
+  D -- "Waveform Valid" --> F["True Early Warning<br/>Order Co-Ox / ABG / US<br/>Treat Root Cause"]
+```
 
-2.  APACHE (Acute Physiology and Chronic Health Evaluation)
+## Master Monitoring Reference Matrices: Non-Invasive and Invasive Modalities {#sec-mon-matrices}
 
+Because modern ICUs generate dozens of continuous curves simultaneously, clinicians need rapid side-by-side recall of target operating ranges, gold-standard indications, and artifact traps. @tbl-noninvasive-monitoring covers the eight core non-invasive modalities, and @tbl-invasive-monitoring details the seven invasive pressure and cardiac-output systems.
 
-As the current guideline, qSOFA not recommended as the main diagnostic tools.[^1]
+| Non-Invasive Parameter | Normal / Target ICU Band | Gold-Standard Clinical Utility | Dominant Artifact / Failure Mode | Mandatory Bedside Verification |
+| :--- | :--- | :--- | :--- | :--- |
+| **Pulse Oximetry ($\text{SpO}_2$ & PI)** | $\text{SpO}_2\ 92\%\text{--}96\%$ ($88\%\text{--}92\%$ COPD); $\text{PI} > 1.4\%$ | Continuous oxygenation screen & peripheral vasomotor tracking | **COHb** (falsely $98\%\text{--}100\%$); **MetHb** (locked $\sim 85\%$); dark skin bias [@sjoding_2020]; cold vasoconstriction | Inspect crisp pleth wave & PI; send **co-oximetry ABG** if smoke/cyanosis/gap |
+| **Waveform Capnography ($\text{EtCO}_2$)** | $35\text{--}45\text{ mmHg}$; $\text{PaCO}_2 - \text{EtCO}_2$ gap $2\text{--}5\text{ mmHg}$ | ETT confirmation (gold std), disconnect/arrest alert, bronchospasm, ROSC | Moisture/secretion clog (sidestream), huge $\text{V/Q}$ dead space, leak around cuff | Verify continuous 4-phase shape; correlate with ABG $\text{PaCO}_2$ |
+| **Oscillometric NIBP** | $\text{MAP} \ge 65\text{ mmHg}$ (age-adjusted $60\text{--}65$ elderly) | Reliable **MAP** in stable or early low-dose shock patients | Wrong cuff size (**too small = $+10\text{--}30\text{ mmHg}$ high!**); AF; severe vasoconstriction | Measure mid-arm: bladder width **$40\%$** & length **$80\%$** circumference |
+| **5-Lead Continuous ECG** | Sinus rhythm; $\text{QTcF} < 450\text{--}470\text{ ms}$ | **Lead II** (P-waves/arrhythmia) + **Lead V5** (lateral/anterior ischemia) | Dry electrodes (alarm fatigue), shivering/motion artifact, lead swap | Prep skin & replace electrodes every $24\text{ h}$; print 12-lead if ST shifts |
+| **Core Temperature** | $36.5\text{--}37.5^\circ\text{C}$ (TTM post-ROSC $\le 37.5^\circ\text{C}$) | Sepsis fever detection, TTM neuroprotection, hypothermia staging | Axillary/tympanic/temporal probes read falsely low in shock & vasoconstriction | Use **bladder, esophageal, or rectal** core thermistors [@marino] |
+| **Hourly Urometer & Fluid Balance** | Urine output $\ge 0.5\text{ mL/kg/h}$; track 24-h & cumulative net balance | Early AKI/hypoperfusion trend & de-resuscitation guidance | Kinked Foley tubing, urethral clot, diuretic-induced polyuria masking hypovolemia | Verify tubing free of loops; scan bladder via POCUS if sudden anuria |
+| **ONSD POCUS & Pupillometry (NPi)** | $\text{ONSD} < 5.0\text{ mm}$ ($>5.0\text{--}5.7\text{ mm}$ high ICP); $\text{NPi} \ge 3.0$ | Non-invasive bedside ICP & brainstem herniation surveillance | Oblique probe angulation (ONSD); severe cataracts/eyelid edema (NPi) | Measure $3\text{ mm}$ posterior to retina bilaterally [@dubourg_2011]; trend serial NPi |
+| **Processed EEG / BIS** | **BIS $40\text{--}60$** during continuous NMBA infusion | Prevents **accidental awareness** under neuromuscular paralysis | Frontalis EMG muscle artifact (falsely high BIS), ketamine/N2O paradox | Check Signal Quality Index (SQI) & EMG bar; never rely on BIS alone without RASS off NMBA |
 
-[^1]: Sepsis-3 Guidelines, JAMA (2016).
+: Master Reference Matrix of Eight Non-Invasive ICU Monitoring Modalities [@marino; @sjoding_2020; @dubourg_2011; @soni_2019]. {#tbl-noninvasive-monitoring .striped .hover tbl-colwidths="[16,17,22,23,22]"}
 
-::: {.column-margin}
-![Ilustrasi SOFA](image/qsofa.jpg)
+| Invasive Modality | Zero Reference & Target | Pathognomonic Waveform / Diagnostic Value | Critical Limitation / Artifact Trap | Primary Safety Hazard / Mitigation |
+| :--- | :--- | :--- | :--- | :--- |
+| **Arterial Line (Radial / Femoral)** | Phlebostatic axis (ICS 4 mid-ax); $\text{MAP} \ge 65$; $\text{PPV} < 12\%$ | Beat-to-beat MAP, **PPV/SVV**, dicrotic notch, *pulsus paradoxus/alternans/bisferiens* | **Underdamped whip** (high SBP); **overdamped** (low SBP); **radial-to-femoral gradient** ($-10\text{ to }-25\text{ mmHg}$) | Distal hand ischemia, exsanguination, CLABSI; use red arterial locks & daily hand check |
+| **Central Venous Pressure (CVP)** | Phlebostatic axis; read at **end-expiration** (a-wave base) | **Cannon a-wave** (CHB/VT), **giant v-wave** (TR), **blunted y** (tamponade), **M/W** (constriction) | Static CVP does **NOT** predict fluid responsiveness [@marik_2008]; distorted by PEEP & inspiratory effort | Pneumothorax, air embolism, CLABSI; read waveform morphology, not static target |
+| **Pulmonary Artery Catheter (Swan--Ganz)** | Phlebostatic axis; $\text{CI}\ 2.5\text{--}4.0$; $\text{PAWP}\ 8\text{--}12$; $\text{SVR}\ 800\text{--}1200$ | Direct **PAP, PAWP, PVR, $\text{SvO}_2$, CO** in complex cardiogenic shock & RV failure | Zone 3 West placement required; PAWP falsely elevated by high PEEP; balloon overwedging | PA rupture (fatal hemoptysis), arrhythmias, infection; never inflate $>1.5\text{ mL}$ air |
+| **Transpulmonary Thermodilution (PiCCO)** | Phlebostatic axis + cold saline bolus; $\text{EVLWi} < 10$; $\text{PVPI} < 3$ | Calibrated **CI, GEDVI, EVLWi**, & **PVPI** (hydrostatic $<3$ vs. ARDS $\ge 3$) | Invalidated by intracardiac shunts, severe valvulopathy, or femoral A-line damping | Requires both CVC + femoral arterial thermistor catheter; recalibrate q8h or on pressor shift |
+| **Kron Bladder IAP (WSACS)** | Mid-axillary line at iliac crest; **Normal $5\text{--}7$**, IAH $\ge 12$, ACS $>20$ | Quantifies IAH/ACS & **$\text{APP} = \text{MAP} - \text{IAP}$** (target $\ge 60\text{ mmHg}$) | **Instilling $>25\text{ mL}$ saline** triggers detrusor spasm; head elevation $>0^\circ$ raises IAP falsely | CAUTI from repeated breaks -> use closed 3-way stopcock system; unclamp after read! |
+| **Invasive ICP & CPP (EVD / Bolt)** | External auditory meatus (**tragus**); $\text{ICP} < 20\text{--}22$; $\text{CPP}\ 60\text{--}70$ | **$P_2 > P_1$** signals exhausted compliance; EVD allows therapeutic CSF drainage | Leveling MAP at heart instead of tragus overestimates CPP when HOB is $30^\circ\text{--}45^\circ$! | Ventriculitis, hemorrhage; clamp EVD during zeroing; re-level on every bed move |
+| **Esophageal Manometry ($P_{\text{es}}$)** | Balloon in lower third esophagus; $P_L = P_{\text{alv}} - P_{\text{es}}$ | Separates chest-wall stiffness (obesity/IAH) from true lung transpulmonary stress ($P_L$) | Cardiac oscillation artifact; improper balloon fill volume | Esophageal trauma/variceal bleed; verify proper placement via Baydur occlusion test ($\Delta P_{\text{es}}/\Delta P_{\text{aw}} \approx 0.8\text{--}1.2$) |
+
+: Master Reference Matrix of Seven Invasive ICU Monitoring Modalities [@marino; @saugel_2020_art; @kirkpatrick_2013_wsacs; @malbrain_2020; @cecconi_2014_esicm]. {#tbl-invasive-monitoring .striped .hover tbl-colwidths="[16,18,22,24,20]"}
+
+## Quantitative ICU Monitoring and Calibration: 4 Worked Bedside Equations {#sec-mon-worked-equations}
+
+Understanding the exact arithmetic behind transducer height, dead-space dilution, perfusion gradients, and extravascular lung water immediately prevents lethal bedside miscalculations.
+
+### Worked Equation 1: Hydrostatic Transducer Leveling Error ($\text{cm}$ to $\text{mmHg}$)
+
+**Scenario:** After turning a septic-shock patient, the nurse elevates the bed $15\text{ cm}$ without raising the arterial-line transducer mounted on the IV pole, leaving the transducer **$15\text{ cm}$ BELOW the phlebostatic axis**. The monitor displays $\text{MAP} = 69\text{ mmHg}$, and the resident concludes blood pressure is safe.
+
+**Step 1 — Convert vertical height error ($\Delta h$) into hydrostatic pressure error ($\Delta P$):** Because $1\text{ mmHg} = 1.36\text{ cmH}_2\text{O}$ (so $10\text{ cm} = 7.4\text{ mmHg}$):
+
+$$\Delta P_{\text{error}}\text{ (mmHg)} = \frac{\Delta h\text{ (cm)}}{1.36} = \frac{15\text{ cm}}{1.36} = \mathbf{+11.0\text{ mmHg}}$$
+
+**Step 2 — Calculate True Mean Arterial Pressure:** Because the transducer sits *below* the heart, the extra $15\text{ cm}$ column of fluid adds positive hydrostatic pressure to the reading:
+
+$$\text{MAP}_{\text{true}} = \text{MAP}_{\text{displayed}} - 11.0 = 69 - 11.0 = \mathbf{58.0\text{ mmHg}}$$
+
+**Clinical Verdict:** The patient is actively in **unrecognized hypotension ($\text{MAP}\ 58\text{ mmHg} < 65\text{ mmHg}$)** masked by a dropped transducer! Conversely, if the transducer hung **$15\text{ cm}$ ABOVE** the phlebostatic axis, a true $\text{MAP}$ of $72\text{ mmHg}$ would read $72 - 11 = \mathbf{61\text{ mmHg}}$—tricking clinicians into escalating norepinephrine unnecessarily [@saugel_2020_art].
+
+### Worked Equation 2: Arterial-to-End-Tidal $\text{CO}_2$ Gradient ($\text{PaCO}_2 - \text{EtCO}_2$) Dead-Space Audit
+
+**Scenario:** A 62-year-old intubated patient on postoperative day 4 after hip arthroplasty develops abrupt hypotension ($\text{MAP}\ 54\text{ mmHg}$) and desaturation ($\text{SpO}_2\ 86\%$). Within 60 seconds, his waveform capnograph drops from $\text{EtCO}_2 = 36\text{ mmHg}$ down to **$\text{EtCO}_2 = 18\text{ mmHg}$** while maintaining a flat rectangular waveform. An immediate arterial blood gas returns $\text{PaCO}_2 = 52\text{ mmHg}$.
+
+**Step 1 — Calculate the $\text{PaCO}_2 - \text{EtCO}_2$ gradient:**
+
+$$\text{Gradient} = \text{PaCO}_2 - \text{EtCO}_2 = 52 - 18 = \mathbf{34\text{ mmHg}}\quad (\text{Normal: } 2\text{--}5\text{ mmHg})$$
+
+**Step 2 — Estimate alveolar dead-space fraction ($\text{Enghoff approximation}$):**
+
+$$\frac{V_D}{V_T}\text{ surrogate} \approx \frac{\text{PaCO}_2 - \text{EtCO}_2}{\text{PaCO}_2} = \frac{34}{52} = \mathbf{0.65}\ (65\%)$$
+
+**Clinical Verdict:** A sudden $34\text{ mmHg}$ $\text{PaCO}_2 - \text{EtCO}_2$ gap with an intact rectangular waveform (ruling out ETT dislodgement or severe bronchospasm) reflects an acute, massive jump in alveolar dead space—highly specific for **massive pulmonary embolism** or catastrophic acute right-ventricular/cardiac-output collapse. Perform immediate bedside cardiac POCUS (RV dilation/McConnell sign) and prepare thrombolysis [@marino; @soni_2019].
+
+### Worked Equation 3: Abdominal Perfusion Pressure (APP) and Cerebral Perfusion Pressure (CPP)
+
+**Scenario A (Intra-Abdominal Hypertension):** A 47-year-old man with severe necrotizing pancreatitis and fluid overload has $\text{MAP} = 72\text{ mmHg}$ and a properly performed WSACS Kron bladder IAP measurement of $30\text{ cmH}_2\text{O}$ via a manual water manometer in an Indonesian regional ICU.
+
+**Step 1 — Convert manual $\text{cmH}_2\text{O}$ to $\text{mmHg}$ and compute APP:**
+
+$$\text{IAP (mmHg)} = \frac{30\text{ cmH}_2\text{O}}{1.36} = \mathbf{22.1\text{ mmHg}}\quad (\text{Grade III IAH; ACS if new organ failure})$$
+
+$$\text{APP} = \text{MAP} - \text{IAP} = 72 - 22.1 = \mathbf{49.9\text{ mmHg}}\quad (\text{Target: } \ge 60\text{ mmHg})$$
+
+**Scenario B (Traumatic Brain Injury):** A 29-year-old man with severe TBI has an EVD-measured $\text{ICP} = 24\text{ mmHg}$ and $\text{MAP} = 82\text{ mmHg}$ (both leveled properly at the tragus):
+
+$$\text{CPP} = \text{MAP} - \text{ICP} = 82 - 24 = \mathbf{58\text{ mmHg}}\quad (\text{Target: } 60\text{--}70\text{ mmHg})$$
+
+**Clinical Verdict:** Both patients suffer active end-organ hypoperfusion despite superficially "normal" $\text{MAP}$ readings ($72$ and $82\text{ mmHg}$) because elevated compartment pressure compresses capillary outflow. Treating APP $<60\text{ mmHg}$ requires medical/surgical IAP decompression plus hemodynamic optimization [@kirkpatrick_2013_wsacs]; treating CPP $<60\text{ mmHg}$ requires lowering ICP ($<20\text{--}22\text{ mmHg}$) and carefully titrating MAP leveled at the tragus.
+
+### Worked Equation 4: Transpulmonary Thermodilution (PiCCO) EVLWi and PVPI Differentiation
+
+**Scenario:** Two intubated $60\text{ kg}$ (predicted body weight) ICU patients both develop severe bilateral alveolar infiltrates and hypoxemia with identical elevated **Extravascular Lung Water ($\text{EVLW} = 840\text{ mL}$)** on PiCCO transpulmonary thermodilution:
+- **Patient 1 (Post-MI cardiogenic pulmonary edema):** Pulmonary Blood Volume ($\text{PBV}$) $= 420\text{ mL}$.
+- **Patient 2 (Severe pneumonia ARDS):** Pulmonary Blood Volume ($\text{PBV}$) $= 210\text{ mL}$.
+
+**Step 1 — Calculate Extravascular Lung Water Index (EVLWi) and Pulmonary Vascular Permeability Index (PVPI):**
+
+$$\text{EVLWi} = \frac{\text{EVLW}}{\text{PBW}} = \frac{840\text{ mL}}{60\text{ kg}} = \mathbf{14.0\text{ mL/kg}}\quad (\text{Normal: } 3\text{--}7\text{ mL/kg; }>10\text{ = significant lung edema})$$
+
+$$\text{PVPI}_{\text{Patient 1}} = \frac{\text{EVLW}}{\text{PBV}} = \frac{840}{420} = \mathbf{2.0}\ (< 3.0\text{ = Hydrostatic / Cardiogenic Overload})$$
+
+$$\text{PVPI}_{\text{Patient 2}} = \frac{\text{EVLW}}{\text{PBV}} = \frac{840}{210} = \mathbf{4.0}\ (\ge 3.0\text{ = Capillary Permeability ARDS})$$
+
+**Clinical Verdict:** Even with identical lung-water burden ($\text{EVLWi}\ 14\text{ mL/kg}$), **$\text{PVPI} < 3$** identifies high-pressure hydrostatic edema requiring aggressive preload/afterload unloading and diuresis, whereas **$\text{PVPI} \ge 3$** proves severe alveolar-capillary leak (**ARDS**), mandating lung-protective ventilation ($6\text{ mL/kg}$ PBW), strict fluid conservation, and prone positioning [@monnet_2016; @cecconi_2014_esicm].
+
+## Evidence-Based Setup, Calibration, and Bedside Monitoring Protocols {#sec-mon-protocols}
+
+### Protocol 1: Shift-Start Calibration Sweep (Every 8 Hours)
+
+1. **Level & Zero All Pressure Transducers:** Align arterial, CVP, and PA transducers strictly to the **phlebostatic axis** (ICS 4, mid-axillary line) using a laser or carpenter's level; align ICP/EVD transducers—and the arterial transducer used for CPP calculation—to the **external auditory meatus (tragus)** whenever the head of bed is elevated $30^\circ\text{--}45^\circ$. Open the 3-way stopcock to atmospheric air and press "Zero."
+2. **Execute the Fast-Flush Square-Wave Test:** Pull the flush valve briefly ($<1\text{ s}$) and release. Confirm **1--2 crisp oscillations** returning cleanly to baseline. If $>2$ sharp spikes occur (*underdamped*), inspect for long/excessive tubing and trust MAP rather than inflated SBP; if zero bounce occurs (*overdamped*), check that the flush bag is inflated to **$300\text{ mmHg}$**, aspirate air bubbles/micro-clots, and straighten wrist flexion [@saugel_2020_art].
+3. **Verify NIBP Cuff Sizing & Distal Perfusion:** Confirm the NIBP cuff bladder covers $40\%$ of mid-arm circumference in width and $80\%$ in length; inspect capillary refill time (CRT), warmth, and color of the fingers distal to any radial arterial line [@hernandez_2019].
+4. **Individualize Alarm Thresholds:** Co-round patient-specific limits with the bedside nurse to suppress nuisance alerts while keeping critical hypoxia, arrhythmia, and disconnection alarms loud and audible.
+
+### Protocol 2: Standardized WSACS Kron Bladder IAP Measurement (Low-Cost Indonesian Adaptation)
+
+In Indonesian Type B/C ICUs without commercial IAP transducer kits, the Kron method can be executed accurately for under Rp 15,000 using a **3-way stopcock, a $25\text{ mL}$ sterile syringe, sterile $0.9\%$ NaCl, and a sterile IV extension tube taped vertically to a centimeter ruler** [@kirkpatrick_2013_wsacs; @malbrain_2020]:
+1. Lay the patient completely **supine ($0^\circ$)** and ensure abdominal wall relaxation.
+2. Empty the bladder completely through the indwelling Foley catheter and clamp the drainage tubing distal to the sampling port.
+3. Instill **no more than $25\text{ mL}$ of sterile $0.9\%$ NaCl** into the bladder via the 3-way stopcock.
+4. Wait **$30\text{--}60\text{ seconds}$** to allow reflex detrusor contraction to subside.
+5. Align the "0 cm" mark of the vertical fluid column (or pressure transducer) to the **mid-axillary line at the level of the iliac crest**, open the stopcock to the fluid column, and read the meniscus height strictly at **end-expiration** (dividing $\text{cmH}_2\text{O}$ by **$1.36$** to obtain $\text{mmHg}$).
+6. Immediately **unclamp the Foley catheter** and subtract $25\text{ mL}$ from the hourly urine output record!
+
+### Protocol 3: Detecting and Resolving the Radial-to-Femoral Arterial Gradient
+
+In vasodilatory septic shock treated with high-dose norepinephrine ($>0.3\text{--}0.5\ \mu\text{g/kg/min}$) or severe peripheral vasospasm/hypothermia, intense constriction of muscular distal arteries causes the **radial arterial line to underestimate central aortic MAP by $10\text{--}25\text{ mmHg}$** [@kim_2013_radial; @marino]. Whenever a patient on escalating vasopressors displays a radial $\text{MAP} < 60\text{ mmHg}$ despite warm extremities, brisk CRT ($<2\text{ s}$), preserved urine output, or a **brachial oscillometric NIBP MAP $\ge 10\text{ mmHg}$ higher** than the radial line, verify damping and **place a femoral arterial catheter** immediately to capture central aortic pressure accurately and halt toxic catecholamine escalation [@kim_2013_radial].
+
+### Protocol 4: Mandatory Capnography and BIS-Guided Paralysis Safety
+
+- **Continuous Waveform Capnography:** Mandatory immediately after every endotracheal intubation (5--6 consistent rectangular waveforms remain the gold standard confirming tracheal placement, preventing fatal esophageal intubation [@cook_2011_nap4]), throughout invasive ventilation, during procedural sedation, and during every CPR resuscitation.
+- **Processed EEG / BIS During Neuromuscular Blockade:** Whenever a critically ill ARDS or status asthmaticus patient receives a continuous neuromuscular blocking agent (NMBA; e.g., atracurium, rocuronium, cisatracurium), clinical sedation scales (RASS) are completely abolished. Apply a frontal **BIS sensor (target $40\text{--}60$)** alongside verified deep analgesia/sedation infusions to prevent catastrophic **accidental awareness under paralysis**.
+
+## Complex Monitoring Traps, Special Populations, and Indonesian ICU Pitfalls {#sec-mon-pitfalls}
+
+### The Saturation Gap: Carboxyhemoglobin vs. Methemoglobinemia
+
+Whenever a patient's clinical cyanosis or smoke exposure clashes with the bedside pulse oximeter, evaluate the **Saturation Gap**—a difference exceeding **$5\%$** between the $\text{SaO}_2$ *calculated* by a standard blood-gas analyzer (from dissolved $\text{PaO}_2$ using the normal oxyhemoglobin curve) and the $\text{SpO}_2$ or *directly measured* fractional oxyhemoglobin ($\text{FO}_2\text{Hb}$) on a **multi-wavelength co-oximeter** [@marino; @PK_2018]:
+- **Carbon monoxide poisoning:** $\text{SpO}_2$ reads **$98\%\text{--}100\%$**, $\text{PaO}_2$ is normal, calculated $\text{SaO}_2$ is normal, **but co-oximetry reveals high COHb ($>10\%\text{--}20\%$) and low true $\text{FO}_2\text{Hb}$**. Treatment: immediate $100\%$ $\text{FiO}_2$ (and hyperbaric oxygen for coma, ischemia, or pregnancy).
+- **Methemoglobinemia** (triggered by dapsone, topical benzocaine/lidocaine sprays, nitrates, aniline dyes, or sulfa drugs): $\text{SpO}_2$ locks at **$\sim 85\%$**, $\text{PaO}_2$ is normal or supernormal ($>200\text{ mmHg}$ on $\text{O}_2$), blood appears **dark chocolate-brown** that does not turn red on air exposure, and co-oximetry confirms **MetHb $>15\%\text{--}20\%$**. Treatment: **intravenous methylene blue $1\text{--}2\text{ mg/kg}$ over $5\text{ minutes}$** (contraindicated in severe G6PD deficiency -> use high-dose IV ascorbic acid instead) [@harrison_2022].
+
+### Dark Skin Pigmentation Bias and High-PEEP / Spontaneous CVP Distortion
+
+Because pulse oximeters systematically overestimate true arterial saturation in darkly pigmented patients—especially in the $88\%\text{--}92\%$ range [@sjoding_2020]—maintain a conservative safety margin ($\text{SpO}_2\ 92\%\text{--}96\%$ in non-hypercapnic patients) and obtain an arterial blood gas whenever work of breathing or lactate worsens despite "acceptable" oximetry. Similarly, when interpreting CVP or PAWP, never read the monitor's automated 10-second mean during vigorous spontaneous breathing (deep negative inspiratory swings drag digital mean CVP falsely downward) or positive-pressure inspiration (high PEEP pushes mean CVP upward); freeze the tracing and measure strictly at **end-expiration** [@marino].
+
+### Iatrogenic Phlebotomy Anemia in the ICU
+
+Critically ill patients lose an average of **$40\text{--}70\text{ mL}$ of blood per day** to routine daily CBCs, chemistry panels, coagulation tests, and discarded line-draw waste—accumulating nearly $1\text{ unit}$ of packed red blood cells lost every week and driving unnecessary transfusions [@carson_2023; @siegal_2023_stratus]. Adopting **small-volume (pediatric/microtainer) blood collection tubes**—proven in the landmark **STRATUS cluster-randomized trial (*JAMA* 2023)** to significantly cut ICU RBC transfusions without compromising laboratory accuracy—combined with closed arterial blood-conservation loops and banning "daily routine standing lab orders" eliminates this preventable harm [@siegal_2023_stratus].
+
+### Five Everyday ICU Monitoring Pitfalls in Indonesian Hospitals
+
+1. **Escalating norepinephrine to $0.8\ \mu\text{g/kg/min}$ for a dropped or elevated radial transducer / radial vasospasm:** Hanging the transducer $20\text{ cm}$ above the chest produces a $-14.7\text{ mmHg}$ false hypotension, while radial vasospasm hides a normal central aortic pressure—always re-level, flush, and compare against brachial NIBP or a femoral A-line [@kim_2013_radial].
+2. **Panicking over $\text{SpO}_2\ 85\%$ in methemoglobinemia or trusting $\text{SpO}_2\ 99\%$ in fire victims:** Failing to inspect blood color and order co-oximetry delays life-saving methylene blue or $100\%$ oxygen therapy.
+3. **Instilling $100\text{ mL}$ of saline into the bladder for IAP measurement:** Triggers intense detrusor wall tension, producing false-positive values $>25\text{ mmHg}$ and risking unnecessary decompressive laparotomy [@kirkpatrick_2013_wsacs].
+4. **Treating an underdamped arterial "whip" spike ($\text{SBP}\ 195/75$, $\text{MAP}\ 102$) with IV nicardipine:** Always run a 1-second square-wave test and focus on MAP before infusing vasodilators.
+5. **Relying on axillary thermometers in severe sepsis/hypothermia or silencing "annoying" ICU alarms:** Axillary probes under-read core temperature by $1\text{--}2^\circ\text{C}$ during shock vasoconstriction, while muting critical alarm volume leads directly to unwitnessed hypoxic or arrhythmic arrests [@marino].
+
+## ICU Monitoring Hardware Matrix, Maintenance Cadence, and Dual-Coding Mnemonics {#sec-mon-hardware}
+
+Bridging tertiary ICU capability with Indonesian Type C/B hospital budgets requires knowing which low-cost bedside adaptations match high-end technology (@tbl-monitoring-hardware).
+
+| Monitoring Modality / Hardware | Clinical Safety Role | Type C District ICU / HCU Reality | Type B / Type A Referral ICU Standard | Calibration & Maintenance Cadence |
+| :--- | :--- | :--- | :--- | :--- |
+| **$\text{SpO}_2$ Sensor & Co-Oximeter** | Continuous oxygenation + PI + dyshemoglobin detection | Standard finger/ear clip $\text{SpO}_2$; send ABG to central lab if MetHb/COHb suspected | Masimo/Nellcor low-perfusion sensors + bedside **co-oximetry ABG analyzer** | Rotate probe site q4h (prevent pressure burn); verify crisp pleth wave |
+| **Capnography Module ($\text{EtCO}_2$)** | ETT confirmation, disconnect alert, bronchospasm, ROSC | Portable **sidestream** capnograph (prioritize for all intubations & CPR!) | Continuous mainstream/sidestream $\text{EtCO}_2$ module at every ventilator bed | Zero/calibrate per manufacturer; clear sidestream water traps qShift |
+| **NIBP Cuffs & 5-Lead ECG** | Accurate oscillometric MAP; Lead II rhythm + V5 ischemia | Often only 1 adult cuff per bed -> **stock large bariatric & small adult cuffs!** | Full cuff range + 5-lead telemetry + automated QTcF & ST-trend monitoring | Prep skin & swap ECG electrodes **daily**; inspect cuff arm for skin tears |
+| **Core Temp & Small-Volume Lab Tubes** | Accurate sepsis/TTM temp; curbs iatrogenic anemia | Rectal/esophageal probe (avoid axillary in shock); pediatric small-volume tubes | Continuous bladder-catheter thermistor + closed arterial waste-return loop | Verify core temp q1--4h; audit daily lab necessity on rounds |
+| **Arterial Line & CVP Transducer Kit** | Beat-to-beat MAP, PPV, radial/femoral check, CVP waves | Standard radial A-line + single transducer + $300\text{ mmHg}$ pressure bag | Dual transducer (A-line + CVP) + laser level + radial-to-femoral protocol | Re-level to phlebostatic axis, re-zero, & **square-wave test q8h** |
+| **Kron Bladder IAP Kit** | Quantifies IAH ($\ge 12$) & ACS ($>20$) + APP ($\ge 60$) | **DIY sterile 3-way stopcock + $25\text{ mL}$ syringe + vertical $\text{cmH}_2\text{O}$ ruler (<Rp15k)** | Pre-assembled closed AbViser/Kron pressure-transducer IAP system | Measure q4--6h in high-risk trauma/pancreatitis; **strictly $\le 25\text{ mL}$** |
+| **Advanced CO & Neuromonitoring** | EVLW/PVPI (PiCCO), ICP/CPP, ONSD, NPi, & BIS | **Bedside POCUS (cardiac VTI + ONSD $3\text{ mm}$ behind retina)** — high value, zero extra cost! | PiCCO/EV1000, Swan--Ganz, EVD/ICP monitor, automated pupilometer, & BIS | Recalibrate PiCCO q8h; zero ICP at **tragus**; run BIS continuously on NMBA |
+
+: Multimodal ICU Monitoring Hardware Matrix, Indonesian Hospital Tier Adaptations, and Calibration Cadence [@marino; @saugel_2020_art; @kirkpatrick_2013_wsacs; @dubourg_2011; @siegal_2023_stratus]. {#tbl-monitoring-hardware .striped .hover tbl-colwidths="[18,22,22,22,16]"}
+
+### Dual-Coding Master Mnemonics
+
+::: {.callout-tip title="Visual Mnemonic 1: The Carbon-Monoxide Liar vs. The 85% Chocolate Magnet (SpO2 Artifacts)"}
+Picture two tricksters sitting on the pulse oximeter finger clip: **Carbon Monoxide (COHb)** wears a bright red oxyhemoglobin disguise and smiles **"99%!"** while the patient suffocates in smoke; **Methemoglobin (MetHb)** turns the arterial blood **dark chocolate brown** and locks the monitor needle onto a giant **"85% Magnet"** that refuses to budge even on $100\%$ oxygen until **Methylene Blue** breaks the spell.
 :::
 
-##### SOFA Score
+::: {.callout-tip title="Visual Mnemonic 2: The Square-Wave Zoo (Capnography Waveform Decoder)"}
+Walk through the capnography zoo on every ventilated breath: a healthy breath is a **crisp green brick** (4-phase square wave); a **Shark-Fin** cutting upward means tight airways (*bronchospasm/COPD/plugged ETT*); a **bite notch (Curare Cleft)** chewed out of the roof means the paralyzed patient is waking up to breathe; and a sudden **Flat Dead Road ($0\text{ mmHg}$)** screams **extubation, disconnect, or cardiac arrest**—act 60 seconds before $\text{SpO}_2$ even flinches!
+:::
 
-Includes 6 organ systems, with each graded 0 to 4 according to the degree of dysfunction. Increased score correlate with mortality and can be evaluated repeatedly [@harrison_2022].
+::: {.callout-tip title="Visual Mnemonic 3: Drop 10 cm, Gain 7.4; Whip High, Bubble Flat (Arterial Line Physics)"}
+Imagine the arterial transducer riding an elevator beside the patient's chest (**phlebostatic axis, ICS 4 mid-axilla**): if the transducer **drops $10\text{ cm}$ down**, gravity piles **$+7.4\text{ mmHg}$** of false pressure on top of the screen (hiding shock!); if it **rises $10\text{ cm}$ up**, it steals **$-7.4\text{ mmHg}$** (tricking you into cranking norepinephrine!). On the fast-flush test, a **cracking whip** ($>2$ wild spikes = *underdamped*) exaggerates SBP upward, while an **air bubble pillow** ($0$ bounce = *overdamped*) squashes SBP downward.
+:::
 
-A derivation, the qSOFA or quick SOFA intented to screen patients for srisk of poor outcomes from sepsis. It is not intended for sepsis diagnostic screening tool, but in it often used as such in resources poor area. qSOFA used for bedside evaluation that may identify patient with suspected infection who are at greater risk for a poor outcome outside the ICU. The score range from 0 to 3 points in each three category including blood preasure, respiratory rate and mental status. Poor outcimes predicted if there at least 2 clinical criteria: (1) respiratory rate $\geq$ 22/min, altered mental status, or systolic BP $\le$ 100 mmhg.
+::: {.callout-tip title="Visual Mnemonic 4: Cannon 'a' Bangs the Shut Door, Giant 'v' Floods Back, Tamponade Steals 'y' (CVP Waves)"}
+Visualize the right atrium as a room with a tricuspid door: when the atrium contracts against a **slammed-shut door** (AV dissociation in complete heart block or VT), a **Cannon a-wave** shoots up; when the door is blown wide open (**severe TR**), systolic blood floods backward into a **Giant c--v wave**; and when pericardial fluid squeezes the outside walls (**tamponade**), blood cannot empty into the ventricle—**stealing the y-descent** completely!
+:::
 
-```{r}
-#| echo: false
-#| output: false
+::: {.callout-tip title="Visual Mnemonic 5: Twenty-Five Milliliters Flat, P2 Beats P1 Means Brain Out of Room (Compartment Pressures)"}
+Lock two compartment rules together: for the **abdomen (Kron IAP)**, lay the patient **flat ($0^\circ$)**, squirt **no more than $25\text{ mL}$** saline, zero at the **iliac crest**, divide $\text{cmH}_2\text{O}$ by **$1.36$**, and defend **$\text{APP} \ge 60\text{ mmHg}$**. For the **skull (ICP)**, zero at the **ear (tragus)** and watch the three mountain peaks—the moment the middle peak **$P_2$ grows taller than $P_1$**, the brain's compliance buffer is **gone**, even if the ICP number is still only $17\text{ mmHg}$!
+:::
 
-library(googlesheets4)
-library(gt)
-library(DiagrammeR)
+## Landmark Monitoring Studies, Key Controversies, and Algorithmic Pathways {#sec-mon-evidence}
 
-googlesheets4::gs4_deauth()
+Bedside monitoring practice is anchored by landmark diagnostic, physiological, and pragmatic clinical trials (@tbl-landmark-monitoring).
 
-sofa <- read_sheet("https://docs.google.com/spreadsheets/d/1X1v0OOdzwSVROfs8C8JMvcjdi0EUFy9cQGwfcwFLuqE/edit#gid=0", sheet = 1)
+| Landmark Study / Guideline | Design & Scope | Key Quantitative Finding | Direct Impact on ICU Practice |
+| :--- | :--- | :--- | :--- |
+| **Sjoding et al. (*NEJM* 2020)** [@sjoding_2020] | Multicenter paired $\text{SpO}_2$--ABG cohort ($>48{,}000$ pairs) | Occult hypoxemia ($\text{SaO}_2 < 88\%$ despite $\text{SpO}_2\ 92\%\text{--}96\%$) was **$3\times$ more frequent** in Black vs. White patients ($11.7\%$ vs. $3.6\%$) | Maintain safe $\text{SpO}_2$ buffer ($92\%\text{--}96\%$) & verify ABG in darkly pigmented sick hosts |
+| **NAP4 UK Airway Audit** [@cook_2011_nap4] | National prospective registry of major ICU/OR airway events | Absence or misinterpretation of **continuous waveform capnography** contributed to $>70\%$ of ICU airway deaths | Mandates continuous $\text{EtCO}_2$ on every intubated & ventilator-dependent ICU patient |
+| **Kim et al. (*Intensive Care Med* 2013)** [@kim_2013_radial] | Prospective septic-shock paired arterial monitoring study | High-dose vasopressors caused a **radial-to-femoral MAP gradient $>10\text{ mmHg}$** in $\sim 27\%$ of septic shock patients | Switch to femoral arterial line when radial MAP disagrees with perfusion on high NE |
+| **WSACS 2013 Consensus** [@kirkpatrick_2013_wsacs] | International multidisciplinary IAH/ACS guideline | Standardizes bladder IAP (**$\le 25\text{ mL}$ NaCl**, supine, mid-axillary zero, end-expiration); defines IAH $\ge 12$, ACS $>20$ + organ failure, $\text{APP} \ge 60$ | Eliminates false-positive ACS from $50\text{--}100\text{ mL}$ over-instillation |
+| **Dubourg et al. (*Intensive Care Med* 2011)** [@dubourg_2011] | Systematic review & meta-analysis of ocular POCUS | **ONSD ultrasound** ($3\text{ mm}$ behind retina, cutoff $\sim 5.0\text{--}5.7\text{ mm}$) detects raised ICP with pooled **sensitivity $90\%$, specificity $85\%$** | High-value non-invasive ICP screen in Indonesian ICUs lacking invasive bolts |
+| **Marik et al. (*Chest* 2008) & ESICM Consensus** [@marik_2008; @cecconi_2014_esicm] | Meta-analysis ($24$ studies) & ESICM hemodynamic guidelines | Static CVP fails to predict fluid responsiveness (AUC $0.56$); prioritize **dynamic indices (PPV/PLR)**, CRT, & echocardiography | Shifts CVP from fluid target to **waveform & venous-congestion safety ceiling** |
+| **STRATUS Trial (*JAMA* 2023)** [@siegal_2023_stratus] | Stepped-wedge cluster RCT (25 ICUs, $27{,}411$ patients) | Switching to **small-volume blood collection tubes** significantly reduced RBC transfusions ($-7.24$ units per $100$ patients) with negligible specimen rejection | Immediate, low-cost intervention to curb iatrogenic ICU phlebotomy anemia |
 
-sofa_tbl <- 
-  gt(sofa) |> 
-  tab_header(
-    title = "Calculation of SOFA Score"
-  ) |>
-  tab_spanner(
-    label = "Score",
-    columns = c("0","1","2","3","4")
-  ) |>
-  opt_row_striping() |>                 # Menambahkan warna selang-seling pada baris
-  tab_options(
-    table.width = pct(100),             # Memperlebar tabel memenuhi halaman
-    data_row.padding = px(12)           # Memberi ruang napas (spasi) antar teks di dalam sel
-  ) |>
-  cols_align(align = "center", columns = c("0","1","2","3","4"))
+: Landmark Studies and International Consensus Standards Governing Multimodal ICU Monitoring. {#tbl-landmark-monitoring .striped .hover tbl-colwidths="[22,22,32,24]"}
+
+### Four Active Controversies in ICU Multimodal Monitoring
+
+**Routine Invasive Arterial Line vs. Oscillometric NIBP in Early Low-Dose Shock.** Historically, every patient initiated on norepinephrine received an immediate radial arterial catheter. However, contemporary clinical trials (such as the French multicenter **EVERDAC** strategy evaluating non-invasive vs. early invasive arterial pressure monitoring in early shock) highlight that **properly sized oscillometric NIBP measures MAP accurately** in hemodynamically stabilizing patients on low, steady vasopressor doses without arterial ischemia or bloodstream infection risk [@saugel_2020_art]. Invasive arterial lines remain essential for **rapidly fluctuating shock, high-dose/escalating vasopressors, severe arrhythmia (where NIBP fails), tight neuro-ICU blood pressure targets, or frequent serial ABGs**.
+
+**Pulmonary Artery Catheter (*Swan--Ganz*) vs. PiCCO vs. Serial POCUS Echocardiography.** Routine pulmonary artery catheterization fell out of favor in general sepsis and ARDS after randomized trials showed no survival advantage over less invasive monitoring, yet PACs retain clear niche value in **refractory cardiogenic shock, severe pulmonary hypertension, right ventricular failure, and mechanical circulatory support** [@cecconi_2014_esicm]. For general medical ICUs in Indonesia, **serial bedside POCUS echocardiography (LVOT VTI, RV/LV ratio, lung B-lines, VExUS) paired with calibrated arterial PPV/PLR** delivers $90\%$ of actionable hemodynamic insight at a fraction of PiCCO or Swan--Ganz disposable costs [@soni_2019; @lichtenstein_2015].
+
+**Processed EEG / BIS Monitoring in Non-Paralyzed ICU Patients.** While BIS (target $40\text{--}60$) provides vital protection against silent awareness during continuous **neuromuscular blockade**, its routine use in *non-paralyzed* ICU patients remains controversial: facial EMG tension, shivering, and delirium frequently push BIS values artificially high despite deep sedation, making validated bedside clinical scales (**RASS and CPOT**) strictly superior whenever the patient can move.
+
+**Transfusion-Sparing Phlebotomy Reform vs. "Defensive Daily Lab Panels."** Despite high-certainty evidence from the **STRATUS trial (*JAMA* 2023)** proving that small-volume tubes safely prevent ICU anemia and transfusions [@siegal_2023_stratus; @carson_2023], hospital culture still drives automatic "daily 05:00 AM CBC/BMP/ABG" orders on stable patients. Shifting ICU culture toward **indication-only lab ordering** paired with microtainer tubes preserves hemoglobin, cuts BPJS laboratory expenditure, and reduces sleep disruption simultaneously.
+
+### Four Algorithmic Bedside Monitoring Pathways
+
+The four operational flowcharts below summarize bedside calibration and troubleshooting for arterial lines (@fig-alg-aline-calibrate), capnography decoding (@fig-alg-capnography-decode), pulse oximetry vs. co-oximetry (@fig-alg-spo2-coox), and organ-specific CVP/IAP/ICP pressure interpretation (@fig-alg-organ-pressures).
+
+```{mermaid}
+%%| label: fig-alg-aline-calibrate
+%%| fig-cap: "Algorithm 1 — Arterial Line Leveling, Square-Wave Damping Troubleshooting, and Radial-to-Femoral Gradient Gate."
+flowchart LR
+  A["Arterial Line Value<br/>Doubt or Shift Start"] --> B["Level at Phlebostatic<br/>ICS 4 Mid-Axilla & Zero<br/>Verify 300 mmHg Bag"]
+  B --> C["Fast-Flush Square-Wave<br/>Count Oscillations"]
+  C -- "1-2 Crisp Bounces" --> D["Optimal Damping<br/>If High NE + Low MAP<br/>Check Brachial / Femoral"]
+  C -- ">2 Spikes Underdamped" --> E["Whip Artifact = High SBP<br/>Shorten Tubing / Use MAP"]
+  C -- "0 Bounce Overdamped" --> F["Flush Clot or Bubbles<br/>Unkink Wrist / Check Bag"]
 ```
 
-```{r}
-sofa_tbl
+```{mermaid}
+%%| label: fig-alg-capnography-decode
+%%| fig-cap: "Algorithm 2 — Continuous Waveform Capnography (EtCO2) Immediate Bedside Diagnostic Decoder."
+flowchart LR
+  A["Inspect Continuous<br/>EtCO2 Waveform<br/>in Ventilated Patient"] --> B{"Dominant Pattern?"}
+  B -- "Flat Line = 0" --> C["AIRWAY / ARREST CRISIS<br/>Check ETT / Disconnect<br/>Feel Carotid Pulse NOW"]
+  B -- "Shark-Fin Slope" --> D["Airway Obstruction<br/>Treat Bronchospasm / COPD<br/>Suction or Unkink ETT"]
+  B -- "Curare Cleft Dip" --> E["Spontaneous Effort<br/>Check Sedation / BIS<br/>Re-Dose NMBA if ARDS"]
+  B -- "Low Square + Wide Gap" --> F["PaCO2 - EtCO2 >> 5<br/>Rule Out Massive PE<br/>or Acute Low CO Shock"]
 ```
 
-##### APACHE Score
-
-SLightly more complicated than SOFA Score. (updated later)
-
-### Shock
-
-### Initial Evaluation
-
-shock is a multisystem end-organ hypoperfusion. The resulting hypoperfusion followed by tissue hypoxia with accompanying lactic acidosis. Clinical Indicator:
-
-1.  Reduced MAP
-2.  Tachycardia
-3.  Tachypnea
-4.  Cool Skin and Extremities
-5.  Acute Altered mental Status
-6.  Oliguria
-
-Reduced MAP could be the product of decreased cardiac output and/or systemic vascular resistance (SVR). Thus every shock patients should be evaluated for adequacy of cardiac output. Sign of diminished cardiac output includes (Cold Shock):
-
-- A narrow pulse preassure (SBP - DBP), marker of stroke volume
-- Cool extremities and delayed capillary refill time (COLD SHOCK). Palpate proximal extremities (eg Thigh) rather than distal extremities to determine relative "coolness" as peripheral artery disease may always have cool distal extremities.
-
-Contrary, there are sign of increased cardiac output (Warm Shock), that may results from decreased SVR:
-
-- A widened pulse pressure (particularly reduced DBP)
-- Warm extremities with bounding pulse,
-- Rapid capillary refill time
-
-If reduced cardiac output found, then conduct assesment of volume status.
-
-- History suggesting fluid loss or hemmorhage
-- Reduced JVP
-- Straight leg raise or fluid challange
-- USG Marker: inferior vena cava collapse, left ventricular stroke volume
-
-reduced cardiac function with increased intravascular volume - S3 or S4 gallop - JVP increased - Extremity Edema - Crackles on lung auscultation - Chest Xray show cardiomegaly, widening vascular pedicle, kerley B lines, pulmonary edema. - ECG: ischemic with or withour chest pain.
-
-If sign of increased cardiac output found, conduct search for cause of reduced SVR.
-
-- Sepsis
-- Liver Failure
-- Severe Pancreatitis
-- Adrenal Insufficiency
-- Burns
-- Trauma
-- Anaphylaxis
-- Thyrotoxicosis
-- Peripheral AV shunts
-
-The need for arterial line and CVC - if shock prolonged and doest resolve with proper fluid resuscitation and vasoactive agent.
-
-Initial evaluation followed with early aggresive targeted resuscitation improve survival. If initial bedside evaluation yield confounding data, objective assesment with USG/Echo needed (look @fig-shockalgorithm).
-
-#### The need for Mechanical Ventilation
-
-Always asses the ability of a patient to protect his or her airway and to maintain adequate gas exhange. Early intubation or mechanical ventilation often required for two main reasons:
-
-1.  Acute hypoxemic respiratory failure.
-
-It may occurs in cardiogenic shock and pulmonary edema, septic shock with pneumonia or acute respiratory distress syndrome (ARDS).
-
-2.  Ventilatory failure
-
-Often occurs as a consquence of an increased load on the respiratory system in the form of acute metabolic acidosis or decreased lung compliance.
-
-Also in shock, a large percentage of CO need for respiratory muscle (10 folds), lactic acid production from inefficient respiratory muscle activity presents an additional ventilatory load. Ventilatory supports relieve work of breathing and allow redistribution of limited CO to other vital organ.\
-Sign of respiratory distress:
-
-- inability to speak full sentences,
-- accessory muscle activity
-- paradoxical abdominal muscle activity
-- extreme tachypnea (\>40 breath/min)
-
-After intubation and mechanical ventilation, declines in MAP frequently seen. The reasons:
-
-1.  Impended Venous Return from positive pressure ventilation (PPV)
-2.  reduced endogenous catecholamine secretion once stress associated with respiratory failures abates
-3.  Actions of drugs used in endotracheal intubation.
-4.  Right heart failure patients or preexisting pulmonary hypertension, due to increased right ventricula afterload due to PPV.
-
-Many patients may be fluid responsive. Therefore, fluid administration and vasopressor support might needed before intubation.
-
-```{r}
-#| fig-cap: "Approach to the patient in shock"
-#| echo: false
-#| output: false
-
-a <- node_aes(color = "White", shape = "rectangle", fixedsize = FALSE)
-
-approach_shock <-
-  create_graph() %>%
-  add_node(label = "Shock", node_aes = a) %>%
-  add_node(label = "Cold, clammy extremities", node_aes = a) %>%
-  add_node(label = "Warm, bounding pulse",node_aes = a) %>%
-  add_edge(from = 1, to = 2) %>%
-  add_edge(from = 1, to = 3) %>%
-  add_node(label = "Low Cardiac Output", node_aes = a) %>%
-  add_node(label = "High Cardiac Output", node_aes = a) %>%
-  add_edge(from = 2, to = 4) %>%
-  add_edge(from = 3, to = 5) %>%
-  add_node(label = "JVP Increased, crackles",node_aes = a) %>%
-  add_node(label = "JVP decrease, orthostasis",node_aes = a) %>%
-  add_edge(from = 4, to = 6) %>%
-  add_edge(from = 4, to = 7) %>% 
-  add_node(label = "Heart is full/cardiogenic shock", node_aes = a) %>%
-  add_node(label = "Evaluate for Ischemia", node_aes = a) %>%
-  add_node(label = "Consider Echo, Invasive monitoring", node_aes = a) %>%
-  add_node(label = "Inotropes, Afterload Reduction", node_aes = a) %>%
-  add_edge(from = 6, to = 8) %>%
-  add_edge(from = 8, to = 9) %>%
-  add_edge(from = 9, to = 10) %>%
-  add_edge(from = 10, to = 11) %>%
-  add_node(label = "Septic Shock, Liver Failure", node_aes = a) %>%
-  add_edge(from = 5, to = 12) %>%
-  add_node(label = "Antibiotics, Aggresive Resuscitation", node_aes = a) %>%
-  add_edge(from = 12, to = 13) %>%
-  add_node(label = "Heart is Empty/hypovolemic shock", node_aes = a) %>%
-  add_edge(from = 7, to = 14) %>%
-  add_node(label = "IV fluids", node_aes = a) %>%
-  add_edge(from = 14, to = 15) %>%
-  add_node(label = "No improvement??", node_aes = a) %>%
-  add_edge(from = 15, to = 16) %>%
-  add_node(label = "What does not fit??", node_aes = a) %>%
-  add_edge(from = 16, to = 17) %>%
-  add_node(label = "Adrenal Crisis, right heart syndrome, pericardial disease", node_aes = a) %>%
-  add_edge(from = 17, to = 18) %>%
-  add_node(label = "Consider Echocardiogram, Invasive monitoring", node_aes = a) %>%
-  add_edge(from = 18, to = 19) %>%
-  add_node(label = "May Convert to", node_aes = a) %>%
-  add_edge(from = 15, to = 20) %>%
-  add_edge(from = 20, to = 5)
-  
-render_graph(approach_shock)
+```{mermaid}
+%%| label: fig-alg-spo2-coox
+%%| fig-cap: "Algorithm 3 — Pulse Oximetry Hypoxemia Verification and Dyshemoglobin Co-Oximetry Gate."
+flowchart LR
+  A["Abnormal SpO2 or<br/>Clinical-Monitor<br/>Discordance"] --> B["Verify Pleth Wave & PI<br/>Check Warmth / Polish /<br/>Probe Site / Dark Skin"]
+  B -- "Poor Pleth / PI < 0.4" --> C["Switch to Ear / Forehead<br/>Warm Limb & Re-Check<br/>Draw ABG if Unstable"]
+  B -- "Good Pleth + Paradox" --> D["Order Co-Oximetry ABG<br/>Compare SaO2 vs SpO2<br/>Screen Sat Gap > 5%"]
+  D --> E["COHb High -> 100% O2<br/>MetHb ~85% -> Meth Blue<br/>True Hypoxemia -> Treat"]
 ```
 
-```{r}
-#| label: fig-shockalgorithm
-#| fig-cap: "Approach to Shock"
-#| fig-cap-location: bottom
-#| fig-align: center
-#| fig-width: 4
-
-DiagrammeR::grViz("digraph {
-  
-graph[layout = dot, rankdir = TB, fontsize = 10]
-
-node[shape = rectangle]
-
-a [label = 'Shock']
-b [label = 'Cold, clammy extremities']
-c [label = 'Warm, bounding pulse']
-d [label = 'Low cardiac output']
-e [label = 'JVP Increased, crackles']
-f [label = 'JVP decrease, orthostasis']
-g [label = 'Heart is full/cardiogenic shock']
-h [label = 'Evaluate for MI']
-i [label = 'Consider Echo, invasive monitoring']
-j [label = 'Inotropes, afterload reduction']
-k [label = 'High Cardiac Output']
-l [label = 'Septic shock, liver failure']
-m [label = 'Antibiotics, aggresive resuscitation']
-n [label = 'Heart is Empty/Hypovolemic shock']
-o [label = 'IV fluids']
-p [label = 'no improvement??']
-q [label = 'What does not fit??']
-r [label = 'Adrenal crisis, right heart syndrome, pericardial disease']
-s [label = 'Consider echo, invasive monitoring']
-t [label = 'May convert to']
-
-a -> b 
-a -> c
-b -> d
-d -> e
-d -> f
-e -> g
-g -> h
-h -> i
-i -> j
-c -> k
-k -> l
-l -> m
-f -> n
-n -> o
-o -> p
-p -> q
-q -> r
-r -> s
-o -> t
-t -> k
-
-
-}")
+```{mermaid}
+%%| label: fig-alg-organ-pressures
+%%| fig-cap: "Algorithm 4 — Organ-Specific Pressure Monitoring Gate: CVP Waveforms, WSACS Kron IAP, and ICP Compliance."
+flowchart LR
+  A["Organ Pressure Audit<br/>Read Strictly at<br/>End-Expiration"] --> B["CVP Waveform<br/>Cannon a = CHB/VT<br/>Giant v = TR / No y = Tamp"]
+  A --> C["Kron Bladder IAP<br/>Supine + <= 25 mL NaCl<br/>IAP > 20 + Organ Fail = ACS"]
+  A --> D["ICP / ONSD / BIS<br/>Zero at Tragus / P2 > P1<br/>ONSD > 5.0-5.7 = High ICP"]
 ```
 
-### Respiratory Failure
+## Clinical Synthesis, Bedside Cases, Safety Checklist, and Board Review {#sec-mon-synthesis}
 
-Respiratory failure mechanistically on the basis of pathophysiology can be categorized onto:
+### Five Bedside Clinical Vignettes
 
-##### Type 1: Acute Hypoxemic Respiratory Failure
+::: {.callout-tip title="Case 1 — The Hidden Radial-to-Femoral Gradient Driving Toxic Vasopressor Escalation" collapse="true"}
+**Vignette:** A 64-year-old man with perforated-appendicitis septic shock is on ICU Day 2 receiving norepinephrine at $0.45\ \mu\text{g/kg/min}$ plus vasopressin $0.03\text{ units/min}$. His right radial arterial line reads $72/44\text{ mmHg}$ ($\text{MAP}\ 53\text{ mmHg}$), prompting the night resident to push norepinephrine toward $0.65\ \mu\text{g/kg/min}$. However, the bedside nurse notes his feet are warm, capillary refill is $1.5\text{ seconds}$, urine output is $65\text{ mL/h}$, and a properly sized left brachial oscillometric NIBP cuff reads $108/66\text{ mmHg}$ ($\text{MAP}\ 80\text{ mmHg}$). Re-leveling and square-wave testing of the radial line show optimal damping.
 
-It occurs due to alveolar flooding, subsquent Ventilation-perfusion (VP) mismatch and intrapulmonary shunt physiology.
+**Monitoring Synthesis:** This is the classic **radial-to-femoral arterial pressure gradient** induced by intense peripheral $\alpha_1$-vasoconstriction in high-dose septic shock [@kim_2013_radial; @marino]. The radial artery underestimates true central aortic MAP by $20\text{--}27\text{ mmHg}$, exposing the patient to digital gangrene, mesenteric ischemia, and arrhythmias from unnecessary catecholamine escalation. **Correct management:** Insert an ultrasound-guided **femoral arterial catheter** immediately (which confirms central aortic $\text{MAP}\ 78\text{ mmHg}$), rapidly titrate norepinephrine down to target true $\text{MAP}\ 65\text{ mmHg}$, and remove the vasoconstricted radial line.
+:::
 
-Alveolar flooding occurs due:
+::: {.callout-tip title="Case 2 — The 5-Second Flat-Line Capnogram While SpO2 Still Reads 96%" collapse="true"}
+**Vignette:** Two minutes after an emergency endotracheal intubation in an agitated septic patient, the bedside nurse shifts the ventilator circuit while securing the tube tape. Suddenly, the continuous waveform capnograph drops from $38\text{ mmHg}$ to a **flat line at $0\text{ mmHg}$**. The pulse oximeter still reads **$\text{SpO}_2 = 96\%$**, so a trainee says, "The $\text{CO}_2$ sensor must be wet—let's wait a minute and check the saturation."
 
-- pulmonary edema, pulmonary edema further caused by:
-  - elevated pulmonary microvascular pressures (heart failure or fluid overload) or
-  - ARDS (low pressure pulmonary edema), defined as: acute onset ($\le$ 1 week) of bilateral opacities on chest imaging that are not fully explained by cardiac failure or fluid overload and ventilation perfusion mismatch, and shunt physiology that require positive end-expiratory pressure (PEEP)
-- lung injury
-- pneumonia
-- alveolar hemorrhage
+**Monitoring Synthesis:** Waiting for $\text{SpO}_2$ to fall after a sudden flat-line capnogram is a classic lethal error highlighted by the UK NAP4 airway audit [@cook_2011_nap4]. Because pre-oxygenated alveoli hold an oxygen reservoir and pulse oximetry carries a $30\text{--}60\text{ second}$ peripheral circulation lag, **$\text{SpO}_2$ remains deceptively normal long after ventilation has completely ceased**. A flat-line $\text{EtCO}_2 = 0$ demands immediate physical action within 5 seconds: verify circuit connection, check bilateral chest rise and palpable carotid pulse (ruling out cardiac arrest), and confirm ETT placement directly via laryngoscopy—re-intubating or bag-mask ventilating immediately if the tube slipped into the esophagus.
+:::
 
-Type 1 RF occurs in sepsis, gastric aspiration, pneumonia, covid-19, near drowning, multiple blood transfusion & pancreatitis.
+::: {.callout-tip title="Case 3 — Refractory 85% SpO2 and Dark Chocolate Arterial Blood" collapse="true"}
+**Vignette:** A 38-year-old man receiving dapsone (and recently sprayed with topical benzocaine prior to transesophageal echocardiography) develops acute slate-gray cyanosis and mild dyspnea. His fingertip pulse oximeter reads **$\text{SpO}_2 = 85\%$** with a strong plethysmographic waveform and remains locked at $85\%$ despite $15\text{ L/min}$ non-rebreather oxygen. When an arterial blood gas is drawn, the blood appears **dark chocolate-brown**; standard ABG reports $\text{PaO}_2 = 280\text{ mmHg}$ and calculated $\text{SaO}_2 = 99\%$.
 
-###### General Treatment
+**Monitoring Synthesis:** A **saturation gap of $14\%$** ($99\% - 85\%$), $\text{SpO}_2$ locked at $\sim 85\%$ refractory to $100\%$ $\text{FiO}_2$, normal/high $\text{PaO}_2$, and chocolate-brown blood are pathognomonic for **acquired methemoglobinemia** [@marino; @harrison_2022]. Ferric MetHb absorbs $660\text{ nm}$ and $940\text{ nm}$ light equally ($R \to 1.0 \implies \text{SpO}_2 \approx 85\%$). **Correct management:** Confirm MetHb percentage via **multi-wavelength co-oximetry** (e.g., MetHb $32\%$), stop the offending oxidizing agent immediately, and administer **IV methylene blue $1\text{--}2\text{ mg/kg}$ over $5\text{ minutes}$** (expecting a transient paradoxical drop in $\text{SpO}_2$ during dye infusion followed by rapid clinical clearing; use IV ascorbic acid instead if G6PD-deficient).
+:::
 
-- Mechanical ventilation. Mechanical ventilation with high tidal volume (12 ml/kg ideal body weight) traditionally further injured the lung due to repeated alveoli overdistention and stretching. This is called ventilator induced volutrauma and even induce ARDS in patients without ARDS initialy. many studies point toward low tidal volume (6 ml/kg ideal body weight) improve survival.
+::: {.callout-tip title="Case 4 — False Abdominal Compartment Syndrome from 100 mL Bladder Instillation" collapse="true"}
+**Vignette:** A 51-year-old man with severe acute pancreatitis has moderate abdominal distension and $\text{MAP} = 76\text{ mmHg}$. A rotating resident measures bladder IAP by injecting **$100\text{ mL}$ of saline** into the Foley catheter with the head of bed still elevated at $35^\circ$ and records an IAP of $26\text{ mmHg}$ immediately after injection. He calls general surgery for emergent decompressive laparotomy for abdominal compartment syndrome.
 
-  reproduce Figure of Preassure volume relathionsip!!!
+**Monitoring Synthesis:** Three consecutive violations of the **WSACS Kron standard** created a severe false-positive IAP: instilling $100\text{ mL}$ (four times the $\le 25\text{ mL}$ ceiling) provoked active detrusor wall contraction, head elevation at $35^\circ$ added hydrostatic abdominal organ weight, and reading immediately skipped the mandatory $30\text{--}60\text{ second}$ relaxation pause [@kirkpatrick_2013_wsacs; @malbrain_2020]. **Correct management:** Cancel premature surgery; lay the patient completely supine ($0^\circ$), empty the bladder, instill **exactly $25\text{ mL}$ sterile $0.9\%$ NaCl**, wait $45\text{ seconds}$, zero at the mid-axillary iliac crest, and read at **end-expiration**—revealing a true IAP of $14\text{ mmHg}$ (Grade I IAH, $\text{APP} = 62\text{ mmHg}$), safely managed medically without laparotomy.
+:::
 
-- Prone positioning
+::: {.callout-tip title="Case 5 — Mean ICP 17 mmHg with Ominous P2 >> P1 Exhausted Compliance" collapse="true"}
+**Vignette:** A 33-year-old woman on Day 2 after severe traumatic brain injury has an external ventricular drain (EVD) leveled at the tragus. Her nurse calls rounds noting that mean ICP is "still normal at $17\text{ mmHg}$" ($\text{CPP}\ 68\text{ mmHg}$), yet the continuous ICP waveform morphology has shifted dramatically over the past 2 hours from $P_1 > P_2 > P_3$ to a towering rounded **$P_2$ wave nearly twice the height of $P_1$**.
 
-- Low CVP or low PCWP or fluid conservatice approach fluid conservative management to maintain low CVP or PCWP associated with fewer days with mechanical ventilation than fluid liberal approach in patients that who have been resuscitated from shock.
+**Monitoring Synthesis:** Focusing solely on the digital threshold ($\text{ICP} < 20\text{--}22\text{ mmHg}$) misses the inflection point of the Monro--Kellie pressure--volume curve. **$P_2 > P_1$ proves that intracranial compensatory reserve is exhausted**: even a tiny additional volume increment (coughing, suctioning, mild fever, or $2\text{ mmHg}$ rise in $\text{PaCO}_2$) can precipitate an explosive ICP spike $>35\text{ mmHg}$ and uncal herniation. **Correct management:** Act proactively *before* the crisis—verify $30^\circ$ midline head elevation without tight neck ETT ties, verify strict normothermia ($\le 37.5^\circ\text{C}$) and normocapnia ($\text{PaCO}_2\ 35\text{--}38\text{ mmHg}$), deepen analgesia/sedation, allow controlled CSF drainage via EVD, obtain repeat head CT if progressive, and stage hypertonic saline ($3\%$ or $23.4\%$) or mannitol at the bedside.
+:::
 
-##### Type 2 Respiratory Failure: Hypercapnic Respiratory Failure
+### 10-Domain Multimodal ICU Monitoring & Calibration Safety Checklist
 
-It is a consequence of alveolar hypoventilation and the results from inability to eliminate CO2 effectively. The cause categorized into:
+1. **Patient Before Monitor:** Touch and examine the patient first whenever any alarm rings; verify waveform quality before reacting to digits.
+2. **Pulse Oximetry Integrity:** Inspect crisp plethysmograph and PI ($>0.4\%\text{--}1.4\%$); order **co-oximetry ABG** immediately for smoke inhalation (COHb), refractory $\sim 85\%$ $\text{SpO}_2$ (MetHb), or darkly pigmented patients at risk of occult hypoxemia [@sjoding_2020].
+3. **Continuous Waveform Capnography:** Maintain $\text{EtCO}_2$ on every intubated patient; act in $<5\text{ s}$ on flat-line drops, decode shark-fin/curare clefts, and calculate $\text{PaCO}_2 - \text{EtCO}_2$ gaps ($>5\text{ mmHg}$ dead space) [@cook_2011_nap4].
+4. **NIBP Cuff & 5-Lead ECG Accuracy:** Match NIBP bladder to $40\%/80\%$ mid-arm circumference (trust MAP over SBP/DBP); monitor **Lead II + V5** and replace ECG pads every $24\text{ h}$.
+5. **Core Thermometry:** Use bladder, esophageal, or rectal probes in shock, sepsis, or TTM; never rely on axillary probes in unstable patients [@marino].
+6. **Arterial Line Calibration (q8h):** Level at **phlebostatic axis** ($10\text{ cm} = 7.4\text{ mmHg}$), zero to air, maintain **$300\text{ mmHg}$** flush bag, run **square-wave test** (1--2 oscillations), and screen for **radial-to-femoral gradient** on high norepinephrine [@saugel_2020_art; @kim_2013_radial].
+7. **End-Expiratory CVP Waveform Reading:** Measure CVP at end-expiration; read **a--c--v deflections** (TR giant v, CHB cannon a, tamponade absent y) rather than treating static CVP as a fluid target [@marik_2008].
+8. **WSACS Kron Bladder IAP:** Strictly supine ($0^\circ$), empty bladder, **$\le 25\text{ mL}$ sterile NaCl**, wait $30\text{--}60\text{ s}$, zero mid-axillary iliac crest, read end-expiration ($\text{cmH}_2\text{O} \div 1.36 = \text{mmHg}$), target $\text{APP} \ge 60$, and **unclamp Foley** afterward [@kirkpatrick_2013_wsacs].
+9. **Multimodal Neuromonitoring:** Zero ICP and CPP MAP at the **tragus**, act early on **$P_2 > P_1$**, utilize bilateral **ONSD POCUS ($>5.0\text{--}5.7\text{ mm}$)** when bolts are unavailable [@dubourg_2011], and mandate **BIS ($40\text{--}60$)** during continuous NMBA infusion.
+10. **Phlebotomy & Alarm Stewardship:** Switch to **small-volume blood tubes** (STRATUS), eliminate standing non-indicated daily labs [@siegal_2023_stratus], and individualize alarm bounds without muting critical volume.
 
-- impaired CNS drive to breathe ("wont breathe") Cause: drug overdose, brainstem injury, sleep-disordered breathing, severe hypothyroidism
+### Board-Style Single-Best-Answer (SBA) Review Questions
 
-- reduced strength or impaired neuromuscular function in respiratory systems ("cant breathe") cause: impaired neuromuscular transmission (eg. myasthenia gravis, Guillain-Barre syndrome, amyotrophic lateral sclerosis) or respiratory muscle weakness (eg. myopathy, electrolye problem, fatigue)
+**Question 1.** A 56-year-old man with septic shock has a right radial arterial catheter whose transducer accidentally slips $13.6\text{ cm}$ **below** the phlebostatic axis after bed repositioning. The bedside monitor displays a blood pressure of $102/58\text{ mmHg}$ ($\text{MAP}\ 73\text{ mmHg}$). What is the patient's true mean arterial pressure?
 
-- increased load on respiratory system ("cant breathe") cause:
+A. $83\text{ mmHg}$
+B. $73\text{ mmHg}$
+C. $63\text{ mmHg}$
+D. $59\text{ mmHg}$
+E. $53\text{ mmHg}$
 
-  - increased resistive load eg. brochospasm
+::: {.callout-note title="Answer & Explanation — Question 1" collapse="true"}
+**Correct Answer: C ($63\text{ mmHg}$).** Hydrostatic pressure error equals $\Delta P = \Delta h / 1.36 = 13.6\text{ cm} / 1.36 = \mathbf{10.0\text{ mmHg}}$. Because the transducer dropped *below* the phlebostatic axis, the extra fluid column adds $+10\text{ mmHg}$ falsely to the display; therefore $\text{MAP}_{\text{true}} = 73 - 10 = \mathbf{63\text{ mmHg}}$ (meaning true hypotension $<65\text{ mmHg}$ is being masked!) [@saugel_2020_art; @marino].
 
-  - reduced lung compliance eg. alveolar edema, atelectasis, intrinsip PEEP
+- **A is incorrect:** Adding $10\text{ mmHg}$ ($83\text{ mmHg}$) applies when the transducer is *above* the heart, not below.
+- **B is incorrect:** Ignores hydrostatic leveling physics completely.
+- **D and E are incorrect:** Subtract $13.6\text{ cmH}_2\text{O}$ directly or double the conversion error without converting $\text{cmH}_2\text{O}$ to $\text{mmHg}$.
+:::
 
-  - reduced chest wall compliance eg. pneumothorax, pleural effusion, abdominal distention
+**Question 2.** During a fast-flush square-wave test of a radial arterial line, releasing the flush valve produces **five tall, rapidly oscillating spikes** before the tracing settles back to baseline, and the systolic peak shows a sharp ringing overshoot reading $188/64\text{ mmHg}$ ($\text{MAP}\ 92\text{ mmHg}$). Which statement best describes this finding?
 
-  - increased minute ventilation requirements eg. pulmoanry embolus with increased dead space fraction, sepsis
+A. The system is **overdamped** from an air bubble, causing a falsely low systolic pressure.
+B. The system is **optimally damped** and requires immediate IV nicardipine for hypertensive crisis.
+C. The system is **underdamped ("whip" artifact)**, causing a **falsely elevated systolic pressure** while MAP remains relatively accurate.
+D. The transducer is zeroed to the tragus rather than the phlebostatic axis.
+E. The patient has a classic radial-to-femoral pressure gradient.
 
-###### general Treatment
+::: {.callout-note title="Answer & Explanation — Question 2" collapse="true"}
+**Correct Answer: C.** An optimally damped arterial line shows **1--2 crisp oscillations** after a fast-flush release. Observing $>2\text{--}3$ tall ringing oscillations indicates an **underdamped system** (low damping coefficient $\zeta$, typically from overly long tubing or resonant connections), which **artificially inflates SBP** and lowers DBP while leaving **MAP** relatively accurate [@saugel_2020_art; @marino].
 
-Principal: reversing the underlying cause(s). Non-invasive ventilation (NIV) with positive pressure ventilation with tight fitting mask or nasal mask (avoidance of intubation) may stabilize these patients. It tested extensively in exacerbation of COPD. Contraindication for NIV include hemodynamic instability, inability to protect airway, respiratory arrests, significant airway secretions, significant aspiration risk.
+- **A is incorrect:** An overdamped system (from air bubbles, clots, or a deflated $300\text{ mmHg}$ bag) yields *zero* bounce oscillations and a *falsely low* SBP.
+- **B is incorrect:** Treating underdamped SBP whip with nicardipine risks iatrogenic hypotension.
+- **D and E are incorrect:** Leveling error shifts SBP, DBP, and MAP equally without causing ringing oscillations; radial-to-femoral gradient lowers radial MAP rather than producing flush ringing.
+:::
 
-##### Type 3 Respiratory Failure: Lung Atelectasis
+**Question 3.** A 42-year-old factory worker rescued from a burning enclosed warehouse arrives tachypneic, confused, and tachycardic with cherry-red lips. His standard fingertip pulse oximeter displays $\text{SpO}_2 = 99\%$ on room air with a clean plethysmographic waveform. Which physiological explanation and immediate diagnostic step are correct?
 
-The primary cause is lung atelectasis. It is common in perioperaticve period, this form is also called perioperative respiratory failure. Post general anesthesia, there are decrease in functional residual capacity lead to collapse of dependent lung units.
+A. Hypoxemia is excluded because $\text{SpO}_2$ is $99\%$; administer benzodiazepines for agitation.
+B. Carboxyhemoglobin (COHb) absorbs $660\text{ nm}$ red light similarly to oxyhemoglobin, producing a falsely normal $\text{SpO}_2$; initiate immediate $100\%$ $\text{FiO}_2$ and order **multi-wavelength co-oximetry**.
+C. Carboxyhemoglobin locks $\text{SpO}_2$ at $85\%$ regardless of $\text{PaO}_2$, so carbon monoxide poisoning is ruled out.
+D. Standard ABG calculated $\text{SaO}_2$ will accurately reveal the percentage of COHb without co-oximetry.
+E. Administer IV methylene blue $2\text{ mg/kg}$ empirically as first-line antidote for CO poisoning.
 
-###### general treatment
+::: {.callout-note title="Answer & Explanation — Question 3" collapse="true"}
+**Correct Answer: B.** Because COHb has a $660\text{ nm}$ red-light absorption spectrum nearly indistinguishable from oxyhemoglobin, standard two-wavelength pulse oximeters misread COHb as $\text{O}_2\text{Hb}$, reporting a **falsely reassuring $\text{SpO}_2\ 98\%\text{--}100\%$** despite severe cellular hypoxia [@marino; @harrison_2022]. Immediate $100\%$ $\text{FiO}_2$ (shortening COHb half-life from $\sim 4\text{--}5\text{ h}$ to $\sim 60\text{--}90\text{ min}$) and **multi-wavelength co-oximetry** are mandatory.
 
-treatment include: frequent positional changes, chest physiotherapy, upright positioning, control of incisional/or abdominal pain.
+- **A is incorrect:** High $\text{SpO}_2$ never rules out CO poisoning.
+- **C and E are incorrect:** Locking at $85\%$ and responding to methylene blue are hallmarks of **methemoglobinemia**, not carbon monoxide poisoning.
+- **D is incorrect:** Standard ABG analyzers *calculate* $\text{SaO}_2$ from dissolved $\text{PaO}_2$ (which remains normal in CO poisoning) and will also report a falsely normal $\text{SaO}_2$ unless a co-oximeter directly measures fractional species.
+:::
 
-##### Type 4 Respiratory Failure: Metabolic Demands
+**Question 4.** A 50-year-old man with severe ARDS is receiving volume-controlled ventilation and a continuous cisatracurium (NMBA) infusion. While reviewing the ventilator screen, the resident notices a sharp downward notch cutting into the middle of Phase III on every breath of the waveform capnograph (**curare cleft**). What is the most likely physiological cause?
 
-Most often due to hypoperfusion of respiratory muscles in patients in shock. Normally, respiratory muscle consume \< 5% total cardiac outpur (CO) and oxygen delivery. Patients in shock oftern experience respiratory distress due to pulmonary edema (eg. in cardiogenic shock), lactic acidosis and anemia. In these conditions, up to 40% CO distributed to respiratory muscle.
-
-###### General Treatment
-
-Endotrachea intubation & mechanical ventilation allow blood redistributed to vital organ and reverse the underlying cause.
-
-#### Mechanical Ventilation
-
-mechanical ventialtion is used to assist or replace sponstaneus breathung. Its application of high oxygen content + positive pressure. Primary indication is **acute respiratory** failure which there are two basic types: 1. hypoxemic and 2. hypercarbic. *Hypoexemic* present when arterial O2 saturation \<90% despite increased inspired O2 fraction due to ventilation perfusion mismatch or shunting. *Hypercarbic* characterized by elevated arterial CO2 (usually \>50 mmHg) resulting from conditions that decrease minute ventilation or increased physiologic dead space.
-
-##### Types of Mechanical Ventilation
-
-there are two types of MV: noninvasive ventilation (NIV) and invasive (conventional MV)
-
-###### Noninvasive ventilation
-
-NIV: effective in acute and chronic respiratory failure with fewer complication (pneumonia & tracheolaringeal trauma). NIV provided by tight fitting mask, a nasal mask similar to taht used for sleep apnea. It is especially effective in COPD. Modes used are bilevel positive airway pressure (BiPAP) or pressure support ventilation (PSV). Both used positive pressure during inspiration and expiration, althouhg lower in expiration. Trial showed: COPD exacerbation ph 7,25 - 7,35 associated with good outcomes, for ph \<7,25 the failure increase with decreasing ph. patient with ph \>7,35 NIV is not better than conventional treatment (controlled O2, systemic glucocorticoid, bronchodilator and antibiotics).
-
-THe used of NIV in other respiratory failure is limited, and in some conditions contraindicated (cardiac arrest, respiratory arrest, decreased consciousness, GI bleeding, hemodynamic instability, MI, facial trauma, upper airway obstruction, inability to clear secretion), and may delay life saving measure. Reduced respiratory rate, decreased the use of accesory muscle (scalene, sternomastoid and intercostal) are good clinical indicator of improvement. ABG should be evaluated hours after NIV initiation, if no improvement it may need a conventional MV
-
-###### Invasive Ventilation (Conventional MV)
-
-Intubation (cuffed tibed inserted to trachea) to allow conditioned (warmed, oxygenated, humidified) gas delivered to the airways.
-
-Principles of MV: optimize oxygenation while avoiding ventilator-induced lung injury due to overstretch and collapse/re-recruitment (protective ventilatory strategy)
-
-##### Modes of Ventilation
-
-modes are the manner in which breaths are triggered, cycled and limited. - trigger: inspiratory effort or time based signal - cycle : refers to the factors that determine the end of inspiration (volume, pressure and time cycling) - limiting factors are operator-specified values: airway pressure.
-
-Most patient ventilated with assist-control, intermittent mandatory ventilation, PSV.
-
-###### Assist control ventilation
-
-Assist control (ACMV) is the most widely used. Used in initiation of MV. trigger: initiated by patient inspiratory effort, if none detected, by specified time signal. cycle: pressure or volume cycle. limit: specified tidal-volume, RR defined by patients rate or backup rate.
-
-problem: auto-peep might occurs if dynamic hyperinflation due to high RR happens.
-
-###### Intermittent Mandatory Ventilation
-
-Most commmon modes: SIMV trigger: set mandatory breath, between each mandatory breath patient can breath spontaneously. in SIMV, mandatory breath delivered in syncrony with patients breath.if patient fail to initiate a breath, the machine give fixed volume and reset its timer for next breath. cycle: defined volume, limit:
-
-difference with ACMV: only the a preset number of breath are ventilator-assisted. SIMV allowd patients with intact respiratory drive to exercise inspiratory msucles between assisted breath, useful for supporting and weaning intubation. problem: difficult to use in tacypnea, due to expiration attemp during ventilator inspiratory cycle. The pressure increase, and may abort the inspiration and thus lower tidal volume. In contrast, for tachypnea represent of metabocl or respiratory acidosis, change in ACMV will increase minute ventilation and help normalize pH
-
-###### Pressure-support Ventilation
-
-trigger: patient breath cycle: flow, isnpiration is terminated when airflow fall below a certain level. limit: pressure
-
-provides graded asistence and differs from the other two in that the operator set the pressure level to augment every spontaneous breath. The level of pressure is adjusted by observing the patiens RR.
-
-###### Pressure-Control Ventilation (PCV)
-
-useful to limit peak pressure, in patients with preexisting barotreauma or post htoracic surgery.
-
-trigger: time cycle: time, limit: pressure
-
-minute ventilation is altered through RR and pressure control.
-
-###### Continous Positive Airway Pressure (CPAP)
-
-All ventilation occurs through the patients spontaneus efforts. The machine provide fresh gas to the circuit and set constant pressure.
-
-##### Protective Ventilatory Strategy
-
-Whatever the modes of MV, the principles:
-
-1.  Set target tidal volume close to 6 ml/kg of ideal body weight
-2.  Prevent plateu pressure exceed 30 cm H~2~O
-3.  Use the lowest possible FIO~2~ to keep SaO~2~ $\ge$ 90%
-4.  Adjust the PEEP to maintain alveolar patency while preventing overdistention and closure/reopening.
-
-##### Maintenance for mechanical Ventilated patients
-
-**Respiratory System Mechanics**
-
-Peak airway pressure dtermined by two variable: airway resistance and respiratory system compliance. At the end of inspiration, there are transient pause of inspiratory flow, the pressure called plateu pressure. Plateu pressure determined by respiratory system compliance. During volume controlled ventilation, the difference peak airway pressure (airway + respiratory system) and plateu pressure (respiratory system) provides a quantitative assesment of airway resistance. Patients with increased airway resistence typically have increased peak airway pressures and abnormally high gradients between peak and plateu airway pressure (\> 10 - 15 cmH~2~O) at a constant inspiratory flow rate of 1 L/s(shown in figure @fig-airwayresistance. Normally, respiratory system compliance is \~ 100 ml/cmH~2~O, divided by the lungs and chest wall. Pathophysiologic process decrease wall compliance such as pleural effusion, pneumothorax & increase abdominal girth. Lung compliance decreased by pneumonia, pulmonary edema, alveolar hemorrhae, interstitial lung disease, or auto PEEP. Auto-PEEP occurs when there is insufficient time for emptying of alveoli before the next inspiratory cycle, thus alveoli failed to decompress fully and remains positive pressure at all phase of respiration. Theis phenomenon results most commonly from obstruction of distal airways such as Asthma or COPD.
-
-![Graph Illustration taken from harrison](Airway_resistance.png){#fig-airwayresistance}
-
-Patients frequently require sedatives & analgetics.
-
-###### Analgesics
-
-Opieates is the mainstay of mechanicaly ventilated patients
-
-###### Sedatives
-
-After pain adequately controlled, sedation needed for anxiolysis, treatment of subjective dyspnea, reduction of autonomic hyperactiviy, reduction of total O2 consumption. Nonbenzodiazepin are preffered because benzodiazepin associated with increased delirium and worse patients outcome.
-
-Amnesia could be achieved with propofol or benzodiazepine such lorazepam or midazolam.
-
-###### Neuromuscular Blocking Agents
-
-Patients with ventilatory dyssyncrony despite optimal sedation may needed paralytics agents. Wathout for prolonged weakness, a myopathy known as the postparalytics syndrome. Thus, neuromuscular blocking is the last agent, only in patients which fail to achieve ventilator syncrony with aggresive sedation. Remember, neuromuscular blocking agent do not results in pharmacological paralysis without altering mental status, thus sedative is almost always required for amnesia.
-
-##### Ventilator Weaning and Extubation
-
-Recognition of patients readyness to be liberated from mechanical ventilation is important. Screening conducted daily, criteria:
-
-1.  Stable oxygenation (Pao~2~ / Fio~2~ \> 200 and PEEP $\le$ 5 cm H~2~O)
-2.  Cough and Airway Reflexes Intact
-3.  No Vasopressor administered
-4.  No Sedatives adminsitered
-
-if all requirement passed, patient should undergi a spontaneous breathing trial (SBT), if sedative still administered, patients could also undergo spontaneous awakening trial (SAT.
-
-SAT/SBT trial consist of a period of breathing through endotracheal tube with little or without ventilator support (CPAP 1-5 cmH~2~O with or without low-level pressure support (PSV) and open T-piece breahing system) for 30 - 120 minutes. SBT Failure or should be stopped if:
-
-1.  RR \>35 min for \>5 min
-2.  O~2~ saturation \<90%
-3.  HR \> 140x/min or a 20% increase or decrease from baseline
-4.  SBP \<90 mmHg or \>180 mmHg
-5.  Increased anxiety or diaphoresis
-
-if none of these events occured, patients should considered for an extubation trial. Despite these carefull criteria, 10% patients develop respiratory distress after extubation and may require resumption of mechanical ventilation and reintubation.
-
-Once patients determined that able to breath spontaneously, then proceeed to remove the artificial airway which should be undertaken only when it is patients showed the ability to protect airway, able to cough and clear secretions, alert enough to follow commands. If reintubation is deemed difficult if required, evaluation with cuff-leak test is supported by evidence. If possibility of post-extubation stridor, administration of systemic steoroid should be given.
-
-#### Prolonged MV and Tracheostomy
-
-5-13 % patients with MV will go on to require prolonged MV (\>21 days). It is important to decide whether and when to perform a trachoestomy. Tracheostomy is though to be more comfortable, require less sedation, and provide a more secure airway and reduce weaning time.
-
-In general, if a need of MV for \>10-14 days, a tracheostomy would be indicated.
-
-##### Maintenance for mechanical Ventilated patients
-
-**Respiratory System Mechanics**
-
-Peak airway pressure dtermined by two variable: airway resistance and respiratory system compliance. At the end of inspiration, there are transient pause of inspiratory flow, the pressure called plateu pressure. Plateu pressure determined by respiratory system compliance. During volume controlled ventilation, the difference peak airway pressure (airway + respiratory system) and plateu pressure (respiratory system) provides a quantitative assesment of airway resistance. Patients with increased airway resistence typically have increased peak airway pressures and abnormally high gradients between peak and plateu airway pressure (\> 10 - 15 cmH~2~O) at a constant inspiratory flow rate of 1 L/s(shown in figure @fig-airwayresistance. Normally, respiratory system compliance is \~ 100 ml/cmH~2~O, divided by the lungs and chest wall. Pathophysiologic process decrease wall compliance such as pleural effusion, pneumothorax & increase abdominal girth. Lung compliance decreased by pneumonia, pulmonary edema, alveolar hemorrhae, interstitial lung disease, or auto PEEP. Auto-PEEP occurs when there is insufficient time for emptying of alveoli before the next inspiratory cycle, thus alveoli failed to decompress fully and remains positive pressure at all phase of respiration. Theis phenomenon results most commonly from obstruction of distal airways such as Asthma or COPD.
-
-![Graph Illustration taken from harrison](Airway_resistance.png)
-
-Patients frequently require sedatives & analgetics.
-
-###### Analgesics
-
-Opieates is the mainstay of mechanicaly ventilated patients
-
-###### Sedatives
-
-After pain adequately controlled, sedation needed for anxiolysis, treatment of subjective dyspnea, reduction of autonomic hyperactiviy, reduction of total O2 consumption. Nonbenzodiazepin are preffered because benzodiazepin associated with increased delirium and worse patients outcome.
-
-Amnesia could be achieved with propofol or benzodiazepine such lorazepam or midazolam.
-
-###### Neuromuscular Blocking Agents
-
-Patients with ventilatory dyssyncrony despite optimal sedation may needed paralytics agents. Wathout for prolonged weakness, a myopathy known as the postparalytics syndrome. Thus, neuromuscular blocking is the last agent, only in patients which fail to achieve ventilator syncrony with aggresive sedation. Remember, neuromuscular blocking agent do not results in pharmacological paralysis without altering mental status, thus sedative is almost always required for amnesia.
-
-##### Ventilator Weaning and Extubation
-
-Recognition of patients readyness to be liberated from mechanical ventilation is important. Screening conducted daily, criteria:
-
-1.  Stable oxygenation (Pao~2~ / Fio~2~ \> 200 and PEEP $\le$ 5 cm H~2~O)
-2.  Cough and Airway Reflexes Intact
-3.  No Vasopressor administered
-4.  No Sedatives adminsitered
-
-if all requirement passed, patient should undergi a spontaneous breathing trial (SBT), if sedative still administered, patients could also undergo spontaneous awakening trial (SAT.
-
-SAT/SBT trial consist of a period of breathing throung endotracheal tube without ventilator support (CPAP 5 cmH~2~O with or without low-level pressure support and open T-piece breahing system) for 30 - 120 minutes. SBT Failure or should be stopped if:
-
-1.  RR \>35 min for \>5 min
-2.  O~2~ saturation \<90%
-3.  HR \> 140x/min or a 20% increase or decrease from baseline
-4.  SBP \<90 mmHg or \>180 mmHg
-5.  Increased anxiety or diaphoresis
-
-if none of these events occured, patients should considered for an extubation trial. Despite these carefull criteria, 10% patients develop respiratory distress after extubation and may require resumption of mechanical ventilation and reintubation.
-
-### Multiorgan system failure
-
-Multiorgan system failure, defined by the simultaneous presence of physiologic dysfunction and/or failure of two or more organs. Organ failure, no matter how it is defined must persist beyond 24 hours.
-
-## Specific Critical illness
-
-### Acute Respiratory Distress Syndrome (ARDS)
-
-ARDS is clinical syndrome of **severe dyspnea** of rapid onset, **hypoxemia**, and **diffuse pulmonary infiltrates** leading to respiratory failures.
-
-### Diagnostic Criteria for ARDS
-
-```{r}
-#| echo: false
-#| message: false
-
-ards <- read_sheet("https://docs.google.com/spreadsheets/d/1X1v0OOdzwSVROfs8C8JMvcjdi0EUFy9cQGwfcwFLuqE/edit#gid=0", sheet = 2)
-
-ards_tbl <- 
-  gt(ards)
-
-ards_tbl
-```
-
-ddx: - cardiogenic pulmonary edema - bilateral pneumonia - alveolar hemorrhage
-
-### Epidemiology
-
-Estimated incidence: 60/100.000 population.
-
-#### Etiology
-
-ARDS can be caused by diffuse lung injury from many medical and surgical disorders. It may be direct (on the lung) or indirect (extrapulmoner including thoracic structure). The most case (\>80%) are caused by pneumonia and sepsis. Then, gastric aspiration, trauma, multiple transfusiion, pancreatitis, and drug overdose. Traumatic cause include pulmonary contusion, multiple bone fractures, chest trauma/flail chest. The risk increase with predisposing medical condition.
-
-#### Pathophysiology
-
-Natural history of ARDS divided into 3 phases - exudative, proliferative, and fibrotic.
-
-##### Exudative Phase
-
-This phase encompases the first 7 days after precipitating ARDS risk factor. The alveolar capillary endhotelial cells and type 1 pneumocytes injured, loss of tight alveolar barrier to fluid and macromolecules. Edema fluid contain protein accumulates in the interstitial and alveolar spaces. Proinflamatory cytokines increase followed by leukocytes recruitment. The leaked plasma condensed and agrreagte in the air spaces + cellular debris + dysfunctional surfactant to form hyaline membran whorls.
-
-Alveolar edema predominantly involves dependent portions of the lung with diminished aeration. Large lung diminished aeration cause decrease lung compliance. Alteration in alveolar spaces are exacerbated by microvascular occlusion leading to reduced perfusion and pulmonary hypertension. it also cause intrapulmonary shunting and hypoxemia, leading to dyspnea.
-
-sign: - dyspnea, may leads to respiratory fatigue - chest radiograph reveals opacities resembling pulmonary edema. distinguishing featues from cardiogenic pulmonary edema are no cardiomegaly, no pleural effusin, or no pulmonary vascular redistribution. - laboratory finding indicative of the underlying disoder.
-
-##### Proliferative Phase
-
-phase day 7 to 21. May showed an improvement, including weaning of mechanical ventilation. It may shows some degree of lung repair, reduced alveolar exudates, and shift to lymphocytes predominant infiltrat, increased surfactant.
-
-sign: - improvement in symtoms, but still dyspnea - tachypnea - hypoxemia
-
-##### Fibrotic Phase
-
-Phase 3-4 weeks after lung injury. Many patients may recover, but some enter a fibrotic phase. The exudate convert to extensive alveolar duct and interstitial fibrosis. desctruction of acinar architecture leads to emphysema like changes (bullae), and may also develop microvascular occlusion and pulmonary hypertension.
-
-#### Treatment
-
-##### General Principles
-
-Emphasize on treatment of the Critical ill
-
-1.  treatment of underlying cause
-2.  minimization of unnecessary procedures
-3.  standardized bundle care
-4.  promt recognition of nosocomial infections
-5.  adequte nutrition
-
-```{r}
-#| label: fig-ardsalgorithm
-#| fig-cap: "ARDS Algorithm"
-#| fig-cap-location: bottom
-#| fig-align: center
-#| fig-width: 4
-
-DiagrammeR::grViz("
-      digraph ards {
-      
-      graph[layout = dot, rankdir = TB, fontsize = 10]
-      
-      node[shape = rectangle]
-      
-      a [label = 'Initiate volume/pressure limited ventilation, (TV <= 6 ml/kg; Plateu pressure <= 30 cmH20, RR <= 35)']
-      b [label = 'Oxygenate, (FiO2 <= 0.6; SpO2 88-95%)']
-      c [label = 'Minimize acidosis (ph => 7.3; RR < 35)']
-      d [label = 'Diuresis (MAP => 65; avoid hypoperfusion)']
-      
-      a -> b -> c -> d
-      
-      
-      }
-")
-```
-
-##### Mechanical Ventilation
-
-Patient meeting criteria ARDS frequently become respiratory fatigues, so it requires mechanical ventilation.
-
-###### Minimize ventilator induced lung injury
-
-Mechanical ventilatio (MV) can save lifes, but also can aggravate lung injury due to volutrauma and atelectrauma. Volutrauma can occurs due to overdistention of alveoli due to effort to inflate the consolited lungs thus damaging the still functioning alveoli.
-
-- **Low tidal volume 6ml/kg predicted body weight are better than coenventional 12 ml/kg bodyweight.**
-- lower airway pressure, plateu pressure $\le$ 30 cm H~2~O.
-- RR $\le$ 35
-
-###### Minimize atelectrauma
-
-In presence of fluid and loss of surfactant, PEEP is required to prevent atelectasis. PEEP is adjusted to minimize FIO~2~ while able to provide adequate PaO~2~ without causing alveolar overdistention. Follow table of PEEP-FiO~2~ combinations from ARDS Network trial.
-
-other technique includes **recruitment manuever**, that transiently increase PEEP to high levels to recruit ateletatic lung can increase oxygenation, but a mortality benefit has not been established.
-
-###### Prone positioning
-
-It improves survival.
-
-##### Fluid Management
-
-increased pulmonary vascular permeability leading to interstitial and alveolar edema fluid rich in protein is a centra features of ARDS. impaired vascular integrity augments the normal increase in extravascular lung water. Thus keeping low left atrial filling pressure could minimize pulmonary edema. Fluid restriction and diuretics should be an important aspect of ARDS management, limited only by hypotension and hypoperfusion.
-
-##### Neuromuscular blockage
-
-Sedation alone may not adequate for ventilator syncrony. Selective use of neuromuscular blockage for ventilator syncrony could improves survival.
-
-##### Glucocorticoids
-
-Current evidence does not support the routine use of glucocorticoids.
-
-#### Prognosis
-
-extrapulmonary organ failures and sepsis counts \> 80% of deaths. Risk factor for reduced survival are age (\>60 yo), preexistin organ dysfunction. Patients who survives despite prolonged respiratory failures and dependent on MV may recover within 6 months.
-
-### Approach to Circulatory Shock
-
-shock is the clinical condition of organ dysfuntion resulting from imbalance between celular oxygen supply and demand. Shock is reversible in early state, but if left untreated leads to multisystem organ dysfunction and death.
-
-#### Pathophysiology of Shock
-
-The cellular oxygen imbalance most commonly related to impaired oxygen delivery in the setting circulatory failure. - shock may also occurs in the setting of failure oxygen utilization (cyanide poisoning) - and state of increased oxygen demand.
-
-In the setting of inadequate oxygen supply, the cell cannot maintain aerobic metabolism, thus forced into anaerobic metabolism and produce lactate and less ATP. Less ATP supply impaired cell ability to maintain hemeostasis such as maintaining N/K pump. Celular pump failure cause influx of calcium and leads to activation of phospolipases and protease, causing cellular swelling and death. In addition, hypoxia cause leakage of intracellular contents to the extracellular space, activating inflamatory cascasdes.
-
-Oxygen delivery influenced by two major components, namely Cardiac Output (CO) and arterial oxygen content (CaO~2~.
-
-DO~2~ = CO x CaO~2~, major determinants of CO are HR and SV
-
-DO~2~ = (HR x SV) x CaO~2~, major determinants of SV are preload, afterload (SVR), and cardiac contractility. thus
-
-SV \~ (Preload x Contractility)/SVR
-
-Preload refees to myocardical fibers lenght before contraction (LV-EDV). Contractility refers to the ability of the ventricile to contract independent of preload and afterload. SVR represent afterload, force that ventricle must overcome to send the blood out of the cardiac cambers.
-
-The CaO~2~ is composed of oxygen carried by convection with hemoglobin and oxygen dissolved in blood,
-
-CaO~2~ = (Hb x 1,39 x SaO~2~) + (PaO~2~ x 0,03)
-
-A disease process that affects these variables (HR, preload, contractility, SVR, SaO2, or Hb) has potential to reduce DO~2~.
-
-#### Classification of Shock
-
-Four major shock types are distributive, cardiogenic, hypovolemic, and obstrictive. Each has unique hemodynamics profile.
-
-##### Distributive Shock
-
-Distributive shock is condition of reduced O~2~ delivery where the primary physiologic distubance is **reduction in SVR**. There are **increase of CO** as a compensatory effort. CVP and PCWP reduced. The most common etiology is sepsis. Sepsis is life-threatening organ dysfunction due to dysregulated host response to infection. If accompanied by persistent hypotension despite adequate fluid resuscitation and needed vasopressor support, it is called septic shock. Other medical cause : Anaphylaxis (IgE mediated vasodilatation after exposure to allergen), pancreatitis, severe burns, liver failure. There almost 35% extravasation of circulating blood volume within 10 minutes. Patiens with severe brain or spinal cord injury may have a reduction in SVR due to disruption of autonomic pathways and blood pooling in venous system. Other cause is adrenal insuficiency due to chronic steroid use, medication , malignancy, adrenal hemmorhage, infection or autoimune. Acute stress condition, created deficit in steroid, and cause vasodilatation as well as aldosteron deficiency-mediated hypovolemia.
-
-##### Cardiogenic Shock
-
-Cardiogenic shock is characterized by reduced O~2~ delivery related to a reduction in CO owing to a primary cardiac problem. There are compensatory response as an increase in SVR. If left ventricle is dysfunction, there will be increased PCWP, and if right ventricle is will present as increased CVP. SV may reduced due to reduced contractility (MI, Cardiomyopathies, myocarditis), valvular disease, or due to alteration in HR (bradiaritmia and tachyarithmia)
-
-##### Hypovolemic Shock
-
-Hypovolemic shock encompasses disease that reduce CO and DO~2~ via a reduction in preload. There is elevation is SVR and low CVP-PCWP. Most common cause is hemmorhage followed by fluid loss from diarhea or vomiting, diuresis, skin damage.
-
-##### Obstructive Shock
-
-Obstructive shock is reduced O~2~ delivery related to reduced CO because impairment in blood flow, both inflow and outflow, in extracardiac pulmonary vascular or other mechanical process. Inflow obstruction Etiology: tension pneumothorax, cardiac tamponade, restrictive pericarditis. Outflow obstruction etiology: pulmonary embolism, venous air embolis, fat embolism or aortic dissection.
-
-UGD =\> hypovolemic (30,8%) \> septic (27,2%) \> distributive non septic (23,4%) \> cardiogenic (14%) \>\>\>\> obstructiove shock (0,9%). ICU =\> Shock predominates )62%) \>\> Hypovolemic (16%) \~ cardiogenic shock (15%) \>\>\> obstructive shock (2%).
-
-Mortality rate: cardiogenic \~ septic \> hypovolemic
-
-#### Stages of Shock
-
-There are 3, preshock, shock and irreversible shock. Body utilize variety of physiologic response to counter initial insult. There no overt sign of organ dysfunction. Lab: slight elevation of creatine or troponin or mild elevation of lactate. If host compensatory mechanism are not enough, organ dysfuction occurs and irreversible Shock ensued.
-
-#### Evaluation of the patient with Shock
-
-early recongition is paramount important to reverse the stages of shock. Anamnesis to find the cause. Physical examination to identify circulatory failure (hypotension SBP \<90 mmHG, or MAP \< 65 mmHg) and sign of organ dysfunction. Check urine output. Finding: High CO shock: warm peripherals, CRT \<2 S, large pulse pressure (LOW DBP). Low CO shock: delayed CRT, cool extremities, weak pulses.
-
-Increased instravasular filling pressure and JVP (cardiogenic, obstrctive shock)
-
-**Shock Index** : defined as the HR/SBP with normal SI 0,5 - 0,7
-
-Lab test: - Lactate - Renal function - liver function - cardiac enzymes - CBC - Hemostatic index - UL - PP test if needed - ECG - CXR - POCUS (RUSH, ACES, SESAME protocol)
-
-#### Initial Treatment of Shock
-
-##### Initiate treatment for circulatory shock.
-
-Find venous access and invasive monitoring if needed
-
-##### Volume Resuscitation
-
-The physiologic goal of volume resuscitation is to move the patient to the **nonpreload-dependent portion of the Starling curve**. Most patients with any of the four shock types will benefit from an increase in intra-vascular volume. suspected septic shock, a minimum of 30 mL/kg is recommended by the Surviving Sepsis Campaign. While the need for volume resuscitation is most apparent for patients with distributive or hypovolemic shock, even patients with cardiogenic shock may benefit from cautious volume replacement. In these patients, there should be a careful assessment of volume status prior to volume administration.
-
-Volume resuscitation will begin with **crystalloid**. In patients with hypovolemic shock due to ongoing hemorrhage, volume replacement with packed red blood cells is warranted. In cases of massive transfusion, platelets and fresh frozen plasma should be provided to offset the dilution of these components during volume replacement. Because hemoglobin is a key determinant of CaO2, **red cell administration may be a part of volume replacement even without hemorrhage in order to optimize oxygen delivery if hemoglobin content is \<7 g/dL.**
-
-Assessment of intravascular volume status (and the adequacy of volume resuscitation) begins with the physical examination. The **passive leg raise (PLR) test can predict responsiveness to additional intravenous fluid (IVF) by providing the patient with an endogenous volume bolus.** While the patient is resting in a semirecumbent position at a 45° angle, the bed is placed in Trendelenburg position such that the patient's head becomes horizontal and the legs are extended at a 45° angle. There is then an immediate (within 1 min) assessment of changes in CO (or pulse pressure variation as a surrogate). It is important to emphasize that one does not merely look for changes in blood pressure; if the shock patient is mechanically ventilated there is the option of looking at changes in **SV variation (or pulse pressure variation)** during the respiratory cycle to assess volume responsiveness. A \>12% SV variation suggests a volume-responsive state. This measurement requires that the patient be in a volume cycle mode of ventilation, without breath-to-breath variations in intrathoracic pressure and without arrhythmias.
-
-There is also increased use of echocardiography to assist in determination of intravascular fluid status, with a variety of static and dynamic variables The most commonly used parameters to assess adequacy of volume resuscitation are inferior vena cava (IVC) diameter and IVC collapse. Alternatively, serial assessments of LV function can be performed while volume is being administered. Placement of a pulmonary artery catheter (PAC) is another tool for assessment of volume status. This more invasive measure involves placement of the PAC into the central venous circulation and through the right heart. Ports in the PAC (Swan-Ganz catheter) allow for direct measurement of CVP, pulmonary artery (PA), and PCWPs. The PCWP is used as a surrogate for LA pressure.
-
-##### Vasopresor and Inotropic Support
-
-If hypotension and inadequate tissue perfusion persist, then vasopressor and inotropic support should be initiated. **The use of vasopressors and inotropes must be tailored to the primary physiologic disturbance.**
-
-In distributive shock, the aim is to increase the SVR. **Norepinephrine is the first-choice vasopressor**, with potent α1 and β1 adrenergic effects. The α1 causes vasoconstriction while β1 has positive inotropic and chronotropic effects. At high doses, epinephrine has a similar profile (at lower doses the β effects predominate) but is associated with tachyarrhythmia, myocardial ischemia, decreased splanchnic blood flow, pulmonary hypertension, and acidosis. In distributive shock, vasopressin deficiency may be present. Vasopressin acts on the vasopressin receptor to reverse vasodilation and redistribute flow to the splanchnic circulation. **Dopamine does not have a role as a first-line agent in distributive shock.**
-
-For patients with **cardiogenic shock, dobutamine is the first-line agent**; it is a synthetic catecholamine with primarily β-mediated effects and minimal α adrenergic effects. The β1 effect is manifest in increased inotropy and the β2 effect leads to vasodilation with decreased afterload; it can be used with norepinephrine in patients with mixed distributive and cardiogenic shock.
-
-##### Oxygenation and Ventilation Support
-
-Supplemental oxygen should be initiated and titrated to maintain SpO2 of 92--95%. patients may require intuvation and MV for two reason:
-
-1.  primary pulmonary process or related to LV dysfunction and elevations of PCWP. For patients with all types of shock, there can be development of ARDS and subsequent V/Q mismatch and shunt.
-
-2.  high minute ventilatory needs to compensate for metabolic acidosis. As shock progresses, they may not be able to maintain adequate respiratory compensation.
-
-It is important to provide ventilation with lung-protective strategies focused on low tidal volume ventilation and optimization of positive end-expiratory pressure to minimize ventilator-induced lung injury.
-
-##### Antibiotics
-
-For patients presenting with undifferentiated shock, if the diagnosis of septic shock is being entertained, then broad-spectrum antibiotics should be administered after obtaining appropriate cultures. While it is ideal to initiate antibiotics after appropriate cultures, the inability to obtain cultures should not delay the start of treatment
-
-##### Other specific treatment for specific etiology
-
-The initial evaluation (history, physical examination, and diagnostic testing) may have identified an etiology of shock that requires urgent lifesaving intervention in addition to the initial treatment steps out- lined above.
-
-### Sepsis
-
-### Cardiogenic Shock and Pulmonary edema
-
-### Cardiac Arrest
-
-### Neurological Critical illness
-
-## Important Calculation
-
-### Airway & Ventilation
-
-### Circulation
-
-#### Oxygen Delivery
-
-Oxygen delivery (DO~2~ or QO~2~) is a function of cardiac output and the content of O~2~ in the arterial blood (CaO~2~). CaO~2~ is determined by HB concenctration, arterial HB saturation, and dissolved O~2~ disolved in plasma (not bound to HB). Equation provided at @eq-delivery-oxygen. Nearly all oxygen delivered to the tissue is bound to HB. Disolved O2 are negligible.
-
-Arterial oxygen content (CaO~2~) normally around 21.16 mL/dL, while the mixed venous blood (VO~2~) is 15.76 mL/dL, thus normal tissue extraction is around 25%. Reduced VO~2~ may results from inadequate CO, reduced HB or reduced SaO~2~. Abnormally high VO~2~ may be caused by fever, agitation, shivering and thyrotoxicosis.
-
-$$
-QO_2 = \text{Cardiac Output} \text{ (dL/min)} \times (1.39 \times \text{HB concentration} \times \text{HB\% Saturation} + 0.0031 \times PaO_2)
-$$ {#eq-delivery-oxygen}
-
-$$
-QO_2 = 50 \text{ dL/min} \times (1.39 \times 15 \text{g/dL} \times 100\% + 0.0031 \times 100)
-$$ 
-
-$$
-QO_2 = 50 \text{ dL/min} \times 21.6 \text{mL O2 per dL blood or CaO2} = 1058 \text{ mL O2 per min}
-$$
+A. Massive pulmonary embolism causing acute alveolar dead space.
+B. Exhausted soda-lime canister causing $\text{CO}_2$ rebreathing.
+C. Waning neuromuscular blockade allowing spontaneous diaphragmatic inspiratory effort during exhalation.
+D. Complete accidental esophageal extubation.
+E. Severe acute bronchospasm.
+
+::: {.callout-note title="Answer & Explanation — Question 4" collapse="true"}
+**Correct Answer: C.** A **curare cleft** is a characteristic sharp downward indentation in the alveolar plateau (Phase III) of the capnogram produced when a patient's diaphragm initiates a brief spontaneous inspiratory pull as neuromuscular blockade wears off [@marino]. Checking sedation depth (BIS $40\text{--}60$) and reassessing the need for continued paralysis or re-dosing NMBA is indicated.
+
+- **A is incorrect:** Massive PE causes an abrupt drop in plateau height with a wide $\text{PaCO}_2 - \text{EtCO}_2$ gap, not a Phase III cleft.
+- **B is incorrect:** $\text{CO}_2$ rebreathing elevates the Phase I inspiratory baseline above $0\text{ mmHg}$.
+- **D is incorrect:** Esophageal extubation causes a flat-line $0\text{ mmHg}$ tracing.
+- **E is incorrect:** Bronchospasm creates a slow, upsloping **shark-fin** morphology rather than a sharp cleft.
+:::
+
+**Question 5.** A 67-year-old man with acute anterior myocardial infarction develops sudden hypotension ($\text{MAP}\ 55\text{ mmHg}$), elevated jugular venous distension, and muffled heart sounds. His right internal jugular CVP tracing shows a mean pressure of $19\text{ mmHg}$ with a preserved x-descent and a **nearly absent/blunted y-descent**. Which diagnosis best matches this CVP waveform?
+
+A. Severe acute tricuspid regurgitation.
+B. Constrictive pericarditis.
+C. Cardiac tamponade.
+D. Complete (third-degree) atrioventricular block.
+E. Hypovolemic shock.
+
+::: {.callout-note title="Answer & Explanation — Question 5" collapse="true"}
+**Correct Answer: C.** In **cardiac tamponade**, high circumferential intrapericardial pressure prevents passive early-diastolic right ventricular filling when the tricuspid valve opens, **abolishing or blunting the y-descent** while preserving the systolic x-descent [@marino; @mcgee_2018]. Immediate bedside echocardiography and pericardiocentesis are required.
+
+- **A is incorrect:** Severe tricuspid regurgitation produces tall systolic **giant c--v waves** obliterating the x-descent, followed by a steep y-descent.
+- **B is incorrect:** Constrictive pericarditis produces a rapid, deep **y-descent** (classic "M" or "W" waveform with square-root ventricular filling).
+- **D is incorrect:** Complete AV block generates intermittent tall **cannon a-waves**.
+- **E is incorrect:** Hypovolemia produces low CVP ($0\text{--}3\text{ mmHg}$), not $19\text{ mmHg}$.
+:::
+
+**Question 6.** A 58-year-old man with severe blunt abdominal trauma undergoes standardized WSACS Kron bladder IAP measurement using $25\text{ mL}$ of sterile saline via a manual water manometer in a district ICU. The end-expiratory fluid column reads **$34\text{ cmH}_2\text{O}$**, his concurrent $\text{MAP}$ is $75\text{ mmHg}$, peak airway pressure has surged to $42\text{ cmH}_2\text{O}$, and urine output dropped to $10\text{ mL/h}$. What are his IAP ($\text{mmHg}$), APP ($\text{mmHg}$), and clinical classification?
+
+A. $\text{IAP} = 34\text{ mmHg}$; $\text{APP} = 41\text{ mmHg}$; Grade II IAH.
+B. $\text{IAP} = 25\text{ mmHg}$; $\text{APP} = 50\text{ mmHg}$; **Abdominal Compartment Syndrome (ACS)** requiring urgent decompression.
+C. $\text{IAP} = 25\text{ mmHg}$; $\text{APP} = 100\text{ mmHg}$; Grade I IAH.
+D. $\text{IAP} = 18\text{ mmHg}$; $\text{APP} = 57\text{ mmHg}$; Normal post-trauma pressure.
+E. $\text{IAP} = 12\text{ mmHg}$; $\text{APP} = 63\text{ mmHg}$; Grade I IAH.
+
+::: {.callout-note title="Answer & Explanation — Question 6" collapse="true"}
+**Correct Answer: B.** Converting water column to millimeters of mercury: $\text{IAP} = 34 / 1.36 = \mathbf{25.0\text{ mmHg}}$ (sustained $>20\text{ mmHg}$). Calculating Abdominal Perfusion Pressure: $\text{APP} = \text{MAP} - \text{IAP} = 75 - 25 = \mathbf{50\text{ mmHg}}$ ($<60\text{ mmHg}$ target). Because sustained $\text{IAP} > 20\text{ mmHg}$ coexists with **new organ dysfunction** (oliguria and severe respiratory-compliance impairment), this fulfills the WSACS definition of **Abdominal Compartment Syndrome (ACS)** [@kirkpatrick_2013_wsacs; @malbrain_2020].
+
+- **A is incorrect:** Fails to divide $\text{cmH}_2\text{O}$ by $1.36$ and misclassifies severity.
+- **C is incorrect:** Adds IAP to MAP instead of subtracting.
+- **D and E are incorrect:** Arithmetic conversion errors and misinterpretation of ACS criteria.
+:::
+
+**Question 7.** A 60-year-old woman with severe pneumonia and acute bilateral pulmonary edema undergoes PiCCO transpulmonary thermodilution monitoring (PBW $= 55\text{ kg}$). Her measurements reveal $\text{EVLWi} = 15.2\text{ mL/kg}$ and **$\text{PVPI} = 4.4$**. Which physiological interpretation and management strategy are most appropriate?
+
+A. Hydrostatic cardiogenic pulmonary edema; administer high-dose IV furosemide and nitrates as sole therapy.
+B. Normal extravascular lung water; initiate a $2\text{ L}$ crystalloid bolus.
+C. Severe **capillary-permeability pulmonary edema (ARDS)**; enforce lung-protective ventilation ($6\text{ mL/kg}$ PBW), avoid unnecessary fluid boluses, and evaluate prone positioning.
+D. Severe hypovolemia requiring urgent albumin resuscitation.
+E. Catheter malposition in the right ventricle invalidating EVLW calculation.
+
+::: {.callout-note title="Answer & Explanation — Question 7" collapse="true"}
+**Correct Answer: C.** An **$\text{EVLWi} > 10\text{ mL/kg}$** confirms substantial extravascular lung water accumulation, and a **$\text{PVPI} \ge 3.0$** ($4.4$) distinguishes **capillary-permeability edema (ARDS)** from hydrostatic cardiogenic overload ($\text{PVPI} < 3.0$) [@monnet_2016; @cecconi_2014_esicm]. Management prioritizes lung-protective ventilation, conservative fluid tolerance, and ARDS rescue bundles.
+
+- **A is incorrect:** Hydrostatic edema presents with $\text{PVPI} < 3.0$.
+- **B and D are incorrect:** $\text{EVLWi}\ 15.2\text{ mL/kg}$ is severely elevated (normal $3\text{--}7\text{ mL/kg}$); additional fluid boluses will worsen alveolar flooding.
+- **E is incorrect:** PiCCO uses a central venous injection plus a femoral arterial thermistor—it does not sit in the right ventricle.
+:::
+
+**Question 8.** A 35-year-old man with severe traumatic brain injury is managed in an Indonesian regional ICU without invasive ICP bolt capability. His head of bed is elevated at $30^\circ$, and the intensivist performs bedside ocular ultrasonography measuring the **Optic Nerve Sheath Diameter (ONSD)** $3\text{ mm}$ posterior to the retina bilaterally: right eye $6.3\text{ mm}$, left eye $6.1\text{ mm}$ (mean $6.2\text{ mm}$). Which interpretation is supported by the Dubourg et al. (*Intensive Care Med* 2011) meta-analysis?
+
+A. Normal intracranial pressure; ONSD values below $8.0\text{ mm}$ exclude raised ICP.
+B. High likelihood of **elevated intracranial pressure ($>20\text{ mmHg}$)** because mean ONSD exceeds the validated $5.0\text{--}5.7\text{ mm}$ cutoff (pooled sensitivity $90\%$, specificity $85\%$); initiate ICP-lowering measures and arrange urgent neurosurgical CT/transfer.
+C. Ocular ultrasound is strictly contraindicated in traumatic brain injury unless a globe rupture is present.
+D. ONSD should be measured $15\text{ mm}$ posterior to the optic disc for optimal accuracy.
+E. Mean ONSD $6.2\text{ mm}$ confirms brain death without needing a clinical exam.
+
+::: {.callout-note title="Answer & Explanation — Question 8" collapse="true"}
+**Correct Answer: B.** Because the optic nerve sheath communicates directly with the intracranial subarachnoid space, raised ICP distends the retrobulbar sheath rapidly. In the Dubourg et al. meta-analysis, measuring ONSD **$3\text{ mm}$ posterior to the retina** with cutoffs around **$5.0\text{--}5.7\text{ mm}$** predicts $\text{ICP} > 20\text{ mmHg}$ with pooled sensitivity $90\%$ and specificity $85\%$ [@dubourg_2011].
+
+- **A is incorrect:** $6.2\text{ mm}$ is markedly abnormal (normal $<5.0\text{ mm}$).
+- **C is incorrect:** Ocular POCUS is contraindicated *only* when open globe trauma is suspected, not in closed TBI.
+- **D is incorrect:** The standardized measurement landmark is exactly **$3\text{ mm}$** posterior to the globe/retina.
+- **E is incorrect:** ONSD detects raised ICP, never brain death.
+:::
+
+**Question 9.** Based on the multicenter **STRATUS randomized trial (*JAMA* 2023)** and modern ICU monitoring stewardship, which unit-wide policy change most effectively reduces iatrogenic anemia and packed red blood cell (PRBC) transfusions in critically ill adults?
+
+A. Transitioning from standard large-volume vacutainers to **small-volume blood collection tubes** alongside eliminating non-indicated "routine daily" standing lab panels.
+B. Transfusing PRBCs prophylactically whenever hemoglobin falls below $10.0\text{ g/dL}$ to offset daily phlebotomy.
+C. Drawing all ICU blood tests exclusively from peripheral venipuncture rather than arterial lines while keeping standard $10\text{ mL}$ tubes.
+D. Replacing all CBC and chemistry testing with continuous pulse oximetry.
+E. Removing all arterial lines within 6 hours of shock admission regardless of vasopressor dose.
+
+::: {.callout-note title="Answer & Explanation — Question 9" collapse="true"}
+**Correct Answer: A.** The multicenter STRATUS stepped-wedge cluster RCT (*JAMA* 2023, $>27{,}000$ ICU patients) demonstrated that adopting **small-volume blood collection tubes** significantly decreased PRBC transfusion requirements without increasing insufficient-specimen rejection rates, complementing daily stewardship against reflexive standing lab orders [@siegal_2023_stratus].
+
+- **B is incorrect:** Restrictive transfusion thresholds ($\text{Hb}\ 7\text{ g/dL}$ in most ICU patients) outperform liberal $10\text{ g/dL}$ triggers [@carson_2023].
+- **C is incorrect:** Peripheral draws using large $10\text{ mL}$ tubes still waste substantial blood volume.
+- **D and E are incorrect:** Neither pulse oximetry nor premature A-line removal in unstable shock substitutes for targeted laboratory and hemodynamic care.
+:::
+
+### Key Reference Synthesis
+
+| Citation Key | Domain Covered | Bedside Take-Home Message |
+| :--- | :--- | :--- |
+| `@marino`, `@saugel_2020_art`, `@kim_2013_radial` | Transducer physics, damping, & radial-femoral gradient | Level at phlebostatic axis ($10\text{ cm} = 7.4\text{ mmHg}$), run q8h square-wave test, & switch to femoral A-line in high-dose shock discrepancy |
+| `@sjoding_2020`, `@cook_2011_nap4` | Pulse oximetry racial bias & continuous capnography | Maintain safe $\text{SpO}_2$ buffer + co-oximetry for COHb/MetHb; mandate continuous $\text{EtCO}_2$ on all ventilated patients |
+| `@marik_2008`, `@monnet_2016`, `@cecconi_2014_esicm`, `@hernandez_2019` | CVP waveforms, dynamic indices, PiCCO/EVLW, & CRT | Read CVP waveforms (not static preload targets); use $\text{PVPI} < 3$ vs. $\ge 3$, PLR/PPV, and CRT for shock guidance |
+| `@kirkpatrick_2013_wsacs`, `@malbrain_2020` | Kron bladder IAP & Abdominal Perfusion Pressure | Instill strictly $\le 25\text{ mL}$ saline supine, read end-expiration ($\text{cmH}_2\text{O} \div 1.36$), target $\text{APP} \ge 60\text{ mmHg}$ |
+| `@dubourg_2011`, `@siegal_2023_stratus`, `@soni_2019` | ONSD POCUS neuromonitoring & phlebotomy conservation | Screen raised ICP via bilateral ONSD ($>5.0\text{--}5.7\text{ mm}$) & adopt small-volume tubes (STRATUS) to prevent ICU anemia |
+
+: Core Reference Mapping for Comprehensive Invasive and Non-Invasive ICU Monitoring. {#tbl-monitoring-refs .striped .hover tbl-colwidths="[28,28,44]"}
+
+::: {.callout-important title="Dual-Coding & Spaced-Repetition Anchor (24-Hour / 7-Day / 30-Day Recall)"}
+- **24-Hour Bedside Drill:** On your next ICU shift, personally perform one **arterial fast-flush square-wave test**, check the transducer's alignment to the **phlebostatic axis**, inspect one **$\text{EtCO}_2$ waveform** for its 4 phases, and verify that every patient on a continuous **NMBA infusion** has active depth-of-sedation monitoring (BIS $40\text{--}60$).
+- **7-Day Equation Recall:** Re-derive from memory: (1) **$10\text{ cm}$ transducer shift $= 7.4\text{ mmHg}$** (below = falsely high; above = falsely low); (2) **$\text{PaCO}_2 - \text{EtCO}_2$ normal $2\text{--}5\text{ mmHg}$**; (3) **$\text{APP} = \text{MAP} - \text{IAP} \ge 60$** using $\le 25\text{ mL}$ saline; and (4) **$\text{PVPI} < 3$** (hydrostatic) vs. **$\ge 3$** (ARDS permeability).
+- **30-Day Multimodal Synthesis:** Integrate waveform mastery across the entire `part: Critical care` curriculum—linking arterial/CVP/PiCCO tracings to shock resuscitation, capnography to RSI airway verification and ARDS dead space, Kron IAP to severe trauma/pancreatitis, and ICP $P_2 > P_1$ / ONSD to neurocritical care [@marino; @harrison_2022; @PK_2018; @mcgee_2018; @teasdale_1974; @wijdicks_2005; @godoy_2012b; @lichtenstein_2015].
+:::

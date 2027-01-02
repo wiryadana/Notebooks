@@ -1,765 +1,803 @@
-# Emergency & Intensive Care Medicine
+# Foundations of Critical Care Medicine: ICU Triage, Organ-Failure Scoring (SOFA/APACHE II), Rapid Response (NEWS2), Daily Rounding Bundles (FAST-HUGS-BID), and ICU Safety Architecture {#sec-critical-care}
 
-## Approach to Critical Ill Patients
-
-#### Assesment of illness severity
-
-Important for:
-
-::: {.callout-note title="Importance of Illness Severity Assessment"}
-- Resource allocation
-- Hospital administrative policies
-- Assess quality of care
+::: {.callout-note title="Four Strategic Questions at the Bedside of Every Critically Ill Patient"}
+1. **Does this patient truly belong in an ICU bed right now?** When beds are scarce, apply the **SCCM Priority 1--5 framework** integrated with the **Clinical Frailty Scale (CFS 1--9)** rather than *first-come, first-served* instinct: prioritize recoverable patients needing invasive organ support (**Priority 1--2**) over stable monitoring candidates suited for a High Care Unit (**Priority 3--4**) or irreversible terminal hosts better served by compassionate palliative care (**Priority 5**).
+2. **Are we stabilizing a deteriorating ward patient immediately—or waiting passively for an empty ICU bed?** When called by a Rapid Response Team (RRT) for **NEWS2 $\ge$ 7**, a **single red parameter (score 3)**, or a respiratory rate exceeding $24\text{ breaths/min}$, launch immediate **ABCDE resuscitation, lactate/blood-gas sampling, and reversible-cause therapy** at the bedside within 5 minutes rather than delaying care until transfer.
+3. **Did our morning round actively eliminate iatrogenic ICU harm?** Every critically ill patient accumulates preventable risk from tubes, sedatives, immobility, and broad-spectrum antimicrobials; audit all 11 items of **FAST-HUGS-BID** daily—especially **"Can we remove the central line and Foley catheter today?"** and **"Can we de-escalate antibiotics?"**
+4. **Are we interpreting severity scores honestly when speaking with families?** Remember that **APACHE II**, **SAPS 3**, and single-day **SOFA** scores estimate *population-level* risk for quality benchmarking and trial stratification; **never** invoke a day-1 severity score alone to deny ICU admission or justify withdrawing life-sustaining therapy in an individual patient without evaluating serial **$\Delta$SOFA** trajectories and clinical responsiveness.
 :::
 
-::: {.callout-important title="Red Flag"}
-Patient with RR > 22/min, GCS Decreased, atau SBP < 100 mmHg has high mortality.
+## Systems and Physiological Foundations of Critical Illness Trajectories, Organ Cross-Talk, and Iatrogenic ICU Harm {#sec-cc-foundations}
+
+Critical care medicine is defined less by the walls of a room than by a physiological mindset: the continuous, proactive interception of cellular dysoxia and cascading organ failure before biological injury crosses the threshold of irreversibility [@marino; @harrison_2022]. An intensive care unit (ICU) concentrates the highest nursing ratios ($1\text{:}1$ to $1\text{:}2$), invasive hemodynamic and respiratory organ-support technology, and multidisciplinary expertise in the hospital—at a daily expenditure three to six times higher than a general medical ward [@nates_2016_sccm]. Yet modern critical care begins long before a patient crosses the ICU threshold and continues after they leave it. Understanding how physiological deterioration unfolds on general wards, how failing organs amplify one another's injury, and how ICU interventions themselves generate secondary harm forms the bedrock of safe intensivist practice.
+
+### The 6--24 Hour Physiological Warning Window and RRT Failure Limbs
+
+In-hospital cardiac arrest on a general ward is rarely a sudden, unforeseeable electrical catastrophe. Retrospective and prospective hospital surveillance studies consistently demonstrate that **$60\%\text{--}80\%$ of ward cardiac arrests and unanticipated ICU transfers are preceded by measurable physiological deterioration 6--24 hours earlier** [@hillman_2005_merit; @rcp_news2_2017]. The earliest and most sensitive warning signals are not profound hypotension or cyanosis—which represent late decompensation after sympathetic reserves are exhausted—but **tachypnea (respiratory rate $>24\text{ breaths/min}$)** and **acute-onset confusion or delirium**, reflecting rising metabolic acidosis, early hypoxemia, or cerebral hypoperfusion [@rcp_news2_2017; @mcgee_2018].
+
+Why do hospitals still miss these precursors? Rapid Response Systems (RRS) fail along two distinct operational limbs [@devita_2006_rrs]:
+- **Afferent limb failure (detection and escalation failure):** Vital signs are recorded inaccurately (respiratory rate casually charted as "20" without counting a full minute), aggregate early-warning scores are left uncalculated, or ward nurses hesitate to escalate because peripheral pulse oximetry still reads $95\%$ on high-flow oxygen masks despite extreme work of breathing.
+- **Efferent limb failure (response and execution failure):** The alarm is triggered, but the responding team arrives late, lacks airway or critical care stabilization skills, or defers active resuscitation while waiting hours for an ICU bed to open. Closing both limbs transforms critical care from a reactive "code blue" rescue service into an **"ICU without walls."**
+
+### Organ Cross-Talk and the Cascade Toward Multiple Organ Dysfunction Syndrome (MODS)
+
+A critically ill organ never fails in biological isolation. Through shared neurohumoral signaling, endothelial glycocalyx shedding, microvascular thrombosis, and inflammatory cytokine release, injury in one organ system rapidly propagates to distant beds—a phenomenon termed **organ cross-talk** [@marino; @harrison_2022]:
+- **Lung--Kidney Cross-Talk:** Injurious mechanical ventilation with excessive tidal volumes or driving pressure releases systemic inflammatory mediators (IL-6, TNF-$\alpha$) and elevates intrathoracic pressure, impairing renal venous return and precipitating acute kidney injury (AKI); conversely, uremic fluid overload and metabolic acidosis worsen extravascular lung water and drive severe hyperpnea.
+- **Heart--Kidney Cross-Talk:** Acute venous congestion elevates renal interstitial pressure and reduces transrenal perfusion gradients, accelerating cardiorenal AKI even when cardiac output appears preserved, while AKI-induced hyperkalemia and volume overload depress myocardial contractility and trigger lethal arrhythmias.
+- **Gut--Liver--Immune Cross-Talk:** Splanchnic hypoperfusion during shock or prolonged fasting disrupts intestinal tight junctions, permitting translocation of endotoxin and enteric pathogens into the portal circulation; impaired hepatic Kupffer-cell clearance then amplifies systemic vasodilatory inflammation, coagulopathy, and septic encephalopathy [@evans_2021; @marino].
+
+Because organ failures interact multiplicatively rather than additively, hospital mortality climbs steeply as additional organ systems fail—making early, simultaneous multi-organ surveillance essential.
+
+### Iatrogenic ICU Harm and the Logic of Protective Checklists
+
+The second foundational truth of intensive care is that **every life-saving ICU intervention carries a predictable iatrogenic tax** [@marino; @vincent_2005_fasthug]. Mechanical ventilation reverses lethal hypoxemia yet risks ventilator-induced lung injury (VILI) and ventilator-associated pneumonia (VAP); central venous and urinary catheters permit vasopressor delivery and hourly diuresis tracking yet create direct highways for central line-associated bloodstream infections (CLABSI) and catheter-associated urinary tract infections (CAUTI) [@mermel_2009; @hooton_2010]; deep sedation eases tube tolerance yet drives ICU delirium, prolonged ventilation, and ICU-acquired weakness (ICU-AW) affecting $25\%\text{--}50\%$ of long-stay survivors [@kress_2014; @pun_2019_abcdef]. Consequently, **systematically subtracting unnecessary tubes, sedatives, and antimicrobials through daily rounding checklists saves as many lives as adding high-technology organ support** [@pronovost_2006_keystone; @vincent_2009_fasthugsbid].
+
+### Static Severity Scores (APACHE II / SAPS 3) vs. Dynamic Organ-Failure Tracking ($\Delta$SOFA)
+
+A recurring conceptual error among medical trainees is treating all ICU scoring systems as interchangeable mortality calculators. In reality, critical care scoring divides sharply into two operational classes [@ferreira_2001_sofa; @knaus_1985_apache2]:
+- **Static admission risk-adjustment scores (APACHE II, SAPS 3):** Calculated *once* from the worst physiological derangements in the first 24 hours (APACHE II, 0--71 points) or first hour of ICU admission (SAPS 3), combined with age and chronic health points [@knaus_1985_apache2; @moreno_2005_saps3]. Their legitimate purpose is **population-level case-mix adjustment**, clinical trial randomization balance, and calculating a unit's **Standardized Mortality Ratio ($\text{SMR} = \text{Observed Mortality} / \text{Expected Mortality}$)** for institutional quality assurance ($\text{SMR} < 1.0$ denotes better-than-predicted unit performance). They are **not** calibrated to dictate life-or-death withdrawal decisions for a single patient.
+- **Dynamic organ-dysfunction scores (SOFA and $\Delta$SOFA):** Quantify daily dysfunction across six organ systems (0--4 points each; total 0--24) [@vincent_1996_sofa]. Unlike APACHE II, SOFA is designed to be repeated every 24 hours. Serial trajectory ($\Delta\text{SOFA}$) outperforms any single day-1 snapshot: an unchanged or rising SOFA score over the first 48--96 hours signals non-response to therapy and carries hospital mortality exceeding $50\%$, whereas a declining trajectory ($\Delta\text{SOFA} \le -2$) indicates physiological reversal regardless of a grim admission score [@ferreira_2001_sofa; @singer_2016_sepsis3]. Alongside organ failure, **pre-morbid biological reserve**—captured rapidly at admission by the **Clinical Frailty Scale (CFS 1--9)**—strongly modifies functional survival in older ICU adults [@flaatten_2017_vip1; @guidet_2020_vip2].
+
+```{r}
+#| label: fig-sofa-trajectory-mortality
+#| fig-cap: "Dynamic Prognostic Power of Serial SOFA Score Trajectories (Days 1 to 5) Compared with Static Admission Scores: (A) Representative Serial SOFA Trajectories Starting from an Identical Severe Day-1 Score of 12; (B) Observed Hospital Mortality Gradient Stratified by 48-96 Hour Delta SOFA Trend (Adapted Conceptually from Ferreira et al. JAMA 2001 and Sepsis-3 Principles)."
+#| fig-width: 10.6
+#| fig-height: 4.5
+
+par(mfrow = c(1, 2), mar = c(4.6, 4.5, 3.2, 1.4), bg = "white")
+
+# --- Panel A: Serial SOFA trajectories from identical Day-1 baseline ---
+days <- 1:5
+sofa_worsen <- c(12, 13.5, 15.0, 16.0, 17.0)
+sofa_static <- c(12, 12.2, 11.8, 12.0, 11.5)
+sofa_improv <- c(12, 10.0, 7.5, 5.5, 4.0)
+
+plot(days, sofa_worsen, type = "n", xlim = c(1, 5), ylim = c(0, 20),
+     xlab = "ICU Day", ylab = "Total SOFA Score (0-24)",
+     main = "A. Same Day-1 SOFA (12), Divergent Trajectories",
+     xaxt = "n", cex.axis = 0.88, cex.main = 0.96)
+axis(1, at = 1:5, labels = paste("Day", 1:5), cex.axis = 0.85)
+grid(col = "#E2E8F0", lty = 3)
+polygon(c(1, 5, 5, 1), c(14, 14, 20, 20), col = rgb(0.96, 0.82, 0.82, 0.35), border = NA)
+lines(days, sofa_worsen, col = "#DC2626", lwd = 2.8, type = "o", pch = 17, cex = 0.9)
+lines(days, sofa_static, col = "#D97706", lwd = 2.6, lty = 2, type = "o", pch = 15, cex = 0.85)
+lines(days, sofa_improv, col = "#16A34A", lwd = 2.8, type = "o", pch = 19, cex = 0.9)
+text(4.15, 17.8, "Worsening (Delta >= +2)", col = "#B91C1C", cex = 0.72, font = 2)
+text(4.15, 12.9, "Static (Delta -1 to +1)", col = "#B45309", cex = 0.72, font = 2)
+text(4.15, 2.5, "Improving (Delta <= -2)", col = "#15803D", cex = 0.72, font = 2)
+text(1.55, 19.0, "High Mortality Zone", col = "#991B1B", cex = 0.68, font = 3)
+box()
+
+# --- Panel B: Hospital mortality gradient by 48-96h Delta SOFA ---
+mort_vals <- c(18, 42, 68, 86)
+bar_cols <- c("#16A34A", "#F59E0B", "#EA580C", "#B91C1C")
+bp <- barplot(mort_vals, ylim = c(0, 102), col = bar_cols, border = "#1E293B",
+              names.arg = c("Improving\n(Delta <= -2)", "Static\n(Delta -1 to +1)",
+                            "Worsening\n(Delta +2 to +3)", "Severe Surge\n(Delta >= +4)"),
+              ylab = "Approximate Hospital Mortality (%)",
+              main = "B. Mortality Gradient by 48-96h Delta SOFA",
+              cex.names = 0.74, cex.axis = 0.88, cex.main = 0.96)
+grid(nx = NA, ny = NULL, col = "#E2E8F0", lty = 3)
+barplot(mort_vals, col = bar_cols, border = "#1E293B", add = TRUE, axes = FALSE, names.arg = rep("", 4))
+text(bp, mort_vals + 4.5, labels = paste0("~", mort_vals, "%"), font = 2, cex = 0.84, col = "#0F172A")
+abline(h = 50, col = "#7F1D1D", lty = 2, lwd = 1.2)
+text(1.15, 54, "50% Threshold", col = "#7F1D1D", cex = 0.72, font = 2)
+box()
+```
+
+```{r}
+#| label: fig-news2-cfs-survival
+#| fig-cap: "Early Warning Escalation and Pre-Morbid Reserve in Critical Care: (A) RCP NEWS2 Clinical Escalation Ladder Highlighting the Single Red-Score Trigger and >= 7 Emergency RRT Threshold; (B) Impact of Baseline Clinical Frailty Scale (CFS 1-9) on 30-Day ICU Survival in Older Critically Ill Adults (Conceptual Synthesis from VIP1/VIP2 Cohorts)."
+#| fig-width: 10.6
+#| fig-height: 4.5
+
+par(mfrow = c(1, 2), mar = c(4.6, 4.5, 3.2, 1.4), bg = "white")
+
+# --- Panel A: NEWS2 Escalation Ladder ---
+news_x <- 0:12
+arrest_risk <- c(0.4, 0.8, 1.3, 2.2, 3.5, 6.2, 9.5, 15.0, 21.5, 29.0, 38.0, 48.0, 58.0)
+plot(news_x, arrest_risk, type = "n", xlim = c(0, 12), ylim = c(0, 68),
+     xlab = "Aggregate NEWS2 Score", ylab = "24-Hour Deterioration / ICU Transfer Risk (%)",
+     main = "A. NEWS2 Ward Escalation Ladder",
+     cex.axis = 0.86, cex.main = 0.96)
+rect(0, 0, 4.5, 68, col = rgb(0.86, 0.96, 0.89, 0.55), border = NA)
+rect(4.5, 0, 6.5, 68, col = rgb(0.99, 0.92, 0.74, 0.65), border = NA)
+rect(6.5, 0, 12, 68, col = rgb(0.98, 0.82, 0.82, 0.55), border = NA)
+grid(col = "#E2E8F0", lty = 3)
+lines(news_x, arrest_risk, col = "#1E3A8A", lwd = 2.8, type = "o", pch = 19, cex = 0.8)
+abline(v = 5, col = "#D97706", lty = 2, lwd = 1.5)
+abline(v = 7, col = "#DC2626", lty = 2, lwd = 1.8)
+text(2.2, 60, "Low (0-4)\nWard q4-6h\n(Red 3 = MD Review)", cex = 0.66, font = 2, col = "#166534")
+text(5.5, 60, "Med\n(5-6)\nUrgent\nq1h", cex = 0.66, font = 2, col = "#92400E")
+text(9.3, 60, "High (>= 7)\nEMERGENCY RRT\nContinuous Mon.\nICU/HCU Eval", cex = 0.68, font = 2, col = "#991B1B")
+box()
+
+# --- Panel B: Clinical Frailty Scale (CFS 1-9) vs 30-Day ICU Survival ---
+cfs <- 1:9
+surv_30d <- c(86, 83, 79, 73, 65, 56, 44, 30, 14)
+cfs_cols <- c("#15803D", "#16A34A", "#22C55E", "#84CC16",
+              "#EAB308", "#F59E0B", "#EA580C", "#DC2626", "#7F1D1D")
+bp2 <- barplot(surv_30d, names.arg = paste0("CFS ", cfs), ylim = c(0, 102),
+               col = cfs_cols, border = "#1E293B",
+               xlab = "Baseline Clinical Frailty Scale (Pre-Illness Reserve)",
+               ylab = "Approximate 30-Day ICU Survival (%)",
+               main = "B. Frailty (CFS 1-9) vs. Elderly ICU Survival",
+               cex.names = 0.68, cex.axis = 0.86, cex.main = 0.96)
+grid(nx = NA, ny = NULL, col = "#E2E8F0", lty = 3)
+barplot(surv_30d, col = cfs_cols, border = "#1E293B", add = TRUE, axes = FALSE, names.arg = rep("", 9))
+text(bp2, surv_30d + 4, labels = paste0(surv_30d, "%"), cex = 0.68, font = 2, col = "#0F172A")
+abline(v = mean(bp2[4:5]), col = "#334155", lty = 2, lwd = 1.2)
+text(mean(bp2[1:4]), 95, "Fit / Vulnerable (CFS 1-4)", cex = 0.68, font = 2, col = "#166534")
+text(mean(bp2[5:9]), 95, "Frail to Terminal (CFS 5-9)", cex = 0.68, font = 2, col = "#991B1B")
+box()
+```
+
+## ICU Admission Triage, Daily Rounding, Reporting Templates, and Navigation Workflow {#sec-cc-workflow-templates}
+
+High-reliability critical care hinges on structured communication at four clinical inflection points: ICU admission triage, ward Rapid Response Team rescue, daily multidisciplinary rounding, and safe step-down discharge [@nates_2016_sccm; @vincent_2009_fasthugsbid; @pronovost_2003_goals]. Unstructured narrative notes routinely omit frailty baselines, indwelling catheter dwell times, and post-ICU deprescribing plans. The four standardized templates below operationalize these checkpoints across Indonesian tertiary ICUs, district HCUs, and inpatient wards.
+
+::: {.panel-tabset}
+
+### Admission Triage & CFS Consult
+
+```text
+========================================================================
+ICU ADMISSION TRIAGE & SCCM PRIORITY / CFS JUSTIFICATION CONSULT
+========================================================================
+Date / Time Consult : [YYYY-MM-DD HH:MM] | Referring Unit: [ED / Ward / OR]
+Patient / Age / Sex : [Name] | [__ y] | [M/F] | MRN: [________]
+Primary Diagnosis   : [e.g., Community-Acquired Pneumonia + Septic Shock]
+------------------------------------------------------------------------
+1. OBJECTIVE PHYSIOLOGICAL ACUITY AT BEDSIDE EXAMINATION
+   - Airway/Breathing : RR [__]/min | SpO2 [__]% on [Device/FiO2] | S/F: [___]
+   - Circulation      : BP [___/___] (MAP [__]) | HR [__] | Lactate: [___]
+   - Disability       : GCS [__] (E_V_M_) | ACVPU: [A/C/V/P/U] | NEWS2: [__]
+   - Baseline SOFA    : [__ / 24] (Resp:_ Coag:_ Liv:_ CV:_ CNS:_ Ren:_)
+
+2. PRE-MORBID RESERVE & REVERSIBILITY ASSESSMENT
+   - Clinical Frailty Scale (2 weeks pre-illness): CFS [1 - 9]
+   - Major Comorbidities / Active Malignancy / End-Stage Organ Failure:
+     [List concise reversible vs. irreversible baseline conditions]
+   - Patient / Family Goals of Care & Code Status: [Full / DNR / DNI / TLT]
+
+3. SCCM PRIORITY TIER & BED-ALLOCATION DISPOSITION
+   [ ] Priority 1 (ICU — Full Support, High Recovery Potential)
+   [ ] Priority 2 (ICU — Organ Support with Limits / Lower Recovery)
+   [ ] Priority 3 (HCU / Step-Down — Monitoring / NIV; Escalate if Fails)
+   [ ] Priority 4 (HCU / Ward — Limited Support / Palliative-Oriented)
+   [ ] Priority 5 (Palliative / Comfort Care — Irreversible Terminal)
+   Disposition Decision: [Admit ICU / Admit HCU / ICU-in-ED Bridge / Palliative]
+   Target Transfer Time: [< 1 hr Trauma | < 4-6 hr Non-Trauma]
+========================================================================
+Triaging Clinician  : ____________________  ICU Attending: _____________
+```
+
+### Ward RRT / NEWS2 >= 7 SBAR
+
+```text
+========================================================================
+RAPID RESPONSE TEAM (RRT) — 5-MINUTE STABILIZATION & SBAR HANDOFF
+========================================================================
+Activation Time : [HH:MM] | Arrival Time: [HH:MM] (Target < 5-10 min)
+Trigger         : [ ] NEWS2 >= 7  [ ] NEWS2 5-6  [ ] Single Score 3  [ ] Worried RN
+Current NEWS2   : [__] (RR:__ SpO2:__ O2:__ SBP:__ HR:__ ACVPU:__ Temp:__)
+------------------------------------------------------------------------
+5-MINUTE ABCDE BED-SIDE STABILIZATION EXECUTED
+- [A] Airway     : [Patent / Suctioned / OPA-NPA / Urgent Intubation]
+- [B] Breathing  : [O2 titrated / Target 94-98% or 88-92% COPD / ABG sent]
+- [C] Circulation: [2 large-bore IVs / Lactate + Cultures / Fluid or Pressor]
+- [D] Disability : [Capillary Glucose: ___ mg/dL / Pupils / GCS / Seizure Rx]
+- [E] Exposure   : [Temp / Bleeding / Rash / Focused Bedside POCUS findings]
+
+SBAR ESCALATION HANDOFF TO ICU / PRIMARY TEAM
+- S (Situation)  : [Patient name, ward/bed, acute trigger & current instability]
+- B (Background) : [Admission dx, key comorbidities, CFS, code status, allergies]
+- A (Assessment) : [Working diagnosis of deterioration + response to 5-min Rx]
+- R (Recommend)  : [Immediate ICU transfer / HCU upgrade / Repeat review q30m]
+========================================================================
+RRT Lead (MD/RN) : ____________________  Receiving Team: _______________
+```
+
+### Daily ICU Note + FAST-HUGS-BID
+
+```text
+========================================================================
+DAILY MULTIDISCIPLINARY ICU PROGRESS NOTE (SYSTEMS + FAST-HUGS-BID)
+========================================================================
+ICU Day: [__] | Vent Day: [__] | APACHE II (Day 1): [__]
+Serial SOFA: Yesterday [__] -> Today [__] | Delta SOFA: [+/-__]
+24-Hr Fluid Balance: In [____] mL - Out [____] mL = Net [+/-____ mL]
+------------------------------------------------------------------------
+ORGAN-SYSTEM SUMMARY (BRIEF)
+- Neuro/PADIS : RASS [__] | CAM-ICU [Pos/Neg] | Pain [CPOT/NRS __]
+- Resp        : Mode [___] Vt [__] PEEP [__] FiO2 [__] P/F or S/F [___]
+- Cardio      : MAP [__] | Vasopressors: [Drug & mcg/kg/min] | Lactate [__]
+- Renal/Lytes : UOP [__ mL/kg/h] | Cr [__] | K/Na/Mg/PO4: [__________]
+- Heme/ID     : Hb/Plt/INR [___] | Temp [__] | WBC/PCT | Active Cultures
+
+MANDATORY 11-POINT FAST-HUGS-BID AUDIT (CO-VERIFIED WITH RN & PHARM)
+[F] Feeding         : [EN/PN/NPO — kcal & protein % target achieved]
+[A] Analgesia       : [Active regimen + pain score at goal?]
+[S] Sedation        : [Target RASS -2 to 0 | Daily SAT completed? Yes/No]
+[T] Thromboprophyl. : [Enoxaparin/UFH/IPC active? Contraindication?]
+[H] Head-of-Bed     : [Strictly 30-45 deg verified? Yes/No]
+[U] Ulcer Prophyl.  : [Indicated (Vent>48h/Coag/Shock)? PPI/H2RA/STOP]
+[G] Glycemic Ctrl   : [24h BG range ___ mg/dL | Target 140-180 mg/dL]
+[S] SBT / Weaning   : [SBT screen passed? Trial done? Extubation plan]
+[B] Bowel Regimen   : [Last BM Day __ | Laxative / Ileus / Diarrhea check]
+[I] Indwelling Lines: CVC Day [__] -> [KEEP (reason) / REMOVE TODAY]
+                      Foley Day [__] -> [KEEP (reason) / REMOVE TODAY]
+                      A-Line Day [__] -> [KEEP / REMOVE TODAY]
+[D] De-escalation   : [Abx Day __ | Narrow / Stop / Source control status]
+========================================================================
+Rounding MD      : ____________________  Bedside RN / Pharm: ___________
+```
+
+### Safe ICU-to-Ward Transfer
+
+```text
+========================================================================
+ICU-TO-WARD SAFE DISCHARGE, DEPRESCRIBING, & PICS TRANSITION SUMMARY
+========================================================================
+Discharge Timing  : [HH:MM] — Daytime Transfer (07:00-19:00)? [Yes / No*]
+                    (*If nighttime discharge unavoidable, document reason
+                     & mandatory 4-hr ICU Outreach follow-up!)
+Destination Unit  : [HCU / General Ward Bed #] | Receiving MD: [_______]
+------------------------------------------------------------------------
+1. PHYSIOLOGICAL STABILITY & DEVICE REMOVAL AUDIT PRIOR TO TRANSFER
+   - Off vasopressors >= 24 h? [Yes/No] | Off invasive vent >= 24 h? [Yes/No]
+   - Pre-transfer NEWS2: [__] (Target <= 4) | Oxygen: [Room Air / <= 4 L NC]
+   - Central Line Removed? [Yes / No — specify PICC/HD catheter justification]
+   - Foley Catheter Removed? [Yes / No — document strict retention indication]
+
+2. MANDATORY ICU MEDICATION RECONCILIATION (DEPRESCRIBING CHECK)
+   [ ] Stress-Ulcer PPI (Pantoprazole/Omeprazole): [STOPPED / Chronic indic.]
+   [ ] ICU Delirium Antipsychotic (Haloperidol/Quetiapine): [STOPPED / Psych]
+   [ ] Vasopressor-Weaning Midodrine / Fludrocortisone: [STOPPED / Tapered]
+   [ ] Chronic Home Meds Resumed (Beta-blocker, Statin, Anticoag, Insulin):
+       [Specify exact restart timing]
+   [ ] Antibiotic Stop Date Documented: [Drug -> Stop on YYYY-MM-DD]
+
+3. POST-INTENSIVE CARE SYNDROME (PICS) & OUTREACH FOLLOW-UP
+   - ICU-AW / Swallow / Mobility Risk: [PT/OT & dysphagia consult ordered]
+   - Ward Escalation Triggers        : [Call RRT if NEWS2 >= 5-7 or RR > 24]
+   - 48-72 Hr ICU Outreach Follow-Up : [Scheduled Date: YYYY-MM-DD]
+========================================================================
+Discharging MD    : ____________________  Receiving Ward RN: ___________
+```
+
 :::
 
-Two most commonly used scoring systems:
+To connect ward deterioration seamlessly with bed allocation in Indonesian hospitals facing chronic ICU occupancy strain, the hospital-wide escalation pathway must integrate immediate bedside stabilization with transparent priority gating (@fig-indonesian-icu-triage-flow).
 
-1.  SOFA (Sequential Organ Failure Assessment)
+```{mermaid}
+%%| label: fig-indonesian-icu-triage-flow
+%%| fig-cap: "Hospital-Wide Critical Illness Detection, 5-Minute Stabilization, and SCCM Priority 1-5 Bed-Allocation Pathway Adapted for Indonesian Hospitals."
+flowchart LR
+  A["ED or Ward Trigger<br/>NEWS2 >= 5-7 or Red 3<br/>RR > 24 or Worried RN"] --> B["5-Min RRT / ED ABCDE<br/>Airway + O2 + Lactate<br/>Reversible Cause Rx"]
+  B --> C{"Reversibility &<br/>SCCM Priority + CFS"}
+  C -- "Priority 1-2<br/>Invasive Support" --> D["Admit ICU Bed<br/>If Full = ICU-in-ED<br/>Bridge + Re-Triage"]
+  C -- "Priority 3-4<br/>Close Mon / NIV" --> E["Admit HCU Step-Down<br/>q1h NEWS2 Surveillance<br/>Escalate if Deteriorating"]
+  C -- "Priority 5<br/>Terminal / CFS 8-9" --> F["Palliative Comfort Care<br/>Family Goal Alignment<br/>Avoid Futile Intubation"]
+```
 
-2.  APACHE (Acute Physiology and Chronic Health Evaluation)
+## Master Reference Matrices: ICU Emergency Compass and Triage Standards {#sec-cc-compass-triage}
 
+When an internist or resident faces an acute crisis at 02:00 AM, rapid mental indexing to the exact organ-specific management chapter prevents cognitive overload. @tbl-icu-navigation-compass serves as the master navigation compass for all 27 chapters in `part: Critical care`, linking bedside clinical presentations directly to their dedicated modules.
 
-As the current guideline, qSOFA not recommended as the main diagnostic tools.[^1]
+| Clinical Syndrome / Operational Domain | Immediate Bedside Recognition Trigger | Target Chapter File & Planned Anchor^a^ |
+| :--- | :--- | :--- |
+| **Foundations, Triage, RRT, & Rounding** | NEWS2 $\ge$ 5--7, ICU bed rationing, SOFA/APACHE II, FAST-HUGS-BID | `critical_care.qmd` (@sec-critical-care) |
+| **Multimodal Monitoring & Waveforms** | Arterial-line damping, CVP/PPV/SVV, capnography, IAP measurement | `icu_multimodal_monitoring.qmd` (`#sec-icu-monitoring`) |
+| **Vascular & Arterial Access / ABG** | Ultrasound CVC/PICC cannulation, radial A-line, ABG sampling & error | `vascular_access_peripheral_picc_cvc.qmd`, `arterial_access_abg_sampling.qmd` |
+| **ICU Hygiene, HAI, & Environment** | CHG bathing, VAP/CLABSI/CAUTI SOPs; bed spacing, HVAC, alarm hygiene | `icu_infection_control_hygiene_hai.qmd`, `icu_environment_nursing_operations.qmd` |
+| **Shock, Fluids, Sepsis, & Hemorrhage** | MAP $<65$, lactate $>2$, fluid responsiveness, Hour-1 sepsis, MTP 1:1:1 | `shock_hemodynamic_monitoring.qmd`, `iv_fluid_therapy_deresuscitation_icu.qmd`, `sepsis_septic_shock_icu.qmd`, `hemorrhagic_shock_massive_transfusion_icu.qmd` |
+| **Trauma, IAH/ACS, & Post-Op ICU** | Polytrauma damage control, IAP $>20\text{ mmHg}$ + organ failure, post-op care | `severe_trauma_iah_acs_icu.qmd`, `postoperative_organ_specific_icu.qmd` |
+| **Airway, Ventilation, ARDS, & Weaning** | RSI difficult airway, $6\text{ mL/kg}$ PBW, $\text{P/F} <150$ proning/ECMO, SBT/ICU-AW | `airway_management_rsi_icu.qmd`, `invasive_mechanical_ventilation_basics.qmd`, `ards_refractory_hypoxemia_ecmo.qmd`, `ventilator_weaning_extubation_icu_aw.qmd` |
+| **Cardiac Arrest, Neuro-ICU, & Env/Burns** | Post-ROSC TTM $\le 37.5^\circ\text{C}$, ICP/status epilepticus, drowning, $>20\%$ burns | `cardiac_arrest_post_rosc_icu.qmd`, `neurocritical_care_icp_status_epilepticus.qmd`, `drowning_thermoregulation_environmental_icu.qmd`, `major_burns_inhalation_injury_icu.qmd` |
+| **PADIS, Nutrition/SUP, OB-ICU, & Ethics** | Pain/RASS/CAM-ICU, EN/glycemic/SUP, eclampsia/AFLP, end-of-life/DNR | `icu_sedation_analgesia_delirium_padis.qmd`, `icu_nutrition_glycemic_stress_ulcer.qmd`, `obstetric_critical_care.qmd`, `icu_ethics_palliative_end_of_life.qmd` |
+| **Thoracic Procedures & ICU Pharmacology** | WSD chest tube, percutaneous tracheostomy/bronch, vasoactives, CRRT PK/PD | `icu_chest_tube_thoracic_procedures.qmd`, `icu_tracheostomy_bronchoscopy_procedures.qmd`, `critical_care_pharmacology.qmd`, `icu_pk_pd_drug_adjustments.qmd` |
 
-[^1]: Sepsis-3 Guidelines, JAMA (2016).
+: Master Critical Care Emergency Navigation Compass Across All 27 Chapters of `part: Critical care`. ^a^All target `.qmd` files reside inside the `critical_care/` directory; planned section anchors in inline code avoid broken cross-reference warnings while individual chapters are progressively activated in `_quarto.yml`. {#tbl-icu-navigation-compass .striped .hover tbl-colwidths="[25,35,40]"}
 
-::: {.column-margin}
-![Ilustrasi SOFA](image/qsofa.jpg)
+For bed allocation decisions, the 2016 SCCM ICU Admission, Discharge, and Triage Guidelines updated the classic 4-tier model into an explicit **5-tier prioritization framework** that separates high-acuity ICU life support from Intermediate/High Care Unit (IMU/HCU) monitoring and palliative care [@nates_2016_sccm]. @tbl-sccm-priority-matrix translates these tiers directly into Indonesian hospital operations.
+
+| SCCM Priority Tier | Clinical Profile & Reversibility | Core Modalities Required | Recommended Care Setting | Indonesian BPJS / Surge Bed Policy^a^ |
+| :--- | :--- | :--- | :--- | :--- |
+| **Priority 1** | Critically ill, unstable; acute reversible organ failure with high recovery potential; full code | Invasive mechanical ventilation, continuous vasopressors, CRRT, ECMO/IABP, invasive hemodynamics | **Level 2/3 ICU** (RN ratio $1\text{:}1$ to $1\text{:}2$) | Highest bed priority; if ICU full, initiate full ICU-in-ED protocol & expedite transfer ($<1\text{--}6\text{ h}$) |
+| **Priority 2** | Critically ill needing ICU organ support, but lower recovery probability and/or **DNR** limits agreed | Invasive ventilation or vasopressors with defined ceiling of care (e.g., no CPR in arrest) | **ICU** (Time-Limited Trial $48\text{--}72\text{ h}$) | Admit after Priority 1; document explicit 48--72 h reassessment criteria with family before admission |
+| **Priority 3** | Organ dysfunction needing intensive monitoring or non-invasive support; stable enough to avoid immediate intubation | Intermittent NIV/HFNC ($<3\text{ h}$ trial), close post-op or electrolyte/neuro checks, insulin drip (DKA) | **HCU / Intermediate Unit** (RN ratio $1\text{:}2$ to $1\text{:}3$) | Ideal use of Indonesian HCU beds; escalate to ICU immediately if work of breathing or lactate worsens |
+| **Priority 4** | Needs HCU-level observation/NIV, but lower likelihood of survival and explicit **DNI/DNR** limitations | Non-invasive ventilation for symptom relief, close nursing care without intubation/CPR | **HCU or Monitored Ward** | Conserve ICU beds for Priority 1--2; avoid placing DNI/DNR patients in ventilator-scarce ICU bays |
+| **Priority 5** | Terminal, moribund, or irreversible end-stage illness (e.g., CFS 8--9, untreatable metastatic cancer, brain-dead non-donor) | Symptom control (opioids for dyspnea, anxiolysis, family spiritual/palliative care) | **Palliative Care / General Ward** | **Do not admit to ICU** (unless potential organ donor); early empathic goals-of-care conference |
+
+: SCCM 5-Tier ICU Admission Prioritization Framework and Indonesian ICU vs. HCU Bed-Allocation Guide [@nates_2016_sccm; @chawla_2020_icu]. ^a^Triage decisions must be made explicitly by the senior covering intensivist/physician based strictly on physiological benefit and reversibility—never on financial class, social status, or chronological age alone. {#tbl-sccm-priority-matrix .striped .hover tbl-colwidths="[14,24,22,18,22]"}
+
+## Official Organ-Failure Scoring (SOFA) and Daily Rounding (FAST-HUGS-BID) Matrices {#sec-cc-sofa-fasthugs}
+
+Accurate bedside SOFA scoring requires checking all six physiological domains daily using the worst 24-hour value for each organ [@vincent_1996_sofa; @singer_2016_sepsis3]. @tbl-sofa-official presents the official 6-organ scoring criteria, while @tbl-fast-hugs-bid details the 11-point daily multidisciplinary rounding audit.
+
+| Organ System (Parameter) | Score 0 | Score 1 | Score 2 | Score 3 | Score 4 |
+| :--- | :--- | :--- | :--- | :--- | :--- |
+| **Respiration** ($\text{PaO}_2/\text{FiO}_2$, mmHg)^a^ | $\ge 400$ | $<400$ | $<300$ | $<200$ *with resp. support* | $<100$ *with resp. support* |
+| **Coagulation** (Platelets, $\times 10^3/\mu\text{L}$) | $\ge 150$ | $<150$ | $<100$ | $<50$ | $<20$ |
+| **Liver** (Bilirubin, mg/dL) | $<1.2$ | $1.2\text{--}1.9$ | $2.0\text{--}5.9$ | $6.0\text{--}11.9$ | $\ge 12.0$ |
+| **Cardiovascular** (MAP / Vasopressors $\ge 1\text{ h}$)^b^ | $\text{MAP} \ge 70$ | $\text{MAP} < 70$ | Dopamine $\le 5$ or any Dobutamine | Dopamine $>5$ or Epi/NE $\le 0.1$ | Dopamine $>15$ or Epi/NE $>0.1$ |
+| **Central Nervous System** (GCS)^c^ | $15$ | $13\text{--}14$ | $10\text{--}12$ | $6\text{--}9$ | $<6$ |
+| **Renal** (Creatinine mg/dL or Urine Output) | $<1.2$ | $1.2\text{--}1.9$ | $2.0\text{--}3.4$ | $3.5\text{--}4.9$ or $<500\text{ mL/d}$ | $\ge 5.0$ or $<200\text{ mL/d}$ |
+
+: Official 6-Organ Sequential Organ Failure Assessment (SOFA) Score Matrix (Total 0--24 Points) [@vincent_1996_sofa; @singer_2016_sepsis3]. ^a^When arterial blood gas is unavailable, validated $\text{SpO}_2/\text{FiO}_2$ surrogates (valid when $\text{SpO}_2 \le 97\%$) estimate respiratory dysfunction; emerging SOFA-2 revisions also incorporate HFNC, modern vasopressors, and CRRT [@moreno_2023_sofa2]. ^b^Vasopressor doses in $\mu\text{g/kg/min}$ infused for at least 1 hour; Epi = epinephrine, NE = norepinephrine. ^c^Use best pre-sedation or sedation-hold GCS [@teasdale_1974]; avoid artificially inflating CNS score solely from deep sedative infusions. {#tbl-sofa-official .striped .hover tbl-colwidths="[22,12,13,17,18,18]"}
+
+| Code | Rounding Domain | Daily Actionable Bedside Question & Target | Core Iatrogenic Harm Prevented |
+| :--- | :--- | :--- | :--- |
+| **F** | **Feeding** | Can early enteral nutrition begin within $24\text{--}48\text{ h}$? Target $20\text{--}25\text{ kcal/kg/d}$ & $1.2\text{--}2.0\text{ g/kg/d}$ protein. | Gut mucosal atrophy, bacterial translocation, catabolic ICU-AW |
+| **A** | **Analgesia** | Is pain assessed q4h (NRS/CPOT/BPS) and treated *before* sedatives ("analgosedation")? | Sympathetic surge, ventilator dyssynchrony, delirium |
+| **S** | **Sedation** | Is light sedation targeted (RASS $-2$ to $0$) with daily Spontaneous Awakening Trial (SAT) & non-benzodiazepines? | Prolonged ventilation, coma, ICU delirium [@pun_2019_abcdef] |
+| **T** | **Thromboprophylaxis** | Is LMWH/UFH ordered—or mechanical IPC if active bleeding/severe thrombocytopenia? | Deep vein thrombosis (DVT) and fatal pulmonary embolism |
+| **H** | **Head-of-Bed Elevation** | Is the headboard strictly elevated $30^\circ\text{--}45^\circ$ (unless spinal/shock contraindication)? | Gastroesophageal reflux, microaspiration, VAP [@marino] |
+| **U** | **Ulcer Prophylaxis** | Does a strict high-risk indication exist (vent $>48\text{ h}$, coagulopathy, shock)? Stop once resolved! | Stress-related upper GI bleed vs. *C. difficile* / VAP overuse |
+| **G** | **Glycemic Control** | Is blood glucose maintained at $140\text{--}180\text{ mg/dL}$ (avoiding tight $<110\text{ mg/dL}$ targets)? | Lethal iatrogenic hypoglycemia, osmotic diuresis, infection |
+| **S** | **Spontaneous Breathing** | Did every intubated patient undergo a daily readiness screen & SBT (PS $\le 5$, PEEP $\le 5$)? | Delayed extubation, VILI, diaphragmatic atrophy |
+| **B** | **Bowel Regimen** | Has the patient passed stool within 72 h? Screen for opioid constipation, ileus, or *C. difficile* diarrhea. | Paralytic ileus, intra-abdominal hypertension, feeding intolerance |
+| **I** | **Indwelling Catheters** | **Does every CVC, arterial line, and Foley catheter have an absolute indication today?** Remove if not! | CLABSI, CAUTI, catheter thrombosis, urethral trauma [@mermel_2009; @hooton_2010] |
+| **D** | **De-escalation of Abx** | Have 48--72 h cultures & procalcitonin been reviewed to narrow spectrum or stop antimicrobials? | MDR organisms (CRE/ESBL), *C. difficile* colitis, nephrotoxicity |
+
+: The 11-Point FAST-HUGS-BID Multidisciplinary Daily ICU Rounding Audit (Integrated with ABCDEF Bundle and Four-HAI Prevention) [@vincent_2005_fasthug; @vincent_2009_fasthugsbid; @pun_2019_abcdef]. {#tbl-fast-hugs-bid .striped .hover tbl-colwidths="[7,18,45,30]"}
+
+In parallel with FAST-HUGS-BID, daily unit leadership audits the **four core ICU healthcare-associated infections (HAIs)**: **CLABSI** (sterile 5-step CVC insertion + daily line removal), **CAUTI** (strict insertion criteria + closed drainage + daily Foley removal), **VAP** (HOB $30^\circ\text{--}45^\circ$ + daily SAT/SBT + avoiding unnecessary intubation), and ***Clostridioides difficile* infection (CDI)** (prompt antimicrobial de-escalation + stopping unnecessary stress-ulcer PPIs + soap-and-water hand hygiene in diarrhea). Detailed nursing hygiene SOPs are covered in `icu_infection_control_hygiene_hai.qmd`.
+
+## Quantitative Critical Care Scoring: 4 Worked Bedside Calculations {#sec-cc-worked-calculations}
+
+Scoring instruments only improve patient outcomes when clinicians calculate them accurately and recognize their mathematical boundaries. In observational ICU audits, nearly half of clinician-calculated SOFA scores contain arithmetic or rule-interpretation errors [@lambden_2019_sofa]. Walk through these four bedside calculations step by step.
+
+### Worked Audit 1: Complete 6-Organ SOFA Score and 48-Hour $\Delta$SOFA Trajectory
+
+**Scenario:** A 58-year-old man is admitted to the ICU with severe multilobar pneumonia and septic shock requiring mechanical ventilation and norepinephrine at $0.15\ \mu\text{g/kg/min}$. Admission laboratory and clinical data show: $\text{PaO}_2/\text{FiO}_2 = 180\text{ mmHg}$ (on ventilator), platelets $88 \times 10^3/\mu\text{L}$, total bilirubin $2.4\text{ mg/dL}$, GCS $13$ (E3V4M6 prior to intubation), and serum creatinine $2.3\text{ mg/dL}$ (baseline Cr $0.9\text{ mg/dL}$; baseline pre-illness SOFA $= 0$).
+
+**Step 1 — Score each of the six organ systems (@tbl-sofa-official):**
+- **Respiration:** $\text{PaO}_2/\text{FiO}_2 = 180\text{ mmHg}$ ($<200$ with respiratory support) $= \mathbf{+3}$.
+- **Coagulation:** Platelets $88 \times 10^3/\mu\text{L}$ ($<100$ and $\ge 50$) $= \mathbf{+2}$.
+- **Liver:** Bilirubin $2.4\text{ mg/dL}$ ($2.0\text{--}5.9$) $= \mathbf{+2}$.
+- **Cardiovascular:** Norepinephrine $0.15\ \mu\text{g/kg/min}$ ($>0.1\ \mu\text{g/kg/min}$) $= \mathbf{+4}$.
+- **CNS:** Pre-sedation GCS $13$ ($13\text{--}14$) $= \mathbf{+1}$.
+- **Renal:** Creatinine $2.3\text{ mg/dL}$ ($2.0\text{--}3.4$) $= \mathbf{+2}$.
+
+**Step 2 — Sum admission SOFA and verify Sepsis-3:**
+
+$$\text{SOFA}_{\text{Day 1}} = 3 + 2 + 2 + 4 + 1 + 2 = \mathbf{14}$$
+
+Because $\Delta\text{SOFA}$ from baseline ($0$) is $+14$ ($\ge 2$) in the setting of infection, Sepsis-3 organ-dysfunction criteria are overwhelmingly met (and norepinephrine requirement plus lactate $>2\text{ mmol/L}$ defines septic shock) [@singer_2016_sepsis3; @evans_2021]. Population hospital mortality for SOFA $14$ exceeds $50\%$.
+
+**Step 3 — Re-score at 48 hours:** After source control, antibiotics, and lung-protective ventilation, norepinephrine drops to $0.05\ \mu\text{g/kg/min}$ (CV $+3$), $\text{PaO}_2/\text{FiO}_2$ improves to $260$ (Resp $+2$), platelets $110 \times 10^3/\mu\text{L}$ (Coag $+1$), bilirubin $1.5\text{ mg/dL}$ (Liver $+1$), GCS $15$ off sedation (CNS $0$), and Cr $1.6\text{ mg/dL}$ (Renal $+1$):
+
+$$\text{SOFA}_{\text{Day 3}} = 2 + 1 + 1 + 3 + 0 + 1 = \mathbf{8} \implies \Delta\text{SOFA}_{48\text{h}} = 8 - 14 = \mathbf{-6}$$
+
+**Clinical Verdict:** Despite a daunting admission SOFA of $14$, a $6\text{-point}$ drop over $48\text{ hours}$ strongly predicts physiological recovery and confirms that continuing full organ support is clinically justified [@ferreira_2001_sofa].
+
+### Worked Audit 2: NEWS2 Aggregate Score and Single-Parameter Red-Score Trigger
+
+**Scenario:** A 64-year-old woman on postoperative day 2 after exploratory laparotomy is assessed by the ward nurse. Her vital signs are: respiratory rate $26/\text{min}$, $\text{SpO}_2 = 92\%$ on nasal cannula $\text{O}_2$ at $4\text{ L/min}$ (no chronic hypercapnia; use Scale 1), BP $98/60\text{ mmHg}$, pulse $116/\text{min}$, fully alert (ACVPU = A), and temperature $38.4^\circ\text{C}$.
+
+**Step 1 — Assign RCP NEWS2 component points [@rcp_news2_2017]:**
+- **Respiratory rate ($26/\text{min}$, $\ge 25$):** $\mathbf{+3}$ *(Single-parameter Red Score!)*.
+- **$\text{SpO}_2$ Scale 1 ($92\%$, range $92\text{--}93\%$):** $\mathbf{+2}$.
+- **Supplemental oxygen (on $\text{O}_2$ vs. room air):** $\mathbf{+2}$.
+- **Systolic BP ($98\text{ mmHg}$, range $91\text{--}100$):** $\mathbf{+2}$.
+- **Heart rate ($116/\text{min}$, range $111\text{--}130$):** $\mathbf{+2}$.
+- **Consciousness (Alert):** $\mathbf{0}$.
+- **Temperature ($38.4^\circ\text{C}$, range $38.1\text{--}39.0^\circ\text{C}$):** $\mathbf{+1}$.
+
+**Step 2 — Calculate aggregate score:**
+
+$$\text{NEWS2}_{\text{Total}} = 3 + 2 + 2 + 2 + 2 + 0 + 1 = \mathbf{12}$$
+
+**Clinical Verdict:** An aggregate score of **$12$** far exceeds the **emergency threshold ($\ge 7$)**, mandating **immediate RRT activation, continuous monitoring, urgent sepsis/anastomotic-leak evaluation, and ICU/HCU escalation** [@rcp_news2_2017]. Crucially, even if every other vital sign had been completely normal (aggregate score $= 3$), the isolated **RR $26/\text{min}$ (+3 Red Score)** alone mandates urgent bedside physician evaluation within $1\text{ hour}$—never wait for blood pressure to collapse before calling for help.
+
+### Worked Audit 3: $\text{SpO}_2/\text{FiO}_2$ Surrogate When ABG Is Unavailable in District Wards
+
+**Scenario:** A 49-year-old man with severe dengue plasma leakage and pulmonary edema is being managed in an Indonesian Type C district HCU where the blood gas analyzer is temporarily offline. He is receiving oxygen via a Venturi mask delivering $\text{FiO}_2 = 0.50$, with a stable pulse-oximetry reading of $\text{SpO}_2 = 91\%$ and strong plethysmographic waveform.
+
+**Step 1 — Verify physiological validity gate:** Because the oxyhemoglobin dissociation curve flattens sharply above $97\%$ saturation, the $\text{SpO}_2/\text{FiO}_2$ ($\text{S/F}$) ratio is mathematically valid **only when $\text{SpO}_2 \le 97\%$**. Here, $91\% \le 97\%$ — valid.
+
+**Step 2 — Compute $\text{S/F}$ ratio and estimate equivalent $\text{P/F}$ ratio:**
+
+$$\text{S/F Ratio} = \frac{\text{SpO}_2}{\text{FiO}_2} = \frac{91}{0.50} = \mathbf{182}$$
+
+Applying the validated linear regression from Rice et al. ($\text{S/F} = 64 + 0.84 \times \text{P/F}$) [@rice_2007_sf]:
+
+$$\text{Estimated } \text{PaO}_2/\text{FiO}_2 \approx \frac{182 - 64}{0.84} = \frac{118}{0.84} \approx \mathbf{140\text{--}150\text{ mmHg}}$$
+
+**Clinical Verdict:** An $\text{S/F}$ ratio of $182$ falls below the validated cutoff of $221$ (equivalent to $\text{P/F} < 200\text{ mmHg}$, or **Respiratory SOFA $+3$** if on respiratory support) and signals severe hypoxemic respiratory failure [@pandharipande_2009_sfsofa]. Do not wait hours for an off-site ABG courier to recognize impending intubation or ARDS—use $\text{S/F}$ immediately to trigger ICU referral and NIV/intubation readiness.
+
+### Worked Audit 4: Indwelling Device-Day Audit and CAUTI/CLABSI Risk Reduction
+
+**Scenario:** A recovering septic-shock patient on ICU Day 10 has been off norepinephrine for 6 days and is voiding well when not catheterized, yet both an internal jugular CVC and a Foley catheter remain in place "just in case."
+
+**Step 1 — Quantify cumulative Foley bacteriuria probability:** Each additional catheter-day carries an incremental $3\%\text{--}7\%$ daily risk of bacteriuria (using $r = 5\%/\text{day}$) [@hooton_2010; @gould_2010]:
+
+$$P_{\text{bacteriuria}}(d) = 1 - (1 - r)^d$$
+
+- **If removed at Day 3:** $P(3) = 1 - (0.95)^3 = 1 - 0.857 = \mathbf{14.3\%}$.
+- **If left until Day 10:** $P(10) = 1 - (0.95)^{10} = 1 - 0.599 = \mathbf{40.1\%}$.
+- **If left until Day 14:** $P(14) = 1 - (0.95)^{14} = 1 - 0.488 = \mathbf{51.2\%}$.
+
+**Step 2 — Quantify unit-level CLABSI/CAUTI reduction:** Similarly, CVC colonization and CLABSI hazard accelerate steeply beyond catheter days 5--7 [@mermel_2009]. Across a 10-bed ICU where daily FAST-HUGS-BID audits cut average Foley and CVC dwell times from 10 days to 4 days ($60\%$ reduction in device-days per patient), paired with maximal sterile barrier insertion, unit-wide CLABSI and CAUTI incidence falls by **$50\%\text{--}66\%$** [@pronovost_2006_keystone; @vincent_2009_fasthugsbid]—cutting antibiotic expenditure, ICU length of stay, and INA-CBGs claim overruns simultaneously.
+
+## Evidence-Based ICU Structure, Rounding, and Handover Protocols {#sec-cc-protocols}
+
+### Protocol 1: Rapid Response Team (RRT) Activation and 5-Minute Stabilization
+
+Every acute hospital should maintain explicit, non-punitive afferent triggers empowering any nurse, resident, or family member to summon rapid critical care support [@rcp_news2_2017; @devita_2006_rrs]:
+1. **Mandatory Afferent Triggers:** Aggregate **NEWS2 $\ge$ 7** (emergency RRT), **NEWS2 5--6** (urgent primary team + sepsis screen within 30 min), **single parameter score 3** (RR $\le 8$ or $\ge 25$, $\text{SpO}_2 \le 91\%$, SBP $\le 90$, HR $\le 40$ or $\ge 131$, new confusion/CVPU, Temp $\le 35.0^\circ\text{C}$), or the **nurse "worried" criterion** regardless of vital signs.
+2. **Response Benchmark ($<5\text{--}10$ minutes):** Arrive with airway kit, monitor/defibrillator, point-of-care ultrasound (POCUS), and resuscitation drugs; designate a visible team leader immediately.
+3. **Structured 5-Minute ABCDE Huddle:** Secure airway/oxygenation (remembering **$\text{SpO}_2$ Scale 2 target $88\%\text{--}92\%$** only for confirmed chronic hypercapnic COPD [@rcp_news2_2017]), establish two wide-bore IVs, draw blood cultures/lactate/ABG/fingerstick glucose, perform 60-second focused POCUS for shock/dyspnea etiology, and decide disposition (ICU vs. HCU vs. stabilized on ward with 1-hourly monitoring).
+
+### Protocol 2: High-Intensity Multidisciplinary Daily Rounding
+
+Systematic reviews demonstrate that **high-intensity ICU staffing**—either a **closed ICU** (intensivist as primary attending) or a **hybrid/co-management model** with mandatory daily intensivist rounds—reduces ICU mortality by roughly $19\%$ and hospital mortality by $17\%$ compared with uncoordinated open ICUs [@pronovost_2002_staffing; @nates_2016_sccm]. Standardize morning rounds into a reproducible 3-part cadence:
+1. **Structured Bedside Presentation (3--5 min/patient):** Overnight events, 24-hour fluid balance, serial $\Delta\text{SOFA}$, and concise organ-system plan.
+2. **Verbal 11-Item FAST-HUGS-BID & ABCDEF Readback:** Bedside nurse reads **F-A-S-T-H-U-G-S-B-I-D** aloud; clinical pharmacist audits antimicrobial de-escalation, renal dosing, and VTE/SUP indications; physiotherapist confirms early mobilization readiness [@vincent_2009_fasthugsbid; @pun_2019_abcdef].
+3. **Explicit Daily Goals Formulation:** Document 2--3 concrete 24-hour milestones on the bedside board (e.g., "Extubate after morning SBT," "Pull right IJ CVC today," "Target $-1.0\text{ L}$ net fluid balance") so incoming shift teams share identical mental models [@pronovost_2003_goals].
+
+### Protocol 3: Core ICU Infection-Prevention Bundles (Keystone Architecture)
+
+While detailed nursing hygiene protocols live in `icu_infection_control_hygiene_hai.qmd`, every physician rounding in the ICU must enforce four evidence-based infection shields:
+- **CLABSI Shield (Pronovost Keystone 5-Step Bundle):** Hand hygiene, maximal sterile barrier precautions (cap, mask, sterile gown, sterile gloves, full-body sterile drape), $2\%$ chlorhexidine skin antisepsis, avoidance of femoral vein when feasible, and daily audit for prompt CVC removal [@pronovost_2006_keystone; @mermel_2009].
+- **CAUTI Shield:** Insert Foley catheters strictly for acute retention, strict hourly ICU shock output, or selected surgical/sacral-wound indications; maintain closed gravity drainage; remove immediately once vasopressors cease [@hooton_2010; @gould_2010].
+- **VAP Shield:** Prefer non-invasive ventilation when safe, elevate head-of-bed $30^\circ\text{--}45^\circ$, perform daily paired SAT + SBT to shorten ventilator days, and avoid routine ventilator circuit swaps [@marino; @chawla_2020_icu].
+- **CDI & Stewardship Shield:** Enforce 48--72 hour culture-driven antimicrobial de-escalation and discontinue stress-ulcer PPIs once mechanical ventilation and shock resolve.
+
+### Protocol 4: Safe ICU-to-Ward Transition, Deprescribing, and Outreach
+
+Transferring a fragile patient out of the ICU is one of the highest-risk handoffs in hospital medicine [@nates_2016_sccm].
+1. **Ban Routine Nighttime Discharges ($19\text{:}00\text{--}07\text{:}00$):** After-hours ICU discharges carry a $20\%\text{--}40\%$ higher adjusted risk of ICU readmission and in-hospital mortality due to reduced ward nursing ratios and fragmented handover [@nates_2016_sccm]. Plan discharges proactively during morning rounds.
+2. **Execute Written + Verbal SBAR Handover:** Include unresolved organ issues, ceiling of care, and explicit ward re-escalation triggers.
+3. **Mandatory Post-ICU Medication Reconciliation (Deprescribing):** Explicitly stop ICU-initiated **stress-ulcer PPIs**, **antipsychotics** (haloperidol/quetiapine) started for transient ICU delirium, and oral vasopressors (**midodrine**) if no longer needed, while safely restarting essential chronic cardiac, endocrine, or antithrombotic medications.
+4. **48--72 Hour ICU Outreach Follow-Up & PICS Alert:** Screen survivors for **Post-Intensive Care Syndrome (PICS)**—new physical weakness (ICU-AW), cognitive impairment, or post-traumatic anxiety/depression—and ensure early rehabilitation referral [@kress_2014; @nates_2016_sccm].
+
+## Complex Organizational Syndromes, Special Populations, and Indonesian ICU/Ward Pitfalls {#sec-cc-pitfalls}
+
+### The Indonesian "ICU Full" Reality: ED Boarding >12--24 Hours
+
+Across Indonesia's referral and regional hospitals, ICU bed density remains far below acute demand, making **12--48 hour emergency department (ED) or general ward boarding** of ventilated and shock patients an everyday challenge. Observational studies show that delaying ICU transfer beyond 4--6 hours increases hospital mortality by $15\%\text{--}30\%$ and prolongs length of stay [@chalfin_2007_eddelay; @nates_2016_sccm]. However, the lethal factor is not the room number on the door—it is **therapeutic inertia while waiting**. Whenever an accepted Priority 1 patient must board in the ED, activate an **"ICU-in-the-ED" bridge protocol** immediately: deliver the full Hour-1 Sepsis Bundle (`evans_2021`), set true lung-protective ventilation ($6\text{ mL/kg}$ PBW, plateau pressure $<30\text{ cmH}_2\text{O}$), initiate bedside FAST-HUGS-BID (HOB $30^\circ\text{--}45^\circ$, light sedation, glycemic target $140\text{--}180\text{ mg/dL}$), and conduct co-managed ICU outreach rounds every 4--6 hours until bed transfer occurs.
+
+### Misusing Population Scores (APACHE II / SOFA) for Individual End-of-Life Verdicts
+
+No mathematical score—whether APACHE II $= 32$ or admission SOFA $= 15$—achieves $100\%$ specificity for individual death [@nates_2016_sccm; @knaus_1985_apache2]. A predicted population mortality of $70\%$ still means **3 out of every 10 similar patients walk out of the hospital alive**. Using an admission APACHE II or SOFA score to refuse ICU admission for a young patient with severe H1N1/bacterial ARDS or septic shock, or to tell a grieving family on Day 1 that "the math proves treatment is futile," is both scientifically invalid and ethically indefensible. Reserve admission scores for quality benchmarking, and base individual prognostic counseling on **biological reserve (CFS)**, **disease reversibility**, **48--96 hour $\Delta$SOFA response**, and **patient values**.
+
+### Unintended Continuation of ICU Medications at Hospital Discharge
+
+Large pharmacoepidemiologic cohorts reveal that $25\%\text{--}40\%$ of ICU survivors are discharged from the hospital still taking unnecessary ICU-initiated PPIs or atypical antipsychotics started during mechanical ventilation or delirium, exposing them to outpatient *C. difficile*, hip fractures, QTc prolongation, and falls. Conversely, vital chronic drugs held during shock (statins, beta-blockers, anticoagulants, thyroxine) are frequently forgotten. Embedding a dedicated **"Stop ICU Meds / Restart Home Meds"** checkbox into every ICU transfer order eliminates this silent harm.
+
+### Five Classic Indonesian Ward and ICU Operational Pitfalls
+
+1. **Ignoring tachypnea ($\text{RR } 26\text{--}32/\text{min}$) on the ward because "$\text{SpO}_2$ is still $96\%$ on a non-rebreather mask":** High $\text{FiO}_2$ masks severe $\dot{V}/\dot{Q}$ mismatch and metabolic acidosis until respiratory muscle fatigue triggers sudden hypercapnic arrest. Always score **RR and supplemental $\text{O}_2$** together in NEWS2.
+2. **Leaving "just-in-case" Foley catheters and central lines in place for 10--14 days:** Fear of having to re-insert an IV or collect urine manually quietly breeds CLABSI, CAUTI, and MDR sepsis that double INA-CBGs hospital losses.
+3. **Admitting irreversible terminal patients (Priority 5, CFS 8--9) to the final ICU bed out of defensive medicine:** Filling scarce ventilators with moribund metastatic cancer or end-stage dementia patients forces salvageable young patients with severe dengue shock, DKA, or postpartum hemorrhage to board without ICU support.
+4. **Performing uncoordinated "after-hours" ICU discharges at 02:00 AM to clear space for an ED admission:** Discharging an unstable patient at midnight without a step-down HCU buffer or daytime handover drives bounce-back readmissions within 48 hours.
+5. **Relying on qSOFA alone as a general ward sepsis screening tool:** Under the 2021 Surviving Sepsis Campaign Guidelines [@evans_2021], **qSOFA is explicitly recommended AGAINST as a single screening tool** because its poor sensitivity misses early deteriorating septic patients; **NEWS2 ($\ge 5$)** detects acute sepsis far earlier on Indonesian wards [@rcp_news2_2017].
+
+## Core ICU Safety Bundles, Indonesian Hospital Reality, and Dual-Coding Mnemonics {#sec-cc-bundles-mnemonics}
+
+Implementing critical care safety does not require million-dollar electronics; the highest-impact interventions are low-cost cognitive and procedural bundles adaptable across Indonesian Type C, Type B, and Type A hospitals (@tbl-icu-bundle-reality).
+
+| Core Safety Tool / Bundle | Evidence-Based Target Standard | Type C District RS / HCU Reality | Type B / Type A Referral ICU Standard | Audit Cadence |
+| :--- | :--- | :--- | :--- | :--- |
+| **NEWS2 Early Warning Chart** | Color-coded A3 bedside chart; Scale 1 & Scale 2 COPD; automated RRT at $\ge 7$ | Printable paper chart (free RCP template); train ward RNs to count full-minute RR | Integrated EMR NEWS2 calculator with automated RRT pager trigger | Every 4--6 h ward; q1h if NEWS2 $\ge 5$ |
+| **Clinical Frailty Scale (CFS 1--9)** | Pictorial 9-point functional reserve tool scored at admission | Laminated pocket card in ED & ICU triage desk (zero cost) | Mandatory admission consult field guiding Priority 1--5 & TLT decisions | Once at admission/triage |
+| **Serial SOFA & $\text{S/F}$ Surrogate** | Daily 6-organ score (0--24); track 48--96 h $\Delta$SOFA | Use validated $\text{S/F}$ ratio when ABG unavailable; track basic Cr/Plt/Bili/MAP | Automated daily ICU flowsheet SOFA + $\Delta$SOFA trend graph | Every 24 hours on rounds |
+| **CLABSI Keystone CVC Bundle** | $2\%$ CHG skin prep + full sterile drape + non-femoral preference + daily removal | Ensure sterile full drape & $2\%$ CHG (avoid povidone-iodine fallback when possible) | Dedicated mobile CVC cart + mandatory RN stop-the-line checklist | Every insertion + daily removal audit |
+| **FAST-HUGS-BID & ABCDEF** | Daily 11-item verbal check (EN, RASS, VTE, HOB $30^\circ\text{--}45^\circ$, SBT, lines, Abx) | Printed bedside checklist laminated above each HCU/ICU bed; BPJS heparin/enoxaparin & pantoprazole | Interprofessional MD--RN--Pharm--PT rounds with electronic bundle compliance tracking | Daily morning rounds |
+| **Safe Transition & Deprescribing** | Daytime transfer ($07\text{:}00\text{--}19\text{:}00$), SBAR, stop ICU PPI/antipsychotics, 48 h outreach | Written SBAR transfer form + manual stop-date audit for PPI & antibiotics | Formal ICU Outreach Nurse 48--72 h ward follow-up + PICS clinic referral | Prior to every ICU discharge |
+
+: Core Critical Care Safety Architecture and Pragmatic Implementation Across Indonesian Hospital Tiers [@nates_2016_sccm; @rcp_news2_2017; @pronovost_2006_keystone; @vincent_2009_fasthugsbid; @chawla_2020_icu]. {#tbl-icu-bundle-reality .striped .hover tbl-colwidths="[18,22,22,22,16]"}
+
+### Dual-Coding Master Mnemonics
+
+::: {.callout-tip title="Visual Mnemonic 1: The Five-Floor Hospital Elevator (SCCM Priority 1--5 Triage)"}
+Picture an ICU triage elevator descending from highest organ-support urgency to comfort care: **Floor 1 (Priority 1)** is the **Engine Room** (recoverable, unstable, full ICU life support); **Floor 2 (Priority 2)** is the **Trial Bay** (ICU organ support with DNR/ceiling limits); **Floor 3 (Priority 3)** is the **Observation Deck / HCU** (tight monitoring or NIV, ready to go up if failing); **Floor 4 (Priority 4)** is the **Limited Step-Down** (HCU monitoring with DNI/DNR); and **Floor 5 (Priority 5)** is the **Peaceful Garden** (terminal/irreversible CFS 8--9—compassionate palliative care, never the engine room).
 :::
 
-##### SOFA Score
+::: {.callout-tip title="Visual Mnemonic 2: The Two-Limb Fire Alarm (Afferent vs. Efferent RRT Failure)"}
+Imagine a hospital ward protected by a fire-alarm system: the **smoke detector** is the **Afferent Limb** (counting true respiratory rate, scoring **NEWS2**, spotting the **single red 3** or **$\ge$ 7**, and trusting the nurse's gut), while the **firefighters** are the **Efferent Limb** (arriving in $<5$ minutes with ABCDE oxygen, IV fluids, lactate, and POCUS). A hospital burns down if either the detector stays silent (*missed tachypnea*) or the firefighters stand outside waiting for an empty ICU bed (*boarding inertia*).
+:::
 
-Includes 6 organ systems, with each graded 0 to 4 according to the degree of dysfunction. Increased score correlate with mortality and can be evaluated repeatedly [@harrison_2022].
+::: {.callout-tip title="Visual Mnemonic 3: The Polaroid Photo vs. The Weather Radar (APACHE II vs. Serial SOFA)"}
+Visualize **APACHE II** as a **single Day-1 Polaroid photograph**—great for comparing how sick your whole ICU population was this year ($\text{SMR} = \text{Observed}/\text{Expected}$), but useless for telling you whether the storm is clearing tomorrow. Visualize **Serial SOFA ($\Delta$SOFA)** as a **live Doppler weather radar** tracking 6 organ clouds every 24 hours: even if Day 1 looked like a Category 5 hurricane (SOFA 14), a shrinking radar footprint ($\Delta\text{SOFA} \le -2$) tells you the patient is surviving.
+:::
 
-A derivation, the qSOFA or quick SOFA intented to screen patients for srisk of poor outcomes from sepsis. It is not intended for sepsis diagnostic screening tool, but in it often used as such in resources poor area. qSOFA used for bedside evaluation that may identify patient with suspected infection who are at greater risk for a poor outcome outside the ICU. The score range from 0 to 3 points in each three category including blood preasure, respiratory rate and mental status. Poor outcimes predicted if there at least 2 clinical criteria: (1) respiratory rate $\geq$ 22/min, altered mental status, or systolic BP $\le$ 100 mmhg.
+::: {.callout-tip title="Visual Mnemonic 4: Giving Every Patient a Daily 'FAST-HUGS-BID' Shield"}
+Picture wrapping an invisible armor around the ICU bed every morning: **F**eed the gut early, **A**nalgesia before **S**edation (light RASS), **T**hrombosis shield (LMWH/IPC), **H**ead lifted $30^\circ\text{--}45^\circ$, **U**lcer shield only when truly high-risk, **G**lucose steady ($140\text{--}180$), **S**BT daily to free the lungs, **B**owels moving, **I**ndwelling lines pulled the moment they lose their job, and **D**e-escalate antibiotics as soon as cultures speak.
+:::
 
-```{r}
-#| echo: false
-#| output: false
+::: {.callout-tip title="Visual Mnemonic 5: Daylight Exit, Empty Pockets, 48-Hour Bridge (Safe ICU Discharge)"}
+Visualize walking a recovering ICU survivor safely out the front door: leave **only in daylight** ($07\text{:}00\text{--}19\text{:}00$, never midnight), **empty their pockets of ICU baggage** before stepping out (pull the unnecessary CVC/Foley; strip away ICU stress-ulcer PPIs, delirium antipsychotics, and midodrine), and walk them across a **48--72 hour Outreach Bridge** while screening for PICS muscle and cognitive fatigue.
+:::
 
-library(googlesheets4)
-library(gt)
-library(DiagrammeR)
+## Landmark Critical Care Systems Trials, Key Controversies, and Algorithmic Pathways {#sec-cc-evidence-algorithms}
 
-googlesheets4::gs4_deauth()
+Critical care organization is anchored by landmark multicenter implementation trials demonstrating that **how care is structured and audited** influences survival as powerfully as new drugs or ventilators (@tbl-landmark-cc-trials).
 
-sofa <- read_sheet("https://docs.google.com/spreadsheets/d/1X1v0OOdzwSVROfs8C8JMvcjdi0EUFy9cQGwfcwFLuqE/edit#gid=0", sheet = 1)
+| Landmark Study / Guideline | Design & Scope | Core Finding / Recommendation | Operational Takeaway for Indonesian Practice |
+| :--- | :--- | :--- | :--- |
+| **Michigan Keystone ICU** [@pronovost_2006_keystone] | Prospective cohort across 103 Michigan ICUs | 5-step CVC insertion/removal checklist slashed median CLABSI rate by **$66\%$** (sustained to 18 months) | Low-cost checklist + nurse empowerment outperforms expensive antimicrobial catheters |
+| **FAST HUG / FAST-HUGS-BID** [@vincent_2005_fasthug; @vincent_2009_fasthugsbid] | Structured rounding bundles & pre/post ICU audits | Daily 11-item audit shortens ventilation, accelerates line removal, and lowers VAP, HAI, and mortality | Mandatory verbal morning readback cuts ICU LOS and INA-CBGs deficit |
+| **ICU Liberation (ABCDEF Bundle)** [@pun_2019_abcdef] | Multicenter cohort ($>15{,}000$ ICU patients) | Dose-dependent compliance reduced hospital death ($68\%$ lower odds), delirium, coma, and ICU readmission | Integrate SAT/SBT, analgesia-first, CAM-ICU, mobility, and family into daily rounds |
+| **SCCM ADT Guidelines** [@nates_2016_sccm] | Evidence-based task force consensus | Establishes 5-tier triage, high-intensity ICU staffing (1B), avoiding night discharge (2C), and banning single-score futility | Written hospital triage policy protects Priority 1--2 access when beds are full |
+| **VIP1 & VIP2 Elderly ICU Studies** [@flaatten_2017_vip1; @guidet_2020_vip2] | European prospective cohorts ($>5{,}000$ patients $\ge 80\text{ y}$) | **Clinical Frailty Scale (CFS $\ge 5$)** outperformed chronological age and comorbidities in predicting 30-day mortality | Score CFS at every elderly consult; guide Time-Limited Trials vs. palliative care |
+| **MERIT Trial & RRT Meta-Analyses** [@hillman_2005_merit; @maharaj_2015_rrs] | Cluster RCT (23 hospitals) & meta-analysis ($29$ studies) | Mature RRS/RRT programs significantly reduce non-ICU cardiac arrest (RR $\approx 0.65$) and hospital mortality | Pair NEWS2 charts with empowered $<5\text{-min}$ ward RRT to close afferent/efferent gaps |
+| **Sepsis-3 & Serial SOFA** [@singer_2016_sepsis3; @ferreira_2001_sofa; @evans_2021] | Consensus validation & longitudinal cohort | $\Delta\text{SOFA} \ge 2$ defines sepsis organ failure; serial $\Delta$SOFA predicts survival; SSC 2021 advises **against qSOFA alone** | Track daily $\Delta$SOFA in ICU; use NEWS2 (not qSOFA alone) on general wards |
 
-sofa_tbl <- 
-  gt(sofa) |> 
-  tab_header(
-    title = "Calculation of SOFA Score"
-  ) |>
-  tab_spanner(
-    label = "Score",
-    columns = c("0","1","2","3","4")
-  ) |>
-  opt_row_striping() |>                 # Menambahkan warna selang-seling pada baris
-  tab_options(
-    table.width = pct(100),             # Memperlebar tabel memenuhi halaman
-    data_row.padding = px(12)           # Memberi ruang napas (spasi) antar teks di dalam sel
-  ) |>
-  cols_align(align = "center", columns = c("0","1","2","3","4"))
+: Landmark Critical Care Systems, Triage, Scoring, and Safety Architecture Studies. {#tbl-landmark-cc-trials .striped .hover tbl-colwidths="[22,20,32,26]"}
+
+### Four Active Controversies in Critical Care Systems and Triage
+
+**Closed vs. Open/Hybrid ICU Models in Consultant-Scarce Indonesian Hospitals.** Strong observational and meta-analytic evidence favors high-intensity "closed" ICUs led by dedicated intensivists [@pronovost_2002_staffing; @nates_2016_sccm]. Yet outside major Indonesian Type A academic centers, board-certified intensivists (Sp.An-KIC / Sp.PD-KIC) remain scarce, leaving many regional ICUs operating as open wards managed by rotating internists, surgeons, and anesthesiologists. The pragmatic, evidence-supported bridge is a **structured hybrid co-management model**: designating one daily rounding lead, enforcing standardized admission/discharge criteria, and mandating verbal FAST-HUGS-BID and ABCDEF checklists regardless of which specialty holds primary admitting privileges.
+
+**qSOFA vs. NEWS2 for General Ward Deterioration Screening.** When Sepsis-3 introduced qSOFA (RR $\ge 22$, SBP $\le 100$, altered mentation) in 2016, many hospitals hastily replaced multi-parameter early warning charts with qSOFA [@singer_2016_sepsis3]. Subsequent large validation cohorts exposed qSOFA's unacceptably low sensitivity ($30\%\text{--}50\%$) for early ward sepsis and non-septic deterioration, prompting the **2021 Surviving Sepsis Campaign Guidelines to issue a strong recommendation AGAINST using qSOFA compared with NEWS/MEWS as a single screening tool** [@evans_2021]. NEWS2 captures hypoxemia, supplemental oxygen escalation, heart rate, temperature, and single-parameter extremes simultaneously, making it vastly superior for Indonesian inpatient wards [@rcp_news2_2017].
+
+**ICU Admission for Very Elderly Adults ($>80$ Years) with Severe Frailty (CFS $\ge 7$).** Chronological age alone is an unjust and inaccurate barrier to ICU care—a fit 83-year-old (CFS 2) with urosepsis often recovers completely [@nates_2016_sccm; @flaatten_2017_vip1]. Conversely, severely frail elderly patients (CFS 7--8, completely dependent for personal care) experience very high 30-day mortality and rarely regain functional independence after invasive ventilation [@guidet_2020_vip2]. When reversibility is uncertain and the patient desires intensive intervention, a structured **48--72 hour Time-Limited Trial (TLT)** with pre-agreed objective milestones (e.g., declining $\Delta$SOFA, weaning vasopressors) balances beneficence against prolonged non-beneficial suffering.
+
+**Tele-ICU Expansion Across the Indonesian Archipelago.** Across remote eastern Indonesian islands and Type C/D district hospitals lacking on-site intensivists, hub-and-spoke **Tele-ICU** consultation—combining real-time bedside video review, shared ventilator/monitor telemetry, and daily virtual FAST-HUGS-BID huddles with tertiary KIC consultants—holds immense promise for reducing boarding mortality and unnecessary long-distance air/sea transfers. However, tele-ICU succeeds only when paired with reliable bandwidth, clear local co-management authority, and trained bedside nurses capable of executing recommendations immediately [@nates_2016_sccm].
+
+### Four Algorithmic Critical Care Systems Pathways
+
+The four flowcharts below codify hospital-wide rapid response (@fig-alg-rrt-activation), ethical bed-allocation gating (@fig-alg-triage-gate), daily multidisciplinary rounding (@fig-alg-daily-rounding), and safe ICU-to-ward transition (@fig-alg-safe-discharge).
+
+```{mermaid}
+%%| label: fig-alg-rrt-activation
+%%| fig-cap: "Algorithm 1 — Hospital-Wide Ward Deterioration Detection and 5-Minute RRT Stabilization."
+flowchart LR
+  A["Ward Vital Signs<br/>Full-Min RR + SpO2<br/>Calculate NEWS2"] --> B{"Trigger Tier?"}
+  B -- "0-4 Routine" --> C["Ward RN Monitoring<br/>q4-6h (q12h if 0)<br/>Escalate if Worried"]
+  B -- "Red 3 or 5-6" --> D["Urgent MD Review <30m<br/>Sepsis Screen + q1h Obs<br/>Prepare HCU Upgrade"]
+  B -- "NEWS2 >= 7" --> E["EMERGENCY RRT <5-10m<br/>ABCDE + Lactate + POCUS<br/>Direct ICU / HCU Transfer"]
 ```
 
-```{r}
-sofa_tbl
+```{mermaid}
+%%| label: fig-alg-triage-gate
+%%| fig-cap: "Algorithm 2 — Objective ICU Bed-Allocation Gate Integrating SCCM Priority 1-5 and Clinical Frailty Scale (CFS)."
+flowchart LR
+  A["ICU Consult Request<br/>Bedside Exam Only<br/>Never Phone-Only Triage"] --> B["Assess Reversibility<br/>Organ Support Need<br/>Pre-Illness CFS 1-9"]
+  B --> C{"Benefit & Code<br/>Alignment?"}
+  C -- "Priority 1-2<br/>Reversible Organ Fail" --> D["Accept to ICU Bed<br/>Full Support or 72h TLT<br/>Start ICU-in-ED if Full"]
+  C -- "Priority 3-4<br/>Monitor / NIV / DNI" --> E["Route to HCU Step-Down<br/>Set Escalation Triggers<br/>Preserve ICU Ventilators"]
+  C -- "Priority 5<br/>Terminal / CFS 8-9" --> F["Early Palliative Consult<br/>Symptom Comfort Care<br/>Family Alignment"]
 ```
 
-##### APACHE Score
-
-SLightly more complicated than SOFA Score. (updated later)
-
-### Shock
-
-### Initial Evaluation
-
-shock is a multisystem end-organ hypoperfusion. The resulting hypoperfusion followed by tissue hypoxia with accompanying lactic acidosis. Clinical Indicator:
-
-1.  Reduced MAP
-2.  Tachycardia
-3.  Tachypnea
-4.  Cool Skin and Extremities
-5.  Acute Altered mental Status
-6.  Oliguria
-
-Reduced MAP could be the product of decreased cardiac output and/or systemic vascular resistance (SVR). Thus every shock patients should be evaluated for adequacy of cardiac output. Sign of diminished cardiac output includes (Cold Shock):
-
-- A narrow pulse preassure (SBP - DBP), marker of stroke volume
-- Cool extremities and delayed capillary refill time (COLD SHOCK). Palpate proximal extremities (eg Thigh) rather than distal extremities to determine relative "coolness" as peripheral artery disease may always have cool distal extremities.
-
-Contrary, there are sign of increased cardiac output (Warm Shock), that may results from decreased SVR:
-
-- A widened pulse pressure (particularly reduced DBP)
-- Warm extremities with bounding pulse,
-- Rapid capillary refill time
-
-If reduced cardiac output found, then conduct assesment of volume status.
-
-- History suggesting fluid loss or hemmorhage
-- Reduced JVP
-- Straight leg raise or fluid challange
-- USG Marker: inferior vena cava collapse, left ventricular stroke volume
-
-reduced cardiac function with increased intravascular volume - S3 or S4 gallop - JVP increased - Extremity Edema - Crackles on lung auscultation - Chest Xray show cardiomegaly, widening vascular pedicle, kerley B lines, pulmonary edema. - ECG: ischemic with or withour chest pain.
-
-If sign of increased cardiac output found, conduct search for cause of reduced SVR.
-
-- Sepsis
-- Liver Failure
-- Severe Pancreatitis
-- Adrenal Insufficiency
-- Burns
-- Trauma
-- Anaphylaxis
-- Thyrotoxicosis
-- Peripheral AV shunts
-
-The need for arterial line and CVC - if shock prolonged and doest resolve with proper fluid resuscitation and vasoactive agent.
-
-Initial evaluation followed with early aggresive targeted resuscitation improve survival. If initial bedside evaluation yield confounding data, objective assesment with USG/Echo needed (look @fig-shockalgorithm).
-
-#### The need for Mechanical Ventilation
-
-Always asses the ability of a patient to protect his or her airway and to maintain adequate gas exhange. Early intubation or mechanical ventilation often required for two main reasons:
-
-1.  Acute hypoxemic respiratory failure.
-
-It may occurs in cardiogenic shock and pulmonary edema, septic shock with pneumonia or acute respiratory distress syndrome (ARDS).
-
-2.  Ventilatory failure
-
-Often occurs as a consquence of an increased load on the respiratory system in the form of acute metabolic acidosis or decreased lung compliance.
-
-Also in shock, a large percentage of CO need for respiratory muscle (10 folds), lactic acid production from inefficient respiratory muscle activity presents an additional ventilatory load. Ventilatory supports relieve work of breathing and allow redistribution of limited CO to other vital organ.\
-Sign of respiratory distress:
-
-- inability to speak full sentences,
-- accessory muscle activity
-- paradoxical abdominal muscle activity
-- extreme tachypnea (\>40 breath/min)
-
-After intubation and mechanical ventilation, declines in MAP frequently seen. The reasons:
-
-1.  Impended Venous Return from positive pressure ventilation (PPV)
-2.  reduced endogenous catecholamine secretion once stress associated with respiratory failures abates
-3.  Actions of drugs used in endotracheal intubation.
-4.  Right heart failure patients or preexisting pulmonary hypertension, due to increased right ventricula afterload due to PPV.
-
-Many patients may be fluid responsive. Therefore, fluid administration and vasopressor support might needed before intubation.
-
-```{r}
-#| fig-cap: "Approach to the patient in shock"
-#| echo: false
-#| output: false
-
-a <- node_aes(color = "White", shape = "rectangle", fixedsize = FALSE)
-
-approach_shock <-
-  create_graph() %>%
-  add_node(label = "Shock", node_aes = a) %>%
-  add_node(label = "Cold, clammy extremities", node_aes = a) %>%
-  add_node(label = "Warm, bounding pulse",node_aes = a) %>%
-  add_edge(from = 1, to = 2) %>%
-  add_edge(from = 1, to = 3) %>%
-  add_node(label = "Low Cardiac Output", node_aes = a) %>%
-  add_node(label = "High Cardiac Output", node_aes = a) %>%
-  add_edge(from = 2, to = 4) %>%
-  add_edge(from = 3, to = 5) %>%
-  add_node(label = "JVP Increased, crackles",node_aes = a) %>%
-  add_node(label = "JVP decrease, orthostasis",node_aes = a) %>%
-  add_edge(from = 4, to = 6) %>%
-  add_edge(from = 4, to = 7) %>% 
-  add_node(label = "Heart is full/cardiogenic shock", node_aes = a) %>%
-  add_node(label = "Evaluate for Ischemia", node_aes = a) %>%
-  add_node(label = "Consider Echo, Invasive monitoring", node_aes = a) %>%
-  add_node(label = "Inotropes, Afterload Reduction", node_aes = a) %>%
-  add_edge(from = 6, to = 8) %>%
-  add_edge(from = 8, to = 9) %>%
-  add_edge(from = 9, to = 10) %>%
-  add_edge(from = 10, to = 11) %>%
-  add_node(label = "Septic Shock, Liver Failure", node_aes = a) %>%
-  add_edge(from = 5, to = 12) %>%
-  add_node(label = "Antibiotics, Aggresive Resuscitation", node_aes = a) %>%
-  add_edge(from = 12, to = 13) %>%
-  add_node(label = "Heart is Empty/hypovolemic shock", node_aes = a) %>%
-  add_edge(from = 7, to = 14) %>%
-  add_node(label = "IV fluids", node_aes = a) %>%
-  add_edge(from = 14, to = 15) %>%
-  add_node(label = "No improvement??", node_aes = a) %>%
-  add_edge(from = 15, to = 16) %>%
-  add_node(label = "What does not fit??", node_aes = a) %>%
-  add_edge(from = 16, to = 17) %>%
-  add_node(label = "Adrenal Crisis, right heart syndrome, pericardial disease", node_aes = a) %>%
-  add_edge(from = 17, to = 18) %>%
-  add_node(label = "Consider Echocardiogram, Invasive monitoring", node_aes = a) %>%
-  add_edge(from = 18, to = 19) %>%
-  add_node(label = "May Convert to", node_aes = a) %>%
-  add_edge(from = 15, to = 20) %>%
-  add_edge(from = 20, to = 5)
-  
-render_graph(approach_shock)
+```{mermaid}
+%%| label: fig-alg-daily-rounding
+%%| fig-cap: "Algorithm 3 — Closed-Loop Daily Multidisciplinary ICU Rounding and Harm-Subtraction Workflow."
+flowchart LR
+  A["Pre-Round Data<br/>24h Fluid Balance<br/>Daily SOFA & Delta"] --> B["Bedside Team Huddle<br/>MD + RN + Pharm + PT<br/>Organ-System Plan"]
+  B --> C["Verbal FAST-HUGS-BID<br/>SAT/SBT + HOB + VTE<br/>Pull Unneeded CVC/Foley"]
+  C --> D["Culture De-Escalation<br/>Write 24h Daily Goals<br/>Screen Readiness for HCU"]
 ```
 
-```{r}
-#| label: fig-shockalgorithm
-#| fig-cap: "Approach to Shock"
-#| fig-cap-location: bottom
-#| fig-align: center
-#| fig-width: 4
-
-DiagrammeR::grViz("digraph {
-  
-graph[layout = dot, rankdir = TB, fontsize = 10]
-
-node[shape = rectangle]
-
-a [label = 'Shock']
-b [label = 'Cold, clammy extremities']
-c [label = 'Warm, bounding pulse']
-d [label = 'Low cardiac output']
-e [label = 'JVP Increased, crackles']
-f [label = 'JVP decrease, orthostasis']
-g [label = 'Heart is full/cardiogenic shock']
-h [label = 'Evaluate for MI']
-i [label = 'Consider Echo, invasive monitoring']
-j [label = 'Inotropes, afterload reduction']
-k [label = 'High Cardiac Output']
-l [label = 'Septic shock, liver failure']
-m [label = 'Antibiotics, aggresive resuscitation']
-n [label = 'Heart is Empty/Hypovolemic shock']
-o [label = 'IV fluids']
-p [label = 'no improvement??']
-q [label = 'What does not fit??']
-r [label = 'Adrenal crisis, right heart syndrome, pericardial disease']
-s [label = 'Consider echo, invasive monitoring']
-t [label = 'May convert to']
-
-a -> b 
-a -> c
-b -> d
-d -> e
-d -> f
-e -> g
-g -> h
-h -> i
-i -> j
-c -> k
-k -> l
-l -> m
-f -> n
-n -> o
-o -> p
-p -> q
-q -> r
-r -> s
-o -> t
-t -> k
-
-
-}")
+```{mermaid}
+%%| label: fig-alg-safe-discharge
+%%| fig-cap: "Algorithm 4 — Safe ICU-to-Ward Transition, Mandatory Deprescribing, and 48-72 Hour Outreach Bridge."
+flowchart LR
+  A["Off Pressors & Vent >= 24h<br/>Pre-Transfer NEWS2 <= 4<br/>Daytime 07-19h Window"] --> B["Device & Med Audit<br/>Remove CVC & Foley<br/>Stop ICU PPI / Antipsych"]
+  B --> C["Written + Verbal SBAR<br/>Restart Chronic Home Meds<br/>Set Ward RRT Triggers"]
+  C --> D["48-72h ICU Outreach<br/>Screen PICS / ICU-AW<br/>Prevent Bounce-Back"]
 ```
 
-### Respiratory Failure
+## Clinical Synthesis, Bedside Cases, Safety Checklist, and Board Review {#sec-cc-synthesis}
 
-Respiratory failure mechanistically on the basis of pathophysiology can be categorized onto:
+### Five Bedside Clinical Vignettes
 
-##### Type 1: Acute Hypoxemic Respiratory Failure
+::: {.callout-tip title="Case 1 — One Last ICU Bed: Priority 1 Reversible Shock vs. Priority 5 Terminal Frailty" collapse="true"}
+**Vignette:** At 21:00 in a busy Indonesian Type B public hospital, only **one ICU ventilator bed** remains open. Two simultaneous referrals arrive from the ED: **Patient A**, a 34-year-old previously healthy teacher (CFS 1) with severe leptospirosis/pneumonia septic shock requiring norepinephrine $0.20\ \mu\text{g/kg/min}$ and imminent intubation; and **Patient B**, an 84-year-old man with advanced Alzheimer dementia (CFS 8, bedbound, nonverbal, dependent for all ADLs) and stage IV metastatic pancreatic cancer unresponsive to chemotherapy who arrived with agonal breathing. Patient B's family arrived 20 minutes earlier and insists on "first-come, first-served ICU admission."
 
-It occurs due to alveolar flooding, subsquent Ventilation-perfusion (VP) mismatch and intrapulmonary shunt physiology.
+**Critical Care Systems Synthesis:** Ethical ICU triage under SCCM Guidelines strictly rejects *first-come, first-served* allocation when beds are scarce, prioritizing instead **objective potential to benefit and reversibility** [@nates_2016_sccm]. Patient A represents classic **SCCM Priority 1** (acute reversible multi-organ failure, CFS 1, high likelihood of full recovery with invasive support). Patient B represents **SCCM Priority 5** (severe baseline frailty CFS 8 + terminal untreatable malignancy where mechanical ventilation prolongs dying without restoring meaningful function). **Correct management:** Allocate the last ICU bed immediately to Patient A; conduct an unhurried, deeply empathetic goals-of-care conversation with Patient B's family explaining why intensive ventilation would cause suffering without reversing his underlying disease, and initiate comprehensive palliative comfort care (opioids for air hunger, family presence) on a quiet ward bed.
+:::
 
-Alveolar flooding occurs due:
+::: {.callout-tip title="Case 2 — The 'Normal SpO2' Trap on a Post-Operative Surgical Ward" collapse="true"}
+**Vignette:** A 61-year-old man on postoperative day 3 after colon resection has the following vital signs at 03:00 AM: RR $28/\text{min}$, $\text{SpO}_2 = 93\%$ on a non-rebreather mask at $10\text{ L/min}$, BP $96/58\text{ mmHg}$, HR $118/\text{min}$, alert, temperature $37.4^\circ\text{C}$. The night-shift ward nurse hesitates to activate the Rapid Response Team because "his oxygen saturation is still above $90\%$ and he is talking clearly."
 
-- pulmonary edema, pulmonary edema further caused by:
-  - elevated pulmonary microvascular pressures (heart failure or fluid overload) or
-  - ARDS (low pressure pulmonary edema), defined as: acute onset ($\le$ 1 week) of bilateral opacities on chest imaging that are not fully explained by cardiac failure or fluid overload and ventilation perfusion mismatch, and shunt physiology that require positive end-expiratory pressure (PEEP)
-- lung injury
-- pneumonia
-- alveolar hemorrhage
+**Critical Care Systems Synthesis:** This is a textbook **afferent-limb RRT failure**. Scoring the patient objectively via RCP NEWS2 yields: RR $28$ ($+3$, Red Score), $\text{SpO}_2\ 93\%$ ($+2$), supplemental $\text{O}_2$ ($+2$), SBP $96$ ($+2$), HR $118$ ($+2$), Alert ($0$), Temp $37.4^\circ\text{C}$ ($0$) $= \mathbf{11}$—far above the emergency threshold ($\ge 7$) [@rcp_news2_2017]. Requiring $10\text{ L/min}$ NRM just to hold $93\%$ while breathing $28\text{ times/min}$ signals catastrophic early respiratory failure (likely anastomotic leak sepsis, pulmonary embolism, or ARDS) with imminent arrest within hours. **Correct management:** Activate RRT immediately ($<5\text{ min}$ arrival), run the 5-minute ABCDE bundle (blood cultures, lactate, ABG, focused lung/abdominal POCUS, urgent surgical re-evaluation), and expedite ICU transfer.
+:::
 
-Type 1 RF occurs in sepsis, gastric aspiration, pneumonia, covid-19, near drowning, multiple blood transfusion & pancreatitis.
+::: {.callout-tip title="Case 3 — The 'Just-in-Case' Central Line and Foley Catheter on ICU Day 7" collapse="true"}
+**Vignette:** A 54-year-old woman admitted for urosepsis is on ICU Day 7 awaiting step-down transfer. She has been off norepinephrine for 72 hours, extubated for 48 hours, afebrile, eating a soft oral diet, and receiving oral levofloxacin. However, her right internal jugular triple-lumen CVC and indwelling Foley catheter remain in place. When asked during rounds, the junior resident replies, "Let's keep them until she leaves the hospital just in case her blood pressure drops again."
 
-###### General Treatment
+**Critical Care Systems Synthesis:** Retaining central venous and urinary catheters without an active daily indication is the single strongest modifiable driver of CLABSI and CAUTI [@mermel_2009; @hooton_2010]. By Day 7, cumulative Foley bacteriuria probability exceeds $30\%$ and CLABSI risk is climbing sharply—while the patient has working peripheral veins and intact spontaneous voiding. **Correct management:** Apply the **"I" (Indwelling catheter removal)** item of FAST-HUGS-BID immediately: pull both the CVC (using Trendelenburg positioning and occlusive dressing to prevent air embolism) and the Foley catheter *today*, document peripheral IV access, and monitor post-void bladder volume clinically or via POCUS.
+:::
 
-- Mechanical ventilation. Mechanical ventilation with high tidal volume (12 ml/kg ideal body weight) traditionally further injured the lung due to repeated alveoli overdistention and stretching. This is called ventilator induced volutrauma and even induce ARDS in patients without ARDS initialy. many studies point toward low tidal volume (6 ml/kg ideal body weight) improve survival.
+::: {.callout-tip title="Case 4 — Midnight ICU Discharge and Unchecked ICU Medication Carryover" collapse="true"}
+**Vignette:** To accommodate an incoming trauma patient, a 71-year-old man recovering from severe pneumonia and hyperactive ICU delirium is transferred out of the ICU to a busy general ward at 02:15 AM with an abbreviated written note. His ward medication list silently carries over IV pantoprazole $40\text{ mg}$ daily (started for mechanical ventilation stress-ulcer prophylaxis) and oral quetiapine $50\text{ mg}$ nightly (started for ICU agitation), while his home apixaban for atrial fibrillation remains inadvertently held. Forty-eight hours later, he suffers a ward fall, develops *C. difficile* diarrhea, and is readmitted to the ICU.
 
-  reproduce Figure of Preassure volume relathionsip!!!
+**Critical Care Systems Synthesis:** Two preventable system failures converged: **nighttime discharge** (associated with heightened readmission and mortality due to thin ward staffing and hurried handoffs [@nates_2016_sccm]) and **failed post-ICU medication reconciliation**. **Correct management:** Avoid routine discharges between $19\text{:}00$ and $07\text{:}00$ by planning step-down transfers proactively on morning rounds; mandate a structured SBAR + medication reconciliation audit before every transfer that explicitly **deprescribes** temporary ICU stress-ulcer PPIs and delirium antipsychotics while safely resuming chronic anticoagulation, paired with 48--72 hour ICU Outreach follow-up.
+:::
 
-- Prone positioning
+::: {.callout-tip title="Case 5 — Misusing a Day-1 APACHE II Score to Recommend Treatment Withdrawal" collapse="true"}
+**Vignette:** A 48-year-old man with severe community-acquired pneumonia and septic shock has a Day-1 APACHE II score of $28$ (corresponding to roughly $60\%\text{--}65\%$ predicted population hospital mortality). Before 24 hours of antibiotics and resuscitation have elapsed, a rotating resident calculates the score on a smartphone app and advises the patient's wife to sign a withdrawal-of-life-support form because "his score predicts death."
 
-- Low CVP or low PCWP or fluid conservatice approach fluid conservative management to maintain low CVP or PCWP associated with fewer days with mechanical ventilation than fluid liberal approach in patients that who have been resuscitated from shock.
+**Critical Care Systems Synthesis:** This is a grave misuse of prognostic scoring [@nates_2016_sccm; @knaus_1985_apache2]. APACHE II estimates *group* mortality for ICU benchmarking (SMR) and clinical trial adjustment; it lacks the individual precision required to declare non-beneficial treatment, especially during the first 24 hours of an acute reversible infection in a middle-aged host. **Correct management:** Retract the premature futility recommendation, reassure the family transparently that illness is very serious but actively treatable, continue full guideline-directed sepsis and lung-protective care, and reassess objective physiological responsiveness over the next 48--96 hours using **serial $\Delta$SOFA** trajectories.
+:::
 
-##### Type 2 Respiratory Failure: Hypercapnic Respiratory Failure
+### 10-Domain Foundations of Critical Care & Rounding Safety Checklist
 
-It is a consequence of alveolar hypoventilation and the results from inability to eliminate CO2 effectively. The cause categorized into:
+1. **Bedside Triage Integrity:** Examine every ICU consult in person (never phone-only); document **SCCM Priority 1--5** and pre-illness **CFS (1--9)** explicitly [@nates_2016_sccm].
+2. **Afferent Ward Surveillance:** Mandate full-minute respiratory rate counting and complete **NEWS2** scoring (Scale 2 *only* for documented chronic hypercapnia) on every ward shift [@rcp_news2_2017].
+3. **Efferent RRT Speed:** Activate RRT immediately for **NEWS2 $\ge$ 7**, single red score escalation failure, or nurse concern; deliver 5-minute ABCDE stabilization before transfer.
+4. **Zero Boarding Inertia:** If an ICU bed is unavailable $>1\text{ hour}$, launch full **"ICU-in-the-ED"** resuscitation, lung-protective ventilation, and FAST-HUGS-BID immediately [@chalfin_2007_eddelay].
+5. **Correct Scoring Discipline:** Reserve **APACHE II/SAPS 3** for 24-hour unit SMR benchmarking; track **serial daily $\Delta$SOFA** (or validated $\text{S/F}$ surrogate) for clinical trajectory; never withdraw care based on one static score [@ferreira_2001_sofa].
+6. **High-Intensity Daily Huddle:** Conduct structured morning rounds with bedside nurse, clinical pharmacist, and physiotherapist, setting 2--3 written daily goals [@pronovost_2003_goals].
+7. **11-Point FAST-HUGS-BID Execution:** Audit **F-A-S-T-H-U-G-S-B-I-D** verbally every morning—prioritizing light sedation, daily SAT/SBT, HOB $30^\circ\text{--}45^\circ$, and VTE prophylaxis [@vincent_2009_fasthugsbid].
+8. **Aggressive Device & Antimicrobial Stewardship:** Challenge every CVC, arterial line, Foley catheter, and broad-spectrum antibiotic daily to slash CLABSI, CAUTI, and CDI [@pronovost_2006_keystone; @mermel_2009].
+9. **Daytime Transition & Deprescribing:** Avoid nighttime discharges ($19\text{:}00\text{--}07\text{:}00$); explicitly stop temporary ICU PPIs, antipsychotics, and midodrine and restart essential home drugs before transfer [@nates_2016_sccm].
+10. **Outreach & PICS Continuity:** Schedule 48--72 hour ICU outreach follow-up on the ward and screen survivors for ICU-AW, cognitive impairment, and psychological PICS [@kress_2014].
 
-- impaired CNS drive to breathe ("wont breathe") Cause: drug overdose, brainstem injury, sleep-disordered breathing, severe hypothyroidism
+### Board-Style Single-Best-Answer (SBA) Review Questions
 
-- reduced strength or impaired neuromuscular function in respiratory systems ("cant breathe") cause: impaired neuromuscular transmission (eg. myasthenia gravis, Guillain-Barre syndrome, amyotrophic lateral sclerosis) or respiratory muscle weakness (eg. myopathy, electrolye problem, fatigue)
+**Question 1.** A 76-year-old woman on a general medicine ward is recovering from acute cholecystitis. At 04:00 AM her vital signs are: respiratory rate $26/\text{min}$, $\text{SpO}_2 = 95\%$ on room air, BP $124/76\text{ mmHg}$, HR $88/\text{min}$, alert, and temperature $37.1^\circ\text{C}$. Her aggregate NEWS2 score is $3$. According to Royal College of Physicians NEWS2 escalation standards, what is the most appropriate immediate action?
 
-- increased load on respiratory system ("cant breathe") cause:
+A. Continue routine 6-hourly ward nursing observations because the aggregate NEWS2 score is below $5$.
+B. Trigger an urgent ward-based clinical review by a doctor and increase monitoring to at least 1-hourly because a single parameter scored $3$ (Red Score).
+C. Apply a non-rebreather oxygen mask at $15\text{ L/min}$ without calling a physician.
+D. Calculate a qSOFA score; if qSOFA is $1$, no physician assessment is warranted.
+E. Transfer the patient directly to palliative care.
 
-  - increased resistive load eg. brochospasm
+::: {.callout-note title="Answer & Explanation — Question 1" collapse="true"}
+**Correct Answer: B.** Under RCP NEWS2 standards, an extreme variation in any **single physiological parameter scoring 3 ("Red Score")**—here, respiratory rate $\ge 25/\text{min}$—cannot be dismissed as low risk even when the aggregate total is only $3$ [@rcp_news2_2017]. It mandates minimum 1-hourly monitoring and urgent bedside assessment by a ward physician to identify occult deterioration (e.g., early sepsis, pulmonary embolism, metabolic acidosis).
 
-  - reduced lung compliance eg. alveolar edema, atelectasis, intrinsip PEEP
+- **A is incorrect:** Routine 4--6 hourly monitoring applies only when the aggregate score is $1\text{--}4$ *without* any single parameter scoring $3$.
+- **C is incorrect:** Blindly administering $15\text{ L/min}$ oxygen when $\text{SpO}_2$ is $95\%$ fails to diagnose the cause of severe tachypnea and delays life-saving therapy.
+- **D is incorrect:** The 2021 Surviving Sepsis Campaign explicitly recommends against relying on qSOFA as a single screening tool because of low sensitivity [@evans_2021].
+- **E is incorrect:** Isolated tachypnea is an urgent diagnostic warning of potentially reversible acute pathology, not an indication for palliative transfer.
+:::
 
-  - reduced chest wall compliance eg. pneumothorax, pleural effusion, abdominal distention
+**Question 2.** An ICU quality committee calculates its annual Standardized Mortality Ratio (SMR) using Day-1 APACHE II predicted mortality across 850 consecutive admissions. Observed hospital mortality was $16.5\%$, while APACHE II expected mortality was $22.0\%$. Which interpretation of this metric is most accurate?
 
-  - increased minute ventilation requirements eg. pulmoanry embolus with increased dead space fraction, sepsis
+A. The SMR is $1.33$, indicating worse-than-expected ICU survival requiring immediate closure.
+B. The SMR is $0.75$, indicating better-than-predicted unit performance relative to baseline case-mix acuity.
+C. The result proves that APACHE II should be recalculated daily to guide individual vasopressor weaning.
+D. The SMR confirms that all future patients with APACHE II $>25$ should be refused ICU admission.
+E. The SMR replaces the need to track unit CLABSI and CAUTI rates.
 
-###### general Treatment
+::: {.callout-note title="Answer & Explanation — Question 2" collapse="true"}
+**Correct Answer: B.** Standardized Mortality Ratio is defined as $\text{SMR} = \text{Observed Mortality} / \text{Expected Mortality} = 16.5\% / 22.0\% = \mathbf{0.75}$. An $\text{SMR} < 1.0$ indicates that the unit achieved lower hospital mortality than expected for its baseline case-mix severity, representing favorable institutional quality performance [@knaus_1985_apache2; @nates_2016_sccm].
 
-Principal: reversing the underlying cause(s). Non-invasive ventilation (NIV) with positive pressure ventilation with tight fitting mask or nasal mask (avoidance of intubation) may stabilize these patients. It tested extensively in exacerbation of COPD. Contraindication for NIV include hemodynamic instability, inability to protect airway, respiratory arrests, significant airway secretions, significant aspiration risk.
+- **A is incorrect:** $1.33$ inverts the numerator and denominator ($22.0 / 16.5$).
+- **C is incorrect:** APACHE II is strictly a static baseline first-24-hour score and is not validated for serial daily recalculation (unlike SOFA).
+- **D is incorrect:** Population severity scores must never be used alone to deny ICU admission or withdraw treatment in individual patients [@nates_2016_sccm].
+- **E is incorrect:** Overall SMR complements, but never replaces, process and HAI surveillance metrics (CLABSI, CAUTI, VAP).
+:::
 
-##### Type 3 Respiratory Failure: Lung Atelectasis
+**Question 3.** A 60-year-old man with severe pneumonia and septic shock has the following ICU Day-1 values: $\text{PaO}_2/\text{FiO}_2 = 165\text{ mmHg}$ on mechanical ventilation, platelets $42 \times 10^3/\mu\text{L}$, bilirubin $1.6\text{ mg/dL}$, norepinephrine $0.08\ \mu\text{g/kg/min}$, pre-sedation GCS $14$, and creatinine $3.8\text{ mg/dL}$ (urine output $600\text{ mL/day}$). What is his total SOFA score?
 
-The primary cause is lung atelectasis. It is common in perioperaticve period, this form is also called perioperative respiratory failure. Post general anesthesia, there are decrease in functional residual capacity lead to collapse of dependent lung units.
+A. $10$
+B. $12$
+C. $14$
+D. $16$
+E. $18$
 
-###### general treatment
+::: {.callout-note title="Answer & Explanation — Question 3" collapse="true"}
+**Correct Answer: C ($14$).** Scoring each organ system using @tbl-sofa-official [@vincent_1996_sofa]:
+- Respiration ($\text{P/F} = 165 < 200$ with respiratory support) $= +3$
+- Coagulation (Platelets $42 < 50$) $= +3$
+- Liver (Bilirubin $1.6$, range $1.2\text{--}1.9$) $= +1$
+- Cardiovascular (Norepinephrine $0.08 \le 0.1\ \mu\text{g/kg/min}$) $= +3$
+- CNS (GCS $14$, range $13\text{--}14$) $= +1$
+- Renal (Creatinine $3.8$, range $3.5\text{--}4.9$) $= +3$
+- Total $= 3 + 3 + 1 + 3 + 1 + 3 = \mathbf{14}$.
 
-treatment include: frequent positional changes, chest physiotherapy, upright positioning, control of incisional/or abdominal pain.
+- **A, B, D, and E are incorrect:** Common errors include scoring NE $0.08\ \mu\text{g/kg/min}$ as $+4$ (the $+4$ cutoff is $>0.1\ \mu\text{g/kg/min}$), scoring platelets $42$ as $+2$, or scoring Cr $3.8$ as $+2$.
+:::
 
-##### Type 4 Respiratory Failure: Metabolic Demands
+**Question 4.** A 67-year-old man with known severe COPD and chronic hypercapnia ($\text{baseline }\text{PaCO}_2 = 58\text{ mmHg}$; documented target $\text{SpO}_2\ 88\%\text{--}92\%$) is admitted to a medical ward for an exacerbation. On $2\text{ L/min}$ nasal oxygen, his $\text{SpO}_2$ is $96\%$. How should the ward nurse score his oxygen saturation and supplemental oxygen using the RCP NEWS2 chart?
 
-Most often due to hypoperfusion of respiratory muscles in patients in shock. Normally, respiratory muscle consume \< 5% total cardiac outpur (CO) and oxygen delivery. Patients in shock oftern experience respiratory distress due to pulmonary edema (eg. in cardiogenic shock), lactic acidosis and anemia. In these conditions, up to 40% CO distributed to respiratory muscle.
+A. Use $\text{SpO}_2$ Scale 1 ($0$ points for $96\%$) plus $0$ points for oxygen.
+B. Use $\text{SpO}_2$ Scale 2 ($+2$ points for $95\%\text{--}96\%$ on $\text{O}_2$) plus $+2$ points for supplemental oxygen ($+4$ points combined), prompting oxygen down-titration to $88\%\text{--}92\%$.
+C. Use $\text{SpO}_2$ Scale 2 ($0$ points because $96\%$ is above $92\%$) plus $+2$ points for supplemental oxygen.
+D. Omit $\text{SpO}_2$ scoring entirely in all COPD patients.
+E. Increase oxygen to $6\text{ L/min}$ to keep $\text{SpO}_2 \ge 98\%$.
+
+::: {.callout-note title="Answer & Explanation — Question 4" collapse="true"}
+**Correct Answer: B.** A defining innovation of **NEWS2** is **$\text{SpO}_2$ Scale 2** (used *only* when a clinician confirms hypercapnic respiratory failure targeting $88\%\text{--}92\%$) [@rcp_news2_2017]. On Scale 2, over-oxygenation while receiving supplemental $\text{O}_2$ is explicitly penalized ($93\%\text{--}94\%$ $= +1$, $95\%\text{--}96\%$ $= +2$, $\ge 97\%$ $= +3$) on top of $+2$ for supplemental oxygen, alerting staff to prevent hyperoxia-induced hypercapnia.
 
-###### General Treatment
-
-Endotrachea intubation & mechanical ventilation allow blood redistributed to vital organ and reverse the underlying cause.
-
-#### Mechanical Ventilation
-
-mechanical ventialtion is used to assist or replace sponstaneus breathung. Its application of high oxygen content + positive pressure. Primary indication is **acute respiratory** failure which there are two basic types: 1. hypoxemic and 2. hypercarbic. *Hypoexemic* present when arterial O2 saturation \<90% despite increased inspired O2 fraction due to ventilation perfusion mismatch or shunting. *Hypercarbic* characterized by elevated arterial CO2 (usually \>50 mmHg) resulting from conditions that decrease minute ventilation or increased physiologic dead space.
-
-##### Types of Mechanical Ventilation
-
-there are two types of MV: noninvasive ventilation (NIV) and invasive (conventional MV)
-
-###### Noninvasive ventilation
-
-NIV: effective in acute and chronic respiratory failure with fewer complication (pneumonia & tracheolaringeal trauma). NIV provided by tight fitting mask, a nasal mask similar to taht used for sleep apnea. It is especially effective in COPD. Modes used are bilevel positive airway pressure (BiPAP) or pressure support ventilation (PSV). Both used positive pressure during inspiration and expiration, althouhg lower in expiration. Trial showed: COPD exacerbation ph 7,25 - 7,35 associated with good outcomes, for ph \<7,25 the failure increase with decreasing ph. patient with ph \>7,35 NIV is not better than conventional treatment (controlled O2, systemic glucocorticoid, bronchodilator and antibiotics).
-
-THe used of NIV in other respiratory failure is limited, and in some conditions contraindicated (cardiac arrest, respiratory arrest, decreased consciousness, GI bleeding, hemodynamic instability, MI, facial trauma, upper airway obstruction, inability to clear secretion), and may delay life saving measure. Reduced respiratory rate, decreased the use of accesory muscle (scalene, sternomastoid and intercostal) are good clinical indicator of improvement. ABG should be evaluated hours after NIV initiation, if no improvement it may need a conventional MV
-
-###### Invasive Ventilation (Conventional MV)
-
-Intubation (cuffed tibed inserted to trachea) to allow conditioned (warmed, oxygenated, humidified) gas delivered to the airways.
-
-Principles of MV: optimize oxygenation while avoiding ventilator-induced lung injury due to overstretch and collapse/re-recruitment (protective ventilatory strategy)
-
-##### Modes of Ventilation
-
-modes are the manner in which breaths are triggered, cycled and limited. - trigger: inspiratory effort or time based signal - cycle : refers to the factors that determine the end of inspiration (volume, pressure and time cycling) - limiting factors are operator-specified values: airway pressure.
-
-Most patient ventilated with assist-control, intermittent mandatory ventilation, PSV.
-
-###### Assist control ventilation
-
-Assist control (ACMV) is the most widely used. Used in initiation of MV. trigger: initiated by patient inspiratory effort, if none detected, by specified time signal. cycle: pressure or volume cycle. limit: specified tidal-volume, RR defined by patients rate or backup rate.
-
-problem: auto-peep might occurs if dynamic hyperinflation due to high RR happens.
-
-###### Intermittent Mandatory Ventilation
-
-Most commmon modes: SIMV trigger: set mandatory breath, between each mandatory breath patient can breath spontaneously. in SIMV, mandatory breath delivered in syncrony with patients breath.if patient fail to initiate a breath, the machine give fixed volume and reset its timer for next breath. cycle: defined volume, limit:
-
-difference with ACMV: only the a preset number of breath are ventilator-assisted. SIMV allowd patients with intact respiratory drive to exercise inspiratory msucles between assisted breath, useful for supporting and weaning intubation. problem: difficult to use in tacypnea, due to expiration attemp during ventilator inspiratory cycle. The pressure increase, and may abort the inspiration and thus lower tidal volume. In contrast, for tachypnea represent of metabocl or respiratory acidosis, change in ACMV will increase minute ventilation and help normalize pH
-
-###### Pressure-support Ventilation
-
-trigger: patient breath cycle: flow, isnpiration is terminated when airflow fall below a certain level. limit: pressure
-
-provides graded asistence and differs from the other two in that the operator set the pressure level to augment every spontaneous breath. The level of pressure is adjusted by observing the patiens RR.
-
-###### Pressure-Control Ventilation (PCV)
-
-useful to limit peak pressure, in patients with preexisting barotreauma or post htoracic surgery.
-
-trigger: time cycle: time, limit: pressure
-
-minute ventilation is altered through RR and pressure control.
-
-###### Continous Positive Airway Pressure (CPAP)
-
-All ventilation occurs through the patients spontaneus efforts. The machine provide fresh gas to the circuit and set constant pressure.
-
-##### Protective Ventilatory Strategy
-
-Whatever the modes of MV, the principles:
-
-1.  Set target tidal volume close to 6 ml/kg of ideal body weight
-2.  Prevent plateu pressure exceed 30 cm H~2~O
-3.  Use the lowest possible FIO~2~ to keep SaO~2~ $\ge$ 90%
-4.  Adjust the PEEP to maintain alveolar patency while preventing overdistention and closure/reopening.
-
-##### Maintenance for mechanical Ventilated patients
-
-**Respiratory System Mechanics**
-
-Peak airway pressure dtermined by two variable: airway resistance and respiratory system compliance. At the end of inspiration, there are transient pause of inspiratory flow, the pressure called plateu pressure. Plateu pressure determined by respiratory system compliance. During volume controlled ventilation, the difference peak airway pressure (airway + respiratory system) and plateu pressure (respiratory system) provides a quantitative assesment of airway resistance. Patients with increased airway resistence typically have increased peak airway pressures and abnormally high gradients between peak and plateu airway pressure (\> 10 - 15 cmH~2~O) at a constant inspiratory flow rate of 1 L/s(shown in figure @fig-airwayresistance. Normally, respiratory system compliance is \~ 100 ml/cmH~2~O, divided by the lungs and chest wall. Pathophysiologic process decrease wall compliance such as pleural effusion, pneumothorax & increase abdominal girth. Lung compliance decreased by pneumonia, pulmonary edema, alveolar hemorrhae, interstitial lung disease, or auto PEEP. Auto-PEEP occurs when there is insufficient time for emptying of alveoli before the next inspiratory cycle, thus alveoli failed to decompress fully and remains positive pressure at all phase of respiration. Theis phenomenon results most commonly from obstruction of distal airways such as Asthma or COPD.
-
-![Graph Illustration taken from harrison](Airway_resistance.png){#fig-airwayresistance}
-
-Patients frequently require sedatives & analgetics.
-
-###### Analgesics
-
-Opieates is the mainstay of mechanicaly ventilated patients
-
-###### Sedatives
-
-After pain adequately controlled, sedation needed for anxiolysis, treatment of subjective dyspnea, reduction of autonomic hyperactiviy, reduction of total O2 consumption. Nonbenzodiazepin are preffered because benzodiazepin associated with increased delirium and worse patients outcome.
-
-Amnesia could be achieved with propofol or benzodiazepine such lorazepam or midazolam.
-
-###### Neuromuscular Blocking Agents
-
-Patients with ventilatory dyssyncrony despite optimal sedation may needed paralytics agents. Wathout for prolonged weakness, a myopathy known as the postparalytics syndrome. Thus, neuromuscular blocking is the last agent, only in patients which fail to achieve ventilator syncrony with aggresive sedation. Remember, neuromuscular blocking agent do not results in pharmacological paralysis without altering mental status, thus sedative is almost always required for amnesia.
-
-##### Ventilator Weaning and Extubation
-
-Recognition of patients readyness to be liberated from mechanical ventilation is important. Screening conducted daily, criteria:
-
-1.  Stable oxygenation (Pao~2~ / Fio~2~ \> 200 and PEEP $\le$ 5 cm H~2~O)
-2.  Cough and Airway Reflexes Intact
-3.  No Vasopressor administered
-4.  No Sedatives adminsitered
-
-if all requirement passed, patient should undergi a spontaneous breathing trial (SBT), if sedative still administered, patients could also undergo spontaneous awakening trial (SAT.
-
-SAT/SBT trial consist of a period of breathing through endotracheal tube with little or without ventilator support (CPAP 1-5 cmH~2~O with or without low-level pressure support (PSV) and open T-piece breahing system) for 30 - 120 minutes. SBT Failure or should be stopped if:
-
-1.  RR \>35 min for \>5 min
-2.  O~2~ saturation \<90%
-3.  HR \> 140x/min or a 20% increase or decrease from baseline
-4.  SBP \<90 mmHg or \>180 mmHg
-5.  Increased anxiety or diaphoresis
-
-if none of these events occured, patients should considered for an extubation trial. Despite these carefull criteria, 10% patients develop respiratory distress after extubation and may require resumption of mechanical ventilation and reintubation.
-
-Once patients determined that able to breath spontaneously, then proceeed to remove the artificial airway which should be undertaken only when it is patients showed the ability to protect airway, able to cough and clear secretions, alert enough to follow commands. If reintubation is deemed difficult if required, evaluation with cuff-leak test is supported by evidence. If possibility of post-extubation stridor, administration of systemic steoroid should be given.
-
-#### Prolonged MV and Tracheostomy
-
-5-13 % patients with MV will go on to require prolonged MV (\>21 days). It is important to decide whether and when to perform a trachoestomy. Tracheostomy is though to be more comfortable, require less sedation, and provide a more secure airway and reduce weaning time.
-
-In general, if a need of MV for \>10-14 days, a tracheostomy would be indicated.
-
-##### Maintenance for mechanical Ventilated patients
-
-**Respiratory System Mechanics**
-
-Peak airway pressure dtermined by two variable: airway resistance and respiratory system compliance. At the end of inspiration, there are transient pause of inspiratory flow, the pressure called plateu pressure. Plateu pressure determined by respiratory system compliance. During volume controlled ventilation, the difference peak airway pressure (airway + respiratory system) and plateu pressure (respiratory system) provides a quantitative assesment of airway resistance. Patients with increased airway resistence typically have increased peak airway pressures and abnormally high gradients between peak and plateu airway pressure (\> 10 - 15 cmH~2~O) at a constant inspiratory flow rate of 1 L/s(shown in figure @fig-airwayresistance. Normally, respiratory system compliance is \~ 100 ml/cmH~2~O, divided by the lungs and chest wall. Pathophysiologic process decrease wall compliance such as pleural effusion, pneumothorax & increase abdominal girth. Lung compliance decreased by pneumonia, pulmonary edema, alveolar hemorrhae, interstitial lung disease, or auto PEEP. Auto-PEEP occurs when there is insufficient time for emptying of alveoli before the next inspiratory cycle, thus alveoli failed to decompress fully and remains positive pressure at all phase of respiration. Theis phenomenon results most commonly from obstruction of distal airways such as Asthma or COPD.
-
-![Graph Illustration taken from harrison](Airway_resistance.png)
-
-Patients frequently require sedatives & analgetics.
-
-###### Analgesics
-
-Opieates is the mainstay of mechanicaly ventilated patients
-
-###### Sedatives
-
-After pain adequately controlled, sedation needed for anxiolysis, treatment of subjective dyspnea, reduction of autonomic hyperactiviy, reduction of total O2 consumption. Nonbenzodiazepin are preffered because benzodiazepin associated with increased delirium and worse patients outcome.
-
-Amnesia could be achieved with propofol or benzodiazepine such lorazepam or midazolam.
-
-###### Neuromuscular Blocking Agents
-
-Patients with ventilatory dyssyncrony despite optimal sedation may needed paralytics agents. Wathout for prolonged weakness, a myopathy known as the postparalytics syndrome. Thus, neuromuscular blocking is the last agent, only in patients which fail to achieve ventilator syncrony with aggresive sedation. Remember, neuromuscular blocking agent do not results in pharmacological paralysis without altering mental status, thus sedative is almost always required for amnesia.
-
-##### Ventilator Weaning and Extubation
-
-Recognition of patients readyness to be liberated from mechanical ventilation is important. Screening conducted daily, criteria:
-
-1.  Stable oxygenation (Pao~2~ / Fio~2~ \> 200 and PEEP $\le$ 5 cm H~2~O)
-2.  Cough and Airway Reflexes Intact
-3.  No Vasopressor administered
-4.  No Sedatives adminsitered
-
-if all requirement passed, patient should undergi a spontaneous breathing trial (SBT), if sedative still administered, patients could also undergo spontaneous awakening trial (SAT.
-
-SAT/SBT trial consist of a period of breathing throung endotracheal tube without ventilator support (CPAP 5 cmH~2~O with or without low-level pressure support and open T-piece breahing system) for 30 - 120 minutes. SBT Failure or should be stopped if:
-
-1.  RR \>35 min for \>5 min
-2.  O~2~ saturation \<90%
-3.  HR \> 140x/min or a 20% increase or decrease from baseline
-4.  SBP \<90 mmHg or \>180 mmHg
-5.  Increased anxiety or diaphoresis
-
-if none of these events occured, patients should considered for an extubation trial. Despite these carefull criteria, 10% patients develop respiratory distress after extubation and may require resumption of mechanical ventilation and reintubation.
-
-### Multiorgan system failure
-
-Multiorgan system failure, defined by the simultaneous presence of physiologic dysfunction and/or failure of two or more organs. Organ failure, no matter how it is defined must persist beyond 24 hours.
-
-## Specific Critical illness
-
-### Acute Respiratory Distress Syndrome (ARDS)
-
-ARDS is clinical syndrome of **severe dyspnea** of rapid onset, **hypoxemia**, and **diffuse pulmonary infiltrates** leading to respiratory failures.
-
-### Diagnostic Criteria for ARDS
-
-```{r}
-#| echo: false
-#| message: false
-
-ards <- read_sheet("https://docs.google.com/spreadsheets/d/1X1v0OOdzwSVROfs8C8JMvcjdi0EUFy9cQGwfcwFLuqE/edit#gid=0", sheet = 2)
-
-ards_tbl <- 
-  gt(ards)
-
-ards_tbl
-```
-
-ddx: - cardiogenic pulmonary edema - bilateral pneumonia - alveolar hemorrhage
-
-### Epidemiology
-
-Estimated incidence: 60/100.000 population.
-
-#### Etiology
-
-ARDS can be caused by diffuse lung injury from many medical and surgical disorders. It may be direct (on the lung) or indirect (extrapulmoner including thoracic structure). The most case (\>80%) are caused by pneumonia and sepsis. Then, gastric aspiration, trauma, multiple transfusiion, pancreatitis, and drug overdose. Traumatic cause include pulmonary contusion, multiple bone fractures, chest trauma/flail chest. The risk increase with predisposing medical condition.
-
-#### Pathophysiology
-
-Natural history of ARDS divided into 3 phases - exudative, proliferative, and fibrotic.
-
-##### Exudative Phase
-
-This phase encompases the first 7 days after precipitating ARDS risk factor. The alveolar capillary endhotelial cells and type 1 pneumocytes injured, loss of tight alveolar barrier to fluid and macromolecules. Edema fluid contain protein accumulates in the interstitial and alveolar spaces. Proinflamatory cytokines increase followed by leukocytes recruitment. The leaked plasma condensed and agrreagte in the air spaces + cellular debris + dysfunctional surfactant to form hyaline membran whorls.
-
-Alveolar edema predominantly involves dependent portions of the lung with diminished aeration. Large lung diminished aeration cause decrease lung compliance. Alteration in alveolar spaces are exacerbated by microvascular occlusion leading to reduced perfusion and pulmonary hypertension. it also cause intrapulmonary shunting and hypoxemia, leading to dyspnea.
-
-sign: - dyspnea, may leads to respiratory fatigue - chest radiograph reveals opacities resembling pulmonary edema. distinguishing featues from cardiogenic pulmonary edema are no cardiomegaly, no pleural effusin, or no pulmonary vascular redistribution. - laboratory finding indicative of the underlying disoder.
-
-##### Proliferative Phase
-
-phase day 7 to 21. May showed an improvement, including weaning of mechanical ventilation. It may shows some degree of lung repair, reduced alveolar exudates, and shift to lymphocytes predominant infiltrat, increased surfactant.
-
-sign: - improvement in symtoms, but still dyspnea - tachypnea - hypoxemia
-
-##### Fibrotic Phase
-
-Phase 3-4 weeks after lung injury. Many patients may recover, but some enter a fibrotic phase. The exudate convert to extensive alveolar duct and interstitial fibrosis. desctruction of acinar architecture leads to emphysema like changes (bullae), and may also develop microvascular occlusion and pulmonary hypertension.
-
-#### Treatment
-
-##### General Principles
-
-Emphasize on treatment of the Critical ill
-
-1.  treatment of underlying cause
-2.  minimization of unnecessary procedures
-3.  standardized bundle care
-4.  promt recognition of nosocomial infections
-5.  adequte nutrition
-
-```{r}
-#| label: fig-ardsalgorithm
-#| fig-cap: "ARDS Algorithm"
-#| fig-cap-location: bottom
-#| fig-align: center
-#| fig-width: 4
-
-DiagrammeR::grViz("
-      digraph ards {
-      
-      graph[layout = dot, rankdir = TB, fontsize = 10]
-      
-      node[shape = rectangle]
-      
-      a [label = 'Initiate volume/pressure limited ventilation, (TV <= 6 ml/kg; Plateu pressure <= 30 cmH20, RR <= 35)']
-      b [label = 'Oxygenate, (FiO2 <= 0.6; SpO2 88-95%)']
-      c [label = 'Minimize acidosis (ph => 7.3; RR < 35)']
-      d [label = 'Diuresis (MAP => 65; avoid hypoperfusion)']
-      
-      a -> b -> c -> d
-      
-      
-      }
-")
-```
-
-##### Mechanical Ventilation
-
-Patient meeting criteria ARDS frequently become respiratory fatigues, so it requires mechanical ventilation.
-
-###### Minimize ventilator induced lung injury
-
-Mechanical ventilatio (MV) can save lifes, but also can aggravate lung injury due to volutrauma and atelectrauma. Volutrauma can occurs due to overdistention of alveoli due to effort to inflate the consolited lungs thus damaging the still functioning alveoli.
-
-- **Low tidal volume 6ml/kg predicted body weight are better than coenventional 12 ml/kg bodyweight.**
-- lower airway pressure, plateu pressure $\le$ 30 cm H~2~O.
-- RR $\le$ 35
-
-###### Minimize atelectrauma
-
-In presence of fluid and loss of surfactant, PEEP is required to prevent atelectasis. PEEP is adjusted to minimize FIO~2~ while able to provide adequate PaO~2~ without causing alveolar overdistention. Follow table of PEEP-FiO~2~ combinations from ARDS Network trial.
-
-other technique includes **recruitment manuever**, that transiently increase PEEP to high levels to recruit ateletatic lung can increase oxygenation, but a mortality benefit has not been established.
-
-###### Prone positioning
-
-It improves survival.
-
-##### Fluid Management
-
-increased pulmonary vascular permeability leading to interstitial and alveolar edema fluid rich in protein is a centra features of ARDS. impaired vascular integrity augments the normal increase in extravascular lung water. Thus keeping low left atrial filling pressure could minimize pulmonary edema. Fluid restriction and diuretics should be an important aspect of ARDS management, limited only by hypotension and hypoperfusion.
-
-##### Neuromuscular blockage
-
-Sedation alone may not adequate for ventilator syncrony. Selective use of neuromuscular blockage for ventilator syncrony could improves survival.
-
-##### Glucocorticoids
-
-Current evidence does not support the routine use of glucocorticoids.
-
-#### Prognosis
-
-extrapulmonary organ failures and sepsis counts \> 80% of deaths. Risk factor for reduced survival are age (\>60 yo), preexistin organ dysfunction. Patients who survives despite prolonged respiratory failures and dependent on MV may recover within 6 months.
-
-### Approach to Circulatory Shock
-
-shock is the clinical condition of organ dysfuntion resulting from imbalance between celular oxygen supply and demand. Shock is reversible in early state, but if left untreated leads to multisystem organ dysfunction and death.
-
-#### Pathophysiology of Shock
-
-The cellular oxygen imbalance most commonly related to impaired oxygen delivery in the setting circulatory failure. - shock may also occurs in the setting of failure oxygen utilization (cyanide poisoning) - and state of increased oxygen demand.
-
-In the setting of inadequate oxygen supply, the cell cannot maintain aerobic metabolism, thus forced into anaerobic metabolism and produce lactate and less ATP. Less ATP supply impaired cell ability to maintain hemeostasis such as maintaining N/K pump. Celular pump failure cause influx of calcium and leads to activation of phospolipases and protease, causing cellular swelling and death. In addition, hypoxia cause leakage of intracellular contents to the extracellular space, activating inflamatory cascasdes.
-
-Oxygen delivery influenced by two major components, namely Cardiac Output (CO) and arterial oxygen content (CaO~2~.
-
-DO~2~ = CO x CaO~2~, major determinants of CO are HR and SV
-
-DO~2~ = (HR x SV) x CaO~2~, major determinants of SV are preload, afterload (SVR), and cardiac contractility. thus
-
-SV \~ (Preload x Contractility)/SVR
-
-Preload refees to myocardical fibers lenght before contraction (LV-EDV). Contractility refers to the ability of the ventricile to contract independent of preload and afterload. SVR represent afterload, force that ventricle must overcome to send the blood out of the cardiac cambers.
-
-The CaO~2~ is composed of oxygen carried by convection with hemoglobin and oxygen dissolved in blood,
-
-CaO~2~ = (Hb x 1,39 x SaO~2~) + (PaO~2~ x 0,03)
-
-A disease process that affects these variables (HR, preload, contractility, SVR, SaO2, or Hb) has potential to reduce DO~2~.
-
-#### Classification of Shock
-
-Four major shock types are distributive, cardiogenic, hypovolemic, and obstrictive. Each has unique hemodynamics profile.
-
-##### Distributive Shock
-
-Distributive shock is condition of reduced O~2~ delivery where the primary physiologic distubance is **reduction in SVR**. There are **increase of CO** as a compensatory effort. CVP and PCWP reduced. The most common etiology is sepsis. Sepsis is life-threatening organ dysfunction due to dysregulated host response to infection. If accompanied by persistent hypotension despite adequate fluid resuscitation and needed vasopressor support, it is called septic shock. Other medical cause : Anaphylaxis (IgE mediated vasodilatation after exposure to allergen), pancreatitis, severe burns, liver failure. There almost 35% extravasation of circulating blood volume within 10 minutes. Patiens with severe brain or spinal cord injury may have a reduction in SVR due to disruption of autonomic pathways and blood pooling in venous system. Other cause is adrenal insuficiency due to chronic steroid use, medication , malignancy, adrenal hemmorhage, infection or autoimune. Acute stress condition, created deficit in steroid, and cause vasodilatation as well as aldosteron deficiency-mediated hypovolemia.
-
-##### Cardiogenic Shock
-
-Cardiogenic shock is characterized by reduced O~2~ delivery related to a reduction in CO owing to a primary cardiac problem. There are compensatory response as an increase in SVR. If left ventricle is dysfunction, there will be increased PCWP, and if right ventricle is will present as increased CVP. SV may reduced due to reduced contractility (MI, Cardiomyopathies, myocarditis), valvular disease, or due to alteration in HR (bradiaritmia and tachyarithmia)
-
-##### Hypovolemic Shock
-
-Hypovolemic shock encompasses disease that reduce CO and DO~2~ via a reduction in preload. There is elevation is SVR and low CVP-PCWP. Most common cause is hemmorhage followed by fluid loss from diarhea or vomiting, diuresis, skin damage.
-
-##### Obstructive Shock
-
-Obstructive shock is reduced O~2~ delivery related to reduced CO because impairment in blood flow, both inflow and outflow, in extracardiac pulmonary vascular or other mechanical process. Inflow obstruction Etiology: tension pneumothorax, cardiac tamponade, restrictive pericarditis. Outflow obstruction etiology: pulmonary embolism, venous air embolis, fat embolism or aortic dissection.
-
-UGD =\> hypovolemic (30,8%) \> septic (27,2%) \> distributive non septic (23,4%) \> cardiogenic (14%) \>\>\>\> obstructiove shock (0,9%). ICU =\> Shock predominates )62%) \>\> Hypovolemic (16%) \~ cardiogenic shock (15%) \>\>\> obstructive shock (2%).
-
-Mortality rate: cardiogenic \~ septic \> hypovolemic
-
-#### Stages of Shock
-
-There are 3, preshock, shock and irreversible shock. Body utilize variety of physiologic response to counter initial insult. There no overt sign of organ dysfunction. Lab: slight elevation of creatine or troponin or mild elevation of lactate. If host compensatory mechanism are not enough, organ dysfuction occurs and irreversible Shock ensued.
-
-#### Evaluation of the patient with Shock
-
-early recongition is paramount important to reverse the stages of shock. Anamnesis to find the cause. Physical examination to identify circulatory failure (hypotension SBP \<90 mmHG, or MAP \< 65 mmHg) and sign of organ dysfunction. Check urine output. Finding: High CO shock: warm peripherals, CRT \<2 S, large pulse pressure (LOW DBP). Low CO shock: delayed CRT, cool extremities, weak pulses.
-
-Increased instravasular filling pressure and JVP (cardiogenic, obstrctive shock)
-
-**Shock Index** : defined as the HR/SBP with normal SI 0,5 - 0,7
-
-Lab test: - Lactate - Renal function - liver function - cardiac enzymes - CBC - Hemostatic index - UL - PP test if needed - ECG - CXR - POCUS (RUSH, ACES, SESAME protocol)
-
-#### Initial Treatment of Shock
-
-##### Initiate treatment for circulatory shock.
-
-Find venous access and invasive monitoring if needed
-
-##### Volume Resuscitation
-
-The physiologic goal of volume resuscitation is to move the patient to the **nonpreload-dependent portion of the Starling curve**. Most patients with any of the four shock types will benefit from an increase in intra-vascular volume. suspected septic shock, a minimum of 30 mL/kg is recommended by the Surviving Sepsis Campaign. While the need for volume resuscitation is most apparent for patients with distributive or hypovolemic shock, even patients with cardiogenic shock may benefit from cautious volume replacement. In these patients, there should be a careful assessment of volume status prior to volume administration.
-
-Volume resuscitation will begin with **crystalloid**. In patients with hypovolemic shock due to ongoing hemorrhage, volume replacement with packed red blood cells is warranted. In cases of massive transfusion, platelets and fresh frozen plasma should be provided to offset the dilution of these components during volume replacement. Because hemoglobin is a key determinant of CaO2, **red cell administration may be a part of volume replacement even without hemorrhage in order to optimize oxygen delivery if hemoglobin content is \<7 g/dL.**
-
-Assessment of intravascular volume status (and the adequacy of volume resuscitation) begins with the physical examination. The **passive leg raise (PLR) test can predict responsiveness to additional intravenous fluid (IVF) by providing the patient with an endogenous volume bolus.** While the patient is resting in a semirecumbent position at a 45° angle, the bed is placed in Trendelenburg position such that the patient's head becomes horizontal and the legs are extended at a 45° angle. There is then an immediate (within 1 min) assessment of changes in CO (or pulse pressure variation as a surrogate). It is important to emphasize that one does not merely look for changes in blood pressure; if the shock patient is mechanically ventilated there is the option of looking at changes in **SV variation (or pulse pressure variation)** during the respiratory cycle to assess volume responsiveness. A \>12% SV variation suggests a volume-responsive state. This measurement requires that the patient be in a volume cycle mode of ventilation, without breath-to-breath variations in intrathoracic pressure and without arrhythmias.
-
-There is also increased use of echocardiography to assist in determination of intravascular fluid status, with a variety of static and dynamic variables The most commonly used parameters to assess adequacy of volume resuscitation are inferior vena cava (IVC) diameter and IVC collapse. Alternatively, serial assessments of LV function can be performed while volume is being administered. Placement of a pulmonary artery catheter (PAC) is another tool for assessment of volume status. This more invasive measure involves placement of the PAC into the central venous circulation and through the right heart. Ports in the PAC (Swan-Ganz catheter) allow for direct measurement of CVP, pulmonary artery (PA), and PCWPs. The PCWP is used as a surrogate for LA pressure.
-
-##### Vasopresor and Inotropic Support
-
-If hypotension and inadequate tissue perfusion persist, then vasopressor and inotropic support should be initiated. **The use of vasopressors and inotropes must be tailored to the primary physiologic disturbance.**
-
-In distributive shock, the aim is to increase the SVR. **Norepinephrine is the first-choice vasopressor**, with potent α1 and β1 adrenergic effects. The α1 causes vasoconstriction while β1 has positive inotropic and chronotropic effects. At high doses, epinephrine has a similar profile (at lower doses the β effects predominate) but is associated with tachyarrhythmia, myocardial ischemia, decreased splanchnic blood flow, pulmonary hypertension, and acidosis. In distributive shock, vasopressin deficiency may be present. Vasopressin acts on the vasopressin receptor to reverse vasodilation and redistribute flow to the splanchnic circulation. **Dopamine does not have a role as a first-line agent in distributive shock.**
-
-For patients with **cardiogenic shock, dobutamine is the first-line agent**; it is a synthetic catecholamine with primarily β-mediated effects and minimal α adrenergic effects. The β1 effect is manifest in increased inotropy and the β2 effect leads to vasodilation with decreased afterload; it can be used with norepinephrine in patients with mixed distributive and cardiogenic shock.
-
-##### Oxygenation and Ventilation Support
-
-Supplemental oxygen should be initiated and titrated to maintain SpO2 of 92--95%. patients may require intuvation and MV for two reason:
-
-1.  primary pulmonary process or related to LV dysfunction and elevations of PCWP. For patients with all types of shock, there can be development of ARDS and subsequent V/Q mismatch and shunt.
-
-2.  high minute ventilatory needs to compensate for metabolic acidosis. As shock progresses, they may not be able to maintain adequate respiratory compensation.
-
-It is important to provide ventilation with lung-protective strategies focused on low tidal volume ventilation and optimization of positive end-expiratory pressure to minimize ventilator-induced lung injury.
-
-##### Antibiotics
-
-For patients presenting with undifferentiated shock, if the diagnosis of septic shock is being entertained, then broad-spectrum antibiotics should be administered after obtaining appropriate cultures. While it is ideal to initiate antibiotics after appropriate cultures, the inability to obtain cultures should not delay the start of treatment
-
-##### Other specific treatment for specific etiology
-
-The initial evaluation (history, physical examination, and diagnostic testing) may have identified an etiology of shock that requires urgent lifesaving intervention in addition to the initial treatment steps out- lined above.
-
-### Sepsis
-
-### Cardiogenic Shock and Pulmonary edema
-
-### Cardiac Arrest
-
-### Neurological Critical illness
-
-## Important Calculation
-
-### Airway & Ventilation
-
-### Circulation
-
-#### Oxygen Delivery
-
-Oxygen delivery (DO~2~ or QO~2~) is a function of cardiac output and the content of O~2~ in the arterial blood (CaO~2~). CaO~2~ is determined by HB concenctration, arterial HB saturation, and dissolved O~2~ disolved in plasma (not bound to HB). Equation provided at @eq-delivery-oxygen. Nearly all oxygen delivered to the tissue is bound to HB. Disolved O2 are negligible.
-
-Arterial oxygen content (CaO~2~) normally around 21.16 mL/dL, while the mixed venous blood (VO~2~) is 15.76 mL/dL, thus normal tissue extraction is around 25%. Reduced VO~2~ may results from inadequate CO, reduced HB or reduced SaO~2~. Abnormally high VO~2~ may be caused by fever, agitation, shivering and thyrotoxicosis.
-
-$$
-QO_2 = \text{Cardiac Output} \text{ (dL/min)} \times (1.39 \times \text{HB concentration} \times \text{HB\% Saturation} + 0.0031 \times PaO_2)
-$$ {#eq-delivery-oxygen}
-
-$$
-QO_2 = 50 \text{ dL/min} \times (1.39 \times 15 \text{g/dL} \times 100\% + 0.0031 \times 100)
-$$ 
-
-$$
-QO_2 = 50 \text{ dL/min} \times 21.6 \text{mL O2 per dL blood or CaO2} = 1058 \text{ mL O2 per min}
-$$
+- **A is incorrect:** Scale 1 rewards hyperoxia in chronic retainers and omits the $+2$ supplemental oxygen uplift.
+- **C is incorrect:** On Scale 2, $93\%\text{--}96\%$ scores $0$ *only* when breathing room air, not while on supplemental oxygen.
+- **D is incorrect:** All six NEWS2 parameters must be scored to calculate a valid aggregate score.
+- **E is incorrect:** Raising $\text{FiO}_2$ to target $\ge 98\%$ worsens $\dot{V}/\dot{Q}$ mismatch and Haldane-effect $\text{CO}_2$ retention.
+:::
+
+**Question 5.** In a regional Indonesian district HCU where arterial blood gas testing is unavailable overnight, a 44-year-old man with severe pneumonia has a reliable pulse oximetry reading of $\text{SpO}_2 = 90\%$ on a Venturi mask delivering $\text{FiO}_2 = 0.60$. Which statement regarding his oxygenation surrogate is most accurate?
+
+A. His $\text{SpO}_2/\text{FiO}_2$ ratio is $150$, correlating closely with severe hypoxemia ($\text{PaO}_2/\text{FiO}_2 < 150\text{ mmHg}$) and warranting urgent ICU escalation.
+B. The $\text{SpO}_2/\text{FiO}_2$ ratio is invalid here because $\text{SpO}_2$ must be $\ge 98\%$ to correlate linearly with $\text{PaO}_2$.
+C. His $\text{SpO}_2/\text{FiO}_2$ ratio is $54$, indicating mild hypoxemia manageable on a general ward.
+D. Pulse oximetry cannot estimate respiratory organ dysfunction under any circumstances.
+E. Increasing $\text{FiO}_2$ to $1.00$ to push $\text{SpO}_2$ to $100\%$ improves the mathematical accuracy of the $\text{S/F}$ ratio.
+
+::: {.callout-note title="Answer & Explanation — Question 5" collapse="true"}
+**Correct Answer: A.** $\text{S/F Ratio} = 90 / 0.60 = \mathbf{150}$. Because $\text{SpO}_2 \le 97\%$, the patient lies on the steep/validated portion of the oxyhemoglobin dissociation curve; by Rice et al. ($\text{P/F} \approx (150 - 64)/0.84 \approx 102\text{ mmHg}$), this denotes severe hypoxemia approaching $\text{P/F} \approx 100\text{ mmHg}$ and demands urgent ICU evaluation [@rice_2007_sf; @pandharipande_2009_sfsofa].
+
+- **B and E are incorrect:** The $\text{S/F}$ ratio becomes *unreliable* above $\text{SpO}_2\ 97\%$ because $\text{SpO}_2$ caps at $100\%$ regardless of whether $\text{PaO}_2$ is $100$ or $400\text{ mmHg}$.
+- **C is incorrect:** $54$ comes from multiplying ($90 \times 0.60$) instead of dividing.
+- **D is incorrect:** Validated $\text{S/F}$ thresholds are widely endorsed for resource-limited triage and emerging SOFA-2 frameworks [@moreno_2023_sofa2].
+:::
+
+**Question 6.** A 30-bed medical-surgical ICU has experienced a persistent rise in CLABSI rates ($4.8$ per $1{,}000$ catheter-days). Based on the Michigan Keystone ICU study (Pronovost et al., NEJM 2006) and FAST-HUGS-BID principles, which bundled strategy produces the largest sustained reduction in CLABSI?
+
+A. Routine scheduled replacement of all central venous catheters over a guidewire every 5 days.
+B. Administering prophylactic intravenous vancomycin throughout the entire duration of central venous catheterization.
+C. Implementing the 5-step sterile insertion bundle (hand hygiene, maximal sterile barriers, $2\%$ chlorhexidine skin prep, avoiding femoral site) paired with nurse-empowered daily audits to remove unnecessary lines.
+D. Replacing $2\%$ chlorhexidine with aqueous povidone-iodine and applying topical antibiotic ointment to all insertion sites.
+E. Culturing every central catheter tip routinely upon removal in afebrile patients.
+
+::: {.callout-note title="Answer & Explanation — Question 6" collapse="true"}
+**Correct Answer: C.** The landmark Michigan Keystone ICU cohort proved that universal adherence to five evidence-based practices—hand hygiene, full sterile barrier precautions, $2\%$ chlorhexidine skin antisepsis, avoiding femoral insertion when feasible, and daily removal of unnecessary catheters—cut CLABSI rates by up to $66\%$ across 103 ICUs [@pronovost_2006_keystone; @mermel_2009].
+
+- **A is incorrect:** Routine scheduled catheter exchange over a guidewire does *not* reduce CLABSI and increases mechanical and infectious complications [@mermel_2009].
+- **B is incorrect:** Systemic antibiotic prophylaxis for CVCs is ineffective and drives vancomycin-resistant *Enterococcus* (VRE).
+- **D is incorrect:** $2\%$ alcoholic chlorhexidine is significantly superior to aqueous povidone-iodine for CVC skin antisepsis.
+- **E is incorrect:** Routine catheter-tip culturing without clinical suspicion of infection yields false positives and unnecessary antibiotic exposure.
+:::
+
+**Question 7.** Which of the following statements regarding the 2021 Surviving Sepsis Campaign (SSC) Guidelines and ward deterioration screening is correct?
+
+A. qSOFA is recommended over NEWS2 and MEWS as the sole hospital-wide screening tool for sepsis.
+B. A baseline SOFA score of $12$ on ICU Day 1 is an absolute contraindication to continuing mechanical ventilation beyond 24 hours.
+C. SSC 2021 recommends *against* using qSOFA compared with SIRS, NEWS, or MEWS as a single screening tool for sepsis or septic shock because of its low sensitivity.
+D. NEWS2 should never be used in patients with suspected infection because it was designed exclusively for trauma.
+E. In patients with chronic liver cirrhosis (baseline bilirubin $3.0\text{ mg/dL}$, platelets $80 \times 10^3/\mu\text{L}$), baseline SOFA is always assumed to be zero when diagnosing Sepsis-3.
+
+::: {.callout-note title="Answer & Explanation — Question 7" collapse="true"}
+**Correct Answer: C.** The 2021 Surviving Sepsis Campaign Guidelines explicitly issue a strong recommendation *against* using qSOFA compared with SIRS, NEWS, or MEWS as a single screening tool for sepsis or septic shock due to qSOFA's poor sensitivity in detecting early deterioration [@evans_2021].
+
+- **A is incorrect:** Directly contradicts SSC 2021 guidance.
+- **B is incorrect:** Single-day SOFA scores must never trigger automatic withdrawal; serial $\Delta$SOFA response over 48--96 hours is far more informative [@ferreira_2001_sofa].
+- **D is incorrect:** RCP NEWS2 was derived from $>35{,}000$ acute medical admissions and explicitly highlights "NEWS $\ge 5$? Think Sepsis!" [@rcp_news2_2017].
+- **E is incorrect:** Sepsis-3 requires an acute **change ($\Delta\text{SOFA} \ge 2$)** above the patient's known chronic baseline; baseline is assumed to be $0$ only when pre-existing organ dysfunction is *unknown* [@singer_2016_sepsis3].
+:::
+
+**Question 8.** An 82-year-old retired professor who walks 2 km daily and manages all finances and household chores independently (Clinical Frailty Scale [CFS] $2$) presents to the ED with community-acquired pneumonia and septic shock requiring norepinephrine. All ICU beds are currently occupied, with one bed opening in 3 hours. Based on VIP1/VIP2 data and SCCM guidelines, what is the best management plan?
+
+A. Deny ICU admission because chronological age exceeds $80$ years.
+B. Accept as SCCM Priority 1, initiate full ICU-level sepsis and hemodynamic care immediately in the ED ("ICU-in-the-ED"), and transfer as soon as the bed opens.
+C. Hold antibiotics and vasopressors in the ED until the physical ICU bed is cleaned to avoid duplicate billing.
+D. Place the patient on a general unmonitored ward because elderly patients do not benefit from vasopressors.
+E. Assign SCCM Priority 5 and initiate comfort-only palliative care.
+
+::: {.callout-note title="Answer & Explanation — Question 8" collapse="true"}
+**Correct Answer: B.** Both SCCM guidelines and the European VIP1/VIP2 cohorts demonstrate that **baseline frailty (CFS), reversibility, and patient wishes—not chronological age alone—determine ICU benefit** [@nates_2016_sccm; @flaatten_2017_vip1; @guidet_2020_vip2]. A fit 82-year-old (CFS 2) with acute reversible septic shock is **SCCM Priority 1**. Because transfer delays $>4\text{--}6\text{ hours}$ increase mortality unless critical care starts immediately, full Hour-1 sepsis care must begin right away in the ED [@chalfin_2007_eddelay; @evans_2021].
+
+- **A, D, and E are incorrect:** Age-based rationing violates SCCM ethical triage principles and ignores the patient's high physiological reserve (CFS 2).
+- **C is incorrect:** Delaying sepsis resuscitation while waiting for an ICU bed directly drives preventable shock mortality.
+:::
+
+**Question 9.** A 55-year-old woman admitted to the ICU for severe alcoholic pancreatitis and ARDS is ready for transfer to the general medical ward on ICU Day 11 at 10:00 AM. She has been extubated for 48 hours, off vasopressors for 4 days, tolerating full oral nutrition, and has a NEWS2 score of $2$. Which discharge intervention most effectively reduces preventable post-ICU adverse events and readmission?
+
+A. Continue her IV pantoprazole stress-ulcer prophylaxis indefinitely on the ward and at home discharge.
+B. Keep her central venous catheter and Foley catheter in place for an extra 72 hours on the ward for convenience.
+C. Continue nightly oral haloperidol started during her ICU delirium episode for at least 3 months post-discharge.
+D. Remove unnecessary invasive devices, perform structured SBAR handover with explicit deprescribing of ICU-only PPIs/antipsychotics, restart chronic medications, and arrange 48--72 hour ICU Outreach follow-up with PICS screening.
+E. Delay transfer until 23:00 so the daytime ward team is not disrupted.
+
+::: {.callout-note title="Answer & Explanation — Question 9" collapse="true"}
+**Correct Answer: D.** Safe ICU-to-ward transition requires daytime transfer ($07\text{:}00\text{--}19\text{:}00$), removal of catheters lacking active indication, written plus verbal SBAR handover, explicit deprescribing of temporary ICU medications (stress-ulcer PPIs, delirium antipsychotics), resumption of chronic therapies, and 48--72 hour ICU outreach follow-up with PICS/ICU-AW screening [@nates_2016_sccm; @kress_2014].
+
+- **A and C are incorrect:** Unchecked continuation of ICU-initiated PPIs and antipsychotics after recovery increases *C. difficile* infection, fractures, QTc arrhythmia, and falls.
+- **B is incorrect:** Unnecessary indwelling devices on general wards dramatically elevate CLABSI and CAUTI risk [@mermel_2009; @hooton_2010].
+- **E is incorrect:** Intentional nighttime discharge increases ICU readmission and hospital mortality [@nates_2016_sccm].
+:::
+
+### Key Reference Synthesis
+
+| Citation Key | Core Domain Covered | Primary Clinical Take-Home |
+| :--- | :--- | :--- |
+| `@nates_2016_sccm`, `@chalfin_2007_eddelay` | ICU admission, discharge, triage, & ED boarding | Apply SCCM Priority 1--5 objectively; avoid night discharge; start ICU-in-ED if boarding $>1\text{--}6\text{ h}$ |
+| `@rcp_news2_2017`, `@hillman_2005_merit`, `@maharaj_2015_rrs` | Early warning (NEWS2) & Rapid Response Systems | NEWS2 $\ge 5$ = urgent sepsis/MD review; $\ge 7$ = emergency RRT; single red score = urgent review; use Scale 2 for COPD |
+| `@vincent_1996_sofa`, `@ferreira_2001_sofa`, `@knaus_1985_apache2`, `@moreno_2005_saps3` | Organ-failure & severity scoring | APACHE II/SAPS 3 = static population SMR; serial $\Delta$SOFA tracks response; never withdraw care from 1 score |
+| `@flaatten_2017_vip1`, `@guidet_2020_vip2`, `@rice_2007_sf` | Frailty reserve (CFS) & $\text{S/F}$ oxygenation surrogate | CFS 1--9 predicts elderly ICU survival better than age alone; $\text{S/F}$ bridges ABG gaps when $\text{SpO}_2 \le 97\%$ |
+| `@vincent_2005_fasthug`, `@vincent_2009_fasthugsbid`, `@pronovost_2006_keystone`, `@pun_2019_abcdef` | Daily rounding bundles & HAI elimination | Verbal FAST-HUGS-BID, ABCDEF compliance, and Keystone CVC bundle cut CLABSI, delirium, LOS, and mortality |
+
+: Core Reference Mapping for Foundations of Critical Care Medicine. {#tbl-cc-foundations-refs .striped .hover tbl-colwidths="[28,28,44]"}
+
+::: {.callout-important title="Dual-Coding & Spaced-Repetition Anchor (24-Hour / 7-Day / 30-Day Recall)"}
+- **24-Hour Bedside Drill:** On your next ward or ICU shift, calculate one complete **NEWS2** score (verifying a true 60-second respiratory rate), score one elderly admission on the **Clinical Frailty Scale (CFS 1--9)**, and verbally audit **I (Indwelling catheters)** and **D (De-escalation of antibiotics)** for every bed on morning rounds.
+- **7-Day Calculation Recall:** Re-derive from memory: (1) all 6 organ systems of **SOFA** and the norepinephrine $>0.1\ \mu\text{g/kg/min}$ ($+4$) cutoff; (2) the valid ceiling for the **$\text{S/F}$ surrogate** ($\text{SpO}_2 \le 97\%$); and (3) why **NEWS2 $\ge 5$** beats **qSOFA** for ward sepsis screening [@evans_2021; @rcp_news2_2017].
+- **30-Day Systems Synthesis:** Use @tbl-icu-navigation-compass as your launchpad into the remaining 26 critical care chapters—connecting triage, RRT stabilization, organ cross-talk, and FAST-HUGS-BID discipline with hemodynamic shock resuscitation, lung-protective ventilation, PADIS care, and ethical end-of-life stewardship [@marino; @harrison_2022; @PK_2018; @mcgee_2018].
+:::

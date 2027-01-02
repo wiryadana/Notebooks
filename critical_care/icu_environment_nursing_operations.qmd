@@ -1,765 +1,884 @@
-# Emergency & Intensive Care Medicine
+# ICU Physical Environment, Spatial Ergonomics, and Nursing-Led Operations: Bed Spacing, HVAC Pressure Regimes, Thermal/Circadian Control, Alarm Hygiene, and Line-Safety Architecture {#sec-icu-environment-operations}
 
-## Approach to Critical Ill Patients
-
-#### Assesment of illness severity
-
-Important for:
-
-::: {.callout-note title="Importance of Illness Severity Assessment"}
-- Resource allocation
-- Hospital administrative policies
-- Assess quality of care
+::: {.callout-note title="Four Strategic Environmental Questions Before Any Bedside Procedure, Proning, or Transfer"}
+1. **Is the spatial envelope safe for a 360-degree crisis?** Before ordering prone ventilation, urgent intubation, or bedside dialysis, verify headwall clearance ($\ge 85\text{--}122\text{ cm}$ behind the headboard), bilateral working zones ($\ge 122\text{--}152\text{ cm}$), and an unobstructed foot-of-bed corridor so a code cart, portable ultrasound, and five-person turning team can maneuver without pulling life-support lines.
+2. **Which way is the room air actually moving right now?** Never trust a wall placard alone. Confirm differential pressure polarity on the corridor manometer ($\le -2.5\text{ Pa}$ for Airborne Infection Isolation Rooms [AIIR]; $\ge +2.5\text{ Pa}$ for Protective Environment [PE] rooms)—or perform an immediate tissue/smoke-stream test at the closed doorframe if the gauge is absent or faulty—before initiating aerosol-generating procedures or admitting a neutropenic host.
+3. **Are the microclimate, lighting, and acoustic limits actively protecting or sabotaging physiology?** Audit ambient room temperature ($21\text{--}24^\circ\text{C}$ standard; $26\text{--}30^\circ\text{C}$ for major burns/trauma exposure), relative humidity ($30\text{--}60\%$ to curb fungal growth and circuit rainout), circadian melanopic light cycling, and individualized monitor alarm limits so cold stress, sleep fragmentation, and alarm fatigue do not compound organ failure.
+4. **Where are the lines routed, which plugs are on UPS backup, and what do the headwall visual cues forbid?** Trace every endotracheal tube, vascular catheter, chest drain, and urinary bag across the turning axis, confirm that the ventilator, syringe pumps, and monitor occupy red emergency/UPS outlets, and verify bedside headwall flags (allergies, difficult airway, isolation, code status, and arteriovenous fistula [AVF] or lymphedema limb restrictions) together with the bedside nurse.
 :::
 
-::: {.callout-important title="Red Flag"}
-Patient with RR > 22/min, GCS Decreased, atau SBP < 100 mmHg has high mortality.
+## Physiological and Engineering Foundations of ICU Microclimate, Airflow Physics, and Human-Factors Line Safety {#sec-icu-env-foundations}
+
+Physicians in internal medicine and critical care are trained to think in terms of molecules, hemodynamics, and ventilator curves, yet the physical envelope surrounding an intensive care bed exerts a continuous, measurable physiological force on every organ system [@marino; @harrison_2022]. When a critically ill patient lies motionless in an intensive care unit (ICU), normal behavioral defenses—moving away from a cold draft, shielding the eyes from nocturnal glare, pulling a tangled catheter out of harm's way, or stepping back from a coughing neighbor—are abolished by shock, sedation, neuromuscular blockade, or delirium [@marino; @kress_2014]. Consequently, room geometry, heating, ventilation, and air-conditioning (HVAC) airflow vectors, thermal gradients, photobiological spectra, acoustic load, and physical cable routing cease to be mere architectural trivia; they become primary determinants of nosocomial transmission, thermoregulatory oxygen demand, circadian neuroendocrine stability, and catastrophic mechanical failure of life-support hardware [@ulrich_2008_ebd; @thompson_2012_sccm; @chawla_2020_icu].
+
+### Spatial Geometry, Bed Spacing, and the Physics of Access
+
+The spatial design of an ICU bed station governs two competing physiological and operational imperatives: rapid multidisciplinary access during sudden deterioration and physical interruption of cross-transmission between patients [@thompson_2012_sccm; @fgi_2022]. Under Facility Guidelines Institute (FGI) baseline hospital standards, a single-bed critical care room requires at least $18.58\text{ m}^2$ ($200\text{ sq ft}$) of clear floor area and a $3.96\text{ m}$ ($13\text{ ft}$) headwall width, whereas contemporary international benchmarks—including the Society of Critical Care Medicine (SCCM) optimal recommendations and the International Health Facility Guidelines (iHFG)—expand the target single-room footprint to $25.0\text{ m}^2$ ($269\text{ sq ft}$) to absorb modern organ-support machinery such as continuous renal replacement therapy (CRRT), portable echocardiography, and extracorporeal circuits [@fgi_2022; @ihfg_icu_2023; @sccm_design_2024].
+
+What matters most at the bedside is not gross square meterage, however, but **unobstructed clearance around the bed perimeter**. Fixed architecture must preserve at least $152.4\text{ cm}$ ($5\text{ ft}$) across the full width of the foot zone (not merely a narrow strip equal to the mattress width), $152.4\text{ cm}$ on the transfer side, $121.9\text{ cm}$ ($4\text{ ft}$) on the non-transfer side, and—crucially for airway emergencies—$85\text{--}122\text{ cm}$ directly behind the head of the bed whenever the bed is floated or pulled forward [@fgi_2022; @thompson_2012_sccm]. In **fixed-headwall rooms** and legacy **open-bay Indonesian ICUs**, pushing the bed flush against the wall to save corridor space eliminates the airway-operator zone and forces oxygen hoses, vacuum tubing, and electrical cords to drape vertically behind the headboard. By contrast, ceiling-mounted articulating utility pendants (booms) suspend medical gases, high-voltage power, and infusion racks overhead, establishing a "floating bed" architecture with true 360-degree access and lifting tethered lines off the floor where rolling equipment wheels crush or snag them [@thompson_2012_sccm; @ihfg_icu_2023]. Furthermore, unit geometry directly influences survival: rooms lacking direct visual sightlines from nursing workstations or decentralized nursing pods have been associated with delayed recognition of acute deterioration and higher mortality among severely ill patients [@ulrich_2008_ebd; @sccm_design_2024].
+
+### Aerodynamic Containment: ACH, Pressure Cascades, and Particle Physics
+
+Airborne pathogen containment in critical care obeys two coupled physical laws: **volumetric dilution** and **directional pressure gradients** [@ashrae_170_2021; @cdc_env_2003]. Droplet nuclei smaller than $5\ \mu\text{m}$—generated by *Mycobacterium tuberculosis*, measles, varicella, or aerosol-generating procedures—remain suspended on room air currents for hours rather than settling rapidly by gravity. Removing these aerosols requires continuous replacement of contaminated room air with clean or HEPA-filtered air, quantified as **Air Changes per Hour (ACH)**:
+
+$$\text{ACH} = \frac{Q}{V}$$
+
+where $Q$ is the dominant volumetric airflow rate ($\text{m}^3/\text{h}$) and $V$ is the net room volume ($\text{m}^3$). Under ANSI/ASHRAE/ASHE Standard 170-2021, a standard critical care patient station requires a minimum of $6\text{ total ACH}$ (including $\ge 2\text{ outdoor ACH}$) with secondary filtration of at least MERV 14 [@ashrae_170_2021]. Specialized isolation suites double this turnover to $\ge 12\text{ total ACH}$ ($\ge 2\text{ outdoor ACH}$) to accelerate exponential washout of airborne particles [@ashrae_170_2021; @cdc_env_2003].
+
+Dilution alone cannot stop cross-corridor migration unless airflow direction is locked by a static pressure differential ($\Delta P$) across closed room boundaries [@ashrae_170_2021]. In an **Airborne Infection Isolation Room (AIIR)**, exhaust airflow exceeds supply airflow ($Q_e > Q_s$), creating **negative pressure** ($\Delta P \le -2.5\text{ Pa}$ or $-0.01\text{ in. w.g.}$ relative to the anteroom/corridor; legacy pre-2005 facilities $\le -0.25\text{ Pa}$) so corridor air is continuously drawn inward through door undercuts and 100% of room air is exhausted directly outdoors (or through terminal HEPA filtration if retrofitted) without recirculating to other beds [@ashrae_170_2021; @cdc_env_2003]. Supply diffusers sit near the doorway and low-wall exhaust grilles sit directly behind the patient's head, pulling infectious plumes down and away from the clinician's breathing zone. Conversely, a **Protective Environment (PE)** room for profoundly neutropenic or hematopoietic stem-cell transplant (HSCT) hosts runs under **positive pressure** ($\Delta P \ge +2.5\text{ Pa}$, up to $+5.0\text{ Pa}$ in high-acuity units) with $Q_s > Q_e$ and **terminal HEPA filtration** ($99.97\%$ efficiency at $0.3\ \mu\text{m}$) at ceiling diffusers, bathing the patient in clean unidirectional air and blocking corridor *Aspergillus* spores from entering [@ashrae_170_2021; @cdc_env_2003]. Crucially, **reversible-pressure switches** allowing staff to flip a single room between negative and positive modes are explicitly prohibited by ASHRAE 170 because damper drift, human error, and duct contamination create catastrophic cross-exposure [@ashrae_170_2021]. Even a well-engineered pressure cascade collapses within seconds when a sliding or swinging door is propped open, as bidirectional thermal exchange currents override small pressure differentials and pull aerosols into the main ICU bay.
+
+### Microclimate Thermodynamics, Tropical Humidity, and Photobiological Entrainment
+
+Critically ill patients experience profound impairment of autonomic thermoregulation due to sepsis, vasodilatory shock, sedatives, neuromuscular blockers, and fluid shifts [@marino; @evans_2021]. Body heat dissipates to the ICU room via four pathways: **radiation** (electromagnetic transfer to cooler walls and windows, accounting for roughly $40\text{--}60\%$ of basal dry loss), **convection** (heat stripped from skin by moving air currents from air-conditioning louvers or fans), **evaporation** (insensible skin/respiratory loss, dramatically amplified by wet antiseptic prep, open wounds, or major burns), and **conduction** (direct transfer to cold mattresses, unheated metal X-ray cassettes, or room-temperature intravenous fluids) [@marino]. Standard ICU ambient temperatures of $21\text{--}24^\circ\text{C}$ ($70\text{--}75^\circ\text{F}$) balance staff thermal comfort and microbial suppression, yet prolonged bare-skin exposure under a cold split-AC draft rapidly triggers peripheral vasoconstriction, coagulopathy below $34^\circ\text{C}$, and vigorous shivering that can double or triple whole-body oxygen consumption ($\dot{V}\text{O}_2$) [@marino; @ashrae_170_2021].
+
+In Indonesia's equatorial climate, where outdoor relative humidity (RH) routinely exceeds $75\text{--}85\%$, indoor moisture control becomes a critical engineering battleground. ASHRAE 170 caps ICU relative humidity at $30\text{--}60\%$ ($40\text{--}60\%$ in burn ICUs) [@ashrae_170_2021]. When RH rises above $60\%$, moisture condenses on cold ceiling diffusers, chilled split-AC coils, and ventilator circuit walls ("rainout"), creating stagnant water traps that promote fungal proliferation (*Aspergillus*, *Candida*), degrade sterile packaging integrity, and risk retrograde aspiration into endotracheal tubes if circuit water traps are elevated above the airway [@ashrae_170_2021; @chawla_2020_icu]. Conversely, RH below $20\text{--}30\%$ accelerates mucociliary desiccation, corneal drying (**exposure keratopathy** in sedated or lagophthalmic patients), and electrostatic discharge near sensitive electronics [@ashrae_170_2021; @marino].
+
+Equally profound is the non-visual biology of ICU lighting. Conventional photopic lux measures only cone-mediated brightness on a horizontal desk, ignoring **intrinsically photosensitive retinal ganglion cells (ipRGCs)** that express the blue-sensitive photopigment **melanopsin** (peak sensitivity $\lambda \approx 480\text{ nm}$) and project directly to the hypothalamic suprachiasmatic nucleus (SCN) [@cie_s026_2018; @luetz_2016]. Under the CIE S 026 metrological standard, circadian potency is quantified as **Melanopic Equivalent Daylight Illuminance (Melanopic EDI, $E_v^{\text{mel}}$)** measured vertically at the patient's eye plane [@cie_s026_2018]. Typical windowless or poorly lit ICUs invert human biology: daytime light lingers at a dim $55\text{--}165\text{ lx}$ while nocturnal nursing rounds blast $50\text{--}145\text{ lx}$ of overhead blue-white fluorescent light, flattening pineal melatonin secretion, fragmenting slow-wave sleep, impairing immune regulation, and fueling ICU delirium [@weiss_2016; @luetz_2016]. Restoring circadian contrast requires bright, blue-enriched daytime exposure ($>200\text{--}500\text{ melanopic EDI lx}$, prioritizing natural windows), an evening blue-depleted ramp-down ($<10\text{ lx}$ for $3\text{ h}$ pre-sleep), and strict nocturnal darkness ($\le 1\text{ melanopic EDI lx}$ ambient; $\le 10\text{ lx}$ via localized amber $<2200\text{ K}$ task lamps during essential procedures) [@cie_s026_2018; @sccm_design_2024].
+
+### Acoustics, Alarm Fatigue, and Human-Factors Line Architecture
+
+The World Health Organization (WHO) recommends hospital ward noise levels below $35\text{ dB}$ $L_{\text{eq}}$ by day and $30\text{ dB}$ at night, yet ICU sound pressure levels routinely average $55\text{--}65\text{ dB}$ with impulsive peaks exceeding $80\text{ dB}$ from monitor chimes, ventilator exhaust valves, rolling carts, and open-bay conversations [@who_noise_1999; @gabor_2003]. Beyond fragmenting patient sleep, excessive auditory clutter precipitates **alarm fatigue**—a predictable neurocognitive desensitization when $85\%\text{--}99\%$ of clinical alarms are false or non-actionable [@cvach_2012; @tjc_sentinel_2013; @aacn_alarm_2018]. Technical artifacts (dry ECG electrodes, loose leads, low telemetry batteries) alone often account for more than half of all audible alerts. When clinicians drown in hundreds of meaningless chimes per shift, response latency lengthens, alarm volumes are illicitly turned down, and true life-threatening desaturation or lethal arrhythmias are missed [@tjc_sentinel_2013; @aacn_alarm_2018].
+
+Finally, every invasive catheter and airway tube attached to a critically ill patient constitutes a mechanical tether subjected to shear and tensile forces every $2\text{ hours}$ during pressure-injury turning, bathing, chest radiography, and proning [@guerin_2013_proseva; @npiap_2019; @chawla_2020_icu]. Human-factors engineering resolves "spaghetti syndrome" by enforcing **zonal line-routing corridors**: grouping airway circuits and head-end vascular lines symmetrically along the cephalad pivot axis, routing vasopressor infusion sets along a dedicated high-visibility side independent of turning rollers, and maintaining continuous gravity-dependent slopes without floor loops for chest tubes (WSD) and urinary drainage bags so routine nursing turns never cause accidental extubation, central-line avulsion, or silent drain kinking [@chawla_2020_icu; @mermel_2009].
+
+```{r}
+#| label: fig-bed-clearance-line-envelope
+#| fig-cap: "Standardized 25.0 m^2 ICU Single-Room Spatial Envelope, FGI/SCCM Minimum Clearances, Four Functional Micro-Zones, and Color-Coded Line-Routing Corridors. In fixed-headwall or cramped Indonesian open-bay ICUs lacking ceiling booms, the bed must be pulled forward prior to intubation or proning to re-create the >= 85-122 cm cephalad airway clearance zone."
+#| fig-width: 9.5
+#| fig-height: 6.4
+
+par(mar = c(1.2, 1.2, 3.0, 1.2), bg = "white")
+plot(NA, xlim = c(0, 100), ylim = c(0, 74), axes = FALSE, xlab = "", ylab = "")
+title(main = "ICU Bed Clearance, Functional Micro-Zones, and Line-Safety Routing Envelope (5.0 m x 5.0 m)",
+      cex.main = 1.05, font.main = 2, line = 1.2)
+
+# Room outer wall
+rect(4, 6, 96, 68, lwd = 2.5, border = "#1F2937", col = "#F8FAFC")
+
+# Headwall utility strip (top)
+rect(20, 65.2, 80, 68, col = "#334155", border = "#0F172A", lwd = 1.5)
+text(50, 66.6, "HEADWALL / CEILING BOOM: O2 | Med Air | Vacuum | Red UPS Outlets | Visual Cue Board",
+     col = "white", cex = 0.72, font = 2)
+
+# Four functional micro-zones (subtle fills)
+# 1. Entry / PPE / Sink Zone (bottom-left)
+rect(4.3, 6.3, 25, 21, col = "#E0F2FE", border = "#0284C7", lty = 2, lwd = 1.2)
+text(14.6, 16.5, "1. ENTRY & HYGIENE", cex = 0.68, font = 2, col = "#0369A1")
+text(14.6, 12.2, "Clinical Sink + ABHR\nPPE + Soiled Waste\nDoor >= 140 cm clear", cex = 0.62, col = "#0C4A6E")
+
+# Door arc
+segments(4, 6, 16, 6, col = "white", lwd = 4)
+segments(4, 6, 14, 10.5, col = "#0F172A", lwd = 1.8)
+text(10, 4.2, "Doorway >= 1400 mm", cex = 0.65, font = 2, col = "#0F172A")
+
+# 4. Family Zone (bottom-right)
+rect(72, 6.3, 95.7, 21, col = "#FEF3C7", border = "#D97706", lty = 2, lwd = 1.2)
+text(83.8, 16.5, "4. FAMILY ZONE", cex = 0.68, font = 2, col = "#B45309")
+text(83.8, 12.2, "Perimeter Seating\nOut of Code Path\n(Reduces Falls)", cex = 0.62, col = "#78350F")
+
+# 2. Caregiver Active Work Zones (left & right of bed)
+rect(25, 21, 39, 55, col = "#ECFDF5", border = "#10B981", lty = 3)
+rect(61, 21, 75, 55, col = "#ECFDF5", border = "#10B981", lty = 3)
+text(14.5, 42, "2. CAREGIVER\nWORK ZONE (L)\nVentilator &\nAirway Cart", cex = 0.65, font = 2, col = "#065F46")
+text(85.5, 42, "2. CAREGIVER\nWORK ZONE (R)\nInfusion Pumps,\nCRRT / US Cart", cex = 0.65, font = 2, col = "#065F46")
+
+# 3. Floating ICU Bed (center)
+rect(40, 26, 60, 52, col = "#FFFFFF", border = "#1E3A8A", lwd = 2.2)
+rect(40, 48.5, 60, 52, col = "#DBEAFE", border = "#1E3A8A", lwd = 1.4)
+text(50, 50.2, "HEAD OF BED (Removable)", cex = 0.60, font = 2, col = "#1E3A8A")
+# Patient silhouette
+symbols(50, 45.2, circles = 2.3, inches = FALSE, add = TRUE, bg = "#BFDBFE", fg = "#1E3A8A", lwd = 1.2)
+rect(46.2, 30.5, 53.8, 42.5, col = "#EFF6FF", border = "#1E3A8A", lwd = 1.2)
+text(50, 36.5, "3. PATIENT\nZONE\n(360-deg\nAccess)", cex = 0.66, font = 2, col = "#1E3A8A")
+
+# Equipment blocks
+rect(27, 45, 36, 53, col = "#DBEAFE", border = "#2563EB", lwd = 1.4)
+text(31.5, 49, "Ventilator\n(UPS Red)", cex = 0.60, font = 2, col = "#1D4ED8")
+
+rect(64, 45, 73, 53, col = "#FEE2E2", border = "#DC2626", lwd = 1.4)
+text(68.5, 49, "Pump Rack\n+ Monitor\n(UPS Red)", cex = 0.58, font = 2, col = "#991B1B")
+
+rect(64, 28, 72.5, 34, col = "#FEF9C3", border = "#CA8A04", lwd = 1.4)
+text(68.2, 31, "WSD / Foley\n(Below Bed)", cex = 0.58, font = 2, col = "#854D0E")
+
+# Color-coded line-routing envelopes
+# Airway circuit (Blue)
+lines(c(48, 42, 36), c(45.5, 48.5, 49), col = "#2563EB", lwd = 2.8)
+points(48, 45.5, pch = 19, col = "#2563EB", cex = 0.9)
+
+# Vascular / Vasopressor / Arterial lines (Red)
+lines(c(53.5, 59, 64), c(42, 47.5, 49), col = "#DC2626", lwd = 2.6)
+lines(c(53.5, 59, 64), c(39, 44.5, 47), col = "#DC2626", lwd = 2.0, lty = 2)
+points(53.5, 42, pch = 19, col = "#DC2626", cex = 0.9)
+
+# Gravity drains (Amber)
+lines(c(53.8, 59, 64), c(34, 32, 31), col = "#CA8A04", lwd = 2.6)
+points(53.8, 34, pch = 15, col = "#CA8A04", cex = 0.9)
+
+# Clearance dimension arrows
+# Head clearance
+arrows(50, 52.5, 50, 64.6, code = 3, length = 0.08, col = "#0F172A", lwd = 1.5)
+text(50, 58.6, "Head / Airway Zone\n>= 85-122 cm (SCCM 4 ft)", cex = 0.63, font = 2, col = "#0F172A", bg = "white")
+
+# Left lateral clearance (Non-transfer / Ventilator side)
+arrows(4.8, 58, 39.5, 58, code = 3, length = 0.08, col = "#0F172A", lwd = 1.5)
+text(22.2, 60.4, "Lateral Clear >= 122-183 cm (FGI 4 ft / SCCM 6 ft)", cex = 0.61, font = 2, col = "#0F172A")
+
+# Right lateral clearance (Transfer side)
+arrows(60.5, 58, 95.2, 58, code = 3, length = 0.08, col = "#0F172A", lwd = 1.5)
+text(77.8, 60.4, "Transfer Side >= 152-183 cm (FGI 5 ft / SCCM 6 ft)", cex = 0.61, font = 2, col = "#0F172A")
+
+# Full-width Foot clearance
+arrows(50, 6.8, 50, 25.4, code = 3, length = 0.08, col = "#0F172A", lwd = 1.5)
+text(50, 15.8, "Full-Width Foot Clearance\n>= 152.4 cm (FGI 5 ft)\nCode Cart / Portable X-Ray", cex = 0.63, font = 2, col = "#0F172A")
+
+# Legend bar at bottom
+legend("bottom", horiz = TRUE, bty = "n", inset = c(0, -0.02),
+       legend = c("Airway/Vent Corridor", "Vascular/Pump Corridor", "Gravity Drain (No Floor Loop)", "Mandatory Clearance"),
+       col = c("#2563EB", "#DC2626", "#CA8A04", "#0F172A"),
+       lwd = c(2.8, 2.6, 2.6, 1.5), cex = 0.66)
+```
+
+```{r}
+#| label: fig-hvac-thermal-circadian
+#| fig-cap: "Physiological and Engineering Envelopes of the ICU Microclimate: (A) ASHRAE 170-2021 Room Pressurization Regimes and Minimum ACH; (B) Exposed-Patient Dry Heat Loss vs. Ambient Room Temperature Showing Shivering Cold-Stress Risk; (C) 24-Hour CIE S 026 Circadian Melanopic EDI Lux Target Compared with Typical Disrupted Open-Bay ICU Lighting."
+#| fig-width: 11.2
+#| fig-height: 4.3
+
+par(mfrow = c(1, 3), mar = c(4.6, 4.3, 3.2, 1.1), bg = "white")
+
+# --- Panel A: HVAC Pressure Regimes ---
+press_vals <- c(-2.5, 0.0, 2.5, 5.0)
+bar_cols <- c("#2563EB", "#94A3B8", "#16A34A", "#15803D")
+bp <- barplot(press_vals, ylim = c(-4.2, 6.8), col = bar_cols, border = "#1E293B",
+              names.arg = c("AIIR\n(TB/Airborne)", "Standard\nICU", "PE / Burn\n(Std)", "High-Acuity\nPE (HSCT)"),
+              ylab = "Differential Pressure vs. Corridor (Pa)",
+              main = "A. HVAC Pressure & ACH Regimes",
+              cex.names = 0.72, cex.axis = 0.85, cex.main = 0.95)
+abline(h = 0, col = "#0F172A", lwd = 1.2)
+abline(h = -2.5, col = "#1D4ED8", lty = 2, lwd = 1.1)
+abline(h = 2.5, col = "#15803D", lty = 2, lwd = 1.1)
+text(bp[1], -3.3, "12 ACH\n100% Exhaust", cex = 0.68, font = 2, col = "#1E3A8A")
+text(bp[2], 0.9, "6 ACH\nMERV 14", cex = 0.68, font = 2, col = "#334155")
+text(bp[3], 3.5, "6-12 ACH\nTerm. HEPA", cex = 0.68, font = 2, col = "#14532D")
+text(bp[4], 5.9, "12 ACH\nTerm. HEPA", cex = 0.68, font = 2, col = "#14532D")
+
+# --- Panel B: Ambient Temp vs. Dry Heat Loss ---
+t_amb <- seq(18, 30, by = 0.5)
+# Dry heat loss for 1.0 m2 exposed skin, Tskin = 33 C, h_tot = 10 W/(m2*K)
+q_loss <- 10.0 * 1.0 * (33 - t_amb)
+plot(t_amb, q_loss, type = "n", xlim = c(18, 30), ylim = c(0, 175),
+     xlab = expression(paste("Ambient ICU Temperature (", degree, "C)")),
+     ylab = "Dry Heat Loss per m^2 Exposed Skin (W)",
+     main = "B. Thermal Stress & Exposure Loss",
+     cex.axis = 0.85, cex.main = 0.95)
+# Shaded zones
+rect(18, 0, 21, 175, col = rgb(0.95, 0.82, 0.82, 0.55), border = NA)
+rect(21, 0, 24, 175, col = rgb(0.82, 0.95, 0.86, 0.55), border = NA)
+rect(26, 0, 30, 175, col = rgb(0.99, 0.93, 0.75, 0.60), border = NA)
+grid(col = "#E2E8F0", lty = 3)
+lines(t_amb, q_loss, col = "#B91C1C", lwd = 2.6)
+abline(h = 110, col = "#7F1D1D", lty = 2, lwd = 1.3)
+text(19.5, 162, "Cold/Draft\nRisk", cex = 0.66, font = 2, col = "#991B1B")
+text(22.5, 162, "Std ICU\n21-24 C", cex = 0.66, font = 2, col = "#166534")
+text(28.0, 162, "Burn/Trauma\n26-30 C", cex = 0.66, font = 2, col = "#92400E")
+text(25.2, 118, "Shivering / VO2 Surge Zone", cex = 0.65, font = 2, col = "#7F1D1D")
+box()
+
+# --- Panel C: 24-Hour Circadian Melanopic EDI Lux Profile ---
+hrs <- c(0, 3, 6, 7, 8, 10, 12, 15, 18, 19, 20, 22, 24)
+target_lux <- c(1, 1, 1, 5, 250, 350, 420, 320, 220, 9, 5, 1, 1)
+disrupt_lux <- c(45, 75, 55, 70, 110, 125, 130, 115, 105, 95, 85, 65, 50)
+plot(hrs, target_lux, type = "n", log = "y", xlim = c(0, 24), ylim = c(0.6, 650),
+     xaxt = "n", xlab = "Clock Time (Hours)",
+     ylab = "Vertical Melanopic EDI (lx, log scale)",
+     main = "C. Circadian Lighting (CIE S 026)",
+     cex.axis = 0.85, cex.main = 0.95)
+axis(1, at = seq(0, 24, by = 4), labels = c("00", "04", "08", "12", "16", "20", "24"), cex.axis = 0.82)
+rect(0, 0.6, 7, 650, col = rgb(0.88, 0.91, 0.98, 0.55), border = NA)
+rect(22, 0.6, 24, 650, col = rgb(0.88, 0.91, 0.98, 0.55), border = NA)
+grid(col = "#E2E8F0", lty = 3)
+lines(hrs, target_lux, col = "#0284C7", lwd = 2.6, type = "o", pch = 16, cex = 0.7)
+lines(hrs, disrupt_lux, col = "#EA580C", lwd = 2.2, lty = 2, type = "o", pch = 17, cex = 0.7)
+abline(h = 10, col = "#475569", lty = 3, lwd = 1.1)
+text(12.5, 520, "Day Target: >200-500 lx", cex = 0.66, font = 2, col = "#0369A1")
+text(3.5, 1.5, "Night <= 1 lx", cex = 0.64, font = 2, col = "#0369A1")
+legend("bottomleft", bty = "n", legend = c("CIE S 026 Target", "Typical ICU"),
+       col = c("#0284C7", "#EA580C"), lwd = c(2.4, 2.0), lty = c(1, 2), cex = 0.68)
+box()
+```
+
+## Bedside Environmental Audit, Reporting Templates, and Co-Rounding Workflow {#sec-icu-env-audit-workflow}
+
+High-reliability ICU operations collapse when environmental safety is treated as "facilities maintenance" rather than clinical care [@chawla_2020_icu; @pronovost_2003_goals]. Bedside nurses routinely notice an unsealed isolation door, a flickering UPS plug, or a constantly alarming pulse oximeter hours before a physician walks in for morning rounds—yet these hazards rarely enter the physician's progress note unless structured into a shared **Doctor--Nurse Environmental Safety Huddle**. The four standardized bedside templates below embed spatial, HVAC, acoustic, and visual-cue checks directly into shift handovers and pre-procedural time-outs.
+
+::: {.panel-tabset}
+
+### Space & Proning Readiness
+
+```text
+========================================================================
+ICU BEDSPACE CLEARANCE & PRONING / PROCEDURE READINESS AUDIT
+========================================================================
+Date / Shift     : [YYYY-MM-DD] | [Morning / Evening / Night]
+Bed / Layout     : [Bed #] | [Single Room / Open-Bay Curtain / HCU]
+Patient Weight   : [___ kg] | Bariatric Equipment Needed? [Yes / No]
+------------------------------------------------------------------------
+1. SPATIAL ENVELOPE CHECK
+   [ ] Head-of-bed clearance >= 85-122 cm (or bed brake unlocked &
+       pulled forward cleanly prior to airway/proning maneuver)
+   [ ] Lateral clearance >= 122-152 cm (non-essential carts/IV poles
+       cleared; adjacent open-bay curtains retracted during turn)
+   [ ] Foot-of-bed full-width clearance >= 152 cm (code cart & mobile
+       X-ray/US path unobstructed)
+   [ ] Bed height adjustable; CPR flat-release lever tested & clear
+
+2. PRE-PRONING LINE & HARDWARE CLEARANCE (4-6 STAFF ASSIGNED)
+   [ ] Head operator assigned SOLELY to ETT/tracheostomy & head support
+   [ ] ETT depth documented at teeth/lip: [___ cm]; securement reinforced
+   [ ] Enteral feed paused & stomach aspirated prior to turn
+   [ ] Eye lubrication + tape/protective shield applied (keratopathy)
+   [ ] ECG leads pre-positioned for dorsal transfer; SpO2 routed cleanly
+   [ ] All lines split into Head Axis (ETT/CVC/A-line) vs. Foot Axis
+       (Foley/WSD/rectal tube); zero tension across bed frame edge
+   [ ] Red UPS outlets verified for ventilator, syringe pumps, monitor
+========================================================================
+Auditor (RN)     : ____________________  Physician Co-Sign: ____________
+```
+
+### HVAC & Isolation Verification
+
+```text
+========================================================================
+ICU HVAC, PRESSURE CASCADE, & MICROCLIMATE VERIFICATION LOG
+========================================================================
+Room / Bed #     : [___] | Target Mode: [AIIR (-) | PE (+) | Standard]
+Indication       : [e.g., MDR-TB / Measles / Severe Neutropenia / Burn]
+------------------------------------------------------------------------
+1. PRESSURE & AIRFLOW DIRECTION VERIFICATION (ONCE PER SHIFT)
+   [ ] Digital differential manometer reading: [____ Pa / in. w.g.]
+       - AIIR Target: <= -2.5 Pa (-0.01 in. w.g.) | Alarm latency <= 15s
+       - PE Target  : >= +2.5 Pa (+0.01 in. w.g.) | Unoccupied turndown OFF
+   [ ] If gauge absent/faulty -> Tissue/Smoke-Stream Test at closed door:
+       Direction of flutter: [Inward into room (-) | Outward to hall (+)]
+   [ ] Self-closing door seals tight; ZERO doorstop/propping observed
+   [ ] Portable HEPA scrubber active (if open-bay/retrofit): [Yes / N/A]
+       Pre-filter clean & exhaust directed away from adjacent beds
+
+2. THERMAL & HUMIDITY AUDIT
+   [ ] Ambient room temperature : [___ deg C]
+       (Std 21-24 C | Trauma/Burn 26-30 C | Avoid direct split-AC draft)
+   [ ] Relative Humidity (RH)   : [___ %] (Target 30-60%; alert if >65%)
+   [ ] Ventilator circuit rainout / ceiling condensation absent: [Yes/No]
+   [ ] Post-AGP Purge Time logged before terminal cleaning: [___ min]
+========================================================================
+Verified By      : ____________________  Engineering Alert? [Yes / No]
+```
+
+### Alarm Hygiene & Line Safety
+
+```text
+========================================================================
+ACOUSTIC, ALARM-HYGIENE (AACN), & LINE-SAFETY BEDSIDE AUDIT
+========================================================================
+Bed # / Shift    : [___] | Primary Nurse: [___________]
+------------------------------------------------------------------------
+1. ALARM HYGIENE BUNDLE (VERIFY AT SHIFT START)
+   [ ] ECG electrodes replaced within last 24 h + skin oil/sebum prepped
+   [ ] Individualized physiological limits co-signed with MD:
+       - HR Low/High: [___ / ___ bpm]  (Default adult 50-130 bpm)
+       - SpO2 Low   : [___ %]          (Std 89%; COPD 86-88% per order)
+       - SpO2 Alarm Delay enabled (11-14 s) to filter motion artifact
+       - MAP / SBP  : [___ / ___ mmHg]
+   [ ] Technical alerts ("Lead Off", "Low Battery") resolved immediately
+   [ ] Alarm volume audible at nursing pod (NEVER muted/silenced perm.)
+   [ ] Circadian light phase active:
+       [ ] Day (07-19h): Blinds open / bright white (>200-500 EDI lx)
+       [ ] Night (22-07h): Overhead OFF (<=1 EDI lx); amber task lamp only
+
+2. LINE, TUBE, DRAIN, & FALL-SAFETY AUDIT
+   [ ] Ventilator tubing supported on articulating arm (zero ETT torque)
+   [ ] Vasopressor line labeled HIGH-ALERT; separate from bolus/flush port
+   [ ] WSD & Foley tubing free of dependent U-loops, mattress pinching,
+       or floor contact; urine bag secured to bed frame (NOT side rail)
+   [ ] Bed height at lowest locked position; 2-3 rails up (avoid 4-rail
+       entrapment in agitated patient); bed-exit alarm armed if RASS >= 0
+========================================================================
+Action Needed    : _____________________________________________________
+```
+
+### Shift Handoff & Visual Cues
+
+```text
+========================================================================
+DOCTOR-NURSE CO-ROUNDING & BEDSIDE VISUAL-CUE HANDOFF (ISBAR-ENV)
+========================================================================
+I - Identity     : [Name / Age / Bed # / ICU Day # / Primary Service]
+S - Situation    : [1-line acuity status + immediate instability risk]
+B - Background   : [Core diagnosis + key organ supports]
+A - Assessment   : [Physiological trajectory + environmental hazards]
+R - Plan & Goals : [Daily goals + scheduled turns / transport / weaning]
+------------------------------------------------------------------------
+HEADWALL VISUAL CUE BOARD VERIFICATION (BOTH MD & RN EYES-ON)
+   [ ] ALLERGY FLAG       : [None / Drug list in RED bold placard]
+   [ ] AIRWAY ALERT       : [Standard / DIFFICULT AIRWAY + Grade + Size]
+   [ ] ISOLATION PLACARD  : [Standard / Contact / Droplet / Airborne (-)/PE (+)]
+   [ ] LIMB RESTRICTION   : [None / NO BP-IV-BLOOD DRAW on R/L arm: AVF/Lymphedema]
+   [ ] CODE STATUS        : [Full Code / DNR / DNI — signed form in chart]
+   [ ] PRESSURE / EYE CARE: [2-hr turn schedule + mattress mode + eye shield]
+   [ ] POWER BACKUP CHECK : [Ventilator + Infusions + Monitor on RED UPS]
+========================================================================
+Outgoing MD/RN   : ____________________  Incoming MD/RN: _______________
+```
+
 :::
 
-Two most commonly used scoring systems:
+To make these audits self-sustaining rather than bureaucratic paperwork, the bedside workflow must synchronize physician rounds with nursing environmental checks in a single closed-loop sequence (@fig-corounding-env-workflow).
 
-1.  SOFA (Sequential Organ Failure Assessment)
+```{mermaid}
+%%| label: fig-corounding-env-workflow
+%%| fig-cap: "Closed-Loop Doctor-Nurse Daily Environmental Co-Rounding and Shift Safety Huddle Workflow."
+flowchart LR
+  A["Shift Start Visual Sweep<br/>Check Headwall Cues & UPS<br/>Verify Isolation Polarity"] --> B["Joint MD-RN Huddle<br/>ISBAR + Individualize<br/>Alarm Limits & Turn Plan"]
+  B --> C["Pre-Procedure Time-Out<br/>Clear 360-deg Bed Space<br/>Route Airway vs Drain Lines"]
+  C --> D["Nocturnal & Audit Loop<br/>Circadian Dimming 22-07h<br/>Escalate HVAC or Power Fault"]
+```
 
-2.  APACHE (Acute Physiology and Chronic Health Evaluation)
+## Master Environmental, Spatial, and HVAC Classification Matrices {#sec-icu-env-matrices}
 
+Translating building-code standards into bedside clinical decisions requires side-by-side comparison of ideal architectural targets against pragmatic adaptations for resource-constrained open-bay units. @tbl-spatial-openbay summarizes spatial clearances across major critical care design standards alongside field mitigations used in Indonesian regional ICUs and high-dependency units (HDUs).
 
-As the current guideline, qSOFA not recommended as the main diagnostic tools.[^1]
+| Design Domain | FGI Baseline Standard | SCCM / iHFG Optimal Target | Bariatric ICU Standard | Indonesian Open-Bay / HCU Mitigation^a^ |
+| :--- | :--- | :--- | :--- | :--- |
+| **Clear Floor Area per Bed** | $18.58\text{ m}^2$ ($200\text{ sq ft}$); $13.94\text{ m}^2$ ren. | $25.0\text{--}25.5\text{ m}^2$ ($269\text{--}274\text{ sq ft}$) | $20.0\text{--}30.0\text{ m}^2$ ($215\text{--}323\text{ sq ft}$) | Target $\ge 14\text{ m}^2$ (ISCCM $150\text{ sq ft}$ min); store idle carts outside bay |
+| **Headwall / Airway Clearance** | $3.96\text{ m}$ ($13\text{ ft}$) width; $30.5\text{ cm}$ bed-to-wall | $90\text{--}122\text{ cm}$ ($3\text{--}4\text{ ft}$) clear behind head | $150\text{ cm}$ ($5\text{ ft}$) clear behind head | Unlock & roll bed forward $60\text{--}90\text{ cm}$ before RSI, bronchoscopy, or proning |
+| **Lateral & Inter-Bed Clearance** | $152.4\text{ cm}$ transfer; $121.9\text{ cm}$ non-transfer; $244\text{ cm}$ open-bay | $120\text{--}183\text{ cm}$ ($4\text{--}6\text{ ft}$) both lateral sides | $\ge 150\text{ cm}$ on 3 sides; $180\text{ cm}$ turn radius | Maintain $\ge 2.0\text{--}2.4\text{ m}$ inter-bed spacing; use washable solid/vinyl screens |
+| **Foot-of-Bed Clearance** | $152.4\text{ cm}$ ($5\text{ ft}$) across full bay width | $122\text{--}244\text{ cm}$ ($4\text{--}8\text{ ft}$) unobstructed | $\ge 150\text{ cm}$ clear + mobile floor/ceiling lift | Mark red floor tape lane; ban bedside chairs & visitor bags from foot zone |
+| **Doorway & Utility Access** | Fixed headwall or ceiling boom; $\ge 112\text{ cm}$ door ref. | Ceiling articulating boom; $\ge 140\text{ cm}$ clear door | $114\text{--}122\text{ cm}$ + $30.5\text{ cm}$ leaf; $272\text{--}450\text{ kg}$ hoist | Color-code red UPS outlets; mount monitors at eye level; elevate floor cables |
 
-[^1]: Sepsis-3 Guidelines, JAMA (2016).
+: Master ICU Spatial Footprint, Clearance Dimensions, and Indonesian Open-Bay Mitigation Matrix (compiled from FGI 2010/2022, SCCM 2012/2024, iHFG, and ISCCM guidance [@fgi_2022; @thompson_2012_sccm; @ihfg_icu_2023; @sccm_design_2024]). ^a^Where legacy open-bay cubicles fall below $18.58\text{ m}^2$, strict equipment decluttering and dedicated alcohol-based hand rub (ABHR) per bed are mandatory to curb cross-transmission. {#tbl-spatial-openbay .striped .hover tbl-colwidths="[18,20,21,20,21]"}
 
-::: {.column-margin}
-![Ilustrasi SOFA](image/qsofa.jpg)
+Whereas spatial clearances protect physical movement, HVAC parameters govern invisible airborne hazards. @tbl-hvac-pressure contrasts the five critical care pressurization regimes defined by ANSI/ASHRAE/ASHE Standard 170-2021 [@ashrae_170_2021].
+
+| Room / Space Type | Pressure vs. Corridor ($\Delta P$) | Min. Outdoor / Total ACH | Exhaust & Filtration Spec | Design Temp & RH | Primary Clinical Indication |
+| :--- | :--- | :--- | :--- | :--- | :--- |
+| **Standard Critical Care Station** | Neutral / No fixed requirement | $2$ outdoor / $6$ total | Recirculation allowed; MERV 8 + MERV 14 | $21\text{--}24^\circ\text{C}$; $30\text{--}60\%$ RH | General medical/surgical ICU without airborne or deep neutropenia |
+| **Airborne Infection Isolation (AIIR)** | Negative ($\le -2.5\text{ Pa}$ / $-0.01\text{" w.g.}$)^a^ | $2$ outdoor / $12$ total^a^ | $100\%$ direct outdoor exhaust^b^; MERV 14 supply | $21\text{--}24^\circ\text{C}$; max $60\%$ RH | Pulmonary/laryngeal TB, MDR-TB, measles, varicella, AGPs in viral outbreaks |
+| **Protective Environment (PE)** | Positive ($\ge +2.5\text{ Pa}$; $+5.0\text{ Pa}$ high-acuity) | $2$ outdoor / $12$ total | Terminal ceiling HEPA ($99.97\%$ at $0.3\ \mu\text{m}$); no turndown | $21\text{--}24^\circ\text{C}$; max $60\%$ RH | Allogeneic HSCT, prolonged severe neutropenia (ANC $<500/\mu\text{L}$) |
+| **Combination AII/PE Suite** | Positive room; negative airlock anteroom | $2$ outdoor / $12$ total | $100\%$ exhaust + terminal supply HEPA; cascade airlock | $21\text{--}24^\circ\text{C}$; max $60\%$ RH | Immunocompromised/HSCT host with active TB, varicella, or measles |
+| **Burn / Wound ICU** | Positive ($\ge +2.5\text{ Pa}$) | $2$ outdoor / $6$ total | Terminal HEPA; individual humidity control | $21\text{--}24^\circ\text{C}$ code ($26\text{--}30^\circ\text{C}$ clinical); $40\text{--}60\%$ RH | Extensive burns ($>20\%$ TBSA), SJS/TEN, severe exfoliative wounds |
+
+: ASHRAE Standard 170-2021 Critical Care HVAC, Pressurization, Filtration, and Microclimate Matrix [@ashrae_170_2021; @cdc_env_2003]. ^a^Legacy pre-2005 AIIRs may operate at $\le -0.25\text{ Pa}$ ($-0.001\text{" w.g.}$) and $6\text{ ACH}$, though $12\text{ ACH}$ is preferred. ^b^Retrofitted AIIRs where direct outdoor ducting is impossible may recirculate air only after passage through verified HEPA filtration; reversible manual pressure switches are strictly prohibited. {#tbl-hvac-pressure .striped .hover tbl-colwidths="[18,19,15,20,14,14]"}
+
+## Microclimate, Acoustic, and Line-Safety Hazard Matrices {#sec-icu-env-hazards}
+
+Environmental dysregulation produces slow, cumulative organ injury that clinicians frequently misattribute to the underlying disease. @tbl-microclimate-acoustics maps target environmental bands against their physiological failure modes, while @tbl-line-tube-hazards catalogs mechanical line/tube vulnerabilities during routine nursing turns and intrahospital transport.
+
+| Environmental Parameter | Target ICU Operating Band | Consequence of Low Deviation | Consequence of High Deviation | Bedside Control & Monitoring Strategy |
+| :--- | :--- | :--- | :--- | :--- |
+| **Ambient Air Temperature** | $21\text{--}24^\circ\text{C}$ standard; $26\text{--}30^\circ\text{C}$ burns/trauma | Cold stress, vasoconstriction, shivering ($\dot{V}\text{O}_2$ $+100\text{--}200\%$), coagulopathy ($<34^\circ\text{C}$) | Diaphoresis, insensible fluid loss, staff fatigue, higher bacterial skin load | Core bladder/esophageal probe; deflect split-AC vents; warm IV fluids & forced-air blanket |
+| **Relative Humidity (RH)** | $30\text{--}60\%$ ($40\text{--}60\%$ burn unit) | Airway mucosa crusting, exposure keratopathy, electrostatic sparks | Circuit rainout/aspiration, *Aspergillus* growth ($>60\text{--}65\%$), sterile-wrap failure | Wall hygrometer; heated-wire vent circuits; dehumidifier in tropical rainy seasons |
+| **Circadian Lighting (CIE S 026)** | Day $>200\text{--}500\text{ lx}$ ($480\text{ nm}$); Evening $<10\text{ lx}$; Night $\le 1\text{ lx}$ | Blunted SCN entrainment, daytime somnolence, flattened cortisol rhythm | Nocturnal melatonin suppression, sleep fragmentation, heightened ICU delirium | Open blinds $07\text{--}19\text{ h}$; shut overheads $22\text{--}07\text{ h}$; localized amber ($<2200\text{ K}$) task lamps |
+| **Acoustic Load ($L_{\text{eq}}$)** | WHO: $\le 35\text{ dB}$ day / $\le 30\text{ dB}$ night (realistic ICU $<45\text{ dB}$) | Excess silence only hazardous if critical alarms are muted below audible threshold | Sympathetic surge, sleep arousal ($20\text{--}30\%$ of awakenings), clinician alarm fatigue | NRC $\ge 0.85$ ceiling tiles; quiet-time blocks; AACN alarm bundle; earplugs if awake |
+| **Ocular & Skin Microclimate** | Closed lids / lubricated cornea; dry breathable support surface | N/A (insufficient moisture causes corneal ulceration & skin friction tears) | Maceration, fungal intertrigo, accelerated sacral/occipital pressure injury | Lubricant ointment + taped lids/moisture chamber; low-air-loss mattress; $2\text{-h}$ offloading |
+
+: ICU Microclimate, Photobiological, and Acoustic Operating Envelopes and Physiological Failure Modes [@ashrae_170_2021; @cie_s026_2018; @who_noise_1999; @gabor_2003; @marino; @npiap_2019]. {#tbl-microclimate-acoustics .striped .hover tbl-colwidths="[16,19,21,22,22]"}
+
+| Device / Line Class | Peak Mechanical Vulnerability | Immediate Clinical Catastrophe | Engineered Routing & Nursing-Led Safeguard |
+| :--- | :--- | :--- | :--- |
+| **Endotracheal / Tracheostomy Tube** | $2\text{-h}$ turning, proning, circuit water weight, bed-to-stretcher slide | Accidental extubation, mainstem migration, immature-stoma false passage | Articulating circuit support arm; dedicated head operator; $2\text{-point}$ securement; mark cm depth each shift [@mcgrath_2012] |
+| **CVC & Vasopressor Infusions** | Turning away from pump pole, tangled multi-lumen manifolds | Catheter avulsion, air embolism, abrupt norepinephrine interruption & arrest | Route cephalad toward turning pivot; label vasopressor lumen RED; verify slack loop before every roll [@mermel_2009] |
+| **Arterial Line & Pressure Tubing** | Wrist flexion, agitated pulling, transfer snagging on bed rail | Exsanguinating arterial disconnection, catheter kinking, distal ischemia | Neutral wrist splint; Luer-lock red arterial connectors; visible transparent dressing outside blanket [@chawla_2020_icu] |
+| **Chest Tube (WSD) & Surgical Drains** | Tubing trapped under hip/mattress, water-seal bottle lifted above chest | Tension pneumothorax (kink), retrograde pleural contamination, dislodgement | Route along dependent bed edge; secure bottle in wide floor stand below thorax; tape connections |
+| **Foley Catheter & Enteral Tube (NGT/PEG)** | Bag hung on movable bed rail, rail lowered -> urethral traction | Urethral mucosal avulsion/hematuria, reflux CAUTI, buried bumper/tube pull | Clip urine bag to fixed bed frame (never side rail); thigh securement strap; pause feed before supine/prone turn |
+| **Bed Rails, Brakes, & Exit Alarms** | Agitated delirious patient climbing over 4 raised rails at night | High-energy head trauma, hip fracture, fatal rail entrapment, line avulsion | Keep bed lowest & locked; 2--3 rails max (never 4-rail cage); activate bed-exit sensor; family zone at perimeter |
+
+: Line, Tube, Drain, and Bed-Safety Hazard Matrix During Routine Turning, Proning, and Transport [@chawla_2020_icu; @guerin_2013_proseva; @mcgrath_2012; @mermel_2009]. {#tbl-line-tube-hazards .striped .hover tbl-colwidths="[18,24,25,33]"}
+
+## Quantitative ICU Environment and Operations: 4 Worked Bedside Audits {#sec-icu-env-calculations}
+
+Intuitive estimates of "enough space," "good ventilation," or "too many beeps" routinely fail at the bedside. Applying four elementary engineering calculations turns subjective complaints into objective safety audits that physicians and head nurses can act upon immediately.
+
+### Worked Audit 1: Open-Bay Bed Clearance and Pre-Proning Spatial Deficit
+
+**Scenario:** A regional Indonesian hospital ICU operates a four-bed open-bay ward along a $12.0\text{ m}$ headwall with ceiling curtain tracks spaced every $3.00\text{ m}$ center-to-center. Each motorized ICU bed measures $W_{\text{bed}} = 1.05\text{ m}$ wide by $L_{\text{bed}} = 2.25\text{ m}$ long. The headboard rests $0.25\text{ m}$ from the fixed wall, and total bay depth from headwall to the central nursing aisle is $3.60\text{ m}$. A resident orders immediate prone ventilation for severe ARDS ($\text{PaO}_2/\text{FiO}_2 = 110\text{ mmHg}$).
+
+**Step 1 — Calculate baseline clear floor area and inter-bed spacing:**
+
+$$\text{Bay Area} = 3.00\text{ m} \times 3.60\text{ m} = 10.80\text{ m}^2\ (116.3\text{ sq ft})$$
+
+$$\text{Clear Inter-Bed Separation} = 3.00\text{ m} - 1.05\text{ m} = 1.95\text{ m}$$
+
+Compared against FGI standards ($18.58\text{ m}^2$ clear area and $2.44\text{ m}$ between open-bay beds [@fgi_2022]), the bay carries a $7.78\text{ m}^2$ area deficit and a $0.49\text{ m}$ inter-bed separation deficit.
+
+**Step 2 — Calculate lateral, head, and foot clearances:**
+
+$$\text{Lateral Clearance per Side} = \frac{3.00 - 1.05}{2} = 0.975\text{ m}\ (\text{FGI transfer target: } 1.524\text{ m}; \text{deficit } 0.549\text{ m})$$
+
+$$\text{Head-of-Bed Clearance} = 0.25\text{ m}\ (\text{Airway/proning minimum: } 0.85\text{--}1.22\text{ m}; \text{deficit } 0.60\text{--}0.97\text{ m})$$
+
+$$\text{Foot Clearance} = 3.60 - (0.25 + 2.25) = 1.10\text{ m}\ (\text{FGI target: } 1.524\text{ m}; \text{deficit } 0.424\text{ m})$$
+
+**Step 3 — Bedside Operational Verdict:** Attempting a five-person proning maneuver in this static configuration leaves the airway operator only $25\text{ cm}$ behind the head—making ETT stabilization impossible and virtually guaranteeing circuit traction or accidental extubation. **Mandatory pre-turn fix:** Temporarily unlock the brakes and roll the bed $0.75\text{ m}$ forward into the aisle (increasing head clearance to $1.00\text{ m}$), retract adjacent bay curtains and relocate rolling IV poles during the $10\text{-minute}$ turn to temporarily borrow $>1.50\text{ m}$ bilateral space, complete the prone roll, lock the brakes, and re-verify slack on all headwall hoses.
+
+### Worked Audit 2: Volumetric ACH and Post-AGP Airborne Purge Time
+
+**Scenario:** A single-bed isolation room housing an intubated patient with smear-positive multidrug-resistant tuberculosis (MDR-TB) measures $4.5\text{ m} \times 4.0\text{ m} \times 2.8\text{ m}$. Hospital engineering reports exhaust airflow $Q_e = 540\text{ m}^3/\text{h}$ and supply airflow $Q_s = 450\text{ m}^3/\text{h}$. The patient is extubated and transferred out; the charge nurse asks how long staff must wait before entering without N95 respirators for terminal cleaning.
+
+**Step 1 — Verify pressure polarity and room volume:**
+
+$$V = 4.5 \times 4.0 \times 2.8 = 50.4\text{ m}^3$$
+
+$$\Delta Q = Q_e - Q_s = 540 - 450 = +90\text{ m}^3/\text{h}\ \text{exhaust excess (confirmed negative pressure)}$$
+
+**Step 2 — Compute effective ACH:**
+
+$$\text{ACH} = \frac{Q_e}{V} = \frac{540}{50.4} = 10.71\text{ h}^{-1}$$
+
+This falls slightly short of the ASHRAE 170-2021 new-construction AIIR benchmark of $12\text{ ACH}$ [@ashrae_170_2021].
+
+**Step 3 — Compute ideal and real-world contaminant purge times:** Under exponential first-order dilution, the time $t$ (minutes) required to achieve fractional removal $E$ ($0.99$ for $99\%$, $0.999$ for $99.9\%$) with a mixing factor $K$ ($K = 1$ ideal perfect mixing; $K = 2\text{--}3$ real-world room with furniture/bed obstructions [@cdc_env_2003]) is:
+
+$$t = \frac{-K \cdot \ln(1 - E)}{\text{ACH}} \times 60$$
+
+For ideal mixing ($K = 1$):
+
+$$t_{99,\text{ideal}} = \frac{4.605}{10.71} \times 60 = 25.8\text{ min}, \qquad t_{99.9,\text{ideal}} = \frac{6.908}{10.71} \times 60 = 38.7\text{ min}$$
+
+Applying a realistic clinical mixing factor ($K = 2$):
+
+$$t_{99,\text{real}} = 51.6\text{ min}, \qquad t_{99.9,\text{real}} = 77.4\text{ min}$$
+
+**Step 4 — Effect of adding a portable HEPA scrubber ($300\text{ m}^3/\text{h}$):** The scrubber adds $300 / 50.4 = 5.95$ equivalent ACH ($\text{eACH}_{\text{total}} = 16.66\text{ h}^{-1}$), cutting realistic $99\%$ purge time ($K = 2$) from $51.6\text{ min}$ down to $33.2\text{ min}$—turning room turnover into a safer, faster workflow without exposing housekeeping staff.
+
+### Worked Audit 3: Dry Heat Loss Burden During Bedside Exposure and Shivering $\dot{V}\text{O}_2$ Penalty
+
+**Scenario:** A $70\text{ kg}$ septic trauma patient ($\text{BSA} = 1.80\text{ m}^2$, baseline core temperature $36.0^\circ\text{C}$) lies uncovered over $60\%$ of body surface area ($A_{\text{exp}} = 1.08\text{ m}^2$) for $45\text{ minutes}$ during simultaneous wound dressing and femoral catheter re-siting directly beneath a wall-mounted split AC blowing at $T_{\text{amb}} = 20^\circ\text{C}$ (air velocity $\sim 0.4\text{ m/s}$). Mean skin temperature is $T_{\text{skin}} = 33^\circ\text{C}$ ($\Delta T = 13^\circ\text{C}$). Using standard linearized heat-transfer coefficients (radiative $h_r \approx 4.7\text{ W m}^{-2}\text{ K}^{-1}$ plus forced-draft convective $h_c \approx 6.3\text{ W m}^{-2}\text{ K}^{-1}$; $h_{\text{tot}} = 11.0\text{ W m}^{-2}\text{ K}^{-1}$):
+
+**Step 1 — Calculate dry heat loss rate and $45\text{-minute}$ cumulative deficit:**
+
+$$\dot{Q}_{\text{dry}} = h_{\text{tot}} \cdot A_{\text{exp}} \cdot (T_{\text{skin}} - T_{\text{amb}}) = 11.0 \times 1.08 \times 13 = 154.4\text{ W}$$
+
+Converting watts to kilocalories per hour ($1\text{ W} = 0.86\text{ kcal/h}$):
+
+$$\dot{Q}_{\text{dry}} = 154.4 \times 0.86 = 132.8\text{ kcal/h} \implies \text{Loss over } 0.75\text{ h} = 99.6\text{ kcal}$$
+
+Subtracting resting basal metabolic heat production ($\approx 70\text{ kcal/h}$, or $52.5\text{ kcal}$ in $45\text{ min}$) yields a net heat deficit of $47.1\text{ kcal}$ (even before counting evaporative loss from wet chlorhexidine skin prep).
+
+**Step 2 — Estimate core temperature drop and physiological cost:** Given human tissue specific heat capacity $c \approx 0.83\text{ kcal kg}^{-1}\ ^\circ\text{C}^{-1}$ (thermal mass $= 70 \times 0.83 = 58.1\text{ kcal}\ ^\circ\text{C}^{-1}$):
+
+$$\Delta T_{\text{core}} \approx -\frac{47.1}{58.1} = -0.81^\circ\text{C} \implies T_{\text{core}} \approx 35.2^\circ\text{C}$$
+
+Crossing below $35.5^\circ\text{C}$ triggers intense shivering in non-paralyzed patients, abruptly surging $\dot{V}\text{O}_2$ by $100\%\text{--}200\%$ (from $\sim 250\text{ mL/min}$ to $500\text{--}750\text{ mL/min}$) and threatening myocardial demand ischemia or respiratory weaning failure [@marino].
+
+**Step 3 — Verify environmental mitigation:** Raising ambient room temperature to $25^\circ\text{C}$ ($\Delta T = 8^\circ\text{C}$), deflecting the AC louver away from the bed ($h_c \to 3.3$, $h_{\text{tot}} = 8.0\text{ W m}^{-2}\text{ K}^{-1}$), and draping uninvolved limbs ($A_{\text{exp}} = 0.35\text{ m}^2$) drops dry heat loss to $8.0 \times 0.35 \times 8 = 22.4\text{ W}$ ($19.3\text{ kcal/h}$)—fully abolishing the negative heat balance.
+
+### Worked Audit 4: Unit Alarm-to-Actionable-Event Ratio and AACN Bundle Impact
+
+**Scenario:** A 12-bed medical ICU logs $2{,}880$ audible monitor alarms over $24\text{ hours}$ ($240\text{ alarms/bed/day}$, or $10\text{ alarms/bed/hour}$). Chart review confirms only $230$ clinically actionable alarms. The $2{,}650$ non-actionable alerts consist of $1{,}300$ technical ECG/lead-off alarms, $850$ transient $\text{SpO}_2$ alerts (default low limit $92\%$, zero delay), and $500$ uncustomized HR/NIBP alerts.
+
+**Step 1 — Baseline Positive Predictive Value (PPV) and nuisance ratio:**
+
+$$\text{PPV}_{\text{baseline}} = \frac{230}{2{,}880} \times 100\% = 7.99\% \qquad (\text{Non-actionable rate} = 92.01\%)$$
+
+$$\text{Nuisance-to-Actionable Ratio} = \frac{2{,}650}{230} = 11.5\text{ : }1$$
+
+**Step 2 — Project post-bundle reduction using AACN evidence benchmarks [@aacn_alarm_2018; @cvach_2012]:**
+- Daily ECG skin abrasion/prep + fresh electrodes ($-50\%$ technical ECG alarms): $-650$ alarms.
+- Individualized $\text{SpO}_2$ low limit ($89\%$) + $12\text{-second}$ alarm delay ($-60\%$ transient oximetry alarms): $-510$ alarms.
+- Co-rounded personalized HR/MAP bounds ($-40\%$ threshold alerts): $-200$ alarms.
+- Total eliminated $= 1{,}360$ alarms ($47.2\%$ total burden reduction); remaining total $= 1{,}520\text{ alarms/day}$ ($126.7\text{/bed/day}$).
+
+**Step 3 — Post-bundle signal-to-noise ratio:**
+
+$$\text{PPV}_{\text{post}} = \frac{230}{1{,}520} \times 100\% = 15.13\%, \qquad \text{Nuisance-to-Actionable Ratio} = \frac{1{,}290}{230} = 5.6\text{ : }1$$
+
+Nearly halving raw acoustic noise while doubling alarm PPV restores clinician auditory vigilance without sacrificing detection of a single true physiological crisis.
+
+## Evidence-Based Environmental, HVAC, and Ergonomic Protocols {#sec-icu-env-protocols}
+
+### Protocol 1: Pre-Proning Spatial Clearing and Line-Routing Sequence
+
+Prone positioning saves lives in moderate-to-severe ARDS ($\text{PaO}_2/\text{FiO}_2 < 150\text{ mmHg}$), yet accidental extubation and vascular catheter dislodgement remain its most lethal mechanical hazards [@guerin_2013_proseva; @marino]. Rather than treating proning as an impromptu bedside roll, execute this five-step spatial protocol before touching the patient:
+
+1. **Clear the 360-degree envelope:** Roll the bed clear of the headwall ($\ge 100\text{ cm}$ behind the headboard), remove bedside tables, chairs, and idle ultrasound machines, and—in open-bay units—pull back privacy curtains temporarily so all $4\text{--}6$ operators have unobstructed footwork [@fgi_2022; @chawla_2020_icu].
+2. **Designate explicit role ownership:** Assign one airway-trained clinician (physician or senior respiratory nurse) exclusively to the head of the bed to grip the endotracheal tube and cervical axis; assign two operators to each lateral flank and one floating nurse to trace lines and drains [@chawla_2020_icu].
+3. **Bifurcate lines along the longitudinal axis:** Pause enteral feeding and aspirate the gastric tube; route all cephalad devices (ventilator circuit, internal jugular/subclavian CVC, radial arterial line) smoothly toward the head pivot on the turn side; route all caudal devices (Foley catheter, rectal tube, chest drains) downward between the legs or along the non-crushed edge with verified slack loops [@chawla_2020_icu].
+4. **Protect eyes, pressure points, and dorsal leads:** Instill ophthalmic lubricant and tape eyelids horizontally (to prevent exposure keratopathy); disconnect non-essential anterior ECG leads after applying fresh dorsal ECG electrodes; position thoracic and pelvic pillows so the abdomen hangs completely free of mattress compression [@guerin_2013_proseva; @npiap_2019].
+5. **Post-turn immediate environmental verification:** Reconnect monitoring immediately, confirm ETT cm depth and bilateral breath sounds/capnography, verify zero tension on vasopressor lines and chest tubes, and institute alternating $2\text{-hourly}$ head-and-arm swimmer's repositioning [@guerin_2013_proseva].
+
+### Protocol 2: Rapid Isolation Pressure Verification and Door-Discipline Contingency
+
+Digital differential pressure gauges mounted outside isolation rooms frequently lose calibration or power in busy public hospitals. At every shift change, verify containment through a tiered protocol [@ashrae_170_2021; @cdc_env_2003]:
+
+1. **Check the corridor manometer first:** Confirm $\Delta P \le -2.5\text{ Pa}$ ($-0.01\text{ in. w.g.}$) for AIIRs or $\ge +2.5\text{ Pa}$ for PE rooms, and verify audible/visual loss-of-pressure alarm status ($\le 15\text{ s}$ latency).
+2. **Perform the bedside tissue/smoke-stream test if the gauge is broken or absent:** Close all windows and the room door tightly, leaving a $1\text{--}2\text{ cm}$ gap at the latch or testing at the bottom door undercut. Hold a thin strip of single-ply tissue paper or a non-irritating smoke tube parallel to the threshold. Continuous inward deflection into the room confirms negative pressure (AIIR); continuous outward deflection into the corridor confirms positive pressure (PE). Static or oscillating flutter signals neutral/failed pressurization—escalate immediately to hospital engineering and institute portable HEPA backup.
+3. **Enforce strict door discipline:** Propping open an isolation door with a linen hamper or chair instantly destroys pressure cascades and mixes corridor air across the threshold. Consolidate medication administration, suctioning, and physician examination into bundled entries, and require full N95 donning *outside* the anteroom before crossing into an AIIR.
+
+### Protocol 3: AACN Alarm Hygiene, Quiet-Time, and Bed-Exit Fall Safety
+
+Alarm hygiene is a shared physician--nurse mandate rather than a unilateral nursing chore [@aacn_alarm_2018; @tjc_sentinel_2013]:
+
+1. **Eliminate technical noise at the source:** Perform skin preparation (cleansing skin oils with mild soap/water or gentle abrasion) and replace ECG electrodes every $24\text{ hours}$—a single intervention proven to cut total monitor alarm volume by up to $50\%$ [@cvach_2012; @aacn_alarm_2018]. Route "low battery" and "lead fault" maintenance alerts away from primary RN pagers whenever telemetry infrastructure permits.
+2. **Co-sign individualized physiological limits on daily rounds:** Replace one-size-fits-all factory defaults with patient-specific thresholds (e.g., baseline adult HR $50\text{--}130\text{ bpm}$, $\text{SpO}_2$ low limit $89\%$—or $86\text{--}88\%$ in chronic hypercapnic COPD—paired with an $11\text{--}14\text{-second}$ $\text{SpO}_2$ alarm delay to filter transient motion artifacts, reducing false oximetry alarms by $57\%\text{--}70\%$) [@aacn_alarm_2018]. Discontinue telemetry promptly once clinical indication resolves.
+3. **Institute twice-daily Quiet-Time and circadian dimming:** Dim overhead lights and suppress non-urgent intercom/cart traffic during structured sleep windows ($22\text{:}00\text{--}07\text{:}00$ nocturnal core plus an optional afternoon rest hour), switching to localized amber task lamps ($<2200\text{ K}$) for nocturnal charting [@cie_s026_2018; @sccm_design_2024].
+4. **Prevent nocturnal falls without four-rail entrapment:** Keep ICU beds locked at their lowest vertical height when unattended, activate integrated bed-exit pressure alarms for any patient with RASS $\ge 0$ or delirium, and raise only two or three side rails—never all four rails simultaneously in an agitated patient, which converts a low-height roll into a catastrophic climb-over fall or fatal neck/chest rail entrapment [@chawla_2020_icu].
+
+### Protocol 4: UPS Prioritization, Power Outage, and AC Failure Contingency
+
+Power fluctuations and generator switchover lags ($10\text{--}30\text{ seconds}$) remain realistic operational hazards across Indonesian referral and district hospitals. Every ICU bed must enforce strict electrical triage before an outage occurs:
+
+1. **Tier 1 — Mandatory Red UPS-Backed Outlets (Zero-Interruption):** Mechanical ventilator, primary syringe/volumetric infusion pumps carrying vasopressors or insulin, and bedside multiparameter monitor. Never plug kettles, mobile phone chargers, room fans, or spare suction units into red UPS sockets.
+2. **Tier 2 — Emergency Generator Outlets (Brief Lag Tolerated):** Bed motor, alternating-pressure mattress blower, overhead exam light, and blood/fluid warmer.
+3. **Immediate Blackout Response ($0\text{--}60\text{ seconds}$):** Visually confirm ventilator screen persistence and internal battery icon; check every syringe pump for power-loss reset or accidental pause (preventing silent catecholamine interruption); verify piped oxygen wall pressure ($4\text{--}5\text{ bar}$); keep a self-inflating bag-valve-mask (Ambu bag) with PEEP valve and emergency oxygen cylinder immediately behind every intubated bed [@chawla_2020_icu].
+4. **Central or Split AC Failure Response:** Monitor ambient room temperature and RH every $30\text{ minutes}$; activate auxiliary dehumidifiers or temporary spot coolers (never blow unscreened oscillating floor fans across sterile wounds or neutropenic patients); inspect ventilator circuits hourly for rainout; and escalate early to hospital engineering if ambient temperature exceeds $28^\circ\text{C}$ or RH exceeds $70\%$.
+
+## Complex Environmental Scenarios, Special Populations, and Indonesian ICU Pitfalls {#sec-icu-env-complex}
+
+### Open-Bay Pulmonary TB / MDR-TB and CRE Containment When AIIRs Are Full
+
+In high-burden tuberculosis regions across Indonesia, admitting a smear-positive pulmonary TB or MDR-TB patient needing mechanical ventilation when all negative-pressure rooms are occupied is a recurring dilemma. If immediate transfer to an AIIR-equipped referral center is impossible, **damage-control engineering** must be deployed immediately: place the patient at the far exhaust end of the open-bay ICU (never near the central air-supply intake), fit a dual-limb closed ventilator circuit with verified viral/bacterial HEPA filters on *both* inspiratory and expiratory ports plus a closed inline suction catheter, erect solid washable partitions rather than porous cloth curtains, deploy a high-CADR portable recirculating HEPA air scrubber discharging away from neighboring beds, mandate fit-tested N95 respirators for all personnel entering the bay, and strictly prohibit open-circuit nebulizers or high-flow nasal oxygen outside enclosed negative-pressure spaces [@cdc_env_2003; @ashrae_170_2021]. For carbapenem-resistant *Enterobacterales* (CRE) or MDR *Acinetobacter* in open bays, physical cohorting with dedicated bedside stethoscopes, blood-pressure cuffs, and point-of-care ultrasound probe covers—combined with strict $2\text{ m}$ spatial separation and zero shared rolling dressing trolleys—is mandatory to interrupt fomite bridges across privacy curtains [@chawla_2020_icu].
+
+### Tropical Power Outages, Split-AC Traps, and Dew-Point Rainout
+
+Many district-hospital ICUs and HDUs in Indonesia rely on wall-mounted split air conditioners rather than ducted central ASHRAE 170 air-handling units. Split AC units **recirculate $100\%$ of indoor air** across cooling coils with coarse mesh screens (effectively MERV 1--4, offering zero bacterial or *Aspergillus* filtration) and provide zero outdoor ACH. Placing an immunocompromised patient directly beneath a split-AC vent exposes the patient simultaneously to cold convective drafts and fungal spores aerosolized from damp condensate pans. Furthermore, during tropical monsoon humidity ($>80\%$ outdoor RH), opening ICU doors repeatedly admits warm, moisture-saturated corridor air that hits cold $18\text{--}20^\circ\text{C}$ surfaces, causing ceiling condensation to drip onto sterile dressing trays and accelerating water pooling inside ventilator tubing [@ashrae_170_2021]. Mitigation requires routine weekly AC coil/pan disinfection, strict avoidance of setting thermostats below $21^\circ\text{C}$, pairing split-AC rooms with dedicated portable HEPA filtration and controlled exhaust ventilation, and ensuring every critical-care bed's UPS battery is load-tested monthly by biomedical engineering.
+
+### Intrahospital Transport (CT/MRI) Line-Routing and Projectile Hazards
+
+Transporting a ventilated, vasopressor-dependent patient from the ICU to radiology concentrates spatial, acoustic, power, and line-safety hazards into a narrow elevator and scanner gantry [@chawla_2020_icu]. Standard ICU infusion racks and monitors placed loosely on top of the patient's mattress or legs become lethal projectiles during sudden trolley braking and generate relentless traction on endotracheal tubes and central lines. Before departing the bay, calculate transport oxygen reserve (cylinder pressure $\times$ factor divided by minute ventilation, adding a $100\%$ safety margin), verify full battery charge on the transport ventilator and monitor, secure all pumps onto dedicated side-rail or foot-end transfer shelves, verify continuous waveform capnography (the fastest detector of silent ETT dislodgement in a noisy corridor), and—prior to entering MRI Zone IV—perform a double-signature ferromagnetic sweep to replace all steel oxygen cylinders, standard infusion pumps, and braided ECG leads with MRI-conditional equivalents [@chawla_2020_icu].
+
+### Bariatric and Morbidly Obese ICU Spatial Biomechanics
+
+Standard ICU rooms and manual lifting techniques break down dangerously when caring for bariatric patients ($>150\text{--}272\text{ kg}$). Bariatric ICU beds expand up to $133\text{--}152\text{ cm}$ in width and $250\text{ cm}$ in length, requiring $\ge 150\text{ cm}$ lateral clearance on three sides, a $180\text{ cm}$ mobile-lift turning radius, reinforced wall fixtures rated to $450\text{ kg}$, and doorway widths of $1140\text{--}1220\text{ mm}$ plus an auxiliary $305\text{ mm}$ leaf [@fgi_2022; @ihfg_icu_2023]. Overhead ceiling-mounted patient transfer hoists (rated $272\text{--}450\text{ kg}$) reduce caregiver musculoskeletal injuries by $58\%\text{--}72\%$ while enabling safe $2\text{-hourly}$ pressure offloading and proning without shearing skin or tearing central lines [@ulrich_2008_ebd]. In Indonesian hospitals lacking ceiling tracks, bariatric patients must be pre-assigned to the widest corner bay or double-cubicle footprint with a scheduled 6-to-8-person assisted turning team and slide-sheet transfer mats.
+
+### Five Physician Blind Spots Frequently Missed from Nursing Notes
+
+Bedside ICU nurses silently absorb dozens of preventable spatial and ergonomic errors initiated by physician orders every week. Recognizing these five recurring blind spots transforms a resident from a passive order-writer into a true multidisciplinary team leader:
+
+1. **Ordering prone ventilation in a cramped open-bay bed without inspecting clearance or line routing:** Writing "Prone 16 hours/day" on the electronic order sheet without walking to the headboard to verify clearance, ETT depth, and vasopressor tubing slack forces nurses into hazardous improvisation in a $25\text{ cm}$ gap.
+2. **Ignoring a persistently chiming monitor—or pressing "Silence" and walking away:** Doctors routinely converse at the bedside while an $\text{SpO}_2$ or ECG lead-off alarm rings uninterrupted, or hit the mute button without checking electrode adherence or adjusting an inappropriate default threshold—directly fueling unit-wide alarm fatigue [@cvach_2012; @aacn_alarm_2018].
+3. **Admitting a profoundly neutropenic or HSCT patient beneath a non-HEPA split AC or oscillating fan:** Focusing exclusively on empiric febrile neutropenia antibiotics while ignoring overhead dusty AC louvers or corridor drafts exposes the host to fatal invasive pulmonary aspergillosis [@ashrae_170_2021; @harrison_2022].
+4. **Examining the patient and leaving chest-tube (WSD) or Foley drainage tubing kinked under the mattress or hung on a movable side rail:** During bedside POCUS or lung auscultation, physicians frequently lift a blanket or lower a rail without restoring dependent gravity drainage—precipitating sudden tension pneumothorax or painful bladder distension and hematuria [@chawla_2020_icu].
+5. **Skipping the headwall visual-cue board before ordering blood draws, NIBP cycling, or rapid turning:** Overlooking a red "AVF — NO BP/VENIPUNCTURE LEFT ARM" sign, a difficult-airway alert, or a documented drug allergy during a hurried night-shift handover causes irreversible vascular-access thrombosis or preventable anaphylaxis [@mcgee_2018; @chawla_2020_icu].
+
+## ICU Environmental Hardware Matrix, Monitoring Cadence, and Dual-Coding Mnemonics {#sec-icu-env-hardware}
+
+Equipping an ICU safely requires matching international engineering standards to what is genuinely maintained and funded under Indonesian national health insurance (BPJS/JKN) and hospital capital budgets. @tbl-env-hardware outlines core environmental hardware, realistic Indonesian hospital availability, and required monitoring cadence.
+
+| Hardware / Infrastructure | Primary Safety Function | Ideal Tertiary Standard | Indonesian RS / Regional HCU Reality | Verification & Maintenance Cadence |
+| :--- | :--- | :--- | :--- | :--- |
+| **Headwall vs. Ceiling Pendant (Boom)** | Delivers $\text{O}_2$, air, vacuum, & UPS power; prevents floor line clutter | Dual articulating ceiling booms ("floating bed") | Fixed headwall dominant; reserve booms for Level 3 tertiary ICUs | Daily shift visual check of gas pressure ($4\text{--}5\text{ bar}$) & red UPS plugs |
+| **Differential Pressure Manometer** | Continuous verification of AIIR ($-$) or PE ($+$) containment | Digital corridor gauge with $\le 15\text{ s}$ audible/visual alarm | Often absent or uncalibrated in regional wards; use tissue/smoke test | Log reading every shift; annual biomedical sensor calibration |
+| **Portable HEPA Air Scrubber** | Adds equivalent ACH ($99.97\%$ at $0.3\ \mu\text{m}$) in retrofit/open bays | Ducted central ASHRAE 170 HVAC + terminal HEPA | High-value, affordable bridge for open-bay TB or neutropenia containment | Weekly pre-filter cleaning; replace HEPA per pressure-drop/manufacturer spec |
+| **Circadian Lighting & Night Task Lamps** | Preserves SCN melatonin cycle & lowers ICU delirium | Automated CIE S 026 tunable LED ceiling + exterior window | Standard white LEDs; retrofit with blackout blinds + clip-on amber lamps | Verify day blinds open $07\text{:}00$; overheads off & amber lamps on $22\text{:}00$ |
+| **Bed-Exit Sensor & Low-Air-Loss Mattress** | Prevents high-energy nocturnal falls & sacral/occipital pressure ulcers | Motorized ICU bed with integrated scale, exit alarm, CPR flat lever | Standard manual/semi-electric beds + ripple air-mattress overlays | Test CPR lever & brake lock daily; verify mattress pressure & $2\text{-h}$ turns |
+| **Headwall Visual-Cue Safety Board** | Instant cognitive offload for allergy, airway, AVF, isolation, code status | Standardized magnetic/dry-erase board at every headwall | Frequently omitted or outdated; inexpensive laminated icons work well | Joint MD--RN eyes-on update at admission and every shift handover |
+
+: Core ICU Environmental and Ergonomic Hardware Matrix, Indonesian Hospital Adaptations, and Audit Cadence [@fgi_2022; @ashrae_170_2021; @cie_s026_2018; @chawla_2020_icu]. {#tbl-env-hardware .striped .hover tbl-colwidths="[18,21,20,21,20]"}
+
+### Dual-Coding Master Mnemonics
+
+::: {.callout-tip title="Visual Mnemonic 1: The Floating Ship Dock (360-Degree Bed Clearance)"}
+Picture the ICU bed as a **ship floating in the center of a dry dock** surrounded by water lanes rather than slammed against a stone pier. The **bow (head)** needs a wide $1.0\text{--}1.2\text{ m}$ tugboat channel for the airway captain; both **flanks (transfer & ventilator sides)** need $1.5\text{ m}$ cargo lanes for rolling pumps and turning crews; the **stern (foot)** needs a full-width $1.5\text{ m}$ turning basin for the code cart and portable X-ray. Overhead gantry cranes (**ceiling booms**) hoist cables out of the water so nothing gets snagged by wheels.
 :::
 
-##### SOFA Score
+::: {.callout-tip title="Visual Mnemonic 2: The Vacuum Trap vs. The Clean Castle (AIIR vs. PE Pressure)"}
+Imagine an **AIIR (Negative Pressure, $\le -2.5\text{ Pa}$)** as a **vacuum cleaner sucking germs inward**—the tissue paper taped to the doorframe bends *into* the room, and every breath of TB-laden air is sucked through a low-wall grille behind the pillow and blasted straight out the roof ($12\text{ ACH}$, $100\%$ exhaust). Imagine a **PE Room (Positive Pressure, $\ge +2.5\text{ Pa}$)** as a **pressurized castle blowing golden HEPA wind outward** from the ceiling so corridor *Aspergillus* spores can never storm the gates. Never flip a castle into a vacuum with a wall switch!
+:::
 
-Includes 6 organ systems, with each graded 0 to 4 according to the degree of dysfunction. Increased score correlate with mortality and can be evaluated repeatedly [@harrison_2022].
+::: {.callout-tip title="Visual Mnemonic 3: Blue Morning Sky, Amber Campfire Night (CIE S 026 Circadian Light)"}
+Anchor circadian metrology to a camping trip: from $07\text{:}00$ to $19\text{:}00$, flood the patient's eyes with a **bright blue morning sky** ($480\text{ nm}$ melanopic peak, $>200\text{--}500\text{ EDI lx}$ via open windows) to shut off melatonin and anchor the SCN clock. After $19\text{:}00$, fade into sunset ($<10\text{ lx}$). From $22\text{:}00$ to $07\text{:}00$, protect a **pitch-dark starry sky** ($\le 1\text{ EDI lx}$) lit only by a tiny **amber campfire task lamp** ($<2200\text{ K}$) when nurses draw labs or check infusions.
+:::
 
-A derivation, the qSOFA or quick SOFA intented to screen patients for srisk of poor outcomes from sepsis. It is not intended for sepsis diagnostic screening tool, but in it often used as such in resources poor area. qSOFA used for bedside evaluation that may identify patient with suspected infection who are at greater risk for a poor outcome outside the ICU. The score range from 0 to 3 points in each three category including blood preasure, respiratory rate and mental status. Poor outcimes predicted if there at least 2 clinical criteria: (1) respiratory rate $\geq$ 22/min, altered mental status, or systolic BP $\le$ 100 mmhg.
+::: {.callout-tip title="Visual Mnemonic 4: Clean Skin, Slow Beep, Custom Fence (AACN Alarm Hygiene)"}
+Visualize taming a noisy ICU alarm storm like calming a guard dog kennel: **(1) Clean Skin** (scrub sebum and swap ECG electrodes every $24\text{ h}$ to eliminate half of all false barks), **(2) Slow Beep** (set an $11\text{--}14\text{-second}$ $\text{SpO}_2$ delay so brief movement dips do not trigger siren panic), and **(3) Custom Fence** (co-round daily with the nurse to widen generic factory fences to the patient's true physiological yard, e.g., $\text{SpO}_2$ $89\%$ or $86\%$ in chronic COPD—never muzzling the dog by muting volume).
+:::
 
-```{r}
-#| echo: false
-#| output: false
+::: {.callout-tip title="Visual Mnemonic 5: Red Plugs Stay Alive, Low Rails Stay Safe, Board Speaks First (Shift Sweep)"}
+Picture a three-stop visual scan at every ICU bed during handover: first look **up at the wall** for **RED UPS plugs** keeping the ventilator, vasopressor pumps, and monitor alive during a blackout; next scan **down at the bed frame** verifying **low locked height, gravity-sloped WSD/Foley bags clipped to the frame (not the rail), and $\le 3$ rails**; finally read the **Headwall Cue Board** aloud (**A-A-I-L-C**: Allergies, Airway, Isolation, Limb/AVF restriction, Code status) before touching the patient.
+:::
 
-library(googlesheets4)
-library(gt)
-library(DiagrammeR)
+## Standards and Evidence Summary, Key Controversies, and Algorithmic Pathways {#sec-icu-env-evidence}
 
-googlesheets4::gs4_deauth()
+Environmental engineering in critical care combines high-certainty physical laws (airflow dilution, thermal physics, electrical continuity) with moderate-to-low-certainty clinical outcomes research, because blinding architectural interventions in randomized trials is inherently difficult. @tbl-standards-evidence summarizes the governing standards and landmark evidence anchoring this chapter.
 
-sofa <- read_sheet("https://docs.google.com/spreadsheets/d/1X1v0OOdzwSVROfs8C8JMvcjdi0EUFy9cQGwfcwFLuqE/edit#gid=0", sheet = 1)
+| Standard / Landmark Study | Issuing Body / Year | Core Environmental Mandate or Finding | Evidence Certainty / Verification Note^a^ |
+| :--- | :--- | :--- | :--- |
+| **Guidelines for Design and Construction of Hospitals** [@fgi_2022] | Facility Guidelines Institute (FGI, 2010/2022) | ICU single room $\ge 18.58\text{ m}^2$ ($200\text{ sq ft}$); $5\text{ ft}$ full-width foot & transfer clearances; $8\text{ ft}$ open-bay separation | Regulatory building standard (US/international benchmark; edition details from provided synthesis) |
+| **ANSI/ASHRAE/ASHE Standard 170** [@ashrae_170_2021] | ASHRAE / ASHE (2021 ed., addenda) | Std ICU $6\text{ ACH}$ / MERV 14; AIIR $\le -2.5\text{ Pa}$ & $12\text{ ACH}$ direct exhaust; PE $\ge +2.5\text{ Pa}$ & terminal HEPA; no reversible switches | Accreditation engineering code (widely adopted globally; verify local Kemenkes/KARS adoption) |
+| **SCCM Guidelines for ICU Design** [@thompson_2012_sccm; @sccm_design_2024] | Society of Critical Care Medicine (2012; 2024 update) | Strong rec. for high patient visibility & exterior windows; conditional rec. for single rooms & ceiling pendants | Strong/conditional GRADE recs (low-to-very-low RCT certainty; 2024 summary from provided source) |
+| **CIE S 026 Photobiological Standard** [@cie_s026_2018; @luetz_2016] | Int. Commission on Illumination (2018) | Melanopic EDI lux metric ($480\text{ nm}$ ipRGC sensitivity): day $>200\text{--}500\text{ lx}$, pre-sleep $<10\text{ lx}$, night $\le 1\text{ lx}$ | International metrological standard; clinical ICU delirium trials show significant reductions |
+| **AACN Practice Alert & TJC Sentinel Alert #50** [@aacn_alarm_2018; @tjc_sentinel_2013; @cvach_2012] | AACN (2018) & Joint Commission (2013--2023) | $85\%\text{--}99\%$ alarms non-actionable; daily ECG prep cuts alarms $\sim 50\%$; $11\text{--}14\text{ s}$ $\text{SpO}_2$ delay cuts false alerts $57\%\text{--}70\%$ | AACN Evidence Level B (electrode prep) & E (interprofessional teams); TJC National Patient Safety Goal |
+| **PROSEVA Trial & ICU Human-Factors Reviews** [@guerin_2013_proseva; @ulrich_2008_ebd; @gabor_2003] | Guérin et al. (2013); Ulrich et al. (2008); Gabor et al. (2003) | Protocolized $16\text{ h}$ proning reduces ARDS mortality without excess line loss when staffed; noise causes $\sim 21\%$ of sleep arousals | High-quality RCT (PROSEVA); observational/polysomnographic human-factors studies |
 
-sofa_tbl <- 
-  gt(sofa) |> 
-  tab_header(
-    title = "Calculation of SOFA Score"
-  ) |>
-  tab_spanner(
-    label = "Score",
-    columns = c("0","1","2","3","4")
-  ) |>
-  opt_row_striping() |>                 # Menambahkan warna selang-seling pada baris
-  tab_options(
-    table.width = pct(100),             # Memperlebar tabel memenuhi halaman
-    data_row.padding = px(12)           # Memberi ruang napas (spasi) antar teks di dalam sel
-  ) |>
-  cols_align(align = "center", columns = c("0","1","2","3","4"))
+: Summary of Governing Architectural, HVAC, Photobiological, and Alarm-Safety Standards [@fgi_2022; @ashrae_170_2021; @sccm_design_2024; @cie_s026_2018; @aacn_alarm_2018; @guerin_2013_proseva]. ^a^Edition specifics reflect the curated architectural and critical care guideline syntheses supplied for this textbook; confirm latest local Indonesian Ministry of Health (Kemenkes) and hospital accreditation (KARS/STARKES) addenda prior to facility renovation. {#tbl-standards-evidence .striped .hover tbl-colwidths="[22,19,35,24]"}
+
+### Four Active Controversies in ICU Physical Design and Operations
+
+**Single-Room vs. Open-Bay ICUs in Resource-Limited Health Systems.** Western guidelines conditionally favor single-patient glazed rooms because cohort studies link them to fewer catheter-related and respiratory infections, quieter sleep, and reduced delirium [@ulrich_2008_ebd; @sccm_design_2024]. Yet in many Indonesian public hospitals where nurse-to-patient ratios frequently stretch to $1\text{:}2$ or $1\text{:}3$ during night shifts, walling off every bed without decentralized glass nursing pods and robust central telemetry can paradoxically *worsen* safety by breaking direct visual sightlines and increasing staff walking fatigue [@chawla_2020_icu]. Hybrid designs—maintaining high-visibility open or semi-partitioned bays for standard monitoring while investing capital strictly into true negative-pressure AIIRs and positive-pressure PE suites for at least $10\%\text{--}20\%$ of beds—often achieve superior real-world safety in middle-income settings.
+
+**Alarm Threshold Widening and AI "Smart Alarms" vs. Missed Deterioration.** Critics of aggressive alarm rationalization warn that widening heart-rate limits or imposing $14\text{-second}$ $\text{SpO}_2$ delays risks delaying recognition of genuine hypoxia or rapid atrial fibrillation. However, empirical telemetry audits demonstrate the opposite paradox: leaving narrow default thresholds intact generates $>90\%$ false positives, causing nurses to ignore or silence alarms altogether and delaying response to true arrests by minutes rather than seconds [@cvach_2012; @tjc_sentinel_2013]. Next-generation multiparameter "smart alarms"—which cross-validate ECG rhythm against arterial-line or plethysmographic pulse waveforms before firing an asystole or ventricular tachycardia alert—offer the most promising engineering path forward, though high acquisition costs keep basic skin preparation and co-rounded limit customization the highest-yield tools in Indonesia today.
+
+**Staff-Friendly Cold Ambient Temperatures vs. Patient Normothermia.** Surgeons and ICU staff clad in gowns and PPE naturally prefer cool rooms ($18\text{--}20^\circ\text{C}$), yet immobile, vasodilated, or elderly patients exposed during bathing and procedures suffer rapid radiant and convective heat loss below $21^\circ\text{C}$ [@marino]. Conversely, keeping an entire open-bay ward at $27^\circ\text{C}$ accelerates staff fatigue and diaphoresis. The physiological compromise is zoned microclimate control: maintaining the general ICU envelope at $22\text{--}24^\circ\text{C}$ while applying active localized warming (forced-air warmers, warmed IV fluids, heated ventilator humidifiers, and minimal-exposure draping) to vulnerable trauma, burn, and geriatric patients—and reserving individual room thermostats of $26\text{--}30^\circ\text{C}$ for enclosed burn/wound suites [@ashrae_170_2021].
+
+**Open Family Visitation and In-Room Family Zones vs. Space Clutter and Infection Control.** Incorporating dedicated perimeter family zones inside single rooms reduces patient falls by up to $50\%$ and mitigates ICU delirium through familiar reorientation [@ulrich_2008_ebd; @sccm_design_2024]. In crowded Indonesian open-bay ICUs, however, unrestricted bedside family crowding frequently blocks the foot-of-bed resuscitation lane, elevates ambient chatter above $65\text{ dB}$, and tempts relatives to adjust infusion pumps or touch sterile dressings. Structured family inclusion—using clearly taped perimeter seating outside the caregiver work zone, strict hand-hygiene coaching at the gown-up vestibule, and scheduled presence rather than chaotic crowding—captures the cognitive benefits of family presence without compromising resuscitation ergonomics.
+
+### Algorithmic Environmental Decision Pathways
+
+The four operational flowcharts below translate engineering principles into rapid bedside triage for isolation containment (@fig-alg-isolation-triage), electrical and HVAC failure (@fig-alg-power-hvac-fail), alarm fatigue remediation (@fig-alg-alarm-hygiene), and pre-turn line safety (@fig-alg-turn-line-safety).
+
+```{mermaid}
+%%| label: fig-alg-isolation-triage
+%%| fig-cap: "Algorithm 1 — Airborne and Protective Isolation Triage with Open-Bay Contingency."
+flowchart LR
+  A["ICU Admission Screen<br/>Airborne Risk vs<br/>Severe Neutropenia"] --> B{"Dedicated AIIR or<br/>PE Room Available?"}
+  B -- "Yes - Airborne" --> C["Admit to AIIR Neg Press<br/>Verify -2.5 Pa & 12 ACH<br/>Strict Door Closure + N95"]
+  B -- "Yes - Neutropenia" --> D["Admit to PE Pos Press<br/>Verify +2.5 Pa & Term HEPA<br/>No HVAC Turndown"]
+  B -- "No - Open-Bay Only" --> E["Damage-Control Placement<br/>Far Exhaust Bay + Port HEPA<br/>Closed Vent Filters & Transfer"]
 ```
 
-```{r}
-sofa_tbl
+```{mermaid}
+%%| label: fig-alg-power-hvac-fail
+%%| fig-cap: "Algorithm 2 — Acute ICU Power Outage and Tropical HVAC/AC Failure Escalation."
+flowchart LR
+  A["Power Cut or<br/>HVAC/AC Failure"] --> B["0-60s Life-Support Sweep<br/>Verify Vent & Pump Battery<br/>Check O2 Wall 4-5 Bar"]
+  B --> C{"Ventilator or<br/>Pressors Interrupted?"}
+  C -- "Yes" --> D["Immediate Ambu Bag + O2 Cyl<br/>Swap to Red UPS / Battery Pump<br/>Call Biomed & Charge RN"]
+  C -- "No - AC/HVAC Only" --> E["Log Temp & RH q30m<br/>Deflect Drafts / Clear Rainout<br/>Portable HEPA if Isolation"]
 ```
 
-##### APACHE Score
-
-SLightly more complicated than SOFA Score. (updated later)
-
-### Shock
-
-### Initial Evaluation
-
-shock is a multisystem end-organ hypoperfusion. The resulting hypoperfusion followed by tissue hypoxia with accompanying lactic acidosis. Clinical Indicator:
-
-1.  Reduced MAP
-2.  Tachycardia
-3.  Tachypnea
-4.  Cool Skin and Extremities
-5.  Acute Altered mental Status
-6.  Oliguria
-
-Reduced MAP could be the product of decreased cardiac output and/or systemic vascular resistance (SVR). Thus every shock patients should be evaluated for adequacy of cardiac output. Sign of diminished cardiac output includes (Cold Shock):
-
-- A narrow pulse preassure (SBP - DBP), marker of stroke volume
-- Cool extremities and delayed capillary refill time (COLD SHOCK). Palpate proximal extremities (eg Thigh) rather than distal extremities to determine relative "coolness" as peripheral artery disease may always have cool distal extremities.
-
-Contrary, there are sign of increased cardiac output (Warm Shock), that may results from decreased SVR:
-
-- A widened pulse pressure (particularly reduced DBP)
-- Warm extremities with bounding pulse,
-- Rapid capillary refill time
-
-If reduced cardiac output found, then conduct assesment of volume status.
-
-- History suggesting fluid loss or hemmorhage
-- Reduced JVP
-- Straight leg raise or fluid challange
-- USG Marker: inferior vena cava collapse, left ventricular stroke volume
-
-reduced cardiac function with increased intravascular volume - S3 or S4 gallop - JVP increased - Extremity Edema - Crackles on lung auscultation - Chest Xray show cardiomegaly, widening vascular pedicle, kerley B lines, pulmonary edema. - ECG: ischemic with or withour chest pain.
-
-If sign of increased cardiac output found, conduct search for cause of reduced SVR.
-
-- Sepsis
-- Liver Failure
-- Severe Pancreatitis
-- Adrenal Insufficiency
-- Burns
-- Trauma
-- Anaphylaxis
-- Thyrotoxicosis
-- Peripheral AV shunts
-
-The need for arterial line and CVC - if shock prolonged and doest resolve with proper fluid resuscitation and vasoactive agent.
-
-Initial evaluation followed with early aggresive targeted resuscitation improve survival. If initial bedside evaluation yield confounding data, objective assesment with USG/Echo needed (look @fig-shockalgorithm).
-
-#### The need for Mechanical Ventilation
-
-Always asses the ability of a patient to protect his or her airway and to maintain adequate gas exhange. Early intubation or mechanical ventilation often required for two main reasons:
-
-1.  Acute hypoxemic respiratory failure.
-
-It may occurs in cardiogenic shock and pulmonary edema, septic shock with pneumonia or acute respiratory distress syndrome (ARDS).
-
-2.  Ventilatory failure
-
-Often occurs as a consquence of an increased load on the respiratory system in the form of acute metabolic acidosis or decreased lung compliance.
-
-Also in shock, a large percentage of CO need for respiratory muscle (10 folds), lactic acid production from inefficient respiratory muscle activity presents an additional ventilatory load. Ventilatory supports relieve work of breathing and allow redistribution of limited CO to other vital organ.\
-Sign of respiratory distress:
-
-- inability to speak full sentences,
-- accessory muscle activity
-- paradoxical abdominal muscle activity
-- extreme tachypnea (\>40 breath/min)
-
-After intubation and mechanical ventilation, declines in MAP frequently seen. The reasons:
-
-1.  Impended Venous Return from positive pressure ventilation (PPV)
-2.  reduced endogenous catecholamine secretion once stress associated with respiratory failures abates
-3.  Actions of drugs used in endotracheal intubation.
-4.  Right heart failure patients or preexisting pulmonary hypertension, due to increased right ventricula afterload due to PPV.
-
-Many patients may be fluid responsive. Therefore, fluid administration and vasopressor support might needed before intubation.
-
-```{r}
-#| fig-cap: "Approach to the patient in shock"
-#| echo: false
-#| output: false
-
-a <- node_aes(color = "White", shape = "rectangle", fixedsize = FALSE)
-
-approach_shock <-
-  create_graph() %>%
-  add_node(label = "Shock", node_aes = a) %>%
-  add_node(label = "Cold, clammy extremities", node_aes = a) %>%
-  add_node(label = "Warm, bounding pulse",node_aes = a) %>%
-  add_edge(from = 1, to = 2) %>%
-  add_edge(from = 1, to = 3) %>%
-  add_node(label = "Low Cardiac Output", node_aes = a) %>%
-  add_node(label = "High Cardiac Output", node_aes = a) %>%
-  add_edge(from = 2, to = 4) %>%
-  add_edge(from = 3, to = 5) %>%
-  add_node(label = "JVP Increased, crackles",node_aes = a) %>%
-  add_node(label = "JVP decrease, orthostasis",node_aes = a) %>%
-  add_edge(from = 4, to = 6) %>%
-  add_edge(from = 4, to = 7) %>% 
-  add_node(label = "Heart is full/cardiogenic shock", node_aes = a) %>%
-  add_node(label = "Evaluate for Ischemia", node_aes = a) %>%
-  add_node(label = "Consider Echo, Invasive monitoring", node_aes = a) %>%
-  add_node(label = "Inotropes, Afterload Reduction", node_aes = a) %>%
-  add_edge(from = 6, to = 8) %>%
-  add_edge(from = 8, to = 9) %>%
-  add_edge(from = 9, to = 10) %>%
-  add_edge(from = 10, to = 11) %>%
-  add_node(label = "Septic Shock, Liver Failure", node_aes = a) %>%
-  add_edge(from = 5, to = 12) %>%
-  add_node(label = "Antibiotics, Aggresive Resuscitation", node_aes = a) %>%
-  add_edge(from = 12, to = 13) %>%
-  add_node(label = "Heart is Empty/hypovolemic shock", node_aes = a) %>%
-  add_edge(from = 7, to = 14) %>%
-  add_node(label = "IV fluids", node_aes = a) %>%
-  add_edge(from = 14, to = 15) %>%
-  add_node(label = "No improvement??", node_aes = a) %>%
-  add_edge(from = 15, to = 16) %>%
-  add_node(label = "What does not fit??", node_aes = a) %>%
-  add_edge(from = 16, to = 17) %>%
-  add_node(label = "Adrenal Crisis, right heart syndrome, pericardial disease", node_aes = a) %>%
-  add_edge(from = 17, to = 18) %>%
-  add_node(label = "Consider Echocardiogram, Invasive monitoring", node_aes = a) %>%
-  add_edge(from = 18, to = 19) %>%
-  add_node(label = "May Convert to", node_aes = a) %>%
-  add_edge(from = 15, to = 20) %>%
-  add_edge(from = 20, to = 5)
-  
-render_graph(approach_shock)
+```{mermaid}
+%%| label: fig-alg-alarm-hygiene
+%%| fig-cap: "Algorithm 3 — AACN-Aligned Bedside Alarm Rationalization and Fatigue Mitigation."
+flowchart LR
+  A["High Bedside Alarm Rate<br/>Repeated Audible Chimes"] --> B["Classify Dominant Source<br/>Technical Artifact vs<br/>Physiological Threshold"]
+  B -- "Technical / Lead Off" --> C["Prep Skin & Change ECG Pads<br/>Check SpO2 Probe Perfusion<br/>Route Battery Alerts to Tech"]
+  B -- "Transient / Narrow Limit" --> D["MD-RN Co-Round Limits<br/>Enable 11-14s SpO2 Delay<br/>Set Patient-Specific Bounds"]
+  C --> E["Audit 24h Alarm PPV<br/>Never Mute Critical Volume"]
+  D --> E
 ```
 
-```{r}
-#| label: fig-shockalgorithm
-#| fig-cap: "Approach to Shock"
-#| fig-cap-location: bottom
-#| fig-align: center
-#| fig-width: 4
-
-DiagrammeR::grViz("digraph {
-  
-graph[layout = dot, rankdir = TB, fontsize = 10]
-
-node[shape = rectangle]
-
-a [label = 'Shock']
-b [label = 'Cold, clammy extremities']
-c [label = 'Warm, bounding pulse']
-d [label = 'Low cardiac output']
-e [label = 'JVP Increased, crackles']
-f [label = 'JVP decrease, orthostasis']
-g [label = 'Heart is full/cardiogenic shock']
-h [label = 'Evaluate for MI']
-i [label = 'Consider Echo, invasive monitoring']
-j [label = 'Inotropes, afterload reduction']
-k [label = 'High Cardiac Output']
-l [label = 'Septic shock, liver failure']
-m [label = 'Antibiotics, aggresive resuscitation']
-n [label = 'Heart is Empty/Hypovolemic shock']
-o [label = 'IV fluids']
-p [label = 'no improvement??']
-q [label = 'What does not fit??']
-r [label = 'Adrenal crisis, right heart syndrome, pericardial disease']
-s [label = 'Consider echo, invasive monitoring']
-t [label = 'May convert to']
-
-a -> b 
-a -> c
-b -> d
-d -> e
-d -> f
-e -> g
-g -> h
-h -> i
-i -> j
-c -> k
-k -> l
-l -> m
-f -> n
-n -> o
-o -> p
-p -> q
-q -> r
-r -> s
-o -> t
-t -> k
-
-
-}")
+```{mermaid}
+%%| label: fig-alg-turn-line-safety
+%%| fig-cap: "Algorithm 4 — Pre-Turn and Pre-Prone Line-Safety and Visual-Cue Verification."
+flowchart LR
+  A["Scheduled 2h Turn<br/>or ARDS Proning"] --> B["Read Headwall Cue Board<br/>Airway / Allergy / AVF Limb<br/>Clear 360-deg Bed Space"]
+  B --> C["Bifurcate Line Axes<br/>Head - ETT/CVC/A-Line<br/>Foot - WSD/Foley on Frame"]
+  C --> D["Execute Synchronized Roll<br/>Head Operator Holds ETT<br/>Re-Check cm Depth & Drains"]
 ```
 
-### Respiratory Failure
+## Clinical Synthesis, Bedside Cases, Safety Checklist, and Board Review {#sec-icu-env-synthesis}
 
-Respiratory failure mechanistically on the basis of pathophysiology can be categorized onto:
+### Five Bedside Clinical Vignettes
 
-##### Type 1: Acute Hypoxemic Respiratory Failure
+::: {.callout-tip title="Case 1 — The Broken Manometer and the Propped Isolation Door" collapse="true"}
+**Vignette:** A 52-year-old man with cavitary smear-positive pulmonary TB (GeneXpert rifampicin-resistant) is intubated in a regional Indonesian ICU isolation room. On morning rounds, the digital corridor pressure display is blank due to a blown power adapter, and a nurse has wedged a linen hamper against the door "so we can hear the ventilator better." Two beds outside in the open bay house an elderly COPD patient and a patient on high-dose methylprednisolone for lupus nephritis.
 
-It occurs due to alveolar flooding, subsquent Ventilation-perfusion (VP) mismatch and intrapulmonary shunt physiology.
+**Environmental & Operational Synthesis:** Propping the door open immediately abolishes any negative pressure gradient, converting the room into an open aerosol plume directed straight into the adjacent bay—putting the immunosuppressed lupus patient at high risk of MDR-TB transmission. Because the digital manometer is dead, the team cannot assume the exhaust fan is still running. **Immediate actions:** (1) Close the door immediately and remove the wedge; (2) perform a bedside tissue-strip test at the closed door undercut to confirm inward airflow; (3) inspect the ventilator circuit to confirm dual-limb viral/bacterial HEPA filters and closed inline suction; (4) deploy a portable HEPA scrubber if inward pull is weak while notifying engineering urgently; and (5) rely on the central telemetry monitor or intercom—never an open door—for alarm audibility.
+:::
 
-Alveolar flooding occurs due:
+::: {.callout-tip title="Case 2 — Catastrophic Extubation During Cramped Open-Bay Proning" collapse="true"}
+**Vignette:** A 46-year-old woman with severe influenza ARDS ($\text{PaO}_2/\text{FiO}_2 = 105\text{ mmHg}$) is ordered for 16-hour prone ventilation in a 6-bed open-bay ICU where her headboard sits $20\text{ cm}$ from the headwall and a portable dialysis machine crowds the right side. Three nurses attempt the turn without pulling the bed forward. Midway through the roll, the ventilator circuit snags on the fixed headwall bracket, pulling the endotracheal tube out $6\text{ cm}$ into the hypopharynx; $\text{SpO}_2$ plummets to $68\%$.
 
-- pulmonary edema, pulmonary edema further caused by:
-  - elevated pulmonary microvascular pressures (heart failure or fluid overload) or
-  - ARDS (low pressure pulmonary edema), defined as: acute onset ($\le$ 1 week) of bilateral opacities on chest imaging that are not fully explained by cardiac failure or fluid overload and ventilation perfusion mismatch, and shunt physiology that require positive end-expiratory pressure (PEEP)
-- lung injury
-- pneumonia
-- alveolar hemorrhage
+**Environmental & Operational Synthesis:** This sentinel event was engineered by spatial neglect rather than nursing incompetence. A $20\text{ cm}$ headwall gap physically prevented an airway operator from standing at the head of the bed to stabilize the ETT, while un-cleared lateral equipment and un-routed tubing created a mechanical snag point. **Corrective protocol:** Never order or start proning without a joint MD--RN pre-proning spatial time-out: roll the bed $\ge 100\text{ cm}$ away from the headwall, clear lateral machines and retract curtains temporarily, assign $4\text{--}6$ staff with one clinician exclusively controlling the ETT at the head, disconnect non-essential anterior cables, and verify slack along the longitudinal pivot axis before turning [@guerin_2013_proseva; @chawla_2020_icu].
+:::
 
-Type 1 RF occurs in sepsis, gastric aspiration, pneumonia, covid-19, near drowning, multiple blood transfusion & pancreatitis.
+::: {.callout-tip title="Case 3 — Split-AC Neutropenia Trap in a Regional HCU" collapse="true"}
+**Vignette:** A 34-year-old man with acute myeloid leukemia post-induction chemotherapy (ANC $80/\mu\text{L}$) is transferred to a district-hospital HCU for septic shock. Because the hospital has no dedicated PE room, he is placed in Bed 1—directly beneath a wall-mounted split AC whose louvered vent blows cold air ($19^\circ\text{C}$) across his face and chest. Over 48 hours, he develops worsening hypothermia ($35.1^\circ\text{C}$), intense shivering with lactate rising from $2.1$ to $4.3\text{ mmol/L}$, and five days later new halo-sign pulmonary nodules.
 
-###### General Treatment
+**Environmental & Operational Synthesis:** Standard split-AC units recirculate room air through coarse filters unable to capture *Aspergillus* spores and frequently harbor damp mold biofilms on cooling coils. Simultaneously, direct $19^\circ\text{C}$ convective airflow strips heat rapidly from a vasodilated septic host, triggering shivering-induced $\dot{V}\text{O}_2$ overload and lactic acidosis [@ashrae_170_2021; @marino]. **Corrective actions:** Relocate the neutropenic patient to an enclosed single room (or corner bed away from corridors and AC drafts), redirect louvers upward, raise ambient temperature to $23\text{--}24^\circ\text{C}$ with active warming blankets, place a dedicated portable HEPA air purifier beside the bed, and arrange urgent transfer to a tertiary center with positive-pressure terminal-HEPA PE capability.
+:::
 
-- Mechanical ventilation. Mechanical ventilation with high tidal volume (12 ml/kg ideal body weight) traditionally further injured the lung due to repeated alveoli overdistention and stretching. This is called ventilator induced volutrauma and even induce ARDS in patients without ARDS initialy. many studies point toward low tidal volume (6 ml/kg ideal body weight) improve survival.
+::: {.callout-tip title="Case 4 — Alarm Fatigue Masking True Ventricular Tachycardia" collapse="true"}
+**Vignette:** During a busy night shift in a 10-bed medical ICU, Bed 4 (a 68-year-old man with chronic atrial fibrillation and mild COPD) triggers 42 audible alarms in 90 minutes from "ECG Lead Off," "HR High $>110\text{ bpm}$," and brief $\text{SpO}_2$ dips to $90\%$ whenever he shifts his hand. Irritated by the constant noise, a junior doctor drops the bedside monitor volume to minimum. Twenty minutes later, the patient develops sustained monomorphic ventricular tachycardia at $170\text{ bpm}$ with hypotension ($65/40\text{ mmHg}$), recognized only after a 3-minute delay when his nurse walks past.
 
-  reproduce Figure of Preassure volume relathionsip!!!
+**Environmental & Operational Synthesis:** Turning down alarm volume to cope with nuisance chimes is a classic Joint Commission sentinel-event mechanism [@tjc_sentinel_2013; @cvach_2012]. Every contributing trigger in Bed 4 was preventable via the AACN alarm-hygiene bundle: pre-shift skin preparation and fresh ECG electrodes would have stopped the lead-off artifact; co-rounded individualized limits (e.g., HR upper bound $135\text{ bpm}$ for controlled chronic AF, $\text{SpO}_2$ low limit $88\%$ with a $12\text{-second}$ delay for COPD) would have silenced $>70\%$ of non-actionable alerts while keeping lethal arrhythmia alarms loud, clear, and immediately actionable [@aacn_alarm_2018].
+:::
 
-- Prone positioning
+::: {.callout-tip title="Case 5 — Blackout Switchover Lag and Missed AVF Visual Cue" collapse="true"}
+**Vignette:** During a torrential tropical thunderstorm, municipal power fails and the hospital backup generator takes 22 seconds to engage. In Bed 7 (a 61-year-old hemodialysis patient with septic shock on norepinephrine $0.3\ \mu\text{g/kg/min}$), the ventilator stays on via its red UPS outlet, but the syringe pump—plugged into a white non-UPS wall socket—shuts off because its internal battery is dead. While scrambling in dim emergency lighting to restart vasopressors, an on-call resident places an automatic NIBP cuff cycling every 3 minutes on the patient's left forearm, overlooking a mature brachiocephalic AV fistula because no headwall limb-restriction placard was posted.
 
-- Low CVP or low PCWP or fluid conservatice approach fluid conservative management to maintain low CVP or PCWP associated with fewer days with mechanical ventilation than fluid liberal approach in patients that who have been resuscitated from shock.
+**Environmental & Operational Synthesis:** Two system failures converged: improper electrical tiering (critical vasoactive infusion outside a red UPS socket + uninspected dead pump battery) and absent bedside visual cues. **System fix:** Enforce shift-start verification that ventilators, vasopressor pumps, and monitors occupy red UPS-backed sockets exclusively; test internal pump batteries during biomedical preventive maintenance; and mandate bold, high-contrast headwall visual cue placards plus a colored wristband flagging AVF limb restrictions so high-stress emergencies never destroy a dialysis patient's lifeline [@chawla_2020_icu].
+:::
 
-##### Type 2 Respiratory Failure: Hypercapnic Respiratory Failure
+### 10-Domain ICU Environmental & Nursing-Operations Safety Checklist
 
-It is a consequence of alveolar hypoventilation and the results from inability to eliminate CO2 effectively. The cause categorized into:
+1. **Spatial Clearance:** Verify $\ge 85\text{--}122\text{ cm}$ head access (or mobile brake readiness), $\ge 122\text{--}152\text{ cm}$ lateral zones, and an unobstructed full-width foot corridor before any procedure or proning [@fgi_2022].
+2. **Visual Sightlines:** Confirm direct nurse-station or decentralized-pod visibility (curtains/blinds open except during active personal care) [@sccm_design_2024].
+3. **HVAC & Pressurization:** Log AIIR ($\le -2.5\text{ Pa}$, $12\text{ ACH}$) or PE ($\ge +2.5\text{ Pa}$, terminal HEPA) polarity every shift via manometer or closed-door tissue test; ban door props [@ashrae_170_2021].
+4. **Thermal & Humidity Control:** Maintain $21\text{--}24^\circ\text{C}$ ($26\text{--}30^\circ\text{C}$ burns/trauma) and $30\text{--}60\%$ RH; eliminate direct split-AC drafts and ventilator circuit rainout [@ashrae_170_2021; @marino].
+5. **Circadian Photobiology:** Maximize daytime natural/blue-enriched light ($07\text{:}00\text{--}19\text{:}00$, $>200\text{--}500\text{ EDI lx}$) and enforce nocturnal darkness ($22\text{:}00\text{--}07\text{:}00$, $\le 1\text{ EDI lx}$ ambient + amber task lamps) [@cie_s026_2018].
+6. **Alarm Hygiene:** Perform daily ECG skin prep/electrode change, co-sign individualized HR/$\text{SpO}_2$/MAP limits with $11\text{--}14\text{ s}$ $\text{SpO}_2$ delay, and never mute critical alarm volume [@aacn_alarm_2018].
+7. **Line & Drain Architecture:** Support ventilator circuits on articulating arms, separate labeled high-alert vasopressor lines, and keep WSD/Foley tubing kink-free and clipped to the bed frame (never side rails) [@chawla_2020_icu].
+8. **Ocular, Skin, & Fall Protection:** Lubricate/tape eyelids in sedated patients, maintain $2\text{-hourly}$ pressure offloading, keep beds lowest/locked with $\le 3$ rails, and arm bed-exit alarms when RASS $\ge 0$ [@npiap_2019].
+9. **UPS & Emergency Backup:** Confirm ventilator, critical pumps, and monitor on red UPS sockets; keep Ambu bag with PEEP valve, suction, and backup $\text{O}_2$ cylinder immediately accessible [@chawla_2020_icu].
+10. **Headwall Visual Cues & Co-Rounding:** Perform eyes-on MD--RN verification of Allergies, Airway, Isolation, Limb/AVF restrictions, and Code status at every shift ISBAR handoff [@pronovost_2003_goals; @vincent_2005_fasthug].
 
-- impaired CNS drive to breathe ("wont breathe") Cause: drug overdose, brainstem injury, sleep-disordered breathing, severe hypothyroidism
+### Board-Style Single-Best-Answer (SBA) Review Questions
 
-- reduced strength or impaired neuromuscular function in respiratory systems ("cant breathe") cause: impaired neuromuscular transmission (eg. myasthenia gravis, Guillain-Barre syndrome, amyotrophic lateral sclerosis) or respiratory muscle weakness (eg. myopathy, electrolye problem, fatigue)
+**Question 1.** An ICU design committee is reviewing architectural blueprints for a new 12-bed adult critical care unit under FGI baseline hospital standards. The architect shows a $200\text{ sq ft}$ ($18.58\text{ m}^2$) single-bed room with $5\text{ ft}$ ($152.4\text{ cm}$) clearance on the transfer side and $4\text{ ft}$ ($121.9\text{ cm}$) on the non-transfer side, but places a built-in cabinetry counter protruding into the foot corners so that the $5\text{ ft}$ foot clearance exists only directly in front of the $1.0\text{ m}$ mattress width. Which regulatory assessment is most accurate?
 
-- increased load on respiratory system ("cant breathe") cause:
+A. The blueprint passes FGI compliance because total clear floor area meets $200\text{ sq ft}$.
+B. The blueprint fails FGI compliance because the $5\text{ ft}$ foot clearance must span the combined width of the bed plus both lateral clearance zones.
+C. The blueprint passes provided a ceiling-mounted patient hoist is installed above the bed.
+D. The blueprint fails only if the room is designated as a bariatric ICU suite.
+E. The blueprint passes because cabinetry is classified as movable clinical furniture.
 
-  - increased resistive load eg. brochospasm
+::: {.callout-note title="Answer & Explanation — Question 1" collapse="true"}
+**Correct Answer: B.** Under formal FGI interpretations of critical care room clearances, the mandatory $5\text{ ft}$ ($152.4\text{ cm}$) foot-of-bed clearance cannot be a narrow strip restricted to the bed frame width; it must extend across the full combined width of the bed and both lateral clearance zones so code carts, portable X-ray units, ultrasound machines, and staff can maneuver cleanly around the foot corners [@fgi_2022].
 
-  - reduced lung compliance eg. alveolar edema, atelectasis, intrinsip PEEP
+- **A is incorrect:** Meeting the $200\text{ sq ft}$ minimum floor area does not excuse failing fixed clearance dimensions.
+- **C is incorrect:** An overhead ceiling hoist improves safe bariatric lifting but does not replace floor-level foot-corner maneuvering clearances.
+- **D is incorrect:** Full-width $5\text{ ft}$ foot clearance applies to standard adult ICU rooms, not exclusively bariatric rooms (which require even larger clearances).
+- **E is incorrect:** Built-in cabinetry is a permanent architectural obstruction; only movable carts and chairs are excluded from fixed clearance measurements.
+:::
 
-  - reduced chest wall compliance eg. pneumothorax, pleural effusion, abdominal distention
+**Question 2.** A hospital administrator proposes installing manual wall-mounted "Positive/Negative Flip Switches" in two newly built ICU isolation rooms so that the same room can be switched from an Airborne Infection Isolation Room (AIIR) for MDR-TB today to a Protective Environment (PE) room for an allogeneic HSCT recipient tomorrow. According to ANSI/ASHRAE/ASHE Standard 170-2021, how should the ICU medical director respond?
 
-  - increased minute ventilation requirements eg. pulmoanry embolus with increased dead space fraction, sepsis
+A. Approve the design provided staff document the switch position at every shift handover.
+B. Approve the design only if total ventilation reaches $12\text{ ACH}$ with MERV 14 supply filters.
+C. Reject reversible airflow switches because ASHRAE 170 explicitly prohibits switching controls between AIIR and PE modes; build dedicated rooms or a fixed-cascade Combination AII/PE suite with an anteroom.
+D. Approve the design if the room is purged for $30\text{ minutes}$ between patients before flipping polarity.
+E. Approve the design as long as the room maintains $\Delta P$ between $-1.0\text{ Pa}$ and $+1.0\text{ Pa}$.
 
-###### general Treatment
+::: {.callout-note title="Answer & Explanation — Question 2" collapse="true"}
+**Correct Answer: C.** ANSI/ASHRAE/ASHE Standard 170 explicitly prohibits reversible airflow switching controls designed to flip a room between AIIR and PE functions because mechanical damper failure, human error, and contaminated return ductwork create severe cross-infection hazards [@ashrae_170_2021]. Hospitals requiring dual capability for immunocompromised hosts with airborne infections must engineer a dedicated Combination AII/PE suite with a pressure-cascade anteroom and terminal HEPA filtration.
 
-Principal: reversing the underlying cause(s). Non-invasive ventilation (NIV) with positive pressure ventilation with tight fitting mask or nasal mask (avoidance of intubation) may stabilize these patients. It tested extensively in exacerbation of COPD. Contraindication for NIV include hemodynamic instability, inability to protect airway, respiratory arrests, significant airway secretions, significant aspiration risk.
+- **A is incorrect:** Administrative documentation cannot override an explicit engineering prohibition against reversible switches.
+- **B is incorrect:** PE rooms require terminal HEPA filtration ($99.97\%$ at $0.3\ \mu\text{m}$), not merely MERV 14, and reversible controls remain prohibited regardless of ACH.
+- **D is incorrect:** Air purging does not resolve duct contamination or switch-failure risks prohibited by Standard 170.
+- **E is incorrect:** Both AIIR ($\le -2.5\text{ Pa}$) and PE ($\ge +2.5\text{ Pa}$) require at least $2.5\text{ Pa}$ ($0.01\text{ in. w.g.}$) differential pressure, not $\pm 1.0\text{ Pa}$.
+:::
 
-##### Type 3 Respiratory Failure: Lung Atelectasis
+**Question 3.** An airborne isolation room ($V = 60\text{ m}^3$) housing a patient with measles has an exhaust airflow of $Q_e = 720\text{ m}^3/\text{h}$ and a supply airflow of $Q_s = 600\text{ m}^3/\text{h}$. After the patient is discharged, assuming ideal perfect air mixing ($K = 1$, where $-\ln(0.01) \approx 4.61$), approximately how long is required to achieve $99\%$ airborne contaminant clearance before housekeeping enters without N95 protection?
 
-The primary cause is lung atelectasis. It is common in perioperaticve period, this form is also called perioperative respiratory failure. Post general anesthesia, there are decrease in functional residual capacity lead to collapse of dependent lung units.
+A. $10\text{ minutes}$
+B. $15\text{ minutes}$
+C. $23\text{ minutes}$
+D. $46\text{ minutes}$
+E. $69\text{ minutes}$
 
-###### general treatment
+::: {.callout-note title="Answer & Explanation — Question 3" collapse="true"}
+**Correct Answer: C.** First calculate total ACH using the larger (exhaust) volumetric flow: $\text{ACH} = Q_e / V = 720 / 60 = 12\text{ h}^{-1}$ (meeting the ASHRAE 170 AIIR standard, with $120\text{ m}^3/\text{h}$ net inward transfer air confirming negative pressure). Ideal $99\%$ removal time ($K = 1$) is $t_{99} = \frac{4.605}{12} \times 60 = 23.0\text{ minutes}$ [@cdc_env_2003; @ashrae_170_2021]. (Note: In real-world rooms with imperfect mixing $K = 2$, staff would wait $\sim 46\text{ minutes}$, which is why the question explicitly specified ideal mixing $K = 1$.)
 
-treatment include: frequent positional changes, chest physiotherapy, upright positioning, control of incisional/or abdominal pain.
+- **A and B are incorrect:** Both substantially underestimate the exponential washout time at $12\text{ ACH}$.
+- **D is incorrect:** $46\text{ minutes}$ corresponds to $K = 2$ (real-world mixing) or $6\text{ ACH}$ ideal mixing, not $12\text{ ACH}$ with $K = 1$.
+- **E is incorrect:** $69\text{ minutes}$ corresponds to $99.9\%$ clearance at $6\text{ ACH}$ ideal mixing (or $K = 3$ at $12\text{ ACH}$).
+:::
 
-##### Type 4 Respiratory Failure: Metabolic Demands
+**Question 4.** A 62-year-old mechanically ventilated man recovering from septic shock develops fluctuating nighttime agitation and daytime somnolence despite avoidance of benzodiazepines. An environmental audit measures daytime eye-level light at $90\text{ melanopic EDI lx}$ (windowless bay) and nocturnal lighting at $65\text{ melanopic EDI lx}$ from overhead cool-white fluorescent tubes left on for nursing charting. Which intervention best aligns with CIE S 026 photobiological standards to restore circadian entrainment?
 
-Most often due to hypoperfusion of respiratory muscles in patients in shock. Normally, respiratory muscle consume \< 5% total cardiac outpur (CO) and oxygen delivery. Patients in shock oftern experience respiratory distress due to pulmonary edema (eg. in cardiogenic shock), lactic acidosis and anemia. In these conditions, up to 40% CO distributed to respiratory muscle.
-
-###### General Treatment
-
-Endotrachea intubation & mechanical ventilation allow blood redistributed to vital organ and reverse the underlying cause.
-
-#### Mechanical Ventilation
-
-mechanical ventialtion is used to assist or replace sponstaneus breathung. Its application of high oxygen content + positive pressure. Primary indication is **acute respiratory** failure which there are two basic types: 1. hypoxemic and 2. hypercarbic. *Hypoexemic* present when arterial O2 saturation \<90% despite increased inspired O2 fraction due to ventilation perfusion mismatch or shunting. *Hypercarbic* characterized by elevated arterial CO2 (usually \>50 mmHg) resulting from conditions that decrease minute ventilation or increased physiologic dead space.
-
-##### Types of Mechanical Ventilation
-
-there are two types of MV: noninvasive ventilation (NIV) and invasive (conventional MV)
-
-###### Noninvasive ventilation
-
-NIV: effective in acute and chronic respiratory failure with fewer complication (pneumonia & tracheolaringeal trauma). NIV provided by tight fitting mask, a nasal mask similar to taht used for sleep apnea. It is especially effective in COPD. Modes used are bilevel positive airway pressure (BiPAP) or pressure support ventilation (PSV). Both used positive pressure during inspiration and expiration, althouhg lower in expiration. Trial showed: COPD exacerbation ph 7,25 - 7,35 associated with good outcomes, for ph \<7,25 the failure increase with decreasing ph. patient with ph \>7,35 NIV is not better than conventional treatment (controlled O2, systemic glucocorticoid, bronchodilator and antibiotics).
-
-THe used of NIV in other respiratory failure is limited, and in some conditions contraindicated (cardiac arrest, respiratory arrest, decreased consciousness, GI bleeding, hemodynamic instability, MI, facial trauma, upper airway obstruction, inability to clear secretion), and may delay life saving measure. Reduced respiratory rate, decreased the use of accesory muscle (scalene, sternomastoid and intercostal) are good clinical indicator of improvement. ABG should be evaluated hours after NIV initiation, if no improvement it may need a conventional MV
-
-###### Invasive Ventilation (Conventional MV)
-
-Intubation (cuffed tibed inserted to trachea) to allow conditioned (warmed, oxygenated, humidified) gas delivered to the airways.
-
-Principles of MV: optimize oxygenation while avoiding ventilator-induced lung injury due to overstretch and collapse/re-recruitment (protective ventilatory strategy)
-
-##### Modes of Ventilation
-
-modes are the manner in which breaths are triggered, cycled and limited. - trigger: inspiratory effort or time based signal - cycle : refers to the factors that determine the end of inspiration (volume, pressure and time cycling) - limiting factors are operator-specified values: airway pressure.
-
-Most patient ventilated with assist-control, intermittent mandatory ventilation, PSV.
-
-###### Assist control ventilation
-
-Assist control (ACMV) is the most widely used. Used in initiation of MV. trigger: initiated by patient inspiratory effort, if none detected, by specified time signal. cycle: pressure or volume cycle. limit: specified tidal-volume, RR defined by patients rate or backup rate.
-
-problem: auto-peep might occurs if dynamic hyperinflation due to high RR happens.
-
-###### Intermittent Mandatory Ventilation
-
-Most commmon modes: SIMV trigger: set mandatory breath, between each mandatory breath patient can breath spontaneously. in SIMV, mandatory breath delivered in syncrony with patients breath.if patient fail to initiate a breath, the machine give fixed volume and reset its timer for next breath. cycle: defined volume, limit:
-
-difference with ACMV: only the a preset number of breath are ventilator-assisted. SIMV allowd patients with intact respiratory drive to exercise inspiratory msucles between assisted breath, useful for supporting and weaning intubation. problem: difficult to use in tacypnea, due to expiration attemp during ventilator inspiratory cycle. The pressure increase, and may abort the inspiration and thus lower tidal volume. In contrast, for tachypnea represent of metabocl or respiratory acidosis, change in ACMV will increase minute ventilation and help normalize pH
-
-###### Pressure-support Ventilation
-
-trigger: patient breath cycle: flow, isnpiration is terminated when airflow fall below a certain level. limit: pressure
-
-provides graded asistence and differs from the other two in that the operator set the pressure level to augment every spontaneous breath. The level of pressure is adjusted by observing the patiens RR.
-
-###### Pressure-Control Ventilation (PCV)
-
-useful to limit peak pressure, in patients with preexisting barotreauma or post htoracic surgery.
-
-trigger: time cycle: time, limit: pressure
-
-minute ventilation is altered through RR and pressure control.
-
-###### Continous Positive Airway Pressure (CPAP)
-
-All ventilation occurs through the patients spontaneus efforts. The machine provide fresh gas to the circuit and set constant pressure.
-
-##### Protective Ventilatory Strategy
-
-Whatever the modes of MV, the principles:
-
-1.  Set target tidal volume close to 6 ml/kg of ideal body weight
-2.  Prevent plateu pressure exceed 30 cm H~2~O
-3.  Use the lowest possible FIO~2~ to keep SaO~2~ $\ge$ 90%
-4.  Adjust the PEEP to maintain alveolar patency while preventing overdistention and closure/reopening.
-
-##### Maintenance for mechanical Ventilated patients
-
-**Respiratory System Mechanics**
-
-Peak airway pressure dtermined by two variable: airway resistance and respiratory system compliance. At the end of inspiration, there are transient pause of inspiratory flow, the pressure called plateu pressure. Plateu pressure determined by respiratory system compliance. During volume controlled ventilation, the difference peak airway pressure (airway + respiratory system) and plateu pressure (respiratory system) provides a quantitative assesment of airway resistance. Patients with increased airway resistence typically have increased peak airway pressures and abnormally high gradients between peak and plateu airway pressure (\> 10 - 15 cmH~2~O) at a constant inspiratory flow rate of 1 L/s(shown in figure @fig-airwayresistance. Normally, respiratory system compliance is \~ 100 ml/cmH~2~O, divided by the lungs and chest wall. Pathophysiologic process decrease wall compliance such as pleural effusion, pneumothorax & increase abdominal girth. Lung compliance decreased by pneumonia, pulmonary edema, alveolar hemorrhae, interstitial lung disease, or auto PEEP. Auto-PEEP occurs when there is insufficient time for emptying of alveoli before the next inspiratory cycle, thus alveoli failed to decompress fully and remains positive pressure at all phase of respiration. Theis phenomenon results most commonly from obstruction of distal airways such as Asthma or COPD.
-
-![Graph Illustration taken from harrison](Airway_resistance.png){#fig-airwayresistance}
-
-Patients frequently require sedatives & analgetics.
-
-###### Analgesics
-
-Opieates is the mainstay of mechanicaly ventilated patients
-
-###### Sedatives
-
-After pain adequately controlled, sedation needed for anxiolysis, treatment of subjective dyspnea, reduction of autonomic hyperactiviy, reduction of total O2 consumption. Nonbenzodiazepin are preffered because benzodiazepin associated with increased delirium and worse patients outcome.
-
-Amnesia could be achieved with propofol or benzodiazepine such lorazepam or midazolam.
-
-###### Neuromuscular Blocking Agents
-
-Patients with ventilatory dyssyncrony despite optimal sedation may needed paralytics agents. Wathout for prolonged weakness, a myopathy known as the postparalytics syndrome. Thus, neuromuscular blocking is the last agent, only in patients which fail to achieve ventilator syncrony with aggresive sedation. Remember, neuromuscular blocking agent do not results in pharmacological paralysis without altering mental status, thus sedative is almost always required for amnesia.
-
-##### Ventilator Weaning and Extubation
-
-Recognition of patients readyness to be liberated from mechanical ventilation is important. Screening conducted daily, criteria:
-
-1.  Stable oxygenation (Pao~2~ / Fio~2~ \> 200 and PEEP $\le$ 5 cm H~2~O)
-2.  Cough and Airway Reflexes Intact
-3.  No Vasopressor administered
-4.  No Sedatives adminsitered
-
-if all requirement passed, patient should undergi a spontaneous breathing trial (SBT), if sedative still administered, patients could also undergo spontaneous awakening trial (SAT.
-
-SAT/SBT trial consist of a period of breathing through endotracheal tube with little or without ventilator support (CPAP 1-5 cmH~2~O with or without low-level pressure support (PSV) and open T-piece breahing system) for 30 - 120 minutes. SBT Failure or should be stopped if:
-
-1.  RR \>35 min for \>5 min
-2.  O~2~ saturation \<90%
-3.  HR \> 140x/min or a 20% increase or decrease from baseline
-4.  SBP \<90 mmHg or \>180 mmHg
-5.  Increased anxiety or diaphoresis
-
-if none of these events occured, patients should considered for an extubation trial. Despite these carefull criteria, 10% patients develop respiratory distress after extubation and may require resumption of mechanical ventilation and reintubation.
-
-Once patients determined that able to breath spontaneously, then proceeed to remove the artificial airway which should be undertaken only when it is patients showed the ability to protect airway, able to cough and clear secretions, alert enough to follow commands. If reintubation is deemed difficult if required, evaluation with cuff-leak test is supported by evidence. If possibility of post-extubation stridor, administration of systemic steoroid should be given.
-
-#### Prolonged MV and Tracheostomy
-
-5-13 % patients with MV will go on to require prolonged MV (\>21 days). It is important to decide whether and when to perform a trachoestomy. Tracheostomy is though to be more comfortable, require less sedation, and provide a more secure airway and reduce weaning time.
-
-In general, if a need of MV for \>10-14 days, a tracheostomy would be indicated.
-
-##### Maintenance for mechanical Ventilated patients
-
-**Respiratory System Mechanics**
-
-Peak airway pressure dtermined by two variable: airway resistance and respiratory system compliance. At the end of inspiration, there are transient pause of inspiratory flow, the pressure called plateu pressure. Plateu pressure determined by respiratory system compliance. During volume controlled ventilation, the difference peak airway pressure (airway + respiratory system) and plateu pressure (respiratory system) provides a quantitative assesment of airway resistance. Patients with increased airway resistence typically have increased peak airway pressures and abnormally high gradients between peak and plateu airway pressure (\> 10 - 15 cmH~2~O) at a constant inspiratory flow rate of 1 L/s(shown in figure @fig-airwayresistance. Normally, respiratory system compliance is \~ 100 ml/cmH~2~O, divided by the lungs and chest wall. Pathophysiologic process decrease wall compliance such as pleural effusion, pneumothorax & increase abdominal girth. Lung compliance decreased by pneumonia, pulmonary edema, alveolar hemorrhae, interstitial lung disease, or auto PEEP. Auto-PEEP occurs when there is insufficient time for emptying of alveoli before the next inspiratory cycle, thus alveoli failed to decompress fully and remains positive pressure at all phase of respiration. Theis phenomenon results most commonly from obstruction of distal airways such as Asthma or COPD.
-
-![Graph Illustration taken from harrison](Airway_resistance.png)
-
-Patients frequently require sedatives & analgetics.
-
-###### Analgesics
-
-Opieates is the mainstay of mechanicaly ventilated patients
-
-###### Sedatives
-
-After pain adequately controlled, sedation needed for anxiolysis, treatment of subjective dyspnea, reduction of autonomic hyperactiviy, reduction of total O2 consumption. Nonbenzodiazepin are preffered because benzodiazepin associated with increased delirium and worse patients outcome.
-
-Amnesia could be achieved with propofol or benzodiazepine such lorazepam or midazolam.
-
-###### Neuromuscular Blocking Agents
-
-Patients with ventilatory dyssyncrony despite optimal sedation may needed paralytics agents. Wathout for prolonged weakness, a myopathy known as the postparalytics syndrome. Thus, neuromuscular blocking is the last agent, only in patients which fail to achieve ventilator syncrony with aggresive sedation. Remember, neuromuscular blocking agent do not results in pharmacological paralysis without altering mental status, thus sedative is almost always required for amnesia.
-
-##### Ventilator Weaning and Extubation
-
-Recognition of patients readyness to be liberated from mechanical ventilation is important. Screening conducted daily, criteria:
-
-1.  Stable oxygenation (Pao~2~ / Fio~2~ \> 200 and PEEP $\le$ 5 cm H~2~O)
-2.  Cough and Airway Reflexes Intact
-3.  No Vasopressor administered
-4.  No Sedatives adminsitered
-
-if all requirement passed, patient should undergi a spontaneous breathing trial (SBT), if sedative still administered, patients could also undergo spontaneous awakening trial (SAT.
-
-SAT/SBT trial consist of a period of breathing throung endotracheal tube without ventilator support (CPAP 5 cmH~2~O with or without low-level pressure support and open T-piece breahing system) for 30 - 120 minutes. SBT Failure or should be stopped if:
-
-1.  RR \>35 min for \>5 min
-2.  O~2~ saturation \<90%
-3.  HR \> 140x/min or a 20% increase or decrease from baseline
-4.  SBP \<90 mmHg or \>180 mmHg
-5.  Increased anxiety or diaphoresis
-
-if none of these events occured, patients should considered for an extubation trial. Despite these carefull criteria, 10% patients develop respiratory distress after extubation and may require resumption of mechanical ventilation and reintubation.
-
-### Multiorgan system failure
-
-Multiorgan system failure, defined by the simultaneous presence of physiologic dysfunction and/or failure of two or more organs. Organ failure, no matter how it is defined must persist beyond 24 hours.
-
-## Specific Critical illness
-
-### Acute Respiratory Distress Syndrome (ARDS)
-
-ARDS is clinical syndrome of **severe dyspnea** of rapid onset, **hypoxemia**, and **diffuse pulmonary infiltrates** leading to respiratory failures.
-
-### Diagnostic Criteria for ARDS
-
-```{r}
-#| echo: false
-#| message: false
-
-ards <- read_sheet("https://docs.google.com/spreadsheets/d/1X1v0OOdzwSVROfs8C8JMvcjdi0EUFy9cQGwfcwFLuqE/edit#gid=0", sheet = 2)
-
-ards_tbl <- 
-  gt(ards)
-
-ards_tbl
-```
-
-ddx: - cardiogenic pulmonary edema - bilateral pneumonia - alveolar hemorrhage
-
-### Epidemiology
-
-Estimated incidence: 60/100.000 population.
-
-#### Etiology
-
-ARDS can be caused by diffuse lung injury from many medical and surgical disorders. It may be direct (on the lung) or indirect (extrapulmoner including thoracic structure). The most case (\>80%) are caused by pneumonia and sepsis. Then, gastric aspiration, trauma, multiple transfusiion, pancreatitis, and drug overdose. Traumatic cause include pulmonary contusion, multiple bone fractures, chest trauma/flail chest. The risk increase with predisposing medical condition.
-
-#### Pathophysiology
-
-Natural history of ARDS divided into 3 phases - exudative, proliferative, and fibrotic.
-
-##### Exudative Phase
-
-This phase encompases the first 7 days after precipitating ARDS risk factor. The alveolar capillary endhotelial cells and type 1 pneumocytes injured, loss of tight alveolar barrier to fluid and macromolecules. Edema fluid contain protein accumulates in the interstitial and alveolar spaces. Proinflamatory cytokines increase followed by leukocytes recruitment. The leaked plasma condensed and agrreagte in the air spaces + cellular debris + dysfunctional surfactant to form hyaline membran whorls.
-
-Alveolar edema predominantly involves dependent portions of the lung with diminished aeration. Large lung diminished aeration cause decrease lung compliance. Alteration in alveolar spaces are exacerbated by microvascular occlusion leading to reduced perfusion and pulmonary hypertension. it also cause intrapulmonary shunting and hypoxemia, leading to dyspnea.
-
-sign: - dyspnea, may leads to respiratory fatigue - chest radiograph reveals opacities resembling pulmonary edema. distinguishing featues from cardiogenic pulmonary edema are no cardiomegaly, no pleural effusin, or no pulmonary vascular redistribution. - laboratory finding indicative of the underlying disoder.
-
-##### Proliferative Phase
-
-phase day 7 to 21. May showed an improvement, including weaning of mechanical ventilation. It may shows some degree of lung repair, reduced alveolar exudates, and shift to lymphocytes predominant infiltrat, increased surfactant.
-
-sign: - improvement in symtoms, but still dyspnea - tachypnea - hypoxemia
-
-##### Fibrotic Phase
-
-Phase 3-4 weeks after lung injury. Many patients may recover, but some enter a fibrotic phase. The exudate convert to extensive alveolar duct and interstitial fibrosis. desctruction of acinar architecture leads to emphysema like changes (bullae), and may also develop microvascular occlusion and pulmonary hypertension.
-
-#### Treatment
-
-##### General Principles
-
-Emphasize on treatment of the Critical ill
-
-1.  treatment of underlying cause
-2.  minimization of unnecessary procedures
-3.  standardized bundle care
-4.  promt recognition of nosocomial infections
-5.  adequte nutrition
-
-```{r}
-#| label: fig-ardsalgorithm
-#| fig-cap: "ARDS Algorithm"
-#| fig-cap-location: bottom
-#| fig-align: center
-#| fig-width: 4
-
-DiagrammeR::grViz("
-      digraph ards {
-      
-      graph[layout = dot, rankdir = TB, fontsize = 10]
-      
-      node[shape = rectangle]
-      
-      a [label = 'Initiate volume/pressure limited ventilation, (TV <= 6 ml/kg; Plateu pressure <= 30 cmH20, RR <= 35)']
-      b [label = 'Oxygenate, (FiO2 <= 0.6; SpO2 88-95%)']
-      c [label = 'Minimize acidosis (ph => 7.3; RR < 35)']
-      d [label = 'Diuresis (MAP => 65; avoid hypoperfusion)']
-      
-      a -> b -> c -> d
-      
-      
-      }
-")
-```
-
-##### Mechanical Ventilation
-
-Patient meeting criteria ARDS frequently become respiratory fatigues, so it requires mechanical ventilation.
-
-###### Minimize ventilator induced lung injury
-
-Mechanical ventilatio (MV) can save lifes, but also can aggravate lung injury due to volutrauma and atelectrauma. Volutrauma can occurs due to overdistention of alveoli due to effort to inflate the consolited lungs thus damaging the still functioning alveoli.
-
-- **Low tidal volume 6ml/kg predicted body weight are better than coenventional 12 ml/kg bodyweight.**
-- lower airway pressure, plateu pressure $\le$ 30 cm H~2~O.
-- RR $\le$ 35
-
-###### Minimize atelectrauma
-
-In presence of fluid and loss of surfactant, PEEP is required to prevent atelectasis. PEEP is adjusted to minimize FIO~2~ while able to provide adequate PaO~2~ without causing alveolar overdistention. Follow table of PEEP-FiO~2~ combinations from ARDS Network trial.
-
-other technique includes **recruitment manuever**, that transiently increase PEEP to high levels to recruit ateletatic lung can increase oxygenation, but a mortality benefit has not been established.
-
-###### Prone positioning
-
-It improves survival.
-
-##### Fluid Management
-
-increased pulmonary vascular permeability leading to interstitial and alveolar edema fluid rich in protein is a centra features of ARDS. impaired vascular integrity augments the normal increase in extravascular lung water. Thus keeping low left atrial filling pressure could minimize pulmonary edema. Fluid restriction and diuretics should be an important aspect of ARDS management, limited only by hypotension and hypoperfusion.
-
-##### Neuromuscular blockage
-
-Sedation alone may not adequate for ventilator syncrony. Selective use of neuromuscular blockage for ventilator syncrony could improves survival.
-
-##### Glucocorticoids
-
-Current evidence does not support the routine use of glucocorticoids.
-
-#### Prognosis
-
-extrapulmonary organ failures and sepsis counts \> 80% of deaths. Risk factor for reduced survival are age (\>60 yo), preexistin organ dysfunction. Patients who survives despite prolonged respiratory failures and dependent on MV may recover within 6 months.
-
-### Approach to Circulatory Shock
-
-shock is the clinical condition of organ dysfuntion resulting from imbalance between celular oxygen supply and demand. Shock is reversible in early state, but if left untreated leads to multisystem organ dysfunction and death.
-
-#### Pathophysiology of Shock
-
-The cellular oxygen imbalance most commonly related to impaired oxygen delivery in the setting circulatory failure. - shock may also occurs in the setting of failure oxygen utilization (cyanide poisoning) - and state of increased oxygen demand.
-
-In the setting of inadequate oxygen supply, the cell cannot maintain aerobic metabolism, thus forced into anaerobic metabolism and produce lactate and less ATP. Less ATP supply impaired cell ability to maintain hemeostasis such as maintaining N/K pump. Celular pump failure cause influx of calcium and leads to activation of phospolipases and protease, causing cellular swelling and death. In addition, hypoxia cause leakage of intracellular contents to the extracellular space, activating inflamatory cascasdes.
-
-Oxygen delivery influenced by two major components, namely Cardiac Output (CO) and arterial oxygen content (CaO~2~.
-
-DO~2~ = CO x CaO~2~, major determinants of CO are HR and SV
-
-DO~2~ = (HR x SV) x CaO~2~, major determinants of SV are preload, afterload (SVR), and cardiac contractility. thus
-
-SV \~ (Preload x Contractility)/SVR
-
-Preload refees to myocardical fibers lenght before contraction (LV-EDV). Contractility refers to the ability of the ventricile to contract independent of preload and afterload. SVR represent afterload, force that ventricle must overcome to send the blood out of the cardiac cambers.
-
-The CaO~2~ is composed of oxygen carried by convection with hemoglobin and oxygen dissolved in blood,
-
-CaO~2~ = (Hb x 1,39 x SaO~2~) + (PaO~2~ x 0,03)
-
-A disease process that affects these variables (HR, preload, contractility, SVR, SaO2, or Hb) has potential to reduce DO~2~.
-
-#### Classification of Shock
-
-Four major shock types are distributive, cardiogenic, hypovolemic, and obstrictive. Each has unique hemodynamics profile.
-
-##### Distributive Shock
-
-Distributive shock is condition of reduced O~2~ delivery where the primary physiologic distubance is **reduction in SVR**. There are **increase of CO** as a compensatory effort. CVP and PCWP reduced. The most common etiology is sepsis. Sepsis is life-threatening organ dysfunction due to dysregulated host response to infection. If accompanied by persistent hypotension despite adequate fluid resuscitation and needed vasopressor support, it is called septic shock. Other medical cause : Anaphylaxis (IgE mediated vasodilatation after exposure to allergen), pancreatitis, severe burns, liver failure. There almost 35% extravasation of circulating blood volume within 10 minutes. Patiens with severe brain or spinal cord injury may have a reduction in SVR due to disruption of autonomic pathways and blood pooling in venous system. Other cause is adrenal insuficiency due to chronic steroid use, medication , malignancy, adrenal hemmorhage, infection or autoimune. Acute stress condition, created deficit in steroid, and cause vasodilatation as well as aldosteron deficiency-mediated hypovolemia.
-
-##### Cardiogenic Shock
-
-Cardiogenic shock is characterized by reduced O~2~ delivery related to a reduction in CO owing to a primary cardiac problem. There are compensatory response as an increase in SVR. If left ventricle is dysfunction, there will be increased PCWP, and if right ventricle is will present as increased CVP. SV may reduced due to reduced contractility (MI, Cardiomyopathies, myocarditis), valvular disease, or due to alteration in HR (bradiaritmia and tachyarithmia)
-
-##### Hypovolemic Shock
-
-Hypovolemic shock encompasses disease that reduce CO and DO~2~ via a reduction in preload. There is elevation is SVR and low CVP-PCWP. Most common cause is hemmorhage followed by fluid loss from diarhea or vomiting, diuresis, skin damage.
-
-##### Obstructive Shock
-
-Obstructive shock is reduced O~2~ delivery related to reduced CO because impairment in blood flow, both inflow and outflow, in extracardiac pulmonary vascular or other mechanical process. Inflow obstruction Etiology: tension pneumothorax, cardiac tamponade, restrictive pericarditis. Outflow obstruction etiology: pulmonary embolism, venous air embolis, fat embolism or aortic dissection.
-
-UGD =\> hypovolemic (30,8%) \> septic (27,2%) \> distributive non septic (23,4%) \> cardiogenic (14%) \>\>\>\> obstructiove shock (0,9%). ICU =\> Shock predominates )62%) \>\> Hypovolemic (16%) \~ cardiogenic shock (15%) \>\>\> obstructive shock (2%).
-
-Mortality rate: cardiogenic \~ septic \> hypovolemic
-
-#### Stages of Shock
-
-There are 3, preshock, shock and irreversible shock. Body utilize variety of physiologic response to counter initial insult. There no overt sign of organ dysfunction. Lab: slight elevation of creatine or troponin or mild elevation of lactate. If host compensatory mechanism are not enough, organ dysfuction occurs and irreversible Shock ensued.
-
-#### Evaluation of the patient with Shock
-
-early recongition is paramount important to reverse the stages of shock. Anamnesis to find the cause. Physical examination to identify circulatory failure (hypotension SBP \<90 mmHG, or MAP \< 65 mmHg) and sign of organ dysfunction. Check urine output. Finding: High CO shock: warm peripherals, CRT \<2 S, large pulse pressure (LOW DBP). Low CO shock: delayed CRT, cool extremities, weak pulses.
-
-Increased instravasular filling pressure and JVP (cardiogenic, obstrctive shock)
-
-**Shock Index** : defined as the HR/SBP with normal SI 0,5 - 0,7
-
-Lab test: - Lactate - Renal function - liver function - cardiac enzymes - CBC - Hemostatic index - UL - PP test if needed - ECG - CXR - POCUS (RUSH, ACES, SESAME protocol)
-
-#### Initial Treatment of Shock
-
-##### Initiate treatment for circulatory shock.
-
-Find venous access and invasive monitoring if needed
-
-##### Volume Resuscitation
-
-The physiologic goal of volume resuscitation is to move the patient to the **nonpreload-dependent portion of the Starling curve**. Most patients with any of the four shock types will benefit from an increase in intra-vascular volume. suspected septic shock, a minimum of 30 mL/kg is recommended by the Surviving Sepsis Campaign. While the need for volume resuscitation is most apparent for patients with distributive or hypovolemic shock, even patients with cardiogenic shock may benefit from cautious volume replacement. In these patients, there should be a careful assessment of volume status prior to volume administration.
-
-Volume resuscitation will begin with **crystalloid**. In patients with hypovolemic shock due to ongoing hemorrhage, volume replacement with packed red blood cells is warranted. In cases of massive transfusion, platelets and fresh frozen plasma should be provided to offset the dilution of these components during volume replacement. Because hemoglobin is a key determinant of CaO2, **red cell administration may be a part of volume replacement even without hemorrhage in order to optimize oxygen delivery if hemoglobin content is \<7 g/dL.**
-
-Assessment of intravascular volume status (and the adequacy of volume resuscitation) begins with the physical examination. The **passive leg raise (PLR) test can predict responsiveness to additional intravenous fluid (IVF) by providing the patient with an endogenous volume bolus.** While the patient is resting in a semirecumbent position at a 45° angle, the bed is placed in Trendelenburg position such that the patient's head becomes horizontal and the legs are extended at a 45° angle. There is then an immediate (within 1 min) assessment of changes in CO (or pulse pressure variation as a surrogate). It is important to emphasize that one does not merely look for changes in blood pressure; if the shock patient is mechanically ventilated there is the option of looking at changes in **SV variation (or pulse pressure variation)** during the respiratory cycle to assess volume responsiveness. A \>12% SV variation suggests a volume-responsive state. This measurement requires that the patient be in a volume cycle mode of ventilation, without breath-to-breath variations in intrathoracic pressure and without arrhythmias.
-
-There is also increased use of echocardiography to assist in determination of intravascular fluid status, with a variety of static and dynamic variables The most commonly used parameters to assess adequacy of volume resuscitation are inferior vena cava (IVC) diameter and IVC collapse. Alternatively, serial assessments of LV function can be performed while volume is being administered. Placement of a pulmonary artery catheter (PAC) is another tool for assessment of volume status. This more invasive measure involves placement of the PAC into the central venous circulation and through the right heart. Ports in the PAC (Swan-Ganz catheter) allow for direct measurement of CVP, pulmonary artery (PA), and PCWPs. The PCWP is used as a surrogate for LA pressure.
-
-##### Vasopresor and Inotropic Support
-
-If hypotension and inadequate tissue perfusion persist, then vasopressor and inotropic support should be initiated. **The use of vasopressors and inotropes must be tailored to the primary physiologic disturbance.**
-
-In distributive shock, the aim is to increase the SVR. **Norepinephrine is the first-choice vasopressor**, with potent α1 and β1 adrenergic effects. The α1 causes vasoconstriction while β1 has positive inotropic and chronotropic effects. At high doses, epinephrine has a similar profile (at lower doses the β effects predominate) but is associated with tachyarrhythmia, myocardial ischemia, decreased splanchnic blood flow, pulmonary hypertension, and acidosis. In distributive shock, vasopressin deficiency may be present. Vasopressin acts on the vasopressin receptor to reverse vasodilation and redistribute flow to the splanchnic circulation. **Dopamine does not have a role as a first-line agent in distributive shock.**
-
-For patients with **cardiogenic shock, dobutamine is the first-line agent**; it is a synthetic catecholamine with primarily β-mediated effects and minimal α adrenergic effects. The β1 effect is manifest in increased inotropy and the β2 effect leads to vasodilation with decreased afterload; it can be used with norepinephrine in patients with mixed distributive and cardiogenic shock.
-
-##### Oxygenation and Ventilation Support
-
-Supplemental oxygen should be initiated and titrated to maintain SpO2 of 92--95%. patients may require intuvation and MV for two reason:
-
-1.  primary pulmonary process or related to LV dysfunction and elevations of PCWP. For patients with all types of shock, there can be development of ARDS and subsequent V/Q mismatch and shunt.
-
-2.  high minute ventilatory needs to compensate for metabolic acidosis. As shock progresses, they may not be able to maintain adequate respiratory compensation.
-
-It is important to provide ventilation with lung-protective strategies focused on low tidal volume ventilation and optimization of positive end-expiratory pressure to minimize ventilator-induced lung injury.
-
-##### Antibiotics
-
-For patients presenting with undifferentiated shock, if the diagnosis of septic shock is being entertained, then broad-spectrum antibiotics should be administered after obtaining appropriate cultures. While it is ideal to initiate antibiotics after appropriate cultures, the inability to obtain cultures should not delay the start of treatment
-
-##### Other specific treatment for specific etiology
-
-The initial evaluation (history, physical examination, and diagnostic testing) may have identified an etiology of shock that requires urgent lifesaving intervention in addition to the initial treatment steps out- lined above.
-
-### Sepsis
-
-### Cardiogenic Shock and Pulmonary edema
-
-### Cardiac Arrest
-
-### Neurological Critical illness
-
-## Important Calculation
-
-### Airway & Ventilation
-
-### Circulation
-
-#### Oxygen Delivery
-
-Oxygen delivery (DO~2~ or QO~2~) is a function of cardiac output and the content of O~2~ in the arterial blood (CaO~2~). CaO~2~ is determined by HB concenctration, arterial HB saturation, and dissolved O~2~ disolved in plasma (not bound to HB). Equation provided at @eq-delivery-oxygen. Nearly all oxygen delivered to the tissue is bound to HB. Disolved O2 are negligible.
-
-Arterial oxygen content (CaO~2~) normally around 21.16 mL/dL, while the mixed venous blood (VO~2~) is 15.76 mL/dL, thus normal tissue extraction is around 25%. Reduced VO~2~ may results from inadequate CO, reduced HB or reduced SaO~2~. Abnormally high VO~2~ may be caused by fever, agitation, shivering and thyrotoxicosis.
-
-$$
-QO_2 = \text{Cardiac Output} \text{ (dL/min)} \times (1.39 \times \text{HB concentration} \times \text{HB\% Saturation} + 0.0031 \times PaO_2)
-$$ {#eq-delivery-oxygen}
-
-$$
-QO_2 = 50 \text{ dL/min} \times (1.39 \times 15 \text{g/dL} \times 100\% + 0.0031 \times 100)
-$$ 
-
-$$
-QO_2 = 50 \text{ dL/min} \times 21.6 \text{mL O2 per dL blood or CaO2} = 1058 \text{ mL O2 per min}
-$$
+A. Keep constant dim lighting of $50\text{ lx}$ over 24 hours to avoid jarring visual transitions.
+B. Deliver blue-enriched daytime vertical light ($>200\text{--}500\text{ melanopic EDI lx}$, $07\text{:}00\text{--}19\text{:}00$), taper below $10\text{ lx}$ pre-sleep, and enforce $\le 1\text{ melanopic EDI lx}$ overnight using localized amber ($<2200\text{ K}$) task lamps for essential care.
+C. Install bright blue-white LED task lamps ($6500\text{ K}$) above the headboard at night so nurses can inspect skin perfusion accurately.
+D. Measure horizontal desk photopic lux only, targeting $150\text{ lx}$ continuously during both day and night shifts.
+E. Administer high-dose haloperidol nightly while maintaining overhead fluorescent lights to improve patient visual orientation.
+
+::: {.callout-note title="Answer & Explanation — Question 4" collapse="true"}
+**Correct Answer: B.** Intrinsically photosensitive retinal ganglion cells (ipRGCs) expressing melanopsin exhibit peak sensitivity around $480\text{ nm}$ (blue spectrum) and regulate the suprachiasmatic nucleus [@cie_s026_2018; @luetz_2016]. Restoring circadian amplitude requires high biological day--night contrast: $>200\text{--}500\text{ melanopic EDI lx}$ during daytime, blue-depleted sunset dimming ($<10\text{ lx}$ for $3\text{ hours}$ pre-sleep), and $\le 1\text{ melanopic EDI lx}$ ambient darkness overnight with localized amber ($<2200\text{ K}$) task lamps ($\le 10\text{ EDI lx}$ at eye level) for essential tasks [@cie_s026_2018].
+
+- **A is incorrect:** Constant $50\text{ lx}$ lighting flattens the circadian zeitgeber—too dim by day to entrain the SCN and bright enough at night to suppress melatonin.
+- **C is incorrect:** Nocturnal $6500\text{ K}$ blue-enriched light maximally suppresses pineal melatonin and worsens delirium.
+- **D is incorrect:** Horizontal photopic lux ignores vertical eye-plane ipRGC spectral weighting and leaves nocturnal circadian disruption uncorrected.
+- **E is incorrect:** Routine haloperidol does not prevent ICU delirium and keeping nocturnal fluorescents on perpetuates sleep disruption.
+:::
+
+**Question 5.** A 14-bed Indonesian tertiary ICU audits its central telemetry logs and discovers an average of $280\text{ audible alarms/bed/day}$, of which $93\%$ are non-actionable; $55\%$ of all alarms are "ECG Lead Off" and motion-artifact pulse oximetry alerts. Which initial bundled intervention is supported by the strongest AACN evidence for reducing total alarm volume without compromising patient safety?
+
+A. Permanently lower bedside monitor speaker volume to $20\%$ during night shifts.
+B. Disable all $\text{SpO}_2$ low-saturation alarms and rely exclusively on arterial blood gas checks every 6 hours.
+C. Institute daily ECG skin preparation with fresh electrode replacement, co-round individualized HR/$\text{SpO}_2$ limits (e.g., $\text{SpO}_2$ $89\%$), and enable an $11\text{--}14\text{-second}$ $\text{SpO}_2$ alarm delay.
+D. Route all ventricular tachycardia and asystole alarms directly to biomedical engineering technicians first.
+E. Tighten default adult heart-rate alarm bounds from $50\text{--}130\text{ bpm}$ to $60\text{--}100\text{ bpm}$ to catch deterioration earlier.
+
+::: {.callout-note title="Answer & Explanation — Question 5" collapse="true"}
+**Correct Answer: C.** Under AACN Practice Alerts, proper skin preparation with daily ECG electrode replacement (Evidence B) reduces total monitor alarm frequency by roughly $50\%$, while rationalizing default limits ($\text{SpO}_2$ $89\%$, adult HR $50\text{--}130\text{ bpm}$) and applying an $11\text{--}14\text{-second}$ oximetry delay eliminates $57\%\text{--}70\%$ of transient false-positive $\text{SpO}_2$ alarms without missing true clinical hypoxemia [@aacn_alarm_2018; @cvach_2012].
+
+- **A is incorrect:** Lowering critical alarm volume below audible thresholds is a leading cause of alarm-related sentinel deaths [@tjc_sentinel_2013].
+- **B is incorrect:** Disabling continuous pulse oximetry exposes patients to lethal unrecognized hypoxemia between intermittent ABGs.
+- **D is incorrect:** Only *technical* maintenance alerts (low battery, lead fault) should be routed to biomedical technicians; life-threatening clinical arrhythmias must go immediately to bedside clinicians.
+- **E is incorrect:** Narrowing HR limits to $60\text{--}100\text{ bpm}$ dramatically explodes non-actionable alarm volume and accelerates alarm fatigue.
+:::
+
+**Question 6.** A 55-year-old man with $35\%$ total body surface area (TBSA) flame burns is admitted to an ICU room regulated at $20^\circ\text{C}$ and $25\%$ relative humidity. Within 4 hours, his bladder temperature drops to $34.8^\circ\text{C}$, he develops diffuse oozing from venipuncture sites, and his ventilatory requirement climbs sharply. Which environmental adjustment addresses the root engineering cause?
+
+A. Lower room temperature to $18^\circ\text{C}$ and increase airflow velocity to suppress wound bacterial growth.
+B. Maintain positive-pressure terminal HEPA ventilation, elevate ambient room temperature to $26\text{--}30^\circ\text{C}$ with active warming, and control relative humidity within $40\text{--}60\%$.
+C. Convert the room to negative pressure ($-2.5\text{ Pa}$) and reduce humidity to $15\%$ to dry the burn eschar.
+D. Keep room temperature at $20^\circ\text{C}$ and infuse room-temperature crystalloids rapidly to support blood pressure.
+E. Place an unscreened oscillating standing fan beside the bed to improve air circulation.
+
+::: {.callout-note title="Answer & Explanation — Question 6" collapse="true"}
+**Correct Answer: B.** Patients with extensive burns lose the epidermal barrier, causing massive evaporative and radiative heat loss; cold ambient temperatures ($20^\circ\text{C}$) and dry air ($25\%$ RH) precipitate hypothermia, hypothermic coagulopathy ($<34\text{--}35^\circ\text{C}$), and hypermetabolic shivering [@marino]. ASHRAE 170 mandates positive pressure, terminal HEPA filtration, and individual humidity control ($40\text{--}60\%$ RH) for burn ICUs, paired clinically with elevated ambient room temperatures ($26\text{--}30^\circ\text{C}$) and warmed IV fluids [@ashrae_170_2021].
+
+- **A is incorrect:** Cooling the room and increasing air velocity intensifies convective heat loss and worsens hypothermia and coagulopathy.
+- **C is incorrect:** Burn wounds require protective *positive* pressure to block environmental pathogens, and $15\%$ RH causes severe evaporative heat and water loss.
+- **D is incorrect:** Infusing room-temperature ($20\text{--}21^\circ\text{C}$) fluids accelerates core cooling rather than restoring normothermia [@marino].
+- **E is incorrect:** Unscreened oscillating fans increase convective cooling and aerosolize floor/environmental dust spores onto open burn wounds.
+:::
+
+**Question 7.** A 74-year-old man with resolving pneumonia and hyperactive ICU delirium (RASS $+2$) is non-intubated and repeatedly attempts to climb out of bed during the night shift. Which bed-environment configuration provides the safest fall-prevention strategy?
+
+A. Raise all four full-length side rails and elevate the bed height so the patient is discouraged from stepping down.
+B. Keep the bed locked at its lowest vertical height, raise two or three side rails (leaving an egress gap), activate the bed-exit pressure alarm, and utilize direct nursing sightlines/perimeter family reorientation.
+C. Apply bilateral wrist and ankle leather restraints routinely as first-line nocturnal fall prophylaxis.
+D. Move the patient to an enclosed corner room farthest from the nursing station to minimize noise.
+E. Hang the patient's Foley catheter bag securely on the upper movable side rail so it stays within the patient's line of sight.
+
+::: {.callout-note title="Answer & Explanation — Question 7" collapse="true"}
+**Correct Answer: B.** Keeping the bed at its lowest locked height minimizes impact energy if an egress occurs, leaving at least one rail down prevents a delirious patient from climbing over a four-rail barricade (or becoming fatally entrapped between rails), and arming the bed-exit alarm paired with direct visual sightlines and family presence significantly lowers fall incidence [@ulrich_2008_ebd; @chawla_2020_icu].
+
+- **A is incorrect:** Four raised side rails on a high bed create a dangerous climb-over hazard and fatal entrapment risk.
+- **C is incorrect:** Physical restraints worsen agitation and delirium and are reserved strictly as a last resort when immediate line/airway self-harm cannot be prevented otherwise [@chawla_2020_icu].
+- **D is incorrect:** Removing a high-risk patient from direct nursing sightlines increases undetected falls and adverse outcomes [@sccm_design_2024].
+- **E is incorrect:** Clipping a urinary bag to a movable side rail causes painful urethral traction whenever the rail is lowered and promotes retrograde reflux when elevated above bladder level.
+:::
+
+**Question 8.** During morning co-rounding in an Indonesian HCU that relies on wall-mounted split air conditioners, a resident notices condensation water dripping steadily from a ceiling diffuser onto a bedside central-line dressing trolley and pooling heavily inside an intubated patient's ventilator circuit. The wall hygrometer reads $78\%$ RH at $19.5^\circ\text{C}$. What is the primary engineering mechanism and immediate corrective action?
+
+A. Normal tropical indoor air quality; wipe the trolley with dry gauze and proceed with line dressing.
+B. Room relative humidity exceeds the $60\%$ ASHRAE ceiling and cold $19.5^\circ\text{C}$ surfaces have fallen below the local dew point; raise thermostat to $22\text{--}24^\circ\text{C}$, close exterior corridor doors, deploy dehumidification, replace contaminated sterile supplies, and clear circuit water traps downward away from the airway.
+C. Lower the split AC to $16^\circ\text{C}$ to freeze moisture out of the room air faster.
+D. Elevate the ventilator circuit water trap above the endotracheal tube so gravity drains water back into the humidifier chamber.
+E. Turn off active heated humidification permanently on all intubated patients to eliminate circuit moisture.
+
+::: {.callout-note title="Answer & Explanation — Question 8" collapse="true"}
+**Correct Answer: B.** Running cooling units below $20\text{--}21^\circ\text{C}$ in humid tropical environments drives cold surfaces below the local dew point while RH exceeds the $60\%$ code ceiling, causing ceiling rainout onto sterile supplies, fungal (*Aspergillus*) proliferation, and heavy ventilator circuit condensation [@ashrae_170_2021]. Restoring $22\text{--}24^\circ\text{C}$ / $30\text{--}60\%$ RH, closing moisture-ingress doors, discarding wetted sterile packs, and draining circuit traps safely downward resolves the hazard.
+
+- **A is incorrect:** Condensation dripping onto sterile supplies compromises barrier integrity and risks CLABSI/fungal contamination.
+- **C is incorrect:** Lowering the setpoint to $16^\circ\text{C}$ drops surface temperatures even further below the dew point, worsening condensation and patient hypothermia.
+- **D is incorrect:** Elevating a water-filled circuit above the patient causes contaminated condensate to pour directly into the endotracheal tube, precipitating VAP and acute desaturation.
+- **E is incorrect:** Eliminating airway humidification altogether in intubated patients causes thick inspissated secretions and lethal ETT occlusion [@chawla_2020_icu].
+:::
+
+**Question 9.** A 59-year-old man on mechanical ventilation and norepinephrine infusion ($0.25\ \mu\text{g/kg/min}$) must be transported from the 3rd-floor ICU to the ground-floor CT scanner. Which pre-transport operational error poses the single highest risk of an immediate life-threatening complication during transit?
+
+A. Securing the transport ventilator and syringe pumps onto dedicated trolley mounting shelves rather than on top of the patient's mattress.
+B. Confirming full battery charge on all transport pumps and carrying a $100\%$ backup oxygen cylinder margin.
+C. Omitting continuous waveform capnography and allowing the endotracheal tube circuit to hang unsupported while placing two syringe pumps loosely between the patient's legs on the stretcher.
+D. Conducting physician-to-physician and nurse-to-nurse handover to verify the CT scanner is ready before leaving the ICU.
+E. Accompaniment by an airway-trained physician and an ICU nurse carrying emergency resuscitation drugs.
+
+::: {.callout-note title="Answer & Explanation — Question 9" collapse="true"}
+**Correct Answer: C.** Placing equipment loosely on top of the patient or mattress violates core transport safety: sudden elevator/trolley stops turn syringe pumps into dangerous projectiles and create unpredictable pulling forces on vascular lines, while an unsupported ETT circuit without continuous waveform capnography invites silent, unrecognized accidental extubation in noisy corridors [@chawla_2020_icu].
+
+- **A, B, D, and E are incorrect:** All four represent gold-standard intrahospital transport safety practices that actively prevent equipment projectiles, gas/battery depletion, prolonged corridor waiting, and unmanaged airway crises [@chawla_2020_icu].
+:::
+
+### Key Reference Synthesis
+
+| Citation Key | Domain Covered | Primary Take-Home for Bedside Practice |
+| :--- | :--- | :--- |
+| `@fgi_2022`, `@ihfg_icu_2023`, `@sccm_design_2024` | Spatial footprint, clearances, sightlines, bariatric suites | Enforce $360^\circ$ clearance ($\ge 85\text{--}122\text{ cm}$ head, $152\text{ cm}$ full-width foot), high-visibility sightlines, and ceiling booms/hoists |
+| `@ashrae_170_2021`, `@cdc_env_2003` | HVAC, ACH, AIIR ($-$) vs. PE ($+$), RH, filtration | Standard ICU $6\text{ ACH}$; AIIR $\le -2.5\text{ Pa}$ / $12\text{ ACH}$ exhaust; PE $\ge +2.5\text{ Pa}$ / HEPA; RH $30\text{--}60\%$; ban reversible switches |
+| `@cie_s026_2018`, `@luetz_2016`, `@weiss_2016` | Circadian lighting & melanopic EDI metrology | High day--night contrast ($>200\text{--}500\text{ lx}$ day vs. $\le 1\text{ lx}$ night + amber task lamps) lowers ICU delirium |
+| `@aacn_alarm_2018`, `@cvach_2012`, `@tjc_sentinel_2013` | Alarm fatigue & clinical engineering bundle | Daily ECG skin prep ($-50\%$ alarms) + personalized limits + $11\text{--}14\text{ s}$ $\text{SpO}_2$ delay ($-57\text{--}70\%$ false alerts) |
+| `@marino`, `@chawla_2020_icu`, `@guerin_2013_proseva` | Thermal physiology, proning ergonomics, transport, ISBAR | Prevent exposure cold stress/shivering, pre-clear bed space before proning, tier red UPS power, and co-round visual cues |
+
+: Key Reference Mapping for ICU Environment and Nursing-Led Operations. {#tbl-env-references .striped .hover tbl-colwidths="[26,28,46]"}
+
+::: {.callout-important title="Dual-Coding & Spaced-Repetition Anchor (24-Hour / 7-Day / 30-Day Recall)"}
+- **24-Hour Bedside Drill:** On your next ICU shift, physically walk around one intubated patient's bed and measure/estimate the four clearances, check which sockets are **red UPS**, read the **headwall visual cues** aloud with the bedside nurse, and verify whether the monitor's $\text{SpO}_2$ alarm delay and daily ECG electrode change are active.
+- **7-Day Calculation Recall:** Re-derive without looking: (1) AIIR vs. PE pressure thresholds ($\pm 2.5\text{ Pa}$ / $12\text{ ACH}$) and $99\%$ purge time ($t = 4.61 \times 60 / \text{ACH}$); (2) why a $19\text{--}20^\circ\text{C}$ split-AC draft causes both shivering $\dot{V}\text{O}_2$ surge and tropical dew-point rainout.
+- **30-Day System Integration:** Connect this physical-environment layer with your clinical subspecialty chapters—recognizing how spatial clutter causes proning extubation in ARDS, how non-HEPA split AC causes invasive aspergillosis in neutropenia, and how nocturnal fluorescent light sabotages PADIS delirium prevention [@kress_2014; @evans_2021; @marino; @harrison_2022; @PK_2018].
+:::

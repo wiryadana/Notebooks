@@ -1,765 +1,801 @@
-# Emergency & Intensive Care Medicine
+# Vascular Access Mastery in the ICU and Ward: Alternative Peripheral Veins (EJ & Ultrasound-Guided Deep Veins), Midlines, PICC, Central Venous Catheters (CVC), and Intraosseous Rescue {#sec-vascular-access-icu}
 
-## Approach to Critical Ill Patients
+::: {.callout-note title="Four Strategic Checkpoints Before Accessing Any Vein"}
+Before tying a tourniquet, uncapping a central-line kit, or ordering a PICC in the emergency department, general ward, or ICU, stop and run four life- and limb-saving gates:
 
-#### Assesment of illness severity
-
-Important for:
-
-::: {.callout-note title="Importance of Illness Severity Assessment"}
-- Resource allocation
-- Hospital administrative policies
-- Assess quality of care
+1. **MAGIC & KDOQI Kidney Gate:** Does your chosen catheter match the **infusate chemistry** ($\text{pH} < 5$ or $> 9$, osmolarity $> 600\text{--}900\text{ mOsm/L}$, vesicant/TPN/vasopressor), **planned duration** ($\le 5$ d PIV, 6--14 d Midline, $\ge 15$ d PICC, acute shock CVC, $> 30$ d Tunneled/Port), and **renal status**—strictly **AVOIDING PICCs and subclavian CVCs in CKD Stage G3b--G5 ($\text{eGFR} < 45\text{ mL/min/1.73 m}^2$)** to preserve future arteriovenous fistula veins [@chopra_2015_magic; @lok_2020]?
+2. **Poiseuille's Law Resuscitation Gate:** In massive hemorrhagic shock, have you resisted the myth that a standard 20-cm triple-lumen CVC infuses faster than peripheral access—recognizing that **two short 14G--16G PIVs (or an 8.5 Fr central introducer sheath)** deliver blood and crystalloids **3--6 times faster** than a triple-lumen CVC [@marino]?
+3. **Wire-In-Vein Before Dilator Gate:** During ultrasound-guided Seldinger CVC insertion, have you **visually confirmed the guidewire inside the venous lumen in both short- and long-axis ultrasound BEFORE advancing the stiff dilator**—and if an artery is ever inadvertently dilated/cannulated with a **$\ge 7\text{ Fr}$ catheter**, do you commit to **LEAVING IT IN PLACE** and calling Vascular Surgery / Interventional Radiology immediately [@saugel_2017_cvc; @guilbert_2008]?
+4. **DIVA & Rescue Clock Gate:** In a crashing, hypovolemic, or cardiac-arrest patient with difficult intravenous access (DIVA), have you enforced a strict **2-attempt / 90-second peripheral limit** before escalating decisively to **External Jugular (EJ), Ultrasound-Guided Deep Basilic PIV (with $\ge 50\%$ catheter intraluminal), or Proximal Humerus Intraosseous (IO) rescue** [@paxton_2009_io; @nickel_2024_ins]?
 :::
 
-::: {.callout-important title="Red Flag"}
-Patient with RR > 22/min, GCS Decreased, atau SBP < 100 mmHg has high mortality.
+Vascular access is the circulatory lifeline through which virtually every critical care intervention travels—yet poor device selection and flawed insertion geometry remain among the most common sources of preventable inpatient harm. Ordering a triple-lumen central venous catheter (CVC) simply because a patient has "bad veins" exposes them needlessly to pneumothorax, carotid trauma, and central line-associated bloodstream infection (CLABSI); conversely, delaying antibiotics or blood products for hours while stabbing an edematous dorsum of the hand ten times without reaching for ultrasound or an external jugular vein costs lives. Equally destructive is the silent long-term harm inflicted when a well-meaning ward team places a peripherally inserted central catheter (PICC) or subclavian CVC in a Stage G4 chronic kidney disease patient, scarring the very central veins required for a life-sustaining hemodialysis fistula two years later [@lok_2020; @chopra_2015_magic].
+
+Guided by the **Michigan Appropriateness Guide for Intravenous Catheters (MAGIC)** [@chopra_2015_magic], the **2024 Infusion Nurses Society (INS) Standards of Practice** [@nickel_2024_ins], the **3SITES randomized trial** [@parienti_2015_3sites], **Society of Hospital Medicine (SHM)** ultrasound guidelines [@franco_sadud_2019], and **KDOQI vessel-preservation mandates** [@lok_2020], this chapter equips the bedside internist and intensivist with complete operational mastery across the entire vascular-access spectrum: alternative peripheral veins (ultrasound-guided deep arm veins, external jugular, and saphenous rescue), midline catheters, PICCs, acute non-tunneled CVCs, rapid-infusion introducer sheaths, intraosseous rescue, and long-term ports. Dedicated dialysis catheter (CDL/tunneled hemodialysis) and peritoneal access protocols reside in the Nephrology procedures chapter (`nephrology/nephrology_bedside_procedures.qmd`), invasive pressure-transducer damping physics are detailed in `icu_multimodal_monitoring.qmd`, and multi-electrolyte Y-site chemical compatibility maps are covered in `critical_care_pharmacology.qmd`.
+
+---
+
+## Anatomical & Biophysical Foundations of Poiseuille Flow, Catheter-to-Vein Thrombosis Mechanics, and Ultrasound Needle-Tip Geometry {#sec-vascular-foundations}
+
+Every high-stakes decision in vascular access—from choosing a short 16G peripheral cannula over a triple-lumen CVC during gastrointestinal hemorrhage to rejecting a 5 Fr PICC in a 3 mm basilic vein—obeys elementary fluid mechanics and vascular anatomy.
+
+### Poiseuille's Law and the Resuscitation Flow Myth
+
+Laminar volumetric fluid flow ($Q$) through a cylindrical catheter obeys the **Hagen--Poiseuille equation**:
+
+$$Q = \frac{\pi \cdot \Delta P \cdot r^4}{8 \cdot \eta \cdot L}$$
+
+where $\Delta P$ is the driving pressure gradient (gravity height or a 300 mmHg pressure infuser bag), $r$ is the **internal luminal radius** raised to the **fourth power**, $\eta$ is fluid viscosity (packed red blood cells have far higher viscosity than normal saline unless diluted/warmed), and $L$ is the **catheter length** [@marino].
+
+Two clinical truths fall directly out of this single equation. First, because flow scales with $r^4$, doubling a catheter's internal radius multiplies flow **sixteen-fold**—making large-bore catheters non-negotiable in massive hemorrhage. Second, because flow is **inversely proportional to length ($1/L$)**, a **20-cm 16G distal lumen of a standard triple-lumen CVC** suffers more than four times the longitudinal resistance of a **4.5-cm 16G short peripheral IV**! In trauma or variceal hemorrhage, pausing active resuscitation to drape and insert a standard triple-lumen CVC to "run fluids faster" is a classic physiological blunder. True rapid central volume resuscitation requires an **8.5 Fr rapid-infusion introducer sheath (Cordis / MAC)** or **Rapid Infusion Catheter (RIC)**—short, wide single conduits capable of delivering 500--1,000 mL/min under pressure.
+
+### Chemical Phlebitis, Endothelial Dilution, and Catheter-to-Vein Thrombosis Mechanics
+
+Why can a 10% dextrose solution or high-concentration potassium chloride burn a forearm vein within an hour yet infuse painlessly through a central line for weeks? The answer lies in **hemodilution velocity**. Small superficial forearm veins carry blood at only **20--50 mL/min**; infusing solutions with extreme **$\text{pH} < 5.0$ or $> 9.0$** (such as vancomycin [pH ~2.8--4.5], amiodarone $> 2\text{ mg/mL}$, phenytoin [pH ~12]), **high osmolarity ($> 600\text{--}900\text{ mOsm/L}$)** (such as central total parenteral nutrition [TPN], 3% hypertonic saline, or concentrated KCl), or potent **vesicants/vasoconstrictors** dehydrates endothelial cells on contact, triggering sterile chemical phlebitis, thrombosis, and—upon extravasation—full-thickness ischemic tissue necrosis [@nickel_2024_ins]. By contrast, placing a central catheter tip at the **cavoatrial junction (CAJ)** delivers the infusate into a massive **1,500--2,000 mL/min** venous stream entering the right atrium, neutralizing pH and osmolarity within milliseconds.
+
+Simultaneously, introducing any catheter into an upper-extremity deep vein triggers **Virchow's triad**: endothelial puncture trauma, hypercoagulability of critical illness or malignancy, and **luminal flow stasis**. Experimental annular-flow modeling by Nifong and McDevitt demonstrated that an oversized PICC can choke native venous blood flow by **40--93%** [@nifong_2011]. Prospective cohort data confirm that keeping the **Catheter-to-Vein Ratio (CVR) $\le 45\%$** (and ideally $\le 33\%$ in cancer or ICU patients) slashes symptomatic upper-extremity deep vein thrombosis (UE-DVT) [@sharp_2015; @nickel_2024_ins]. Pairing proper CVR sizing with **Dawson's Zone Insertion Method (ZIM)**—entering the upper arm strictly in the middle-third **Green Zone** (7--14 cm above the medial epicondyle) rather than the elbow-flexing **Red Zone** (0--7 cm) or humid, bacteria-rich **Yellow Zone** (axilla, 14--21 cm)—minimizes both mechanical phlebitis and CLABSI [@dawson_2011_zim].
+
+### Ultrasound-Guided Deep PIV Pythagoras Geometry and Cavoatrial Junction Anatomy
+
+When ultrasound unlocks deep upper-arm veins (basilic or brachial veins lying 1.0--1.8 cm beneath the skin), clinicians frequently encounter an unexpected failure: a beautifully cannulated vein infiltrates within 30 minutes. **Right-triangle trigonometry explains why.** Approaching a vein at depth $d$ at a $45^\circ$ angle consumes $\frac{d}{\sin 45^\circ} = 1.41 \times d$ of catheter length *just crossing subcutaneous fat* before entering the vessel wall. If a standard 3.2-cm (1.25-inch) IV cannula enters a vein 1.5 cm deep, over **2.1 cm** lies outside the vein, leaving barely **1.1 cm** inside the lumen—one minor bicep contraction pulls the tip completely out into soft tissue! Prospective emergency medicine studies prove that **$\ge 50\%$ of total catheter length (and ideally $\ge 2.75\text{ cm}$)** must reside inside the venous lumen to achieve durable survival [@pandurangadu_2018].
+
+Finally, every central venous catheter (PICC or CVC) targets the **cavoatrial junction (CAJ)**—anatomically located on an upright or supine chest radiograph approximately **2 vertebral body units (3--4 cm) below the carina** [@godoy_2012b; @sigakis_2018]. Stopping too high in the upper SVC or brachiocephalic vein allows the catheter tip to abrade the lateral venous wall at an acute angle (raising DVT and vessel-erosion risk), whereas advancing too deeply into the right atrium or right ventricle provokes **ectopic arrhythmias** and rare, lethal **cardiac tamponade** from myocardial perforation.
+
+```{r}
+#| label: fig-poiseuille-flow
+#| fig-cap: "Poiseuille's Law bedside comparison of measured normal-saline gravity and 300-mmHg pressure-bag flow rates across common ED/ICU vascular access devices. Two short 14G--16G peripheral IVs vastly outperform the distal 16G and medial 18G lumens of a 20-cm triple-lumen CVC; central rapid volume resuscitation requires an 8.5 Fr introducer sheath (Cordis/MAC), while proximal humerus intraosseous (IO) access delivers rapid pressure-bag rescue flow."
+#| fig-width: 9.5
+#| fig-height: 4.5
+
+op <- par(no.readonly = TRUE)
+par(mar = c(5.6, 12.2, 3.4, 2.2), bg = "white", las = 1)
+
+devices <- c(
+  "22G Short PIV (2.5 cm)",
+  "20-cm CVC Medial (18G)",
+  "20-cm CVC Distal (16G)",
+  "20G Short PIV (3.2 cm)",
+  "Prox. Humerus IO (15G)",
+  "18G Short PIV (4.5 cm)",
+  "16G Short PIV (4.5 cm)",
+  "14G Short PIV (4.5 cm)",
+  "8.5 Fr Introducer (10 cm)"
+)
+
+grav_flow  <- c(35, 26, 52, 60, 15, 105, 180, 270, 420)
+press_flow <- c(70, 55, 110, 120, 105, 210, 340, 490, 820)
+
+mat_flow <- rbind(grav_flow, press_flow)
+cols_flow <- c("#4575B4", "#D73027")
+
+bp <- barplot(mat_flow, beside = TRUE, horiz = TRUE, names.arg = devices,
+              col = cols_flow, xlim = c(0, 960),
+              xlab = "Approximate Normal Saline Flow Rate (mL/min)",
+              main = "Poiseuille's Law in Action: Short Large-Bore PIV & Introducer vs. 20-cm CVC",
+              cex.main = 1.0, cex.names = 0.80, cex.lab = 0.90)
+
+grid(nx = NULL, ny = NA, col = "gray88", lty = 3)
+text(grav_flow + 12, bp[1, ], labels = paste0(grav_flow), cex = 0.68, adj = 0, col = "#1F4E79", font = 2)
+text(press_flow + 12, bp[2, ], labels = paste0(press_flow), cex = 0.68, adj = 0, col = "#8B0000", font = 2)
+
+legend("bottomright",
+       legend = c("Gravity Flow (1 m height)", "300 mmHg Pressure Bag"),
+       fill = cols_flow, bty = "o", bg = "white", cex = 0.80)
+
+par(op)
+```
+
+```{r}
+#| label: fig-magic-kdoqi-map
+#| fig-cap: "Two-dimensional vascular access selection map synthesizing MAGIC (Michigan Appropriateness Guide for Intravenous Catheters) and KDOQI CKD vein-preservation mandates. Device appropriateness shifts across expected therapy duration (x-axis) and infusate chemistry/acuity (y-axis). In CKD Stage G3b--G5 (eGFR <45 mL/min/1.73 m2), PICCs and subclavian CVCs are strictly avoided in favor of dorsal-hand PIVs or small-bore tunneled internal jugular catheters."
+#| fig-width: 9.5
+#| fig-height: 4.8
+
+op <- par(no.readonly = TRUE)
+par(mar = c(4.6, 8.8, 3.6, 1.4), bg = "white", las = 1)
+
+plot(0, 0, type = "n", xlim = c(0, 4), ylim = c(0, 4),
+     xaxt = "n", yaxt = "n", xlab = "Planned Duration of Intravenous Therapy",
+     ylab = "", main = "MAGIC & KDOQI Vascular Access Decision Matrix",
+     cex.main = 1.05, cex.lab = 0.92)
+
+axis(1, at = c(0.5, 1.5, 2.5, 3.5),
+     labels = c("<= 5 Days", "6 - 14 Days", "15 - 30 Days", ">= 31 Days"),
+     cex.axis = 0.84)
+axis(2, at = c(0.5, 1.5, 2.5, 3.5),
+     labels = c("Periph-Safe\n(Good Veins)",
+                "Periph-Safe\n(DIVA / Poor)",
+                "Vesicant / TPN\n(Stable Ward)",
+                "Shock / ICU /\nCKD G3b-G5*"),
+     cex.axis = 0.78)
+
+# Grid rectangles with color coding
+draw_cell <- function(x0, y0, col_bg, txt, txt_col = "black") {
+  rect(x0, y0, x0 + 1, y0 + 1, col = col_bg, border = "white", lwd = 2)
+  text(x0 + 0.5, y0 + 0.5, txt, cex = 0.74, font = 2, col = txt_col)
+}
+
+# Row 1: Periph-Safe Good Veins
+draw_cell(0, 0, "#D9F0D3", "Short PIV\n(Preferred)")
+draw_cell(1, 0, "#A6DBA0", "Midline or\nUS-PIV\n(Avoid PICC)")
+draw_cell(2, 0, "#C2E699", "Midline (<=4w)\nor PICC")
+draw_cell(3, 0, "#78C679", "PICC or\nTunneled CVC")
+
+# Row 2: Periph-Safe DIVA
+draw_cell(0, 1, "#E0F3F8", "US-Guided PIV\n(>=50% in vein)\nor EJ Rescue")
+draw_cell(1, 1, "#ABD9E9", "Midline Catheter\n(Preferred over\nPICC!)")
+draw_cell(2, 1, "#74ADD1", "PICC (4-5 Fr,\nCVR <=45%)")
+draw_cell(3, 1, "#4575B4", "PICC or\nTunneled / Port", "white")
+
+# Row 3: Vesicant / TPN Stable
+draw_cell(0, 2, "#FEE090", "Short CVC or\nPICC (if stable)\nNO Midline!")
+draw_cell(1, 2, "#FDAE61", "PICC (Stable)\nor Non-Tun CVC\nNO Midline!")
+draw_cell(2, 2, "#F46D43", "PICC (Single/\nDouble Lumen)\nCAJ Tip", "white")
+draw_cell(3, 2, "#D73027", "Tunneled CVC\nor Implanted\nPort-a-Cath", "white")
+
+# Row 4: Shock / ICU / CKD G3b-G5
+draw_cell(0, 3, "#FDE0EF", "2x 14-16G PIV / IO\n-> Non-Tun CVC\n(IJ #1; No PICC)")
+draw_cell(1, 3, "#F1B6DA", "Non-Tun CVC\n(IJ / Subclav)\n2.5x DVT if PICC")
+draw_cell(2, 3, "#DE77AE", "CKD G3b-G5:\nNO PICC / NO SC!\nTunneled IJ", "white")
+draw_cell(3, 3, "#C51B7D", "CKD G3b-G5:\nSmall-Bore\nTunneled IJ", "white")
+
+mtext("*KDOQI Hard Rule (eGFR <45): Avoid PICC, Midline, & Subclavian CVC; consult Nephrology.",
+      side = 3, line = 0.25, cex = 0.72, col = "#8E0152", font = 2)
+
+par(op)
+```
+
+---
+
+## Pre-Procedure Time-Out, Ultrasound Scanning, Reporting Templates, and Device-Selection Workflow {#sec-vascular-workflow}
+
+Systematic device selection prevents both under-access (delaying shock resuscitation) and over-access (placing unnecessary central lines). @fig-vascular-magic-overview outlines the master decision gate uniting emergency flow physiology, KDOQI kidney preservation, and MAGIC infusate/duration rules.
+
+```{mermaid}
+%%| label: fig-vascular-magic-overview
+%%| fig-cap: "Master vascular access decision chain combining emergency shock/arrest resuscitation triage, KDOQI CKD G3b--G5 vein protection, and MAGIC infusate-plus-duration device selection."
+flowchart LR
+  A["IV Access Needed"] --> B{"Shock / Arrest<br/>or Bleeding?"}
+  B -- "Yes: Rapid Flow" --> C["2x 14-16G PIV / EJ<br/>Fail >90s -> Prox<br/>Humerus IO / 8.5Fr"]
+  B -- "No: Planned" --> D{"CKD G3b-G5<br/>eGFR < 45?"}
+  D -- "Yes: Save Arm" --> E["Dorsal Hand PIV<br/>or Tunneled IJ<br/>NO PICC / NO SC!"]
+  D -- "No" --> F{"Vesicant/TPN or<br/>Duration > 14d?"}
+  F -- "No <=14d" --> G["Short PIV <=5d<br/>US-PIV / Midline<br/>6-14d"]
+  F -- "Yes" --> H["ICU -> Non-Tun CVC<br/>Stable -> PICC<br/>>30d -> Port/Tun"]
+```
+
+::: {.panel-tabset}
+
+### DIVA Peripheral & Peripheral Vasopressor Note
+
+```text
+================================================================================
+     DIFFICULT IV ACCESS (DIVA) & PERIPHERAL VASOPRESSOR SAFETY AUDIT NOTE
+================================================================================
+Date / Time   : ____/____/20____  ____:____ WITA   Operator: ___________________
+DIVA Trigger  : [ ] >=2 failed landmark PIVs  [ ] Obesity/Anasarca  [ ] IVDU
+CKD Check     : eGFR = _____ mL/min (If <45 -> avoid forearm cephalic/PICC!)
+
+ALTERNATIVE PERIPHERAL ROUTE SELECTED:
+  [ ] US-Guided Deep Upper Arm Vein: [ ] Basilic (#1) [ ] Cephalic [ ] Brachial
+      * Ultrasound Pre-Scan: Vein compressible [ ], Depth = ____ cm, ID = ____ mm
+      * Adjacent Brachial Artery & Median Nerve clearly mapped & avoided [ ]
+      * Catheter Used: ____ G, Length = ____ cm (Standard 4.5 cm vs. Long 6.4 cm)
+      * Intraluminal Length Audit: >=50% (>=2.75 cm) confirmed in lumen [ ]
+  [ ] External Jugular (EJ) Vein: [ ] R / [ ] L
+      * Positioning: 15-30 deg Trendelenburg + head turned contralateral + Valsalva
+      * Catheter: ____ G (16G-18G); brisk blood return, flush smooth, zero swelling
+  [ ] Great Saphenous (Medial Malleolus) — Short-term rescue (<24h), NO DM/PAD!
+
+PERIPHERAL NOREPINEPHRINE SHORT-TERM SAFETY PROTOCOL (IF INITIATED):
+  [ ] Proximal site (>=18G-20G antecubital or proximal forearm; NEVER hand/wrist)
+  [ ] Free-flowing blood aspiration confirmed prior to starting infusion
+  [ ] Concentration standard (<=16 mcg/mL); planned bridge duration <24 hours
+  [ ] Q1H nurse site inspection ordered (blanching, pain, coolness, swelling)
+  [ ] Extravasation rescue kit confirmed on unit (Phentolamine / 2% NTG ointment)
+================================================================================
+```
+
+### PICC & Midline Appropriateness (MAGIC/KDOQI) Note
+
+```text
+================================================================================
+        PICC & MIDLINE APPROPRIATENESS & ULTRASOUND INSERTION RECORD
+================================================================================
+Date / Time     : ____/____/20____  ____:____ WITA
+Device Ordered  : [ ] Midline (8-20 cm; Axillary tip — NON-CENTRAL!)
+                  [ ] PICC (Central CAJ tip) — Lumens: [ ] 1 (Preferred) [ ] 2
+MAGIC Checklist :
+  - Infusate: [ ] Peripherally compatible (pH 5-9, <600-900 mOsm/L)
+              [ ] Vesicant / TPN / Irritant (Midline CONTRAINDICATED -> PICC!)
+  - Planned Duration: [ ] 6-14 days (Midline preferred if compatible)
+                      [ ] >=15 days / OPAT / Chemo (PICC appropriate)
+  - KDOQI CKD Gate  : eGFR = _____ mL/min (>45 confirmed [ ]; if <45 -> STOP,
+                      consult Nephrology for small-bore tunneled IJ instead!)
+  - ICU Short-Dwell : Avoid PICC if critically ill & dwell <14d (2.5x DVT risk!)
+
+ULTRASOUND VESSEL MAPPING & ZONE INSERTION METHOD (ZIM):
+  - Vein Chosen : [ ] R / [ ] L Basilic (#1)  [ ] Brachial  [ ] Cephalic
+  - Entry Zone  : [ ] Green Zone (Middle third, 7-14 cm above medial epicondyle)
+  - CVR Audit   : Catheter Size = ____ Fr (OD = ____ mm) | Vein ID = ____ mm
+                  Calculated CVR = (OD / Vein ID) x 100 = _____ % (MUST be <=45%!)
+  - Sterility   : CHG 2%/70% alcohol + full maximal sterile barrier + US cover [ ]
+  - Tip Confirm : [ ] Midline: Tip below axillary fold (NOT subclavian!)
+                  [ ] PICC: Tip at Cavoatrial Junction (IC-ECG P-wave peak / CXR
+                      ~2 vertebral bodies below carina). Catheter secured [ ].
+================================================================================
+```
+
+### US-Guided Seldinger CVC Procedure Note
+
+```text
+================================================================================
+       PROCEDURE NOTE: ULTRASOUND-GUIDED CENTRAL VENOUS CATHETER (CVC)
+================================================================================
+Date / Time   : ____/____/20____  ____:____ WITA   Operator: ___________________
+Indication    : [ ] Vasopressors/Shock  [ ] TPN/Vesicants  [ ] Multi-lumen ICU
+                [ ] Rapid Volume (8.5 Fr Introducer — NOT triple-lumen!)
+Site (3SITES) : [ ] Right IJ (#1 General ICU — straight path, compressible)
+                [ ] Left IJ  [ ] Subclavian/Axillary (Lowest CLABSI; NO CKD!)
+                [ ] Femoral (Arrest/Orthopnea/Severe Coagulopathy; short-term)
+Coagulation   : Plt ____/uL | INR ____ (SIR/SHM: safe w/o FFP/Plt if Plt >=20k
+                & cirrhosis rebalanced hemostasis or INR <=3.0 under US!)
+
+MAXIMAL STERILE BARRIER & SELDINGER SAFETY GATES:
+  - Prep & Drape: 2% CHG in 70% alcohol (dry), cap, mask, sterile gown, gloves,
+                  full-body sterile drape, sterile US probe sleeve + sterile gel.
+  - Position    : 15-deg Trendelenburg (IJ/SC — air embolism prevention), head
+                  turned <30-45 deg contralaterally (minimize carotid overlap).
+  - Real-Time US: Vein compressible, non-thrombosed; dynamic needle-tip entry.
+  - CRITICAL GATE — WIRE IN VEIN CONFIRMED ON US BEFORE DILATOR:
+                  [ ] Short-Axis ("target sign") AND [ ] Long-Axis ("railroad")
+                  venous guidewire position verified BEFORE skin dilation!
+  - Wire Control: Operator NEVER released guidewire tail; entire wire intact [ ]
+  - Depth (Peres): Catheter (7 Fr / 8.5 Fr) secured at ____ cm at skin.
+  - Lumen Check : Dark non-pulsatile venous blood aspirated & flushed in ALL
+                  lumens (Distal: CVP/Pressors | Medial: TPN | Proximal: Abx).
+  - Confirmation: Post-procedure CXR confirms tip at CAJ (~2 VBU below carina)
+                  and rules out pneumothorax [ ]. CHG dressing + date applied.
+================================================================================
+```
+
+### Emergency IO & CVC Mechanical Complication Rescue Note
+
+```text
+================================================================================
+     EMERGENCY INTRAOSSEOUS (IO) & CVC MECHANICAL COMPLICATION RESCUE NOTE
+================================================================================
+PART A — EMERGENCY INTRAOSSEOUS (IO) RESCUE (FAIL >=2 PIVs OR >90 SECONDS):
+  Site Selected : [ ] Proximal Humerus (#1 Adult — 3-sec central transit, 5 L/h!)
+                  [ ] Proximal Tibia (2 cm medial to tibial tuberosity)
+  Needle Size   : 15G ([ ] 45 mm Yellow-Humerus/Obese  [ ] 25 mm Blue-Tibia)
+  Verification  : >=1 black 5-mm mark visible above skin before drilling [ ];
+                  needle stands rigidly upright; marrow aspirated (optional).
+  MANDATORY FLOW PROTOCOL:
+    1. Conscious patient? Administer 2% preservative-free Lidocaine 20-40 mg IO
+       slowly over 2 min -> dwell 60 sec BEFORE flushing!
+    2. Rapid forceful 10 mL NS syringe bolus flush to clear medullary space [ ].
+    3. Connect 300 mmHg pressure infuser bag for fluids/blood.
+  Hard Dwell Limit: REMOVE within <=24 HOURS once definitive PIV/CVC placed!
+
+PART B — ACUTE CVC MECHANICAL COMPLICATION RESCUE:
+  [ ] INADVERTENT ARTERIAL CANNULATION (>=7 Fr Dilator/Catheter in Carotid/SC):
+      -> DO NOT REMOVE CATHETER BLINDLY! Cap/suture in place as temporary
+         tamponade, transduce pressure to confirm arterial waveform, call
+         Vascular Surgery / Interventional Radiology EMERGENTLY!
+  [ ] VENOUS AIR EMBOLISM (Sudden hypoxia, hypotension, "mill-wheel" murmur):
+      -> Occlude open hub immediately, 100% FiO2, place in DURANT POSITION
+         (Left Lateral Decubitus + Trendelenburg) to trap air in RV apex,
+         attempt aspiration via distal CVC lumen, support hemodynamics!
+  [ ] GUIDEWIRE ARRHYTHMIA (PVC/VT): Pulled wire back 3-5 cm -> rhythm resolved.
+  [ ] PNEUMOTHORAX: Lung US absent sliding + CXR -> urgent chest tube placed.
+================================================================================
+```
+
 :::
 
-Two most commonly used scoring systems:
+---
 
-1.  SOFA (Sequential Organ Failure Assessment)
+## Master Vascular Access Matrices: Alternative Peripheral Veins, Central/Rescue Devices, and Acute Complication Rescues {#sec-vascular-matrices}
 
-2.  APACHE (Acute Physiology and Chronic Health Evaluation)
+Mastering alternative peripheral trajectories (@tbl-alt-peripheral-veins) prevents needless central lines in DIVA patients, while comparing central and rescue devices head-to-head (@tbl-central-rescue-devices) aligns every catheter with 3SITES infection/thrombosis data [@parienti_2015_3sites] and MAGIC appropriateness criteria [@chopra_2015_magic]. @tbl-mech-complications serves as a rapid bedside rescue reference when mechanical crises strike.
 
+| Peripheral / Midline Site | Typical Depth & Required Catheter Length | Expected Flow Rate (Pressure) | Vesicant / Vasopressor Limits | Adjacent Anatomical Hazards | Ideal Clinical Role & Contraindications |
+| :--- | :--- | :--- | :--- | :--- | :--- |
+| **1. Standard Forearm / Hand Veins** | Superficial (0.2--0.5 cm); standard 2.5--4.5 cm (14G--22G) | 70--490 mL/min (14G--22G) | Compatible fluids only ($\text{pH}$ 5--9, $< 600\text{--}900$ mOsm/L); **NO vasopressors in hand/wrist** | Dorsal radial sensory nerve branches | First-line for $\le 5$ days; **dorsum of hand** preferred in CKD G3b--G5 to spare forearm cephalic vein [@lok_2020] |
+| **2. Antecubital Fossa (Median Cubital)** | Superficial (0.3--0.6 cm); standard 3.2--4.5 cm (16G--20G) | 120--340 mL/min | **Best peripheral bridge for short-term Norepinephrine ($< 24$ h)** if $\ge 18\text{--}20$G & Q1H checked [@tian_2020_pvaso] | Brachial artery & median nerve lie deeper; elbow flexion kinks cannula | Emergent resuscitation, CT contrast power injection, short-term vasopressor bridge (replace promptly if long stay) |
+| **3. US-Guided Deep Basilic Vein (#1 DIVA)** | Deep (0.8--1.8 cm); **MUST use 4.8--6.4 cm** (or pick $< 1.0$ cm depth if 4.5 cm!) | 120--210 mL/min (18G--20G) | Compatible infusions ($\le 5\text{--}14$ d); requires **$\ge 50\%$ ($\ge 2.75$ cm) intraluminal** [@pandurangadu_2018] | Medial antebrachial cutaneous nerve; **farthest from brachial artery** (safest deep arm vein!) | **#1 Ultrasound DIVA target** in obese, edematous, or chronic hospitalized patients |
+| **4. US-Guided Deep Brachial Vein** | Deep (1.2--2.0 cm); **6.4 cm extended-dwell** mandatory | 120--200 mL/min (18G--20G) | Compatible infusions only; higher extravasation risk if short cannula used | **Paired veins hug Brachial Artery & Median Nerve** — high arterial/nerve risk! | Backup US-DIVA target only when basilic & cephalic veins are absent or thrombosed |
+| **5. External Jugular (EJ) Vein** | Superficial (0.3--0.6 cm) over SCM; standard 3.2--4.5 cm (16G--18G) | 200--340 mL/min | Short-term emergent resuscitation / drugs ($< 24\text{--}48$ h); **do not force wire/catheter past clavicle valve** | Underlying carotid / IJV deeper; air embolism if patient sits upright | **High-speed Indonesian ED rescue** when limbs fail & no US/IO kit is immediately ready |
+| **6. Great Saphenous Vein (Medial Malleolus)** | Superficial anterior to medial malleolus; 3.2--4.5 cm (18G--20G) | 120--200 mL/min | Emergent rescue **$< 24\text{--}48$ hours ONLY**; **NO vesicants** | Saphenous nerve runs adjacent; **high thrombophlebitis & lower-limb DVT risk** | Last-resort peripheral rescue; **STRICTLY AVOID in diabetes, PAD, neuropathy, or foot ulcers** |
+| **7. Midline Catheter (8--20 cm)** | Upper arm Basilic/Brachial; **tip stops in AXILLARY vein (NON-CENTRAL!)** | 60--100 mL/min (3--5 Fr) | **Peripherally compatible ONLY**; **CONTRAINDICATED for TPN, vesicants, or prolonged pressors!** | Maintain **CVR $\le 45\%$**; avoid in CKD G3b--G5 [@chopra_2015_magic] | Optimal for **6--14 days** (up to 4 wk) of non-vesicant antibiotics / fluids with lower DVT/CLABSI than PICC [@swaminathan_2022] |
 
-As the current guideline, qSOFA not recommended as the main diagnostic tools.[^1]
+: Master Comparison of Alternative Peripheral Veins (DIVA Escalation) and Midline Catheters. {#tbl-alt-peripheral-veins .striped .hover tbl-colwidths="[16,17,13,18,18,18]"}
 
-[^1]: Sepsis-3 Guidelines, JAMA (2016).
+| Central / Rescue Device | Tip Location & Lumens | Dwell Window & Core Indications | 3SITES / Evidence Infection & Thrombosis Profile | Key Mechanical & Clinical Trade-Offs |
+| :--- | :--- | :--- | :--- | :--- |
+| **1. PICC (4--6 Fr, 45--55 cm)** | **CAJ** (central); 1--2 lumens (avoid 3-lumen 6 Fr!) | **$\ge 15$ days** to months; OPAT, TPN, vesicant chemo in **stable non-CKD** patients | **2.5x higher DVT risk than CVC in ICU ($< 14$ d)** [@chopra_2013_picc_dvt]; keep **CVR $\le 45\%$** & Green Zone entry | **FORBIDDEN in CKD G3b--G5 ($\text{eGFR} < 45$)** [@lok_2020]; low insertion risk (no pneumothorax) |
+| **2a. CVC — Right Internal Jugular (IJ)** | **CAJ**; 7 Fr triple/quad-lumen (15--20 cm) | **#1 General ICU CVC** ($< 14$ d); shock, pressors, TPN, multi-lumen | **3SITES:** Moderate composite CLABSI+DVT (3.6/1,000 d; HR 2.1 vs. SC) [@parienti_2015_3sites] | Straightest path to CAJ, **ideal US view, compressible**, low pneumothorax (0.5%); avoid $> 45^\circ$ head turn |
+| **2b. CVC — Subclavian / Axillary** | **CAJ**; 7 Fr triple/quad-lumen | Awake ICU patients needing prolonged non-tunneled CVC (**non-CKD ONLY**) | **3SITES WINNER:** **Lowest CLABSI & symptomatic DVT** (1.5/1,000 d) [@parienti_2015_3sites] | **Highest pneumothorax (1.5%)**, **non-compressible artery**, pinch-off risk; **FORBIDDEN in CKD G3b--G5!** [@lok_2020] |
+| **2c. CVC — Femoral Vein** | **IVC**; 7 Fr (20--24 cm) | **Emergent CPR/arrest**, severe orthopnea, severe uncorrected coagulopathy | **3SITES:** Highest CLABSI/DVT (4.6/1,000 d; HR 3.5 vs. SC), especially if **$\text{BMI} > 28.4$** | Fastest, compressible, zero pneumothorax; transition to IJ/SC once stabilized |
+| **3. 8.5 Fr Introducer Sheath (MAC / Cordis)** | **IJ / Subclavian / Femoral** (10 cm wide single conduit) | **Massive hemorrhage / trauma**, transvenous pacing, PA catheter introducer | Short-term acute resuscitation ($< 72$ h); replace or downgrade once shock resolves | **Flow 420--820 mL/min** (4--8x faster than triple-lumen CVC!); larger arteriotomy risk if misaligned |
+| **4. Tunneled CVC (Hickman) & Implanted Port** | **CAJ** (via IJ tunnel); 1--2 lumens or subcutaneous reservoir | **$> 30$ days to years**; chemotherapy, home TPN; **small-bore Tunneled IJ for CKD** | Lowest long-term CLABSI rate of all CVCs (cuffed tunnel or intact skin over port) | **Port-a-Cath MUST be accessed ONLY with non-coring Huber needle** (regular needles destroy septum!) |
+| **5. Intraosseous (IO) Rescue (15G)** | **Proximal Humerus (#1)** or Proximal/Distal Tibia marrow | **Emergency bridge $\le 24$ h** after 2 failed PIVs or $> 90$ s in shock/arrest | Very low osteomyelitis ($< 0.6\%$) if removed $\le 24$ h; compartment syndrome if dislodged | **Humerus = 5 L/h & 3-sec heart transit** [@paxton_2009_io]; requires **10 mL NS flush + 300 mmHg bag + lidocaine** |
 
-::: {.column-margin}
-![Ilustrasi SOFA](image/qsofa.jpg)
+: Master Comparison of Central Venous Devices (3SITES Data), Rapid-Infusion Introducers, Long-Term Access, and Intraosseous Rescue. {#tbl-central-rescue-devices .striped .hover tbl-colwidths="[18,16,20,24,22]"}
+
+| Acute Complication | Bedside Recognition Sign | CRITICAL DO-NOT Action | Immediate Life-Saving Rescue Protocol |
+| :--- | :--- | :--- | :--- |
+| **1. Arterial Cannulation ($\ge 7$ Fr Dilator / CVC)** | Bright-red pulsatile jet from catheter hub; arterial waveform; $\text{PaO}_2$ arterial on blood gas | **NEVER pull out a $\ge 7$ Fr arterial catheter blindly!** (Triggers lethal stroke, neck hematoma, or hemothorax!) | **LEAVE CATHETER IN PLACE** as tamponade, cap/secure, transduce pressure, & call **Vascular Surgery / IR** emergently for open repair or endovascular stent-graft [@guilbert_2008] |
+| **2. Venous Air Embolism (VAE)** | Audible air hiss at open hub $\to$ sudden dyspnea, hypoxia, hypotension, drop in $\text{EtCO}_2$, "mill-wheel" murmur | Do NOT sit patient upright or leave catheter hub open to negative intrathoracic pressure! | **Occlude hub immediately**, 100% $\text{FiO}_2$, place in **Durant Position (Left Lateral Decubitus + Trendelenburg)** to trap air in RV apex, aspirate via distal CVC lumen, vasopressor support [@marino] |
+| **3. Iatrogenic Pneumothorax** | Acute pleuritic pain, hypoxia, hypotension, absent lung sliding on bedside POCUS | Do NOT proceed to contralateral subclavian attempt before ruling out ipsilateral pneumothorax! | Give 100% $\text{O}_2$, verify on lung US / CXR; if tension physiology $\to$ immediate needle/finger decompression + **tube thoracostomy** |
+| **4. Guidewire Arrhythmia or Lost Guidewire** | Sudden PVCs/VT on telemetry while advancing wire; OR wire vanishes into vessel | **NEVER let go of the guidewire tail**; never force a kinked wire back through a bevel needle! | For PVC/VT: **pull wire back 3--5 cm immediately**. For lost wire: order immediate CXR/CT & **Interventional Radiology snare retrieval** |
+| **5. Peripheral Vasopressor Extravasation** | Blanching, coldness, induration, severe pain, or mottling around peripheral IV site | Do NOT flush the infiltrated IV or apply ice (ice worsens $\alpha_1$ vasoconstriction!) | **Stop infusion**, aspirate residual drug via cannula, remove IV, apply **warm compress**, infiltrate **Phentolamine 5--10 mg in 10 mL NS SC** (Indonesia fallback: **2% topical Nitroglycerin ointment** or **terbutaline 1 mg SC**!) [@loubani_2015] |
+| **6. Thrombotic Lumen Occlusion (PICC/CVC)** | Sluggish/absent blood return or inability to flush lumen cleanly | **NEVER force-flush with a small 1--3 mL syringe** (high PSI ruptures catheter & fires embolus!) | Use $\ge 10\text{ mL}$ syringe; instill **Alteplase 2 mg in 2 mL** into occluded lumen, dwell **30--120 min**, aspirate clot + drug, then flush cleanly [@nickel_2024_ins] |
+
+: Rapid Bedside Rescue Matrix for Six Acute Mechanical and Pharmacologic Vascular Access Complications. {#tbl-mech-complications .striped .hover tbl-colwidths="[18,22,26,34]"}
+
+---
+
+## Quantitative Vascular Access Physics & Sizing: Four Worked Bedside Equations {#sec-vascular-calculations}
+
+### Equation 1: Poiseuille's Law Relative Flow — Short 16G PIV vs. 20-cm Triple-Lumen CVC
+
+**Poiseuille Flow Ratio:**
+$$\frac{Q_{\text{PIV}}}{Q_{\text{CVC}}} = \left(\frac{r_{\text{PIV}}}{r_{\text{CVC}}}\right)^4 \times \left(\frac{L_{\text{CVC}}}{L_{\text{PIV}}}\right)$$
+
+**Worked Calculation (Hemorrhagic Shock Triage):**
+
+1. **Equal Gauge Comparison — Short 16G PIV ($L_1 = 4.5\text{ cm}$) vs. 16G Distal Lumen of a 20-cm Triple-Lumen CVC ($L_2 = 20\text{ cm}$):**
+   - Because internal radius $r$ is identical, the radius ratio equals $1^4 = 1$:
+     $$\frac{Q_{\text{16G PIV}}}{Q_{\text{16G CVC}}} = 1 \times \frac{20\text{ cm}}{4.5\text{ cm}} = \mathbf{4.44\times \text{ faster}}$$
+2. **Real-World Resuscitation Comparison — Short 14G PIV ($r_1 = 0.85\text{ mm}$, $L_1 = 4.5\text{ cm}$) vs. 18G Medial Lumen of a 20-cm CVC ($r_2 = 0.50\text{ mm}$, $L_2 = 20\text{ cm}$):**
+   - Theoretical laminar catheter ratio $= (0.85 / 0.50)^4 \times (20 / 4.5) = 8.35 \times 4.44 = \mathbf{37\times}$; even after accounting for upstream IV tubing and drip-chamber resistance, measured pressure-bag flow runs **$> 8\text{--}10\times$ faster** through a 14G short PIV (~490 mL/min) than an 18G CVC lumen (~55 mL/min)!
+3. **Resuscitation Rule:** For massive bleeding, place **two short 14G--16G PIVs** (or an **8.5 Fr central introducer sheath**), *never* a standard triple-lumen CVC for volume speed.
+
+### Equation 2: Ultrasound-Guided Deep PIV Minimum Catheter-Length Trigonometry (Pythagoras $45^\circ$ Rule)
+
+**Subcutaneous Path & Intraluminal Survival Formula:**
+$$L_{\text{subQ}} = \frac{d}{\sin(\theta)}, \qquad L_{\text{in-vein}} = L_{\text{total}} - L_{\text{subQ}}, \qquad \text{Target: } L_{\text{in-vein}} \ge 50\% \text{ of } L_{\text{total}} \text{ (or } \ge 2.75\text{ cm)}$$
+
+**Worked Calculation (Obese DIVA Patient on an Indonesian Ward):** A deep basilic vein sits at a vertical depth of **$d = 1.4\text{ cm}$** on transverse ultrasound, and you enter at **$\theta = 45^\circ$** ($\sin 45^\circ = 0.707$).
+
+1. Subcutaneous tract consumed before reaching the anterior vein wall:
+   $$L_{\text{subQ}} = \frac{1.4\text{ cm}}{0.707} = \mathbf{1.98\text{ cm}}$$
+2. **Using a Standard Short 20G Abocath ($L_{\text{total}} = 3.2\text{ cm}$):**
+   - Remaining intraluminal catheter $= 3.2 - 1.98 = \mathbf{1.22\text{ cm}}$ (**38.1%** of total length — **FAILS** both the $\ge 50\%$ and $\ge 2.75\text{ cm}$ rules $\to$ virtually guaranteed to dislodge and extravasate within 1--2 hours!) [@pandurangadu_2018].
+3. **Using an Extended-Dwell 20G US-PIV ($L_{\text{total}} = 6.4\text{ cm}$):**
+   - Remaining intraluminal catheter $= 6.4 - 1.98 = \mathbf{4.42\text{ cm}}$ (**69.1%** — **SAFE** and durable for days!).
+4. **Indonesian RS Tipe B/C Adaptation (Only Standard 4.5-cm 18G Abocath Stocked):**
+   - Maximum safe vein depth for a 4.5-cm catheter (requiring $\ge 50\%$, i.e., $\le 2.25\text{ cm}$ subQ):
+     $$d_{\max} = 2.25 \times 0.707 = \mathbf{1.59\text{ cm}} \quad (\text{practically target depth } \le \mathbf{0.8\text{--}1.0\text{ cm}} \text{ so } \ge 3.0\text{ cm sits securely inside the vein!})$$
+
+### Equation 3: Catheter-to-Vein Ratio ($\le 45\%$) Sizing Audit for PICC / Midline DVT Prevention
+
+**French-to-Millimeter & CVR Formula:**
+$$D_{\text{catheter (mm)}} = \frac{\text{Size (Fr)}}{3}, \qquad \text{CVR (\%)} = \left(\frac{D_{\text{catheter}}}{D_{\text{vein}}}\right) \times 100\% \le 45\%$$
+
+**Worked Calculation:** You plan to place a **5 Fr double-lumen PICC** in a stable non-CKD patient requiring 6 weeks of intravenous antibiotics plus parenteral nutrition.
+
+1. Catheter outer diameter:
+   $$D_{\text{catheter}} = \frac{5\text{ Fr}}{3} = \mathbf{1.67\text{ mm}}$$
+2. Minimum acceptable internal basilic vein diameter (measured **without a tourniquet** so you do not overestimate resting lumen!):
+   $$D_{\text{vein, min}} = \frac{1.67\text{ mm}}{0.45} = \mathbf{3.71\text{ mm}} \quad (\text{round up to } \ge \mathbf{4.0\text{ mm}}; \text{ optimal } \le 33\% \text{ requires } \ge 5.0\text{ mm!})$$
+3. *Bedside Pivot:* If the basilic vein measures only **3.2 mm**, a 5 Fr PICC yields $\text{CVR} = 1.67 / 3.2 = \mathbf{52.2\%}$ (high DVT risk!) [@sharp_2015]. Downsize to a **4 Fr single-lumen PICC** ($1.33 / 3.2 = \mathbf{41.6\%}$) or scan proximally for a larger segment.
+
+### Equation 4: Peres Height-Based Formula for CVC Insertion Depth (Target Cavoatrial Junction)
+
+**Peres Formula (for Height $H$ in cm)** [@peres_1990]:
+
+- **Right Internal Jugular (IJ):** $\text{Depth} = \frac{H}{10}$ (subtract 1--2 cm for a low central/posterior entry point)
+- **Left Internal Jugular (IJ):** $\text{Depth} = \frac{H}{10} + 4\text{ cm}$
+- **Right Subclavian:** $\text{Depth} = \frac{H}{10} - 2\text{ cm}$
+- **Left Subclavian:** $\text{Depth} = \frac{H}{10} + 2\text{ cm}$
+
+**Worked Calculation ($H = 170\text{ cm}$ Adult):**
+
+- **Right IJ:** $170 / 10 = \mathbf{17\text{ cm}}$ (or **15--16 cm** from a low supraclavicular-triangle entry).
+- **Left IJ:** $17 + 4 = \mathbf{21\text{ cm}}$ (requires a **20-cm CVC**—a short 15-cm catheter on the left side stops dangerously perpendicular against the lateral wall of the SVC!).
+- **Right Subclavian:** $17 - 2 = \mathbf{15\text{ cm}}$; **Left Subclavian:** $17 + 2 = \mathbf{19\text{ cm}}$.
+- *Mandatory Final Audit:* Always verify the catheter tip on post-insertion CXR sitting **~2 vertebral body units below the carina** (CAJ) [@godoy_2012b].
+
+---
+
+## Evidence-Based Bedside Insertion and Complication Rescue Protocols {#sec-vascular-protocols}
+
+### Protocol 1: DIVA Escalation — Ultrasound-Guided Deep PIV, External Jugular, & Peripheral Norepinephrine
+
+1. **Ultrasound-Guided Deep PIV (*Walk-the-Tip* Dynamic Short-Axis):** Apply a tourniquet high on the upper arm, scan transversely with a linear 8--14 MHz probe, and locate the **basilic vein** medially (large, compressible, isolated from the brachial artery and median nerve). Check vertical depth ($d$) so that **$\ge 50\%$ ($\ge 2.75\text{ cm}$) of your catheter length** will reside inside the lumen. Cleanse with CHG 2%, center the vein on screen, enter at 30--45 degrees, and **walk the probe proximally ahead of the bright hyperechoic needle tip** (*dynamic needle tip positioning*) until the tip sits squarely inside the vein lumen. Flatten the angle to 15 degrees, advance needle + catheter together 3--5 mm deeper inside the lumen (preventing the plastic sheath from catching on the anterior wall), then thread the cannula smoothly and confirm brisk aspiration [@franco_sadud_2019; @pandurangadu_2018].
+2. **External Jugular (EJ) Rescue:** Place the patient in **15--30 degree Trendelenburg** (gravity engorges the EJ and eliminates air-embolism risk), turn the head contralaterally, and ask an awake patient to hum or perform a gentle Valsalva. Anchor the skin firmly **distally just above the clavicle** with your non-dominant thumb (preventing the loose neck vein from rolling sideways) while keeping the needle shallow (10--20 degrees). Advance the cannula once flash appears, and never force it through the tough venous valve near the clavicle—flush gently with saline if mild resistance occurs.
+3. **Safe Short-Term Peripheral Norepinephrine Bridge ($< 24$ h):** Rather than letting a septic shock patient languish at MAP 48 mmHg for 45 minutes while setting up a sterile CVC, start **peripheral norepinephrine immediately** through a **verified $\ge 18\text{--}20\text{G}$ proximal forearm or antecubital IV** (never hand, wrist, or foot!), confirm brisk blood return before infusion, inspect the site **every 1 hour** for blanching or pain, and transition to CVC if high-dose or $> 24\text{--}48$ h therapy is needed [@tian_2020_pvaso; @evans_2021].
+
+### Protocol 2: Ultrasound-Guided Seldinger CVC Insertion & Coagulopathy Evidence
+
+1. **Preparation & Maximal Sterility:** Perform a team time-out, verify site per **3SITES** (Right IJ #1 for general ICU; Subclavian for prolonged non-CKD awake patients; Femoral for CPR/orthopnea/extreme coagulopathy), prep widely with **2% chlorhexidine in 70% isopropyl alcohol** (full dry), don cap, mask, sterile gown, sterile gloves, full-body drape, and **sterile ultrasound probe cover**. Place the patient in **15-degree Trendelenburg** (for IJ/SC) and rotate the head **no more than 30--45 degrees** contralaterally (extreme $90^\circ$ rotation swings the IJ directly on top of the carotid artery!).
+2. **Periprocedural Coagulopathy (SIR 2019 & SHM Evidence — Stop Unnecessary FFP!):** Under real-time ultrasound guidance by a trained operator, CVC insertion is a **low-bleeding-risk procedure**. Do **NOT** routinely transfuse prophylactic fresh frozen plasma (FFP) in cirrhotic patients with elevated INR (cirrhosis exhibits **rebalanced hemostasis** where INR fails to predict procedural bleeding!) [@o_leary_2019; @northup_2021] or in non-cirrhotic patients with **$\text{INR} \le 3.0$**. Prophylactic platelet transfusion is unnecessary unless **platelets fall below $20{,}000/\mu\text{L}$** [@patel_2019_sir].
+3. **Real-Time Puncture & Mandatory Wire-In-Vein US Gate:** Visualize the target vein dynamically, enter the anterior wall cleanly while aspirating gently, confirm dark non-pulsatile blood, and thread the **J-tipped Seldinger guidewire** smoothly (stop immediately if resistance or telemetry PVCs occur—pull back 3--5 cm!). **BEFORE picking up the rigid plastic dilator, place the ultrasound probe back on the neck/groin and confirm the bright metallic guidewire sits unmistakably inside the VEIN in BOTH short-axis and long-axis views!** [@saugel_2017_cvc].
+4. **Controlled Dilation, Wire Control, & Triple-Lumen Assignment:** Nick the skin superficially, advance the dilator **only through skin and subcutaneous fascia** (never hub the stiff dilator deeply into the SVC!), thread the CVC to the **Peres depth** while **keeping one hand firmly locked on the guidewire tail at all times**, withdraw the wire intact, aspirate and flush every port, secure with suture + CHG dressing, and verify tip position at the CAJ on CXR. Standard ICU triple-lumen discipline assigns: **Distal (16G, brown)** = CVP monitoring, vasopressors, or blood products; **Medial (18G, blue)** = **dedicated exclusive TPN lumen**; **Proximal (18G, white)** = antibiotics, maintenance fluids, and routine infusions.
+
+### Protocol 3: Emergency Intraosseous (IO) Rescue & Acute Mechanical Complication Rescue
+
+- **Intraosseous (IO) Protocol:** Trigger immediately after **2 failed PIVs or $> 90\text{ seconds}$** in cardiac arrest or peri-arrest shock. Target the **proximal humerus (#1 adult site: 5 L/h flow, 3-second central circulation)** with the arm adducted and hand resting over the umbilicus (internal rotation protects the biceps tendon and exposes the greater tubercle), using a **45-mm (yellow) 15G needle**; verify at least one 5-mm black depth line remains visible above skin before drilling through the cortex until a sudden "give" is felt [@paxton_2009_io]. In conscious patients, infuse **20--40 mg preservative-free 2% lidocaine IO slowly over 2 minutes** and wait 60 seconds; then deliver a **mandatory rapid forceful 10 mL normal saline syringe bolus** to clear the marrow sinusoids and attach a **300 mmHg pressure bag**. Transition to definitive PIV/CVC and **remove IO strictly within $\le 24\text{ hours}$**.
+- **Complication Rescue Summary:** Never pull out an accidentally cannulated **$\ge 7\text{ Fr}$ arterial catheter**—leave it as tamponade and call Vascular Surgery / IR [@guilbert_2008]. For **venous air embolism**, occlude the hub, deliver 100% $\text{O}_2$, and roll into the **Durant position (left lateral decubitus + Trendelenburg)** [@marino]. For **PICC-associated UE-DVT**, start therapeutic anticoagulation for **$\ge 3\text{ months}$** and **KEEP the PICC in place** if it remains functional, properly positioned at the CAJ, uninfected, and clinically required [@kearon_2016_chest; @kucher_2011]. For **vasopressor extravasation**, stop the drip, aspirate via the cannula, remove, warm locally, and infiltrate **phentolamine 5--10 mg** (or apply **2% topical nitroglycerin ointment** / subcutaneous terbutaline 1 mg in Indonesian wards where phentolamine is unstocked) [@loubani_2015].
+
+---
+
+## Complex Clinical Scenarios, Special Populations, and Indonesian Ward/ICU Pitfalls {#sec-vascular-complex}
+
+### Persistent Left SVC, Azygos Malposition, and Subclavian *Pinch-Off Syndrome*
+
+Occasionally, a post-insertion CXR following a smooth left IJ or left subclavian CVC shows the catheter descending straight down the **left mediastinal border** instead of crossing midline to the right SVC. Before panicking and pulling it out, distinguish three possibilities using a **blood gas + pressure transduction + lateral CXR**: (1) **inadvertent arterial placement** (aortic arch — bright red, pulsatile arterial pressure $\to$ leave in place and call Vascular Surgery!), (2) **extravascular mediastinal/pleural malposition** (no blood return), or (3) a congenital **Persistent Left Superior Vena Cava (PLSVC)** (present in ~0.3--0.5% of adults, draining benignly into the coronary sinus — dark venous blood, low venous waveform) [@godoy_2012b; @sigakis_2018]. Similarly, a catheter tip curving abruptly posteriorly near the right tracheobronchial angle has entered the **azygos vein** and must be pulled back/repositioned to prevent venous perforation.
+
+During blind infraclavicular **subclavian** CVC placement, entering too medially traps the catheter inside the narrow vise between the **clavicle and first rib**—producing ***Pinch-Off Syndrome*** (intermittent occlusion relieved by raising the arm, scalloped narrowing on CXR, and eventual **catheter fracture with distal embolization into the right heart/pulmonary artery**!). Ultrasound-guided **lateral axillary-subclavian** or **supraclavicular** cannulation completely avoids this costoclavicular pinch zone [@nickel_2024_ins; @prasad_2020_sc].
+
+### Implanted Ports (*Port-a-Cath*) & Extreme DIVA (Anasarca / Injection Drug Use)
+
+Oncology patients admitted to internal medicine wards with an implanted chest **Port-a-Cath** frequently suffer preventable device ruin when a hurried clinician accesses the subcutaneous septum with a **standard beveled hypodermic needle**. A standard needle acts like a cookie-cutter, **coring out a permanent plug of silicone rubber** that ruins the port forever and causes catastrophic vesicant extravasation into the chest wall! Access implanted ports **EXCLUSIVELY with a deflected, non-coring Huber needle** under sterile prep.
+
+In patients with **severe anasarca, morbid obesity, or scarred veins from injection drug use (IVDU)**, skip blind dorsal-hand digging entirely: go straight to **ultrasound-guided deep basilic cannulation** (checking Pythagoras depth!), **external jugular** cannulation (in acute resuscitation), or a **midline / small-bore IJ CVC** depending on MAGIC criteria.
+
+### Indonesian Hospital Realities & Five Daily Vascular Access Pitfalls
+
+::: {.callout-warning title="Indonesian RS Tipe C, B, & A Realities: Adaptive Solutions & Five Daily Pitfalls"}
+Across Indonesian Tipe B and C hospitals under BPJS Kesehatan / INA-CBG constraints, specialized consumables—**Midline catheters, PICCs, extra-long 6.4-cm US-PIV cannulas, and motorized EZ-IO drills**—are frequently unstocked. Practical adaptation is essential:
+
+- **Adaptive Indonesian DIVA Toolkit:** Master **External Jugular (EJ)** cannulation for rapid ED resuscitation, and when performing **US-guided PIV with standard 4.5-cm 18G Abocaths**, scan deliberately for a forearm or upper-arm vein at **shallow depth ($\le 0.8\text{--}1.0\text{ cm}$)** so $> 65\%$ ($\ge 3\text{ cm}$) of the standard cannula remains securely inside the lumen! Pair this with a structured **short-term peripheral norepinephrine protocol** ($< 24$ h, $\ge 18\text{--}20$G proximal antecubital, Q1H checks) so shock is treated immediately while preparing a full-barrier sterile CVC without rushing.
+
+**Five Daily Vascular Access Mistakes to Eradicate on Indonesian Wards & EDs:**
+
+1. **Placing a 20-cm Triple-Lumen CVC for "Fast Fluids" in Hemorrhagic Shock:** Violates Poiseuille's Law—takes 15--20 minutes to insert and infuses 4--8x *slower* than **two short 14G--16G PIVs** (or an 8.5 Fr Introducer).
+2. **Blindly Pulling Out a 7 Fr CVC After Accidentally Cannulating the Carotid or Subclavian Artery:** Pulling a dilated $\ge 7\text{ Fr}$ arterial catheter unleashes uncontrollable neck hemorrhage, airway compression, hemothorax, or stroke. **STOP—leave it in and call Vascular Surgery / IR!**
+3. **Advancing the Stiff CVC Dilator Without Confirming the Guidewire Inside the Vein on Ultrasound:** Visually tracking the wire inside the venous lumen in short- and long-axis US takes 10 seconds and virtually eliminates catastrophic arterial dilation.
+4. **Sticking a DIVA Patient's Hand 10 Times Over 3 Hours Without Reaching for Ultrasound or EJ:** Delays first-hour sepsis antibiotics and blood transfusion while destroying distal veins. Enforce a strict **2-attempt rule $\to$ US-PIV or EJ**.
+5. **Ordering 4 Units of Prophylactic FFP or Platelets Before US-Guided IJ CVC in Cirrhosis (INR 2.1) or Platelets 45,000/$\mu\text{L}$:** Causes fluid overload, TRALI, and wasted blood-bank stock without reducing bleeding risk—US-guided CVC is safe without prophylactic transfusion down to **platelets $\ge 20{,}000/\mu\text{L}$** and **any INR in cirrhosis** [@patel_2019_sir; @o_leary_2019].
 :::
 
-##### SOFA Score
+---
 
-Includes 6 organ systems, with each graded 0 to 4 according to the degree of dysfunction. Increased score correlate with mortality and can be evaluated repeatedly [@harrison_2022].
+## Vascular Access Hardware Inventory (Indonesian RS Tipe C/B/A Reality) and Dual-Coding Master Mnemonics {#sec-vascular-hardware}
 
-A derivation, the qSOFA or quick SOFA intented to screen patients for srisk of poor outcomes from sepsis. It is not intended for sepsis diagnostic screening tool, but in it often used as such in resources poor area. qSOFA used for bedside evaluation that may identify patient with suspected infection who are at greater risk for a poor outcome outside the ICU. The score range from 0 to 3 points in each three category including blood preasure, respiratory rate and mental status. Poor outcimes predicted if there at least 2 clinical criteria: (1) respiratory rate $\geq$ 22/min, altered mental status, or systolic BP $\le$ 100 mmhg.
+@tbl-vascular-hardware aligns vascular access devices and rescue agents with procurement and BPJS Kesehatan / Fornas availability across Indonesian hospital tiers.
 
-```{r}
-#| echo: false
-#| output: false
+| Device / Rescue Agent | Technical Spec & Role | Indonesian Hospital Reality (RS Tipe C / B / A & BPJS) | Practical Clinical Standard / Workaround |
+| :--- | :--- | :--- | :--- |
+| **Standard Short PIV (14G--22G, 2.5--4.5 cm)** | First-line peripheral & rapid hemorrhage flow (14G--16G) | Universal & fully BPJS-covered at all RS tiers | **2x 14G--16G short PIVs** beat triple-lumen CVC for rapid shock resuscitation |
+| **Extended-Dwell US-PIV (18G--20G, 4.8--6.4 cm)** | Deep basilic/brachial DIVA cannulation ($\ge 50\%$ intraluminal rule) | Stocked selectively in RS Tipe A EDs/ICUs; rare in RS Tipe B/C | If unavailable in RS Tipe B/C, use **4.5-cm 18G Abocath** strictly in US-mapped veins **$\le 0.8\text{--}1.0\text{ cm}$ deep** |
+| **Midline Catheter (8--20 cm, 3--5 Fr)** | Upper-arm non-central catheter (axillary tip) for 6--14 d compatible therapy | Limited to RS Tipe A / private referral centers (often non-BPJS) | Never use for TPN/vesicants; if unavailable in RS Tipe B/C, rotate US-PIV cleanly or use IJ CVC if central therapy needed |
+| **PICC (4--5 Fr, 45--55 cm)** | Central CAJ catheter for $\ge 15$ d OPAT, TPN, or vesicants (non-CKD) | Available in RS Tipe A (IR / Vascular Access Team); scarce in RS Tipe B/C | Enforce **CVR $\le 45\%$**, Green Zone entry, & **ZERO PICCs in CKD G3b--G5** [@lok_2020] |
+| **Non-Tunneled CVC (7 Fr Triple/Quad, 15--20 cm)** | Acute ICU shock, vasopressors, TPN, multi-lumen infusions | Standard & BPJS-covered in RS Tipe A, B, & most Tipe C ICUs | Use **15--16 cm** for Right IJ/SC and **20 cm** for Left IJ/SC or Femoral; strict **wire-in-vein US check** before dilator |
+| **8.5 Fr Rapid-Infusion Introducer (Cordis / MAC)** | Central massive transfusion (420--820 mL/min) & pacing/PA introducer | Stocked in RS Tipe A Trauma/Cardiac ICUs; rare in Tipe C | In Tipe B/C trauma without 8.5 Fr introducers, rely on **2x 14G--16G short PIVs + EJ** |
+| **Tunneled CVC & Port-a-Cath + Non-Coring Huber Needle** | $> 30$ d chemotherapy, home TPN, or CKD long-term IJ access | Available in RS Tipe A oncology/nephrology centers; Huber needles stocked in chemo units | **NEVER puncture Port-a-Cath with regular beveled needle**—always verify Huber needle stock |
+| **Intraosseous (IO) Kit (Powered EZ-IO vs. Manual Jamshidi)** | Emergency arrest/shock access ($> 90$ s / 2 failed PIVs; $\le 24$ h) | Powered EZ-IO in select RS Tipe A EDs; manual IO needles available in most EDs | Target **proximal humerus #1** (or tibia); **10 mL rapid NS flush + 300 mmHg pressure bag** mandatory |
+| **CHG 2% in 70% Alcohol + CHG Dressing + Sterile US Sleeve** | Maximal CLABSI prevention for CVC/PICC | Standard in RS Tipe A/B ICUs; sterile gloves occasionally used as US cover in Tipe C | Full sterile barrier for every CVC & PICC; replace dressing every 7 d (or immediately if damp/loose) |
+| **Alteplase 2 mg/2 mL & Phentolamine / 2% NTG Ointment** | Catheter clot unlock (Alteplase) & vasopressor extravasation rescue | Alteplase in Tipe A/B stroke centers; Phentolamine scarce nationwide | For extravasation in Indonesia without Phentolamine: **warm compress + 2% NTG ointment** (or **SC terbutaline 1 mg**!) |
 
-library(googlesheets4)
-library(gt)
-library(DiagrammeR)
+: Vascular Access Hardware and Rescue Agent Inventory with Indonesian Hospital Availability and BPJS Context. {#tbl-vascular-hardware .striped .hover tbl-colwidths="[22,24,26,28]"}
 
-googlesheets4::gs4_deauth()
+### Dual-Coding Master Mnemonics
 
-sofa <- read_sheet("https://docs.google.com/spreadsheets/d/1X1v0OOdzwSVROfs8C8JMvcjdi0EUFy9cQGwfcwFLuqE/edit#gid=0", sheet = 1)
+::: {.callout-tip title="Five High-Retention Visual Mnemonics for Vascular Access Mastery"}
+1. **Visual Mnemonic — "The Short Wide Fire Hose vs. The Long Thin Coffee Straw" (Poiseuille's Law):** Imagine fighting a raging house fire (**massive hemorrhagic shock**). Would you grab **two short, thick garden hoses (14G--16G short PIVs)** or a **long, skinny 20-cm coffee straw (triple-lumen CVC lumen)**? Radius to the fourth power divided by length means short wide peripheral IVs (or an 8.5 Fr Introducer) blast water 4--8 times faster than a standard triple-lumen CVC!
+2. **Visual Mnemonic — "The Kidneys' Golden Armband" (KDOQI Vein Preservation — eGFR $< 45$):** Picture every CKD Stage G3b--G5 patient wearing bright **golden protective shields over BOTH forearms, upper arms, and clavicles** stamped **"SAVED FOR AV FISTULA — NO PICC, NO MIDLINE, NO SUBCLAVIAN!"** Only the **back of the hand** (for short PIVs) or a **small-bore tunneled internal jugular** line in the neck may cross the shield [@lok_2020].
+3. **Visual Mnemonic — "The Submarine Periscope Check" (Mandatory Wire-In-Vein US Before Dilator):** Treat the stiff CVC **dilator** like a torpedo launch: you are **forbidden** to press the launch button until your **ultrasound periscope** visually locks onto the metallic guidewire gliding safely inside the compressible **vein** in both short-axis and long-axis views! And if a $\ge 7\text{ Fr}$ catheter ever pierces an artery, imagine it as a **cork plugging a pressurized dam**—**NEVER pull the cork blindly!**
+4. **Visual Mnemonic — "The Floating Iceberg Tip" (Pythagoras $\ge 50\%$ Rule for US-PIV):** Picture an ultrasound-guided catheter crossing thick subcutaneous fat like an iceberg entering the ocean. If 65% of the shaft is buried in fat and only a tiny 1-cm tip barely dips into the deep basilic vein, the slightest ripple (**muscle movement**) flips it out into extravasation! Use a **long 4.8--6.4 cm cannula** (or pick a shallow $< 1.0\text{ cm}$ vein) so **more than half the iceberg floats deep inside the river**.
+5. **Visual Mnemonic — "The Left-Side Air-Trap Bottle" (Durant Maneuver for Venous Air Embolism):** Picture the right ventricle as a tilted soda bottle with a foam bubble floating at the top. If the patient lies flat or upright, the air bubble rises straight into the **pulmonary artery outflow tract** (air-lock cardiac arrest!). Roll the patient onto their **LEFT side with head DOWN (Left Lateral Decubitus + Trendelenburg — Durant position)** and the deadly foam bubble floats harmlessly up into the **right ventricular apex**, freeing blood to flow into the lungs!
+:::
 
-sofa_tbl <- 
-  gt(sofa) |> 
-  tab_header(
-    title = "Calculation of SOFA Score"
-  ) |>
-  tab_spanner(
-    label = "Score",
-    columns = c("0","1","2","3","4")
-  ) |>
-  opt_row_striping() |>                 # Menambahkan warna selang-seling pada baris
-  tab_options(
-    table.width = pct(100),             # Memperlebar tabel memenuhi halaman
-    data_row.padding = px(12)           # Memberi ruang napas (spasi) antar teks di dalam sel
-  ) |>
-  cols_align(align = "center", columns = c("0","1","2","3","4"))
+---
+
+## Landmark Vascular Access Trials, Guidelines, Controversies, and Algorithmic Pathways {#sec-vascular-evidence}
+
+Modern vascular access practice has shifted decisively away from blind landmark habits and "one-size-fits-all" central lines toward structured appropriateness frameworks, real-time ultrasound verification, and risk-tailored site selection (@tbl-vascular-landmarks).
+
+| Landmark Trial / Guideline | Design & Cohort | Core Clinical Question | Key Quantitative Finding | Practice-Changing Takeaway |
+| :--- | :--- | :--- | :--- | :--- |
+| **MAGIC Guidelines (Chopra 2015)** [@chopra_2015_magic] | RAND/UCLA multispecialty panel evaluating 665 clinical scenarios | Appropriate vs. inappropriate use of PIV, Midline, PICC, CVC, & Ports | **43% of PICC scenarios rated inappropriate** (e.g., $\le 5$ d compatible fluids, CKD $\text{eGFR} < 45$, acute ICU $< 14$ d) | Match device to **infusate, duration, acuity, & CKD status**; default to fewest lumens |
+| **3SITES Trial (Parienti NEJM 2015)** [@parienti_2015_3sites] | Multicenter RCT ($N = 3{,}471$ ICU CVCs across 3,027 adults) | Subclavian vs. Internal Jugular vs. Femoral composite CLABSI + symptomatic DVT | Composite events **1.5 (SC) vs. 3.6 (IJ) vs. 4.6 (Fem) per 1,000 d** ($p = 0.02$); pneumothorax **1.5% SC vs. 0.5% IJ** | Subclavian minimizes CLABSI/DVT but carries highest pneumothorax; IJ balances low mechanical risk + compressibility |
+| **INS 2024 Standards (9th Ed.)** [@nickel_2024_ins] | Comprehensive international infusion therapy practice standards | Vessel health, US guidance, CVR, tip confirmation, & occlusion care | Mandates **$\text{CVR} \le 45\%$**, dynamic US for DIVA/CVC, ZIM Green Zone, & clinically indicated PIV removal | Codifies safe peripheral, midline, PICC, CVC, and port care end-to-end |
+| **KDOQI 2019 Vascular Access** [@lok_2020] | National Kidney Foundation vascular access clinical guideline | Long-term vessel preservation in CKD patients | Strictly **avoid PICCs, midlines, & subclavian CVCs** in CKD G3b--G5 ($\text{eGFR} < 45$); prefer dorsal-hand PIV or tunneled IJ | Protects central and arm venous capital needed for future AV fistula maturation |
+| **SIR 2019 Coagulation Consensus & AGA 2019** [@patel_2019_sir; @o_leary_2019] | Interventional radiology & hepatology periprocedural bleeding guidelines | Safe platelet & INR thresholds for US-guided CVC insertion | US-guided CVC categorized **low bleeding risk**: safe without transfusion at **$\text{Plt} \ge 20{,}000/\mu\text{L}$** & **$\text{INR} \le 3.0$ (any INR in cirrhosis!)** | Eliminates harmful routine prophylactic FFP and unnecessary platelet transfusions |
+| **Swaminathan 2022 (HMS Cohort)** [@swaminathan_2022] | Multicenter cohort ($N = 10{,}863$ patients across 48 hospitals) | **Midline vs. PICC** for short-term peripherally compatible therapy ($\le 14$ d) | Midlines showed **lower CLABSI** (0.4% vs. 1.6%) and **lower occlusion** (2.1% vs. 7.0%) than PICCs; similar/lower DVT | Midlines outperform PICCs for 6--14 d non-vesicant antibiotics & fluids |
+| **SHM US-Guided Access (2019) & Tian/CLOVERS** [@franco_sadud_2019; @tian_2020_pvaso; @clovers_2023] | SHM position statement + peripheral vasopressor systematic reviews & RCT | Real-time US for CVC/DIVA & safety of peripheral norepinephrine | Real-time US slashes CVC arterial puncture & boosts DIVA success; protocolized peripheral pressors show **extravasation $< 2\text{--}3\%$ & near-zero necrosis** | Mandates real-time US + wire-in-vein verification and validates safe peripheral norepinephrine bridging |
+
+: Landmark Vascular Access Clinical Trials and Evidence-Based Practice Guidelines. {#tbl-vascular-landmarks .striped .hover tbl-colwidths="[20,18,20,22,20]"}
+
+### Active Clinical Controversies
+
+1. **How Long Can Peripheral Norepinephrine Run Safely ($< 24$ Hours vs. 24--72 Hours)?** Traditional ICU dogma forbade peripheral vasopressors entirely, delaying shock resuscitation while waiting for a CVC. Modern prospective cohorts and the **CLOVERS** sepsis trial [@clovers_2023; @tian_2020_pvaso] proved that **protocolized peripheral norepinephrine** (proximal $\ge 18\text{--}20\text{G}$ IV, standard concentration, Q1H skin checks, immediate extravasation rescue plan) carries an extravasation rate of only **1.8--3.4%** with **nearly zero permanent tissue necrosis** over 24--48 hours. Pragmatic ICU standard: initiate peripheral norepinephrine immediately to restore $\text{MAP} \ge 65\text{ mmHg}$, and place a CVC if vasopressors persist beyond **24--48 hours**, require escalating high doses, or coexist with multiple incompatible infusions.
+2. **Midline Catheter vs. PICC for 7--14 Days of Non-Vesicant Antibiotics:** In the multicenter Michigan study of $> 10{,}000$ patients [@swaminathan_2022], **midline catheters** achieved significantly lower bloodstream infection and occlusion rates than PICCs for peripherally compatible therapy lasting $\le 14$ days—making midlines the clear winner whenever stocked. However, midlines must **never** receive vancomycin for extended durations, TPN, or vesicants (higher chemical phlebitis/extravasation risk because the tip ends in the axillary vein!).
+3. **Ultrasound-Guided Supraclavicular vs. Infraclavicular Subclavian/Axillary CVC:** Randomized trials comparing ultrasound-guided **supraclavicular** cannulation (at the Pirogoff confluence of the IJ and subclavian veins) against the classical infraclavicular axillary/subclavian approach show higher first-pass success (**~93% vs. 80%**), faster puncture time, near-zero catheter malposition into the ipsilateral IJ, and complete elimination of costoclavicular pinch-off syndrome [@prasad_2020_sc]. Operator familiarity remains key—master right IJ ultrasound first before expanding to supraclavicular subclavian access.
+4. **Can Agitated-Saline Bubble Echocardiography + Intracavitary ECG Replace Routine Post-IJ CVC Chest Radiography?** In high-resource centers equipped with **intracavitary ECG tip-navigation** and point-of-care cardiac/lung ultrasound (verifying immediate right-atrial microbubble swirl $< 2$ seconds after saline flush + bilateral lung sliding), studies show sensitivity approaching 100% for tip location and pneumothorax exclusion—eliminating radiation and delay. However, in most Indonesian hospitals without intracavitary ECG leads, a **post-procedure portable CXR remains the mandatory medico-legal gold standard** to verify CAJ positioning and rule out pneumothorax [@godoy_2012b].
+
+### Four Bedside Vascular Access Algorithms
+
+```{mermaid}
+%%| label: fig-alg-magic-selector
+%%| fig-cap: "MAGIC and KDOQI vascular access device selector integrating emergency flow urgency, CKD G3b--G5 vein protection, infusate compatibility, and expected dwell time."
+flowchart LR
+  A["Assess Therapy<br/>Need & Patient"] --> B{"Shock / Massive<br/>Bleeding?"}
+  B -- "Yes" --> C["2x 14-16G PIV<br/>or 8.5Fr Introducer<br/>NOT 3-Lumen CVC!"]
+  B -- "No" --> D{"CKD eGFR < 45<br/>or AVF Planned?"}
+  D -- "Yes" --> E["Dorsal Hand PIV<br/>or Tunneled IJ<br/>NO PICC / NO SC"]
+  D -- "No" --> F{"Vesicant / TPN<br/>or > 14 Days?"}
+  F -- "No <=14d" --> G["<=5d Short PIV<br/>6-14d US-PIV or<br/>Midline Catheter"]
+  F -- "Yes" --> H["ICU -> Non-Tun CVC<br/>Ward -> PICC <=45%<br/>>30d -> Port/Tun"]
 ```
 
-```{r}
-sofa_tbl
+```{mermaid}
+%%| label: fig-alg-diva-ladder
+%%| fig-cap: "Structured Difficult IV Access (DIVA) escalation ladder enforcing a 2-attempt limit, ultrasound depth geometry, external jugular rescue, and 90-second IO cutoff in shock."
+flowchart LR
+  A["DIVA Identified<br/>or 2 Failed PIVs"] --> B{"Cardiac Arrest or<br/>Crashing Shock?"}
+  B -- "Yes >90 Sec" --> C["Proximal Humerus IO<br/>10mL Rapid Flush +<br/>300 mmHg Bag"]
+  B -- "No: Stable/Semi" --> D["Linear US Pre-Scan<br/>Basilic #1 -> Ceph<br/>Check Depth d"]
+  D --> E["Use 4.8-6.4 cm PIV<br/>or Pick d <=1.0 cm<br/>Ensure >=50% In-Vein"]
+  E --> F{"US Arm Failed?"}
+  F -- "Yes" --> G["External Jugular<br/>Trendelenburg OR<br/>Midline / US-CVC"]
 ```
 
-##### APACHE Score
-
-SLightly more complicated than SOFA Score. (updated later)
-
-### Shock
-
-### Initial Evaluation
-
-shock is a multisystem end-organ hypoperfusion. The resulting hypoperfusion followed by tissue hypoxia with accompanying lactic acidosis. Clinical Indicator:
-
-1.  Reduced MAP
-2.  Tachycardia
-3.  Tachypnea
-4.  Cool Skin and Extremities
-5.  Acute Altered mental Status
-6.  Oliguria
-
-Reduced MAP could be the product of decreased cardiac output and/or systemic vascular resistance (SVR). Thus every shock patients should be evaluated for adequacy of cardiac output. Sign of diminished cardiac output includes (Cold Shock):
-
-- A narrow pulse preassure (SBP - DBP), marker of stroke volume
-- Cool extremities and delayed capillary refill time (COLD SHOCK). Palpate proximal extremities (eg Thigh) rather than distal extremities to determine relative "coolness" as peripheral artery disease may always have cool distal extremities.
-
-Contrary, there are sign of increased cardiac output (Warm Shock), that may results from decreased SVR:
-
-- A widened pulse pressure (particularly reduced DBP)
-- Warm extremities with bounding pulse,
-- Rapid capillary refill time
-
-If reduced cardiac output found, then conduct assesment of volume status.
-
-- History suggesting fluid loss or hemmorhage
-- Reduced JVP
-- Straight leg raise or fluid challange
-- USG Marker: inferior vena cava collapse, left ventricular stroke volume
-
-reduced cardiac function with increased intravascular volume - S3 or S4 gallop - JVP increased - Extremity Edema - Crackles on lung auscultation - Chest Xray show cardiomegaly, widening vascular pedicle, kerley B lines, pulmonary edema. - ECG: ischemic with or withour chest pain.
-
-If sign of increased cardiac output found, conduct search for cause of reduced SVR.
-
-- Sepsis
-- Liver Failure
-- Severe Pancreatitis
-- Adrenal Insufficiency
-- Burns
-- Trauma
-- Anaphylaxis
-- Thyrotoxicosis
-- Peripheral AV shunts
-
-The need for arterial line and CVC - if shock prolonged and doest resolve with proper fluid resuscitation and vasoactive agent.
-
-Initial evaluation followed with early aggresive targeted resuscitation improve survival. If initial bedside evaluation yield confounding data, objective assesment with USG/Echo needed (look @fig-shockalgorithm).
-
-#### The need for Mechanical Ventilation
-
-Always asses the ability of a patient to protect his or her airway and to maintain adequate gas exhange. Early intubation or mechanical ventilation often required for two main reasons:
-
-1.  Acute hypoxemic respiratory failure.
-
-It may occurs in cardiogenic shock and pulmonary edema, septic shock with pneumonia or acute respiratory distress syndrome (ARDS).
-
-2.  Ventilatory failure
-
-Often occurs as a consquence of an increased load on the respiratory system in the form of acute metabolic acidosis or decreased lung compliance.
-
-Also in shock, a large percentage of CO need for respiratory muscle (10 folds), lactic acid production from inefficient respiratory muscle activity presents an additional ventilatory load. Ventilatory supports relieve work of breathing and allow redistribution of limited CO to other vital organ.\
-Sign of respiratory distress:
-
-- inability to speak full sentences,
-- accessory muscle activity
-- paradoxical abdominal muscle activity
-- extreme tachypnea (\>40 breath/min)
-
-After intubation and mechanical ventilation, declines in MAP frequently seen. The reasons:
-
-1.  Impended Venous Return from positive pressure ventilation (PPV)
-2.  reduced endogenous catecholamine secretion once stress associated with respiratory failures abates
-3.  Actions of drugs used in endotracheal intubation.
-4.  Right heart failure patients or preexisting pulmonary hypertension, due to increased right ventricula afterload due to PPV.
-
-Many patients may be fluid responsive. Therefore, fluid administration and vasopressor support might needed before intubation.
-
-```{r}
-#| fig-cap: "Approach to the patient in shock"
-#| echo: false
-#| output: false
-
-a <- node_aes(color = "White", shape = "rectangle", fixedsize = FALSE)
-
-approach_shock <-
-  create_graph() %>%
-  add_node(label = "Shock", node_aes = a) %>%
-  add_node(label = "Cold, clammy extremities", node_aes = a) %>%
-  add_node(label = "Warm, bounding pulse",node_aes = a) %>%
-  add_edge(from = 1, to = 2) %>%
-  add_edge(from = 1, to = 3) %>%
-  add_node(label = "Low Cardiac Output", node_aes = a) %>%
-  add_node(label = "High Cardiac Output", node_aes = a) %>%
-  add_edge(from = 2, to = 4) %>%
-  add_edge(from = 3, to = 5) %>%
-  add_node(label = "JVP Increased, crackles",node_aes = a) %>%
-  add_node(label = "JVP decrease, orthostasis",node_aes = a) %>%
-  add_edge(from = 4, to = 6) %>%
-  add_edge(from = 4, to = 7) %>% 
-  add_node(label = "Heart is full/cardiogenic shock", node_aes = a) %>%
-  add_node(label = "Evaluate for Ischemia", node_aes = a) %>%
-  add_node(label = "Consider Echo, Invasive monitoring", node_aes = a) %>%
-  add_node(label = "Inotropes, Afterload Reduction", node_aes = a) %>%
-  add_edge(from = 6, to = 8) %>%
-  add_edge(from = 8, to = 9) %>%
-  add_edge(from = 9, to = 10) %>%
-  add_edge(from = 10, to = 11) %>%
-  add_node(label = "Septic Shock, Liver Failure", node_aes = a) %>%
-  add_edge(from = 5, to = 12) %>%
-  add_node(label = "Antibiotics, Aggresive Resuscitation", node_aes = a) %>%
-  add_edge(from = 12, to = 13) %>%
-  add_node(label = "Heart is Empty/hypovolemic shock", node_aes = a) %>%
-  add_edge(from = 7, to = 14) %>%
-  add_node(label = "IV fluids", node_aes = a) %>%
-  add_edge(from = 14, to = 15) %>%
-  add_node(label = "No improvement??", node_aes = a) %>%
-  add_edge(from = 15, to = 16) %>%
-  add_node(label = "What does not fit??", node_aes = a) %>%
-  add_edge(from = 16, to = 17) %>%
-  add_node(label = "Adrenal Crisis, right heart syndrome, pericardial disease", node_aes = a) %>%
-  add_edge(from = 17, to = 18) %>%
-  add_node(label = "Consider Echocardiogram, Invasive monitoring", node_aes = a) %>%
-  add_edge(from = 18, to = 19) %>%
-  add_node(label = "May Convert to", node_aes = a) %>%
-  add_edge(from = 15, to = 20) %>%
-  add_edge(from = 20, to = 5)
-  
-render_graph(approach_shock)
+```{mermaid}
+%%| label: fig-alg-cvc-safety
+%%| fig-cap: "Ultrasound-guided Seldinger CVC safety chain highlighting 3SITES selection, maximal sterile barrier, mandatory pre-dilator wire-in-vein confirmation, and CAJ verification."
+flowchart LR
+  A["CVC Indicated<br/>3SITES Selection<br/>Plt >=20k Safe"] --> B["Full Sterile Barrier<br/>CHG 2% + Trendelenburg<br/>Head <30-45 Deg"]
+  B --> C["Real-Time US Entry<br/>Smooth J-Wire Pass<br/>Hold Wire Tail!"]
+  C --> D["HARD STOP: Verify<br/>Wire IN VEIN on US<br/>Short + Long Axis"]
+  D --> E["Dilate Skin/SubQ<br/>Insert Peres Depth<br/>Confirm CAJ on CXR"]
 ```
 
-```{r}
-#| label: fig-shockalgorithm
-#| fig-cap: "Approach to Shock"
-#| fig-cap-location: bottom
-#| fig-align: center
-#| fig-width: 4
-
-DiagrammeR::grViz("digraph {
-  
-graph[layout = dot, rankdir = TB, fontsize = 10]
-
-node[shape = rectangle]
-
-a [label = 'Shock']
-b [label = 'Cold, clammy extremities']
-c [label = 'Warm, bounding pulse']
-d [label = 'Low cardiac output']
-e [label = 'JVP Increased, crackles']
-f [label = 'JVP decrease, orthostasis']
-g [label = 'Heart is full/cardiogenic shock']
-h [label = 'Evaluate for MI']
-i [label = 'Consider Echo, invasive monitoring']
-j [label = 'Inotropes, afterload reduction']
-k [label = 'High Cardiac Output']
-l [label = 'Septic shock, liver failure']
-m [label = 'Antibiotics, aggresive resuscitation']
-n [label = 'Heart is Empty/Hypovolemic shock']
-o [label = 'IV fluids']
-p [label = 'no improvement??']
-q [label = 'What does not fit??']
-r [label = 'Adrenal crisis, right heart syndrome, pericardial disease']
-s [label = 'Consider echo, invasive monitoring']
-t [label = 'May convert to']
-
-a -> b 
-a -> c
-b -> d
-d -> e
-d -> f
-e -> g
-g -> h
-h -> i
-i -> j
-c -> k
-k -> l
-l -> m
-f -> n
-n -> o
-o -> p
-p -> q
-q -> r
-r -> s
-o -> t
-t -> k
-
-
-}")
+```{mermaid}
+%%| label: fig-alg-mech-rescue
+%%| fig-cap: "Acute vascular-access complication rescue pathway addressing >=7 Fr arterial cannulation, venous air embolism, vasopressor extravasation, and PICC-associated DVT."
+flowchart LR
+  A["Vascular Access<br/>Crisis Detected"] --> B{"Complication<br/>Syndrome?"}
+  B -- "Arterial >=7Fr<br/>Pulsatile Jet" --> C["LEAVE CATHETER IN!<br/>Transduce & Call<br/>Vascular Surg / IR"]
+  B -- "Air Embolism<br/>Hypoxia/Hiss" --> D["Cap Hub + 100% O2<br/>Durant Left-Down<br/>Aspirate Distal Port"]
+  B -- "Pressor Extrav<br/>Blanched Skin" --> E["Stop/Aspirate/Pull<br/>Warm + Phentolamine<br/>or 2% NTG Ointment"]
+  B -- "PICC Arm Swell<br/>US-Confirmed DVT" --> F["Anticoag >=3 Mo<br/>KEEP PICC if Working<br/>& Still Needed!"]
 ```
 
-### Respiratory Failure
+---
 
-Respiratory failure mechanistically on the basis of pathophysiology can be categorized onto:
+## Clinical Synthesis & Mastery {#sec-vascular-synthesis}
 
-##### Type 1: Acute Hypoxemic Respiratory Failure
+### Five High-Stakes ED, Ward, and ICU Clinical Cases
 
-It occurs due to alveolar flooding, subsquent Ventilation-perfusion (VP) mismatch and intrapulmonary shunt physiology.
+#### Case 1: The Poiseuille Blunder in Traumatic Hemorrhagic Shock
+A 38-year-old man arrives in the ED following a penetrating abdominal stab wound with blood pressure **74/42 mmHg**, heart rate 132 bpm, and cold mottled extremities. Nurses rapidly establish one 18G forearm IV, and the trauma resident halts blood-product setup to drape the neck and insert a **20-cm 7 Fr triple-lumen right IJ CVC** stating, *"We need a central line immediately so blood and fluids can go in much faster!"*
 
-Alveolar flooding occurs due:
+::: {.callout-tip title="Clinical Reasoning & Bedside Rescue (Case 1)" collapse="true"}
+**Diagnosis:** **Poiseuille's Law misapplication** causing dangerous delay in massive hemorrhagic shock resuscitation.
 
-- pulmonary edema, pulmonary edema further caused by:
-  - elevated pulmonary microvascular pressures (heart failure or fluid overload) or
-  - ARDS (low pressure pulmonary edema), defined as: acute onset ($\le$ 1 week) of bilateral opacities on chest imaging that are not fully explained by cardiac failure or fluid overload and ventilation perfusion mismatch, and shunt physiology that require positive end-expiratory pressure (PEEP)
-- lung injury
-- pneumonia
-- alveolar hemorrhage
+**Immediate Clinical Action:**
 
-Type 1 RF occurs in sepsis, gastric aspiration, pneumonia, covid-19, near drowning, multiple blood transfusion & pancreatitis.
+1. **STOP delaying resuscitation for a triple-lumen CVC!** By Poiseuille's equation ($Q \propto r^4 / L$), a **20-cm 16G CVC distal lumen** infuses more than **4 times slower** than a **4.5-cm 16G short PIV** (and an 18G CVC lumen is 8--10x slower than a 14G short PIV) [@marino].
+2. Immediately insert **two short 14G--16G peripheral IVs** (or an **external jugular 16G** / **proximal humerus IO** if peripheral veins are collapsed for $> 90$ seconds) and infuse warmed blood products via a **300 mmHg pressure bag / rapid infuser**.
+3. If central volume access is truly required for massive transfusion, place a short, wide **8.5 Fr central introducer sheath (Cordis / MAC)**—never a narrow 20-cm triple-lumen catheter.
+:::
 
-###### General Treatment
+#### Case 2: The Forbidden PICC in Stage G4 Chronic Kidney Disease
+A 62-year-old woman with diabetic nephropathy (**CKD Stage G4, eGFR 22 mL/min/1.73 m$^2$**) is hospitalized for methicillin-resistant *Staphylococcus aureus* (MRSA) diabetic-foot osteomyelitis requiring **4 weeks of intravenous vancomycin**. Anticipating outpatient parenteral antibiotic therapy (OPAT), the medical ward team places an order for a **5 Fr double-lumen right-arm PICC**.
 
-- Mechanical ventilation. Mechanical ventilation with high tidal volume (12 ml/kg ideal body weight) traditionally further injured the lung due to repeated alveoli overdistention and stretching. This is called ventilator induced volutrauma and even induce ARDS in patients without ARDS initialy. many studies point toward low tidal volume (6 ml/kg ideal body weight) improve survival.
+::: {.callout-tip title="Clinical Reasoning & Bedside Rescue (Case 2)" collapse="true"}
+**Diagnosis:** **Absolute KDOQI / MAGIC contraindication** to PICC placement in advanced chronic kidney disease (**CKD Stage G3b--G5, $\text{eGFR} < 45$**) [@lok_2020; @chopra_2015_magic].
 
-  reproduce Figure of Preassure volume relathionsip!!!
+**Immediate Clinical Action:**
 
-- Prone positioning
+1. **CANCEL the PICC order immediately!** PICCs (as well as midlines and subclavian CVCs) induce upper-extremity venous thrombosis and central venous stenosis that permanently destroy future hemodialysis arteriovenous fistula (AVF) sites.
+2. Consult **Nephrology** and **Infectious Diseases** collaboratively: evaluate whether a bioavailable oral alternative exists after initial clearance or, if 4 weeks of IV vancomycin is mandatory, place a **small-bore tunneled internal jugular catheter** (sparing both arms and the subclavian veins entirely) while using **dorsal hand veins only** for any temporary inpatient peripheral draws.
+:::
 
-- Low CVP or low PCWP or fluid conservatice approach fluid conservative management to maintain low CVP or PCWP associated with fewer days with mechanical ventilation than fluid liberal approach in patients that who have been resuscitated from shock.
+#### Case 3: Bright-Red Pulsatile Jet From a 7 Fr Right IJ Catheter
+During urgent ultrasound-guided right IJ CVC insertion in a 68-year-old septic shock patient, an unsupervised trainee loses track of the needle tip, skips the pre-dilator ultrasound wire check, dilates the tract, and threads the **7 Fr triple-lumen catheter** to 16 cm. Upon removing the guidewire, **bright-red arterial blood jets forcefully from the distal hub** in sync with the patient's heartbeat. Panicked, the trainee reaches for the suture scissors to pull the catheter out and press on the neck.
 
-##### Type 2 Respiratory Failure: Hypercapnic Respiratory Failure
+::: {.callout-tip title="Clinical Reasoning & Bedside Rescue (Case 3)" collapse="true"}
+**Diagnosis:** **Inadvertent $\ge 7\text{ Fr}$ carotid (or subclavian) arterial cannulation**—a life-threatening mechanical CVC complication.
 
-It is a consequence of alveolar hypoventilation and the results from inability to eliminate CO2 effectively. The cause categorized into:
+**Immediate Clinical Action:**
 
-- impaired CNS drive to breathe ("wont breathe") Cause: drug overdose, brainstem injury, sleep-disordered breathing, severe hypothyroidism
+1. **FREEZE — DO NOT PULL THE CATHETER OUT!** Blindly removing a dilated $\ge 7\text{ Fr}$ catheter from the carotid or subclavian artery carries up to **30--47% risk of catastrophic stroke, expanding neck hematoma with airway collapse, pseudoaneurysm, or fatal hemothorax** [@guilbert_2008; @marino].
+2. **Leave the catheter in place** as a temporary hemostatic tamponade, cap/flush gently with heparinized/saline line to prevent thrombosis (do not infuse vasopressors!), connect a pressure transducer to confirm arterial pressure, and notify **Vascular Surgery and Interventional Radiology EMERGENTLY** for controlled open surgical repair or endovascular covered stent-graft closure.
+3. **System Fix:** Enforce the mandatory **wire-in-vein short- and long-axis ultrasound verification gate BEFORE every single CVC skin dilation**.
+:::
 
-- reduced strength or impaired neuromuscular function in respiratory systems ("cant breathe") cause: impaired neuromuscular transmission (eg. myasthenia gravis, Guillain-Barre syndrome, amyotrophic lateral sclerosis) or respiratory muscle weakness (eg. myopathy, electrolye problem, fatigue)
+#### Case 4: The 20-Minute Infiltrated Ultrasound-Guided Basilic IV
+A 54-year-old morbidly obese man with cellulitis and difficult IV access undergoes ultrasound-guided cannulation of his right basilic vein located at a vertical depth of **1.6 cm** beneath the skin. Having only a standard **3.2-cm (1.25-inch) 20G Abocath** on the tray, the clinician inserts it at $45^\circ$, obtains a clean flash, and starts IV cefazolin. Twenty minutes later, the patient's upper arm is swollen, tense, and painful from **extravasation**.
 
-- increased load on respiratory system ("cant breathe") cause:
+::: {.callout-tip title="Clinical Reasoning & Bedside Rescue (Case 4)" collapse="true"}
+**Diagnosis:** **Pythagoras depth-length mismatch** leaving insufficient intraluminal catheter length ($\ll 50\%$ and $\ll 2.75\text{ cm}$) [@pandurangadu_2018].
 
-  - increased resistive load eg. brochospasm
+**Immediate Clinical Action:**
 
-  - reduced lung compliance eg. alveolar edema, atelectasis, intrinsip PEEP
+1. **Trigonometric Audit:** At depth $d = 1.6\text{ cm}$ and $45^\circ$ angle, subcutaneous tissue consumes $1.6 / 0.707 = \mathbf{2.26\text{ cm}}$ of the 3.2-cm cannula—leaving only **0.94 cm (29%)** inside the basilic vein! Any slight biceps motion pulls that tiny tip directly out into subcutaneous fat.
+2. Stop the infusion, remove the infiltrated cannula, elevate the arm, and re-site using a **dedicated 6.4-cm (2.5-inch) extended-dwell US-PIV** (leaving $6.4 - 2.26 = \mathbf{4.14\text{ cm}}$, or **65%** inside the lumen!).
+3. *Indonesian District Ward Workaround:* If only standard 4.5-cm 18G catheters are stocked, scan radially and proximally until you locate a peripheral vein sitting at **$\le 0.8\text{--}1.0\text{ cm}$ depth** rather than cannulating a 1.6-cm deep vessel with a short catheter.
+:::
 
-  - reduced chest wall compliance eg. pneumothorax, pleural effusion, abdominal distention
+#### Case 5: Arm Swelling Around a Functional Oncology PICC
+A 59-year-old woman with stage III colon cancer receiving adjuvant FOLFOX chemotherapy through a right-arm **5 Fr PICC** (tip properly located at the CAJ) presents with 3 days of right upper-arm aching and mild diffuse swelling. Duplex ultrasound confirms an **acute non-occlusive right basilic and axillary vein DVT** surrounding the catheter. The patient has no fever or exit-site erythema, both PICC lumens aspirate and flush effortlessly, and she still requires **3 more weeks of vesicant chemotherapy**.
 
-  - increased minute ventilation requirements eg. pulmoanry embolus with increased dead space fraction, sepsis
+::: {.callout-tip title="Clinical Reasoning & Bedside Rescue (Case 5)" collapse="true"}
+**Diagnosis:** **Catheter-associated upper-extremity DVT (UE-DVT)** in a functional, uninfected, clinically necessary PICC.
 
-###### general Treatment
+**Immediate Clinical Action:**
 
-Principal: reversing the underlying cause(s). Non-invasive ventilation (NIV) with positive pressure ventilation with tight fitting mask or nasal mask (avoidance of intubation) may stabilize these patients. It tested extensively in exacerbation of COPD. Contraindication for NIV include hemodynamic instability, inability to protect airway, respiratory arrests, significant airway secretions, significant aspiration risk.
+1. **Initiate therapeutic anticoagulation immediately** (LMWH or apixaban/rivaroxaban per oncology VTE guidelines) for a minimum of **3 months** (and continuing for as long as the catheter remains in place) [@kearon_2016_chest; @kucher_2011].
+2. **DO NOT REMOVE the PICC!** Guidelines explicitly recommend **retaining a functional, properly positioned (CAJ), uninfected PICC** when ongoing central access is still required—removing it unnecessarily forces a fresh contralateral catheter insertion and doubles bilateral thrombosis risk.
+3. Remove the PICC *only* if it becomes non-functional, malpositioned, infected (CLABSI), no longer clinically needed, or if symptoms worsen relentlessly despite therapeutic anticoagulation.
+:::
 
-##### Type 3 Respiratory Failure: Lung Atelectasis
+### Ten-Domain Vascular Access Safety Checklist
 
-The primary cause is lung atelectasis. It is common in perioperaticve period, this form is also called perioperative respiratory failure. Post general anesthesia, there are decrease in functional residual capacity lead to collapse of dependent lung units.
+| Domain | Bedside Verification Standard | Hard-Stop Rule |
+| :--- | :--- | :--- |
+| **1. MAGIC Appropriateness** | Match infusate pH/osmolarity/vesicant + planned duration | $\le 5$ d PIV, 6--14 d Midline (non-vesicant), $\ge 15$ d PICC, ICU shock CVC |
+| **2. KDOQI CKD Gate** | Check eGFR & dialysis plan before ANY upper-limb/chest line | **ZERO PICCs, Midlines, or Subclavian CVCs** if $\text{eGFR} < 45$ [@lok_2020] |
+| **3. Poiseuille Shock Rule** | Match conduit radius & length to volume urgency | Massive hemorrhage $\to$ **2x 14G--16G PIVs** or **8.5 Fr Introducer** (NOT 3-lumen CVC!) |
+| **4. DIVA & IO Clock** | Limit blind peripheral pokes & escalate early | **2 failed PIVs** $\to$ US-PIV/EJ; **$> 90$ s in arrest/shock** $\to$ **Proximal Humerus IO** |
+| **5. US-PIV Depth Math** | Verify vein depth vs. catheter shaft length | Ensure **$\ge 50\%$ ($\ge 2.75$ cm)** intraluminal (4.8--6.4 cm cannula or depth $\le 1.0$ cm) |
+| **6. PICC / Midline CVR & ZIM** | Measure un-tourniqueted vein ID & upper-arm zone | Enforce **$\text{CVR} \le 45\%$** ($\text{Fr}/3 \div \text{vein ID}$) & **Green Zone** (7--14 cm above MEC) |
+| **7. Coagulation Stewardship** | Apply SIR/SHM evidence prior to US-guided CVC | **NO routine FFP/Plt** if $\text{Plt} \ge 20\text{k}$ & cirrhosis (any INR) or non-cirrhosis $\text{INR} \le 3.0$ |
+| **8. CVC Sterility & Wire Gate** | Full barrier + dynamic US wire lock before dilation | **2% CHG + full drape**; confirm **wire IN VEIN (short + long axis)** BEFORE dilator! |
+| **9. Tip & Lumen Discipline** | CAJ verification + dedicated lumen assignment | CAJ (~2 VBU below carina on CXR); medial port **exclusive TPN**; **Huber needle ONLY** for Ports |
+| **10. Crisis Rescue Reflex** | Immediate protocolized mechanical & extravasation rescue | **$\ge 7$ Fr Artery = LEAVE IN**; Air Embolism = **Durant**; IO removed **$\le 24$ h**; keep working PICC in DVT |
 
-###### general treatment
+: Ten-Domain Master Vascular Access Safety Checklist Spanning PIV, DIVA, Midline, PICC, CVC, Ports, and Intraosseous Rescue. {#tbl-vascular-checklist .striped .hover tbl-colwidths="[22,40,38]"}
 
-treatment include: frequent positional changes, chest physiotherapy, upright positioning, control of incisional/or abdominal pain.
+---
 
-##### Type 4 Respiratory Failure: Metabolic Demands
+### Board-Style Single Best Answer (SBA) Review Questions (ABIM / PAPDI)
 
-Most often due to hypoperfusion of respiratory muscles in patients in shock. Normally, respiratory muscle consume \< 5% total cardiac outpur (CO) and oxygen delivery. Patients in shock oftern experience respiratory distress due to pulmonary edema (eg. in cardiogenic shock), lactic acidosis and anemia. In these conditions, up to 40% CO distributed to respiratory muscle.
+**Question 1.** A 45-year-old man with massive upper gastrointestinal variceal bleeding presents with blood pressure 68/40 mmHg and heart rate 136 bpm. Which single vascular access lumen delivers packed red blood cells and crystalloids at the **fastest volumetric flow rate** according to Poiseuille's Law?
 
-###### General Treatment
+- A. 18G medial lumen of a 20-cm triple-lumen right IJ CVC.
+- B. 16G distal lumen of a 20-cm triple-lumen right IJ CVC.
+- C. 4 Fr single-lumen 50-cm PICC.
+- D. 14G short peripheral intravenous catheter (4.5 cm length).
+- E. 20G extended-dwell 6.4-cm basilic vein catheter.
 
-Endotrachea intubation & mechanical ventilation allow blood redistributed to vital organ and reverse the underlying cause.
+::: {.callout-tip title="Answer & Rationale — Question 1" collapse="true"}
+**Correct Answer: D.**
 
-#### Mechanical Ventilation
+By Poiseuille's Law ($Q = \frac{\pi \Delta P r^4}{8 \eta L}$), volumetric flow increases with the **fourth power of internal radius** and decreases **inversely with catheter length** [@marino]. A short **14G peripheral IV (4.5 cm)** delivers ~270 mL/min by gravity and ~490 mL/min under a 300 mmHg pressure bag—far outpacing both the 16G (~52--110 mL/min) and 18G (~26--55 mL/min) lumens of a 20-cm triple-lumen CVC or a 50-cm PICC. (The only central conduit faster than a 14G PIV is a short, wide **8.5 Fr rapid-infusion introducer sheath**.)
+:::
 
-mechanical ventialtion is used to assist or replace sponstaneus breathung. Its application of high oxygen content + positive pressure. Primary indication is **acute respiratory** failure which there are two basic types: 1. hypoxemic and 2. hypercarbic. *Hypoexemic* present when arterial O2 saturation \<90% despite increased inspired O2 fraction due to ventilation perfusion mismatch or shunting. *Hypercarbic* characterized by elevated arterial CO2 (usually \>50 mmHg) resulting from conditions that decrease minute ventilation or increased physiologic dead space.
+**Question 2.** A 67-year-old man with Stage G4 chronic kidney disease (**eGFR 24 mL/min/1.73 m$^2$**) requires 6 weeks of intravenous daptomycin for prosthetic valve endocarditis. Based on MAGIC and KDOQI vascular access guidelines, which catheter is **most appropriate**?
 
-##### Types of Mechanical Ventilation
+- A. 5 Fr double-lumen PICC in the right basilic vein.
+- B. 4 Fr single-lumen PICC in the left cephalic vein.
+- C. Right infraclavicular subclavian non-tunneled CVC.
+- D. Midline catheter in the right brachial vein for 6 weeks.
+- E. Small-bore **tunneled internal jugular** catheter placed in consultation with Nephrology.
 
-there are two types of MV: noninvasive ventilation (NIV) and invasive (conventional MV)
+::: {.callout-tip title="Answer & Rationale — Question 2" collapse="true"}
+**Correct Answer: E.**
 
-###### Noninvasive ventilation
+Both **KDOQI 2019** [@lok_2020] and **MAGIC** [@chopra_2015_magic] strictly contraindicate **PICCs, midlines, and subclavian CVCs** in CKD Stage G3b--G5 ($\text{eGFR} < 45$) because they cause peripheral venous thrombosis and central subclavian vein stenosis that ruin future arteriovenous fistula creation. A **small-bore tunneled internal jugular catheter** preserves both upper extremities and subclavian veins while safely delivering 6-week outpatient therapy.
+:::
 
-NIV: effective in acute and chronic respiratory failure with fewer complication (pneumonia & tracheolaringeal trauma). NIV provided by tight fitting mask, a nasal mask similar to taht used for sleep apnea. It is especially effective in COPD. Modes used are bilevel positive airway pressure (BiPAP) or pressure support ventilation (PSV). Both used positive pressure during inspiration and expiration, althouhg lower in expiration. Trial showed: COPD exacerbation ph 7,25 - 7,35 associated with good outcomes, for ph \<7,25 the failure increase with decreasing ph. patient with ph \>7,35 NIV is not better than conventional treatment (controlled O2, systemic glucocorticoid, bronchodilator and antibiotics).
+**Question 3.** In the multicenter randomized **3SITES trial** (Parienti *NEJM* 2015) comparing subclavian, internal jugular, and femoral non-tunneled ICU central venous catheters, which trade-off was definitively demonstrated?
 
-THe used of NIV in other respiratory failure is limited, and in some conditions contraindicated (cardiac arrest, respiratory arrest, decreased consciousness, GI bleeding, hemodynamic instability, MI, facial trauma, upper airway obstruction, inability to clear secretion), and may delay life saving measure. Reduced respiratory rate, decreased the use of accesory muscle (scalene, sternomastoid and intercostal) are good clinical indicator of improvement. ABG should be evaluated hours after NIV initiation, if no improvement it may need a conventional MV
+- A. Femoral CVCs had the lowest infection rate and lowest DVT rate.
+- B. **Subclavian CVCs** had the **lowest composite risk of CLABSI and symptomatic DVT**, but the **highest risk of pneumothorax** requiring chest tube drainage.
+- C. Internal jugular CVCs had a higher pneumothorax rate than subclavian CVCs.
+- D. All three sites had identical CLABSI and DVT rates regardless of BMI.
+- E. PICCs had lower DVT rates than non-tunneled subclavian CVCs in ICU patients.
 
-###### Invasive Ventilation (Conventional MV)
+::: {.callout-tip title="Answer & Rationale — Question 3" collapse="true"}
+**Correct Answer: B.**
 
-Intubation (cuffed tibed inserted to trachea) to allow conditioned (warmed, oxygenated, humidified) gas delivered to the airways.
+The landmark **3SITES** trial ($N = 3{,}471$ CVCs) established that **subclavian** placement achieved the lowest composite rate of CLABSI and symptomatic DVT (**1.5 vs. 3.6 IJ vs. 4.6 femoral per 1,000 catheter-days**), at the cost of a higher pneumothorax rate (**1.5% vs. 0.5% IJ**) [@parienti_2015_3sites].
+:::
 
-Principles of MV: optimize oxygenation while avoiding ventilator-induced lung injury due to overstretch and collapse/re-recruitment (protective ventilatory strategy)
+**Question 4.** You are preparing to insert a **5 Fr double-lumen PICC** in a non-CKD patient with normal renal function. Measuring the right basilic vein without a tourniquet on transverse ultrasound, what is the **minimum internal vein diameter** required to keep the Catheter-to-Vein Ratio (CVR) at **$\le 45\%$** per INS 2024 standards?
 
-##### Modes of Ventilation
+- A. 1.7 mm.
+- B. 2.5 mm.
+- C. 3.0 mm.
+- D. **3.7--4.0 mm**.
+- E. 6.5 mm.
 
-modes are the manner in which breaths are triggered, cycled and limited. - trigger: inspiratory effort or time based signal - cycle : refers to the factors that determine the end of inspiration (volume, pressure and time cycling) - limiting factors are operator-specified values: airway pressure.
+::: {.callout-tip title="Answer & Rationale — Question 4" collapse="true"}
+**Correct Answer: D.**
 
-Most patient ventilated with assist-control, intermittent mandatory ventilation, PSV.
+Catheter outer diameter in millimeters equals $\text{French} / 3$. A **5 Fr PICC** has an outer diameter of $5 / 3 = \mathbf{1.67\text{ mm}}$. To keep $\text{CVR} \le 45\%$, the minimum resting vein diameter is $1.67 / 0.45 = \mathbf{3.71\text{ mm}}$ ($\approx 4.0\text{ mm}$) [@sharp_2015; @nickel_2024_ins]. (An optimal $\le 33\%$ ratio would require $\ge 5.0\text{ mm}$.)
+:::
 
-###### Assist control ventilation
+**Question 5.** A 51-year-old man with decompensated alcoholic cirrhosis (**INR 2.3, platelet count 38,000/$\mu\text{L}$**, no active mucocutaneous bleeding) develops septic shock requiring norepinephrine and an urgent **ultrasound-guided right IJ CVC**. What is the most evidence-based periprocedural hemostasis strategy?
 
-Assist control (ACMV) is the most widely used. Used in initiation of MV. trigger: initiated by patient inspiratory effort, if none detected, by specified time signal. cycle: pressure or volume cycle. limit: specified tidal-volume, RR defined by patients rate or backup rate.
+- A. Delay the CVC for 3 hours while transfusing 4 units of FFP and 1 unit of platelets to achieve $\text{INR} < 1.5$ and $\text{Plt} > 50{,}000/\mu\text{L}$.
+- B. Proceed directly with **real-time ultrasound-guided right IJ CVC without prophylactic FFP or platelet transfusion**.
+- C. Give intravenous vitamin K 10 mg and 4-factor prothrombin complex concentrate (4F-PCC) first.
+- D. Avoid the compressible IJ vein and place a blind subclavian CVC instead.
+- E. Administer recombinant Factor VIIa prior to venipuncture.
 
-problem: auto-peep might occurs if dynamic hyperinflation due to high RR happens.
+::: {.callout-tip title="Answer & Rationale — Question 5" collapse="true"}
+**Correct Answer: B.**
 
-###### Intermittent Mandatory Ventilation
+Per **SIR 2019** [@patel_2019_sir] and **AGA / AASLD** cirrhosis guidance [@o_leary_2019; @northup_2021], ultrasound-guided CVC insertion is a **low-bleeding-risk procedure**. Cirrhotic patients have **rebalanced hemostasis** (INR does not predict procedural bleeding, and FFP raises portal pressure/volume overload without reducing hemorrhage!), and prophylactic platelets are unnecessary unless **platelets $< 20{,}000/\mu\text{L}$**. Choose a **compressible site (IJ or femoral)** under real-time US rather than a non-compressible subclavian vein.
+:::
 
-Most commmon modes: SIMV trigger: set mandatory breath, between each mandatory breath patient can breath spontaneously. in SIMV, mandatory breath delivered in syncrony with patients breath.if patient fail to initiate a breath, the machine give fixed volume and reset its timer for next breath. cycle: defined volume, limit:
+**Question 6.** A 70-year-old hospitalized woman with difficult IV access requires **10 days of intravenous ceftriaxone** (pH 6.7, isotonic, non-vesicant) for complicated pyelonephritis. Her eGFR is 72 mL/min/1.73 m$^2$. Which vascular access device is **most strongly favored** by MAGIC and recent multicenter outcome trials?
 
-difference with ACMV: only the a preset number of breath are ventilator-assisted. SIMV allowd patients with intact respiratory drive to exercise inspiratory msucles between assisted breath, useful for supporting and weaning intubation. problem: difficult to use in tacypnea, due to expiration attemp during ventilator inspiratory cycle. The pressure increase, and may abort the inspiration and thus lower tidal volume. In contrast, for tachypnea represent of metabocl or respiratory acidosis, change in ACMV will increase minute ventilation and help normalize pH
+- A. Standard 20G short hand IV left in place for 10 days.
+- B. **Midline catheter** placed via ultrasound in the upper-arm basilic vein.
+- C. Double-lumen 5 Fr PICC.
+- D. Non-tunneled femoral CVC.
+- E. Surgically implanted chest Port-a-Cath.
 
-###### Pressure-support Ventilation
+::: {.callout-tip title="Answer & Rationale — Question 6" collapse="true"}
+**Correct Answer: B.**
 
-trigger: patient breath cycle: flow, isnpiration is terminated when airflow fall below a certain level. limit: pressure
+For **6--14 days of peripherally compatible (non-vesicant, pH 5--9, $< 600\text{--}900$ mOsm/L)** therapy in a DIVA patient with intact renal function, a **midline catheter** is preferred over a PICC—delivering significantly lower rates of bloodstream infection and catheter occlusion while avoiding central venous risks [@chopra_2015_magic; @swaminathan_2022]. (Note: if she instead required **TPN or vesicant chemotherapy**, a midline would be strictly *contraindicated*!)
+:::
 
-provides graded asistence and differs from the other two in that the operator set the pressure level to augment every spontaneous breath. The level of pressure is adjusted by observing the patiens RR.
+**Question 7.** While inserting a right IJ CVC in a spontaneously breathing patient who inadvertently sat up slightly while the distal catheter hub was briefly left uncapped, the operator hears a distinct **"sucking" hiss**, followed seconds later by acute dyspnea, $\text{SpO}_2$ dropping to 82%, hypotension (76/44 mmHg), and a sudden drop in $\text{EtCO}_2$. After immediately occluding the catheter hub and giving 100% $\text{FiO}_2$, what is the immediate positioning maneuver of choice?
 
-###### Pressure-Control Ventilation (PCV)
+- A. Upright high-Fowler position ($90^\circ$) to ease work of breathing.
+- B. Supine flat with neck hyperextended.
+- C. **Durant maneuver (Left Lateral Decubitus + Trendelenburg head-down)**.
+- D. Right lateral decubitus + reverse Trendelenburg.
+- E. Immediate prone positioning.
 
-useful to limit peak pressure, in patients with preexisting barotreauma or post htoracic surgery.
+::: {.callout-tip title="Answer & Rationale — Question 7" collapse="true"}
+**Correct Answer: C.**
 
-trigger: time cycle: time, limit: pressure
+The presentation is classic **venous air embolism (VAE)** causing right ventricular outflow tract air-lock. Placing the patient in the **Durant position (left lateral decubitus with head-down Trendelenburg tilt)** causes buoyant air bubbles to float upward into the **right ventricular apex** away from the pulmonary outflow tract, restoring pulmonary perfusion while allowing attempted aspiration through the distal CVC lumen [@marino].
+:::
 
-minute ventilation is altered through RR and pressure control.
+**Question 8.** A 58-year-old man in witnessed cardiac arrest has **two failed peripheral IV attempts over 90 seconds** due to severe obesity and profound peripheral collapse. Which intraosseous (IO) site and operational step provide the **fastest central drug transit and highest fluid flow rate** in adults?
 
-###### Continous Positive Airway Pressure (CPAP)
+- A. Distal tibia with gravity drip only (no flush).
+- B. **Proximal humerus** (greater tubercle) with a **mandatory forceful 10 mL normal saline syringe flush** followed by a **300 mmHg pressure infuser bag**.
+- C. Iliac crest with a 15-mm pink needle.
+- D. Proximal tibia infused slowly without pressure bag, left in place for 72 hours.
+- E. Mid-shaft radius via manual butterfly needle.
 
-All ventilation occurs through the patients spontaneus efforts. The machine provide fresh gas to the circuit and set constant pressure.
+::: {.callout-tip title="Answer & Rationale — Question 8" collapse="true"}
+**Correct Answer: B.**
 
-##### Protective Ventilatory Strategy
+In adults, the **proximal humerus** is the #1 IO resuscitation site, achieving **~5 L/hr flow rates** and a **3-second central transit time to the heart** (vs. ~1 L/hr in the proximal tibia) [@paxton_2009_io]. Because bone marrow trabeculae resist passive gravity drip, a **forceful 10 mL NS bolus flush** and **300 mmHg pressure bag** are mandatory (plus 20--40 mg IO lidocaine first if conscious), and every IO catheter must be removed within **$\le 24\text{ hours}$**.
+:::
 
-Whatever the modes of MV, the principles:
+**Question 9.** A 50-year-old breast cancer patient with an implanted right-chest **Port-a-Cath** arrives in the ED with neutropenic fever. The junior nurse prepares to access the subcutaneous port reservoir to draw blood cultures and administer piperacillin-tazobactam. Which needle MUST be used?
 
-1.  Set target tidal volume close to 6 ml/kg of ideal body weight
-2.  Prevent plateu pressure exceed 30 cm H~2~O
-3.  Use the lowest possible FIO~2~ to keep SaO~2~ $\ge$ 90%
-4.  Adjust the PEEP to maintain alveolar patency while preventing overdistention and closure/reopening.
+- A. Standard 20G hypodermic beveled needle.
+- B. Standard 18G IV angiocatheter (*Abocath*).
+- C. **Deflected, non-coring Huber needle** under sterile prep.
+- D. 25G spinal Quincke needle.
+- E. 15G intraosseous drill needle.
 
-##### Maintenance for mechanical Ventilated patients
+::: {.callout-tip title="Answer & Rationale — Question 9" collapse="true"}
+**Correct Answer: C.**
 
-**Respiratory System Mechanics**
+Implanted vascular ports (*Port-a-Cath*) contain a dense self-sealing silicone septum engineered exclusively for **non-coring Huber needles** (whose deflected point slices without punching out a core). Puncturing a port with any standard beveled hypodermic needle or IV angiocatheter **cores a permanent hole through the silicone membrane**, causing irreversible port leakage and devastating vesicant extravasation into the chest wall [@nickel_2024_ins].
+:::
 
-Peak airway pressure dtermined by two variable: airway resistance and respiratory system compliance. At the end of inspiration, there are transient pause of inspiratory flow, the pressure called plateu pressure. Plateu pressure determined by respiratory system compliance. During volume controlled ventilation, the difference peak airway pressure (airway + respiratory system) and plateu pressure (respiratory system) provides a quantitative assesment of airway resistance. Patients with increased airway resistence typically have increased peak airway pressures and abnormally high gradients between peak and plateu airway pressure (\> 10 - 15 cmH~2~O) at a constant inspiratory flow rate of 1 L/s(shown in figure @fig-airwayresistance. Normally, respiratory system compliance is \~ 100 ml/cmH~2~O, divided by the lungs and chest wall. Pathophysiologic process decrease wall compliance such as pleural effusion, pneumothorax & increase abdominal girth. Lung compliance decreased by pneumonia, pulmonary edema, alveolar hemorrhae, interstitial lung disease, or auto PEEP. Auto-PEEP occurs when there is insufficient time for emptying of alveoli before the next inspiratory cycle, thus alveoli failed to decompress fully and remains positive pressure at all phase of respiration. Theis phenomenon results most commonly from obstruction of distal airways such as Asthma or COPD.
+---
 
-![Graph Illustration taken from harrison](Airway_resistance.png){#fig-airwayresistance}
+### Core Textbooks, Guidelines, and Primary References
 
-Patients frequently require sedatives & analgetics.
+| Resource / Guideline | Scope in This Chapter | Key Citation |
+| :--- | :--- | :--- |
+| **MAGIC Guidelines (Chopra 2015)** | Multispecialty appropriateness criteria for PIV, US-PIV, Midline, PICC, CVC, & Ports | @chopra_2015_magic |
+| **INS 2024 Infusion Therapy Standards (9th Ed.)** | CVR $\le 45\%$, Dawson ZIM zones, midline/PICC tip standards, occlusion & port care | @nickel_2024_ins; @dawson_2011_zim |
+| **3SITES Trial (Parienti NEJM 2015) & Marino** | RCT comparing subclavian, IJ, and femoral CVC CLABSI, DVT, & pneumothorax; Poiseuille & VAE | @parienti_2015_3sites; @marino |
+| **KDOQI 2019 Vascular Access Guidelines** | Vein preservation prohibiting PICCs, midlines, & subclavian CVCs in CKD G3b--G5 | @lok_2020 |
+| **SHM 2019, Saugel 2017, & Godoy 2012** | Real-time US guidance for CVC & DIVA, wire-in-vein verification, & CXR CAJ landmarks | @franco_sadud_2019; @saugel_2017_cvc; @godoy_2012b; @soni_2019 |
+| **SIR 2019 & AGA/AASLD Coagulation Guidance** | Evidence-based platelet ($\ge 20\text{k}$) and cirrhosis INR safety without prophylactic FFP | @patel_2019_sir; @o_leary_2019; @northup_2021 |
+| **Swaminathan 2022, Sharp 2015, & Pandurangadu 2018** | Midline vs. PICC outcomes, CVR DVT thresholds, & $\ge 50\%$ US-PIV intraluminal geometry | @swaminathan_2022; @sharp_2015; @nifong_2011; @pandurangadu_2018 |
+| **Tian 2020, CLOVERS 2023, Guilbert 2008, & Paxton 2009** | Peripheral vasopressor safety, $\ge 7$ Fr arterial rescue, PICC DVT retention, & humeral IO | @tian_2020_pvaso; @loubani_2015; @clovers_2023; @guilbert_2008; @paxton_2009_io; @kearon_2016_chest |
 
-###### Analgesics
+: Core References for Vascular Access Selection, Ultrasound-Guided Cannulation, Intraosseous Rescue, and Mechanical Complication Management. {#tbl-vascular-references .striped .hover tbl-colwidths="[34,46,20]"}
 
-Opieates is the mainstay of mechanicaly ventilated patients
+::: {.callout-note title="Dual Coding & Spaced Repetition Strategy"}
+Convert these biophysical principles and mechanical rescue reflexes into rapid shift-ready intuition using a **1--3--7--21 day** spaced-retrieval cycle anchored to @fig-poiseuille-flow, @fig-magic-kdoqi-map, and the five **Visual Mnemonics**:
 
-###### Sedatives
-
-After pain adequately controlled, sedation needed for anxiolysis, treatment of subjective dyspnea, reduction of autonomic hyperactiviy, reduction of total O2 consumption. Nonbenzodiazepin are preffered because benzodiazepin associated with increased delirium and worse patients outcome.
-
-Amnesia could be achieved with propofol or benzodiazepine such lorazepam or midazolam.
-
-###### Neuromuscular Blocking Agents
-
-Patients with ventilatory dyssyncrony despite optimal sedation may needed paralytics agents. Wathout for prolonged weakness, a myopathy known as the postparalytics syndrome. Thus, neuromuscular blocking is the last agent, only in patients which fail to achieve ventilator syncrony with aggresive sedation. Remember, neuromuscular blocking agent do not results in pharmacological paralysis without altering mental status, thus sedative is almost always required for amnesia.
-
-##### Ventilator Weaning and Extubation
-
-Recognition of patients readyness to be liberated from mechanical ventilation is important. Screening conducted daily, criteria:
-
-1.  Stable oxygenation (Pao~2~ / Fio~2~ \> 200 and PEEP $\le$ 5 cm H~2~O)
-2.  Cough and Airway Reflexes Intact
-3.  No Vasopressor administered
-4.  No Sedatives adminsitered
-
-if all requirement passed, patient should undergi a spontaneous breathing trial (SBT), if sedative still administered, patients could also undergo spontaneous awakening trial (SAT.
-
-SAT/SBT trial consist of a period of breathing through endotracheal tube with little or without ventilator support (CPAP 1-5 cmH~2~O with or without low-level pressure support (PSV) and open T-piece breahing system) for 30 - 120 minutes. SBT Failure or should be stopped if:
-
-1.  RR \>35 min for \>5 min
-2.  O~2~ saturation \<90%
-3.  HR \> 140x/min or a 20% increase or decrease from baseline
-4.  SBP \<90 mmHg or \>180 mmHg
-5.  Increased anxiety or diaphoresis
-
-if none of these events occured, patients should considered for an extubation trial. Despite these carefull criteria, 10% patients develop respiratory distress after extubation and may require resumption of mechanical ventilation and reintubation.
-
-Once patients determined that able to breath spontaneously, then proceeed to remove the artificial airway which should be undertaken only when it is patients showed the ability to protect airway, able to cough and clear secretions, alert enough to follow commands. If reintubation is deemed difficult if required, evaluation with cuff-leak test is supported by evidence. If possibility of post-extubation stridor, administration of systemic steoroid should be given.
-
-#### Prolonged MV and Tracheostomy
-
-5-13 % patients with MV will go on to require prolonged MV (\>21 days). It is important to decide whether and when to perform a trachoestomy. Tracheostomy is though to be more comfortable, require less sedation, and provide a more secure airway and reduce weaning time.
-
-In general, if a need of MV for \>10-14 days, a tracheostomy would be indicated.
-
-##### Maintenance for mechanical Ventilated patients
-
-**Respiratory System Mechanics**
-
-Peak airway pressure dtermined by two variable: airway resistance and respiratory system compliance. At the end of inspiration, there are transient pause of inspiratory flow, the pressure called plateu pressure. Plateu pressure determined by respiratory system compliance. During volume controlled ventilation, the difference peak airway pressure (airway + respiratory system) and plateu pressure (respiratory system) provides a quantitative assesment of airway resistance. Patients with increased airway resistence typically have increased peak airway pressures and abnormally high gradients between peak and plateu airway pressure (\> 10 - 15 cmH~2~O) at a constant inspiratory flow rate of 1 L/s(shown in figure @fig-airwayresistance. Normally, respiratory system compliance is \~ 100 ml/cmH~2~O, divided by the lungs and chest wall. Pathophysiologic process decrease wall compliance such as pleural effusion, pneumothorax & increase abdominal girth. Lung compliance decreased by pneumonia, pulmonary edema, alveolar hemorrhae, interstitial lung disease, or auto PEEP. Auto-PEEP occurs when there is insufficient time for emptying of alveoli before the next inspiratory cycle, thus alveoli failed to decompress fully and remains positive pressure at all phase of respiration. Theis phenomenon results most commonly from obstruction of distal airways such as Asthma or COPD.
-
-![Graph Illustration taken from harrison](Airway_resistance.png)
-
-Patients frequently require sedatives & analgetics.
-
-###### Analgesics
-
-Opieates is the mainstay of mechanicaly ventilated patients
-
-###### Sedatives
-
-After pain adequately controlled, sedation needed for anxiolysis, treatment of subjective dyspnea, reduction of autonomic hyperactiviy, reduction of total O2 consumption. Nonbenzodiazepin are preffered because benzodiazepin associated with increased delirium and worse patients outcome.
-
-Amnesia could be achieved with propofol or benzodiazepine such lorazepam or midazolam.
-
-###### Neuromuscular Blocking Agents
-
-Patients with ventilatory dyssyncrony despite optimal sedation may needed paralytics agents. Wathout for prolonged weakness, a myopathy known as the postparalytics syndrome. Thus, neuromuscular blocking is the last agent, only in patients which fail to achieve ventilator syncrony with aggresive sedation. Remember, neuromuscular blocking agent do not results in pharmacological paralysis without altering mental status, thus sedative is almost always required for amnesia.
-
-##### Ventilator Weaning and Extubation
-
-Recognition of patients readyness to be liberated from mechanical ventilation is important. Screening conducted daily, criteria:
-
-1.  Stable oxygenation (Pao~2~ / Fio~2~ \> 200 and PEEP $\le$ 5 cm H~2~O)
-2.  Cough and Airway Reflexes Intact
-3.  No Vasopressor administered
-4.  No Sedatives adminsitered
-
-if all requirement passed, patient should undergi a spontaneous breathing trial (SBT), if sedative still administered, patients could also undergo spontaneous awakening trial (SAT.
-
-SAT/SBT trial consist of a period of breathing throung endotracheal tube without ventilator support (CPAP 5 cmH~2~O with or without low-level pressure support and open T-piece breahing system) for 30 - 120 minutes. SBT Failure or should be stopped if:
-
-1.  RR \>35 min for \>5 min
-2.  O~2~ saturation \<90%
-3.  HR \> 140x/min or a 20% increase or decrease from baseline
-4.  SBP \<90 mmHg or \>180 mmHg
-5.  Increased anxiety or diaphoresis
-
-if none of these events occured, patients should considered for an extubation trial. Despite these carefull criteria, 10% patients develop respiratory distress after extubation and may require resumption of mechanical ventilation and reintubation.
-
-### Multiorgan system failure
-
-Multiorgan system failure, defined by the simultaneous presence of physiologic dysfunction and/or failure of two or more organs. Organ failure, no matter how it is defined must persist beyond 24 hours.
-
-## Specific Critical illness
-
-### Acute Respiratory Distress Syndrome (ARDS)
-
-ARDS is clinical syndrome of **severe dyspnea** of rapid onset, **hypoxemia**, and **diffuse pulmonary infiltrates** leading to respiratory failures.
-
-### Diagnostic Criteria for ARDS
-
-```{r}
-#| echo: false
-#| message: false
-
-ards <- read_sheet("https://docs.google.com/spreadsheets/d/1X1v0OOdzwSVROfs8C8JMvcjdi0EUFy9cQGwfcwFLuqE/edit#gid=0", sheet = 2)
-
-ards_tbl <- 
-  gt(ards)
-
-ards_tbl
-```
-
-ddx: - cardiogenic pulmonary edema - bilateral pneumonia - alveolar hemorrhage
-
-### Epidemiology
-
-Estimated incidence: 60/100.000 population.
-
-#### Etiology
-
-ARDS can be caused by diffuse lung injury from many medical and surgical disorders. It may be direct (on the lung) or indirect (extrapulmoner including thoracic structure). The most case (\>80%) are caused by pneumonia and sepsis. Then, gastric aspiration, trauma, multiple transfusiion, pancreatitis, and drug overdose. Traumatic cause include pulmonary contusion, multiple bone fractures, chest trauma/flail chest. The risk increase with predisposing medical condition.
-
-#### Pathophysiology
-
-Natural history of ARDS divided into 3 phases - exudative, proliferative, and fibrotic.
-
-##### Exudative Phase
-
-This phase encompases the first 7 days after precipitating ARDS risk factor. The alveolar capillary endhotelial cells and type 1 pneumocytes injured, loss of tight alveolar barrier to fluid and macromolecules. Edema fluid contain protein accumulates in the interstitial and alveolar spaces. Proinflamatory cytokines increase followed by leukocytes recruitment. The leaked plasma condensed and agrreagte in the air spaces + cellular debris + dysfunctional surfactant to form hyaline membran whorls.
-
-Alveolar edema predominantly involves dependent portions of the lung with diminished aeration. Large lung diminished aeration cause decrease lung compliance. Alteration in alveolar spaces are exacerbated by microvascular occlusion leading to reduced perfusion and pulmonary hypertension. it also cause intrapulmonary shunting and hypoxemia, leading to dyspnea.
-
-sign: - dyspnea, may leads to respiratory fatigue - chest radiograph reveals opacities resembling pulmonary edema. distinguishing featues from cardiogenic pulmonary edema are no cardiomegaly, no pleural effusin, or no pulmonary vascular redistribution. - laboratory finding indicative of the underlying disoder.
-
-##### Proliferative Phase
-
-phase day 7 to 21. May showed an improvement, including weaning of mechanical ventilation. It may shows some degree of lung repair, reduced alveolar exudates, and shift to lymphocytes predominant infiltrat, increased surfactant.
-
-sign: - improvement in symtoms, but still dyspnea - tachypnea - hypoxemia
-
-##### Fibrotic Phase
-
-Phase 3-4 weeks after lung injury. Many patients may recover, but some enter a fibrotic phase. The exudate convert to extensive alveolar duct and interstitial fibrosis. desctruction of acinar architecture leads to emphysema like changes (bullae), and may also develop microvascular occlusion and pulmonary hypertension.
-
-#### Treatment
-
-##### General Principles
-
-Emphasize on treatment of the Critical ill
-
-1.  treatment of underlying cause
-2.  minimization of unnecessary procedures
-3.  standardized bundle care
-4.  promt recognition of nosocomial infections
-5.  adequte nutrition
-
-```{r}
-#| label: fig-ardsalgorithm
-#| fig-cap: "ARDS Algorithm"
-#| fig-cap-location: bottom
-#| fig-align: center
-#| fig-width: 4
-
-DiagrammeR::grViz("
-      digraph ards {
-      
-      graph[layout = dot, rankdir = TB, fontsize = 10]
-      
-      node[shape = rectangle]
-      
-      a [label = 'Initiate volume/pressure limited ventilation, (TV <= 6 ml/kg; Plateu pressure <= 30 cmH20, RR <= 35)']
-      b [label = 'Oxygenate, (FiO2 <= 0.6; SpO2 88-95%)']
-      c [label = 'Minimize acidosis (ph => 7.3; RR < 35)']
-      d [label = 'Diuresis (MAP => 65; avoid hypoperfusion)']
-      
-      a -> b -> c -> d
-      
-      
-      }
-")
-```
-
-##### Mechanical Ventilation
-
-Patient meeting criteria ARDS frequently become respiratory fatigues, so it requires mechanical ventilation.
-
-###### Minimize ventilator induced lung injury
-
-Mechanical ventilatio (MV) can save lifes, but also can aggravate lung injury due to volutrauma and atelectrauma. Volutrauma can occurs due to overdistention of alveoli due to effort to inflate the consolited lungs thus damaging the still functioning alveoli.
-
-- **Low tidal volume 6ml/kg predicted body weight are better than coenventional 12 ml/kg bodyweight.**
-- lower airway pressure, plateu pressure $\le$ 30 cm H~2~O.
-- RR $\le$ 35
-
-###### Minimize atelectrauma
-
-In presence of fluid and loss of surfactant, PEEP is required to prevent atelectasis. PEEP is adjusted to minimize FIO~2~ while able to provide adequate PaO~2~ without causing alveolar overdistention. Follow table of PEEP-FiO~2~ combinations from ARDS Network trial.
-
-other technique includes **recruitment manuever**, that transiently increase PEEP to high levels to recruit ateletatic lung can increase oxygenation, but a mortality benefit has not been established.
-
-###### Prone positioning
-
-It improves survival.
-
-##### Fluid Management
-
-increased pulmonary vascular permeability leading to interstitial and alveolar edema fluid rich in protein is a centra features of ARDS. impaired vascular integrity augments the normal increase in extravascular lung water. Thus keeping low left atrial filling pressure could minimize pulmonary edema. Fluid restriction and diuretics should be an important aspect of ARDS management, limited only by hypotension and hypoperfusion.
-
-##### Neuromuscular blockage
-
-Sedation alone may not adequate for ventilator syncrony. Selective use of neuromuscular blockage for ventilator syncrony could improves survival.
-
-##### Glucocorticoids
-
-Current evidence does not support the routine use of glucocorticoids.
-
-#### Prognosis
-
-extrapulmonary organ failures and sepsis counts \> 80% of deaths. Risk factor for reduced survival are age (\>60 yo), preexistin organ dysfunction. Patients who survives despite prolonged respiratory failures and dependent on MV may recover within 6 months.
-
-### Approach to Circulatory Shock
-
-shock is the clinical condition of organ dysfuntion resulting from imbalance between celular oxygen supply and demand. Shock is reversible in early state, but if left untreated leads to multisystem organ dysfunction and death.
-
-#### Pathophysiology of Shock
-
-The cellular oxygen imbalance most commonly related to impaired oxygen delivery in the setting circulatory failure. - shock may also occurs in the setting of failure oxygen utilization (cyanide poisoning) - and state of increased oxygen demand.
-
-In the setting of inadequate oxygen supply, the cell cannot maintain aerobic metabolism, thus forced into anaerobic metabolism and produce lactate and less ATP. Less ATP supply impaired cell ability to maintain hemeostasis such as maintaining N/K pump. Celular pump failure cause influx of calcium and leads to activation of phospolipases and protease, causing cellular swelling and death. In addition, hypoxia cause leakage of intracellular contents to the extracellular space, activating inflamatory cascasdes.
-
-Oxygen delivery influenced by two major components, namely Cardiac Output (CO) and arterial oxygen content (CaO~2~.
-
-DO~2~ = CO x CaO~2~, major determinants of CO are HR and SV
-
-DO~2~ = (HR x SV) x CaO~2~, major determinants of SV are preload, afterload (SVR), and cardiac contractility. thus
-
-SV \~ (Preload x Contractility)/SVR
-
-Preload refees to myocardical fibers lenght before contraction (LV-EDV). Contractility refers to the ability of the ventricile to contract independent of preload and afterload. SVR represent afterload, force that ventricle must overcome to send the blood out of the cardiac cambers.
-
-The CaO~2~ is composed of oxygen carried by convection with hemoglobin and oxygen dissolved in blood,
-
-CaO~2~ = (Hb x 1,39 x SaO~2~) + (PaO~2~ x 0,03)
-
-A disease process that affects these variables (HR, preload, contractility, SVR, SaO2, or Hb) has potential to reduce DO~2~.
-
-#### Classification of Shock
-
-Four major shock types are distributive, cardiogenic, hypovolemic, and obstrictive. Each has unique hemodynamics profile.
-
-##### Distributive Shock
-
-Distributive shock is condition of reduced O~2~ delivery where the primary physiologic distubance is **reduction in SVR**. There are **increase of CO** as a compensatory effort. CVP and PCWP reduced. The most common etiology is sepsis. Sepsis is life-threatening organ dysfunction due to dysregulated host response to infection. If accompanied by persistent hypotension despite adequate fluid resuscitation and needed vasopressor support, it is called septic shock. Other medical cause : Anaphylaxis (IgE mediated vasodilatation after exposure to allergen), pancreatitis, severe burns, liver failure. There almost 35% extravasation of circulating blood volume within 10 minutes. Patiens with severe brain or spinal cord injury may have a reduction in SVR due to disruption of autonomic pathways and blood pooling in venous system. Other cause is adrenal insuficiency due to chronic steroid use, medication , malignancy, adrenal hemmorhage, infection or autoimune. Acute stress condition, created deficit in steroid, and cause vasodilatation as well as aldosteron deficiency-mediated hypovolemia.
-
-##### Cardiogenic Shock
-
-Cardiogenic shock is characterized by reduced O~2~ delivery related to a reduction in CO owing to a primary cardiac problem. There are compensatory response as an increase in SVR. If left ventricle is dysfunction, there will be increased PCWP, and if right ventricle is will present as increased CVP. SV may reduced due to reduced contractility (MI, Cardiomyopathies, myocarditis), valvular disease, or due to alteration in HR (bradiaritmia and tachyarithmia)
-
-##### Hypovolemic Shock
-
-Hypovolemic shock encompasses disease that reduce CO and DO~2~ via a reduction in preload. There is elevation is SVR and low CVP-PCWP. Most common cause is hemmorhage followed by fluid loss from diarhea or vomiting, diuresis, skin damage.
-
-##### Obstructive Shock
-
-Obstructive shock is reduced O~2~ delivery related to reduced CO because impairment in blood flow, both inflow and outflow, in extracardiac pulmonary vascular or other mechanical process. Inflow obstruction Etiology: tension pneumothorax, cardiac tamponade, restrictive pericarditis. Outflow obstruction etiology: pulmonary embolism, venous air embolis, fat embolism or aortic dissection.
-
-UGD =\> hypovolemic (30,8%) \> septic (27,2%) \> distributive non septic (23,4%) \> cardiogenic (14%) \>\>\>\> obstructiove shock (0,9%). ICU =\> Shock predominates )62%) \>\> Hypovolemic (16%) \~ cardiogenic shock (15%) \>\>\> obstructive shock (2%).
-
-Mortality rate: cardiogenic \~ septic \> hypovolemic
-
-#### Stages of Shock
-
-There are 3, preshock, shock and irreversible shock. Body utilize variety of physiologic response to counter initial insult. There no overt sign of organ dysfunction. Lab: slight elevation of creatine or troponin or mild elevation of lactate. If host compensatory mechanism are not enough, organ dysfuction occurs and irreversible Shock ensued.
-
-#### Evaluation of the patient with Shock
-
-early recongition is paramount important to reverse the stages of shock. Anamnesis to find the cause. Physical examination to identify circulatory failure (hypotension SBP \<90 mmHG, or MAP \< 65 mmHg) and sign of organ dysfunction. Check urine output. Finding: High CO shock: warm peripherals, CRT \<2 S, large pulse pressure (LOW DBP). Low CO shock: delayed CRT, cool extremities, weak pulses.
-
-Increased instravasular filling pressure and JVP (cardiogenic, obstrctive shock)
-
-**Shock Index** : defined as the HR/SBP with normal SI 0,5 - 0,7
-
-Lab test: - Lactate - Renal function - liver function - cardiac enzymes - CBC - Hemostatic index - UL - PP test if needed - ECG - CXR - POCUS (RUSH, ACES, SESAME protocol)
-
-#### Initial Treatment of Shock
-
-##### Initiate treatment for circulatory shock.
-
-Find venous access and invasive monitoring if needed
-
-##### Volume Resuscitation
-
-The physiologic goal of volume resuscitation is to move the patient to the **nonpreload-dependent portion of the Starling curve**. Most patients with any of the four shock types will benefit from an increase in intra-vascular volume. suspected septic shock, a minimum of 30 mL/kg is recommended by the Surviving Sepsis Campaign. While the need for volume resuscitation is most apparent for patients with distributive or hypovolemic shock, even patients with cardiogenic shock may benefit from cautious volume replacement. In these patients, there should be a careful assessment of volume status prior to volume administration.
-
-Volume resuscitation will begin with **crystalloid**. In patients with hypovolemic shock due to ongoing hemorrhage, volume replacement with packed red blood cells is warranted. In cases of massive transfusion, platelets and fresh frozen plasma should be provided to offset the dilution of these components during volume replacement. Because hemoglobin is a key determinant of CaO2, **red cell administration may be a part of volume replacement even without hemorrhage in order to optimize oxygen delivery if hemoglobin content is \<7 g/dL.**
-
-Assessment of intravascular volume status (and the adequacy of volume resuscitation) begins with the physical examination. The **passive leg raise (PLR) test can predict responsiveness to additional intravenous fluid (IVF) by providing the patient with an endogenous volume bolus.** While the patient is resting in a semirecumbent position at a 45° angle, the bed is placed in Trendelenburg position such that the patient's head becomes horizontal and the legs are extended at a 45° angle. There is then an immediate (within 1 min) assessment of changes in CO (or pulse pressure variation as a surrogate). It is important to emphasize that one does not merely look for changes in blood pressure; if the shock patient is mechanically ventilated there is the option of looking at changes in **SV variation (or pulse pressure variation)** during the respiratory cycle to assess volume responsiveness. A \>12% SV variation suggests a volume-responsive state. This measurement requires that the patient be in a volume cycle mode of ventilation, without breath-to-breath variations in intrathoracic pressure and without arrhythmias.
-
-There is also increased use of echocardiography to assist in determination of intravascular fluid status, with a variety of static and dynamic variables The most commonly used parameters to assess adequacy of volume resuscitation are inferior vena cava (IVC) diameter and IVC collapse. Alternatively, serial assessments of LV function can be performed while volume is being administered. Placement of a pulmonary artery catheter (PAC) is another tool for assessment of volume status. This more invasive measure involves placement of the PAC into the central venous circulation and through the right heart. Ports in the PAC (Swan-Ganz catheter) allow for direct measurement of CVP, pulmonary artery (PA), and PCWPs. The PCWP is used as a surrogate for LA pressure.
-
-##### Vasopresor and Inotropic Support
-
-If hypotension and inadequate tissue perfusion persist, then vasopressor and inotropic support should be initiated. **The use of vasopressors and inotropes must be tailored to the primary physiologic disturbance.**
-
-In distributive shock, the aim is to increase the SVR. **Norepinephrine is the first-choice vasopressor**, with potent α1 and β1 adrenergic effects. The α1 causes vasoconstriction while β1 has positive inotropic and chronotropic effects. At high doses, epinephrine has a similar profile (at lower doses the β effects predominate) but is associated with tachyarrhythmia, myocardial ischemia, decreased splanchnic blood flow, pulmonary hypertension, and acidosis. In distributive shock, vasopressin deficiency may be present. Vasopressin acts on the vasopressin receptor to reverse vasodilation and redistribute flow to the splanchnic circulation. **Dopamine does not have a role as a first-line agent in distributive shock.**
-
-For patients with **cardiogenic shock, dobutamine is the first-line agent**; it is a synthetic catecholamine with primarily β-mediated effects and minimal α adrenergic effects. The β1 effect is manifest in increased inotropy and the β2 effect leads to vasodilation with decreased afterload; it can be used with norepinephrine in patients with mixed distributive and cardiogenic shock.
-
-##### Oxygenation and Ventilation Support
-
-Supplemental oxygen should be initiated and titrated to maintain SpO2 of 92--95%. patients may require intuvation and MV for two reason:
-
-1.  primary pulmonary process or related to LV dysfunction and elevations of PCWP. For patients with all types of shock, there can be development of ARDS and subsequent V/Q mismatch and shunt.
-
-2.  high minute ventilatory needs to compensate for metabolic acidosis. As shock progresses, they may not be able to maintain adequate respiratory compensation.
-
-It is important to provide ventilation with lung-protective strategies focused on low tidal volume ventilation and optimization of positive end-expiratory pressure to minimize ventilator-induced lung injury.
-
-##### Antibiotics
-
-For patients presenting with undifferentiated shock, if the diagnosis of septic shock is being entertained, then broad-spectrum antibiotics should be administered after obtaining appropriate cultures. While it is ideal to initiate antibiotics after appropriate cultures, the inability to obtain cultures should not delay the start of treatment
-
-##### Other specific treatment for specific etiology
-
-The initial evaluation (history, physical examination, and diagnostic testing) may have identified an etiology of shock that requires urgent lifesaving intervention in addition to the initial treatment steps out- lined above.
-
-### Sepsis
-
-### Cardiogenic Shock and Pulmonary edema
-
-### Cardiac Arrest
-
-### Neurological Critical illness
-
-## Important Calculation
-
-### Airway & Ventilation
-
-### Circulation
-
-#### Oxygen Delivery
-
-Oxygen delivery (DO~2~ or QO~2~) is a function of cardiac output and the content of O~2~ in the arterial blood (CaO~2~). CaO~2~ is determined by HB concenctration, arterial HB saturation, and dissolved O~2~ disolved in plasma (not bound to HB). Equation provided at @eq-delivery-oxygen. Nearly all oxygen delivered to the tissue is bound to HB. Disolved O2 are negligible.
-
-Arterial oxygen content (CaO~2~) normally around 21.16 mL/dL, while the mixed venous blood (VO~2~) is 15.76 mL/dL, thus normal tissue extraction is around 25%. Reduced VO~2~ may results from inadequate CO, reduced HB or reduced SaO~2~. Abnormally high VO~2~ may be caused by fever, agitation, shivering and thyrotoxicosis.
-
-$$
-QO_2 = \text{Cardiac Output} \text{ (dL/min)} \times (1.39 \times \text{HB concentration} \times \text{HB\% Saturation} + 0.0031 \times PaO_2)
-$$ {#eq-delivery-oxygen}
-
-$$
-QO_2 = 50 \text{ dL/min} \times (1.39 \times 15 \text{g/dL} \times 100\% + 0.0031 \times 100)
-$$ 
-
-$$
-QO_2 = 50 \text{ dL/min} \times 21.6 \text{mL O2 per dL blood or CaO2} = 1058 \text{ mL O2 per min}
-$$
+- **Day 1:** On your next inpatient ward or ICU round, audit every active PIV, PICC, and CVC against the **MAGIC + KDOQI** grid: check if any CKD ($\text{eGFR} < 45$) patient has an endangered upper arm, verify triple-lumen port assignments (exclusive TPN!), and inspect peripheral norepinephrine sites.
+- **Day 3:** Practice the **Pythagoras $45^\circ$ depth calculation** (Equation 2) and **Catheter-to-Vein Ratio ($\le 45\%$)** (Equation 3) on a bedside linear ultrasound probe by measuring your own or a colleague's basilic vein depth and diameter without a tourniquet.
+- **Day 7:** Rehearse the **Pre-Dilator Wire-In-Vein US Gate**, the **Peres CVC depth equations** (for $H = 170\text{ cm}$), and the **Durant maneuver** (left lateral decubitus + Trendelenburg) aloud without looking at notes.
+- **Day 21:** Complete all nine Board-Style SBA questions under a 9-minute clock, targeting 100% accuracy on Poiseuille hemorrhage access, KDOQI CKD exclusions, SIR coagulopathy thresholds, $\ge 7\text{ Fr}$ arterial-cannulation leave-in rescue, and Huber-needle port access.
+:::

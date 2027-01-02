@@ -1,765 +1,846 @@
-# Emergency & Intensive Care Medicine
+# Hemorrhagic Shock, Trauma-Induced Coagulopathy (TIC), and Massive Transfusion Protocols (MTP): Damage-Control Resuscitation, the Lethal Diamond, 1:1:1 Ratios, TXA, Calcium, and TEG/ROTEM {#sec-hemorrhagic-shock-mtp}
 
-## Approach to Critical Ill Patients
-
-#### Assesment of illness severity
-
-Important for:
-
-::: {.callout-note title="Importance of Illness Severity Assessment"}
-- Resource allocation
-- Hospital administrative policies
-- Assess quality of care
+::: {.callout-note title="Four First-Minute Emergency Questions in Hemorrhagic Shock"}
+1. **Have you capped crystalloids at $\le 1$ L and activated the Massive Transfusion Protocol (1:1:1 PRC:FFP:Platelets) without waiting for a falsely normal initial hemoglobin?**
+   Acute exsanguination loses red cells and plasma in equal proportion, leaving admission Hb/Hct deceptively normal until transcapillary refill or crystalloid dilution occurs. Activate MTP immediately on physiological triggers (**Shock Index $\ge 0.9\text{--}1.0$** or **ABC Score $\ge 2$**) [@atls_2018; @rossaint_2023].
+2. **Have you verified BOTH the strict $<$ 3-hour Tranexamic Acid (TXA) window and the Traumatic Brain Injury (TBI) exception to permissive hypotension?**
+   Administer **TXA 1 g IV over 10 minutes** *only* within **3 hours** of trauma or postpartum hemorrhage—giving TXA beyond 3 hours increases bleeding mortality, and **TXA must NOT be given for gastrointestinal bleeding** [@crash2_2011_time; @woman_2017; @halt_it_2020]. Maintain permissive hypotension (**SBP 80--90 mmHg**) until surgical control *except* in **TBI or spinal cord injury**, where **SBP $\ge 100\text{--}110$ mmHg (MAP $\ge 80$ mmHg)** is mandatory [@rossaint_2023].
+3. **Are active blood warming ($> 36^\circ\text{C}$) and proactive IV calcium (1--2 g calcium gluconate or 1 g calcium chloride every 4 blood units) running to shatter the *Lethal Diamond*?**
+   Every bag of banked blood carries ~3 g of citrate that chelates ionized calcium ($\text{iCa}^{2+}$), paralyzing myocardial contractility and coagulation Factors II, VII, IX, and X simultaneously [@ditzel_2020_diamond; @rossaint_2023].
+4. **Is the bleeding patient taking Warfarin or a DOAC requiring immediate 4F-PCC + IV Vitamin K or Idarucizumab?**
+   Do not wait for an INR or anti-Xa assay during exsanguinating hemorrhage: reverse vitamin K antagonists immediately with **4-Factor Prothrombin Complex Concentrate (4F-PCC) + IV Vitamin K 10 mg**, dabigatran with **Idarucizumab 5 g IV**, and Factor Xa inhibitors with **4F-PCC (25--50 IU/kg)** or **Andexanet alfa** [@abraham_2022; @rossaint_2023].
 :::
 
-::: {.callout-important title="Red Flag"}
-Patient with RR > 22/min, GCS Decreased, atau SBP < 100 mmHg has high mortality.
+Uncontrolled hemorrhage remains the leading cause of preventable early death in severe trauma, obstetric catastrophe, ruptured aortic aneurysm, and acute surgical bleeding. Roughly one-third of severely injured patients arrive at the emergency department *already coagulopathic*—before a single drop of intravenous crystalloid has been infused [@moore_2021_tic; @rossaint_2023]. When clinicians cling to outdated, crystalloid-heavy resuscitation—pouring 3 to 4 liters of cold 0.9% saline into a bleeding patient while waiting for a laboratory hemoglobin to fall—they mechanically blow off early fibrin plugs, dilute remaining platelets and fibrinogen, chill enzymatic clotting reactions, and precipitate an irreversible cascade of microvascular oozing and cardiac arrest.
+
+Contemporary critical care has replaced volume inundation with **Damage-Control Resuscitation (DCR)** and early **Massive Transfusion Protocols (MTP)** [@rossaint_2023; @marino]. Whereas blood banking immunohematology and routine inpatient transfusion thresholds are detailed in the hematology blood-banking chapter and intra-abdominal hypertension/surgical trauma packing in @sec-severe-trauma-iah-acs, this chapter focuses relentlessly on **minute-0 to hour-6 bedside hemorrhagic shock resuscitation, balanced 1:1:1 hemostatic blood delivery, breaking the *Lethal Diamond*, time-gated TXA, viscoelastic TEG/ROTEM execution, and pragmatic adaptation to Indonesian PMI blood-bank logistics**.
+
+---
+
+## Pathophysiological Foundations: Sympathetic Masking, Trauma-Induced Coagulopathy (TIC), and the Lethal Diamond {#sec-hemorrhage-pathophysiology}
+
+### Compensated Blood Loss, Deceptive Hemoglobin, and Hidden Shock
+
+The human cardiovascular system defends mean arterial pressure aggressively during acute hemorrhage. As circulating blood volume falls by **15% to 30%** (750--1,500 mL in a 70-kg adult), carotid and aortic baroreceptors trigger massive sympathetic outflow: venous capacitance vessels constrict to mobilize unstressed splanchnic blood into the right atrium, systemic arterioles clamp down to elevate systemic vascular resistance (SVR), and heart rate rises to preserve cardiac output [@marino; @atls_2018]. Consequently, **systolic blood pressure frequently remains entirely normal until nearly 30% of blood volume has already been lost**. The earliest vital-sign clues are therefore a **narrowing pulse pressure** (diastolic pressure rises from vasoconstriction while systolic pressure holds steady) and a climbing **Shock Index ($\text{SI} = \text{HR} / \text{SBP} \ge 0.9\text{--}1.0$)** accompanied by anaerobic tissue hypoperfusion (**base deficit $\le -6$ mEq/L** and rising lactate) [@rossaint_2023].
+
+Two bedside traps kill patients during this compensated window:
+
+1. **The "Normal Admission Hemoglobin" Illusion:** During rapid whole-blood hemorrhage, erythrocytes and plasma escape the torn vessel in exact proportion. An adult can bleed 2 liters onto the trauma bay floor and still register a point-of-care **Hb of 12.5 g/dL** because interstitial transcapillary refill requires hours—unless accelerated by intravenous crystalloids [@marino; @atls_2018]. **Never use a normal initial Hb/Hct to exclude massive hemorrhage or delay blood ordering.**
+2. **Blunted Tachycardic Compensation:** Four clinical groups fail to mount classic tachycardia even in Class III--IV shock: patients taking **beta-blockers, nondihydropyridine calcium-channel blockers, or amiodarone**; patients with **fixed-rate cardiac pacemakers**; **conditioned athletes** with resting bradycardia; and **elderly patients** with blunted $\beta$-adrenergic responsiveness (plus **pregnant patients**, whose +45% expanded plasma volume masks up to 1.5--2.0 L of blood loss before hypotension appears) [@atls_2018; @acog_2017_pph].
+
+### Endogenous Trauma-Induced Coagulopathy (TIC) and Glycocalyx Auto-Heparinization
+
+Early **Trauma-Induced Coagulopathy (TIC)** is not merely iatrogenic dilution—it is an endogenous biological syndrome triggered within minutes by the lethal synergy of **severe tissue trauma** and **systemic hypoperfusion (shock)** [@moore_2021_tic; @rossaint_2023]:
+
+* **Activation of the Protein C Pathway:** Tissue injury exposes tissue factor and generates thrombin, while shock-induced endothelial hypoxia upregulates endothelial **thrombomodulin**. Thrombin bound to thrombomodulin stops cleaving fibrinogen and instead converts circulating Protein C into **Activated Protein C (aPC)**. High levels of aPC unleash a double hemostatic blow: (1) direct proteolytic **inactivation of coagulation Factors Va and VIIIa**, crippling thrombin amplification; and (2) **degradation of Plasminogen Activator Inhibitor-1 (PAI-1)**, leaving endothelial tissue plasminogen activator (tPA) unopposed to drive explosive **hyperfibrinolysis** that dissolves newly formed clots within minutes [@moore_2021_tic].
+* **Endothelial Glycocalyx Shedding (*Auto-Heparinization*):** Shock and catecholamine surges strip the protective endothelial glycocalyx, releasing soluble **syndecan-1** and **heparan sulfate** into the bloodstream. Circulating heparan sulfate acts as an endogenous heparinoid that activates antithrombin and worsens microvascular oozing [@moore_2021_tic].
+* **Early Fibrinogen Collapse & Platelet Exhaustion:** **Fibrinogen (Factor I)** is the *very first* coagulation factor to drop below critical hemostatic thresholds (**$<$ 150--200 mg/dL**) due to simultaneous consumption, hyperfibrinolytic breakdown, and dilution [@rossaint_2023]. Simultaneously, shock induces profound **platelet dysfunction** ("exhausted platelets" with impaired ADP/collagen aggregation) even when automated laboratory platelet counts still appear normal ($> 150 \times 10^9/\text{L}$) [@moore_2021_tic].
+
+### From the Lethal Triad to the Lethal Diamond (+ Hypocalcemia)
+
+For decades, trauma resuscitation focused on the *Lethal Triad* of hypothermia, acidosis, and coagulopathy. Modern resuscitation science elevated **hypocalcemia** to the fourth co-equal apex, creating the ***Lethal Diamond* of Hemorrhagic Shock** [@ditzel_2020_diamond; @rossaint_2023]:
+
+1. **Hypothermia ($< 35^\circ\text{C}$):** Every **$1^\circ\text{C}$ drop in core temperature reduces coagulation enzyme activity by ~10%** and paralyzes platelet von Willebrand--GPIb adhesion. Critically, standard laboratory PT/INR and aPTT machines warm patient plasma back to $37^\circ\text{C}$ before testing, completely hiding cold-induced coagulopathy at the bedside! [@marino; @rossaint_2023]
+2. **Acidosis ($\text{pH} < 7.20$):** Severe lactic acidemia disrupts electrostatic binding of coagulation complexes onto phospholipid membranes: dropping arterial pH from 7.40 to 7.00 **reduces FVIIa--tissue factor activity by $>$ 50% and prothrombinase (FXa--FVa) thrombin generation by $>$ 70%**, while accelerating fibrinogen degradation [@rossaint_2023].
+3. **Coagulopathy (Early TIC + Dilution):** Endogenous aPC activation, hyperfibrinolysis, fibrinogen depletion, and iatrogenic crystalloid dilution destroy clot integrity.
+4. **Hypocalcemia ($\text{iCa}^{2+} < 1.1$ mmol/L — The Fourth Corner):** Ionized calcium (Factor IV) is indispensable for activating **Factors II, VII, IX, and X**, stabilizing fibrin polymerization, enabling platelet adhesion, and driving **myocardial contractility and arteriolar vasomotor tone** [@ditzel_2020_diamond; @rossaint_2023]. Every single unit of banked PRC or FFP contains approximately **3 grams of citrate anticoagulant** that chelates free serum $\text{iCa}^{2+}$. Normally, hepatic mitochondria clear citrate into bicarbonate within minutes; during hemorrhagic shock and hypothermia, liver perfusion collapses, citrate accumulates rapidly, and **$\text{iCa}^{2+}$ plummets below 0.8--0.9 mmol/L**, triggering refractory hypotension, QTc prolongation, ventricular arrhythmias, and diffuse surgical bleeding—all while *invisible* on standard lab PT/INR because laboratory tubes are artificially recalcified prior to assay! [@ditzel_2020_diamond; @rossaint_2023]
+
+### Three Pillars of Damage-Control Resuscitation (DCR)
+
+1. **Pillar 1 — Strict Crystalloid Restriction ($\le 1$ L Isotonic Balanced Crystalloid):** Administering $>$ 1.5--2.0 L of crystalloid before bleeding control independently increases dilutional coagulopathy, hypothermia, mechanical clot disruption (*pop-the-clot*), gut edema/abdominal compartment syndrome, ARDS, and mortality [@rossaint_2023; @marino]. Limit initial balanced crystalloid (RL or Plasma-Lyte; 0.9% NaCl if TBI) strictly to **$\le 1$ L** while transitioning immediately to blood products.
+2. **Pillar 2 — Permissive Hypotension (With Absolute TBI/Spinal Carve-Out):** Maintain **SBP 80--90 mmHg (MAP 50--65 mmHg)** until surgical or endovascular hemostasis is secured, avoiding hydrostatic dislodgement of fragile primary clots [@bickell_1994; @rossaint_2023]. **ABSOLUTE CONTRAINDICATION:** In **Traumatic Brain Injury (TBI)** or **acute spinal cord injury**, permissive hypotension causes catastrophic secondary cerebral/cord ischemia—maintain **SBP $\ge 100\text{--}110$ mmHg (MAP $\ge 80$ mmHg)** throughout resuscitation [@rossaint_2023].
+3. **Pillar 3 — Early Balanced Hemostatic Resuscitation & Rapid Source Control:** Deliver **1:1:1 PRC:FFP:Platelets** (or Low-Titer Group O Whole Blood) alongside **TXA ($<$ 3 hours)**, active warming, proactive calcium, and immediate anatomical hemorrhage control (direct pressure, tourniquet, pelvic binder, damage-control laparotomy, transcatheter arterial embolization [TAE], or urgent endoscopy) [@holcomb_2015_proppr; @rossaint_2023].
+
+```{r}
+#| label: fig-crash2-txa-curve
+#| fig-cap: "CRASH-2 Time-to-Treatment Efficacy Profile for Tranexamic Acid (TXA) on Death Due to Bleeding (0--6 Hours Post-Injury). Early administration (<1 h and 1--3 h) substantially reduces exsanguination mortality, whereas delayed administration (>3 h) significantly increases bleeding death (RR 1.44). Data from CRASH-2 Collaborators, Lancet 2011."
+#| fig-width: 9.2
+#| fig-height: 4.8
+
+par(mar = c(4.8, 4.8, 3.3, 1.5), bg = "white", family = "sans")
+
+# Plot frame: Hours post-injury (0 to 6) vs Relative Risk of Death Due to Bleeding (0.4 to 2.0)
+plot(c(0, 6), c(0.4, 2.0), type = "n",
+     xlab = "Time From Injury to First TXA Dose (Hours)",
+     ylab = "Relative Risk (RR) of Death Due to Bleeding",
+     main = "CRASH-2 Hard 3-Hour Gate: Time-Dependent Survival Benefit vs. Late Harm of TXA",
+     cex.main = 1.12, cex.lab = 1.0, cex.axis = 0.92, las = 1, bty = "l", xaxt = "n")
+axis(1, at = 0:6, labels = c("0 h", "1 h", "2 h", "3 h", "4 h", "5 h", "6 h"), cex.axis = 0.92)
+
+# Shaded zones
+rect(0.0, 0.4, 1.0, 2.0, col = adjustcolor("#27AE60", alpha.f = 0.14), border = NA)
+rect(1.0, 0.4, 3.0, 2.0, col = adjustcolor("#F39C12", alpha.f = 0.12), border = NA)
+rect(3.0, 0.4, 6.0, 2.0, col = adjustcolor("#E74C3C", alpha.f = 0.13), border = NA)
+
+# Null line RR = 1.0 and hard 3-hour cutoff
+abline(h = 1.0, lty = 2, col = "grey30", lwd = 1.5)
+abline(v = 3.0, lty = 1, col = "#922B21", lwd = 2.4)
+
+# Smooth conceptual trajectory across published CRASH-2 strata midpoints
+t_pts <- c(0.5, 2.0, 4.5)
+rr_pts <- c(0.68, 0.79, 1.44)
+ci_lo  <- c(0.57, 0.64, 1.12)
+ci_hi  <- c(0.82, 0.97, 1.84)
+
+# Continuous smooth curve fit illustrating rising RR with delay
+t_grid <- seq(0.2, 5.5, length.out = 100)
+rr_curve <- 0.63 + 0.032 * (t_grid^2.05)
+lines(t_grid, rr_curve, col = "#1B4F72", lwd = 2.6, lty = 1)
+
+# Error bars and stratum points
+pt_cols <- c("#196F3D", "#B7950B", "#922B21")
+segments(t_pts, ci_lo, t_pts, ci_hi, col = pt_cols, lwd = 2.5)
+segments(t_pts - 0.12, ci_lo, t_pts + 0.12, ci_lo, col = pt_cols, lwd = 2.2)
+segments(t_pts - 0.12, ci_hi, t_pts + 0.12, ci_hi, col = pt_cols, lwd = 2.2)
+points(t_pts, rr_pts, pch = 19, cex = 1.45, col = pt_cols)
+
+# Stratum labels
+text(0.5, 0.48, "Optimal <= 1 h\nRR 0.68 (-32%)\nGIVE IMMEDIATELY", col = "#196F3D", cex = 0.80, font = 2)
+text(2.0, 0.52, "Effective 1--3 h\nRR 0.79 (-21%)\nGIVE BEFORE 3 h", col = "#9A7D0A", cex = 0.80, font = 2)
+text(4.55, 1.86, "HARMFUL > 3 h: RR 1.44 (+44% Bleeding Death!)\nDO NOT INITIATE TXA BEYOND 3 HOURS",
+     col = "#922B21", cex = 0.82, font = 2)
+text(3.05, 1.07, "Null Effect (RR = 1.0)", col = "grey30", cex = 0.78, pos = 4, font = 3)
+text(3.03, 0.46, "HARD 3-HOUR\nSTOP GATE", col = "#922B21", cex = 0.78, pos = 4, font = 2)
+```
+
+```{r}
+#| label: fig-teg-atlas
+#| fig-cap: "Thromboelastography (TEG) Diagnostic Tracing Atlas: Five Classic Bedside Hemostatic Profiles and Their Immediate Targeted Blood Product Interventions."
+#| fig-width: 9.6
+#| fig-height: 5.4
+
+par(mfrow = c(2, 3), mar = c(2.8, 2.4, 2.8, 1.0), bg = "white", family = "sans")
+
+draw_teg <- function(title_txt, sub_txt, col_fill, r_len, slope, ma, lysis_rate, action_txt) {
+  t <- seq(0, 60, length.out = 300)
+  amp <- rep(0, length(t))
+  for (i in seq_along(t)) {
+    if (t[i] > r_len) {
+      dt <- t[i] - r_len
+      grow <- ma * (1 - exp(-slope * dt))
+      decay <- if (lysis_rate > 0 && dt > 12) exp(-lysis_rate * (dt - 12)) else 1
+      amp[i] <- grow * decay
+    }
+  }
+  plot(t, amp, type = "n", xlim = c(0, 60), ylim = c(-40, 40),
+       xlab = "", ylab = "", xaxt = "n", yaxt = "n", bty = "o",
+       main = title_txt, cex.main = 0.96)
+  abline(h = 0, col = "grey70", lty = 3)
+  polygon(c(t, rev(t)), c(amp/2, rev(-amp/2)), col = adjustcolor(col_fill, alpha.f = 0.25), border = NA)
+  lines(t, amp/2, col = col_fill, lwd = 2.4)
+  lines(t, -amp/2, col = col_fill, lwd = 2.4)
+  mtext(sub_txt, side = 1, line = 0.4, cex = 0.75, col = "grey25")
+  text(30, -33, action_txt, cex = 0.78, font = 2, col = col_fill)
+}
+
+draw_teg("1. Normal TEG Profile", "R 5-10m | Alpha 53-72 deg | MA 50-70mm", "#1B4F72",
+         r_len = 7, slope = 0.22, ma = 62, lysis_rate = 0, "Balanced Hemostasis (No Factor Rx)")
+
+draw_teg("2. Factor Deficiency (Long R)", "Prolonged R > 10 min (Delayed Initiation)", "#8E44AD",
+         r_len = 22, slope = 0.18, ma = 58, lysis_rate = 0, "TX: FFP (15 mL/kg) or 4F-PCC")
+
+draw_teg("3. Hypofibrinogenemia", "Prolonged K + Flat Alpha < 45-53 deg", "#D35400",
+         r_len = 8, slope = 0.055, ma = 44, lysis_rate = 0, "TX: Cryoprecipitate 10 U / Fibrinogen")
+
+draw_teg("4. Thrombocytopenia / Dysfxn", "Narrow MA < 50 mm (Weak Clot)", "#2E86C1",
+         r_len = 7, slope = 0.16, ma = 26, lysis_rate = 0, "TX: Platelets (1 Apheresis / 6-10 TC)")
+
+draw_teg("5. Hyperfibrinolysis (Tear-Drop)", "LY30 > 3% (Rapid Clot Breakdown)", "#C0392B",
+         r_len = 6, slope = 0.22, ma = 56, lysis_rate = 0.095, "TX: Tranexamic Acid (TXA 1 g IV)")
+
+# 6th Panel: Quick Legend / Parameter Key
+plot.new()
+rect(0.02, 0.04, 0.98, 0.96, col = "#F8F9F9", border = "#BFC9CA", lwd = 1.5)
+text(0.50, 0.87, "TEG vs. ROTEM Quick Key", font = 2, cex = 1.0, col = "#1B4F72")
+text(0.08, 0.72, "R-time / EXTEM CT:", font = 2, cex = 0.80, pos = 4, col = "#8E44AD")
+text(0.08, 0.63, "Clotting factors -> Give FFP / PCC", cex = 0.76, pos = 4)
+text(0.08, 0.50, "K / Alpha / FIBTEM A5:", font = 2, cex = 0.80, pos = 4, col = "#D35400")
+text(0.08, 0.41, "Fibrinogen -> Cryo 10 U / Fib Conc", cex = 0.76, pos = 4)
+text(0.08, 0.28, "MA / EXTEM MCF:", font = 2, cex = 0.80, pos = 4, col = "#2E86C1")
+text(0.08, 0.19, "Platelets (80%) -> Give Platelets", cex = 0.76, pos = 4)
+text(0.08, 0.09, "LY30 > 3% / ML > 15% -> Give TXA!", font = 2, cex = 0.78, pos = 4, col = "#C0392B")
+```
+
+---
+
+## MTP Activation, Bedside Resuscitation, Reporting Templates, and Emergency Workflow {#sec-mtp-templates}
+
+Speed and choreography save lives during exsanguinating hemorrhage. Every emergency department and ICU requires standardized orders that bypass mental bottlenecks—especially in Indonesian regional hospitals where FFP thawing and PMI component dispatch must be triggered at minute zero.
+
+::: {.panel-tabset}
+
+### MTP Activation & PMI Early Dispatch Order
+
+```text
+EMERGENCY MASSIVE TRANSFUSION PROTOCOL (MTP) ACTIVATION ORDER
+=============================================================
+Date/Time Activated: [YYYY-MM-DD HH:MM] | Injury/Bleed Onset Time: [HH:MM]
+Activation Trigger (Check >= 1):
+[ ] ABC Score >= 2 (Penetrating [+1], SBP <=90 [+1], HR >=120 [+1], FAST+ [+1])
+[ ] Shock Index (HR/SBP) >= 1.0  (Current SI = [__.__])
+[ ] Uncontrolled Active Bleeding (>= 3-4 U PRC/1 h OR Expected >= 10 U/24 h)
+
+1. ACCESS, LABS, & CRYSTALLOID CAP:
+   - Establish 2x large-bore IV (14-16G) OR IO / 8.5 Fr MAC central sheath.
+   - Draw STAT before blood: Type & Crossmatch, CBC, INR/aPTT, Fibrinogen,
+     VBG/ABG + Lactate + Ionized Ca2+, and TEG/ROTEM (if available).
+   - CRYSTALLOID CAP: Max <= 1,000 mL warmed LR/Asering (0.9% NaCl ONLY if TBI).
+
+2. BLOOD BANK / PMI SIMULTANEOUS DISPATCH (DO NOT WAIT FOR Hb!):
+   - Immediate Release (Uncrossmatched): 2-4 U Group O PRC
+     [ ] O-Negative (Female of childbearing age)  [ ] O-Positive (Male / Female >50 y)
+   - SIMULTANEOUSLY ORDER MTP PACK #1 (Target 1:1:1 Ratio):
+     * 4-6 U PRC + 4-6 U FFP (start thawing IMMEDIATELY - takes 30-45 min!)
+     * 1 Apheresis Platelets (or 6-8 U random donor TC from PMI)
+     * Put 10 U Cryoprecipitate on standby (or immediate release if PPH / Fib <150)
+   - Regional PMI Fallback: If FFP/TC transport delayed >45 min, request
+     Fresh Whole Blood (or LTOWB) while components are dispatched.
+
+3. ADJUNCTS & HEMODYNAMIC TARGET:
+   - TXA Eligibility: Trauma or PPH AND < 3 hours from onset?
+     [ ] YES -> TXA 1 g IV over 10 min NOW, then 1 g IV over 8 h.
+     [ ] NO (>3 h OR Gastrointestinal Bleeding) -> DO NOT GIVE TXA!
+   - Blood Pressure Target:
+     [ ] Non-TBI Trauma -> Permissive Hypotension: SBP 80-90 mmHg (MAP 50-65)
+     [ ] TBI / Spinal Injury -> SBP >= 100-110 mmHg (MAP >= 80 mmHg)
+   - Definitive Source Control Team Notified: [ ] Trauma Surgery [ ] IR-TAE [ ] OBGYN [ ] GI
+```
+
+### Lethal Diamond Prophylaxis & Rescue Flowsheet
+
+```text
+LETHAL DIAMOND PROPHYLAXIS & SERIAL MONITORING FLOWSHEET
+========================================================
+Corner 1 - HYPOTHERMIA PREVENTION (Goal Core Temp > 36.0 C):
+[ ] Fluid & Blood Warmer ACTIVE at 39-41 C on ALL blood & IV lines
+[ ] Forced-air warming blanket (Bair Hugger) + warm room + dry linens
+    Serial Temp: T0 [__._ C] -> T+30m [__._ C] -> T+60m [__._ C]
+
+Corner 2 - ACIDOSIS CORRECTION (Goal pH > 7.25, Base Deficit >-6, Clearing Lactate):
+[ ] Restore O2 delivery via warmed PRC (avoid excess 0.9% NaCl hyperchloremia!)
+[ ] Control hemorrhage source; avoid routine NaHCO3 unless pH < 7.15-7.20
+    Serial ABG/VBG: pH [__.__] | Lactate [__._] | Base Deficit [__._]
+
+Corner 3 - HYPOCALCEMIA PROPHYLAXIS (Goal Ionized Ca2+ > 1.1-1.2 mmol/L):
+[ ] Give 1st dose after Unit #1-2, then PROACTIVELY EVERY 4 BLOOD UNITS:
+    * Peripheral IV: Calcium Gluconate 10% 1-2 g (10-20 mL) IV over 5-10 min
+    * Central Line (CVC): Calcium Chloride 10% 1 g (10 mL = 3x elemental Ca2+)
+    * NEVER infuse calcium through the SAME lumen as citrated blood (clots line!)
+    Serial iCa2+: Baseline [__.__] -> Pack 1 [__.__] -> Pack 2 [__.__] mmol/L
+
+Corner 4 - COAGULOPATHY & FIBRINOGEN GUARD (Goal Fibrinogen >= 150-200 mg/dL):
+[ ] Maintain 1:1:1 ratio until viscoelastic/lab-guided transition
+[ ] Early Cryoprecipitate 10 U (or Fibrinogen Concentrate 3-4 g) if Fib <150 (<200 PPH)
+    Serial Coags: Fib [___] mg/dL | Plt [___] x10^9/L | INR [__._]
+```
+
+### TEG / ROTEM Goal-Directed Blood Order
+
+```text
+VISCOELASTIC (TEG / ROTEM) GOAL-DIRECTED HEMOSTATIC ORDER
+=========================================================
+Sample Time: [HH:MM] | Core Temp at Draw: [__._ C] | iCa2+: [__.__] mmol/L
+*(Correct Temp < 36 C & iCa2+ < 1.1 mmol/L FIRST!)*
+
+1. CLOT INITIATION (Coagulation Factors):
+   - TEG R > 10 min  OR  ROTEM EXTEM CT > 80 s (with FIBTEM A5 >= 10 mm)?
+     [ ] YES -> Give FFP 15 mL/kg (2-4 U) OR 4F-PCC 25 IU/kg.
+
+2. FIBRINOGEN POLYMERIZATION (FIRST FACTOR TO DEPLETE):
+   - TEG Alpha-angle < 45-53 deg / K > 3 min / FF-MA < 15-20 mm
+     OR ROTEM FIBTEM A5 < 10 mm (< 12 mm in PPH)?
+     [ ] YES -> Give Cryoprecipitate 10-20 U OR Fibrinogen Concentrate 3-4 g.
+
+3. CLOT STRENGTH (Platelets - once Fibrinogen corrected):
+   - TEG MA < 50 mm  OR  ROTEM EXTEM A5 < 35 mm / MCF < 45 mm (with FIBTEM >= 10)?
+     [ ] YES -> Give Platelets 1 Apheresis Pack (or 6-8 U random donor TC).
+
+4. HYPERFIBRINOLYSIS (Premature Clot Breakdown):
+   - TEG LY30 > 3%  OR  ROTEM EXTEM/FIBTEM ML >= 5-15%?
+     [ ] YES -> Give TXA 1 g IV bolus (if not already completed; respect <3 h trauma rule).
+
+5. REPEAT VISCOELASTIC ASSAY: Re-check TEG/ROTEM 10-15 min after targeted therapy.
+```
+
+### Anticoagulant Reversal & Post-MTP Termination Note
+
+```text
+ANTICOAGULANT RAPID REVERSAL & POST-MTP DE-ACTIVATION NOTE
+==========================================================
+A. LIFE-THREATENING ANTICOAGULANT BLEED REVERSAL:
+   [ ] Warfarin (VKA): 4F-PCC 25-50 IU/kg IV STAT (or fixed 1,500-2,000 IU)
+       + Vitamin K1 10 mg IV slow infusion over 30 min (FFP 15 mL/kg ONLY if no PCC).
+   [ ] Dabigatran (Direct Thrombin Inhibitor): Idarucizumab 5 g IV (2 x 2.5 g) STAT.
+       *(If unavailable in ID: Activated charcoal if <2 h + 4F-PCC 50 IU/kg + Emergent HD).*
+   [ ] Rivaroxaban / Apixaban / Edoxaban (FXa-I): 4F-PCC 50 IU/kg (2,000 IU) IV STAT
+       OR Andexanet alfa (where stocked); Activated charcoal if ingestion <2-4 h.
+   [ ] Unfractionated Heparin: Protamine sulfate 1 mg IV per 100 U UFH (max 50 mg).
+
+B. MTP DE-ACTIVATION & POST-HEMOSTASIS SAFETY HANDOFF:
+   - Source Control Confirmed By: [Surgery / IR / OBGYN / GI] at [HH:MM]
+   - Total Blood Infused: PRC [__] U | FFP [__] U | TC/Aph [__] | Cryo [__] U
+   - ACTION: CALL BLOOD BANK NOW TO STAND DOWN MTP (prevent wastage & TACO/TRALI!).
+   - Post-MTP Restrictive Targets: Hb 7-9 g/dL | Plt >50k (>100k TBI) | INR <1.5 | Fib >150.
+   - Post-MTP Metabolic Audit (Check q4-6h): Serum K+ (hyperkalemia from stored PRC),
+     iCa2+ (delayed citrate toxicity), ABG (post-transfusion metabolic alkalosis),
+     CXR/LUS (TRALI/TACO).
+   - Early VTE Prophylaxis Plan: Mechanical IPC NOW; start LMWH/UFH within 24-48 h
+     once hemostasis is confirmed stable!
+```
+
 :::
 
-Two most commonly used scoring systems:
+The rapid end-to-end hemorrhagic shock resuscitation pathway—from minute-0 shock recognition to viscoelastic transition—is outlined in @fig-mtp-overview.
 
-1.  SOFA (Sequential Organ Failure Assessment)
+```{mermaid}
+%%| label: fig-mtp-overview
+%%| fig-cap: "Integrated Emergency Hemorrhagic Shock, Damage-Control Resuscitation (DCR), and Massive Transfusion Protocol (MTP) Workflow."
+flowchart LR
+    A["Active Hemorrhage<br/>SI >= 1.0 or ABC >= 2<br/>Do Not Wait for Hb"] --> B["DCR Minute 0-15<br/>Cap RL <= 1 L<br/>Direct Source Control"]
+    B --> C{"Trauma/PPH<br/>< 3 Hours?<br/>Check TBI"}
+    C -->|"Trauma/PPH < 3 h"| D["TXA 1 g IV Over 10 m<br/>Permissive Hypotension<br/>OR SBP >= 100 if TBI"]
+    C -->|"> 3 h or GI Bleed"| E["NO TXA Permitted<br/>Avoid Re-bleeding<br/>Urgent Source Control"]
+    D --> F["MTP 1-1-1 + Warmer<br/>Ca2+ Every 4 Units<br/>Early Cryo if Fib < 150"]
+    E --> F
+    F --> G["Transition to TEG/Lab<br/>De-Activate MTP After<br/>Definitive Hemostasis"]
+```
 
-2.  APACHE (Acute Physiology and Chronic Health Evaluation)
+---
 
+## Classification Matrices: ATLS Classes I--IV, TEG/ROTEM Action Table, & Scenario Comparison {#sec-hemorrhage-matrices}
 
-As the current guideline, qSOFA not recommended as the main diagnostic tools.[^1]
+### ATLS Hemorrhagic Shock Classification, Shock Index, and Base Deficit
 
-[^1]: Sepsis-3 Guidelines, JAMA (2016).
+The 10th edition of ATLS explicitly added **Base Deficit** to traditional vital-sign classes because heart rate and systolic pressure alone frequently underestimate severe hemorrhage in elderly, beta-blocked, or athletic patients (@tbl-atls-shock) [@atls_2018; @rossaint_2023].
 
-::: {.column-margin}
-![Ilustrasi SOFA](image/qsofa.jpg)
+: ATLS Hemorrhagic Shock Classification (Classes I--IV) Integrated with Shock Index, Base Deficit, and Bedside Resuscitation Triggers (70-kg Adult Reference). {#tbl-atls-shock .striped .hover tbl-colwidths="[18,20,20,21,21]"}
+
+| Clinical Parameter | Class I (Mild) | Class II (Moderate) | Class III (Severe) | Class IV (Preterminal) |
+| :--- | :--- | :--- | :--- | :--- |
+| **Estimated Blood Loss** | $<$ 750 mL ($<$ 15%) | 750--1,500 mL (15--30%) | 1,500--2,000 mL (30--40%) | $>$ 2,000 mL ($>$ 40%) |
+| **Heart Rate / Pulse Pressure** | $<$ 100 bpm; Normal PP | 100--120 bpm; **Narrowed PP** | 120--140 bpm; Decreased PP | $>$ 140 bpm; Severely narrow ($<$ 25) |
+| **Systolic BP / Shock Index** | Normal; SI 0.5--0.7 | **Normal SBP!**; SI 0.7--0.9 | **Decreased SBP**; SI 1.0--1.4 | **Severely Low**; SI $>$ 1.4 |
+| **Base Deficit (mEq/L)** | 0 to $-2$ | $-2$ to $-6$ | **$-6$ to $-10$** | **$< -10$** (Severe lactic acidosis) |
+| **Mental Status / Urine Output** | Alert; $>$ 30 mL/h | Anxious; 20--30 mL/h | Confused; 5--15 mL/h | Lethargic/Coma; Negligible ($<$ 5) |
+| **Resuscitation Action**^a^ | Observe; minimal balanced crystalloid | Restrict crystalloid ($\le 1$ L); crossmatch early blood | **Activate MTP (1:1:1)**; TXA $<$ 3 h; immediate OR/TAE | **Full MTP + Emergent Source Control**; consider REBOA bridge |
+
+^a^**Four Vital-Sign Confounders Masking Class III--IV Shock:** (1) Beta-blockers, diltiazem/verapamil, or fixed pacemakers abolish tachycardia; (2) Conditioned athletes have baseline HR 45--55 bpm (HR 95 = relative tachycardia!); (3) Elderly/hypertensive patients are hypotensive at SBP 110 mmHg; (4) Pregnant women (+45% blood volume) mask 1.5--2.0 L loss before SBP drops [@atls_2018; @acog_2017_pph].
+
+### Viscoelastic Hemostatic Assay (TEG vs. ROTEM) Bedside Action Matrix
+
+Conventional coagulation tests (PT/INR, aPTT) evaluate only the first 5% of thrombin generation in platelet-poor plasma and require 45--60 minutes—far too slow for dynamic exsanguination. Viscoelastic assays (**TEG** and **ROTEM**) map whole-blood clot initiation, fibrin cross-linking, platelet-mediated strength, and fibrinolysis within 5--15 minutes (@tbl-teg-rotem-matrix) [@rossaint_2023; @gonzalez_2016_teg].
+
+: Rapid Bedside Interpretation and Targeted Hemostatic Therapy Matrix for TEG and ROTEM Assays. {#tbl-teg-rotem-matrix .striped .hover tbl-colwidths="[18,17,18,22,25]"}
+
+| Clotting Phase | TEG Parameter (Trigger) | ROTEM Parameter (Trigger) | Underlying Defect | Targeted Hemostatic Therapy |
+| :--- | :--- | :--- | :--- | :--- |
+| **Clot Initiation** *(Enzymatic Factors)* | **R-time** ($>$ 8--10 min; rTEG ACT $>$ 120 s) | **EXTEM CT** ($>$ 80 s) or INTEM CT ($>$ 240 s) | Coagulation factor deficiency (or heparin if Hep-TEG / HEPTEM corrects^a^) | **FFP 15 mL/kg (2--4 U)** or **4F-PCC 25 IU/kg** (first ensure fibrinogen is normal!) [@rossaint_2023] |
+| **Clot Propagation** *(Fibrinogen Level)* | **K-time** ($>$ 3 min); **$\alpha$-angle** ($<$ 45--53 deg); **FF-MA** ($<$ 15--20 mm) | **EXTEM CFT** ($>$ 150 s); **FIBTEM A5** ($<$ 10 mm; $<$ 12 mm PPH) | **Hypofibrinogenemia** (first factor depleted in trauma/PPH!) | **Cryoprecipitate 10--20 U** OR **Fibrinogen Concentrate 3--4 g** (do NOT rely on FFP alone) |
+| **Maximum Clot Strength** *(Platelets 80% + Fibrin 20%)* | **MA** ($<$ 50--55 mm) with normal FF-MA | **EXTEM A5** ($<$ 35 mm) or **MCF** ($<$ 45 mm) with FIBTEM A5 $\ge 10$ mm | **Thrombocytopenia** or trauma-induced **platelet dysfunction** | **Platelets: 1 Apheresis Pack** (or 6--8 U random donor TC); check $\text{iCa}^{2+}$ |
+| **Clot Stability / Lysis** *(Fibrinolysis)* | **LY30** ($>$ 3%) | **EXTEM / FIBTEM ML** ($\ge 5\text{--}15\%$ within 60 min) | **Hyperfibrinolysis** (plasmin-mediated clot dissolution) | **Tranexamic Acid (TXA) 1 g IV** bolus (+ 1 g over 8 h if trauma/PPH $<$ 3 h) [@rossaint_2023] |
+
+^a^If INTEM CT is markedly prolonged ($>$ 240 s) while HEPTEM CT normalizes ($\text{CT}_{\text{IN}}/\text{CT}_{\text{HEP}} \ge 1.25$), suspect residual heparin or endogenous glycocalyx auto-heparinization; administer **Protamine 25--50 mg IV** if heparin-exposed.
+
+---
+
+## Scenario-Specific Hemorrhagic Shock Comparison (Trauma vs. Non-Trauma) {#sec-hemorrhage-scenarios}
+
+While balanced blood resuscitation and *Lethal Diamond* protection apply across all exsanguinating conditions, **blood pressure targets, TXA indications, fibrinogen thresholds, and post-hemostasis Hb goals differ sharply** across trauma, TBI, obstetric hemorrhage, and gastrointestinal bleeding (@tbl-hemorrhage-scenarios).
+
+: Precision Resuscitation Matrix Across Four Major Hemorrhagic Shock Scenarios (Trauma Non-TBI, Trauma + TBI, Obstetric PPH, and Massive GI Hemorrhage). {#tbl-hemorrhage-scenarios .striped .hover tbl-colwidths="[16,21,21,21,21]"}
+
+| Resuscitation Domain | Trauma (Non-TBI) | Trauma + TBI / Spinal Injury | Obstetric PPH (`@acog_2017_pph`) | Massive UGIB / LGIB |
+| :--- | :--- | :--- | :--- | :--- |
+| **Blood Pressure Target (Pre-Control)** | **Permissive Hypotension:** SBP 80--90 mmHg (MAP 50--65) [@rossaint_2023] | **NO Permissive Hypotension:** SBP $\ge 100\text{--}110$ mmHg (MAP $\ge 80$) [@rossaint_2023] | Normotension / uterine & maternal perfusion (MAP $\ge 65$ mmHg) | Avoid over-resuscitation (especially portal HTN varices: MAP ~65, avoid high CVP!) [@villanueva_2013] |
+| **Crystalloid Choice & Cap** | Balanced (RL / *Asering*) **$\le 1$ L** | **Isotonic 0.9% NaCl ONLY** (ban LR & 4--5% Albumin!) [@rossaint_2023] | Balanced (RL / *Asering*) restricted to $\le 1\text{--}2$ L; switch early to blood | Balanced (RL) or 0.9% NaCl strictly titrated; early blood if Class III--IV |
+| **TXA Status & Window** | **YES — Grade 1A:** 1 g IV + 1 g/8 h **STRICTLY $<$ 3 hours** [@crash2_2010; @crash2_2011_time] | **YES in Mild--Mod TBI (GCS 9--15) $<$ 3 h** (CRASH-3) [@crash3_2019] | **YES — Grade 1A:** 1 g IV **STRICTLY $<$ 3 hours** of birth (repeat x1 at 30 min if bleeding) [@woman_2017] | **NO — PROHIBITED!** HALT-IT showed no mortality benefit + higher VTE & seizures [@halt_it_2020] |
+| **Fibrinogen & Platelet Targets** | Fib **$\ge 150\text{--}200$ mg/dL**; Plt $> 50 \times 10^9/\text{L}$ | Fib $\ge 150\text{--}200$ mg/dL; **Plt $> 100 \times 10^9/\text{L}$** [@rossaint_2023] | **Fib $\ge 200$ mg/dL** (normal pregnant Fib is 400--600!); Plt $> 50\text{--}75 \times 10^9/\text{L}$ | Fib $\ge 150$ mg/dL; Plt $> 50 \times 10^9/\text{L}$ during active bleeding |
+| **Primary Source Control & Post-Control Hb** | Tourniquet, pelvic binder, DCS laparotomy, TAE; Hb 7--9 g/dL | Urgent craniotomy / hemostasis; Hb 7--9 g/dL (individualize if ischemic) | Uterotonics, Bakri balloon, B-Lynch, UAE, hysterectomy; Hb 7--8 g/dL | Urgent endoscopy ($<$ 12--24 h), terlipressin/octreotide + PPI, TAE; **Restrictive Hb $\ge 7$ g/dL** [@villanueva_2013] |
+
+---
+
+## Quantitative Hemorrhagic Shock & MTP Resuscitation: 4 Worked Bedside Equations {#sec-mtp-equations}
+
+### Worked Equation 1: Shock Index ($\text{HR}/\text{SBP}$) & ABC Score (0--4) for Immediate MTP Activation
+
+$$\text{Shock Index (SI)} = \frac{\text{Heart Rate (bpm)}}{\text{Systolic Blood Pressure (mmHg)}} \quad (\text{Normal: } 0.5\text{--}0.7 \mid \text{MTP Alert: } \ge 0.9\text{--}1.0 \mid \text{Critical: } > 1.4)$$
+
+$$\text{ABC Score (0--4 Points)} = \text{Penetrating Mechanism (+1)} + \text{ED SBP } \le 90\text{ (+1)} + \text{ED HR } \ge 120\text{ (+1)} + \text{Positive FAST (+1)}$$
+
+**Clinical Scenario:** A 30-year-old man arrives 35 minutes after a right upper quadrant abdominal stab wound. Vital signs: HR **128 bpm**, BP **88/52 mmHg**, RR 28/min. Bedside FAST demonstrates free fluid in Morison's pouch and the pelvis. Point-of-care Hb is **12.6 g/dL**.
+
+**Step-by-Step Calculation:**
+
+1. **Calculate Shock Index:**
+   $$\text{SI} = \frac{128}{88} = \mathbf{1.45}$$
+   *(Exceeds both the $\ge 0.9\text{--}1.0$ MTP warning cutoff and the $> 1.4$ severe mortality/exsanguination threshold!)* [@rossaint_2023]
+2. **Calculate ABC Score [@nunez_2009_abc]:**
+   * Penetrating mechanism (stab wound) = **+1**
+   * ED SBP $\le 90$ mmHg (88 mmHg) = **+1**
+   * ED HR $\ge 120$ bpm (128 bpm) = **+1**
+   * Positive FAST ultrasound = **+1**
+   * **Total ABC Score = 4 / 4** (Sensitivity ~75--85%, specificity ~86% for MTP at cutoff **$\ge 2$**).
+3. **Clinical Action:** Ignore the falsely reassuring initial Hb of 12.6 g/dL. **Activate MTP 1:1:1 immediately**, cap balanced crystalloid at $\le 1$ L, give **TXA 1 g IV** ($<$ 3 hours), target permissive hypotension (SBP 80--90 mmHg), and mobilize the operating room immediately.
+
+---
+
+### Worked Equation 2: Citrate-Induced Hypocalcemia & Prophylactic Calcium Dosing Math
+
+$$\text{Citrate Load} \approx 3\text{ g per unit PRC/FFP} \quad \Big| \quad \text{Elemental } \text{Ca}^{2+}: \text{1 g CaCl}_2\text{ (270 mg)} = \mathbf{3 \times}\text{ 1 g Ca-Gluconate (90 mg)}$$
+
+**Clinical Scenario:** A trauma patient undergoing active MTP has just received **4 units of PRC and 4 units of FFP (8 citrated blood units total)** over 40 minutes while hepatic perfusion is compromised by shock. Arterial blood gas ionized calcium is pending (or unavailable in a district Indonesian ICU).
+
+**Step-by-Step Calculation:**
+
+1. **Estimate Acute Citrate Load:**
+   $$8\text{ units} \times 3\text{ g citrate/unit} = \mathbf{24\text{ g citrate}}$$
+   *(FFP carries the highest plasma citrate concentration per unit, accelerating acute $\text{iCa}^{2+}$ chelation [@rossaint_2023].)*
+2. **Calculate Proactive Calcium Replacement (Every 4 Blood Units Rule):**
+   * **Via Peripheral IV (10% Calcium Gluconate — 90 mg elemental $\text{Ca}^{2+}$ per 10 mL / 1 g ampule):** Give **2 g (20 mL, ~180 mg elemental $\text{Ca}^{2+}$)** every 4 blood units -> for 8 units, administer **2 separate doses of 2 g Calcium Gluconate IV** (total 4 g = 360 mg elemental $\text{Ca}^{2+}$) infused over 5--10 minutes through a *dedicated* line separate from blood.
+   * **Via Central Venous Catheter (10% Calcium Chloride — 270 mg elemental $\text{Ca}^{2+}$ per 10 mL / 1 g ampule):** Contains **3 times more elemental calcium** than calcium gluconate and requires no hepatic dissociation -> administer **1 g (10 mL) Calcium Chloride IV** after the first 1--4 units and repeat per serial $\text{iCa}^{2+}$ (target **$\text{iCa}^{2+} > 1.1\text{--}1.2$ mmol/L**). *(Avoid peripheral $\text{CaCl}_2$ outside cardiac arrest due to severe tissue necrosis upon extravasation!)*
+
+---
+
+### Worked Equation 3: Fibrinogen Deficit & Cryoprecipitate Pool Replacement Math
+
+$$\text{10 Units Cryoprecipitate} \approx 2.0\text{--}2.5\text{ g Fibrinogen} \implies \Delta \text{Plasma Fibrinogen} \approx +50\text{ to }+75\text{ mg/dL (70-kg Adult)}$$
+
+$$\text{Fibrinogen Concentrate Dose (Weight-Based)} = 30\text{--}50\text{ mg/kg} \quad (\text{or } 3\text{--}4\text{ g empiric bolus})$$
+
+**Clinical Scenario:** A 70-kg woman with severe postpartum hemorrhage (or pelvic trauma) has ongoing microvascular oozing after 4 units of PRC and 4 units of FFP. Her STAT Clauss plasma fibrinogen returns critically low at **95 mg/dL** (target **$\ge 150\text{--}200$ mg/dL** in trauma; **$\ge 200$ mg/dL** in PPH) [@rossaint_2023; @acog_2017_pph].
+
+**Step-by-Step Calculation:**
+
+1. **Calculate Fibrinogen Concentration Deficit:**
+   $$\text{Deficit to Reach 200 mg/dL} = 200 - 95 = \mathbf{105\text{ mg/dL}}$$
+2. **Calculate Required Cryoprecipitate Units (Indonesian PMI Standard):**
+   * Each **10-unit pool of Cryoprecipitate** (each single-donor bag contains $\ge 150\text{--}250$ mg fibrinogen) raises plasma fibrinogen by roughly **50--75 mg/dL** in a 70-kg adult.
+   * To lift fibrinogen by ~105 mg/dL during ongoing consumption:
+     $$\frac{105\text{ mg/dL}}{50\text{--}75\text{ mg/dL per 10 U}} \approx 1.4\text{--}2.1\text{ pools} \implies \mathbf{15\text{--}20\text{ units Cryoprecipitate}}\text{ (start immediately with 10 U pool, recheck Clauss/FIBTEM, repeat 10 U!)}$$
+3. **Alternative Using Fibrinogen Concentrate (Where Available):**
+   $$70\text{ kg} \times 50\text{ mg/kg} = 3,500\text{ mg} \implies \mathbf{3\text{--}4\text{ g Fibrinogen Concentrate IV}}$$
+   *(Remember: FFP contains only ~200 mg/dL of fibrinogen, so transfusing FFP alone cannot rapidly correct severe hypofibrinogenemia without causing massive volume overload!)*
+
+---
+
+### Worked Equation 4: Post-MTP Transition & Restrictive Transfusion Cessation Audit
+
+$$\text{MTP Stand-Down Criteria} = \text{Anatomical Source Control} + \text{Hemodynamic Stability} + \text{Laboratory Targets Met}$$
+
+**Clinical Scenario:** Two hours after damage-control laparotomy and splenectomy for a Grade V splenic laceration, a 68-kg patient has received 8 PRC, 8 FFP, 1 apheresis platelet pack, and 10 units cryoprecipitate. Surgical drains show minimal serosanguinous output ($<$ 30 mL/h), BP is 118/72 mmHg off vasopressors, HR 86 bpm, temp $36.6^\circ\text{C}$, lactate 1.9 mmol/L. Repeat labs: **Hb 8.4 g/dL**, **Platelets $88 \times 10^9/\text{L}$**, **INR 1.3**, **Fibrinogen 210 mg/dL**, $\text{iCa}^{2+}$ 1.16 mmol/L, $\text{K}^+$ 5.4 mEq/L. Blood Bank calls asking whether to release MTP Pack #3 (4 PRC + 4 FFP).
+
+**Step-by-Step Cessation Audit:**
+
+1. **Check Post-Control Restrictive Targets [@rossaint_2023; @carson_2023]:**
+   * Hemoglobin: 8.4 g/dL (Target **7--9 g/dL** -> **MET!**)
+   * Platelets: $88 \times 10^9/\text{L}$ (Target **$> 50 \times 10^9/\text{L}$** non-TBI; $> 100 \times 10^9/\text{L}$ TBI -> **MET!**)
+   * INR: 1.3 (Target **$< 1.5$** -> **MET!**)
+   * Fibrinogen: 210 mg/dL (Target **$> 150$ mg/dL** -> **MET!**)
+2. **Decision:** **DE-ACTIVATE MTP IMMEDIATELY** and return unopened Pack #3 to Blood Bank. Continuing unnecessary transfusions exposes the patient to **TACO, TRALI, worsened hyperkalemia ($\text{K}^+$ already 5.4 mEq/L!), and wasted scarce PMI donor supply**.
+
+---
+
+## Evidence-Based Resuscitation, Hemostasis, and Post-MTP Protocols (With Indonesian PMI Adaptation) {#sec-mtp-protocols}
+
+### Phase 1 (Minutes 0--15): Activate DCR, Control Source, and Call PMI Early
+
+1. **Immediate Anatomical Source Control (`<C>` ABCDE):** Stop visible external arterial hemorrhage *before* airway or IV lines using direct pressure, hemostatic gauze, or a **windlass tourniquet** (document exact time applied!). For unstable open-book pelvic fractures, place a **pelvic binder centered over the greater trochanters** immediately; perform rapid eFAST to identify surgical hemoperitoneum or hemothorax [@rossaint_2023; @perera_2010].
+2. **Large-Bore Access & Baseline Labs:** Insert two **14G--16G peripheral IVs** (or an 8.5 Fr MAC central sheath / proximal humerus IO if peripheral access fails). Draw Type & Crossmatch, CBC, INR/aPTT, Clauss fibrinogen, VBG/lactate/$\text{iCa}^{2+}$, and TEG/ROTEM prior to transfusion.
+3. **Cap Crystalloids & Start Emergency Group O Blood:** Limit warmed balanced crystalloid (RL or *Asering*; **0.9% NaCl if TBI**) strictly to **$\le 1$ L**. Release uncrossmatched **Group O PRC** immediately (**O-negative** for females of childbearing age; **O-positive** for males and females $> 50$ years).
+4. **Administer Time-Gated TXA ($<$ 3 Hours):** If trauma or PPH onset is **$< 3$ hours**, infuse **TXA 1 g IV over 10 minutes** followed by **1 g IV over 8 hours** without waiting for TEG/ROTEM [@rossaint_2023; @crash2_2010; @woman_2017].
+5. **Indonesian PMI Logistic Protocol (Minute-0 Simultaneous Ordering):** Because most Indonesian district and referral hospitals do not stock pre-thawed AB plasma or instant 1:1:1 MTP coolers at the ER bedside—FFP requires **30--45 minutes to thaw**, and platelets (TC) or cryoprecipitate often require courier dispatch from the city **UDD PMI**—execute four adaptive rules:
+   * **Order FFP, TC/Apheresis, and Cryoprecipitate at the EXACT same second as the first O-negative/O-positive PRC** (never wait until 4 units of PRC are already infused!).
+   * **Deploy Fresh Whole Blood (FWB) Pragmatically:** When regional PMI component separation or FFP/TC transport exceeds 45--60 minutes during active exsanguination, crossmatched or Group O **Fresh Whole Blood** provides erythrocytes, plasma factors, and functional platelets in a single bag.
+   * **Give Empirical Calcium Without Waiting for $\text{iCa}^{2+}$ Assays:** Where point-of-care arterial $\text{iCa}^{2+}$ cartridges are unavailable, administer **1--2 g IV Calcium Gluconate empirically after every 4 blood units**.
+   * **Leverage Low-Cost BPJS TXA Properly:** Generic IV TXA ampules are universally available and inexpensive under BPJS—give them aggressively within $<$ 3 hours of trauma/PPH, while strictly stopping the widespread habit of injecting TXA for trauma $>$ 3 hours or for GI bleeding!
+
+### Phase 2 (Minutes 15--120): Execute 1:1:1 MTP & Shatter the Lethal Diamond
+
+1. **Balanced Ratio Resuscitation (1:1:1):** Administer **PRC : FFP : Platelets in a 1:1:1 ratio** (1 apheresis pack or 6--8 single-donor TC units per 6 units PRC and 6 units FFP) or **Low-Titer Group O Whole Blood (LTOWB)** until viscoelastic/laboratory results enable precision titration [@holcomb_2015_proppr; @rossaint_2023].
+2. **Active Normothermia ($> 36^\circ\text{C}$):** Run every single blood product and crystalloid through a dedicated **high-flow blood warmer ($39\text{--}41^\circ\text{C}$)** paired with forced-air warming blankets and warm ambient room temperature.
+3. **Proactive Calcium & Early Fibrinogen:** Maintain **$\text{iCa}^{2+} > 1.1\text{--}1.2$ mmol/L** (calcium every 4 units) and replace fibrinogen early with **10--20 units Cryoprecipitate** (or **3--4 g Fibrinogen Concentrate**) whenever Clauss fibrinogen $< 150\text{--}200$ mg/dL or FIBTEM A5 $< 10$ mm [@rossaint_2023].
+4. **Enforce Scenario-Specific BP Targets:** Maintain **SBP 80--90 mmHg** in non-TBI trauma until surgical/endovascular hemostasis, and **SBP $\ge 100\text{--}110$ mmHg (MAP $\ge 80$ mmHg)** in TBI or spinal injury [@rossaint_2023].
+
+### Phase 3 (Post-Source Control): MTP Stand-Down, Complication Watch, & Early VTE Prophylaxis
+
+1. **Formal MTP De-Activation:** Notify Blood Bank/PMI immediately once bleeding stops and hemodynamics stabilize; transition to restrictive lab-guided thresholds (**Hb 7--9 g/dL**, **Plt $> 50 \times 10^9/\text{L}$** [$> 100$k TBI], **INR $< 1.5$**, **Fibrinogen $> 150$ mg/dL**).
+2. **Surveil Five Classic Post-MTP Complications:**
+   * **Hyperkalemia:** Stored red cells leak intracellular $\text{K}^+$ over storage weeks; rapid large-volume PRC infusion (especially via central line in hypoperfused/AKI patients) can trigger hyperkalemic cardiac arrest—monitor $\text{K}^+$ q2--4h and ECG!
+   * **Delayed Hypocalcemia & Post-Transfusion Metabolic Alkalosis:** Once shock resolves and liver blood flow recovers, accumulated citrate is metabolized hepatically into **sodium bicarbonate** ($1\text{ mmol citrate} \to 3\text{ mmol HCO}_3^-$), frequently causing delayed metabolic alkalosis 12--24 hours post-MTP [@marino].
+   * **TRALI vs. TACO:** Monitor oxygenation and lung ultrasound closely for **Transfusion-Related Acute Lung Injury (TRALI)** (non-cardiogenic ARDS within 6 hours) and **Transfusion-Associated Circulatory Overload (TACO)** (cardiogenic edema responding to diuretics).
+3. **Transition to Early VTE Prophylaxis ($<$ 24--48 Hours):** TIC pivots sharply from early hypocoagulability into profound **late hypercoagulability**. Initiate mechanical intermittent pneumatic compression immediately and start pharmacological **LMWH/UFH thromboprophylaxis within 24--48 hours** of confirmed hemostasis [@rossaint_2023; @moore_2021_tic].
+
+---
+
+## Complex Clinical Syndromes, Special Populations, and Indonesian ED/ICU Pitfalls {#sec-hemorrhage-pitfalls}
+
+### Special Populations Requiring Immediate Protocol Modification
+
+* **Obstetric Catastrophe & Postpartum Hemorrhage (PPH):** Pregnancy expands maternal plasma volume by ~45% and elevates baseline **fibrinogen to 400--600 mg/dL** [@acog_2017_pph]. A postpartum woman can hemorrhage **1,500--2,000 mL** while maintaining a normal systolic blood pressure—until sudden cardiovascular collapse ensues. Crucially, a plasma **fibrinogen $< 200$ mg/dL in PPH** predicts severe progression to massive hemorrhage with near-100% positive predictive value and demands immediate **cryoprecipitate/fibrinogen concentrate** alongside **TXA 1 g IV ($<$ 3 hours of delivery, WOMAN trial)** [@woman_2017; @acog_2017_pph].
+* **Beta-Blocker, Pacemaker, and Elderly Trauma Patients:** Always screen medication lists and examine for pacemaker generators. A 74-year-old on bisoprolol with HR 78 bpm and BP 98/64 mmHg (baseline BP 160/90) may already be in **Class III hemorrhagic shock**; rely on **lactate, base deficit ($\le -6$), capillary refill time, and bedside eFAST** rather than heart rate alone [@atls_2018; @rossaint_2023].
+* **Early Vasopressors in Hemorrhagic Shock — Bridge, Never Substitute:** Vasopressors *never* replace blood volume in hemorrhagic shock. However, when extreme hypotension (**SBP $< 70\text{--}80$ mmHg**) threatens imminent coronary or cerebral arrest despite active blood transfusion, European guidelines permit **transient low-dose norepinephrine** (or low-dose **vasopressin** as studied in **AVERT-Shock**, which reduced total blood product needs without increasing complications) strictly as a temporary bridge while blood products and surgical control catch up [@rossaint_2023; @sims_2019_avert].
+* **Anticoagulant-Associated Exsanguination:** Patients on Warfarin or DOACs bleed rapidly with high mortality. Reverse **Warfarin** with **4F-PCC + IV Vitamin K 10 mg** (FFP is second-line only if 4F-PCC is absent due to volume load and slow onset); reverse **Dabigatran** with **Idarucizumab 5 g IV** [@pollack_2017_reverse]; reverse **Apixaban/Rivaroxaban** with **4F-PCC (50 IU/kg)** (widely available in Indonesian tertiary hospitals and effective in clinical cohorts) or **Andexanet alfa** where stocked [@connolly_2019_annexa4; @abraham_2022].
+
+### Five High-Risk Hemorrhagic Shock Pitfalls in Indonesian EDs & ICUs
+
+::: {.callout-warning title="Five Deadly Hemorrhage Habits to Eradicate in Indonesian EDs & ICUs"}
+1. **Waiting 45 Minutes for a Laboratory Hb Before Ordering Blood from PMI:** Relying on a falsely normal initial Hb (12.0 g/dL) delays blood delivery past the golden hour while the patient silently enters irreversible shock. **Fix:** Trigger blood dispatch on **Shock Index $\ge 1.0$** or **ABC $\ge 2$**.
+2. **Dumping 3--4 Liters of Room-Temperature 0.9% NaCl Into a Bleeding Patient:** Unwarmed saline chills the patient below $35^\circ\text{C}$, induces hyperchloremic acidosis ($\text{SID} = 0$), dilutes fibrinogen below 100 mg/dL, and mechanically pops fragile clots. **Fix:** Cap balanced crystalloid at **$\le 1$ L** and warm every fluid!
+3. **Transfusing 6--8 Bags of Blood Without Giving Any IV Calcium:** Citrate toxicity drives $\text{iCa}^{2+}$ below 0.8 mmol/L, producing unexplained refractory shock, widening QTc, and diffuse microvascular oozing despite "adequate blood." **Fix:** Give **Calcium Gluconate 1--2 g IV (or $\text{CaCl}_2$ 1 g CVC) proactively every 4 units**.
+4. **Reflexively Injecting TXA in Trauma $>$ 3 Hours or in Variceal/Peptic GI Bleeding:** Many Indonesian EDs treat IV TXA as a universal "stop-bleeding vitamin." CRASH-2 proved **TXA $> 3$ hours increases trauma bleeding mortality by 44%**, and HALT-IT proved **TXA fails in GI bleeding while doubling venous thromboembolism and raising seizure risk** [@crash2_2011_time; @halt_it_2020]. **Fix:** Enforce a strict **"Trauma/PPH $<$ 3 Hours ONLY"** checklist before drawing up TXA!
+5. **Applying Permissive Hypotension (SBP 80--90 mmHg) to Multi-Trauma Patients with TBI:** Hypotension even for a few minutes doubles mortality in severe head injury by collapsing cerebral perfusion pressure ($\text{CPP} = \text{MAP} - \text{ICP}$). **Fix:** Whenever GCS is depressed or head trauma is suspected, **target SBP $\ge 100\text{--}110$ mmHg (MAP $\ge 80$ mmHg)** using blood products and early norepinephrine.
 :::
 
-##### SOFA Score
+---
 
-Includes 6 organ systems, with each graded 0 to 4 according to the degree of dysfunction. Increased score correlate with mortality and can be evaluated repeatedly [@harrison_2022].
+## Hemorrhagic Shock Blood Products & Hemostatic Adjuncts (Indonesian PMI/BPJS Reality), Monitoring, & Visual Mnemonics {#sec-mtp-pharmacology-mnemonics}
 
-A derivation, the qSOFA or quick SOFA intented to screen patients for srisk of poor outcomes from sepsis. It is not intended for sepsis diagnostic screening tool, but in it often used as such in resources poor area. qSOFA used for bedside evaluation that may identify patient with suspected infection who are at greater risk for a poor outcome outside the ICU. The score range from 0 to 3 points in each three category including blood preasure, respiratory rate and mental status. Poor outcimes predicted if there at least 2 clinical criteria: (1) respiratory rate $\geq$ 22/min, altered mental status, or systolic BP $\le$ 100 mmhg.
+### Master Blood Component & Hemostatic Adjunct Matrix
 
-```{r}
-#| echo: false
-#| output: false
+: Blood Components, Hemostatic Adjuncts, and Resuscitation Hardware for Massive Hemorrhage with Indonesian PMI/BPJS Formulary Reality. {#tbl-mtp-pharmacotherapy .striped .hover tbl-colwidths="[18,22,19,19,22]"}
 
-library(googlesheets4)
-library(gt)
-library(DiagrammeR)
+| Component / Agent | Bedside MTP Dosing & Target | Primary Mechanism / Role | Key Safety Guardrails | Indonesian PMI / BPJS Reality |
+| :--- | :--- | :--- | :--- | :--- |
+| **PRC (Group O-Neg / O-Pos -> Type-Specific)** | 1:1:1 ratio during MTP; post-control target **Hb 7--9 g/dL** | Restores $\text{O}_2$-carrying capacity & microvascular viscosity | Warm to $39\text{--}41^\circ\text{C}$; watch $\text{K}^+$ & citrate $\text{iCa}^{2+}$ | **PMI Universal (BPJS Covered):** O-neg often scarce regionally; O-pos acceptable in life-saving emergency [@rossaint_2023]. |
+| **Fresh Frozen Plasma (FFP)** | 1:1 with PRC (or 15 mL/kg for R $>$ 10 min / INR $>$ 1.5) | Replaces soluble clotting factors & buffers glycocalyx | High citrate load; TRALI/TACO; insufficient alone for Fib $<$ 100 | **PMI Available (30--45 min thaw):** Must order simultaneously at Minute 0! |
+| **Platelets (Apheresis or Random Donor TC)** | 1 apheresis pack (or 6--8 U TC) per 6 PRC; target **$>$ 50k ($>$ 100k TBI)** | Restores primary hemostasis & clot firmness (MA/MCF) | Never refrigerate; shortest shelf life (5 days); bacterial sepsis risk | **UDD PMI (Variable Stock):** Often requires urgent hospital courier dispatch; order early! |
+| **Cryoprecipitate** | **10--20 U** pool (raises Fib +50--100 mg/dL); target **Fib $\ge 150\text{--}200$** | Concentrated **Fibrinogen**, FVIII, vWF, FXIII | Low volume; ABO-compatible preferred; do not delay in PPH | **UDD PMI (Referral Centers):** Keep standby in PPH/trauma; Fibrinogen Concentrate limited to select Type A ICUs. |
+| **Fresh Whole Blood (FWB / LTOWB)** | 1--4+ units titrated to perfusion & hemostasis | Balanced 1:1:1 RBC + plasma + platelets with less citrate/dilution | Crossmatch or low-titer Group O; short platelet-active window | **Pragmatic Indonesian Regional Backup:** Lifesaving when PMI FFP/TC delivery is delayed $>$ 45 min. |
+| **Calcium Gluconate 10% vs. Calcium Chloride 10%** | **Ca-Gluconate 1--2 g IV** (peripheral) OR **$\text{CaCl}_2$ 1 g CVC** q4 units | Breaks *Lethal Diamond*; restores $\text{iCa}^{2+} > 1.1\text{--}1.2$ mmol/L | $\text{CaCl}_2$ = **3x elemental $\text{Ca}^{2+}$** (CVC only — tissue necrosis risk!); never mix in blood line | **Fornas Tier 1 (Universal):** Ultra-cheap BPJS ampules; zero excuse for citrate hypocalcemia! |
+| **Tranexamic Acid (TXA)** | **1 g IV over 10 min**, then **1 g IV over 8 h** (repeat 1 g in PPH if bleeding) | Competitive lysine-analog plasminogen inhibitor (stops fibrinolysis) | **HARD $<$ 3-HOUR LIMIT** (trauma/PPH); **BANNED in GI bleed** (HALT-IT) [@halt_it_2020] | **Fornas Tier 1 (Universal):** Widely stocked generic ampules; enforce strict $<$ 3 h gate! |
+| **4F-PCC + IV Vitamin K1** | 25--50 IU/kg (or 1,500--2,000 IU) IV + **Vit K1 10 mg IV** over 30 min | Rapid reversal of **Warfarin** & pragmatic reversal of **FXa-I DOACs** | Thromboembolic risk (~2--4%); Vit K mandatory for sustained VKA reversal | **Fornas Tertiary Hospitals (Octaplex / Cofact):** Essential ER/ICU stock; FFP backup only if unavailable. |
+| **Idarucizumab** *(Praxbind)* | **5 g IV** (two consecutive 2.5 g boluses) | Specific monoclonal Fab antidote for **Dabigatran** [@pollack_2017_reverse] | Rebound dabigatran possible in severe AKI (check TT/aPTT) | **Limited Tertiary Stock:** Fallback in Indonesia: charcoal $<$ 2 h + 4F-PCC + emergent HD. |
+| **Blood Warmer, Tourniquet, Pelvic Binder, & TEG/ROTEM** | Warmer $39\text{--}41^\circ\text{C}$; tourniquet proximal; binder over trochanters | Prevents hypothermia; mechanical hemorrhage arrest; goal-directed VHA | Document tourniquet time; remove binder only after ortho/IR control | Warmers/binders essential in all ERs; **TEG/ROTEM** mainly at Type A/B centers (use Clauss Fib + INR/Plt elsewhere). |
 
-googlesheets4::gs4_deauth()
+### Serial Bedside Monitoring Protocol During Active MTP
 
-sofa <- read_sheet("https://docs.google.com/spreadsheets/d/1X1v0OOdzwSVROfs8C8JMvcjdi0EUFy9cQGwfcwFLuqE/edit#gid=0", sheet = 1)
+* **Continuous (Every 5--15 Minutes):** Arterial line BP (or frequent NIBP), heart rate / Shock Index, core temperature (esophageal/bladder probe targeting $> 36^\circ\text{C}$), continuous ECG (peaked T waves for hyperkalemia; prolonged QTc for hypocalcemia), and surgical/drain blood loss tally.
+* **Every 30--60 Minutes (or After Each MTP Pack of 4--6 Units):** Arterial/venous blood gas (pH, base deficit, lactate, **$\text{iCa}^{2+}$**, $\text{K}^+$), CBC (Hb, platelets), Clauss fibrinogen, INR/aPTT, and repeat **TEG/ROTEM** (10--15 minutes after targeted factor therapy) [@rossaint_2023].
 
-sofa_tbl <- 
-  gt(sofa) |> 
-  tab_header(
-    title = "Calculation of SOFA Score"
-  ) |>
-  tab_spanner(
-    label = "Score",
-    columns = c("0","1","2","3","4")
-  ) |>
-  opt_row_striping() |>                 # Menambahkan warna selang-seling pada baris
-  tab_options(
-    table.width = pct(100),             # Memperlebar tabel memenuhi halaman
-    data_row.padding = px(12)           # Memberi ruang napas (spasi) antar teks di dalam sel
-  ) |>
-  cols_align(align = "center", columns = c("0","1","2","3","4"))
+### Five Dual-Coding Master Visual Mnemonics
+
+::: {.callout-tip title="Master Visual Mnemonics for Hemorrhagic Shock & MTP"}
+1. **Visual Mnemonic 1 — "CHAC" (The 4 Corners of the *Lethal Diamond*):**
+   * **C**oagulopathy (Endogenous aPC/hyperfibrinolysis + crystalloid dilution)
+   * **H**ypothermia ($-1^\circ\text{C}$ = $-10\%$ clotting activity -> warm $> 36^\circ\text{C}$!)
+   * **A**cidosis ($\text{pH} < 7.20$ = $> 50\%$ FVIIa-TF paralysis -> restore perfusion!)
+   * **C**alcium Deficiency (Citrate chelation -> keep $\text{iCa}^{2+} > 1.1\text{--}1.2$ mmol/L q4 units!)
+2. **Visual Mnemonic 2 — "P-S-H-F" (The 4-Point ABC Score — $\ge 2$ Triggers MTP):**
+   * **P**enetrating mechanism (+1)
+   * **S**BP $\le 90$ mmHg (+1)
+   * **H**R $\ge 120$ bpm (+1)
+   * **F**AST ultrasound positive (+1)
+3. **Visual Mnemonic 3 — "3-2-1-NONE" (The Hard TXA Safety Rule):**
+   * **3** hours maximum window from trauma or delivery (CRASH-2 / WOMAN)
+   * **2** grams total dose (1 g IV over 10 min + 1 g IV over 8 h)
+   * **1** absolute rule: give early ($<$ 1 h best = $-32\%$ bleeding death!)
+   * **NONE** after 3 hours (harmful, RR 1.44!) and **NONE** in GI bleeding (HALT-IT!)
+4. **Visual Mnemonic 4 — "R-A-M-L = F-C-P-T" (Instant TEG-to-Product Decoder):**
+   * **R**-time long -> **F**FP (or 4F-PCC)
+   * **A**lpha-angle low (or K long / FIBTEM low) -> **C**ryoprecipitate (or Fibrinogen)
+   * **M**A narrow (or EXTEM MCF low) -> **P**latelets
+   * **L**Y30 $> 3\%$ (or ML high) -> **T**XA
+5. **Visual Mnemonic 5 — "C-P-B" (Three Pillars of Damage-Control Resuscitation):**
+   * **C**ap crystalloids ($\le 1$ L balanced; 0.9% NaCl if TBI)
+   * **P**ermissive hypotension (SBP 80--90 mmHg — **NEVER in TBI: keep SBP $\ge 100\text{--}110$!**)
+   * **B**alanced blood (1:1:1 PRC:FFP:Platelets or LTOWB) + rapid source control
+:::
+
+---
+
+## Landmark Trials, Key Controversies, and Core Decision Algorithms {#sec-mtp-evidence-algorithms}
+
+### Landmark Hemorrhagic Shock & Massive Transfusion Trials
+
+: Pivotal Randomized Trials and Guidelines Governing Hemorrhagic Shock, TIC, and Massive Transfusion. {#tbl-landmark-mtp-trials .striped .hover tbl-colwidths="[18,16,24,22,20]"}
+
+| Trial / Guideline | Population & Design | Intervention vs. Comparator | Key Primary & Secondary Outcomes | Bedside Practice Verdict |
+| :--- | :--- | :--- | :--- | :--- |
+| **PROPPR** *(JAMA 2015)* [@holcomb_2015_proppr] | 680 severely injured trauma patients predicted for MT; 12 Level-1 centers | **1:1:1** (Plasma:Platelets:PRC) vs. **1:1:2** ratio | Overall 24-h (12.7% vs. 17.0%) & 30-d mortality NS; **1:1:1 cut 24-h exsanguination death (9.2% vs. 14.6%, $P=0.03$) & increased anatomical hemostasis (86% vs. 78%, $P=0.006$)** without excess ARDS/VTE | Established **1:1:1 balanced MTP** as the global standard of care. |
+| **CRASH-2** *(Lancet 2010 & 2011)* [@crash2_2010; @crash2_2011_time] | 20,211 bleeding trauma adults across 40 countries; double-blind RCT | TXA (1 g IV + 1 g/8 h) vs. placebo | All-cause mortality reduced (14.5% vs. 16.0%, $P=0.0035$); bleeding death **RR 0.68 ($<$ 1 h)**, **RR 0.79 (1--3 h)**, but **RR 1.44 ($>$ 3 h, harm!)** | Mandate **TXA $<$ 3 hours** in bleeding trauma; strictly prohibit initiation $>$ 3 hours. |
+| **CRASH-3** *(Lancet 2019)* [@crash3_2019] | 12,737 acute TBI adults within 3 h; double-blind RCT | TXA (1 g + 1 g/8 h) vs. placebo | Head-injury death reduced in **mild-to-moderate TBI (GCS 9--15: RR 0.78)** treated $<$ 3 h; no benefit in severe unreactive-pupil TBI | Administer TXA $<$ 3 hours in mild-to-moderate acute TBI (and trauma with TBI). |
+| **WOMAN** *(Lancet 2017)* [@woman_2017] | 20,060 women with postpartum hemorrhage; double-blind RCT | TXA 1 g IV (repeat x1 at 30 min) vs. placebo | **Reduced death due to bleeding by 31% when given $<$ 3 hours of birth** (RR 0.69, $P=0.008$) with no excess thrombosis | Immediate TXA 1 g IV ($<$ 3 hours) is mandatory first-line therapy in PPH. |
+| **HALT-IT** *(Lancet 2020)* [@halt_it_2020] | 12,009 adults with acute GI bleeding; double-blind RCT | High-dose TXA (1 g + 3 g/24 h) vs. placebo | **Zero reduction in bleeding death** (4% vs. 4%, RR 0.99); **significantly higher VTE (RR 1.85) and seizures (RR 1.73)** | **Do NOT administer TXA for upper or lower GI hemorrhage!** |
+| **PAMPer** *(NEJM 2018)* [@sperry_2018_pamper] | 501 air-transported hemorrhagic shock trauma adults; cluster RCT | 2 units prehospital thawed plasma vs. standard crystalloid care | **Reduced 30-day mortality by nearly 10% absolute** (23.2% vs. 33.0%, $P=0.03$) with lower 24-h mortality & INR | Proves early plasma-first resuscitation outperforms crystalloid during prolonged transport. |
+| **iTACTIC** *(ICM 2021)* [@baksaas_aasen_2021_itactic] | 396 bleeding trauma adults receiving MTP; multicenter RCT | Viscoelastic (TEG/ROTEM)-guided vs. conventional coagulation test (CCT) augmentation | Primary outcome (alive & MT-free at 24 h) NS (67% vs. 64%); **prespecified TBI subgroup showed markedly lower 28-day mortality with VHA (44% vs. 74%, OR 0.28)** | Supports VHA-guided precision therapy after empiric 1:1:1 launch, particularly in TBI/coagulopathic patients. |
+| **CRYOSTAT-2** *(JAMA 2023)* [@davenport_2023_cryostat2] | 1,604 major trauma MTP adults; multicenter RCT | Early empiric high-dose cryoprecipitate (3 pools = 6 g) + standard MTP vs. standard MTP | **No difference in 28-day all-cause mortality** (25.3% vs. 26.1%, $P=0.74$) when given blindly to all MTP patients | Reinforces **fibrinogen/TEG-guided** (rather than blind universal) cryoprecipitate dosing. |
+| **6th European Trauma Bleeding Guideline** *(Crit Care 2023)* [@rossaint_2023] | Multidisciplinary European consensus (Rossaint et al.) | Comprehensive DCR, MTP, VHA, calcium, reversal, & VTE standards | Grade 1A--1C recommendations for `<C>` ABCDE, permissive hypotension (no TBI), TXA $<$ 3 h, $\text{iCa}^{2+}$ monitoring, fibrinogen $\ge 150\text{--}200$, early VTE prophylaxis | Definitive international benchmark for trauma hemorrhage management. |
+
+### Four Active Controversies in Massive Hemorrhage Resuscitation
+
+1. **Low-Titer Group O Whole Blood (LTOWB) vs. 1:1:1 Component Therapy:**
+   Reconstituting 1 unit PRC + 1 unit FFP + 1 unit platelets still yields a diluted mixture (~Hct 29%, platelets ~$85 \times 10^9/\text{L}$, ~65% factor activity) loaded with three separate bags of citrate and additive preservative. Cold-stored **LTOWB** delivers higher hematocrit (~38--40%), concentrated fibrinogen, and cold-activated hemostatic platelets in a single bag, dramatically simplifying logistics and cutting time to balanced resuscitation. Large multicenter trials (e.g., TROOP and TOWAR) are actively testing survival superiority; in resource-constrained Indonesian regional hospitals, **Fresh Whole Blood** already serves as a vital pragmatic mirror of this physiological principle when component turnaround lags.
+2. **Empiric Cryoprecipitate vs. Fibrinogen/TEG-Guided Repletion After CRYOSTAT-2:**
+   Because **CRYOSTAT-2** (JAMA 2023) found no overall mortality reduction from giving 3 pools (6 g) of cryoprecipitate blindly to every trauma MTP patient [@davenport_2023_cryostat2], current best practice favors **early goal-directed fibrinogen replacement** (cryoprecipitate 10--20 U or fibrinogen concentrate 3--4 g) triggered by **Clauss fibrinogen $< 150\text{--}200$ mg/dL**, **FIBTEM A5 $< 10$ mm**, **TEG $\alpha$-angle $< 45\text{--}53^\circ$**, or severe PPH—avoiding both under-treatment and blood-bank wastage.
+3. **Low-Dose Vasopressin in Hemorrhagic Shock (AVERT-Shock):**
+   Severe hemorrhagic shock rapidly depletes endogenous posterior pituitary arginine vasopressin stores. In the **AVERT-Shock** double-blind RCT (JAMA Surgery 2019, $n = 100$), adding low-dose **arginine vasopressin** (4 U bolus + $\le 0.04$ U/min infusion) to blood resuscitation significantly reduced 48-hour total blood product volume (1.4 L vs. 2.9 L, $P=0.01$) and DVT rates without increasing organ ischemia [@sims_2019_avert]. While vasopressors never substitute for blood, low-dose vasopressin or norepinephrine offers a rational temporary hemodynamic bridge during extreme exsanguinating shock.
+4. **Using Rh-Positive (O-Positive) PRC in Females of Childbearing Potential During Life-Threatening Exsanguination:**
+   When O-negative PRC is completely exhausted at a regional Indonesian PMI blood bank and a young woman is exsanguinating from trauma or PPH, **transfuse O-positive PRC immediately rather than delaying transfusion**. The risk of immediate death from exsanguination approaches 100%, whereas the risk of anti-D alloimmunization in massively bleeding trauma/obstetric patients is relatively modest (~20--30% overall, and far lower risk of fatal future hemolytic disease of the fetus/newborn, which can also be mitigated with RhIG counseling and modern prenatal monitoring) [@rossaint_2023].
+
+### Four Core Hemorrhagic Shock & MTP Visual Algorithms
+
+```{mermaid}
+%%| label: fig-mermaid-dcr-recognition
+%%| fig-cap: "Algorithm 1: Early Hemorrhagic Shock Recognition and Damage-Control Resuscitation (Permissive Hypotension vs. TBI Carve-Out)."
+flowchart LR
+    A["Suspected Major Bleed<br/>Check SI >= 1.0, ABC >= 2,<br/>Base Deficit <= -6"] --> B["Ignore Normal Initial Hb<br/>2x 14-16G IV + Labs<br/>Cap Balanced Fluid <= 1 L"]
+    B --> C{"Severe TBI or<br/>Spinal Cord<br/>Injury?"}
+    C -->|"No TBI"| D["Permissive Hypotension<br/>Target SBP 80-90 mmHg<br/>MAP 50-65 Until Control"]
+    C -->|"Yes - TBI / Spine"| E["NO Permissive Hypotension<br/>Target SBP >= 100-110<br/>MAP >= 80 + 0.9% NaCl"]
+    D --> F["Immediate Source Control<br/>Tourniquet / Binder / OR /<br/>TAE / Urgent Endoscopy"]
+    E --> F
 ```
 
-```{r}
-sofa_tbl
+```{mermaid}
+%%| label: fig-mermaid-mtp-diamond
+%%| fig-cap: "Algorithm 2: Massive Transfusion Protocol (1:1:1), Lethal Diamond Shards, and Strict 3-Hour TXA Gate."
+flowchart LR
+    A["Activate MTP Immediately<br/>Order PRC + FFP + TC + Cryo<br/>Simultaneously From PMI"] --> B["Infuse 1-1-1 Ratio<br/>or Fresh Whole Blood<br/>Through 39-41 C Warmer"]
+    B --> C["Break Lethal Diamond<br/>Core Temp > 36 C<br/>Ca2+ Every 4 Blood Units"]
+    C --> D{"Bleeding Etiology<br/>and Time Since<br/>Onset?"}
+    D -->|"Trauma or PPH<br/>< 3 Hours"| E["TXA 1 g IV Over 10 m<br/>Then 1 g IV Over 8 h<br/>Check Fib >= 150-200"]
+    D -->|"> 3 Hours OR<br/>GI Hemorrhage"| F["WITHHOLD TXA<br/>Proceed Directly to<br/>TEG/Lab-Guided Control"]
 ```
 
-##### APACHE Score
-
-SLightly more complicated than SOFA Score. (updated later)
-
-### Shock
-
-### Initial Evaluation
-
-shock is a multisystem end-organ hypoperfusion. The resulting hypoperfusion followed by tissue hypoxia with accompanying lactic acidosis. Clinical Indicator:
-
-1.  Reduced MAP
-2.  Tachycardia
-3.  Tachypnea
-4.  Cool Skin and Extremities
-5.  Acute Altered mental Status
-6.  Oliguria
-
-Reduced MAP could be the product of decreased cardiac output and/or systemic vascular resistance (SVR). Thus every shock patients should be evaluated for adequacy of cardiac output. Sign of diminished cardiac output includes (Cold Shock):
-
-- A narrow pulse preassure (SBP - DBP), marker of stroke volume
-- Cool extremities and delayed capillary refill time (COLD SHOCK). Palpate proximal extremities (eg Thigh) rather than distal extremities to determine relative "coolness" as peripheral artery disease may always have cool distal extremities.
-
-Contrary, there are sign of increased cardiac output (Warm Shock), that may results from decreased SVR:
-
-- A widened pulse pressure (particularly reduced DBP)
-- Warm extremities with bounding pulse,
-- Rapid capillary refill time
-
-If reduced cardiac output found, then conduct assesment of volume status.
-
-- History suggesting fluid loss or hemmorhage
-- Reduced JVP
-- Straight leg raise or fluid challange
-- USG Marker: inferior vena cava collapse, left ventricular stroke volume
-
-reduced cardiac function with increased intravascular volume - S3 or S4 gallop - JVP increased - Extremity Edema - Crackles on lung auscultation - Chest Xray show cardiomegaly, widening vascular pedicle, kerley B lines, pulmonary edema. - ECG: ischemic with or withour chest pain.
-
-If sign of increased cardiac output found, conduct search for cause of reduced SVR.
-
-- Sepsis
-- Liver Failure
-- Severe Pancreatitis
-- Adrenal Insufficiency
-- Burns
-- Trauma
-- Anaphylaxis
-- Thyrotoxicosis
-- Peripheral AV shunts
-
-The need for arterial line and CVC - if shock prolonged and doest resolve with proper fluid resuscitation and vasoactive agent.
-
-Initial evaluation followed with early aggresive targeted resuscitation improve survival. If initial bedside evaluation yield confounding data, objective assesment with USG/Echo needed (look @fig-shockalgorithm).
-
-#### The need for Mechanical Ventilation
-
-Always asses the ability of a patient to protect his or her airway and to maintain adequate gas exhange. Early intubation or mechanical ventilation often required for two main reasons:
-
-1.  Acute hypoxemic respiratory failure.
-
-It may occurs in cardiogenic shock and pulmonary edema, septic shock with pneumonia or acute respiratory distress syndrome (ARDS).
-
-2.  Ventilatory failure
-
-Often occurs as a consquence of an increased load on the respiratory system in the form of acute metabolic acidosis or decreased lung compliance.
-
-Also in shock, a large percentage of CO need for respiratory muscle (10 folds), lactic acid production from inefficient respiratory muscle activity presents an additional ventilatory load. Ventilatory supports relieve work of breathing and allow redistribution of limited CO to other vital organ.\
-Sign of respiratory distress:
-
-- inability to speak full sentences,
-- accessory muscle activity
-- paradoxical abdominal muscle activity
-- extreme tachypnea (\>40 breath/min)
-
-After intubation and mechanical ventilation, declines in MAP frequently seen. The reasons:
-
-1.  Impended Venous Return from positive pressure ventilation (PPV)
-2.  reduced endogenous catecholamine secretion once stress associated with respiratory failures abates
-3.  Actions of drugs used in endotracheal intubation.
-4.  Right heart failure patients or preexisting pulmonary hypertension, due to increased right ventricula afterload due to PPV.
-
-Many patients may be fluid responsive. Therefore, fluid administration and vasopressor support might needed before intubation.
-
-```{r}
-#| fig-cap: "Approach to the patient in shock"
-#| echo: false
-#| output: false
-
-a <- node_aes(color = "White", shape = "rectangle", fixedsize = FALSE)
-
-approach_shock <-
-  create_graph() %>%
-  add_node(label = "Shock", node_aes = a) %>%
-  add_node(label = "Cold, clammy extremities", node_aes = a) %>%
-  add_node(label = "Warm, bounding pulse",node_aes = a) %>%
-  add_edge(from = 1, to = 2) %>%
-  add_edge(from = 1, to = 3) %>%
-  add_node(label = "Low Cardiac Output", node_aes = a) %>%
-  add_node(label = "High Cardiac Output", node_aes = a) %>%
-  add_edge(from = 2, to = 4) %>%
-  add_edge(from = 3, to = 5) %>%
-  add_node(label = "JVP Increased, crackles",node_aes = a) %>%
-  add_node(label = "JVP decrease, orthostasis",node_aes = a) %>%
-  add_edge(from = 4, to = 6) %>%
-  add_edge(from = 4, to = 7) %>% 
-  add_node(label = "Heart is full/cardiogenic shock", node_aes = a) %>%
-  add_node(label = "Evaluate for Ischemia", node_aes = a) %>%
-  add_node(label = "Consider Echo, Invasive monitoring", node_aes = a) %>%
-  add_node(label = "Inotropes, Afterload Reduction", node_aes = a) %>%
-  add_edge(from = 6, to = 8) %>%
-  add_edge(from = 8, to = 9) %>%
-  add_edge(from = 9, to = 10) %>%
-  add_edge(from = 10, to = 11) %>%
-  add_node(label = "Septic Shock, Liver Failure", node_aes = a) %>%
-  add_edge(from = 5, to = 12) %>%
-  add_node(label = "Antibiotics, Aggresive Resuscitation", node_aes = a) %>%
-  add_edge(from = 12, to = 13) %>%
-  add_node(label = "Heart is Empty/hypovolemic shock", node_aes = a) %>%
-  add_edge(from = 7, to = 14) %>%
-  add_node(label = "IV fluids", node_aes = a) %>%
-  add_edge(from = 14, to = 15) %>%
-  add_node(label = "No improvement??", node_aes = a) %>%
-  add_edge(from = 15, to = 16) %>%
-  add_node(label = "What does not fit??", node_aes = a) %>%
-  add_edge(from = 16, to = 17) %>%
-  add_node(label = "Adrenal Crisis, right heart syndrome, pericardial disease", node_aes = a) %>%
-  add_edge(from = 17, to = 18) %>%
-  add_node(label = "Consider Echocardiogram, Invasive monitoring", node_aes = a) %>%
-  add_edge(from = 18, to = 19) %>%
-  add_node(label = "May Convert to", node_aes = a) %>%
-  add_edge(from = 15, to = 20) %>%
-  add_edge(from = 20, to = 5)
-  
-render_graph(approach_shock)
+```{mermaid}
+%%| label: fig-mermaid-teg-selector
+%%| fig-cap: "Algorithm 3: Viscoelastic TEG / ROTEM Goal-Directed Blood Component Selector."
+flowchart LR
+    A["Draw Whole-Blood<br/>TEG or ROTEM<br/>Ensure Temp >36 & iCa >1.1"] --> B{"Primary Tracing<br/>Abnormality?"}
+    B -->|"Long R > 10 m or<br/>EXTEM CT > 80 s"| C["Factor Deficiency<br/>Give FFP 15 mL/kg<br/>or 4F-PCC 25 IU/kg"]
+    B -->|"Low Alpha / Long K or<br/>FIBTEM A5 < 10 mm"| D["Hypofibrinogenemia<br/>Give Cryo 10-20 U or<br/>Fibrinogen Conc 3-4 g"]
+    B -->|"Low MA < 50 mm or<br/>EXTEM MCF < 45 mm"| E["Platelet Deficit<br/>Give 1 Apheresis Pack<br/>or 6-8 U Random TC"]
+    B -->|"LY30 > 3% or<br/>EXTEM ML >= 5-15%"| F["Hyperfibrinolysis<br/>Give TXA 1 g IV<br/>Repeat VHA in 15 m"]
 ```
 
-```{r}
-#| label: fig-shockalgorithm
-#| fig-cap: "Approach to Shock"
-#| fig-cap-location: bottom
-#| fig-align: center
-#| fig-width: 4
-
-DiagrammeR::grViz("digraph {
-  
-graph[layout = dot, rankdir = TB, fontsize = 10]
-
-node[shape = rectangle]
-
-a [label = 'Shock']
-b [label = 'Cold, clammy extremities']
-c [label = 'Warm, bounding pulse']
-d [label = 'Low cardiac output']
-e [label = 'JVP Increased, crackles']
-f [label = 'JVP decrease, orthostasis']
-g [label = 'Heart is full/cardiogenic shock']
-h [label = 'Evaluate for MI']
-i [label = 'Consider Echo, invasive monitoring']
-j [label = 'Inotropes, afterload reduction']
-k [label = 'High Cardiac Output']
-l [label = 'Septic shock, liver failure']
-m [label = 'Antibiotics, aggresive resuscitation']
-n [label = 'Heart is Empty/Hypovolemic shock']
-o [label = 'IV fluids']
-p [label = 'no improvement??']
-q [label = 'What does not fit??']
-r [label = 'Adrenal crisis, right heart syndrome, pericardial disease']
-s [label = 'Consider echo, invasive monitoring']
-t [label = 'May convert to']
-
-a -> b 
-a -> c
-b -> d
-d -> e
-d -> f
-e -> g
-g -> h
-h -> i
-i -> j
-c -> k
-k -> l
-l -> m
-f -> n
-n -> o
-o -> p
-p -> q
-q -> r
-r -> s
-o -> t
-t -> k
-
-
-}")
+```{mermaid}
+%%| label: fig-mermaid-post-mtp
+%%| fig-cap: "Algorithm 4: Post-Hemostasis MTP De-Activation, Metabolic Complication Surveillance, and Early VTE Prophylaxis."
+flowchart LR
+    A["Definitive Source Control<br/>Drains Dry + Stable BP<br/>Lactate Clearing"] --> B["Formal MTP Stand-Down<br/>Return Unused Packs<br/>Shift to Restrictive Targets"]
+    B --> C["Post-MTP Targets<br/>Hb 7-9 | Plt >50k / 100k TBI<br/>INR < 1.5 | Fib > 150"]
+    C --> D["Surveil Complications<br/>K+ Spike, Delayed iCa2+,<br/>Alkalosis, TRALI / TACO"]
+    D --> E["Prevent Late TIC Clots<br/>Mechanical IPC Now<br/>LMWH/UFH Within 24-48 h"]
 ```
 
-### Respiratory Failure
-
-Respiratory failure mechanistically on the basis of pathophysiology can be categorized onto:
-
-##### Type 1: Acute Hypoxemic Respiratory Failure
-
-It occurs due to alveolar flooding, subsquent Ventilation-perfusion (VP) mismatch and intrapulmonary shunt physiology.
-
-Alveolar flooding occurs due:
-
-- pulmonary edema, pulmonary edema further caused by:
-  - elevated pulmonary microvascular pressures (heart failure or fluid overload) or
-  - ARDS (low pressure pulmonary edema), defined as: acute onset ($\le$ 1 week) of bilateral opacities on chest imaging that are not fully explained by cardiac failure or fluid overload and ventilation perfusion mismatch, and shunt physiology that require positive end-expiratory pressure (PEEP)
-- lung injury
-- pneumonia
-- alveolar hemorrhage
-
-Type 1 RF occurs in sepsis, gastric aspiration, pneumonia, covid-19, near drowning, multiple blood transfusion & pancreatitis.
-
-###### General Treatment
-
-- Mechanical ventilation. Mechanical ventilation with high tidal volume (12 ml/kg ideal body weight) traditionally further injured the lung due to repeated alveoli overdistention and stretching. This is called ventilator induced volutrauma and even induce ARDS in patients without ARDS initialy. many studies point toward low tidal volume (6 ml/kg ideal body weight) improve survival.
-
-  reproduce Figure of Preassure volume relathionsip!!!
-
-- Prone positioning
-
-- Low CVP or low PCWP or fluid conservatice approach fluid conservative management to maintain low CVP or PCWP associated with fewer days with mechanical ventilation than fluid liberal approach in patients that who have been resuscitated from shock.
-
-##### Type 2 Respiratory Failure: Hypercapnic Respiratory Failure
-
-It is a consequence of alveolar hypoventilation and the results from inability to eliminate CO2 effectively. The cause categorized into:
-
-- impaired CNS drive to breathe ("wont breathe") Cause: drug overdose, brainstem injury, sleep-disordered breathing, severe hypothyroidism
-
-- reduced strength or impaired neuromuscular function in respiratory systems ("cant breathe") cause: impaired neuromuscular transmission (eg. myasthenia gravis, Guillain-Barre syndrome, amyotrophic lateral sclerosis) or respiratory muscle weakness (eg. myopathy, electrolye problem, fatigue)
-
-- increased load on respiratory system ("cant breathe") cause:
-
-  - increased resistive load eg. brochospasm
-
-  - reduced lung compliance eg. alveolar edema, atelectasis, intrinsip PEEP
-
-  - reduced chest wall compliance eg. pneumothorax, pleural effusion, abdominal distention
-
-  - increased minute ventilation requirements eg. pulmoanry embolus with increased dead space fraction, sepsis
-
-###### general Treatment
-
-Principal: reversing the underlying cause(s). Non-invasive ventilation (NIV) with positive pressure ventilation with tight fitting mask or nasal mask (avoidance of intubation) may stabilize these patients. It tested extensively in exacerbation of COPD. Contraindication for NIV include hemodynamic instability, inability to protect airway, respiratory arrests, significant airway secretions, significant aspiration risk.
-
-##### Type 3 Respiratory Failure: Lung Atelectasis
-
-The primary cause is lung atelectasis. It is common in perioperaticve period, this form is also called perioperative respiratory failure. Post general anesthesia, there are decrease in functional residual capacity lead to collapse of dependent lung units.
-
-###### general treatment
-
-treatment include: frequent positional changes, chest physiotherapy, upright positioning, control of incisional/or abdominal pain.
-
-##### Type 4 Respiratory Failure: Metabolic Demands
-
-Most often due to hypoperfusion of respiratory muscles in patients in shock. Normally, respiratory muscle consume \< 5% total cardiac outpur (CO) and oxygen delivery. Patients in shock oftern experience respiratory distress due to pulmonary edema (eg. in cardiogenic shock), lactic acidosis and anemia. In these conditions, up to 40% CO distributed to respiratory muscle.
-
-###### General Treatment
-
-Endotrachea intubation & mechanical ventilation allow blood redistributed to vital organ and reverse the underlying cause.
-
-#### Mechanical Ventilation
-
-mechanical ventialtion is used to assist or replace sponstaneus breathung. Its application of high oxygen content + positive pressure. Primary indication is **acute respiratory** failure which there are two basic types: 1. hypoxemic and 2. hypercarbic. *Hypoexemic* present when arterial O2 saturation \<90% despite increased inspired O2 fraction due to ventilation perfusion mismatch or shunting. *Hypercarbic* characterized by elevated arterial CO2 (usually \>50 mmHg) resulting from conditions that decrease minute ventilation or increased physiologic dead space.
-
-##### Types of Mechanical Ventilation
-
-there are two types of MV: noninvasive ventilation (NIV) and invasive (conventional MV)
-
-###### Noninvasive ventilation
-
-NIV: effective in acute and chronic respiratory failure with fewer complication (pneumonia & tracheolaringeal trauma). NIV provided by tight fitting mask, a nasal mask similar to taht used for sleep apnea. It is especially effective in COPD. Modes used are bilevel positive airway pressure (BiPAP) or pressure support ventilation (PSV). Both used positive pressure during inspiration and expiration, althouhg lower in expiration. Trial showed: COPD exacerbation ph 7,25 - 7,35 associated with good outcomes, for ph \<7,25 the failure increase with decreasing ph. patient with ph \>7,35 NIV is not better than conventional treatment (controlled O2, systemic glucocorticoid, bronchodilator and antibiotics).
-
-THe used of NIV in other respiratory failure is limited, and in some conditions contraindicated (cardiac arrest, respiratory arrest, decreased consciousness, GI bleeding, hemodynamic instability, MI, facial trauma, upper airway obstruction, inability to clear secretion), and may delay life saving measure. Reduced respiratory rate, decreased the use of accesory muscle (scalene, sternomastoid and intercostal) are good clinical indicator of improvement. ABG should be evaluated hours after NIV initiation, if no improvement it may need a conventional MV
-
-###### Invasive Ventilation (Conventional MV)
-
-Intubation (cuffed tibed inserted to trachea) to allow conditioned (warmed, oxygenated, humidified) gas delivered to the airways.
-
-Principles of MV: optimize oxygenation while avoiding ventilator-induced lung injury due to overstretch and collapse/re-recruitment (protective ventilatory strategy)
-
-##### Modes of Ventilation
-
-modes are the manner in which breaths are triggered, cycled and limited. - trigger: inspiratory effort or time based signal - cycle : refers to the factors that determine the end of inspiration (volume, pressure and time cycling) - limiting factors are operator-specified values: airway pressure.
-
-Most patient ventilated with assist-control, intermittent mandatory ventilation, PSV.
-
-###### Assist control ventilation
-
-Assist control (ACMV) is the most widely used. Used in initiation of MV. trigger: initiated by patient inspiratory effort, if none detected, by specified time signal. cycle: pressure or volume cycle. limit: specified tidal-volume, RR defined by patients rate or backup rate.
-
-problem: auto-peep might occurs if dynamic hyperinflation due to high RR happens.
-
-###### Intermittent Mandatory Ventilation
-
-Most commmon modes: SIMV trigger: set mandatory breath, between each mandatory breath patient can breath spontaneously. in SIMV, mandatory breath delivered in syncrony with patients breath.if patient fail to initiate a breath, the machine give fixed volume and reset its timer for next breath. cycle: defined volume, limit:
-
-difference with ACMV: only the a preset number of breath are ventilator-assisted. SIMV allowd patients with intact respiratory drive to exercise inspiratory msucles between assisted breath, useful for supporting and weaning intubation. problem: difficult to use in tacypnea, due to expiration attemp during ventilator inspiratory cycle. The pressure increase, and may abort the inspiration and thus lower tidal volume. In contrast, for tachypnea represent of metabocl or respiratory acidosis, change in ACMV will increase minute ventilation and help normalize pH
-
-###### Pressure-support Ventilation
-
-trigger: patient breath cycle: flow, isnpiration is terminated when airflow fall below a certain level. limit: pressure
-
-provides graded asistence and differs from the other two in that the operator set the pressure level to augment every spontaneous breath. The level of pressure is adjusted by observing the patiens RR.
-
-###### Pressure-Control Ventilation (PCV)
-
-useful to limit peak pressure, in patients with preexisting barotreauma or post htoracic surgery.
-
-trigger: time cycle: time, limit: pressure
-
-minute ventilation is altered through RR and pressure control.
-
-###### Continous Positive Airway Pressure (CPAP)
-
-All ventilation occurs through the patients spontaneus efforts. The machine provide fresh gas to the circuit and set constant pressure.
-
-##### Protective Ventilatory Strategy
-
-Whatever the modes of MV, the principles:
-
-1.  Set target tidal volume close to 6 ml/kg of ideal body weight
-2.  Prevent plateu pressure exceed 30 cm H~2~O
-3.  Use the lowest possible FIO~2~ to keep SaO~2~ $\ge$ 90%
-4.  Adjust the PEEP to maintain alveolar patency while preventing overdistention and closure/reopening.
-
-##### Maintenance for mechanical Ventilated patients
-
-**Respiratory System Mechanics**
-
-Peak airway pressure dtermined by two variable: airway resistance and respiratory system compliance. At the end of inspiration, there are transient pause of inspiratory flow, the pressure called plateu pressure. Plateu pressure determined by respiratory system compliance. During volume controlled ventilation, the difference peak airway pressure (airway + respiratory system) and plateu pressure (respiratory system) provides a quantitative assesment of airway resistance. Patients with increased airway resistence typically have increased peak airway pressures and abnormally high gradients between peak and plateu airway pressure (\> 10 - 15 cmH~2~O) at a constant inspiratory flow rate of 1 L/s(shown in figure @fig-airwayresistance. Normally, respiratory system compliance is \~ 100 ml/cmH~2~O, divided by the lungs and chest wall. Pathophysiologic process decrease wall compliance such as pleural effusion, pneumothorax & increase abdominal girth. Lung compliance decreased by pneumonia, pulmonary edema, alveolar hemorrhae, interstitial lung disease, or auto PEEP. Auto-PEEP occurs when there is insufficient time for emptying of alveoli before the next inspiratory cycle, thus alveoli failed to decompress fully and remains positive pressure at all phase of respiration. Theis phenomenon results most commonly from obstruction of distal airways such as Asthma or COPD.
-
-![Graph Illustration taken from harrison](Airway_resistance.png){#fig-airwayresistance}
-
-Patients frequently require sedatives & analgetics.
-
-###### Analgesics
-
-Opieates is the mainstay of mechanicaly ventilated patients
-
-###### Sedatives
-
-After pain adequately controlled, sedation needed for anxiolysis, treatment of subjective dyspnea, reduction of autonomic hyperactiviy, reduction of total O2 consumption. Nonbenzodiazepin are preffered because benzodiazepin associated with increased delirium and worse patients outcome.
-
-Amnesia could be achieved with propofol or benzodiazepine such lorazepam or midazolam.
-
-###### Neuromuscular Blocking Agents
-
-Patients with ventilatory dyssyncrony despite optimal sedation may needed paralytics agents. Wathout for prolonged weakness, a myopathy known as the postparalytics syndrome. Thus, neuromuscular blocking is the last agent, only in patients which fail to achieve ventilator syncrony with aggresive sedation. Remember, neuromuscular blocking agent do not results in pharmacological paralysis without altering mental status, thus sedative is almost always required for amnesia.
-
-##### Ventilator Weaning and Extubation
-
-Recognition of patients readyness to be liberated from mechanical ventilation is important. Screening conducted daily, criteria:
-
-1.  Stable oxygenation (Pao~2~ / Fio~2~ \> 200 and PEEP $\le$ 5 cm H~2~O)
-2.  Cough and Airway Reflexes Intact
-3.  No Vasopressor administered
-4.  No Sedatives adminsitered
-
-if all requirement passed, patient should undergi a spontaneous breathing trial (SBT), if sedative still administered, patients could also undergo spontaneous awakening trial (SAT.
-
-SAT/SBT trial consist of a period of breathing through endotracheal tube with little or without ventilator support (CPAP 1-5 cmH~2~O with or without low-level pressure support (PSV) and open T-piece breahing system) for 30 - 120 minutes. SBT Failure or should be stopped if:
-
-1.  RR \>35 min for \>5 min
-2.  O~2~ saturation \<90%
-3.  HR \> 140x/min or a 20% increase or decrease from baseline
-4.  SBP \<90 mmHg or \>180 mmHg
-5.  Increased anxiety or diaphoresis
-
-if none of these events occured, patients should considered for an extubation trial. Despite these carefull criteria, 10% patients develop respiratory distress after extubation and may require resumption of mechanical ventilation and reintubation.
-
-Once patients determined that able to breath spontaneously, then proceeed to remove the artificial airway which should be undertaken only when it is patients showed the ability to protect airway, able to cough and clear secretions, alert enough to follow commands. If reintubation is deemed difficult if required, evaluation with cuff-leak test is supported by evidence. If possibility of post-extubation stridor, administration of systemic steoroid should be given.
-
-#### Prolonged MV and Tracheostomy
-
-5-13 % patients with MV will go on to require prolonged MV (\>21 days). It is important to decide whether and when to perform a trachoestomy. Tracheostomy is though to be more comfortable, require less sedation, and provide a more secure airway and reduce weaning time.
-
-In general, if a need of MV for \>10-14 days, a tracheostomy would be indicated.
-
-##### Maintenance for mechanical Ventilated patients
-
-**Respiratory System Mechanics**
-
-Peak airway pressure dtermined by two variable: airway resistance and respiratory system compliance. At the end of inspiration, there are transient pause of inspiratory flow, the pressure called plateu pressure. Plateu pressure determined by respiratory system compliance. During volume controlled ventilation, the difference peak airway pressure (airway + respiratory system) and plateu pressure (respiratory system) provides a quantitative assesment of airway resistance. Patients with increased airway resistence typically have increased peak airway pressures and abnormally high gradients between peak and plateu airway pressure (\> 10 - 15 cmH~2~O) at a constant inspiratory flow rate of 1 L/s(shown in figure @fig-airwayresistance. Normally, respiratory system compliance is \~ 100 ml/cmH~2~O, divided by the lungs and chest wall. Pathophysiologic process decrease wall compliance such as pleural effusion, pneumothorax & increase abdominal girth. Lung compliance decreased by pneumonia, pulmonary edema, alveolar hemorrhae, interstitial lung disease, or auto PEEP. Auto-PEEP occurs when there is insufficient time for emptying of alveoli before the next inspiratory cycle, thus alveoli failed to decompress fully and remains positive pressure at all phase of respiration. Theis phenomenon results most commonly from obstruction of distal airways such as Asthma or COPD.
-
-![Graph Illustration taken from harrison](Airway_resistance.png)
-
-Patients frequently require sedatives & analgetics.
-
-###### Analgesics
-
-Opieates is the mainstay of mechanicaly ventilated patients
-
-###### Sedatives
-
-After pain adequately controlled, sedation needed for anxiolysis, treatment of subjective dyspnea, reduction of autonomic hyperactiviy, reduction of total O2 consumption. Nonbenzodiazepin are preffered because benzodiazepin associated with increased delirium and worse patients outcome.
-
-Amnesia could be achieved with propofol or benzodiazepine such lorazepam or midazolam.
-
-###### Neuromuscular Blocking Agents
-
-Patients with ventilatory dyssyncrony despite optimal sedation may needed paralytics agents. Wathout for prolonged weakness, a myopathy known as the postparalytics syndrome. Thus, neuromuscular blocking is the last agent, only in patients which fail to achieve ventilator syncrony with aggresive sedation. Remember, neuromuscular blocking agent do not results in pharmacological paralysis without altering mental status, thus sedative is almost always required for amnesia.
-
-##### Ventilator Weaning and Extubation
-
-Recognition of patients readyness to be liberated from mechanical ventilation is important. Screening conducted daily, criteria:
-
-1.  Stable oxygenation (Pao~2~ / Fio~2~ \> 200 and PEEP $\le$ 5 cm H~2~O)
-2.  Cough and Airway Reflexes Intact
-3.  No Vasopressor administered
-4.  No Sedatives adminsitered
-
-if all requirement passed, patient should undergi a spontaneous breathing trial (SBT), if sedative still administered, patients could also undergo spontaneous awakening trial (SAT.
-
-SAT/SBT trial consist of a period of breathing throung endotracheal tube without ventilator support (CPAP 5 cmH~2~O with or without low-level pressure support and open T-piece breahing system) for 30 - 120 minutes. SBT Failure or should be stopped if:
-
-1.  RR \>35 min for \>5 min
-2.  O~2~ saturation \<90%
-3.  HR \> 140x/min or a 20% increase or decrease from baseline
-4.  SBP \<90 mmHg or \>180 mmHg
-5.  Increased anxiety or diaphoresis
-
-if none of these events occured, patients should considered for an extubation trial. Despite these carefull criteria, 10% patients develop respiratory distress after extubation and may require resumption of mechanical ventilation and reintubation.
-
-### Multiorgan system failure
-
-Multiorgan system failure, defined by the simultaneous presence of physiologic dysfunction and/or failure of two or more organs. Organ failure, no matter how it is defined must persist beyond 24 hours.
-
-## Specific Critical illness
-
-### Acute Respiratory Distress Syndrome (ARDS)
-
-ARDS is clinical syndrome of **severe dyspnea** of rapid onset, **hypoxemia**, and **diffuse pulmonary infiltrates** leading to respiratory failures.
-
-### Diagnostic Criteria for ARDS
-
-```{r}
-#| echo: false
-#| message: false
-
-ards <- read_sheet("https://docs.google.com/spreadsheets/d/1X1v0OOdzwSVROfs8C8JMvcjdi0EUFy9cQGwfcwFLuqE/edit#gid=0", sheet = 2)
-
-ards_tbl <- 
-  gt(ards)
-
-ards_tbl
-```
-
-ddx: - cardiogenic pulmonary edema - bilateral pneumonia - alveolar hemorrhage
-
-### Epidemiology
-
-Estimated incidence: 60/100.000 population.
-
-#### Etiology
-
-ARDS can be caused by diffuse lung injury from many medical and surgical disorders. It may be direct (on the lung) or indirect (extrapulmoner including thoracic structure). The most case (\>80%) are caused by pneumonia and sepsis. Then, gastric aspiration, trauma, multiple transfusiion, pancreatitis, and drug overdose. Traumatic cause include pulmonary contusion, multiple bone fractures, chest trauma/flail chest. The risk increase with predisposing medical condition.
-
-#### Pathophysiology
-
-Natural history of ARDS divided into 3 phases - exudative, proliferative, and fibrotic.
-
-##### Exudative Phase
-
-This phase encompases the first 7 days after precipitating ARDS risk factor. The alveolar capillary endhotelial cells and type 1 pneumocytes injured, loss of tight alveolar barrier to fluid and macromolecules. Edema fluid contain protein accumulates in the interstitial and alveolar spaces. Proinflamatory cytokines increase followed by leukocytes recruitment. The leaked plasma condensed and agrreagte in the air spaces + cellular debris + dysfunctional surfactant to form hyaline membran whorls.
-
-Alveolar edema predominantly involves dependent portions of the lung with diminished aeration. Large lung diminished aeration cause decrease lung compliance. Alteration in alveolar spaces are exacerbated by microvascular occlusion leading to reduced perfusion and pulmonary hypertension. it also cause intrapulmonary shunting and hypoxemia, leading to dyspnea.
-
-sign: - dyspnea, may leads to respiratory fatigue - chest radiograph reveals opacities resembling pulmonary edema. distinguishing featues from cardiogenic pulmonary edema are no cardiomegaly, no pleural effusin, or no pulmonary vascular redistribution. - laboratory finding indicative of the underlying disoder.
-
-##### Proliferative Phase
-
-phase day 7 to 21. May showed an improvement, including weaning of mechanical ventilation. It may shows some degree of lung repair, reduced alveolar exudates, and shift to lymphocytes predominant infiltrat, increased surfactant.
-
-sign: - improvement in symtoms, but still dyspnea - tachypnea - hypoxemia
-
-##### Fibrotic Phase
-
-Phase 3-4 weeks after lung injury. Many patients may recover, but some enter a fibrotic phase. The exudate convert to extensive alveolar duct and interstitial fibrosis. desctruction of acinar architecture leads to emphysema like changes (bullae), and may also develop microvascular occlusion and pulmonary hypertension.
-
-#### Treatment
-
-##### General Principles
-
-Emphasize on treatment of the Critical ill
-
-1.  treatment of underlying cause
-2.  minimization of unnecessary procedures
-3.  standardized bundle care
-4.  promt recognition of nosocomial infections
-5.  adequte nutrition
-
-```{r}
-#| label: fig-ardsalgorithm
-#| fig-cap: "ARDS Algorithm"
-#| fig-cap-location: bottom
-#| fig-align: center
-#| fig-width: 4
-
-DiagrammeR::grViz("
-      digraph ards {
-      
-      graph[layout = dot, rankdir = TB, fontsize = 10]
-      
-      node[shape = rectangle]
-      
-      a [label = 'Initiate volume/pressure limited ventilation, (TV <= 6 ml/kg; Plateu pressure <= 30 cmH20, RR <= 35)']
-      b [label = 'Oxygenate, (FiO2 <= 0.6; SpO2 88-95%)']
-      c [label = 'Minimize acidosis (ph => 7.3; RR < 35)']
-      d [label = 'Diuresis (MAP => 65; avoid hypoperfusion)']
-      
-      a -> b -> c -> d
-      
-      
-      }
-")
-```
-
-##### Mechanical Ventilation
-
-Patient meeting criteria ARDS frequently become respiratory fatigues, so it requires mechanical ventilation.
-
-###### Minimize ventilator induced lung injury
-
-Mechanical ventilatio (MV) can save lifes, but also can aggravate lung injury due to volutrauma and atelectrauma. Volutrauma can occurs due to overdistention of alveoli due to effort to inflate the consolited lungs thus damaging the still functioning alveoli.
-
-- **Low tidal volume 6ml/kg predicted body weight are better than coenventional 12 ml/kg bodyweight.**
-- lower airway pressure, plateu pressure $\le$ 30 cm H~2~O.
-- RR $\le$ 35
-
-###### Minimize atelectrauma
-
-In presence of fluid and loss of surfactant, PEEP is required to prevent atelectasis. PEEP is adjusted to minimize FIO~2~ while able to provide adequate PaO~2~ without causing alveolar overdistention. Follow table of PEEP-FiO~2~ combinations from ARDS Network trial.
-
-other technique includes **recruitment manuever**, that transiently increase PEEP to high levels to recruit ateletatic lung can increase oxygenation, but a mortality benefit has not been established.
-
-###### Prone positioning
-
-It improves survival.
-
-##### Fluid Management
-
-increased pulmonary vascular permeability leading to interstitial and alveolar edema fluid rich in protein is a centra features of ARDS. impaired vascular integrity augments the normal increase in extravascular lung water. Thus keeping low left atrial filling pressure could minimize pulmonary edema. Fluid restriction and diuretics should be an important aspect of ARDS management, limited only by hypotension and hypoperfusion.
-
-##### Neuromuscular blockage
-
-Sedation alone may not adequate for ventilator syncrony. Selective use of neuromuscular blockage for ventilator syncrony could improves survival.
-
-##### Glucocorticoids
-
-Current evidence does not support the routine use of glucocorticoids.
-
-#### Prognosis
-
-extrapulmonary organ failures and sepsis counts \> 80% of deaths. Risk factor for reduced survival are age (\>60 yo), preexistin organ dysfunction. Patients who survives despite prolonged respiratory failures and dependent on MV may recover within 6 months.
-
-### Approach to Circulatory Shock
-
-shock is the clinical condition of organ dysfuntion resulting from imbalance between celular oxygen supply and demand. Shock is reversible in early state, but if left untreated leads to multisystem organ dysfunction and death.
-
-#### Pathophysiology of Shock
-
-The cellular oxygen imbalance most commonly related to impaired oxygen delivery in the setting circulatory failure. - shock may also occurs in the setting of failure oxygen utilization (cyanide poisoning) - and state of increased oxygen demand.
-
-In the setting of inadequate oxygen supply, the cell cannot maintain aerobic metabolism, thus forced into anaerobic metabolism and produce lactate and less ATP. Less ATP supply impaired cell ability to maintain hemeostasis such as maintaining N/K pump. Celular pump failure cause influx of calcium and leads to activation of phospolipases and protease, causing cellular swelling and death. In addition, hypoxia cause leakage of intracellular contents to the extracellular space, activating inflamatory cascasdes.
-
-Oxygen delivery influenced by two major components, namely Cardiac Output (CO) and arterial oxygen content (CaO~2~.
-
-DO~2~ = CO x CaO~2~, major determinants of CO are HR and SV
-
-DO~2~ = (HR x SV) x CaO~2~, major determinants of SV are preload, afterload (SVR), and cardiac contractility. thus
-
-SV \~ (Preload x Contractility)/SVR
-
-Preload refees to myocardical fibers lenght before contraction (LV-EDV). Contractility refers to the ability of the ventricile to contract independent of preload and afterload. SVR represent afterload, force that ventricle must overcome to send the blood out of the cardiac cambers.
-
-The CaO~2~ is composed of oxygen carried by convection with hemoglobin and oxygen dissolved in blood,
-
-CaO~2~ = (Hb x 1,39 x SaO~2~) + (PaO~2~ x 0,03)
-
-A disease process that affects these variables (HR, preload, contractility, SVR, SaO2, or Hb) has potential to reduce DO~2~.
-
-#### Classification of Shock
-
-Four major shock types are distributive, cardiogenic, hypovolemic, and obstrictive. Each has unique hemodynamics profile.
-
-##### Distributive Shock
-
-Distributive shock is condition of reduced O~2~ delivery where the primary physiologic distubance is **reduction in SVR**. There are **increase of CO** as a compensatory effort. CVP and PCWP reduced. The most common etiology is sepsis. Sepsis is life-threatening organ dysfunction due to dysregulated host response to infection. If accompanied by persistent hypotension despite adequate fluid resuscitation and needed vasopressor support, it is called septic shock. Other medical cause : Anaphylaxis (IgE mediated vasodilatation after exposure to allergen), pancreatitis, severe burns, liver failure. There almost 35% extravasation of circulating blood volume within 10 minutes. Patiens with severe brain or spinal cord injury may have a reduction in SVR due to disruption of autonomic pathways and blood pooling in venous system. Other cause is adrenal insuficiency due to chronic steroid use, medication , malignancy, adrenal hemmorhage, infection or autoimune. Acute stress condition, created deficit in steroid, and cause vasodilatation as well as aldosteron deficiency-mediated hypovolemia.
-
-##### Cardiogenic Shock
-
-Cardiogenic shock is characterized by reduced O~2~ delivery related to a reduction in CO owing to a primary cardiac problem. There are compensatory response as an increase in SVR. If left ventricle is dysfunction, there will be increased PCWP, and if right ventricle is will present as increased CVP. SV may reduced due to reduced contractility (MI, Cardiomyopathies, myocarditis), valvular disease, or due to alteration in HR (bradiaritmia and tachyarithmia)
-
-##### Hypovolemic Shock
-
-Hypovolemic shock encompasses disease that reduce CO and DO~2~ via a reduction in preload. There is elevation is SVR and low CVP-PCWP. Most common cause is hemmorhage followed by fluid loss from diarhea or vomiting, diuresis, skin damage.
-
-##### Obstructive Shock
-
-Obstructive shock is reduced O~2~ delivery related to reduced CO because impairment in blood flow, both inflow and outflow, in extracardiac pulmonary vascular or other mechanical process. Inflow obstruction Etiology: tension pneumothorax, cardiac tamponade, restrictive pericarditis. Outflow obstruction etiology: pulmonary embolism, venous air embolis, fat embolism or aortic dissection.
-
-UGD =\> hypovolemic (30,8%) \> septic (27,2%) \> distributive non septic (23,4%) \> cardiogenic (14%) \>\>\>\> obstructiove shock (0,9%). ICU =\> Shock predominates )62%) \>\> Hypovolemic (16%) \~ cardiogenic shock (15%) \>\>\> obstructive shock (2%).
-
-Mortality rate: cardiogenic \~ septic \> hypovolemic
-
-#### Stages of Shock
-
-There are 3, preshock, shock and irreversible shock. Body utilize variety of physiologic response to counter initial insult. There no overt sign of organ dysfunction. Lab: slight elevation of creatine or troponin or mild elevation of lactate. If host compensatory mechanism are not enough, organ dysfuction occurs and irreversible Shock ensued.
-
-#### Evaluation of the patient with Shock
-
-early recongition is paramount important to reverse the stages of shock. Anamnesis to find the cause. Physical examination to identify circulatory failure (hypotension SBP \<90 mmHG, or MAP \< 65 mmHg) and sign of organ dysfunction. Check urine output. Finding: High CO shock: warm peripherals, CRT \<2 S, large pulse pressure (LOW DBP). Low CO shock: delayed CRT, cool extremities, weak pulses.
-
-Increased instravasular filling pressure and JVP (cardiogenic, obstrctive shock)
-
-**Shock Index** : defined as the HR/SBP with normal SI 0,5 - 0,7
-
-Lab test: - Lactate - Renal function - liver function - cardiac enzymes - CBC - Hemostatic index - UL - PP test if needed - ECG - CXR - POCUS (RUSH, ACES, SESAME protocol)
-
-#### Initial Treatment of Shock
-
-##### Initiate treatment for circulatory shock.
-
-Find venous access and invasive monitoring if needed
-
-##### Volume Resuscitation
-
-The physiologic goal of volume resuscitation is to move the patient to the **nonpreload-dependent portion of the Starling curve**. Most patients with any of the four shock types will benefit from an increase in intra-vascular volume. suspected septic shock, a minimum of 30 mL/kg is recommended by the Surviving Sepsis Campaign. While the need for volume resuscitation is most apparent for patients with distributive or hypovolemic shock, even patients with cardiogenic shock may benefit from cautious volume replacement. In these patients, there should be a careful assessment of volume status prior to volume administration.
-
-Volume resuscitation will begin with **crystalloid**. In patients with hypovolemic shock due to ongoing hemorrhage, volume replacement with packed red blood cells is warranted. In cases of massive transfusion, platelets and fresh frozen plasma should be provided to offset the dilution of these components during volume replacement. Because hemoglobin is a key determinant of CaO2, **red cell administration may be a part of volume replacement even without hemorrhage in order to optimize oxygen delivery if hemoglobin content is \<7 g/dL.**
-
-Assessment of intravascular volume status (and the adequacy of volume resuscitation) begins with the physical examination. The **passive leg raise (PLR) test can predict responsiveness to additional intravenous fluid (IVF) by providing the patient with an endogenous volume bolus.** While the patient is resting in a semirecumbent position at a 45° angle, the bed is placed in Trendelenburg position such that the patient's head becomes horizontal and the legs are extended at a 45° angle. There is then an immediate (within 1 min) assessment of changes in CO (or pulse pressure variation as a surrogate). It is important to emphasize that one does not merely look for changes in blood pressure; if the shock patient is mechanically ventilated there is the option of looking at changes in **SV variation (or pulse pressure variation)** during the respiratory cycle to assess volume responsiveness. A \>12% SV variation suggests a volume-responsive state. This measurement requires that the patient be in a volume cycle mode of ventilation, without breath-to-breath variations in intrathoracic pressure and without arrhythmias.
-
-There is also increased use of echocardiography to assist in determination of intravascular fluid status, with a variety of static and dynamic variables The most commonly used parameters to assess adequacy of volume resuscitation are inferior vena cava (IVC) diameter and IVC collapse. Alternatively, serial assessments of LV function can be performed while volume is being administered. Placement of a pulmonary artery catheter (PAC) is another tool for assessment of volume status. This more invasive measure involves placement of the PAC into the central venous circulation and through the right heart. Ports in the PAC (Swan-Ganz catheter) allow for direct measurement of CVP, pulmonary artery (PA), and PCWPs. The PCWP is used as a surrogate for LA pressure.
-
-##### Vasopresor and Inotropic Support
-
-If hypotension and inadequate tissue perfusion persist, then vasopressor and inotropic support should be initiated. **The use of vasopressors and inotropes must be tailored to the primary physiologic disturbance.**
-
-In distributive shock, the aim is to increase the SVR. **Norepinephrine is the first-choice vasopressor**, with potent α1 and β1 adrenergic effects. The α1 causes vasoconstriction while β1 has positive inotropic and chronotropic effects. At high doses, epinephrine has a similar profile (at lower doses the β effects predominate) but is associated with tachyarrhythmia, myocardial ischemia, decreased splanchnic blood flow, pulmonary hypertension, and acidosis. In distributive shock, vasopressin deficiency may be present. Vasopressin acts on the vasopressin receptor to reverse vasodilation and redistribute flow to the splanchnic circulation. **Dopamine does not have a role as a first-line agent in distributive shock.**
-
-For patients with **cardiogenic shock, dobutamine is the first-line agent**; it is a synthetic catecholamine with primarily β-mediated effects and minimal α adrenergic effects. The β1 effect is manifest in increased inotropy and the β2 effect leads to vasodilation with decreased afterload; it can be used with norepinephrine in patients with mixed distributive and cardiogenic shock.
-
-##### Oxygenation and Ventilation Support
-
-Supplemental oxygen should be initiated and titrated to maintain SpO2 of 92--95%. patients may require intuvation and MV for two reason:
-
-1.  primary pulmonary process or related to LV dysfunction and elevations of PCWP. For patients with all types of shock, there can be development of ARDS and subsequent V/Q mismatch and shunt.
-
-2.  high minute ventilatory needs to compensate for metabolic acidosis. As shock progresses, they may not be able to maintain adequate respiratory compensation.
-
-It is important to provide ventilation with lung-protective strategies focused on low tidal volume ventilation and optimization of positive end-expiratory pressure to minimize ventilator-induced lung injury.
-
-##### Antibiotics
-
-For patients presenting with undifferentiated shock, if the diagnosis of septic shock is being entertained, then broad-spectrum antibiotics should be administered after obtaining appropriate cultures. While it is ideal to initiate antibiotics after appropriate cultures, the inability to obtain cultures should not delay the start of treatment
-
-##### Other specific treatment for specific etiology
-
-The initial evaluation (history, physical examination, and diagnostic testing) may have identified an etiology of shock that requires urgent lifesaving intervention in addition to the initial treatment steps out- lined above.
-
-### Sepsis
-
-### Cardiogenic Shock and Pulmonary edema
-
-### Cardiac Arrest
-
-### Neurological Critical illness
-
-## Important Calculation
-
-### Airway & Ventilation
-
-### Circulation
-
-#### Oxygen Delivery
-
-Oxygen delivery (DO~2~ or QO~2~) is a function of cardiac output and the content of O~2~ in the arterial blood (CaO~2~). CaO~2~ is determined by HB concenctration, arterial HB saturation, and dissolved O~2~ disolved in plasma (not bound to HB). Equation provided at @eq-delivery-oxygen. Nearly all oxygen delivered to the tissue is bound to HB. Disolved O2 are negligible.
-
-Arterial oxygen content (CaO~2~) normally around 21.16 mL/dL, while the mixed venous blood (VO~2~) is 15.76 mL/dL, thus normal tissue extraction is around 25%. Reduced VO~2~ may results from inadequate CO, reduced HB or reduced SaO~2~. Abnormally high VO~2~ may be caused by fever, agitation, shivering and thyrotoxicosis.
-
-$$
-QO_2 = \text{Cardiac Output} \text{ (dL/min)} \times (1.39 \times \text{HB concentration} \times \text{HB\% Saturation} + 0.0031 \times PaO_2)
-$$ {#eq-delivery-oxygen}
-
-$$
-QO_2 = 50 \text{ dL/min} \times (1.39 \times 15 \text{g/dL} \times 100\% + 0.0031 \times 100)
-$$ 
-
-$$
-QO_2 = 50 \text{ dL/min} \times 21.6 \text{mL O2 per dL blood or CaO2} = 1058 \text{ mL O2 per min}
-$$
+---
+
+## Clinical Synthesis & Mastery {#sec-mtp-synthesis}
+
+### Five High-Yield ED/ICU Hemorrhagic Shock Vignettes
+
+::: {.callout-note collapse="true" title="Case 1: The Falsely Normal Hemoglobin & Crystalloid Trap"}
+**Vignette:** A 29-year-old man arrives at the ER 40 minutes after a left upper quadrant abdominal stab wound. Vitals: HR **132 bpm**, BP **82/48 mmHg**, RR 30/min, cool diaphoretic skin. Bedside FAST shows massive free fluid in the splenorenal recess and pelvis. Point-of-care Hb returns **12.1 g/dL**. The junior resident proposes infusing **3 liters of 0.9% NaCl** first "because hemoglobin is still 12.1 g/dL."
+
+**Clinical Analysis & Correction:**
+1. **Quantify Shock Immediately:** $\text{Shock Index} = \frac{132}{82} = \mathbf{1.61}$ (extreme shock) and **ABC Score = 4/4** (penetrating +1, SBP $\le 90$ +1, HR $\ge 120$ +1, FAST+ +1). Initial Hb of 12.1 g/dL is **falsely normal** because acute whole-blood hemorrhage loses RBCs and plasma equally prior to interstitial refill!
+2. **Damage-Control Resuscitation Plan:** Cancel the 3 L saline order (which would induce dilutional coagulopathy, hypothermia, hyperchloremic acidosis, and clot disruption). **Cap warmed balanced crystalloid at $\le 1$ L**, **activate MTP 1:1:1 immediately** (start uncrossmatched O-positive PRC + simultaneous FFP/TC order), inject **TXA 1 g IV over 10 minutes** (40 min post-injury = peak CRASH-2 benefit!), maintain **permissive hypotension (SBP 80--90 mmHg)**, warm all infusions, and transfer immediately to the operating room for damage-control laparotomy [@holcomb_2015_proppr; @crash2_2011_time; @rossaint_2023].
+:::
+
+::: {.callout-note collapse="true" title="Case 2: Refractory Shock & Oozing from Citrate Hypocalcemia (*Lethal Diamond*)"}
+**Vignette:** A 55-year-old man with a ruptured abdominal aortic aneurysm is in the operating room/ICU having received **6 units of PRC and 6 units of FFP** over 65 minutes. Despite achieving aortic cross-clamp control, his BP remains **76/44 mmHg** on escalating norepinephrine, telemetry reveals a **prolonged QTc (540 ms)** with frequent PVCs, core temperature is $34.6^\circ\text{C}$, and diffuse microvascular oozing persists across the retroperitoneum. Arterial blood gas returns **$\text{iCa}^{2+} = 0.72$ mmol/L** (normal 1.1--1.3).
+
+**Clinical Analysis & Correction:**
+1. **Mechanism:** Twelve citrated blood bags delivered ~36 g of citrate into a cold, hypoperfused patient unable to clear citrate hepatically. Severe ionized hypocalcemia (**0.72 mmol/L**) simultaneously paralyzed **myocardial contractility, arteriolar tone, and coagulation Factors II, VII, IX, and X**, while hypothermia ($34.6^\circ\text{C}$) reduced clotting enzyme activity by ~20--25%—the textbook **Lethal Diamond** [@ditzel_2020_diamond; @rossaint_2023].
+2. **Immediate Rescue:** Infuse **1 g (10 mL) of 10% Calcium Chloride IV via central line** (or **2--3 g of 10% Calcium Gluconate IV** if peripheral only) through a *non-blood* lumen immediately, recheck $\text{iCa}^{2+}$ in 15--30 minutes (target **$> 1.1\text{--}1.2$ mmol/L**), escalate active warming to $> 36^\circ\text{C}$, and check fibrinogen/TEG.
+:::
+
+::: {.callout-note collapse="true" title="Case 3: Fatal Misapplication of Permissive Hypotension in TBI"}
+**Vignette:** A 31-year-old woman sustains a high-speed motorcycle collision with an open right femur fracture, pelvic ring disruption, and **severe Traumatic Brain Injury (GCS 7, intubated, right temporal contusion on CT)**. Blood pressure is **84/50 mmHg** (MAP 61 mmHg), HR 122 bpm. Because she has pelvic bleeding, the resident applies **permissive hypotension targeting SBP 85 mmHg** while awaiting orthopedic fixation.
+
+**Clinical Analysis & Correction:**
+1. **Critical Error:** Permissive hypotension is **STRICTLY CONTRAINDICATED in TBI and spinal cord injury** [@rossaint_2023]. With elevated intracranial pressure (e.g., ICP 22 mmHg), a MAP of 61 mmHg yields a critically ischemic cerebral perfusion pressure ($\text{CPP} = 61 - 22 = 39$ mmHg, far below the 60--70 mmHg survival threshold), causing irreversible secondary brain injury.
+2. **Correct Action:** Immediately abandon permissive hypotension; raise resuscitation targets to **SBP $\ge 100\text{--}110$ mmHg and MAP $\ge 80$ mmHg** using warmed balanced blood products (**1:1:1 MTP**), place a **pelvic binder**, restrict crystalloid to **isotonic 0.9% NaCl ONLY** (ban hypotonic LR and 4--5% albumin!), and add temporary **norepinephrine** if needed to protect CPP while expediting pelvic angioembolization/fixation.
+:::
+
+::: {.callout-note collapse="true" title="Case 4: The 5-Hour Delayed Trauma Referral TXA Trap"}
+**Vignette:** A 40-year-old male construction worker falls from scaffolding in a rural district and is referred to a provincial hospital **5 hours after injury** with an unstable pelvic fracture, HR 118 bpm, BP 92/58 mmHg, and ongoing retroperitoneal bleeding. While activating MTP and calling interventional radiology for pelvic embolization, the admitting physician draws up **Tranexamic Acid 1 g IV**.
+
+**Clinical Analysis & Correction:**
+1. **Evidence Hard Stop:** In the **CRASH-2** trial ($n = 20,211$), administering TXA **$>$ 3 hours after injury significantly INCREASED death due to bleeding (4.4% vs. 3.1%; RR 1.44, 95% CI 1.12--1.84)**, likely by precipitating microvascular thrombosis during post-trauma fibrinolysis shutdown or delayed DIC [@crash2_2011_time; @rossaint_2023].
+2. **Correct Action:** **STOP and withhold empiric TXA.** Focus immediately on pelvic binder verification, 1:1:1 MTP with warming and calcium, Clauss fibrinogen/TEG assessment, and rapid transcatheter arterial embolization (TAE). *(Exception: TXA beyond 3 hours is only considered in select centers if point-of-care TEG/ROTEM directly proves ongoing fulminant hyperfibrinolysis such as $\text{LY30} > 3\%$ or $\text{ML} \ge 15\%$.)*
+:::
+
+::: {.callout-note collapse="true" title="Case 5: Interpreting an Abnormal TEG During Active MTP"}
+**Vignette:** A 46-year-old woman undergoing MTP for severe postpartum hemorrhage (6 PRC, 6 FFP already infused, uterus still boggy with diffuse surgical oozing) has a point-of-care **TEG** performed at core temperature $36.5^\circ\text{C}$ and $\text{iCa}^{2+}$ 1.18 mmol/L: **R-time 6.5 min** (normal 5--10), **K-time 6.2 min** (prolonged $>$ 3), **$\alpha$-angle $32^\circ$** (critically low $<$ 53), **MA 54 mm** (normal 50--70), **LY30 1.0%** (normal $<$ 3%).
+
+**Clinical Analysis & Correction:**
+1. **Viscoelastic Decoding:** Normal **R-time** rules out global soluble clotting factor deficiency (no additional FFP needed). Normal **MA** indicates adequate platelet clot strength. Normal **LY30** rules out active hyperfibrinolysis. Markedly prolonged **K-time (6.2 min)** and flat **$\alpha$-angle ($32^\circ$)** pinpoint isolated **severe hypofibrinogenemia**—the hallmark coagulopathy of severe PPH! [@rossaint_2023; @acog_2017_pph]
+2. **Targeted Therapy:** Administer **Cryoprecipitate 10--20 units** (or **Fibrinogen Concentrate 3--4 g IV**) targeting **fibrinogen $\ge 200$ mg/dL** (or FIBTEM A5 $\ge 12\text{--}16$ mm), and repeat TEG 10--15 minutes post-infusion rather than wasting FFP or platelets.
+:::
+
+### 10-Domain Hemorrhagic Shock & Massive Transfusion Safety Checklist
+
+1. **Immediate `<C>` Source Control:** Apply direct pressure, tourniquet (time-stamped), or trochanter-level pelvic binder and alert surgery/IR/OBGYN/GI within minutes of arrival.
+2. **Physiological MTP Trigger (Never Wait for Hb):** Activate MTP on **Shock Index $\ge 1.0$**, **ABC Score $\ge 2$**, or active uncontrolled bleeding despite a normal admission Hb/Hct.
+3. **Strict Crystalloid Cap ($\le 1$ L):** Limit pre-blood crystalloids to $\le 1$ L warmed balanced solution (RL/*Asering*), switching strictly to **0.9% NaCl** if TBI is present.
+4. **Simultaneous PMI Component Call:** Order FFP (30--45 min thaw), Platelets, and standby Cryoprecipitate at the *exact* moment Group O PRC is released; keep Fresh Whole Blood as regional fallback.
+5. **Balanced 1:1:1 Resuscitation:** Maintain 1:1:1 PRC:FFP:Platelets (or LTOWB) until viscoelastic/laboratory monitoring guides targeted factor replacement.
+6. **Hard 3-Hour TXA Gate:** Give TXA 1 g IV + 1 g/8 h **only** within $<$ 3 hours of trauma or PPH; **prohibit** TXA $>$ 3 hours and in all GI bleeding.
+7. **Blood Pressure Target Differentiation:** Apply permissive hypotension (**SBP 80--90 mmHg**) in non-TBI trauma, but enforce **SBP $\ge 100\text{--}110$ mmHg (MAP $\ge 80$)** in TBI or spinal injury.
+8. **Shatter the Lethal Diamond:** Run blood warmers ($39\text{--}41^\circ\text{C}$, core temp $> 36^\circ\text{C}$) and administer **Calcium Gluconate 1--2 g IV (or $\text{CaCl}_2$ 1 g CVC) every 4 blood units** targeting $\text{iCa}^{2+} > 1.1\text{--}1.2$ mmol/L.
+9. **Early Fibrinogen & Anticoagulant Reversal:** Replace fibrinogen aggressively (**Cryo 10--20 U / Fib Conc 3--4 g**) if $< 150\text{--}200$ mg/dL (PPH $< 200$); immediately reverse Warfarin (4F-PCC + IV Vit K) or DOACs (Idarucizumab / 4F-PCC).
+10. **Formal Post-MTP Stand-Down & Early VTE Prophylaxis:** De-activate MTP immediately upon hemostasis, transition to restrictive targets (Hb 7--9 g/dL), monitor $\text{K}^+$/$\text{iCa}^{2+}$/TRALI/TACO, and start pharmacological VTE prophylaxis within 24--48 hours.
+
+---
+
+### Nine Board-Style Single Best Answer (SBA) Questions (ABIM / PAPDI / KIC)
+
+**Question 1.** A 34-year-old man arrives 25 minutes after a penetrating stab wound to the right flank. HR is 126 bpm, BP 86/54 mmHg, RR 28/min, and eFAST shows free intraperitoneal fluid. Admission hemoglobin is 12.8 g/dL. Which initial resuscitation action is **most appropriate**?
+
+A. Infuse 3 liters of 0.9% NaCl first and recheck hemoglobin in 2 hours before ordering blood
+B. Activate Massive Transfusion Protocol (1:1:1 PRC:FFP:Platelets), cap balanced crystalloid at $\le 1$ L, give TXA 1 g IV, and expedite surgical source control
+C. Defer blood transfusion until hemoglobin falls below 7.0 g/dL per restrictive transfusion guidelines
+D. Administer 1,000 mL of 6% hydroxyethyl starch (HES) to avoid crystalloid dilution
+E. Start high-dose norepinephrine to raise systolic BP above 130 mmHg before surgery
+
+::: {.callout-tip collapse="true" title="Answer & Rationale — Question 1"}
+**Correct Answer: B.**
+* **B (Correct):** The patient has a Shock Index of $126/86 = 1.47$ and an **ABC Score of 4/4** (penetrating, SBP $\le 90$, HR $\ge 120$, FAST+), mandating immediate **MTP 1:1:1 activation**, crystalloid cap $\le 1$ L, **TXA 1 g IV** ($<$ 3 hours), permissive hypotension (SBP 80--90), and immediate laparotomy [@holcomb_2015_proppr; @rossaint_2023].
+* **A & C (Incorrect):** Admission Hb is falsely normal during acute whole-blood loss; waiting for Hb $< 7$ g/dL or pouring 3 L saline causes dilutional coagulopathy, hypothermia, and fatal exsanguination.
+* **D (Incorrect):** HES impairs fibrin polymerization and platelet function and increases AKI/mortality [@rossaint_2023].
+* **E (Incorrect):** Pushing SBP $> 130$ mmHg prior to surgical control in non-TBI penetrating trauma mechanically dislodges primary clots (*pop-the-clot*).
+:::
+
+**Question 2.** Which biochemical cascade is the primary driver of **endogenous early Trauma-Induced Coagulopathy (TIC)** occurring before intravenous fluid administration?
+
+A. Hepatic vitamin K depletion within 15 minutes of trauma
+B. Tissue injury plus shock-induced endothelial thrombomodulin activation generating **Activated Protein C (aPC)**, which degrades Factors Va/VIIIa and suppresses PAI-1 to trigger hyperfibrinolysis
+C. Excessive bone marrow sequestration of platelets driven by catecholamines
+D. Rapid renal excretion of fibrinogen triggered by low glomerular filtration pressure
+E. Direct thermal denaturation of Factor XIII by fever
+
+::: {.callout-tip collapse="true" title="Answer & Rationale — Question 2"}
+**Correct Answer: B.**
+* **B (Correct):** Severe tissue damage coupled with systemic hypoperfusion shifts thrombin onto endothelial thrombomodulin, generating **aPC**, which proteolytically inactivates Factors Va and VIIIa and neutralizes PAI-1, driving explosive **tPA-mediated hyperfibrinolysis** alongside endothelial glycocalyx shedding (*auto-heparinization*) [@moore_2021_tic].
+* **A, C, D, E (Incorrect):** Vitamin K stores last days, fibrinogen is not filtered renally, and trauma causes hypothermia rather than thermal denaturation.
+:::
+
+**Question 3.** During an active Massive Transfusion Protocol, a trauma patient has received 8 units of PRC and 8 units of FFP. He develops worsening hypotension refractory to vasopressors, a QTc interval of 535 ms, and diffuse mucosal oozing. Why is this abnormality typically **invisible** on routine laboratory PT/INR testing?
+
+A. Standard coagulation analyzers cannot detect thrombocytopenia
+B. Citrated blood tubes used for laboratory PT/INR are artificially **recalcified** in the laboratory before clot timing begins, masking *in vivo* ionized hypocalcemia
+C. Laboratory PT/INR assays are run at $32^\circ\text{C}$
+D. Citrate binds selectively to fibrinogen rather than calcium
+E. Fresh Frozen Plasma contains excess free calcium that cancels citrate in vivo
+
+::: {.callout-tip collapse="true" title="Answer & Rationale — Question 3"}
+**Correct Answer: B.**
+* **B (Correct):** Banked blood citrate chelates *in vivo* $\text{iCa}^{2+}$ (the fourth corner of the **Lethal Diamond**), impairing myocardial contractility and Factors II, VII, IX, and X [@ditzel_2020_diamond; @rossaint_2023]. Because standard PT/INR tubes contain citrate that is reversed by adding excess calcium chloride in the analyzer, laboratory PT/INR completely misses *in vivo* hypocalcemic coagulopathy!
+* **A, C, D, E (Incorrect):** Lab PT/INR runs at $37^\circ\text{C}$ (masking hypothermia too), citrate chelates calcium rather than fibrinogen, and FFP carries high citrate (not excess free calcium).
+:::
+
+**Question 4.** A 27-year-old man with severe blunt abdominal trauma AND severe Traumatic Brain Injury (GCS 6, acute subdural hematoma) has a BP of 80/48 mmHg (MAP 59 mmHg) and HR 128 bpm. Which hemodynamic target and initial crystalloid choice (while blood arrives) are **most appropriate**?
+
+A. Permissive hypotension (SBP 80--90 mmHg) with Lactated Ringer's
+B. **SBP $\ge 100\text{--}110$ mmHg (MAP $\ge 80$ mmHg)** with **isotonic 0.9% NaCl** (avoiding hypotonic LR and 4--5% albumin)
+C. Permissive hypotension (MAP 55 mmHg) with 5% Human Albumin
+D. SBP $\ge 140$ mmHg with 3 liters of Lactated Ringer's
+E. MAP 60 mmHg with 6% Hydroxyethyl Starch
+
+::: {.callout-tip collapse="true" title="Answer & Rationale — Question 4"}
+**Correct Answer: B.**
+* **B (Correct):** Permissive hypotension is **contraindicated in TBI and spinal cord injury**; European trauma guidelines mandate **MAP $\ge 80$ mmHg / SBP $\ge 100\text{--}110$ mmHg** to preserve cerebral perfusion pressure [@rossaint_2023]. Furthermore, **0.9% NaCl** must be used over slightly hypotonic Lactated Ringer's (273 mOsm/L) and 4--5% albumin (which worsens cerebral edema and TBI mortality) while balanced blood products are initiated.
+* **A, C, D, E (Incorrect):** Permissive hypotension, hypotonic LR, 5% albumin, and HES are all harmful in severe TBI.
+:::
+
+**Question 5.** In which of the following bleeding scenarios is **intravenous Tranexamic Acid (TXA)** strictly **CONTRAINDICATED** or proven **HARMFUL** by landmark randomized trials?
+
+A. Penetrating abdominal trauma presenting 45 minutes after injury
+B. Postpartum hemorrhage presenting 50 minutes after vaginal delivery
+C. Acute mild-to-moderate Traumatic Brain Injury (GCS 12) presenting 90 minutes after injury
+D. **Severe upper gastrointestinal bleeding from a bleeding duodenal ulcer (or trauma presenting 5 hours post-injury)**
+E. Blunt pelvic fracture with Shock Index 1.3 presenting 2 hours after injury
+
+::: {.callout-tip collapse="true" title="Answer & Rationale — Question 5"}
+**Correct Answer: D.**
+* **D (Correct):** The **HALT-IT** trial ($n = 12,009$) proved that TXA offers **zero mortality benefit** in acute GI bleeding while significantly increasing venous thromboembolism and seizures [@halt_it_2020]. Similarly, **CRASH-2** proved that initiating TXA **$>$ 3 hours post-trauma increases bleeding mortality (RR 1.44)** [@crash2_2011_time].
+* **A, B, C, E (Incorrect):** All four represent high-grade evidence-based indications for early TXA ($<$ 3 hours) supported by CRASH-2, WOMAN, and CRASH-3 [@crash2_2010; @woman_2017; @crash3_2019].
+:::
+
+**Question 6.** In the landmark **PROPPR** randomized clinical trial (JAMA 2015) comparing a **1:1:1** versus **1:1:2** (Plasma:Platelets:PRC) massive transfusion ratio in 680 severely injured trauma patients, what was the principal clinical advantage observed in the 1:1:1 arm?
+
+A. Complete elimination of the need for surgical hemorrhage control
+B. Significantly **lower 24-hour mortality due to exsanguination (9.2% vs. 14.6%) and higher rates of anatomical hemostasis** without increased ARDS or VTE
+C. Statistically significant reduction in 30-day all-cause mortality by 15%
+D. Markedly lower incidence of citrate-induced hypocalcemia
+E. Elimination of the need for fibrinogen or cryoprecipitate monitoring
+
+::: {.callout-tip collapse="true" title="Answer & Rationale — Question 6"}
+**Correct Answer: B.**
+* **B (Correct):** Although 24-hour and 30-day all-cause mortality did not reach statistical significance (largely due to unsurvivable brain injuries), the **1:1:1 ratio significantly reduced 24-hour death from exsanguination ($P=0.03$) and achieved anatomical hemostasis faster and more often ($P=0.006$)** with no increase in inflammatory lung or thromboembolic complications [@holcomb_2015_proppr].
+* **A, C, D, E (Incorrect):** Surgery remains mandatory, 30-day overall mortality difference was not statistically significant, higher plasma actually increases citrate load requiring proactive calcium, and fibrinogen monitoring remains essential.
+:::
+
+**Question 7.** A patient receiving massive transfusion for pelvic hemorrhage has a bedside **ROTEM** assay showing: **EXTEM CT 68 s** (normal 42--74), **EXTEM A5 28 mm** (low $<$ 35), **FIBTEM A5 14 mm** (normal $\ge 10$), and **EXTEM ML 4%** (normal $<$ 15%). Which single blood component is specifically indicated?
+
+A. Fresh Frozen Plasma (FFP) 4 units
+B. Cryoprecipitate 10 units
+C. **Platelets (1 Apheresis Pack or 6--8 units random donor TC)**
+D. Tranexamic Acid 1 g IV
+E. 4-Factor Prothrombin Complex Concentrate (4F-PCC)
+
+::: {.callout-tip collapse="true" title="Answer & Rationale — Question 7"}
+**Correct Answer: C.**
+* **C (Correct):** Low total clot firmness (**EXTEM A5 28 mm $<$ 35 mm**) combined with **preserved isolated fibrinogen firmness (FIBTEM A5 14 mm $\ge 10$ mm)** isolates **platelet deficiency/dysfunction** as the cause of weak clot strength, indicating targeted **platelet transfusion** [@rossaint_2023].
+* **A & E (Incorrect):** Normal EXTEM CT (68 s) excludes significant soluble coagulation factor deficiency.
+* **B (Incorrect):** FIBTEM A5 is normal (14 mm), confirming adequate functional fibrinogen.
+* **D (Incorrect):** Normal EXTEM ML (4%) excludes hyperfibrinolysis.
+:::
+
+**Question 8.** A 28-year-old woman develops massive postpartum hemorrhage (estimated blood loss 2,100 mL) 30 minutes after cesarean section. She has received uterotonics, TXA 1 g IV, 4 U PRC, and 4 U FFP. Her plasma Clauss fibrinogen returns **135 mg/dL**. Which statement is **most accurate** regarding fibrinogen management in obstetric hemorrhage?
+
+A. A fibrinogen of 135 mg/dL is normal in pregnancy and requires no replacement until it falls below 80 mg/dL
+B. Normal late-pregnancy fibrinogen is **400--600 mg/dL**; a value $< 200$ mg/dL signifies **severe obstetric coagulopathy** requiring immediate **Cryoprecipitate (10--20 U) or Fibrinogen Concentrate (3--4 g)**
+C. Two additional units of FFP will rapidly raise her fibrinogen above 250 mg/dL
+D. Platelets should be given instead of fibrinogen because fibrinogen is the last clotting factor to deplete
+E. Permissive hypotension (SBP 80 mmHg) should be applied to stop uterine atony
+
+::: {.callout-tip collapse="true" title="Answer & Rationale — Question 8"}
+**Correct Answer: B.**
+* **B (Correct):** Because term pregnancy elevates fibrinogen to **400--600 mg/dL**, a level of **135 mg/dL** represents catastrophic consumption and predicts severe hemorrhage progression; guidelines mandate immediate **cryoprecipitate or fibrinogen concentrate** to restore **fibrinogen $\ge 200$ mg/dL** [@acog_2017_pph; @rossaint_2023].
+* **A & D (Incorrect):** Fibrinogen is the *first* factor to deplete, and 135 mg/dL is dangerously low in PPH.
+* **C (Incorrect):** FFP contains only ~200 mg/dL fibrinogen and cannot rapidly correct severe hypofibrinogenemia without severe volume overload.
+* **E (Incorrect):** Permissive hypotension is not used to treat uterine atony.
+:::
+
+**Question 9.** A 72-year-old man taking **warfarin** for atrial fibrillation arrives with life-threatening intra-abdominal hemorrhage after a fall (BP 78/46 mmHg, HR 116 bpm, point-of-care INR 4.6). While activating balanced blood resuscitation and surgery, what is the **fastest, guideline-recommended reversal regimen** for his warfarin anticoagulation?
+
+A. Oral Vitamin K 5 mg alone and recheck INR in 24 hours
+B. Fresh Frozen Plasma 6 units infused over 4 hours without Vitamin K
+C. **4-Factor Prothrombin Complex Concentrate (4F-PCC, 25--50 IU/kg IV) PLUS Intravenous Vitamin K1 10 mg (slow infusion over 30 minutes)**
+D. Idarucizumab 5 g IV
+E. Protamine sulfate 50 mg IV
+
+::: {.callout-tip collapse="true" title="Answer & Rationale — Question 9"}
+**Correct Answer: C.**
+* **C (Correct):** **4F-PCC** corrects Warfarin-induced factor II, VII, IX, and X deficiency within **10--15 minutes** in a tiny volume without blood-typing or thawing delays, while concurrent **IV Vitamin K1 10 mg** restores hepatic factor synthesis to prevent rebound INR elevation once PCC factor VII wears off at 6--8 hours [@abraham_2022; @rossaint_2023].
+* **A (Incorrect):** Oral Vitamin K takes 12--24 hours—far too slow for exsanguinating shock.
+* **B (Incorrect):** FFP is slower, requires thawing and large volumes risking TACO, and omits Vitamin K; FFP is reserved only when 4F-PCC is completely unavailable.
+* **D (Incorrect):** Idarucizumab reverses **dabigatran** exclusively [@pollack_2017_reverse].
+* **E (Incorrect):** Protamine reverses unfractionated heparin, not warfarin.
+:::
+
+---
+
+### Core Reference Textbooks & International Guidelines
+
+: Authoritative Textbooks, Clinical Practice Guidelines, and Landmark Consensus Documents for Hemorrhagic Shock and Massive Transfusion. {#tbl-mtp-references .striped .hover tbl-colwidths="[26,28,22,24]"}
+
+| Resource / Guideline | Primary Author / Society | Key Focus & Clinical Contribution | Essential Sections / Citations |
+| :--- | :--- | :--- | :--- |
+| **6th European Guideline on Management of Major Bleeding & Coagulopathy Following Trauma** | Rolf Rossaint et al. (2023) | Definitive DCR, `<C>` ABCDE, permissive hypotension vs. TBI, TXA $<$ 3 h, $\text{iCa}^{2+}$, VHA, & VTE standards | *Critical Care* 2023; 27:80 [@rossaint_2023] |
+| ***Advanced Trauma Life Support (ATLS)*** *(10th ed.)* | American College of Surgeons Committee on Trauma | Hemorrhagic shock Classes I--IV, Base Deficit integration, crystalloid cap $\le 1$ L, & early blood | Shock Chapter [@atls_2018] |
+| ***Marino's The ICU Book*** | Paul L. Marino | Hemorrhagic shock physiology, deceptive Hb/Hct, hypothermia, citrate toxicity, & transfusion kinetics | Shock & Blood Transfusion Chapters [@marino] |
+| **ACOG Practice Bulletin No. 183: Postpartum Hemorrhage** | American College of Obstetricians and Gynecologists | Obstetric volume physiology, PPH fibrinogen $\ge 200$ mg/dL threshold, uterotonics, & TXA | *Obstet Gynecol* 2017 [@acog_2017_pph] |
+| **ACG--CAG Guideline on Anticoagulants & Antiplatelets in Acute GI Bleeding** | Neena S. Abraham et al. (2022) | Rapid reversal protocols for Warfarin (4F-PCC + Vit K), Dabigatran (Idarucizumab), & FXa-I DOACs | *Am J Gastroenterol* 2022 [@abraham_2022] |
+| ***Harrison's Principles of Internal Medicine*** *(21st ed.)* | Loscalzo, Fauci, Kasper et al. | Integrative shock pathophysiology, coagulation disorders, and transfusion medicine | Critical Care & Hematology [@harrison_2022] |
+
+::: {.callout-tip title="Dual-Coding & Spaced-Repetition Mastery Plan"}
+* **Dual Coding Anchor:** Lock two visual mental anchors permanently: **@fig-crash2-txa-curve** (the green $< 1$ h and amber $1\text{--}3$ h benefit zones slamming into the red wall at **Hour 3**) and **@fig-teg-atlas** (the five unmistakable TEG tracing shapes mapping **R -> FFP, Alpha -> Cryo, MA -> Platelets, LY30 -> TXA**).
+* **Spaced-Repetition Schedule:**
+  * **Day 1 (ED/ICU Drill):** Verify the exact location of your hospital's **blood warmer, pelvic binder, 10% Calcium Gluconate/Chloride, TXA ampules, and PMI urgent MTP phone number** on shift.
+  * **Day 3 (Active Recall):** Write out the **CHAC** (*Lethal Diamond*), **P-S-H-F** (ABC Score), **3-2-1-NONE** (TXA gate), and **R-A-M-L = F-C-P-T** (TEG decoder) mnemonics from memory without peeking.
+  * **Day 7 (Clinical Synthesis):** Re-work Cases 1--5 and SBA Questions 1--9 with special focus on the **TBI exception to permissive hypotension** and **citrate calcium dosing (3:1 $\text{CaCl}_2$ vs. Ca-Gluconate)**.
+  * **Day 30 (Team Simulation):** Lead a 5-minute tabletop MTP drill with ED/ICU nurses practicing the **Indonesian PMI Minute-0 Simultaneous FFP/TC/Cryo Dispatch** rule.
+:::

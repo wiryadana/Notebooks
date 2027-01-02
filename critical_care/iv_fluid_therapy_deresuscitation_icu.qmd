@@ -1,765 +1,894 @@
-# Emergency & Intensive Care Medicine
+# Intravenous Fluid Therapy, Fluid Stewardship, and Active De-Resuscitation in the ICU: Revised Starling Physiology, Crystalloids vs. Colloids, Hidden Fluid Creep, and the ROSE Model {#sec-iv-fluid-deresuscitation}
 
-## Approach to Critical Ill Patients
-
-#### Assesment of illness severity
-
-Important for:
-
-::: {.callout-note title="Importance of Illness Severity Assessment"}
-- Resource allocation
-- Hospital administrative policies
-- Assess quality of care
+::: {.callout-note title="Four Strategic Bedside Questions Before Writing Any ICU Fluid Order"}
+1. **Which ROSE phase is this patient in today, and what is the 72-hour cumulative fluid balance?**
+   Distinguish **Resuscitation** (life-saving salvage during overt shock) and **Optimization** (preload-guided perfusion titration) from **Stabilization** (strictly zero daily balance, stop routine boluses) and **Evacuation / Active De-Resuscitation** (intentional negative balance once shock stabilizes and cumulative fluid overload exceeds 10% of admission body weight) [@malbrain_2020; @malbrain_2022_deresus].
+2. **Does this patient have Traumatic Brain Injury (TBI) or acute cerebral edema?**
+   If yes, **prohibit hypotonic Lactated Ringer's (273 mOsm/L) and 4--5% Albumin immediately**. Both exacerbate cerebral edema and increase mortality in neurotrauma (SAFE-TBI and BaSICS) [@safe_tbi_2007; @zampieri_2021_basics]. Default to isotonic **0.9% sodium chloride** (308 mOsm/L) or hypertonic saline for ICP crisis.
+3. **Have synthetic starches (HES: Voluven, Widahes, Fimahes) been purged completely from the ICU and operating room resuscitation rack?**
+   Hydroxyethyl starch is **strictly contraindicated** in sepsis, ICU patients, and kidney injury; landmark trials (6S and CHEST) prove increased acute kidney injury, dialysis dependence, bleeding, and mortality [@perner_2012_6s; @myburgh_2012_chest].
+4. **Is this patient already receiving enteral nutrition plus multiple IV drug diluents?**
+   If enteral feeds and medication carriers ("hidden fluid creep") already meet or exceed 25--30 mL/kg/day, **discontinue all routine IV maintenance infusions immediately** and concentrate vasopressor, sedative, and antibiotic dilutions [@van_regenmortel_2018; @marino].
 :::
 
-::: {.callout-important title="Red Flag"}
-Patient with RR > 22/min, GCS Decreased, atau SBP < 100 mmHg has high mortality.
+Intravenous fluids are the most frequently prescribed—and most casually overdosed—pharmacological agents in critical care medicine. For decades, clinicians viewed saline and Ringer's bags as benign physiological water, administering liters reflexively for isolated hypotension, transient oliguria, or "routine maintenance" while overlooking the lethal toll of tissue inundation. As Francis Moore and G. Thomas Shires cautioned over half a century ago, *"Restoration to normal physiology and normal function of organs can never be achieved by inundation"* [@marino]. Modern intensive care therefore treats every intravenous solution as a **potent vasoactive and metabolic drug** governed by the **4-D Framework of Fluid Stewardship**—**Drug** (exact chemical composition and tonicity), **Dosing** (rate, volume, and preload responsiveness), **Duration** (time-limited resuscitation windows), and **De-escalation** (stopping maintenance fluids and executing active fluid removal once shock resolves) [@malbrain_2020; @malbrain_2022_deresus].
+
+This chapter dissects the biophysical principles governing transvascular fluid kinetics, the Stewart acid-base chemistry distinguishing balanced crystalloids from unbalanced 0.9% saline, the narrow evidence-based indications for human albumin versus the absolute ban on synthetic starches, the silent epidemic of *hidden fluid creep*, and the bedside execution of **Active De-Resuscitation** within the **4-Phase ROSE Model**. Whereas bedside hemodynamic predictors of preload responsiveness (passive leg raising, pulse pressure variation, and VExUS Doppler acquisition) are covered in detail in @sec-volume-status-assessment and loop/thiazide tubular pharmacology in the nephrology module, this chapter focuses squarely on **fluid pharmacology, precision condition-specific selection, daily creep elimination, and step-up organ decongestion** tailored to both international standards and Indonesian BPJS/Fornas ICU realities.
+
+---
+
+## Biophysical & Physiological Foundations: Revised Starling Principle, Strong Ion Difference (SID), and Organ Edema {#sec-fluid-biophysics}
+
+### Fluid Compartments and the Collapse of the Classical Starling Model
+
+In a lean 70-kg adult male, total body water (TBW) comprises roughly 60% of body weight (42 L; ~50% in females). Approximately two-thirds (~28 L) resides in the intracellular fluid (ICF) compartment, while one-third (~14 L) forms the extracellular fluid (ECF). Crucially, plasma occupies only **20% of the ECF** (~3 L, or ~5% of total body weight), whereas the remaining **80% of the ECF** (~11 L) resides in the interstitium [@marino]. Because sodium ions equilibrate rapidly across capillary pores but remain restricted from the intracellular space by $\text{Na}^+/\text{K}^+$-ATPase pumps, **isotonic crystalloids distribute across the entire ECF**. Under normovolemic steady-state conditions, only **20--25% of an infused crystalloid liter remains in the intravascular plasma space** after equilibration, while **75--80% expands the interstitium** [@marino]. In true acute hypovolemia with low capillary hydrostatic pressure ($P_c$), crystalloid retention is *context-sensitive* and transiently higher (~40--50% during rapid bolus infusion), but once endothelial integrity collapses in sepsis, trauma, or hypervolemia, extravasation accelerates dramatically [@woodcock_2012].
+
+For more than a century, clinicians explained transcapillary fluid flux using Ernest Starling's 1896 equation, which assumed a continuous balance between arteriolar filtration (driven by capillary hydrostatic pressure, $P_c$) and venular reabsorption (driven by plasma colloid osmotic pressure, $\pi_c$, opposing interstitial oncotic pressure, $\pi_i$). Modern microvascular physiology proved this classical symmetrical model **incorrect** in continuous non-fenestrated capillaries [@levick_2010; @woodcock_2012]:
+
+1. **No Sustained Venous Reabsorption ("No-Absorption Rule"):** At steady state, continuous capillaries exhibit low-level net filtration along their *entire* length rather than reabsorbing interstitial fluid at the venular end. Transient autotransfusion occurs only when $P_c$ drops acutely (e.g., acute hemorrhage), after which a new filtration equilibrium resumes.
+2. **The Endothelial Glycocalyx Layer (EGL) and Subglycocalyx Space:** The luminal vascular endothelium is coated by a fragile, negatively charged gel-like meshwork of membrane-bound proteoglycans (syndecan-1, glypicans), glycosaminoglycans (heparan sulfate, hyaluronan), and adsorbed plasma albumin [@woodcock_2012; @marino]. Beneath this glycocalyx filter lies a tiny, nearly protein-free **subglycocalyx space** whose oncotic pressure ($\pi_g$) is vastly lower than bulk interstitial oncotic pressure ($\pi_i$).
+3. **The Revised Starling Equation (Michel--Weinbaum Model):** Because the glycocalyx excludes albumin from the subglycocalyx cleft, the true opposing oncotic gradient is $(\pi_c - \pi_g)$ rather than $(\pi_c - \pi_i)$:
+
+$$J_v = L_p S \left[ (P_c - P_i) - \sigma (\pi_c - \pi_g) \right]$$
+
+where $J_v$ is transendothelial filtration rate, $L_p$ is hydraulic conductivity, $S$ is surface area, $\sigma$ is the macromolecule reflection coefficient, and $\pi_g$ is subglycocalyx colloid osmotic pressure [@woodcock_2012; @levick_2010]. Because interstitial protein concentration ($\pi_i$) sits downstream of high-velocity intercellular cleft flow, infusing hyperoncotic albumin does **not** pull bulk edema fluid directly back across venules as classical teaching claimed; rather, raising $\pi_c$ slows ongoing outward filtration while **the lymphatic system serves as the primary highway returning interstitial fluid back into the central venous circulation** [@woodcock_2012].
+
+4. **Glycocalyx Shedding and Iatrogenic Hypervolemia:** The EGL is rapidly degraded by sepsis cytokines (TNF-$\alpha$, heparanase, matrix metalloproteinases), hemorrhagic trauma, ischemia-reperfusion, severe hyperglycemia, and **atrial natriuretic peptide (ANP) released directly by overly rapid, large-volume crystalloid boluses** [@woodcock_2012; @malbrain_2020]. Once the glycocalyx is stripped away, $\sigma$ falls, albumin leaks freely into the interstitium, $\pi_g$ rises to match $\pi_c$, and the microvascular barrier collapses into **Global Increased Permeability Syndrome (GIPS)**—a vicious state where further crystalloid boluses pour directly into the lungs, gut wall, and renal parenchyma without sustaining blood pressure [@malbrain_2020].
+
+### Stewart Acid-Base Chemistry, Strong Ion Difference (SID), and Chloride Nephrotoxicity
+
+Calling 0.9% sodium chloride "normal saline" is a historical misnomer dating back to Dutch chemist Hartog Hamburger's 19th-century freezing-point experiments [@marino]. Chemically, a 1-normal NaCl solution contains 58.5 g/L, not 9 g/L. Physiologically, 0.9% NaCl is profoundly abnormal: it delivers **154 mEq/L of sodium and 154 mEq/L of chloride**—roughly 50% more chloride than normal human plasma (~100--105 mEq/L)—with an acidic unbuffered pH (~5.5) and **zero Strong Ion Difference ($\text{SID} = 0$ mEq/L)** [@marino; @langer_2014].
+
+Under Peter Stewart's quantitative physicochemical model [@stewart_1983; @story_2016], plasma hydrogen ion concentration ($[\text{H}^+]$) is governed by three independent variables: $\text{PaCO}_2$, total weak non-volatile acids ($A_{\text{tot}}$, primarily albumin and phosphate), and the **Strong Ion Difference**:
+
+$$\text{SID}_{\text{plasma}} = ([\text{Na}^+] + [\text{K}^+] + [\text{Ca}^{2+}] + [\text{Mg}^{2+}]) - ([\text{Cl}^-] + [\text{Lactate}^-]) \approx 38\text{--}42\text{ mEq/L}$$
+
+When a clinician infuses large volumes of 0.9% NaCl ($\text{SID}_{\text{inf}} = 0$ mEq/L), extracellular fluid is diluted toward an SID of zero. To preserve electroneutrality as plasma SID narrows, water dissociates to generate free $\text{H}^+$, producing a predictable **hyperchloremic non-anion-gap metabolic acidosis (NAGMA)** [@stewart_1983; @langer_2014; @marino]. Worse still, supraphysiological chloride delivery to the renal **macula densa** activates **tubuloglomerular feedback (TGF)**, releasing adenosine and thromboxane that trigger **afferent glomerular arteriolar vasoconstriction**. In a landmark human MRI crossover study, a 2-L infusion of 0.9% NaCl over 1 hour significantly reduced renal artery blood flow velocity ($P = 0.045$) and renal cortical tissue perfusion ($P = 0.008$) compared with Plasma-Lyte 148, while expanding extravascular interstitial fluid more severely [@chowdhury_2012].
+
+**Balanced crystalloids** (Lactated Ringer's, Ringer's Acetate/*Asering*, Plasma-Lyte) substitute a portion of chloride (lowering $\text{Cl}^-$ to 98--112 mEq/L) with organic anions (**lactate, acetate, or gluconate**). Inside the infusion bag, the *in vitro* SID is zero because organic anions balance cations. Once infused *in vivo*, rapid cellular metabolism of the organic anion removes the negative charge, unmasking an **effective *in vivo* SID of 28--50 mEq/L** that closely matches plasma and prevents dilutional acidosis [@langer_2014]:
+
+* **Lactate Buffer (Lactated Ringer's, 28 mEq/L):** Primarily metabolized in the **liver** (~70%) via gluconeogenesis (Cori cycle) and oxidative phosphorylation: $2\,\text{Lactate}^- + 2\,\text{H}^+ \to \text{Glucose}$, consuming protons and generating $\text{HCO}_3^-$ [@marino]. Because hepatic uptake requires intact liver perfusion and function, massive LR infusion in **fulminant acute liver failure** or anhepatic states may impair buffer conversion and cause minor spurious hyperlactatemia.
+* **Acetate Buffer (Ringer's Acetate / *Asering*, 28 mEq/L; Plasma-Lyte, 27 mEq/L):** Metabolized **extrahepatically across skeletal muscle, heart, and renal cortex** into acetyl-CoA at roughly twice the metabolic rate of lactate with lower oxygen consumption [@marino; @langer_2014]. In Indonesian ICUs where Plasma-Lyte is costly or unavailable, **Ringer's Acetate (*Asering*)** offers an accessible, BPJS-compatible balanced alternative specifically advantageous in **acute liver failure, decompensated cirrhosis, and severe hepatic hypoperfusion**. (Note: gluconate in Plasma-Lyte is metabolized slowly and partially excreted unchanged in urine, contributing minimally to rapid alkalinization.)
+
+### The 4-Phase ROSE Framework and Multiorgan Pathophysiology of Fluid Overload
+
+To prevent the transition from life-saving resuscitation to iatrogenic organ drowning, the International Fluid Academy (IFA) formalized the **ROSE conceptual model** [@malbrain_2020; @malbrain_2022_deresus]:
+
+1. **R — Resuscitation (Minutes to First 3--6 Hours; Salvage):** First hit (sepsis, hemorrhage, burns, trauma). Goal is early adequate fluid management to restore convective oxygen delivery ($\text{MAP} \ge 65$ mmHg, CRT normalization). Cumulative fluid balance is necessarily **positive**.
+2. **O — Optimization (Hours 6--24; Organ Rescue):** Second hit (ischemia-reperfusion). Fluids are titrated *only* to verified dynamic preload responsiveness (PLR, PPV/SVV, tidal volume challenge) while balancing fluid tolerance (LUS/VExUS) [@kattan_2022]. Daily balance targets **neutral**.
+3. **S — Stabilization (Days 2--4; Organ Support / Homeostasis):** Shock has stabilized; vasopressors are steady or weaning. Adopt **Late Conservative Fluid Management (LCFM)**: cease all unnecessary boluses, cut maintenance fluids and fluid creep, and enforce **neutral to slightly negative daily balance**.
+4. **E — Evacuation / Active De-Resuscitation (Days 3--10+; Organ Recovery):** Patients who fail to enter spontaneous diuresis ("no-flow" GIPS state) accumulate toxic third-space water. Execute **Late Goal-Directed Fluid Removal (LGFR)** via diuretics, sequential nephron blockade, selective hyperoncotic albumin, or ultrafiltration to return cumulative balance toward zero without triggering a "fourth hit" of iatrogenic hypoperfusion [@malbrain_2020; @malbrain_2022_deresus].
+
+When cumulative net fluid balance exceeds **10% of admission body weight**—defined as **Fluid Overload ($\text{\%FO} \ge 10\%$)**—tissue edema transforms from a cosmetic finding into an independent driver of ICU mortality [@bouchard_2009; @malbrain_2014]. Capillary leak severity can be tracked longitudinally using the **Capillary Leak Index ($\text{CLI} = \text{CRP [mg/L]} / \text{Albumin [g/L]}$)** [@malbrain_2020]. Fluid accumulation injures every encapsulated or gas-exchanging organ system simultaneously:
+
+* **Lungs:** Alveolar-interstitial edema widens the alveolar-capillary diffusion barrier, collapses dependent alveoli, drops lung compliance, worsens $\text{PaO}_2/\text{FiO}_2$, and drives repeated spontaneous breathing trial (SBT) and extubation failures [@wiedemann_2006_factt; @marino].
+* **Kidneys (*Renal Tamponade* / Congestive Nephropathy):** Because the kidney is encased in a rigid fibrous capsule, elevated central venous pressure (CVP) transmits retrogradely into intrarenal veins. Interstitial swelling raises subcapsular pressure, compressing peritubular capillaries and Bowman's space, collapsing **Renal Perfusion Pressure ($\text{RPP} = \text{MAP} - \text{CVP}$ or $\text{MAP} - \text{IAP}$)**, and precipitating congestive AKI [@mullens_2009; @beaubien_souligny_2020].
+* **Gastrointestinal Tract & Abdomen:** Bowel wall edema triggers paralytic ileus, enteral feed intolerance, mucosal bacterial translocation, and rising intra-abdominal pressure (IAP). A positive balance exceeding 5 L over 24 hours correlates with intra-abdominal hypertension ($\text{IAP} \ge 12$ mmHg) in up to 85% of ICU patients and abdominal compartment syndrome ($\text{IAP} > 20$ mmHg with new organ dysfunction) in 25% [@marino; @malbrain_2020].
+* **Skin, Brain, & Heart:** Tissue edema impairs capillary oxygen diffusion, delays surgical anastomotic and wound healing, increases myocardial wall stiffness (diastolic dysfunction), and exacerbates intracranial hypertension when plasma osmolality falls [@malbrain_2020; @safe_tbi_2007].
+
+```{r}
+#| label: fig-rose-stewardship-curve
+#| fig-cap: "The 4-Phase ROSE Fluid Stewardship Curve (Days 0--10): Cumulative Fluid Balance Trajectory from Resuscitation to Active De-Resuscitation versus Unchecked Fluid Creep (65-kg Adult Model). Adapted conceptually from Malbrain et al. (2020, 2022)."
+#| fig-width: 9.2
+#| fig-height: 5.2
+
+par(mar = c(4.6, 4.8, 3.2, 1.5), bg = "white", family = "sans")
+
+days <- c(0, 0.5, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10)
+rose_ideal <- c(0, 2.4, 3.4, 3.8, 3.5, 2.3, 1.2, 0.4, 0.0, -0.2, -0.1, 0.0)
+creep_toxic <- c(0, 2.8, 5.2, 7.6, 9.4, 11.0, 12.2, 12.8, 12.6, 12.2, 11.8, 11.4)
+
+plot(days, creep_toxic, type = "n", xlim = c(0, 10.3), ylim = c(-1.8, 15.0),
+     xlab = "ICU Day (Timeline Across Dynamic Illness Course)",
+     ylab = "Cumulative Net Fluid Balance (Liters)",
+     main = "4-Phase ROSE Fluid Stewardship vs. Unchecked Fluid Creep (65-kg Adult)",
+     cex.main = 1.15, cex.lab = 1.0, cex.axis = 0.92, las = 1, bty = "l")
+
+# Shaded ROSE phase regions
+rect(0.0, -1.8, 0.6, 15.0, col = adjustcolor("#E74C3C", alpha.f = 0.10), border = NA)
+rect(0.6, -1.8, 2.0, 15.0, col = adjustcolor("#F39C12", alpha.f = 0.10), border = NA)
+rect(2.0, -1.8, 4.0, 15.0, col = adjustcolor("#3498DB", alpha.f = 0.10), border = NA)
+rect(4.0, -1.8, 10.3, 15.0, col = adjustcolor("#27AE60", alpha.f = 0.10), border = NA)
+
+# Vertical phase dividers
+abline(v = c(0.6, 2.0, 4.0), lty = 3, col = "grey55", lwd = 1.1)
+
+# Zero balance reference & 10% FO toxicity threshold (+6.5 L for 65 kg)
+abline(h = 0, lty = 1, col = "grey45", lwd = 1.0)
+abline(h = 6.5, lty = 2, col = "#C0392B", lwd = 1.8)
+text(6.6, 7.05, "Toxicity Threshold: +10% Body Weight (+6.5 L in 65-kg Adult)",
+     col = "#922B21", cex = 0.85, font = 2, pos = 4)
+
+# Phase headers
+text(0.3, 14.3, "R", font = 2, cex = 0.95, col = "#922B21")
+text(1.3, 14.3, "O (Optimize)", font = 2, cex = 0.88, col = "#9A7D0A")
+text(3.0, 14.3, "S (Stabilize)", font = 2, cex = 0.88, col = "#1F618D")
+text(7.1, 14.3, "E (Evacuation / Active De-Resuscitation)", font = 2, cex = 0.92, col = "#196F3D")
+
+# Plot trajectories
+lines(days, creep_toxic, col = "#C0392B", lwd = 2.8, lty = 2)
+points(days, creep_toxic, pch = 17, col = "#C0392B", cex = 1.0)
+
+lines(days, rose_ideal, col = "#1B4F72", lwd = 3.0, lty = 1)
+points(days, rose_ideal, pch = 19, col = "#1B4F72", cex = 1.0)
+
+# Annotations
+text(5.2, 13.3, "Fluid Creep + Forgotten Maintenance\n(Pulmonary Edema, Congestive AKI, Failed SBT)",
+     col = "#922B21", cex = 0.80, pos = 4, font = 3)
+arrows(4.1, 3.3, 4.9, 1.8, length = 0.08, col = "#196F3D", lwd = 1.5)
+text(4.8, 3.8, "Cut Fluid Creep &\nStart Diuresis (Phase E)", col = "#196F3D", cex = 0.82, pos = 4, font = 2)
+text(7.2, -1.1, "Target Zero Cumulative Balance\n(Improved P/F Ratio & Successful Extubation)",
+     col = "#1B4F72", cex = 0.80, pos = 4, font = 3)
+
+legend("bottomleft",
+       legend = c("Ideal 4-Phase ROSE Stewardship", "Unchecked Fluid Creep Trajectory"),
+       col = c("#1B4F72", "#C0392B"), lwd = c(3.0, 2.8), lty = c(1, 2),
+       pch = c(19, 17), bty = "o", bg = "white", cex = 0.83)
+```
+
+```{r}
+#| label: fig-iv-fluid-composition
+#| fig-cap: "Chloride Load, In-Vivo Strong Ion Difference (SID), and Osmolality Comparison Across 6 ICU Intravenous Fluids Relative to Human Plasma. Note that 3% Saline chloride (513 mEq/L) and osmolality (1,026 mOsm/L) are off-scale hypertonic."
+#| fig-width: 9.5
+#| fig-height: 5.0
+
+par(mfrow = c(1, 2), mar = c(4.6, 6.8, 3.2, 2.4), bg = "white", family = "sans")
+
+fluids <- c("3% NaCl", "5% Albumin", "Plasma-Lyte", "R-Acetate", "Lactated R.", "0.9% NaCl")
+cl_actual <- c(513, 128, 98, 109, 109, 154)
+cl_plot   <- c(185, 128, 98, 109, 109, 154) # Cap 3% NaCl visually at 185 with label
+cl_cols   <- c("#7D3C98", "#5D6D7E", "#27AE60", "#2E86C1", "#2E86C1", "#C0392B")
+
+# Panel A: Chloride Concentration
+bp1 <- barplot(cl_plot, names.arg = fluids, horiz = TRUE, las = 1,
+               xlim = c(0, 235), col = cl_cols, border = "grey30",
+               xlab = "Chloride Concentration (mEq/L)",
+               main = "A. Chloride Burden vs. Plasma (103 mEq/L)",
+               cex.main = 1.0, cex.names = 0.88, cex.lab = 0.92, cex.axis = 0.85)
+abline(v = 103, lty = 2, col = "#1B4F72", lwd = 1.8)
+text(103, max(bp1) + 0.55, "Plasma Cl- (103)", col = "#1B4F72", cex = 0.78, font = 2, xpd = TRUE)
+
+cl_labels <- c("513* (Hypertonic)", "128 (Brand-var.)", "98", "109", "109", "154 (High!)")
+text(cl_plot + 4, bp1, labels = cl_labels, pos = 4, cex = 0.80,
+     col = c("#7D3C98", "#34495E", "#196F3D", "#1F618D", "#1F618D", "#922B21"), font = 2)
+
+# Panel B: In-Vivo SID and Osmolality
+par(mar = c(4.6, 5.5, 3.2, 2.4))
+sid_vals <- c(0, 17, 50, 28, 28, 0)
+osm_lbls <- c("SID 0 | 1026 mOsm", "SID ~17 | 300 mOsm", "SID 50 | 294 mOsm",
+              "SID 28 | 276 mOsm", "SID 28 | 273 mOsm", "SID 0 | 308 mOsm")
+sid_cols <- c("#7D3C98", "#5D6D7E", "#27AE60", "#2E86C1", "#2E86C1", "#C0392B")
+
+bp2 <- barplot(sid_vals, names.arg = fluids, horiz = TRUE, las = 1,
+               xlim = c(0, 82), col = sid_cols, border = "grey30",
+               xlab = "In-Vivo Strong Ion Difference (mEq/L)",
+               main = "B. Effective In-Vivo SID & Osmolality",
+               cex.main = 1.0, cex.names = 0.88, cex.lab = 0.92, cex.axis = 0.85)
+abline(v = 40, lty = 2, col = "#1B4F72", lwd = 1.8)
+text(40, max(bp2) + 0.55, "Plasma SID (40)", col = "#1B4F72", cex = 0.78, font = 2, xpd = TRUE)
+
+text(sid_vals + 2, bp2, labels = osm_lbls, pos = 4, cex = 0.77,
+     col = c("#7D3C98", "#34495E", "#196F3D", "#1F618D", "#1F618D", "#922B21"), font = 2)
+```
+
+---
+
+## Fluid Audits, Creep Elimination, Reporting Templates, and De-Resuscitation Workflow {#sec-fluid-templates}
+
+Standardizing ICU fluid orders eliminates the habit of reflexively writing "LR 20 drops/min" on every admission sheet regardless of diagnosis, enteral volume, or cumulative fluid balance. The four bedside templates below translate the 4-D and ROSE principles directly into daily ICU nursing and physician documentation.
+
+::: {.panel-tabset}
+
+### Condition-Specific Fluid Selector Order
+
+```text
+ICU PRECISION INTRAVENOUS FLUID ORDER (4-D STEWARDSHIP)
+=======================================================
+Date/Time: [YYYY-MM-DD HH:MM] | Admission Weight: [__] kg
+Current ROSE Phase: [ ] R-Resuscitation  [ ] O-Optimization
+                    [ ] S-Stabilization  [ ] E-Evacuation (De-Resuscitation)
+
+1. MANDATORY SAFETY SCREENS (CHECK BEFORE ORDERING):
+   - Traumatic Brain Injury (TBI) / Cerebral Edema / Raised ICP?
+     [ ] YES -> PROHIBIT LR (hypotonic) & Albumin 4-5%. ORDER 0.9% NaCl ONLY.
+     [ ] NO  -> Balanced Crystalloid (LR or Ringer's Acetate) preferred default.
+   - Synthetic Starches (HES: Voluven/Widahes/Fimahes)?
+     [X] STRICTLY PROHIBITED IN ICU/SEPSIS/AKI.
+   - Acute Liver Failure / Severe Hepatic Dysfunction?
+     [ ] YES -> Prefer Ringer's Acetate (Asering) over LR.
+   - Severe Hypochloremic Metabolic Alkalosis (Vomiting/NGT) or Severe Hyponatremia?
+     [ ] YES -> Select 0.9% NaCl (or 3% NaCl bolus if symptomatic hyponatremia).
+
+2. DRUG (FLUID SELECTION) & DOSING:
+   - Solution: [ ] Lactated Ringer's  [ ] Ringer's Acetate (Asering)
+               [ ] Plasma-Lyte 148    [ ] 0.9% NaCl
+               [ ] Human Albumin 20% (Indication: [ ] SBP [ ] LVP >5L [ ] HRS-AKI [ ] PAL)
+   - Bolus Order (Phase R/O ONLY): [250-500 mL] over [15-30 min]
+   - Preload Responsiveness Verification: [ ] PLR +  [ ] PPV/SVV >12%  [ ] CRT >3 s
+   - Fluid Tolerance Check: LUS B-lines [ ] Absent/Few [ ] Diffuse | VExUS Grade [0/1/2/3]
+   - Automatic Stop Limit: Reassess after each 500 mL; max [__] mL without physician review.
+```
+
+### Daily "Hidden Fluid Creep" Audit Sheet
+
+```text
+DAILY ICU FLUID CREEP & MAINTENANCE-DISCONTINUATION AUDIT (MORNING ROUNDS)
+==========================================================================
+Admission Weight: [__] kg | Baseline Basal Water Need (25-30 mL/kg/d): [____] mL/24 h
+
+A. NON-RESUSCITATION FLUID SOURCES (LAST 24 HOURS):
+   1. Enteral Nutrition + Water Flushes (NGT/OGT):             [____] mL
+   2. Parenteral Nutrition (TPN/PPN):                          [____] mL
+   3. IV Antimicrobial & Scheduled Drug Diluents (piggybacks): [____] mL
+   4. Continuous Syringe Pumps (Vasopressors, Sedation, Insulin):[___] mL
+   5. Arterial/CVC Pressure Bag Flushes & Line Clearances:     [____] mL
+   6. Blood Products (PRBC, FFP, Platelets):                   [____] mL
+   ----------------------------------------------------------------------
+   SUBTOTAL HIDDEN CREEP + NUTRITION (A1 to A6):               [____] mL
+   ESTIMATED DAILY SODIUM LOAD (Target <= 1-2 mEq/kg/d):       [____] mEq Na+
+
+B. ROUTINE MAINTENANCE IV FLUID CHECK:
+   - Current Maintenance Order: [e.g., LR 1000 mL/24 h]
+   - Does Subtotal (A) ALREADY meet >= 25 mL/kg/d?
+     [ ] YES -> MANDATORY ACTION: DISCONTINUE ROUTINE IV MAINTENANCE TODAY!
+     [ ] NO  -> Prescribe ONLY the exact gap: (Basal Need - Subtotal A) = [___] mL/24 h
+
+C. CREEP-REDUCTION INTERVENTIONS ORDERED TODAY:
+   [ ] Switch eligible IV antibiotics to oral/enteral or concentrated dilution
+   [ ] Concentrate norepinephrine (e.g., 8 mg or 16 mg in 50 mL D5W/NS)
+   [ ] Switch non-TBI drug diluents from 0.9% NaCl to D5W if Serum Na+ > 145 mEq/L
+   [ ] Cap dedicated maintenance line to hep-lock/saline-lock if enteral target met
+```
+
+### Active De-Resuscitation (Phase E) Protocol
+
+```text
+ACTIVE DE-RESUSCITATION (PHASE E / LGFR) PROTOCOL ORDER
+=======================================================
+Trigger Criteria Met (Check >= 2):
+[ ] Cumulative Fluid Balance >= +10% Body Weight (%FO = [__]%)
+[ ] Hemodynamics Stable (Off NE OR Stable Low-Dose NE <= 0.1 mcg/kg/min, CRT < 3 s)
+[ ] Organ Congestion: [ ] Diffuse B-Lines / P/F < 250  [ ] VExUS Grade 2-3
+                      [ ] IAP >= 12 mmHg  [ ] Failed SBT due to Pulmonary Edema
+
+1. DAILY NET BALANCE TARGET:
+   - Target Net Balance: [ ] -500 to -1,000 mL/24 h  [ ] -1,000 to -1,500 mL/24 h
+   - Strict Non-Nutrition Fluid Cap: <= [____] mL/24 h (Zero routine maintenance)
+
+2. STEP-UP PHARMACOLOGICAL DECONGESTION:
+   - Step 1 (Loop): IV Furosemide [20-40 mg bolus q6-8h OR 5-20 mg/h infusion]
+     *Check 2-h Urine Output (>100-150 mL/h) & Spot Urine Na+ (>50-70 mEq/L)*
+   - Step 2 (Sequential Nephron Blockade if UOP inadequate or Alkalosis):
+     [ ] Metolazone 5 mg PO/NGT OR Hydrochlorothiazide 25-50 mg PO/NGT q12-24h
+     [ ] Acetazolamide 500 mg IV q24h (FIRST CHOICE if Serum HCO3- > 28-30 mEq/L)
+   - Step 3 (Selective PAL Protocol ONLY if Albumin < 2.0-2.5 g/dL + ARDS/IAH):
+     [ ] PEEP (cmH2O) matched to IAP (mmHg) + Albumin 20% 100 mL IV q12h -> Furosemide
+
+3. MANDATORY SAFETY GUARDRAILS (HOLD DIURESIS IMMEDIATELY IF):
+   [ ] CRT > 3 s or new mottling        [ ] Rising Lactate > 2.5 mmol/L
+   [ ] Rising NE demand > 25-50%        [ ] VExUS drops to Grade 0 + Collapsing IVC
+   [ ] Serum K+ < 3.5 mEq/L (Keep >4.0) [ ] Serum Na+ rises > 8 mEq/L in 24 h
+```
+
+### %FO & CRRT Ultrafiltration Transition Note
+
+```text
+FLUID OVERLOAD (%FO) & CRRT ULTRAFILTRATION TRANSITION NOTE
+===========================================================
+Admission Weight: [__] kg | Current Weight: [__] kg
+Cumulative Input (since ICU Admit): [__._] L | Cumulative Output: [__._] L
+Net Cumulative Balance: [+__._] L | % Fluid Overload (%FO): [__._]% (>=10% = TOXIC)
+Capillary Leak Index (CRP mg/L / Albumin g/L): [__._]
+
+Diuretic Failure Criteria Met (Check Any):
+[ ] Oliguria (< 0.5 mL/kg/h) despite Escalated Loop + Thiazide/Acetazolamide
+[ ] KDIGO Stage 3 AKI / Anuria with Worsening Hypoxemia (P/F < 200) or ACS
+[ ] Severe Contraction Alkalosis or Hypernatremia Precluding Safe Diuretics
+
+CRRT / SCUF Net Ultrafiltration (UF) Prescription:
+- Modality: [ ] CVVHDF  [ ] CVVH  [ ] SCUF (isolated fluid removal)  [ ] SLED
+- Initial Net UF Rate: [1.0 - 2.0] mL/kg/h = [___] mL/h (Titrate to plasma refill)
+- Hemodynamic Tolerance Check q2h: MAP >= 65 mmHg, CRT < 3 s, Lactate, ScvO2, VExUS
+- Daily Target Reassessment: Re-evaluate UF rate at 24 h; de-escalate once %FO < 5%
+  and LUS/VExUS congestion resolves.
+```
+
 :::
 
-Two most commonly used scoring systems:
+The unified bedside decision workflow linking precision fluid selection, daily fluid-creep elimination, and the transition into active de-resuscitation is mapped in @fig-rose-workflow.
 
-1.  SOFA (Sequential Organ Failure Assessment)
+```{mermaid}
+%%| label: fig-rose-workflow
+%%| fig-cap: "Integrated ICU Precision IV Fluid Selection and 4-Phase ROSE Stewardship Workflow."
+flowchart LR
+    A["Assess Shock + ROSE Phase<br/>Check TBI, Liver, Cirrhosis<br/>Ban All HES Formulations"] --> B{"Primary Clinical<br/>Indication?"}
+    B -->|"TBI / Cerebral Edema<br/>or Hypochloremic Alkalosis"| C["Select 0.9% NaCl<br/>Avoid Hypotonic LR<br/>Prohibit 4-5% Albumin"]
+    B -->|"Sepsis, DKA, Surgery,<br/>Trauma Non-TBI, Burns"| D["Select Balanced Crystalloid<br/>LR or Ringer's Acetate<br/>Prefer Acetate in Liver Failure"]
+    B -->|"Cirrhosis SBP, HRS-AKI,<br/>or LVP Over 5 L"| E["Targeted Human Albumin<br/>5% or 20% Per Protocol<br/>No Routine Lab-Chasing"]
+    C --> F["Daily Creep Audit<br/>Stop IV Maintenance if<br/>Enteral + Diluents Sufficient"]
+    D --> F
+    E --> F
+    F --> G{"Stable Shock +<br/>FO 10% or Higher /<br/>VExUS Grade 2-3?"}
+    G -->|"Yes - Phase E"| H["Active De-Resuscitation<br/>Loop -> Thiazide/Acetazolamide<br/>PAL Albumin -> CRRT UF"]
+    G -->|"No - Phase S"| I["Maintain Zero Balance<br/>Daily LUS, CRT, Na+, Cl-<br/>Reassess Every 24 h"]
+```
 
-2.  APACHE (Acute Physiology and Chronic Health Evaluation)
+---
 
+## Master Fluid Composition Matrix (Indonesian ICU Formulations) {#sec-fluid-composition-matrix}
 
-As the current guideline, qSOFA not recommended as the main diagnostic tools.[^1]
+A clinician cannot prescribe intravenous fluids safely without knowing the exact ionic contents, tonicity, and buffer chemistry inside every bag hanging on the ward rack. In Indonesian hospitals operating under the National Health Insurance (BPJS/Fornas) framework, **Lactated Ringer's (RL)**, **Ringer's Acetate (*Asering*)**, and **0.9% Sodium Chloride** are universally stocked and inexpensive, whereas **Plasma-Lyte 148** is more costly and restricted to select tertiary ICUs. @tbl-iv-fluid-composition details the eight core ICU fluids alongside human plasma and the prohibited synthetic colloids.
 
-[^1]: Sepsis-3 Guidelines, JAMA (2016).
+: Composition, Osmolality, Strong Ion Difference (SID), and Clinical Role of 8 Intravenous Fluids in Indonesian ICUs (Compared with Human Plasma and Prohibited Synthetic Colloids). {#tbl-iv-fluid-composition .striped .hover tbl-colwidths="[17,19,17,14,10,23]"}
 
-::: {.column-margin}
-![Ilustrasi SOFA](image/qsofa.jpg)
+| Intravenous Fluid | $\text{Na}^+$ / $\text{K}^+$ / $\text{Cl}^-$ (mEq/L) | $\text{Ca}^{2+}$ / $\text{Mg}^{2+}$ / Buffer (mEq/L) | Osmolality (mOsm/L) & pH | In-Vivo SID (mEq/L) | Clinical Niche & Critical Warnings |
+| :--- | :--- | :--- | :--- | :--- | :--- |
+| **Human Plasma** *(Reference)* | 135--145 / 3.5--5.0 / 95--105 | $\text{Ca}^{2+}$ 2.2--2.6; $\text{Mg}^{2+}$ 1.5--2.0; $\text{HCO}_3^-$ 24 | 275--295; pH 7.35--7.45 | 38--42 | Physiological benchmark for tonicity and acid-base neutrality [@marino]. |
+| **0.9% NaCl** *(Normal Saline)* | 154 / 0 / 154 | None (0 / 0 / No buffer) | 308 (slightly hypertonic); pH 5.5 | 0 | **First-line in TBI/cerebral edema**, hypochloremic alkalosis, severe hyponatremia; high volume causes NAGMA & renal vasoconstriction [@chowdhury_2012]. |
+| **Lactated Ringer's (RL)** | 130 / 4 / 109 | $\text{Ca}^{2+}$ 2.7--3.0; $\text{Mg}^{2+}$ 0; Lactate 28 | 273 (slightly hypotonic); pH 6.5 | 28 | **Indonesian BPJS workhorse** for sepsis, surgery, DKA, burns, pancreatitis; **AVOID in TBI**; incompatible via Y-site with citrated blood or ceftriaxone [@marino]. |
+| **Ringer's Acetate** (*Asering*) | 130--131 / 4 / 109--110 | $\text{Ca}^{2+}$ 2.7--3.0; $\text{Mg}^{2+}$ 0; Acetate 28 | 275--276 (slightly hypotonic); pH 6.7 | 28 | Extrahepatic muscle metabolism -> **superior to RL in acute liver failure & cirrhosis**; widely available in Indonesia; **AVOID in TBI** [@marino; @langer_2014]. |
+| **Plasma-Lyte 148 / A** | 140 / 5 / 98 | $\text{Ca}^{2+}$ 0; $\text{Mg}^{2+}$ 3; Acetate 27, Gluconate 23 | 294 (isotonic); pH 7.4 | 50^a^ | Closest ionic profile to plasma; **Ca-free** (compatible with blood products); higher cost & limited BPJS access; still showed TBI harm in BaSICS [@zampieri_2021_basics]. |
+| **5% Dextrose in Water (D5W)** | 0 / 0 / 0 | Dextrose 50 g/L (170 kcal/L); no electrolytes | 252--278 (*in vitro*); 0 (*in vivo*) | 0 | **Pure free-water vehicle** once glucose enters cells -> **NEVER a resuscitation fluid**; reserved for hypernatremia water deficit & drug dilution [@marino]. |
+| **0.45% NaCl** *(Half-Normal Saline)* | 77 / 0 / 77 | None (0 / 0 / No buffer) | 154 (hypotonic); pH 5.6 | 0 | Hypotonic free-water replacement for hypernatremia or HHS/DKA once volume restored; **NEVER for shock resuscitation or TBI** [@umpierrez_2024]. |
+| **3% Hypertonic Saline** | 513 / 0 / 513 | None (0 / 0 / No buffer) | 1,026 (hypertonic); pH 5.5 | 0 | Emergency ICP crisis/herniation and acute symptomatic hyponatremia with seizures; requires strict $\text{Na}^+$ monitoring q2--4h [@sterns_2015]. |
+| **Human Albumin 5% vs. 20--25%** | 130--160 / <2 / 128--145^b^ | Albumin 50 g/L (5%) or 200--250 g/L (20--25%) | ~290--300 (5% iso-oncotic; 20% hyperoncotic) | ~15--20^b^ | **Strong evidence:** cirrhosis (SBP, LVP >5 L, HRS-AKI), selective septic shock adjunct, PAL de-resuscitation. **CONTRAINDICATED in TBI (SAFE-TBI)** [@safe_tbi_2007; @easl_2018]. |
+| **HES (Voluven / Widahes) & Gelatin** *(RED LIST)* | 154 / 0 / 154 (in NS carrier) | Synthetic starch (130/0.4) or bovine gelatin | 308 | 0 | **PROHIBITED IN ICU/SEPSIS/CKD:** HES increases AKI, RRT, bleeding, and death (6S, CHEST); gelatins carry anaphylaxis, coagulopathy, & AKI risk [@perner_2012_6s; @myburgh_2012_chest]. |
+
+^a^In-vivo SID of Plasma-Lyte is 50 mEq/L if both acetate (27) and gluconate (23) are completely metabolized; because gluconate is largely excreted unchanged renally, immediate alkalinizing SID is closer to ~27--30 mEq/L.
+^b^Electrolyte concentration and effective SID of commercial human albumin vary by manufacturer; note that the 4% albumin preparation used in the SAFE trial was slightly hypotonic (~260--274 mOsm/L), contributing to cerebral edema in TBI.
+
+---
+
+## Clinical Indication Matrix & Tiered Active De-Resuscitation Ladder {#sec-indication-deresus-matrices}
+
+### Condition-Specific Intravenous Fluid Selection Across 8 ICU Scenarios
+
+No single fluid fits every critically ill patient. Matching solution tonicity, chloride burden, and buffer pathway to underlying organ pathology prevents predictable iatrogenic complications (@tbl-clinical-fluid-matrix).
+
+: Precision Intravenous Fluid Selection Matrix Across 8 Core ICU Clinical Scenarios. {#tbl-clinical-fluid-matrix .striped .hover tbl-colwidths="[18,22,22,18,20]"}
+
+| ICU Clinical Scenario | First-Line Fluid | Acceptable Alternative / Adjunct | Fluids Strictly Avoided | Mechanistic & Evidence Rationale |
+| :--- | :--- | :--- | :--- | :--- |
+| **Septic Shock** | **Lactated Ringer's** or **Ringer's Acetate** (*Asering*) | Plasma-Lyte 148; add **Albumin 20%** if large crystalloid volumes required & hypoalbuminemic | **HES** (banned), Gelatin, D5W, routine large-volume 0.9% NaCl | Balanced solutions reduce MAKE30 & hyperchloremic AKI (SMART, BEST-Living); ALBIOS post-hoc suggests septic shock survival signal with albumin [@semler_2018; @caironi_2014_albios; @evans_2021]. |
+| **Major Trauma (Non-TBI) / Hemorrhage** | **Balanced Blood Products** (1:1:1) + **LR / Plasma-Lyte** | **Ringer's Acetate** (avoid Y-site mixing of Ca-containing LR with citrated PRBCs) | **HES** (worsens coagulopathy & AKI), large-volume 0.9% NaCl | Minimizes dilutional hyperchloremic acidosis and preserves hemostasis; crystalloids should be strictly minimized during damage-control resuscitation [@marino]. |
+| **Traumatic Brain Injury (TBI) / Cerebral Edema** | **0.9% NaCl** *(Isotonic, 308 mOsm/L)* | **3% Hypertonic Saline** for ICP spikes or herniation; balanced blood products if bleeding | **LR** (273 mOsm/L), **Ringer's Acetate**, **Albumin 4--5%**, D5W, 0.45% NaCl | SAFE-TBI showed **62% higher mortality** with 4% albumin; BaSICS & BEST-Living demonstrated higher TBI mortality with balanced solutions vs. 0.9% NaCl [@safe_tbi_2007; @zampieri_2021_basics; @zampieri_2024_bestliving]. |
+| **Decompensated Cirrhosis (SBP, LVP >5 L, HRS-AKI)** | **Human Albumin 20%** (protocolized dose) + **Ringer's Acetate** | Lactated Ringer's if acetate unavailable | **0.9% NaCl** (sodium/ascites overload), **HES**, Gelatin | EASL mandates albumin in SBP (1.5 g/kg D1, 1 g/kg D3), LVP >5 L (8 g/L removed), and HRS-AKI (1 g/kg/d x 2 d then 20--40 g/d + terlipressin/NE) [@easl_2018]. |
+| **Diabetic Ketoacidosis (DKA) / HHS** | **Lactated Ringer's** or **Ringer's Acetate** (initial expansion) | 0.9% NaCl (acceptable first 1 L if hypotonic/hyperkalemic); **0.45% NaCl** once corrected $\text{Na}^+ \ge 135$ | D5W prior to glucose <250 mg/dL; **HES** | Balanced crystalloids accelerate DKA resolution by 3--5 hours and prevent post-resuscitation hyperchloremic NAGMA that mimics persistent ketoacidosis [@umpierrez_2024; @self_2018]. |
+| **Acute Liver Failure (ALF)** | **Ringer's Acetate** (*Asering*) or **Plasma-Lyte**; **0.9% NaCl** if ICP raised | **Albumin 5--20%** if severe hypoalbuminemia + distributive hypotension (avoid hypotonic albumin if cerebral edema!) | **Lactated Ringer's** (hepatic lactate clearance impaired + hypotonicity worsens cerebral edema) | Extrahepatic muscle metabolism of acetate avoids hepatic lactate load; maintaining normo- to mild hypernatremia ($\text{Na}^+$ 145--150 mEq/L) protects against cerebral herniation [@marino]. |
+| **Severe Vomiting / High-Output NGT (Hypochloremic Alkalosis)** | **0.9% NaCl + KCl** *(Chloride-rich replacement)* | Balanced fluids ONLY after chloride deficit and metabolic alkalosis resolve | **Lactated Ringer's** or **Plasma-Lyte** (alkalinizing buffers worsen alkalemia) | Restoring $\text{Cl}^-$ directly lowers plasma SID and enables renal pendrin-mediated $\text{HCO}_3^-$ excretion [@emmett_2020; @marino]. |
+| **Hyperkalemia / CKD / Renal Transplant** | **Lactated Ringer's** or **Plasma-Lyte** *(Balanced)* | 0.9% NaCl acceptable ONLY in small volumes if balanced unavailable | Large-volume **0.9% NaCl** (paradoxically worsens hyperkalemia via acidosis!) | RCTs prove 0.9% NaCl induces hyperchloremic acidosis driving intracellular $\text{K}^+$ efflux, raising serum $\text{K}^+$ *more* than LR containing 4 mEq/L $\text{K}^+$ [@semler_2018]. |
+
+### Tiered Active De-Resuscitation Ladder (Phase E)
+
+Once shock resolves or stabilizes, fluid removal must follow an organized, physiologically monitored escalation pathway rather than haphazard single-dose boluses of furosemide (@tbl-deresuscitation-ladder).
+
+: Step-Up Active De-Resuscitation (Phase E / LGFR) Protocol for Critically Ill Patients with Fluid Overload ($\text{\%FO} \ge 10\%$ or VExUS Grade 2--3). {#tbl-deresuscitation-ladder .striped .hover tbl-colwidths="[14,22,22,22,20]"}
+
+| Escalation Tier | Therapeutic Intervention | Bedside Dosing & Titration | Target Response & Biomarker Trigger | Primary Toxicity & Safety Guardrails |
+| :--- | :--- | :--- | :--- | :--- |
+| **Tier 0** *(Mandatory Base)* | **Fluid Creep Elimination & Fluid Restriction** | Stop all routine IV maintenance; concentrate vasopressors/antibiotics; cap non-nutrition fluids | Reduce obligatory daily input by 1,000--2,000 mL/24 h immediately [@van_regenmortel_2018] | Ensure adequate enteral/parenteral protein and free-water balance if hypernatremic. |
+| **Tier 1** *(First-Line)* | **Intravenous Loop Diuretic** *(Furosemide)* | Bolus 20--40 mg IV (or 2.5x home dose) q6--8h, OR continuous infusion 5--20 mg/h after loading bolus | 2-h UOP >100--150 mL/h; spot urine $\text{Na}^+ > 50\text{--}70$ mEq/L; net balance $-500$ to $-1,500$ mL/24 h [@mullens_2019] | Monitor $\text{K}^+$ (keep >4.0), $\text{Mg}^{2+}$, contraction alkalosis, ototoxicity (>240 mg/h), CRT <3 s. |
+| **Tier 2A** *(Diuretic Resistance)* | **Sequential Nephron Blockade: Thiazide** | Metolazone 2.5--5 mg PO/NGT OR Hydrochlorothiazide 25--50 mg PO/NGT 30 min prior to loop | Overcomes distal convoluted tubule hypertrophy/rebound $\text{Na}^+$ reabsorption [@mullens_2019] | Marked **hypokalemia**, **hyponatremia**, and brisk volume contraction; check BMP q8--12h. |
+| **Tier 2B** *(Alkalosis / Proximal Block)* | **Carbonic Anhydrase Inhibitor** *(Acetazolamide)* | **500 mg IV** once daily (ADVOR regimen) or 250--500 mg PO/NGT q12--24h for 1--3 days | Accelerates natriuresis (+46% decongestion in ADVOR) AND corrects contraction alkalosis ($\text{HCO}_3^- > 28\text{--}30$) [@mullens_2022] | Watch for hypokalemia and over-acidification (hold if $\text{HCO}_3^- < 22$ or pH <7.35). |
+| **Tier 3** *(Hypoalbuminemic ARDS/IAH)* | **PAL Protocol** *(PEEP + 20% Albumin + Lasix)* | Match PEEP ($\text{cmH}_2\text{O}$) to IAP (mmHg) -> **Albumin 20% 100 mL IV q8--12h** (target >3.0 g/dL) -> Furosemide infusion 60 min later | Mobilizes interstitial edema in GIPS/ARDS/IAH with severe hypoalbuminemia (<2.0--2.5 g/dL) [@cordemans_2012_pal; @malbrain_2022_deresus] | High BPJS cost—use **selectively** only when severe hypoalbuminemia causes intravascular collapse during diuresis; avoid in TBI. |
+| **Tier 4** *(Refractory / Anuric)* | **Mechanical Ultrafiltration (CRRT / SCUF / SLED)** | Net UF rate **1.0--2.0 mL/kg/h** (up to 3 mL/kg/h if hemodynamically robust), matching plasma refill rate | Indicated for diuretic-refractory %FO $\ge 10\%$, oliguric Stage 3 AKI, or refractory pulmonary edema/ACS [@malbrain_2022_deresus] | Intradialytic hypotension ("fourth hit") if UF exceeds interstitial refill; reassess MAP, CRT, lactate, VExUS q2h. |
+
+---
+
+## Quantitative ICU Fluid Stewardship & 4 Worked Bedside Equations {#sec-fluid-equations}
+
+Qualitative impressions like "slightly edematous" or "looks dry" have dismal diagnostic accuracy in the ICU [@marino]. Precision fluid stewardship requires four bedside calculations performed routinely on morning rounds.
+
+### Worked Equation 1: Percentage Fluid Overload (%FO) & Toxicity Threshold Audit
+
+$$\text{\%FO} = \left( \frac{\text{Total Cumulative Fluid Input (L)} - \text{Total Cumulative Fluid Output (L)}}{\text{ICU Admission Body Weight (kg)}} \right) \times 100\%$$
+
+**Clinical Scenario:** A 58-year-old Indonesian man (admission dry body weight **65 kg**) is on ICU Day 4 after abdominal septic shock. He received aggressive emergency department and ICU boluses plus maintenance fluids. Cumulative recorded intake since ICU admission is **14.2 L** and cumulative output (urine, drains, estimated insensible losses) is **6.4 L**. He is now off norepinephrine for 12 hours, $\text{PaO}_2/\text{FiO}_2$ is 185 mmHg, and lung ultrasound shows diffuse bilateral B-lines.
+
+**Step-by-Step Calculation:**
+
+1. **Compute Net Cumulative Fluid Balance:**
+   $$\text{Net Cumulative Balance} = 14.2\text{ L} - 6.4\text{ L} = +7.8\text{ L}$$
+2. **Calculate Percentage Fluid Overload (%FO):**
+   $$\text{\%FO} = \left( \frac{7.8}{65} \right) \times 100\% = 0.120 \times 100\% = \mathbf{12.0\%}$$
+3. **Clinical Interpretation:** A %FO of **12.0%** breaches the validated **$\ge 10\%$ toxicity threshold** independently associated with congestive AKI, prolonged mechanical ventilation, impaired renal recovery, and elevated ICU mortality [@bouchard_2009; @malbrain_2014]. The patient has entered **ROSE Phase E**; stop all non-essential fluids and initiate active pharmacological de-resuscitation.
+
+---
+
+### Worked Equation 2: Daily "Hidden Fluid Creep" & Sodium-Load Audit
+
+$$\text{Total Daily Fluid Burden} = V_{\text{nutrition}} + V_{\text{drug diluents}} + V_{\text{pumps/flushes}} + V_{\text{maintenance}} + V_{\text{boluses}}$$
+
+**Clinical Scenario:** A 62-year-old mechanically ventilated ICU patient (weight 65 kg) on Day 3 of pneumonia-related sepsis receives **zero resuscitation boluses**. However, his daily nursing flowsheet lists:
+
+* **4 IV antimicrobial piggybacks** (meropenem, vancomycin, levofloxacin, metronidazole): 500 mL diluted in 0.9% NaCl (77 mEq $\text{Na}^+$) + 500 mL diluted in D5W (0 mEq $\text{Na}^+$) = **1,000 mL**.
+* **3 continuous syringe pumps** (norepinephrine, fentanyl, midazolam) + arterial/CVC transducer flushes in 0.9% NaCl = **450 mL** (69.3 mEq $\text{Na}^+$).
+* **Enteral nutrition** via nasogastric tube (polymeric formula + tube water flushes) = **1,400 mL** (~50 mEq $\text{Na}^+$).
+* **Forgotten routine IV maintenance** ordered on Day 1 (Lactated Ringer's at 42 mL/h) = **1,000 mL** (130 mEq $\text{Na}^+$).
+
+**Step-by-Step Calculation:**
+
+1. **Total Daily Fluid Intake (Zero Boluses!):**
+   $$V_{\text{total}} = 1,000 + 450 + 1,400 + 1,000 = \mathbf{3,850\text{ mL/day}}\text{ (59.2 mL/kg/day)}$$
+2. **Total Daily Sodium Burden:**
+   $$\text{Na}^+_{\text{total}} = 77.0 + 69.3 + 50.0 + 130.0 = \mathbf{326.3\text{ mEq/day}}$$
+   Converting to salt equivalent ($1\text{ g NaCl} \approx 17.1\text{ mEq Na}^+$):
+   $$\text{NaCl Equivalent} = \frac{326.3}{17.1} \approx \mathbf{19.1\text{ g NaCl/day}}$$
+   *(Nearly four times the physiological daily adult requirement of 4--6 g NaCl/day!)*
+3. **Immediate Anti-Creep Intervention:**
+   * **Discontinue forgotten RL maintenance:** cuts **$-1,000$ mL/day** and **$-130$ mEq $\text{Na}^+$**.
+   * **Concentrate antimicrobial & pump dilutions** (e.g., switch piggybacks from 250 mL bags to 50--100 mL mini-bags/extended infusion where stable): cuts **$-500$ mL/day** and **$-77$ mEq $\text{Na}^+$**.
+   * **Net Savings Without Giving a Single Diuretic:** **$-1,500$ mL/day** (bringing intake down to 2,350 mL/day) and **$-207$ mEq $\text{Na}^+$/day**!
+
+---
+
+### Worked Equation 3: Rational Maintenance Fluid & Electrolyte Requirement (Only When Enteral/Creep Is Absent)
+
+$$\text{Basal Maintenance Water} = 25\text{--}30\text{ mL/kg/day} \quad \Big| \quad \text{Basal } \text{Na}^+ = 1\text{--}2\text{ mEq/kg/day} \quad \Big| \quad \text{Basal } \text{K}^+ = 0.5\text{--}1\text{ mEq/kg/day}$$
+
+**Clinical Scenario:** A 65-kg postoperative bowel-obstruction patient is strictly *nil per os* (NPO) with minimal IV drug diluents (**250 mL/day** total creep) and stable hemodynamics (ROSE Phase S).
+
+**Step-by-Step Calculation:**
+
+1. **Basal 24-Hour Water Requirement:**
+   $$65\text{ kg} \times 25\text{ mL/kg/day} = \mathbf{1,625\text{ mL/day}} \quad \text{to} \quad 65\text{ kg} \times 30\text{ mL/kg/day} = \mathbf{1,950\text{ mL/day}}$$
+   *(Equivalent to **68--81 mL/h** total across ALL routes.)*
+2. **Subtract Obligatory Fluid Creep Before Prescribing IV Maintenance:**
+   $$\text{True IV Maintenance Gap} = 1,750\text{ mL} - 250\text{ mL (drug creep)} = \mathbf{1,500\text{ mL/day}}\text{ (62.5 mL/h)}$$
+3. **Electrolyte Targets:**
+   * $\text{Na}^+$ need: $65 \times (1\text{--}2) = \mathbf{65\text{--}130\text{ mEq/day}}$ (supplied easily by 1 L of hypotonic/balanced maintenance or 0.45% NaCl + D5W; note that 2 L of 0.9% NaCl would deliver **308 mEq $\text{Na}^+$**—far exceeding maintenance needs and guaranteeing edema!).
+   * $\text{K}^+$ need: $65 \times (0.5\text{--}1.0) = \mathbf{32.5\text{--}65\text{ mEq/day}}$ (adjust strictly for renal function and serum $\text{K}^+$).
+   * **Ongoing Pathological Losses (Replacement):** Measure high-output NGT or surgical drain losses separately and replace mL-for-mL with a fluid matching the lost secretion (e.g., 0.9% NaCl + KCl for gastric NGT output; LR/Ringer's Acetate for biliary/diarrheal losses).
+
+---
+
+### Worked Equation 4: Active De-Resuscitation Target & Contraction-Alkalosis Guard
+
+$$\text{Target Daily Net Negative Balance (Phase E)} = -500\text{ to } -1,500\text{ mL/24 h} \quad (\approx -10\text{ to } -25\text{ mL/kg/24 h})$$
+
+**Clinical Scenario:** A 65-kg post-septic shock ARDS patient is off norepinephrine (MAP 74 mmHg, CRT 2.0 s, lactate 1.2 mmol/L) with a cumulative fluid balance of **+7.2 L** ($\text{\%FO} = \frac{7.2}{65} \times 100\% = \mathbf{11.1\%}$). Total mandatory enteral + drug intake after creep elimination is **1,900 mL/24 h**. After 48 hours of IV furosemide, serum $\text{HCO}_3^-$ climbs from 24 to **33 mEq/L**, $\text{Cl}^-$ falls to 92 mEq/L, $\text{K}^+$ drops to 3.4 mEq/L, and $\text{PaCO}_2$ rises to 50 mmHg, stalling spontaneous breathing trials.
+
+**Step-by-Step Calculation:**
+
+1. **Required 24-Hour Urine Output to Achieve Target $-1,000$ mL/day Net Balance:**
+   $$\text{Target Urine Output} = \text{Intake (1,900 mL)} + \text{Desired Deficit (1,000 mL)} - \text{Insensible Loss (~400 mL)} = \mathbf{2,500\text{ mL/24 h}}\text{ (~104 mL/h)}$$
+2. **Expected Days to Return %FO Below 5% (+3.25 L):**
+   $$\text{Volume to Evacuate} = 7.2\text{ L} - 3.25\text{ L} = 3.95\text{ L} \implies \frac{3.95\text{ L}}{1.0\text{ L/day}} \approx \mathbf{4\text{ days of controlled diuresis}}$$
+3. **Correction of Loop-Induced Contraction Alkalosis:**
+   * Loop diuretics excrete chloride-rich urine ($\text{U}_{\text{Cl}^-} \approx 155$ mEq/L, $\text{U}_{\text{SID}} \approx 1$ mEq/L), raising plasma SID and driving **metabolic alkalosis** that blunts medullary respiratory drive and causes compensatory hypercapnia ($\text{PaCO}_2$ 50 mmHg), delaying extubation [@marino; @faisy_2016].
+   * **Action:** Replete **KCl** aggressively to restore $\text{K}^+ > 4.0$ mEq/L and replenish $\text{Cl}^-$; add **IV Acetazolamide 500 mg once daily** (inhibits proximal tubular $\text{HCO}_3^-$ reabsorption, producing alkaline urine with $\text{U}_{\text{SID}} \approx 120$ mEq/L, lowering plasma $\text{HCO}_3^-$ while amplifying natriuresis) [@mullens_2022]. Guard perfusion strictly: hold diuresis if CRT exceeds 3 seconds or norepinephrine requirement escalates.
+
+---
+
+## Evidence-Based Resuscitation, Creep-Reduction, and De-Resuscitation Protocols {#sec-fluid-protocols}
+
+### Protocol 1: Precision Resuscitation Fluid Selection (Phases R & O)
+
+1. **Default to Balanced Crystalloids for General ICU Shock:** For septic shock, major abdominal surgery, non-TBI trauma, DKA, acute pancreatitis, and severe burns, select **Lactated Ringer's** or **Ringer's Acetate (*Asering*)** as first-line resuscitation fluids [@semler_2018; @arabi_2024_esicm; @evans_2021]. Administer in discrete, goal-directed challenges (**250--500 mL over 15--30 minutes**), reassessing dynamic preload responsiveness (PLR, PPV/SVV, tidal volume challenge) and fluid tolerance (LUS B-lines, VExUS) after every bolus rather than blindly infusing unmonitored liters [@kattan_2022; @douglas_2020_fresh].
+2. **Mandate 0.9% Sodium Chloride in Three Specific Indications:** Prescribe isotonic **0.9% NaCl** deliberately for: (a) **Traumatic Brain Injury (TBI), subarachnoid hemorrhage with cerebral edema, or raised ICP** [@safe_tbi_2007; @zampieri_2021_basics; @arabi_2024_esicm]; (b) **severe hypochloremic metabolic alkalosis** from protracted vomiting or high-output gastric drainage [@emmett_2020]; and (c) **severe hypovolemic hyponatremia** (with 3% NaCl reserved for neurological emergencies) [@sterns_2015].
+3. **Restrict Human Albumin to High-Value Evidence Indications:** Reserve **Human Albumin 5% or 20%** strictly for: (a) **decompensated cirrhosis**—spontaneous bacterial peritonitis (1.5 g/kg Day 1, 1.0 g/kg Day 3), large-volume paracentesis >5 L (8 g per liter removed), and hepatorenal syndrome-AKI (1 g/kg/day x 2 days, then 20--40 g/day with vasoconstrictors) [@easl_2018; @callum_2024_albumin]; (b) **septic shock adjunct** after substantial crystalloid resuscitation (e.g., >3--4 L) when profound hypoalbuminemia persists [@evans_2021; @caironi_2014_albios]; and (c) **selective PAL de-resuscitation** in severe hypoalbuminemic ARDS/IAH [@cordemans_2012_pal]. **Never administer albumin in TBI** and **never prescribe albumin solely to normalize an asymptomatic laboratory serum albumin of 2.2--2.8 g/dL** [@callum_2024_albumin].
+4. **Enforce a Zero-Tolerance Ban on Synthetic Starches:** Remove **Hydroxyethyl Starch (HES 130/0.4 — Voluven, Widahes, Fimahes)** from ICU resuscitation protocols completely [@perner_2012_6s; @myburgh_2012_chest; @arabi_2024_esicm]. Avoid gelatins and dextrans due to anaphylaxis, platelet/factor VIII dysfunction, blood cross-match interference, and renal toxicity [@marino].
+
+### Protocol 2: Daily Anti-Fluid-Creep Bundle (Integrated into FAST-HUGS-BID)
+
+Epidemiological analysis of over 103,000 ICU patient-days proved a startling truth: **resuscitation boluses account for only 6.5% of total daily ICU fluid volume**, whereas **medication diluents/carriers (*fluid creep*, 32.6%)**, **nutrition (33%)**, and **maintenance fluids (24.7%)** generate nearly 90% of total fluid, sodium, and chloride exposure [@van_regenmortel_2018]. Every morning ICU round must execute a four-step anti-creep sweep:
+
+1. **Audit Total Non-Resuscitation Volume First:** Sum enteral nutrition, tube flushes, IV antimicrobial piggybacks, continuous pumps, and transducer flushes. If the total reaches or exceeds **25 mL/kg/day**, **discontinue all routine IV maintenance infusions immediately**.
+2. **Concentrate Continuous Infusions & Piggybacks:** Prepare norepinephrine, epinephrine, fentanyl, midazolam, and potassium chloride in maximum pharmacy-approved concentrations (e.g., norepinephrine 8--16 mg in 50 mL via central venous line) and transition eligible IV antibiotics to oral/enteral formulations or smaller-volume extended infusions early.
+3. **Eliminate Unnecessary Saline Flushes & Sodium Load:** When serum $\text{Na}^+ > 145$ mEq/L in non-TBI patients, switch compatible drug diluents (e.g., norepinephrine, amiodarone, selected antibiotics) from 0.9% NaCl to **D5W** to curb iatrogenic sodium loading [@van_regenmortel_2018].
+4. **Convert Idle Peripheral Lines to Saline-Locks:** Never run a "keep vein open (KVO)" bag at 30--50 mL/h—a seemingly trivial 40 mL/h KVO drip silently injects **960 mL and 148 mEq of $\text{Na}^+$ every 24 hours**.
+
+### Protocol 3: Step-Up Active De-Resuscitation (Phase E)
+
+1. **Confirm Readiness to De-Resuscitate:** Begin Phase E as soon as the patient exhibits both **congestion** (%FO $\ge 10\%$, diffuse B-lines, VExUS Grade 2--3, $\text{IAP} \ge 12$ mmHg, or failed SBT) and **macro-perfusion stability** (off vasopressors, OR on stable/weaning low-dose norepinephrine $\le 0.1$ mcg/kg/min with CRT <3 s and normal/falling lactate) [@malbrain_2022_deresus; @silversides_2022_radar].
+2. **Initiate & Titrate Loop Diuretics:** Administer **IV furosemide** (20--40 mg bolus or 2.5x home oral dose, followed by q6--8h boluses or continuous infusion 5--20 mg/h). Check **2-hour urine output** (goal >100--150 mL/h) and **spot urine sodium** (goal >50--70 mEq/L); double the loop dose promptly if response is suboptimal [@mullens_2019].
+3. **Escalate to Sequential Nephron Blockade:** If urine output plateaus despite high-dose loop diuretics, add a **thiazide** (metolazone 2.5--5 mg or hydrochlorothiazide 25--50 mg PO/NGT 30 min pre-loop) to block distal sodium escape. If **metabolic alkalosis** ($\text{HCO}_3^- > 28\text{--}30$ mEq/L) coexists or early proximal decongestion is needed, add **IV Acetazolamide 500 mg once daily** [@mullens_2022].
+4. **Deploy Selective PAL Protocol in Hypoalbuminemic ARDS/IAH:** In severe ARDS or IAH with serum albumin <2.0--2.5 g/dL and intravascular instability limiting diuresis, align **PEEP ($\text{cmH}_2\text{O}$) = IAP (mmHg)**, infuse **20% human albumin 100 mL IV over 60 minutes** (q8--12h targeting albumin >3.0 g/dL), and start furosemide infusion 60 minutes later [@cordemans_2012_pal].
+5. **Transition Early to Ultrafiltration (CRRT / SCUF / SLED):** When oliguric AKI or true diuretic resistance prevents achieving negative balance despite combination therapy, initiate CRRT/SCUF ultrafiltration at **1.0--2.0 mL/kg/h**, matching plasma refill rate.
+6. **Respect Hemodynamic Stop Signals:** Pause or down-titrate fluid removal immediately if **CRT prolongs >3 s**, new skin mottling emerges, lactate rises >2.5 mmol/L, norepinephrine requirement escalates >25--50%, VExUS normalizes to Grade 0 with a collapsing IVC, or serum $\text{Na}^+$ shifts >8 mEq/L in 24 hours [@malbrain_2022_deresus].
+
+---
+
+## Complex Clinical Traps, Special Populations, and Indonesian ICU Pitfalls {#sec-fluid-pitfalls}
+
+### Debunking Two Enduring Physiological Myths
+
+* **Myth 1: "Lactated Ringer's Is Dangerous in Hyperkalemia and Chronic Kidney Disease."**
+  This pervasive ward dogma violates basic mass-balance physiology. A 1-L bag of LR contains **4 mEq/L of potassium**—a concentration *lower* than the serum potassium of a hyperkalemic patient ($\text{K}^+ = 6.0$ mEq/L)! Infusing a solution whose potassium concentration is *below* plasma concentration mathematically **dilutes** rather than raises serum potassium. Conversely, infusing 0.9% NaCl ($\text{K}^+ = 0$, $\text{Cl}^- = 154$, SID = 0) induces **hyperchloremic metabolic acidosis**, triggering intracellular-to-extracellular $\text{K}^+/\text{H}^+$ exchange that raises serum potassium *significantly more* than LR. Randomized trials in renal transplantation and the SMART ICU trial confirmed lower hyperkalemia and acidosis rates with balanced crystalloids than with 0.9% NaCl [@semler_2018].
+* **Myth 2: "Lactated Ringer's Elevates Serum Lactate and Worsens Lactic Acidosis."**
+  The 28 mEq/L of lactate in LR is **sodium lactate** (an alkalinizing conjugate base), *not* lactic acid. Hepatic metabolism of sodium lactate consumes hydrogen ions and generates bicarbonate, **ameliorating** acidemia [@marino]. Routine LR volumes (2--4 L) produce negligible, clinically irrelevant changes in arterial lactate assays unless the patient has **fulminant acute liver failure** or absent hepatic perfusion—the exact scenario where **Ringer's Acetate (*Asering*)** excels because skeletal muscle metabolizes acetate rapidly without burdening the failing liver [@marino].
+
+### High-Stakes ICU Traps
+
+* **The Traumatic Brain Injury Osmotic Catastrophe:** Administering hypotonic LR (273 mOsm/L) or 4% albumin (SAFE-TBI) lowers effective plasma osmolality across an injured blood-brain barrier, pulling free water into cerebral parenchyma, elevating ICP, and causing fatal herniation [@safe_tbi_2007; @zampieri_2021_basics]. Even Plasma-Lyte 148 (294 mOsm/L) was associated with higher 90-day TBI mortality (31.3% vs. 21.1%; HR 1.48) in the BaSICS subgroup [@zampieri_2021_basics]. **0.9% NaCl (308 mOsm/L)** remains mandatory in acute neurotrauma.
+* **ICU-Acquired Hypernatremia (The Creep + Loop Diuretic Trap):** Critically ill patients routinely develop severe hypernatremia ($\text{Na}^+ > 150$ mEq/L) through a dual iatrogenic mechanism: hidden **0.9% NaCl fluid creep** floods the body with excess sodium while **loop diuretics** generate hypotonic urine ($\text{U}_{\text{Na}^+} + \text{U}_{\text{K}^+} < \text{Serum Na}^+$), stripping electrolyte-free water. Treating this with *more* 0.9% NaCl worsens both hypernatremia and edema; the solution is cutting saline creep, switching diluents to D5W, and adding enteral free water alongside diuresis [@van_regenmortel_2018].
+
+### Five Common Daily Fluid Pitfalls in Indonesian ICUs
+
+::: {.callout-warning title="Five High-Impact Fluid Habits to Eliminate in Indonesian ICUs"}
+1. **Keeping HES (Voluven / Widahes / Fimahes) on the Crash Cart & Operating Room Shelf:** Despite EMA/FDA black-box warnings and overwhelming NEJM evidence (6S, CHEST) proving higher AKI, dialysis, bleeding, and death, synthetic starches remain reflexively hung in many Indonesian ICUs and operating theaters to "boost blood pressure faster." **Action:** Replace every HES bag with balanced crystalloids (LR/Ringer's Acetate) or early norepinephrine.
+2. **Running Continuous "Maintenance RL 20 Drops/Min" Alongside Full Enteral Feeds:** Twenty macro-drops/min equals **~1,500 mL/day**. Adding this automatically to a ventilated patient already receiving 1,500 mL of enteral formula and 800 mL of antibiotic/vasopressor diluents creates an **obligatory +2.0 L daily surplus**—pushing a 60-kg patient past the lethal 10% FO threshold within 72 hours! **Action:** Stop IV maintenance the moment enteral intake + creep meets 25 mL/kg/day.
+3. **Resuscitating Traumatic Brain Injury with RL or 5% Albumin:** Because RL is the universal Indonesian ER default, neurotrauma patients frequently receive 2--3 L of hypotonic RL (273 mOsm/L) before reaching the ICU, followed by albumin for hypotension—directly contradicting SAFE-TBI and BaSICS. **Action:** Stamp "TBI = 0.9% NaCl ONLY (NO RL, NO ALBUMIN)" on every neurotrauma admission order.
+4. **Daily 20% Albumin Infusions Chasing an Isolated Lab Value of 2.4 g/dL:** Prescribing 20% albumin 100 mL daily for 5 days in stable sepsis, postoperative, or malnourished patients merely to raise serum albumin toward 3.5 g/dL yields **zero survival benefit** [@caironi_2014_albios; @callum_2024_albumin] while exhausting hospital BPJS/INA-CBG budgets (frequently exceeding Rp 1.5--2.5 million per bottle). **Action:** Reserve 20% albumin strictly for cirrhosis (SBP, LVP >5 L, HRS-AKI), refractory septic shock adjunct, or targeted PAL de-resuscitation, and treat hypoalbuminemia of critical illness with early high-protein enteral nutrition and source control.
+5. **Tolerating +10 to +14 L Cumulative Fluid Balance After Septic Shock:** Allowing post-shock patients to sit at +12 L cumulative balance for 5 days without active Phase E de-resuscitation causes chronic pulmonary edema, repeated failed spontaneous breathing trials, tracheostomy, and ventilator-associated pneumonia. **Action:** Review 24-h and cumulative %FO every morning and initiate diuresis as soon as vasopressors stabilize.
 :::
 
-##### SOFA Score
+---
 
-Includes 6 organ systems, with each graded 0 to 4 according to the degree of dysfunction. Increased score correlate with mortality and can be evaluated repeatedly [@harrison_2022].
+## ICU Fluid, Albumin, & De-Resuscitation Pharmacotherapy (Indonesian BPJS/Fornas Reality), Monitoring, & Dual-Coding Mnemonics {#sec-fluid-pharmacology-mnemonics}
 
-A derivation, the qSOFA or quick SOFA intented to screen patients for srisk of poor outcomes from sepsis. It is not intended for sepsis diagnostic screening tool, but in it often used as such in resources poor area. qSOFA used for bedside evaluation that may identify patient with suspected infection who are at greater risk for a poor outcome outside the ICU. The score range from 0 to 3 points in each three category including blood preasure, respiratory rate and mental status. Poor outcimes predicted if there at least 2 clinical criteria: (1) respiratory rate $\geq$ 22/min, altered mental status, or systolic BP $\le$ 100 mmhg.
+### Master Pharmacotherapy Table (Indonesian Hospital & BPJS/Fornas Formulary)
 
-```{r}
-#| echo: false
-#| output: false
+: ICU Intravenous Fluids, Human Albumin, and Active De-Resuscitation Pharmacotherapy with Indonesian BPJS/Fornas Formulary Reality. {#tbl-fluid-pharmacotherapy .striped .hover tbl-colwidths="[18,22,19,19,22]"}
 
-library(googlesheets4)
-library(gt)
-library(DiagrammeR)
+| Agent / Class | Standard ICU Dosing | Primary Clinical Role | Key Adverse Effects & Guardrails | Indonesian BPJS / Fornas Reality |
+| :--- | :--- | :--- | :--- | :--- |
+| **Lactated Ringer's (RL)** *(500 mL softbag)* | 250--500 mL bolus (Phase R/O); stop routine maintenance once fed | First-line balanced crystalloid for sepsis, DKA, burns, pancreatitis, surgery | Hypotonic (273 mOsm/L) -> **avoid in TBI**; Ca chelates citrated blood / precipitates ceftriaxone | **Fornas Tier 1 (Universal):** Abundant, ultra-low cost across all Indonesian hospitals. |
+| **Ringer's Acetate** (*Asering*, 500 mL) | 250--500 mL bolus or targeted replacement | Balanced crystalloid preferred in **acute liver failure, cirrhosis, hepatic shock** | Slightly hypotonic (276 mOsm/L) -> **avoid in TBI**; rare myocardial depression at massive rates | **Fornas Available:** Widely stocked across Type A/B/C Indonesian hospitals; cost-effective alternative to Plasma-Lyte. |
+| **0.9% NaCl** *(500 mL / 100 mL)* | 250--500 mL bolus in TBI or Cl-loss; avoid high-volume sepsis use | **First-line in TBI/cerebral edema**, hypochloremic alkalosis, severe hyponatremia | Hyperchloremic NAGMA ($\text{Cl}^-$ 154, SID 0), afferent renal vasoconstriction, AKI [@chowdhury_2012] | **Fornas Tier 1 (Universal):** Stocked everywhere; audit 100 mL piggyback diluent creep daily! |
+| **Plasma-Lyte 148** *(500 mL)* | 250--500 mL bolus | Calcium-free, isotonic (294 mOsm/L) balanced fluid; compatible with PRBCs | Avoid in TBI (BaSICS harm signal); monitor $\text{K}^+$ (5 mEq/L) if anuric | **Limited / Non-Fornas in many hospitals:** Higher unit price; RL or *Asering* covers >90% of indications. |
+| **5% Dextrose (D5W)** *(500 mL / 100 mL)* | Free-water deficit titration or drug carrier | **Hypernatremia** correction & low-sodium drug dilution; **NEVER for shock** | Severe hyponatremia & cerebral edema if infused rapidly; hyperglycemia | **Fornas Tier 1 (Universal):** Useful anti-sodium-creep carrier in hypernatremic ICU patients. |
+| **3% NaCl** *(500 mL)* | 100--150 mL IV bolus over 10--20 min (repeat x1--2 if needed) | Acute ICP crisis/herniation; symptomatic hyponatremia with seizures/coma | Osmotic demyelination if chronic $\text{Na}^+$ rises >8 mEq/L/24 h; phlebitis (central preferred for infusion) | **Fornas Restricted (ICU/ER):** Must be labeled "High-Alert Electrolyte" and locked from ward mix-ups. |
+| **Human Albumin 5% (250 mL) & 20% (100 mL)** | SBP: 1.5 g/kg D1, 1 g/kg D3; LVP >5 L: 8 g/L; PAL: 20% 100 mL q8--12h | Cirrhosis (SBP, LVP, HRS-AKI), selective septic shock adjunct, PAL de-resuscitation | **CONTRAINDICATED in TBI (SAFE-TBI)**; pulmonary edema if overdosed; hyperoncotic AKI risk | **Fornas Strictly Restricted (PPK/INA-CBG):** Covered for cirrhosis/severe hypoalbuminemia (<2.5 g/dL) with strict documentation; stop routine lab-chasing! |
+| **Furosemide IV** *(Ampule 20 mg/2 mL)* | 20--40 mg IV bolus q6--8h (escalate up to 80--160 mg) OR 5--20 mg/h infusion | **First-line Phase E Active De-Resuscitation** loop diuretic | Hypokalemia, hypomagnesemia, contraction alkalosis, prerenal AKI, hypernatremia | **Fornas Tier 1 (Universal):** Inexpensive, cornerstone of ICU Phase E fluid evacuation. |
+| **Hydrochlorothiazide / Indapamide** *(PO)* | HCTZ 25--50 mg PO/NGT q12--24h (or Indapamide 2.5 mg PO/NGT) | Sequential nephron blockade for **loop diuretic resistance** (metolazone alternative in ID) | Profound hypokalemia, hyponatremia, hyperuricemia; monitor BMP q8--12h | **Fornas Tier 1 (Universal):** Metolazone is rarely available in Indonesia; **HCTZ or Indapamide** via NGT is the practical BPJS substitute. |
+| **Acetazolamide** *(IV 500 mg / PO 250 mg)* | 500 mg IV q24h (ADVOR) OR 250--500 mg PO/NGT q12--24h x 1--3 days | Proximal natriuretic enhancer + **contraction metabolic alkalosis** ($\text{HCO}_3^- > 28\text{--}30$) | Hypokalemia, mild metabolic acidosis, paresthesias; avoid in severe hepatic encephalopathy | **Fornas Available (PO 250 mg universal; IV limited):** Oral/NGT 250--500 mg crushed is effective and BPJS-accessible when IV vials are unavailable. |
+| **Spironolactone** *(PO 25--100 mg)* | 25--100 mg PO/NGT once daily | Cirrhotic ascites, hyperaldosteronism, and $\text{K}^+$-sparing adjunct during heavy diuresis | Hyperkalemia (hold if $\text{K}^+ > 5.0$ or Stage 3 AKI), slow onset (48--72 h) | **Fornas Tier 1 (Universal):** Useful $\text{K}^+$-sparing partner during multi-day de-resuscitation. |
+| **RED LIST: HES (Voluven/Widahes) & Albumin in TBI** | **DO NOT ADMINISTER** | **NONE in ICU** (HES banned in sepsis/ICU/AKI; Albumin banned in TBI) | HES: AKI, dialysis, coagulopathy, death (6S/CHEST); Albumin in TBI: +62% mortality (SAFE-TBI) | **Remove from ICU stock:** Eliminate legacy procurement habits in favor of balanced crystalloids. |
 
-googlesheets4::gs4_deauth()
+### Structured Monitoring Protocol Across Resuscitation and De-Resuscitation
 
-sofa <- read_sheet("https://docs.google.com/spreadsheets/d/1X1v0OOdzwSVROfs8C8JMvcjdi0EUFy9cQGwfcwFLuqE/edit#gid=0", sheet = 1)
+* **Every 1--2 Hours (Phase R / O):** MAP ($\ge 65$ mmHg), capillary refill time (CRT <3 s), hourly urine output, dynamic preload test (PLR or PPV/SVV) before any repeat fluid bolus, and oxygenation ($\text{SpO}_2$/$\text{FiO}_2$).
+* **Every 4--6 Hours (Active De-Resuscitation / Phase E):** Cumulative net fluid balance, urine output response (goal >100--150 mL/h after loop escalation), vasopressor trend, CRT, and focused lung ultrasound / VExUS reassessment if decongestion stalls or hypotension emerges.
+* **Every 8--12 Hours (Laboratory Safety):** Serum $\text{Na}^+$, $\text{K}^+$ (maintain 4.0--4.5 mEq/L during diuresis), $\text{Cl}^-$, $\text{HCO}_3^-$, $\text{Mg}^{2+}$, arterial/venous pH, lactate, BUN/creatinine, and daily dry-weight / %FO calculation.
 
-sofa_tbl <- 
-  gt(sofa) |> 
-  tab_header(
-    title = "Calculation of SOFA Score"
-  ) |>
-  tab_spanner(
-    label = "Score",
-    columns = c("0","1","2","3","4")
-  ) |>
-  opt_row_striping() |>                 # Menambahkan warna selang-seling pada baris
-  tab_options(
-    table.width = pct(100),             # Memperlebar tabel memenuhi halaman
-    data_row.padding = px(12)           # Memberi ruang napas (spasi) antar teks di dalam sel
-  ) |>
-  cols_align(align = "center", columns = c("0","1","2","3","4"))
+### Five Dual-Coding Master Visual Mnemonics
+
+::: {.callout-tip title="Master Visual Mnemonics for ICU Fluid Stewardship"}
+1. **Visual Mnemonic 1 — "ROSE" (The 4-Phase ICU Fluid Arc):**
+   * **R**esuscitate (Salvage shock -> Positive balance, minutes--hours)
+   * **O**ptimize (Titrate to PLR/PPV -> Neutral balance, hours 6--24)
+   * **S**tabilize (Cut maintenance & creep -> Zero balance, Days 2--4)
+   * **E**vacuate (Active De-Resuscitation -> Negative balance toward 0% FO, Days 3--10)
+2. **Visual Mnemonic 2 — "4-D Prescription" (Treat Fluids Like Antibiotics):**
+   * **D**rug (Balanced vs. 0.9% NaCl vs. Albumin — never HES)
+   * **D**osing (250--500 mL boluses guided by preload responsiveness & fluid tolerance)
+   * **D**uration (Time-limited resuscitation window; automatic daily review)
+   * **D**e-escalation (Discontinue maintenance fluids, concentrate creep, initiate diuresis)
+3. **Visual Mnemonic 3 — "T-A-H" (The Only 3 True ICU Indications for 0.9% NaCl):**
+   * **T**BI / Cerebral Edema (Isotonic 308 mOsm/L prevents brain swelling — SAFE-TBI & BaSICS)
+   * **A**lkalosis (Hypochloremic metabolic alkalosis from vomiting / high-output NGT)
+   * **H**yponatremia (Severe hypovolemic hyponatremia; use 3% NaCl if seizing/comatose)
+4. **Visual Mnemonic 4 — "S-L-H-P" (The Only 4 Valid Albumin Indications in the ICU):**
+   * **S**BP (Spontaneous Bacterial Peritonitis: 1.5 g/kg D1, 1 g/kg D3)
+   * **L**VP >5 L (Large-Volume Paracentesis: 8 g per liter drained)
+   * **H**RS-AKI (Hepatorenal Syndrome: 1 g/kg/d x 2 d, then 20--40 g/d + vasoconstrictor)
+   * **P**AL / Large-Volume Septic Shock Adjunct (Severe hypoalbuminemic ARDS/IAH de-resuscitation or septic shock after >3--4 L crystalloids) — **NEVER for TBI or routine lab albumin 2.4 g/dL!**
+5. **Visual Mnemonic 5 — "C-R-E-E-P" (Five Hidden Sources Driving +2 L/Day ICU Overload):**
+   * **C**arriers & antimicrobial piggyback diluents (33% of daily ICU volume!)
+   * **R**outine IV maintenance bags forgotten after Day 1 (25% of volume!)
+   * **E**nteral formula + NG water flushes (33% of volume!)
+   * **E**lectrolyte & continuous vasopressor/sedation syringe pumps
+   * **P**ressure-transducer arterial/CVC line flushes & "KVO" drips
+:::
+
+---
+
+## Landmark Fluid Trials, Key Controversies, and Algorithmic Pathways {#sec-fluid-evidence-algorithms}
+
+### Landmark Clinical Trials Shaping Modern ICU Fluid Stewardship
+
+: Pivotal Randomized Controlled Trials, Meta-Analyses, and Consensus Frameworks in Critical Care Fluid Therapy and De-Resuscitation. {#tbl-landmark-fluid-trials .striped .hover tbl-colwidths="[18,16,24,22,20]"}
+
+| Trial / Consensus | Population & Design | Intervention vs. Comparator | Key Primary & Secondary Outcomes | Bedside Practice Verdict |
+| :--- | :--- | :--- | :--- | :--- |
+| **SMART & SALT-ED** *(NEJM 2018)* [@semler_2018; @self_2018] | 15,802 ICU (SMART) & 13,347 ED (SALT-ED) adults; cluster-crossover | Balanced crystalloids (LR or Plasma-Lyte) vs. 0.9% NaCl | **Reduced MAKE30** in ICU (14.3% vs. 15.4%, $P=0.04$) and ED (4.7% vs. 5.6%, $P=0.01$); greatest benefit in **sepsis & DKA** | Established balanced crystalloids as default non-TBI ICU resuscitation fluid. |
+| **BaSICS & PLUS** *(JAMA 2021; NEJM 2022)* [@zampieri_2021_basics; @finfer_2022_plus] | 11,052 (BaSICS) & 5,037 (PLUS) ICU adults; double-blind RCTs | Plasma-Lyte 148 vs. 0.9% NaCl | No significant overall 90-day mortality reduction; **BaSICS TBI subgroup showed higher 90-day mortality with Plasma-Lyte (31.3% vs. 21.1%, $P=0.02$)** | Confirmed modest overall effect at moderate volumes (<2--3 L) AND cemented **0.9% NaCl mandatory rule in TBI**. |
+| **Hammond (2022) & BEST-Living (2024)** [@hammond_2022; @zampieri_2024_bestliving] | Bayesian & IPD meta-analyses (34,685--35,884 ICU adults across 6--13 RCTs) | Balanced crystalloids vs. 0.9% NaCl | **89.5% posterior probability** that balanced crystalloids reduce mortality in general ICU (RR 0.96); **high probability of harm in TBI (OR 1.42)** | Supports balanced crystalloids as default in general/septic ICU, with **strict 0.9% NaCl carve-out for TBI** [@arabi_2024_esicm]. |
+| **SAFE & SAFE-TBI** *(NEJM 2004, 2007)* [@finfer_2004_safe; @safe_tbi_2007] | 6,997 ICU adults (460 TBI subgroup); double-blind RCT | 4% Human Albumin vs. 0.9% NaCl | Overall 28-day mortality identical (20.9% vs. 21.1%); **TBI 24-month mortality surged 33.2% vs. 20.4% (RR 1.63, $P=0.003$)** | **Absolute ban on 4--5% albumin in TBI**; no survival advantage of routine albumin over crystalloids in general ICU. |
+| **6S & CHEST** *(NEJM 2012)* [@perner_2012_6s; @myburgh_2012_chest] | 804 severe sepsis (6S) & 7,000 mixed ICU (CHEST); double-blind RCTs | 6% HES (130/0.42 or 130/0.4) vs. Ringer's Acetate or 0.9% NaCl | **6S:** Higher 90-day mortality (51% vs. 43%, $P=0.03$) & RRT (+35%). **CHEST:** Higher RRT (7.0% vs. 5.8%, $P=0.04$), AKI, & blood transfusions | **Permanent global ban on HES** in sepsis, ICU patients, and kidney injury. |
+| **ALBIOS** *(NEJM 2014)* [@caironi_2014_albios] | 1,818 severe sepsis / septic shock ICU adults; multicenter RCT | 20% Albumin (target serum $\ge 3.0$ g/dL) + crystalloid vs. crystalloid alone | No overall 28-day or 90-day mortality benefit; post-hoc septic shock subgroup showed lower 90-day mortality (RR 0.87, $P=0.03$) | **Do NOT give routine 20% albumin just to chase serum albumin 3.0 g/dL**; consider selectively in refractory septic shock. |
+| **FACTT** *(NEJM 2006)* [@wiedemann_2006_factt] | 1,000 acute lung injury / ARDS ICU adults; multicenter RCT | Conservative fluid + diuretic strategy vs. liberal strategy | 7-day cumulative balance $-136$ mL vs. $+6,992$ mL; **+2.5 more ventilator-free days ($P<0.001$)** & shorter ICU stay without excess shock or dialysis | Landmark proof that conservative fluid balance and active diuresis shorten mechanical ventilation in ARDS. |
+| **ADVOR** *(NEJM 2022)* [@mullens_2022] | 519 acute decompensated HF adults with volume overload; double-blind RCT | IV Acetazolamide 500 mg/day + IV loop diuretic vs. placebo + loop | **46% higher successful decongestion at Day 3** (42.2% vs. 30.5%, $P<0.001$) with greater natriuresis and no excess AKI | Validates **IV acetazolamide** as an effective proximal adjunct for decongestion and contraction alkalosis. |
+| **ROSE & ESICM Fluid Consensus** *(2020--2024)* [@malbrain_2020; @arabi_2024_esicm] | International Fluid Academy (IFA) & ESICM expert clinical guidelines | 4-Phase ROSE, 4-D stewardship, balanced crystalloids over saline/albumin | Conditional recommendation for balanced crystalloids over saline in general/sepsis ICU, saline over balanced in TBI, and crystalloids over routine albumin | Codifies modern phased fluid stewardship and active de-resuscitation as ICU standard of care. |
+
+### Four Active Controversies in Critical Care Fluid Management
+
+1. **Balanced Crystalloids vs. 0.9% NaCl After BaSICS and PLUS — Does the Difference Matter at Small Volumes?**
+   While SMART showed reduced MAKE30, the subsequent double-blind BaSICS and PLUS trials found no statistically significant 90-day mortality difference in unselected ICU patients—largely because median study fluid exposure in BaSICS was only ~1.5 L and many patients had received pre-enrollment saline [@zampieri_2021_basics; @finfer_2022_plus]. Bayesian and individual-patient-data meta-analyses (Hammond 2022; BEST-Living 2024, $n > 34,000$) resolved this apparent paradox: the absolute mortality reduction from balanced solutions is small (~1%) at modest volumes (<1--2 L), **yet clinically decisive in high-volume resuscitation (>3--4 L), septic shock, DKA, acute pancreatitis, and renal transplantation** [@hammond_2022; @zampieri_2024_bestliving; @arabi_2024_esicm]. Conversely, **0.9% NaCl remains strictly superior in TBI**. Because RL and *Asering* cost virtually the same as 0.9% NaCl under Indonesian BPJS, defaulting to balanced fluids outside TBI delivers physiological protection at zero extra cost.
+2. **Can Active De-Resuscitation Start While a Patient Still Requires Low-Dose Norepinephrine?**
+   Historically, clinicians delayed diuretics until patients were 100% vasopressor-free, allowing days of extra fluid accumulation. Contemporary multicenter ICU surveys and feasibility trials (e.g., RADAR-2) demonstrate that **careful diuresis is safe and feasible in fluid-overloaded patients on stable or weaning low-dose norepinephrine ($\le 0.1$ mcg/kg/min)** provided macro- and micro-perfusion are intact (CRT <3 s, normal/falling lactate, MAP $\ge 65$ mmHg) and venous congestion (VExUS Grade 2--3 or diffuse B-lines) is documented [@silversides_2022_radar; @malbrain_2022_deresus]. Waiting for complete vasopressor cessation while the lungs drown in +12 L of edema often prolongs both shock and mechanical ventilation.
+3. **What Is the True Role of the PAL Protocol (20% Albumin + Furosemide) Outside Cirrhosis?**
+   In matched cohort analyses of hyperpermeability ARDS/IAH, Cordemans et al. demonstrated that pairing IAP-matched PEEP with hyperoncotic 20% albumin and furosemide lowered extravascular lung water and IAP while achieving negative fluid balance [@cordemans_2012_pal]. However, large-scale RCT proof in non-cirrhotic ICU patients remains limited, and indiscriminate albumin use wastes healthcare resources [@callum_2024_albumin; @malbrain_2022_deresus]. The pragmatic Indonesian ICU rule: **use furosemide +/- thiazide/acetazolamide first**, reserving PAL 20% albumin selectively for patients with **severe hypoalbuminemia (<2.0--2.5 g/dL) AND refractory anasarca/ARDS/IAH** whose intravascular volume collapses before adequate diuresis occurs.
+4. **Ringer's Acetate (*Asering*) vs. Lactated Ringer's in Acute Liver Failure and Severe Shock:**
+   Although normal livers metabolize the 28 mEq/L lactate in RL effortlessly, severe acute liver failure or hepatic ischemia impairs Cori cycle conversion, blunting alkalinization and complicating serial lactate trending. **Ringer's Acetate (*Asering*)** bypasses the liver via rapid skeletal-muscle metabolism and is readily available in Indonesia [@marino; @langer_2014]. Caution is warranted only if massive rapid infusions of acetate induce transient peripheral vasodilation; otherwise, Ringer's Acetate is the premier balanced choice whenever hepatic dysfunction is prominent (provided cerebral edema/raised ICP does not mandate 0.9% NaCl).
+
+### Four Core Visual Decision Algorithms
+
+```{mermaid}
+%%| label: fig-mermaid-rose-architecture
+%%| fig-cap: "Algorithm 1: The 4-Phase ROSE ICU Fluid Architecture from Salvage to Organ Recovery."
+flowchart LR
+    R["PHASE R - RESUSCITATION<br/>Minutes to 6 Hours<br/>Salvage Shock / Positive Balance"] --> O["PHASE O - OPTIMIZATION<br/>Hours 6 to 24<br/>PLR and PPV Titration / Neutral"]
+    O --> S["PHASE S - STABILIZATION<br/>Days 2 to 4<br/>Stop Maintenance and Creep / Zero"]
+    S --> E{"Spontaneous<br/>Diuresis?"}
+    E -->|"Yes - Flow Phase"| F["Monitor Neutral-Negative<br/>Balance + Early Mobilization<br/>Wean Ventilator"]
+    E -->|"No - GIPS / FO 10%+"| G["PHASE E - EVACUATION<br/>Active De-Resuscitation<br/>Guarded Negative Balance"]
 ```
 
-```{r}
-sofa_tbl
+```{mermaid}
+%%| label: fig-mermaid-fluid-selector
+%%| fig-cap: "Algorithm 2: Precision ICU Intravenous Fluid Selector (Indonesian BPJS/Fornas Adapted)."
+flowchart LR
+    A["Need IV Fluid<br/>Resuscitation or<br/>Replacement?"] --> B{"TBI / Cerebral Edema<br/>or Hypochloremic<br/>Alkalosis?"}
+    B -->|"Yes"| C["0.9% NaCl Isotonic<br/>3% NaCl for ICP Crisis<br/>BAN LR and Albumin"]
+    B -->|"No"| D{"Decompensated<br/>Cirrhosis SBP / HRS /<br/>LVP Over 5 L?"}
+    D -->|"Yes"| E["Protocolized Albumin 20%<br/>Plus Ringer's Acetate<br/>Avoid High-Na+ Saline"]
+    D -->|"No"| F{"Acute Liver<br/>Failure Present?"}
+    F -->|"Yes"| G["Ringer's Acetate Asering<br/>Extrahepatic Metabolism<br/>Watch Serum Na+"]
+    F -->|"No"| H["Lactated Ringer's or<br/>Ringer's Acetate Default<br/>ZERO HES Permitted"]
 ```
 
-##### APACHE Score
-
-SLightly more complicated than SOFA Score. (updated later)
-
-### Shock
-
-### Initial Evaluation
-
-shock is a multisystem end-organ hypoperfusion. The resulting hypoperfusion followed by tissue hypoxia with accompanying lactic acidosis. Clinical Indicator:
-
-1.  Reduced MAP
-2.  Tachycardia
-3.  Tachypnea
-4.  Cool Skin and Extremities
-5.  Acute Altered mental Status
-6.  Oliguria
-
-Reduced MAP could be the product of decreased cardiac output and/or systemic vascular resistance (SVR). Thus every shock patients should be evaluated for adequacy of cardiac output. Sign of diminished cardiac output includes (Cold Shock):
-
-- A narrow pulse preassure (SBP - DBP), marker of stroke volume
-- Cool extremities and delayed capillary refill time (COLD SHOCK). Palpate proximal extremities (eg Thigh) rather than distal extremities to determine relative "coolness" as peripheral artery disease may always have cool distal extremities.
-
-Contrary, there are sign of increased cardiac output (Warm Shock), that may results from decreased SVR:
-
-- A widened pulse pressure (particularly reduced DBP)
-- Warm extremities with bounding pulse,
-- Rapid capillary refill time
-
-If reduced cardiac output found, then conduct assesment of volume status.
-
-- History suggesting fluid loss or hemmorhage
-- Reduced JVP
-- Straight leg raise or fluid challange
-- USG Marker: inferior vena cava collapse, left ventricular stroke volume
-
-reduced cardiac function with increased intravascular volume - S3 or S4 gallop - JVP increased - Extremity Edema - Crackles on lung auscultation - Chest Xray show cardiomegaly, widening vascular pedicle, kerley B lines, pulmonary edema. - ECG: ischemic with or withour chest pain.
-
-If sign of increased cardiac output found, conduct search for cause of reduced SVR.
-
-- Sepsis
-- Liver Failure
-- Severe Pancreatitis
-- Adrenal Insufficiency
-- Burns
-- Trauma
-- Anaphylaxis
-- Thyrotoxicosis
-- Peripheral AV shunts
-
-The need for arterial line and CVC - if shock prolonged and doest resolve with proper fluid resuscitation and vasoactive agent.
-
-Initial evaluation followed with early aggresive targeted resuscitation improve survival. If initial bedside evaluation yield confounding data, objective assesment with USG/Echo needed (look @fig-shockalgorithm).
-
-#### The need for Mechanical Ventilation
-
-Always asses the ability of a patient to protect his or her airway and to maintain adequate gas exhange. Early intubation or mechanical ventilation often required for two main reasons:
-
-1.  Acute hypoxemic respiratory failure.
-
-It may occurs in cardiogenic shock and pulmonary edema, septic shock with pneumonia or acute respiratory distress syndrome (ARDS).
-
-2.  Ventilatory failure
-
-Often occurs as a consquence of an increased load on the respiratory system in the form of acute metabolic acidosis or decreased lung compliance.
-
-Also in shock, a large percentage of CO need for respiratory muscle (10 folds), lactic acid production from inefficient respiratory muscle activity presents an additional ventilatory load. Ventilatory supports relieve work of breathing and allow redistribution of limited CO to other vital organ.\
-Sign of respiratory distress:
-
-- inability to speak full sentences,
-- accessory muscle activity
-- paradoxical abdominal muscle activity
-- extreme tachypnea (\>40 breath/min)
-
-After intubation and mechanical ventilation, declines in MAP frequently seen. The reasons:
-
-1.  Impended Venous Return from positive pressure ventilation (PPV)
-2.  reduced endogenous catecholamine secretion once stress associated with respiratory failures abates
-3.  Actions of drugs used in endotracheal intubation.
-4.  Right heart failure patients or preexisting pulmonary hypertension, due to increased right ventricula afterload due to PPV.
-
-Many patients may be fluid responsive. Therefore, fluid administration and vasopressor support might needed before intubation.
-
-```{r}
-#| fig-cap: "Approach to the patient in shock"
-#| echo: false
-#| output: false
-
-a <- node_aes(color = "White", shape = "rectangle", fixedsize = FALSE)
-
-approach_shock <-
-  create_graph() %>%
-  add_node(label = "Shock", node_aes = a) %>%
-  add_node(label = "Cold, clammy extremities", node_aes = a) %>%
-  add_node(label = "Warm, bounding pulse",node_aes = a) %>%
-  add_edge(from = 1, to = 2) %>%
-  add_edge(from = 1, to = 3) %>%
-  add_node(label = "Low Cardiac Output", node_aes = a) %>%
-  add_node(label = "High Cardiac Output", node_aes = a) %>%
-  add_edge(from = 2, to = 4) %>%
-  add_edge(from = 3, to = 5) %>%
-  add_node(label = "JVP Increased, crackles",node_aes = a) %>%
-  add_node(label = "JVP decrease, orthostasis",node_aes = a) %>%
-  add_edge(from = 4, to = 6) %>%
-  add_edge(from = 4, to = 7) %>% 
-  add_node(label = "Heart is full/cardiogenic shock", node_aes = a) %>%
-  add_node(label = "Evaluate for Ischemia", node_aes = a) %>%
-  add_node(label = "Consider Echo, Invasive monitoring", node_aes = a) %>%
-  add_node(label = "Inotropes, Afterload Reduction", node_aes = a) %>%
-  add_edge(from = 6, to = 8) %>%
-  add_edge(from = 8, to = 9) %>%
-  add_edge(from = 9, to = 10) %>%
-  add_edge(from = 10, to = 11) %>%
-  add_node(label = "Septic Shock, Liver Failure", node_aes = a) %>%
-  add_edge(from = 5, to = 12) %>%
-  add_node(label = "Antibiotics, Aggresive Resuscitation", node_aes = a) %>%
-  add_edge(from = 12, to = 13) %>%
-  add_node(label = "Heart is Empty/hypovolemic shock", node_aes = a) %>%
-  add_edge(from = 7, to = 14) %>%
-  add_node(label = "IV fluids", node_aes = a) %>%
-  add_edge(from = 14, to = 15) %>%
-  add_node(label = "No improvement??", node_aes = a) %>%
-  add_edge(from = 15, to = 16) %>%
-  add_node(label = "What does not fit??", node_aes = a) %>%
-  add_edge(from = 16, to = 17) %>%
-  add_node(label = "Adrenal Crisis, right heart syndrome, pericardial disease", node_aes = a) %>%
-  add_edge(from = 17, to = 18) %>%
-  add_node(label = "Consider Echocardiogram, Invasive monitoring", node_aes = a) %>%
-  add_edge(from = 18, to = 19) %>%
-  add_node(label = "May Convert to", node_aes = a) %>%
-  add_edge(from = 15, to = 20) %>%
-  add_edge(from = 20, to = 5)
-  
-render_graph(approach_shock)
+```{mermaid}
+%%| label: fig-mermaid-creep-audit
+%%| fig-cap: "Algorithm 3: Daily Morning-Rounds Hidden Fluid-Creep Elimination Audit."
+flowchart LR
+    A["Morning ICU Rounds<br/>Sum 24-h Non-Bolus Intake"] --> B["Enteral Feeds + Flushes<br/>+ IV Antibiotic Diluents<br/>+ Syringe Pumps + Lines"]
+    B --> C{"Total Already<br/>25 mL/kg/day<br/>or Higher?"}
+    C -->|"Yes"| D["STOP All Routine<br/>IV Maintenance Bags<br/>Convert Idle Lines to Lock"]
+    C -->|"No"| E["Prescribe Exact Gap Only<br/>Basal Need Minus Creep<br/>Avoid High-Na+ 0.9% NaCl"]
+    D --> F["Concentrate Vasopressors<br/>Switch Eligible IV to PO<br/>Use D5W Carrier if Na+ High"]
+    E --> F
 ```
 
-```{r}
-#| label: fig-shockalgorithm
-#| fig-cap: "Approach to Shock"
-#| fig-cap-location: bottom
-#| fig-align: center
-#| fig-width: 4
-
-DiagrammeR::grViz("digraph {
-  
-graph[layout = dot, rankdir = TB, fontsize = 10]
-
-node[shape = rectangle]
-
-a [label = 'Shock']
-b [label = 'Cold, clammy extremities']
-c [label = 'Warm, bounding pulse']
-d [label = 'Low cardiac output']
-e [label = 'JVP Increased, crackles']
-f [label = 'JVP decrease, orthostasis']
-g [label = 'Heart is full/cardiogenic shock']
-h [label = 'Evaluate for MI']
-i [label = 'Consider Echo, invasive monitoring']
-j [label = 'Inotropes, afterload reduction']
-k [label = 'High Cardiac Output']
-l [label = 'Septic shock, liver failure']
-m [label = 'Antibiotics, aggresive resuscitation']
-n [label = 'Heart is Empty/Hypovolemic shock']
-o [label = 'IV fluids']
-p [label = 'no improvement??']
-q [label = 'What does not fit??']
-r [label = 'Adrenal crisis, right heart syndrome, pericardial disease']
-s [label = 'Consider echo, invasive monitoring']
-t [label = 'May convert to']
-
-a -> b 
-a -> c
-b -> d
-d -> e
-d -> f
-e -> g
-g -> h
-h -> i
-i -> j
-c -> k
-k -> l
-l -> m
-f -> n
-n -> o
-o -> p
-p -> q
-q -> r
-r -> s
-o -> t
-t -> k
-
-
-}")
+```{mermaid}
+%%| label: fig-mermaid-deresus-ladder
+%%| fig-cap: "Algorithm 4: Step-Up Active De-Resuscitation Ladder (Phase E) with Perfusion Stop Guardrails."
+flowchart LR
+    A["FO 10%+ or VExUS 2-3<br/>+ Stable Perfusion<br/>CRT Below 3 s"] --> B["Tier 1 - IV Furosemide<br/>Bolus or Continuous Infusion<br/>Check 2-h UOP and Urine Na+"]
+    B --> C{"Adequate Diuresis<br/>Target -500 to<br/>-1500 mL/24 h?"}
+    C -->|"No - Resistant"| D["Tier 2 - Add HCTZ/Metolazone<br/>OR IV Acetazolamide 500 mg<br/>if HCO3- Above 28-30"]
+    C -->|"Yes"| E["Continue + Guard Perfusion<br/>Hold if CRT Above 3 s,<br/>Lactate Rises, or VExUS 0"]
+    D --> F{"Still Refractory or<br/>Albumin Below 2.5<br/>+ ARDS/IAH?"}
+    F -->|"Hypoalbuminemic ARDS"| G["Tier 3 - Selective PAL<br/>PEEP + 20% Albumin<br/>+ Furosemide Infusion"]
+    F -->|"Anuric / Failed"| H["Tier 4 - CRRT / SCUF<br/>Net UF 1 to 2 mL/kg/h<br/>Reassess q2h"]
 ```
 
-### Respiratory Failure
-
-Respiratory failure mechanistically on the basis of pathophysiology can be categorized onto:
-
-##### Type 1: Acute Hypoxemic Respiratory Failure
-
-It occurs due to alveolar flooding, subsquent Ventilation-perfusion (VP) mismatch and intrapulmonary shunt physiology.
-
-Alveolar flooding occurs due:
-
-- pulmonary edema, pulmonary edema further caused by:
-  - elevated pulmonary microvascular pressures (heart failure or fluid overload) or
-  - ARDS (low pressure pulmonary edema), defined as: acute onset ($\le$ 1 week) of bilateral opacities on chest imaging that are not fully explained by cardiac failure or fluid overload and ventilation perfusion mismatch, and shunt physiology that require positive end-expiratory pressure (PEEP)
-- lung injury
-- pneumonia
-- alveolar hemorrhage
-
-Type 1 RF occurs in sepsis, gastric aspiration, pneumonia, covid-19, near drowning, multiple blood transfusion & pancreatitis.
-
-###### General Treatment
-
-- Mechanical ventilation. Mechanical ventilation with high tidal volume (12 ml/kg ideal body weight) traditionally further injured the lung due to repeated alveoli overdistention and stretching. This is called ventilator induced volutrauma and even induce ARDS in patients without ARDS initialy. many studies point toward low tidal volume (6 ml/kg ideal body weight) improve survival.
-
-  reproduce Figure of Preassure volume relathionsip!!!
-
-- Prone positioning
-
-- Low CVP or low PCWP or fluid conservatice approach fluid conservative management to maintain low CVP or PCWP associated with fewer days with mechanical ventilation than fluid liberal approach in patients that who have been resuscitated from shock.
-
-##### Type 2 Respiratory Failure: Hypercapnic Respiratory Failure
-
-It is a consequence of alveolar hypoventilation and the results from inability to eliminate CO2 effectively. The cause categorized into:
-
-- impaired CNS drive to breathe ("wont breathe") Cause: drug overdose, brainstem injury, sleep-disordered breathing, severe hypothyroidism
-
-- reduced strength or impaired neuromuscular function in respiratory systems ("cant breathe") cause: impaired neuromuscular transmission (eg. myasthenia gravis, Guillain-Barre syndrome, amyotrophic lateral sclerosis) or respiratory muscle weakness (eg. myopathy, electrolye problem, fatigue)
-
-- increased load on respiratory system ("cant breathe") cause:
-
-  - increased resistive load eg. brochospasm
-
-  - reduced lung compliance eg. alveolar edema, atelectasis, intrinsip PEEP
-
-  - reduced chest wall compliance eg. pneumothorax, pleural effusion, abdominal distention
-
-  - increased minute ventilation requirements eg. pulmoanry embolus with increased dead space fraction, sepsis
-
-###### general Treatment
-
-Principal: reversing the underlying cause(s). Non-invasive ventilation (NIV) with positive pressure ventilation with tight fitting mask or nasal mask (avoidance of intubation) may stabilize these patients. It tested extensively in exacerbation of COPD. Contraindication for NIV include hemodynamic instability, inability to protect airway, respiratory arrests, significant airway secretions, significant aspiration risk.
-
-##### Type 3 Respiratory Failure: Lung Atelectasis
-
-The primary cause is lung atelectasis. It is common in perioperaticve period, this form is also called perioperative respiratory failure. Post general anesthesia, there are decrease in functional residual capacity lead to collapse of dependent lung units.
-
-###### general treatment
-
-treatment include: frequent positional changes, chest physiotherapy, upright positioning, control of incisional/or abdominal pain.
-
-##### Type 4 Respiratory Failure: Metabolic Demands
-
-Most often due to hypoperfusion of respiratory muscles in patients in shock. Normally, respiratory muscle consume \< 5% total cardiac outpur (CO) and oxygen delivery. Patients in shock oftern experience respiratory distress due to pulmonary edema (eg. in cardiogenic shock), lactic acidosis and anemia. In these conditions, up to 40% CO distributed to respiratory muscle.
-
-###### General Treatment
-
-Endotrachea intubation & mechanical ventilation allow blood redistributed to vital organ and reverse the underlying cause.
-
-#### Mechanical Ventilation
-
-mechanical ventialtion is used to assist or replace sponstaneus breathung. Its application of high oxygen content + positive pressure. Primary indication is **acute respiratory** failure which there are two basic types: 1. hypoxemic and 2. hypercarbic. *Hypoexemic* present when arterial O2 saturation \<90% despite increased inspired O2 fraction due to ventilation perfusion mismatch or shunting. *Hypercarbic* characterized by elevated arterial CO2 (usually \>50 mmHg) resulting from conditions that decrease minute ventilation or increased physiologic dead space.
-
-##### Types of Mechanical Ventilation
-
-there are two types of MV: noninvasive ventilation (NIV) and invasive (conventional MV)
-
-###### Noninvasive ventilation
-
-NIV: effective in acute and chronic respiratory failure with fewer complication (pneumonia & tracheolaringeal trauma). NIV provided by tight fitting mask, a nasal mask similar to taht used for sleep apnea. It is especially effective in COPD. Modes used are bilevel positive airway pressure (BiPAP) or pressure support ventilation (PSV). Both used positive pressure during inspiration and expiration, althouhg lower in expiration. Trial showed: COPD exacerbation ph 7,25 - 7,35 associated with good outcomes, for ph \<7,25 the failure increase with decreasing ph. patient with ph \>7,35 NIV is not better than conventional treatment (controlled O2, systemic glucocorticoid, bronchodilator and antibiotics).
-
-THe used of NIV in other respiratory failure is limited, and in some conditions contraindicated (cardiac arrest, respiratory arrest, decreased consciousness, GI bleeding, hemodynamic instability, MI, facial trauma, upper airway obstruction, inability to clear secretion), and may delay life saving measure. Reduced respiratory rate, decreased the use of accesory muscle (scalene, sternomastoid and intercostal) are good clinical indicator of improvement. ABG should be evaluated hours after NIV initiation, if no improvement it may need a conventional MV
-
-###### Invasive Ventilation (Conventional MV)
-
-Intubation (cuffed tibed inserted to trachea) to allow conditioned (warmed, oxygenated, humidified) gas delivered to the airways.
-
-Principles of MV: optimize oxygenation while avoiding ventilator-induced lung injury due to overstretch and collapse/re-recruitment (protective ventilatory strategy)
-
-##### Modes of Ventilation
-
-modes are the manner in which breaths are triggered, cycled and limited. - trigger: inspiratory effort or time based signal - cycle : refers to the factors that determine the end of inspiration (volume, pressure and time cycling) - limiting factors are operator-specified values: airway pressure.
-
-Most patient ventilated with assist-control, intermittent mandatory ventilation, PSV.
-
-###### Assist control ventilation
-
-Assist control (ACMV) is the most widely used. Used in initiation of MV. trigger: initiated by patient inspiratory effort, if none detected, by specified time signal. cycle: pressure or volume cycle. limit: specified tidal-volume, RR defined by patients rate or backup rate.
-
-problem: auto-peep might occurs if dynamic hyperinflation due to high RR happens.
-
-###### Intermittent Mandatory Ventilation
-
-Most commmon modes: SIMV trigger: set mandatory breath, between each mandatory breath patient can breath spontaneously. in SIMV, mandatory breath delivered in syncrony with patients breath.if patient fail to initiate a breath, the machine give fixed volume and reset its timer for next breath. cycle: defined volume, limit:
-
-difference with ACMV: only the a preset number of breath are ventilator-assisted. SIMV allowd patients with intact respiratory drive to exercise inspiratory msucles between assisted breath, useful for supporting and weaning intubation. problem: difficult to use in tacypnea, due to expiration attemp during ventilator inspiratory cycle. The pressure increase, and may abort the inspiration and thus lower tidal volume. In contrast, for tachypnea represent of metabocl or respiratory acidosis, change in ACMV will increase minute ventilation and help normalize pH
-
-###### Pressure-support Ventilation
-
-trigger: patient breath cycle: flow, isnpiration is terminated when airflow fall below a certain level. limit: pressure
-
-provides graded asistence and differs from the other two in that the operator set the pressure level to augment every spontaneous breath. The level of pressure is adjusted by observing the patiens RR.
-
-###### Pressure-Control Ventilation (PCV)
-
-useful to limit peak pressure, in patients with preexisting barotreauma or post htoracic surgery.
-
-trigger: time cycle: time, limit: pressure
-
-minute ventilation is altered through RR and pressure control.
-
-###### Continous Positive Airway Pressure (CPAP)
-
-All ventilation occurs through the patients spontaneus efforts. The machine provide fresh gas to the circuit and set constant pressure.
-
-##### Protective Ventilatory Strategy
-
-Whatever the modes of MV, the principles:
-
-1.  Set target tidal volume close to 6 ml/kg of ideal body weight
-2.  Prevent plateu pressure exceed 30 cm H~2~O
-3.  Use the lowest possible FIO~2~ to keep SaO~2~ $\ge$ 90%
-4.  Adjust the PEEP to maintain alveolar patency while preventing overdistention and closure/reopening.
-
-##### Maintenance for mechanical Ventilated patients
-
-**Respiratory System Mechanics**
-
-Peak airway pressure dtermined by two variable: airway resistance and respiratory system compliance. At the end of inspiration, there are transient pause of inspiratory flow, the pressure called plateu pressure. Plateu pressure determined by respiratory system compliance. During volume controlled ventilation, the difference peak airway pressure (airway + respiratory system) and plateu pressure (respiratory system) provides a quantitative assesment of airway resistance. Patients with increased airway resistence typically have increased peak airway pressures and abnormally high gradients between peak and plateu airway pressure (\> 10 - 15 cmH~2~O) at a constant inspiratory flow rate of 1 L/s(shown in figure @fig-airwayresistance. Normally, respiratory system compliance is \~ 100 ml/cmH~2~O, divided by the lungs and chest wall. Pathophysiologic process decrease wall compliance such as pleural effusion, pneumothorax & increase abdominal girth. Lung compliance decreased by pneumonia, pulmonary edema, alveolar hemorrhae, interstitial lung disease, or auto PEEP. Auto-PEEP occurs when there is insufficient time for emptying of alveoli before the next inspiratory cycle, thus alveoli failed to decompress fully and remains positive pressure at all phase of respiration. Theis phenomenon results most commonly from obstruction of distal airways such as Asthma or COPD.
-
-![Graph Illustration taken from harrison](Airway_resistance.png){#fig-airwayresistance}
-
-Patients frequently require sedatives & analgetics.
-
-###### Analgesics
-
-Opieates is the mainstay of mechanicaly ventilated patients
-
-###### Sedatives
-
-After pain adequately controlled, sedation needed for anxiolysis, treatment of subjective dyspnea, reduction of autonomic hyperactiviy, reduction of total O2 consumption. Nonbenzodiazepin are preffered because benzodiazepin associated with increased delirium and worse patients outcome.
-
-Amnesia could be achieved with propofol or benzodiazepine such lorazepam or midazolam.
-
-###### Neuromuscular Blocking Agents
-
-Patients with ventilatory dyssyncrony despite optimal sedation may needed paralytics agents. Wathout for prolonged weakness, a myopathy known as the postparalytics syndrome. Thus, neuromuscular blocking is the last agent, only in patients which fail to achieve ventilator syncrony with aggresive sedation. Remember, neuromuscular blocking agent do not results in pharmacological paralysis without altering mental status, thus sedative is almost always required for amnesia.
-
-##### Ventilator Weaning and Extubation
-
-Recognition of patients readyness to be liberated from mechanical ventilation is important. Screening conducted daily, criteria:
-
-1.  Stable oxygenation (Pao~2~ / Fio~2~ \> 200 and PEEP $\le$ 5 cm H~2~O)
-2.  Cough and Airway Reflexes Intact
-3.  No Vasopressor administered
-4.  No Sedatives adminsitered
-
-if all requirement passed, patient should undergi a spontaneous breathing trial (SBT), if sedative still administered, patients could also undergo spontaneous awakening trial (SAT.
-
-SAT/SBT trial consist of a period of breathing through endotracheal tube with little or without ventilator support (CPAP 1-5 cmH~2~O with or without low-level pressure support (PSV) and open T-piece breahing system) for 30 - 120 minutes. SBT Failure or should be stopped if:
-
-1.  RR \>35 min for \>5 min
-2.  O~2~ saturation \<90%
-3.  HR \> 140x/min or a 20% increase or decrease from baseline
-4.  SBP \<90 mmHg or \>180 mmHg
-5.  Increased anxiety or diaphoresis
-
-if none of these events occured, patients should considered for an extubation trial. Despite these carefull criteria, 10% patients develop respiratory distress after extubation and may require resumption of mechanical ventilation and reintubation.
-
-Once patients determined that able to breath spontaneously, then proceeed to remove the artificial airway which should be undertaken only when it is patients showed the ability to protect airway, able to cough and clear secretions, alert enough to follow commands. If reintubation is deemed difficult if required, evaluation with cuff-leak test is supported by evidence. If possibility of post-extubation stridor, administration of systemic steoroid should be given.
-
-#### Prolonged MV and Tracheostomy
-
-5-13 % patients with MV will go on to require prolonged MV (\>21 days). It is important to decide whether and when to perform a trachoestomy. Tracheostomy is though to be more comfortable, require less sedation, and provide a more secure airway and reduce weaning time.
-
-In general, if a need of MV for \>10-14 days, a tracheostomy would be indicated.
-
-##### Maintenance for mechanical Ventilated patients
-
-**Respiratory System Mechanics**
-
-Peak airway pressure dtermined by two variable: airway resistance and respiratory system compliance. At the end of inspiration, there are transient pause of inspiratory flow, the pressure called plateu pressure. Plateu pressure determined by respiratory system compliance. During volume controlled ventilation, the difference peak airway pressure (airway + respiratory system) and plateu pressure (respiratory system) provides a quantitative assesment of airway resistance. Patients with increased airway resistence typically have increased peak airway pressures and abnormally high gradients between peak and plateu airway pressure (\> 10 - 15 cmH~2~O) at a constant inspiratory flow rate of 1 L/s(shown in figure @fig-airwayresistance. Normally, respiratory system compliance is \~ 100 ml/cmH~2~O, divided by the lungs and chest wall. Pathophysiologic process decrease wall compliance such as pleural effusion, pneumothorax & increase abdominal girth. Lung compliance decreased by pneumonia, pulmonary edema, alveolar hemorrhae, interstitial lung disease, or auto PEEP. Auto-PEEP occurs when there is insufficient time for emptying of alveoli before the next inspiratory cycle, thus alveoli failed to decompress fully and remains positive pressure at all phase of respiration. Theis phenomenon results most commonly from obstruction of distal airways such as Asthma or COPD.
-
-![Graph Illustration taken from harrison](Airway_resistance.png)
-
-Patients frequently require sedatives & analgetics.
-
-###### Analgesics
-
-Opieates is the mainstay of mechanicaly ventilated patients
-
-###### Sedatives
-
-After pain adequately controlled, sedation needed for anxiolysis, treatment of subjective dyspnea, reduction of autonomic hyperactiviy, reduction of total O2 consumption. Nonbenzodiazepin are preffered because benzodiazepin associated with increased delirium and worse patients outcome.
-
-Amnesia could be achieved with propofol or benzodiazepine such lorazepam or midazolam.
-
-###### Neuromuscular Blocking Agents
-
-Patients with ventilatory dyssyncrony despite optimal sedation may needed paralytics agents. Wathout for prolonged weakness, a myopathy known as the postparalytics syndrome. Thus, neuromuscular blocking is the last agent, only in patients which fail to achieve ventilator syncrony with aggresive sedation. Remember, neuromuscular blocking agent do not results in pharmacological paralysis without altering mental status, thus sedative is almost always required for amnesia.
-
-##### Ventilator Weaning and Extubation
-
-Recognition of patients readyness to be liberated from mechanical ventilation is important. Screening conducted daily, criteria:
-
-1.  Stable oxygenation (Pao~2~ / Fio~2~ \> 200 and PEEP $\le$ 5 cm H~2~O)
-2.  Cough and Airway Reflexes Intact
-3.  No Vasopressor administered
-4.  No Sedatives adminsitered
-
-if all requirement passed, patient should undergi a spontaneous breathing trial (SBT), if sedative still administered, patients could also undergo spontaneous awakening trial (SAT.
-
-SAT/SBT trial consist of a period of breathing throung endotracheal tube without ventilator support (CPAP 5 cmH~2~O with or without low-level pressure support and open T-piece breahing system) for 30 - 120 minutes. SBT Failure or should be stopped if:
-
-1.  RR \>35 min for \>5 min
-2.  O~2~ saturation \<90%
-3.  HR \> 140x/min or a 20% increase or decrease from baseline
-4.  SBP \<90 mmHg or \>180 mmHg
-5.  Increased anxiety or diaphoresis
-
-if none of these events occured, patients should considered for an extubation trial. Despite these carefull criteria, 10% patients develop respiratory distress after extubation and may require resumption of mechanical ventilation and reintubation.
-
-### Multiorgan system failure
-
-Multiorgan system failure, defined by the simultaneous presence of physiologic dysfunction and/or failure of two or more organs. Organ failure, no matter how it is defined must persist beyond 24 hours.
-
-## Specific Critical illness
-
-### Acute Respiratory Distress Syndrome (ARDS)
-
-ARDS is clinical syndrome of **severe dyspnea** of rapid onset, **hypoxemia**, and **diffuse pulmonary infiltrates** leading to respiratory failures.
-
-### Diagnostic Criteria for ARDS
-
-```{r}
-#| echo: false
-#| message: false
-
-ards <- read_sheet("https://docs.google.com/spreadsheets/d/1X1v0OOdzwSVROfs8C8JMvcjdi0EUFy9cQGwfcwFLuqE/edit#gid=0", sheet = 2)
-
-ards_tbl <- 
-  gt(ards)
-
-ards_tbl
-```
-
-ddx: - cardiogenic pulmonary edema - bilateral pneumonia - alveolar hemorrhage
-
-### Epidemiology
-
-Estimated incidence: 60/100.000 population.
-
-#### Etiology
-
-ARDS can be caused by diffuse lung injury from many medical and surgical disorders. It may be direct (on the lung) or indirect (extrapulmoner including thoracic structure). The most case (\>80%) are caused by pneumonia and sepsis. Then, gastric aspiration, trauma, multiple transfusiion, pancreatitis, and drug overdose. Traumatic cause include pulmonary contusion, multiple bone fractures, chest trauma/flail chest. The risk increase with predisposing medical condition.
-
-#### Pathophysiology
-
-Natural history of ARDS divided into 3 phases - exudative, proliferative, and fibrotic.
-
-##### Exudative Phase
-
-This phase encompases the first 7 days after precipitating ARDS risk factor. The alveolar capillary endhotelial cells and type 1 pneumocytes injured, loss of tight alveolar barrier to fluid and macromolecules. Edema fluid contain protein accumulates in the interstitial and alveolar spaces. Proinflamatory cytokines increase followed by leukocytes recruitment. The leaked plasma condensed and agrreagte in the air spaces + cellular debris + dysfunctional surfactant to form hyaline membran whorls.
-
-Alveolar edema predominantly involves dependent portions of the lung with diminished aeration. Large lung diminished aeration cause decrease lung compliance. Alteration in alveolar spaces are exacerbated by microvascular occlusion leading to reduced perfusion and pulmonary hypertension. it also cause intrapulmonary shunting and hypoxemia, leading to dyspnea.
-
-sign: - dyspnea, may leads to respiratory fatigue - chest radiograph reveals opacities resembling pulmonary edema. distinguishing featues from cardiogenic pulmonary edema are no cardiomegaly, no pleural effusin, or no pulmonary vascular redistribution. - laboratory finding indicative of the underlying disoder.
-
-##### Proliferative Phase
-
-phase day 7 to 21. May showed an improvement, including weaning of mechanical ventilation. It may shows some degree of lung repair, reduced alveolar exudates, and shift to lymphocytes predominant infiltrat, increased surfactant.
-
-sign: - improvement in symtoms, but still dyspnea - tachypnea - hypoxemia
-
-##### Fibrotic Phase
-
-Phase 3-4 weeks after lung injury. Many patients may recover, but some enter a fibrotic phase. The exudate convert to extensive alveolar duct and interstitial fibrosis. desctruction of acinar architecture leads to emphysema like changes (bullae), and may also develop microvascular occlusion and pulmonary hypertension.
-
-#### Treatment
-
-##### General Principles
-
-Emphasize on treatment of the Critical ill
-
-1.  treatment of underlying cause
-2.  minimization of unnecessary procedures
-3.  standardized bundle care
-4.  promt recognition of nosocomial infections
-5.  adequte nutrition
-
-```{r}
-#| label: fig-ardsalgorithm
-#| fig-cap: "ARDS Algorithm"
-#| fig-cap-location: bottom
-#| fig-align: center
-#| fig-width: 4
-
-DiagrammeR::grViz("
-      digraph ards {
-      
-      graph[layout = dot, rankdir = TB, fontsize = 10]
-      
-      node[shape = rectangle]
-      
-      a [label = 'Initiate volume/pressure limited ventilation, (TV <= 6 ml/kg; Plateu pressure <= 30 cmH20, RR <= 35)']
-      b [label = 'Oxygenate, (FiO2 <= 0.6; SpO2 88-95%)']
-      c [label = 'Minimize acidosis (ph => 7.3; RR < 35)']
-      d [label = 'Diuresis (MAP => 65; avoid hypoperfusion)']
-      
-      a -> b -> c -> d
-      
-      
-      }
-")
-```
-
-##### Mechanical Ventilation
-
-Patient meeting criteria ARDS frequently become respiratory fatigues, so it requires mechanical ventilation.
-
-###### Minimize ventilator induced lung injury
-
-Mechanical ventilatio (MV) can save lifes, but also can aggravate lung injury due to volutrauma and atelectrauma. Volutrauma can occurs due to overdistention of alveoli due to effort to inflate the consolited lungs thus damaging the still functioning alveoli.
-
-- **Low tidal volume 6ml/kg predicted body weight are better than coenventional 12 ml/kg bodyweight.**
-- lower airway pressure, plateu pressure $\le$ 30 cm H~2~O.
-- RR $\le$ 35
-
-###### Minimize atelectrauma
-
-In presence of fluid and loss of surfactant, PEEP is required to prevent atelectasis. PEEP is adjusted to minimize FIO~2~ while able to provide adequate PaO~2~ without causing alveolar overdistention. Follow table of PEEP-FiO~2~ combinations from ARDS Network trial.
-
-other technique includes **recruitment manuever**, that transiently increase PEEP to high levels to recruit ateletatic lung can increase oxygenation, but a mortality benefit has not been established.
-
-###### Prone positioning
-
-It improves survival.
-
-##### Fluid Management
-
-increased pulmonary vascular permeability leading to interstitial and alveolar edema fluid rich in protein is a centra features of ARDS. impaired vascular integrity augments the normal increase in extravascular lung water. Thus keeping low left atrial filling pressure could minimize pulmonary edema. Fluid restriction and diuretics should be an important aspect of ARDS management, limited only by hypotension and hypoperfusion.
-
-##### Neuromuscular blockage
-
-Sedation alone may not adequate for ventilator syncrony. Selective use of neuromuscular blockage for ventilator syncrony could improves survival.
-
-##### Glucocorticoids
-
-Current evidence does not support the routine use of glucocorticoids.
-
-#### Prognosis
-
-extrapulmonary organ failures and sepsis counts \> 80% of deaths. Risk factor for reduced survival are age (\>60 yo), preexistin organ dysfunction. Patients who survives despite prolonged respiratory failures and dependent on MV may recover within 6 months.
-
-### Approach to Circulatory Shock
-
-shock is the clinical condition of organ dysfuntion resulting from imbalance between celular oxygen supply and demand. Shock is reversible in early state, but if left untreated leads to multisystem organ dysfunction and death.
-
-#### Pathophysiology of Shock
-
-The cellular oxygen imbalance most commonly related to impaired oxygen delivery in the setting circulatory failure. - shock may also occurs in the setting of failure oxygen utilization (cyanide poisoning) - and state of increased oxygen demand.
-
-In the setting of inadequate oxygen supply, the cell cannot maintain aerobic metabolism, thus forced into anaerobic metabolism and produce lactate and less ATP. Less ATP supply impaired cell ability to maintain hemeostasis such as maintaining N/K pump. Celular pump failure cause influx of calcium and leads to activation of phospolipases and protease, causing cellular swelling and death. In addition, hypoxia cause leakage of intracellular contents to the extracellular space, activating inflamatory cascasdes.
-
-Oxygen delivery influenced by two major components, namely Cardiac Output (CO) and arterial oxygen content (CaO~2~.
-
-DO~2~ = CO x CaO~2~, major determinants of CO are HR and SV
-
-DO~2~ = (HR x SV) x CaO~2~, major determinants of SV are preload, afterload (SVR), and cardiac contractility. thus
-
-SV \~ (Preload x Contractility)/SVR
-
-Preload refees to myocardical fibers lenght before contraction (LV-EDV). Contractility refers to the ability of the ventricile to contract independent of preload and afterload. SVR represent afterload, force that ventricle must overcome to send the blood out of the cardiac cambers.
-
-The CaO~2~ is composed of oxygen carried by convection with hemoglobin and oxygen dissolved in blood,
-
-CaO~2~ = (Hb x 1,39 x SaO~2~) + (PaO~2~ x 0,03)
-
-A disease process that affects these variables (HR, preload, contractility, SVR, SaO2, or Hb) has potential to reduce DO~2~.
-
-#### Classification of Shock
-
-Four major shock types are distributive, cardiogenic, hypovolemic, and obstrictive. Each has unique hemodynamics profile.
-
-##### Distributive Shock
-
-Distributive shock is condition of reduced O~2~ delivery where the primary physiologic distubance is **reduction in SVR**. There are **increase of CO** as a compensatory effort. CVP and PCWP reduced. The most common etiology is sepsis. Sepsis is life-threatening organ dysfunction due to dysregulated host response to infection. If accompanied by persistent hypotension despite adequate fluid resuscitation and needed vasopressor support, it is called septic shock. Other medical cause : Anaphylaxis (IgE mediated vasodilatation after exposure to allergen), pancreatitis, severe burns, liver failure. There almost 35% extravasation of circulating blood volume within 10 minutes. Patiens with severe brain or spinal cord injury may have a reduction in SVR due to disruption of autonomic pathways and blood pooling in venous system. Other cause is adrenal insuficiency due to chronic steroid use, medication , malignancy, adrenal hemmorhage, infection or autoimune. Acute stress condition, created deficit in steroid, and cause vasodilatation as well as aldosteron deficiency-mediated hypovolemia.
-
-##### Cardiogenic Shock
-
-Cardiogenic shock is characterized by reduced O~2~ delivery related to a reduction in CO owing to a primary cardiac problem. There are compensatory response as an increase in SVR. If left ventricle is dysfunction, there will be increased PCWP, and if right ventricle is will present as increased CVP. SV may reduced due to reduced contractility (MI, Cardiomyopathies, myocarditis), valvular disease, or due to alteration in HR (bradiaritmia and tachyarithmia)
-
-##### Hypovolemic Shock
-
-Hypovolemic shock encompasses disease that reduce CO and DO~2~ via a reduction in preload. There is elevation is SVR and low CVP-PCWP. Most common cause is hemmorhage followed by fluid loss from diarhea or vomiting, diuresis, skin damage.
-
-##### Obstructive Shock
-
-Obstructive shock is reduced O~2~ delivery related to reduced CO because impairment in blood flow, both inflow and outflow, in extracardiac pulmonary vascular or other mechanical process. Inflow obstruction Etiology: tension pneumothorax, cardiac tamponade, restrictive pericarditis. Outflow obstruction etiology: pulmonary embolism, venous air embolis, fat embolism or aortic dissection.
-
-UGD =\> hypovolemic (30,8%) \> septic (27,2%) \> distributive non septic (23,4%) \> cardiogenic (14%) \>\>\>\> obstructiove shock (0,9%). ICU =\> Shock predominates )62%) \>\> Hypovolemic (16%) \~ cardiogenic shock (15%) \>\>\> obstructive shock (2%).
-
-Mortality rate: cardiogenic \~ septic \> hypovolemic
-
-#### Stages of Shock
-
-There are 3, preshock, shock and irreversible shock. Body utilize variety of physiologic response to counter initial insult. There no overt sign of organ dysfunction. Lab: slight elevation of creatine or troponin or mild elevation of lactate. If host compensatory mechanism are not enough, organ dysfuction occurs and irreversible Shock ensued.
-
-#### Evaluation of the patient with Shock
-
-early recongition is paramount important to reverse the stages of shock. Anamnesis to find the cause. Physical examination to identify circulatory failure (hypotension SBP \<90 mmHG, or MAP \< 65 mmHg) and sign of organ dysfunction. Check urine output. Finding: High CO shock: warm peripherals, CRT \<2 S, large pulse pressure (LOW DBP). Low CO shock: delayed CRT, cool extremities, weak pulses.
-
-Increased instravasular filling pressure and JVP (cardiogenic, obstrctive shock)
-
-**Shock Index** : defined as the HR/SBP with normal SI 0,5 - 0,7
-
-Lab test: - Lactate - Renal function - liver function - cardiac enzymes - CBC - Hemostatic index - UL - PP test if needed - ECG - CXR - POCUS (RUSH, ACES, SESAME protocol)
-
-#### Initial Treatment of Shock
-
-##### Initiate treatment for circulatory shock.
-
-Find venous access and invasive monitoring if needed
-
-##### Volume Resuscitation
-
-The physiologic goal of volume resuscitation is to move the patient to the **nonpreload-dependent portion of the Starling curve**. Most patients with any of the four shock types will benefit from an increase in intra-vascular volume. suspected septic shock, a minimum of 30 mL/kg is recommended by the Surviving Sepsis Campaign. While the need for volume resuscitation is most apparent for patients with distributive or hypovolemic shock, even patients with cardiogenic shock may benefit from cautious volume replacement. In these patients, there should be a careful assessment of volume status prior to volume administration.
-
-Volume resuscitation will begin with **crystalloid**. In patients with hypovolemic shock due to ongoing hemorrhage, volume replacement with packed red blood cells is warranted. In cases of massive transfusion, platelets and fresh frozen plasma should be provided to offset the dilution of these components during volume replacement. Because hemoglobin is a key determinant of CaO2, **red cell administration may be a part of volume replacement even without hemorrhage in order to optimize oxygen delivery if hemoglobin content is \<7 g/dL.**
-
-Assessment of intravascular volume status (and the adequacy of volume resuscitation) begins with the physical examination. The **passive leg raise (PLR) test can predict responsiveness to additional intravenous fluid (IVF) by providing the patient with an endogenous volume bolus.** While the patient is resting in a semirecumbent position at a 45° angle, the bed is placed in Trendelenburg position such that the patient's head becomes horizontal and the legs are extended at a 45° angle. There is then an immediate (within 1 min) assessment of changes in CO (or pulse pressure variation as a surrogate). It is important to emphasize that one does not merely look for changes in blood pressure; if the shock patient is mechanically ventilated there is the option of looking at changes in **SV variation (or pulse pressure variation)** during the respiratory cycle to assess volume responsiveness. A \>12% SV variation suggests a volume-responsive state. This measurement requires that the patient be in a volume cycle mode of ventilation, without breath-to-breath variations in intrathoracic pressure and without arrhythmias.
-
-There is also increased use of echocardiography to assist in determination of intravascular fluid status, with a variety of static and dynamic variables The most commonly used parameters to assess adequacy of volume resuscitation are inferior vena cava (IVC) diameter and IVC collapse. Alternatively, serial assessments of LV function can be performed while volume is being administered. Placement of a pulmonary artery catheter (PAC) is another tool for assessment of volume status. This more invasive measure involves placement of the PAC into the central venous circulation and through the right heart. Ports in the PAC (Swan-Ganz catheter) allow for direct measurement of CVP, pulmonary artery (PA), and PCWPs. The PCWP is used as a surrogate for LA pressure.
-
-##### Vasopresor and Inotropic Support
-
-If hypotension and inadequate tissue perfusion persist, then vasopressor and inotropic support should be initiated. **The use of vasopressors and inotropes must be tailored to the primary physiologic disturbance.**
-
-In distributive shock, the aim is to increase the SVR. **Norepinephrine is the first-choice vasopressor**, with potent α1 and β1 adrenergic effects. The α1 causes vasoconstriction while β1 has positive inotropic and chronotropic effects. At high doses, epinephrine has a similar profile (at lower doses the β effects predominate) but is associated with tachyarrhythmia, myocardial ischemia, decreased splanchnic blood flow, pulmonary hypertension, and acidosis. In distributive shock, vasopressin deficiency may be present. Vasopressin acts on the vasopressin receptor to reverse vasodilation and redistribute flow to the splanchnic circulation. **Dopamine does not have a role as a first-line agent in distributive shock.**
-
-For patients with **cardiogenic shock, dobutamine is the first-line agent**; it is a synthetic catecholamine with primarily β-mediated effects and minimal α adrenergic effects. The β1 effect is manifest in increased inotropy and the β2 effect leads to vasodilation with decreased afterload; it can be used with norepinephrine in patients with mixed distributive and cardiogenic shock.
-
-##### Oxygenation and Ventilation Support
-
-Supplemental oxygen should be initiated and titrated to maintain SpO2 of 92--95%. patients may require intuvation and MV for two reason:
-
-1.  primary pulmonary process or related to LV dysfunction and elevations of PCWP. For patients with all types of shock, there can be development of ARDS and subsequent V/Q mismatch and shunt.
-
-2.  high minute ventilatory needs to compensate for metabolic acidosis. As shock progresses, they may not be able to maintain adequate respiratory compensation.
-
-It is important to provide ventilation with lung-protective strategies focused on low tidal volume ventilation and optimization of positive end-expiratory pressure to minimize ventilator-induced lung injury.
-
-##### Antibiotics
-
-For patients presenting with undifferentiated shock, if the diagnosis of septic shock is being entertained, then broad-spectrum antibiotics should be administered after obtaining appropriate cultures. While it is ideal to initiate antibiotics after appropriate cultures, the inability to obtain cultures should not delay the start of treatment
-
-##### Other specific treatment for specific etiology
-
-The initial evaluation (history, physical examination, and diagnostic testing) may have identified an etiology of shock that requires urgent lifesaving intervention in addition to the initial treatment steps out- lined above.
-
-### Sepsis
-
-### Cardiogenic Shock and Pulmonary edema
-
-### Cardiac Arrest
-
-### Neurological Critical illness
-
-## Important Calculation
-
-### Airway & Ventilation
-
-### Circulation
-
-#### Oxygen Delivery
-
-Oxygen delivery (DO~2~ or QO~2~) is a function of cardiac output and the content of O~2~ in the arterial blood (CaO~2~). CaO~2~ is determined by HB concenctration, arterial HB saturation, and dissolved O~2~ disolved in plasma (not bound to HB). Equation provided at @eq-delivery-oxygen. Nearly all oxygen delivered to the tissue is bound to HB. Disolved O2 are negligible.
-
-Arterial oxygen content (CaO~2~) normally around 21.16 mL/dL, while the mixed venous blood (VO~2~) is 15.76 mL/dL, thus normal tissue extraction is around 25%. Reduced VO~2~ may results from inadequate CO, reduced HB or reduced SaO~2~. Abnormally high VO~2~ may be caused by fever, agitation, shivering and thyrotoxicosis.
-
-$$
-QO_2 = \text{Cardiac Output} \text{ (dL/min)} \times (1.39 \times \text{HB concentration} \times \text{HB\% Saturation} + 0.0031 \times PaO_2)
-$$ {#eq-delivery-oxygen}
-
-$$
-QO_2 = 50 \text{ dL/min} \times (1.39 \times 15 \text{g/dL} \times 100\% + 0.0031 \times 100)
-$$ 
-
-$$
-QO_2 = 50 \text{ dL/min} \times 21.6 \text{mL O2 per dL blood or CaO2} = 1058 \text{ mL O2 per min}
-$$
+---
+
+## Clinical Synthesis & Mastery {#sec-fluid-synthesis}
+
+### Five High-Yield ICU Clinical Vignettes
+
+::: {.callout-note collapse="true" title="Case 1: The Double Neurotrauma Fluid Error (SAFE-TBI & BaSICS)"}
+**Vignette:** A 32-year-old male motorcyclist arrives at an Indonesian tertiary emergency department after a high-speed collision with severe Traumatic Brain Injury (GCS 7, intubated; head CT shows diffuse cerebral edema, right subdural hematoma, and basal cistern effacement). Blood pressure is 86/52 mmHg, HR 118/min, hemoglobin 11.4 g/dL, FAST abdominal scan is negative. The junior resident orders **2 liters of Lactated Ringer's** wide open plus **500 mL of 5% Human Albumin** to rapidly support cerebral perfusion pressure.
+
+**Clinical Analysis & Correction:**
+This order commits **two fatal, evidence-contradicting errors** simultaneously:
+
+1. **Hypotonic Lactated Ringer's (273 mOsm/L):** Relative hypotonicity drops plasma osmolality across a disrupted blood-brain barrier, driving osmotic water flux into brain tissue and worsening intracranial hypertension. Both BaSICS (HR 1.48 for 90-day mortality) and the BEST-Living IPD meta-analysis demonstrate worse survival with balanced crystalloids versus 0.9% NaCl in TBI [@zampieri_2021_basics; @zampieri_2024_bestliving].
+2. **Human Albumin 4--5%:** The SAFE-TBI study proved that albumin resuscitation in severe TBI **increases mortality by 63% (33.2% vs. 20.4%)** due to worsening intracranial hypertension [@safe_tbi_2007].
+
+**Correct Bedside Action:** Immediately cancel both LR and 5% albumin. Resuscitate with **isotonic 0.9% NaCl (308 mOsm/L)** in titrated boluses (or balanced blood products if occult hemorrhage is discovered), initiate early **norepinephrine** to secure $\text{MAP} \ge 80\text{--}90$ mmHg ($\text{CPP} \ge 60\text{--}70$ mmHg), and administer **3% hypertonic saline** (100--150 mL IV bolus) if clinical signs of ICP crisis/herniation appear.
+:::
+
+::: {.callout-note collapse="true" title="Case 2: Hidden Fluid Creep & Repeated Extubation Failure on Day 5"}
+**Vignette:** A 64-year-old woman (admission weight **65 kg**) is on ICU Day 5 recovering from urosepsis. She has been completely off norepinephrine for 36 hours (MAP 76 mmHg, CRT 1.8 s, lactate 1.1 mmol/L), yet she has **failed two consecutive spontaneous breathing trials (SBTs)** due to tachypnea and hypoxemia ($\text{PaO}_2/\text{FiO}_2 = 190$ mmHg). Bedside lung ultrasound shows confluent bilateral B-lines; VExUS is Grade 2. Chart audit reveals a cumulative net fluid balance of **+9.2 L** since admission. Daily inputs include: enteral feeding 1,600 mL, four IV antibiotics in piggybacks totaling 900 mL, and a **maintenance Lactated Ringer's drip running at 62 mL/h (1,500 mL/day)** never stopped since Day 1.
+
+**Clinical Analysis & Correction:**
+1. **Quantify Fluid Overload:** $\text{\%FO} = \frac{9.2}{65} \times 100\% = \mathbf{14.2\%}$ (well above the 10% toxicity threshold).
+2. **Identify Hidden Fluid Creep:** Enteral feeds (1,600 mL) + antibiotic diluents (900 mL) already supply **2,500 mL/day (38.5 mL/kg/day)**—exceeding basal requirements without any IV maintenance! The forgotten RL drip added an unnecessary +1,500 mL/day (total 4,000 mL/day!).
+3. **Execute Phase E Active De-Resuscitation:** (a) **Discontinue the RL maintenance drip immediately** and concentrate/de-escalate IV antibiotics (cuts ~1,800 mL/day instantly); (b) initiate **IV furosemide 40 mg bolus followed by 5--10 mg/h infusion** targeting a net negative balance of **$-1,000$ to $-1,500$ mL/24 h**; (c) monitor $\text{K}^+$ (keep >4.0), $\text{HCO}_3^-$, CRT, and daily lung aeration; repeat SBT once B-lines clear and cumulative balance trends steeply downward [@wiedemann_2006_factt; @van_regenmortel_2018].
+:::
+
+::: {.callout-note collapse="true" title="Case 3: Saline-Induced Hyperchloremic Acidosis & Oliguria"}
+**Vignette:** A 54-year-old man with perforated appendicitis and septic shock receives **5 liters of 0.9% NaCl** across the emergency department and operating room over 8 hours. Upon ICU arrival, his MAP is 68 mmHg on low-dose norepinephrine and lactate has fallen nicely from 4.8 to 1.6 mmol/L, yet his arterial blood gas worsens: **pH 7.24**, $\text{PaCO}_2$ 34 mmHg, $\text{HCO}_3^-$ 14 mEq/L, $\text{Na}^+$ 142 mEq/L, **$\text{Cl}^-$ 118 mEq/L**, albumin 3.2 g/dL. Urine output has dropped to 15 mL/h over the last 3 hours.
+
+**Clinical Analysis & Correction:**
+1. **Anion Gap & Stewart SID Interpretation:** Uncorrected AG = $142 - (118 + 14) = 10$ mEq/L (albumin-corrected AG = $10 + 2.5 \times (4.0 - 3.2) = 12$ mEq/L — **normal anion gap!**). Despite resolving lactic acidosis, 5 L of 0.9% NaCl delivered **770 mEq of chloride** with $\text{SID} = 0$, crashing plasma SID ($142 - 118 \approx 24$ mEq/L) and causing **iatrogenic hyperchloremic NAGMA**.
+2. **Renal Consequence:** Severe hyperchloremia triggered macula densa tubuloglomerular feedback and **afferent renal arteriolar vasoconstriction**, precipitating early oliguria [@chowdhury_2012; @semler_2018].
+3. **Correct Bedside Action:** **Do NOT chase pH 7.24 with further 0.9% NaCl boluses** (which worsens both acidosis and renal vasoconstriction!). Switch any remaining needed volume immediately to **Lactated Ringer's or Ringer's Acetate**, reassess preload responsiveness before any bolus, and avoid routine sodium bicarbonate unless severe refractory acidemia ($\text{pH} < 7.20$ with Stage 2--3 AKI per BICAR-ICU) persists [@jaber_2018].
+:::
+
+::: {.callout-note collapse="true" title="Case 4: Wasteful "Lab-Chasing" 20% Albumin Under BPJS"}
+**Vignette:** A 68-year-old man is on ICU Day 4 after elective hemicolectomy for colon cancer. He is extubated, normotensive without vasopressors, tolerating 1,200 kcal/day of enteral nutrition, has no liver cirrhosis, no ascites, and mild 1+ pedal edema. Morning labs show **serum albumin 2.3 g/dL** (CRP 95 mg/L). The surgical team prescribes **Human Albumin 20% 100 mL IV twice daily for 5 days** "to heal the anastomosis and bring albumin above 3.0 g/dL."
+
+**Clinical Analysis & Correction:**
+1. **Pathophysiology of Acute Hypoalbuminemia:** Postoperative hypoalbuminemia (2.3 g/dL) reflects **acute-phase negative hepatic synthesis and capillary transvascular redistribution** driven by systemic inflammation (CRP 95 mg/L), *not* isolated protein deficiency amenable to intravenous patching.
+2. **Evidence & Resource Stewardship:** The **ALBIOS** trial and the **2024 ICTMG Albumin Guideline** confirm that routine albumin supplementation targeting serum albumin $\ge 3.0$ g/dL in non-cirrhotic critically ill or postoperative patients **does not improve survival, anastomotic healing, or ICU length of stay** [@caironi_2014_albios; @callum_2024_albumin]. Ten bottles of 20% albumin needlessly expose the patient to hypervolemic pulmonary edema while draining Indonesian BPJS hospital funds.
+3. **Correct Bedside Action:** **Discontinue routine 20% albumin.** Focus on controlling postoperative inflammation, escalating **enteral high-protein nutrition (1.2--1.5 g/kg/day)**, and maintaining zero fluid balance.
+:::
+
+::: {.callout-note collapse="true" title="Case 5: Contraction Metabolic Alkalosis Stalling ARDS Weaning"}
+**Vignette:** A 51-year-old man with resolving pneumonia-induced ARDS undergoes aggressive Phase E active de-resuscitation using IV furosemide 40 mg q6h for 72 hours, successfully achieving a **$-4.2$ L net balance**. His chest radiograph and $\text{PaO}_2/\text{FiO}_2$ (310 mmHg) have dramatically improved, yet he develops shallow bradypnea during his SBT. Morning ABG and BMP show: **pH 7.51**, **$\text{PaCO}_2$ 52 mmHg**, **$\text{HCO}_3^-$ 34 mEq/L**, $\text{Na}^+$ 143 mEq/L, **$\text{K}^+$ 3.2 mEq/L**, **$\text{Cl}^-$ 91 mEq/L**.
+
+**Clinical Analysis & Correction:**
+1. **Mechanism:** High-dose loop diuretics excreted chloride-rich urine ($\text{U}_{\text{SID}} \approx 1$), depleting extracellular $\text{Cl}^-$ and $\text{K}^+$ and raising plasma SID -> **contraction hypochloremic, hypokalemic metabolic alkalosis**. The respiratory center compensates with **hypoventilation ($\text{PaCO}_2$ 52 mmHg)**, blunting respiratory drive and causing SBT failure [@emmett_2020; @faisy_2016].
+2. **Correct Bedside Action:** (a) Aggressively replete **potassium chloride (KCl)** IV/enterally to target $\text{K}^+ > 4.0$ mEq/L and restore chloride (note: KCl corrects alkalosis *without* adding sodium/volume!); (b) administer **IV Acetazolamide 500 mg once daily** (or 250--500 mg PO/NGT q12h if IV unavailable) for 1--2 days to block proximal tubular $\text{HCO}_3^-$ reabsorption, lower serum $\text{HCO}_3^-$ below 28 mEq/L, stimulate central ventilatory drive, and continue mild natriuresis [@mullens_2022]; (c) monitor BMP/ABG q12h and repeat SBT once pH normalizes.
+:::
+
+### 10-Domain ICU IV Fluid Therapy & De-Resuscitation Safety Checklist
+
+1. **Daily ROSE Phase Assignment:** Explicitly declare on morning rounds whether the patient is in **R, O, S, or E** and record 24-hour plus cumulative fluid balance (%FO).
+2. **Pre-Bolus Preload & Tolerance Dual Check:** Verify *both* **fluid responsiveness** (PLR, PPV/SVV) *and* **fluid tolerance** (LUS B-lines, VExUS) before every Phase O bolus.
+3. **Neurotrauma (TBI) Hard Stop:** Enforce **0.9% NaCl ONLY** in TBI/cerebral edema; strictly block LR, Ringer's Acetate, and 4--5% Albumin orders.
+4. **Total Synthetic Starch Ban:** Verify zero **HES (Voluven/Widahes/Fimahes)** orders across ER, OR, and ICU.
+5. **Balanced Default Outside TBI:** Use **LR** or **Ringer's Acetate (*Asering*)** (preferred in acute liver failure/cirrhosis) for sepsis, DKA, pancreatitis, burns, and abdominal surgery.
+6. **Daily Fluid-Creep Sweep:** Sum enteral nutrition + drug diluents + pumps every morning; **stop all routine IV maintenance** once intake reaches $\ge 25$ mL/kg/day.
+7. **Concentrate & Convert Infusions:** Maximize vasopressor/sedation pump concentrations, eliminate KVO drips, and switch diluents to D5W if ICU hypernatremia develops.
+8. **Evidence-Locked Albumin Stewardship:** Restrict 20% albumin strictly to **SBP, LVP >5 L, HRS-AKI, refractory septic shock adjunct, or selective PAL**; refuse daily lab-chasing orders.
+9. **Proactive Phase E Initiation:** Trigger step-up active de-resuscitation (Furosemide -> Thiazide/Acetazolamide -> PAL -> CRRT UF) once %FO $\ge 10\%$ or VExUS Grade 2--3 with stable perfusion—do not wait for repeated extubation failures.
+10. **Perfusion & Electrolyte Safety Guardrails:** Monitor CRT (<3 s), lactate, VExUS, $\text{K}^+$ (>4.0), $\text{Cl}^-$, $\text{HCO}_3^-$ (treat contraction alkalosis with KCl + acetazolamide), and $\text{Na}^+$ shifts (<8 mEq/L/24 h) throughout de-resuscitation.
+
+---
+
+### Nine Board-Style Single Best Answer (SBA) Questions (ABIM / PAPDI / KIC)
+
+**Question 1.** According to the Revised Starling Principle (Michel--Weinbaum endothelial glycocalyx model), which statement best explains transvascular fluid dynamics in a patient with septic shock?
+
+A. Intact continuous capillaries reabsorb 80% of filtered interstitial fluid directly at their venular ends via plasma oncotic pressure.
+B. Infusing 20% hyperoncotic albumin reverses bulk tissue edema primarily by sucking interstitial fluid directly backward through venular pores.
+C. The primary oncotic gradient opposing filtration occurs between plasma ($\pi_c$) and a nearly protein-free subglycocalyx space ($\pi_g$), while the lymphatic system returns filtered fluid to the circulation.
+D. Rapid administration of large crystalloid boluses thickens the endothelial glycocalyx by stimulating endothelial nitric oxide release.
+E. In normovolemic adults, approximately 75% of an infused liter of Lactated Ringer's remains permanently inside the intravascular plasma compartment.
+
+::: {.callout-tip collapse="true" title="Answer & Rationale — Question 1"}
+**Correct Answer: C.**
+* **C (Correct):** Under the Revised Starling Principle [@woodcock_2012; @levick_2010], the endothelial glycocalyx excludes albumin from the underlying subglycocalyx cleft, creating a low-protein subglycocalyx space ($\pi_g \ll \pi_i$). Continuous capillaries filter fluid along their length with virtually no steady-state venular reabsorption ("no-absorption rule"), relying on lymphatic vessels to return interstitial ultrafiltrate to the central venous circulation.
+* **A & B (Incorrect):** Both describe the disproven 1896 classical Starling model; bulk interstitial protein ($\pi_i$) has minimal direct effect on steady-state venular reabsorption.
+* **D (Incorrect):** Rapid hypervolemic fluid boluses release atrial natriuretic peptide (ANP), which **degrades and sheds** the endothelial glycocalyx, accelerating capillary leak.
+* **E (Incorrect):** Plasma represents only ~20% of the ECF; roughly 75--80% of an infused crystalloid liter distributes into the interstitium, leaving only ~20--25% intravascularly at steady state.
+:::
+
+**Question 2.** A 45-year-old man with severe traumatic brain injury (GCS 6, midline shift 5 mm on head CT) develops hypotension (BP 82/48 mmHg) in the ICU. Which intravenous resuscitation fluid is **most appropriate**?
+
+A. Lactated Ringer's (500 mL bolus)
+B. 5% Human Albumin (250 mL bolus)
+C. 0.9% Sodium Chloride (500 mL bolus)
+D. 6% Hydroxyethyl Starch 130/0.4 (500 mL bolus)
+E. 0.45% Sodium Chloride (500 mL bolus)
+
+::: {.callout-tip collapse="true" title="Answer & Rationale — Question 2"}
+**Correct Answer: C.**
+* **C (Correct):** Isotonic **0.9% NaCl** (308 mOsm/L) preserves plasma osmolality and prevents free-water shifts into injured brain parenchyma, remaining the guideline-recommended resuscitation fluid in TBI [@arabi_2024_esicm; @zampieri_2021_basics].
+* **A (Incorrect):** Lactated Ringer's is slightly hypotonic (273 mOsm/L) and balanced crystalloids were associated with significantly higher 90-day TBI mortality in BaSICS and BEST-Living [@zampieri_2021_basics; @zampieri_2024_bestliving].
+* **B (Incorrect):** Albumin resuscitation in severe TBI increased mortality by 63% in the SAFE-TBI study due to elevated intracranial pressure [@safe_tbi_2007].
+* **D (Incorrect):** HES is strictly contraindicated in ICU patients due to AKI, RRT, bleeding, and mortality risk [@perner_2012_6s; @myburgh_2012_chest].
+* **E (Incorrect):** Hypotonic 0.45% NaCl (154 mOsm/L) causes catastrophic cerebral edema in TBI.
+:::
+
+**Question 3.** A 60-year-old man with septic shock receives 4.5 L of 0.9% NaCl over 6 hours. His arterial pH drops from 7.36 to 7.25, serum $\text{Cl}^-$ rises from 102 to 117 mEq/L, anion gap is 10 mEq/L, and urine output falls sharply. What is the primary physiological mechanism explaining both his worsening acidemia and declining GFR?
+
+A. Dilution of plasma Strong Ion Difference toward zero combined with chloride-induced macula densa afferent arteriolar vasoconstriction
+B. Direct tubular toxicity of sodium ions causing acute tubular necrosis
+C. Impaired hepatic conversion of exogenous saline buffer into bicarbonate
+D. Osmotic shrinkage of juxtaglomerular cells causing efferent arteriolar dilation
+E. Intracellular shifting of hydrogen ions out of erythrocytes driven by low osmolality
+
+::: {.callout-tip collapse="true" title="Answer & Rationale — Question 3"}
+**Correct Answer: A.**
+* **A (Correct):** 0.9% NaCl has an $\text{SID}_{\text{inf}} = 0$ mEq/L ($\text{Na}^+ 154 - \text{Cl}^- 154 = 0$), pulling plasma SID downward and generating hyperchloremic NAGMA [@stewart_1983; @langer_2014]. Concurrently, supraphysiological chloride reaching the macula densa activates tubuloglomerular feedback, constricting the **afferent glomerular arteriole** and reducing renal cortical perfusion [@chowdhury_2012].
+* **B, C, D, E (Incorrect):** 0.9% NaCl contains no organic buffer, is slightly hypertonic (308 mOsm/L), and impairs GFR via chloride-mediated afferent vasoconstriction rather than direct sodium necrosis or efferent dilation.
+:::
+
+**Question 4.** A 52-year-old man with stage 4 CKD (baseline creatinine 2.6 mg/dL) presents with diabetic ketoacidosis (pH 7.18, $\text{K}^+$ 5.7 mEq/L, $\text{Na}^+$ 134 mEq/L, glucose 540 mg/dL) and hypotension. A colleague insists on ordering 0.9% NaCl instead of Lactated Ringer's because "LR contains potassium and will cause cardiac arrest." Which response is supported by randomized trial evidence and acid-base physiology?
+
+A. Agree—any solution containing 4 mEq/L of potassium will raise serum potassium above 6.5 mEq/L immediately.
+B. Choose Lactated Ringer's—its potassium concentration (4 mEq/L) is lower than the patient's serum potassium (5.7 mEq/L) and it avoids 0.9% NaCl-induced hyperchloremic acidosis, which drives extracellular $\text{K}^+$ shift.
+C. Infuse 5% Dextrose in Water (D5W) alone to avoid both potassium and chloride.
+D. Infuse 6% Hydroxyethyl Starch so smaller volumes are required in CKD.
+E. Administer 3% hypertonic saline to rapidly expand intravascular volume without potassium.
+
+::: {.callout-tip collapse="true" title="Answer & Rationale — Question 4"}
+**Correct Answer: B.**
+* **B (Correct):** Adding a fluid with $[\text{K}^+] = 4$ mEq/L to serum with $[\text{K}^+] = 5.7$ mEq/L cannot raise serum potassium by mass addition; rather, 0.9% NaCl causes hyperchloremic acidosis that shifts intracellular $\text{K}^+$ outward and slows DKA resolution [@semler_2018; @umpierrez_2024]. Balanced crystalloids accelerate DKA clearance and result in equal or lower hyperkalemia compared with 0.9% NaCl.
+* **A (Incorrect):** Classic clinical myth contradicted by RCTs in renal transplantation and critical care.
+* **C (Incorrect):** D5W is never a resuscitation fluid and worsens hyperglycemia in DKA.
+* **D (Incorrect):** HES is strictly contraindicated, especially in CKD.
+* **E (Incorrect):** 3% NaCl is inappropriate for DKA volume resuscitation.
+:::
+
+**Question 5.** A 48-year-old woman with acute hepatitis B-induced **acute liver failure** (INR 3.4, bilirubin 18 mg/dL, Grade II hepatic encephalopathy, lactate 5.8 mmol/L, no overt cerebral edema on CT) requires balanced crystalloid volume replacement for hypotension in an Indonesian regional hospital. Which crystalloid offers the best biochemical advantage in hepatic failure?
+
+A. 0.9% Sodium Chloride
+B. Lactated Ringer's
+C. Ringer's Acetate (*Asering*)
+D. 0.45% Sodium Chloride
+E. 5% Dextrose in Water
+
+::: {.callout-tip collapse="true" title="Answer & Rationale — Question 5"}
+**Correct Answer: C.**
+* **C (Correct):** **Ringer's Acetate (*Asering*)** substitutes acetate (28 mEq/L) for lactate. Unlike lactate (predominantly metabolized hepatically), acetate is rapidly metabolized **extrahepatically in skeletal muscle**, providing reliable bicarbonate generation without compounding hepatic lactate load or confounding lactate clearance [@marino; @langer_2014]. (Note: if cerebral edema/raised ICP develops in ALF, switch to isotonic 0.9% NaCl or hypertonic saline to protect serum osmolality.)
+* **A (Incorrect):** Large volumes of 0.9% NaCl worsen acidemia and renal perfusion unless cerebral edema mandates isotonic saline.
+* **B (Incorrect):** Hepatic lactate metabolism is markedly impaired in acute liver failure.
+* **D & E (Incorrect):** Hypotonic fluids are contraindicated in acute liver failure due to catastrophic cerebral edema risk.
+:::
+
+**Question 6.** In an ICU patient with septic shock who has already received 3 L of Lactated Ringer's, which synthetic colloid has been demonstrated in the landmark **6S** and **CHEST** randomized trials to increase renal replacement therapy requirements and/or 90-day mortality?
+
+A. 5% Human Albumin
+B. 20% Human Albumin
+C. 6% Hydroxyethyl Starch (HES 130/0.4)
+D. Plasma-Lyte 148
+E. Fresh Frozen Plasma
+
+::: {.callout-tip collapse="true" title="Answer & Rationale — Question 6"}
+**Correct Answer: C.**
+* **C (Correct):** Both the **6S** trial (severe sepsis, $n = 804$; higher 90-day mortality 51% vs. 43% and RRT) and the **CHEST** trial (mixed ICU, $n = 7,000$; higher RRT 7.0% vs. 5.8% and AKI) proved that even third-generation low-molecular-weight tetrastarch (**6% HES 130/0.4**) causes nephrotoxicity and harm, leading to global contraindication in ICU/sepsis [@perner_2012_6s; @myburgh_2012_chest].
+* **A & B (Incorrect):** Human albumin did not increase RRT or mortality in sepsis (SAFE, ALBIOS) [@finfer_2004_safe; @caironi_2014_albios].
+* **D (Incorrect):** Plasma-Lyte 148 is a balanced crystalloid, not a colloid.
+* **E (Incorrect):** FFP is a blood product for coagulopathic hemorrhage, not a synthetic colloid evaluated in 6S/CHEST.
+:::
+
+**Question 7.** A 70-kg ICU patient on Day 4 of severe pneumonia has received zero fluid boluses over the past 24 hours, yet his daily net balance is $+1,950$ mL. His chart shows: enteral feeding 1,500 mL, IV antibiotic piggybacks 850 mL, vasopressor/sedation syringe pumps + arterial flushes 400 mL, and a continuous 0.9% NaCl maintenance infusion at 42 mL/h (1,000 mL/day). What is the **single highest-impact initial intervention** to halt progressive fluid overload?
+
+A. Immediately initiate Continuous Renal Replacement Therapy (CRRT) for ultrafiltration
+B. Administer 20% Human Albumin 100 mL IV twice daily to pull edema into vessels
+C. Discontinue the routine 0.9% NaCl maintenance infusion and concentrate IV drug/pump dilutions
+D. Switch the 0.9% NaCl maintenance infusion to Lactated Ringer's at the same 42 mL/h rate
+E. Halve enteral nutrition to 750 mL/day while keeping the 0.9% NaCl drip running
+
+::: {.callout-tip collapse="true" title="Answer & Rationale — Question 7"}
+**Correct Answer: C.**
+* **C (Correct):** Basal water need for a 70-kg adult is 1,750--2,100 mL/day (25--30 mL/kg/day). Enteral nutrition (1,500 mL) plus hidden drug/pump fluid creep (1,250 mL) already deliver **2,750 mL/day**! Eliminating the redundant 1,000 mL maintenance drip and concentrating IV piggybacks (Tier 0 creep elimination) removes 1,400--1,500 mL/day and >200 mEq $\text{Na}^+$/day immediately without invasive procedures [@van_regenmortel_2018; @malbrain_2020].
+* **A (Incorrect):** Premature before eliminating fluid creep and trialing pharmacological diuresis.
+* **B (Incorrect):** Unindicated albumin adds cost and volume without addressing fluid creep.
+* **D (Incorrect):** Switching maintenance fluid type still delivers an unnecessary +1,000 mL/day surplus.
+* **E (Incorrect):** Never sacrifice essential enteral nutrition to preserve a useless IV crystalloid drip.
+:::
+
+**Question 8.** A 62-year-old woman (admission weight 60 kg) recovering from ARDS has a cumulative fluid balance of +6.8 L (%FO 11.3%) and is undergoing active de-resuscitation with IV furosemide 40 mg q6h. On Day 3 of diuresis, her oxygenation improves ($\text{PaO}_2/\text{FiO}_2$ 290), but serum $\text{HCO}_3^-$ rises to 34 mEq/L, pH is 7.50, $\text{PaCO}_2$ is 51 mmHg, $\text{K}^+$ is 3.3 mEq/L, and she fails her SBT due to shallow breathing. Which adjunct therapy best addresses both her weaning-limiting acid-base derangement and ongoing decongestion?
+
+A. Infuse 1 L of 0.9% NaCl over 2 hours
+B. Replete KCl to $\text{K}^+ > 4.0$ mEq/L and add IV Acetazolamide 500 mg daily
+C. Add oral hydrochlorothiazide 50 mg daily
+D. Administer IV sodium bicarbonate 100 mEq
+E. Switch furosemide to mannitol 20%
+
+::: {.callout-tip collapse="true" title="Answer & Rationale — Question 8"}
+**Correct Answer: B.**
+* **B (Correct):** Loop-induced hypochloremic, hypokalemic **contraction metabolic alkalosis** suppresses central respiratory drive ($\text{PaCO}_2$ 51 mmHg) and stalls ventilator weaning. Repleting **KCl** restores $\text{K}^+$ and $\text{Cl}^-$ without volume loading, while **IV Acetazolamide 500 mg daily** inhibits proximal tubular carbonic anhydrase, increasing urinary $\text{HCO}_3^-$ excretion (lowering plasma $\text{HCO}_3^-$) while augmenting natriuresis as proven in **ADVOR** [@mullens_2022; @faisy_2016].
+* **A (Incorrect):** Although 0.9% NaCl provides chloride, infusing 1 L directly reverses decongestion in a fluid-overloaded ARDS patient.
+* **C (Incorrect):** Thiazides worsen hypokalemia and metabolic alkalosis.
+* **D (Incorrect):** Sodium bicarbonate catastrophically worsens severe alkalemia (pH 7.50).
+* **E (Incorrect):** Mannitol has no role in contraction alkalosis and risks osmotic nephrosis/hypervolemia.
+:::
+
+**Question 9.** A 59-year-old man with post-septic shock fluid overload (%FO 13%, VExUS Grade 3, diffuse B-lines) is receiving continuous IV furosemide (10 mg/h) while on stable low-dose norepinephrine (0.06 mcg/kg/min). Over the next 6 hours, he produces 1,800 mL of urine. On reassessment, his norepinephrine requirement has jumped from 0.06 to 0.22 mcg/kg/min, capillary refill time prolonged from 2.0 to 4.5 seconds, serum lactate climbed from 1.4 to 3.4 mmol/L, and VExUS dropped to Grade 0 with a collapsible IVC. What is the **most appropriate immediate step**?
+
+A. Double the furosemide infusion to 20 mg/h because cumulative %FO is still +10%
+B. Add metolazone 5 mg via NGT to accelerate interstitial fluid mobilization
+C. Immediately pause diuresis (stop signal reached), reassess dynamic preload responsiveness, and stabilize perfusion to prevent a "fourth hit"
+D. Start CRRT ultrafiltration at 3 mL/kg/h to clear fluid faster than diuretics
+E. Administer 500 mL of 6% HES to restore intravascular oncotic pressure
+
+::: {.callout-tip collapse="true" title="Answer & Rationale — Question 9"}
+**Correct Answer: C.**
+* **C (Correct):** The rate of diuresis exceeded the patient's interstitial-to-intravascular **plasma refill rate**, precipitating **iatrogenic intravascular hypovolemia ("fourth hit" hypoperfusion)** signaled by rising vasopressor need (>3-fold jump), prolonged CRT (>3 s), rising lactate (>2.5 mmol/L), and VExUS Grade 0 [@malbrain_2020; @malbrain_2022_deresus]. Diuresis must be **halted immediately** and perfusion restored; once stabilized, de-resuscitation may resume at a gentler pace if residual extravascular congestion persists.
+* **A, B, D (Incorrect):** Escalating pharmacological or mechanical fluid removal during active hypoperfusion guarantees ischemic AKI and circulatory collapse.
+* **E (Incorrect):** HES is strictly contraindicated in ICU patients.
+:::
+
+---
+
+### Core Reference Textbooks & International Guidelines
+
+: Authoritative Textbooks, Landmark Consensus Statements, and Clinical Practice Guidelines for ICU Fluid Therapy and De-Resuscitation. {#tbl-fluid-references .striped .hover tbl-colwidths="[26,28,22,24]"}
+
+| Resource / Guideline | Primary Author / Society | Key Focus & Clinical Contribution | Essential Chapters / Citations |
+| :--- | :--- | :--- | :--- |
+| ***Marino's The ICU Book*** | Paul L. Marino | Sharp biophysical critique of 0.9% NaCl, crystalloid/colloid distribution, glycocalyx, & IAH edema | Chapters 10--11 [@marino] |
+| **IFA Executive Summary & ROSE / De-Resuscitation Consensus** | Manu L. N. G. Malbrain et al. (International Fluid Academy) | 4-D Fluid Stewardship, 4-Phase ROSE Model, %FO, GIPS, PAL protocol, & Active De-Resuscitation | *Ann Intensive Care* 2020; *Intensive Care Med* 2022 [@malbrain_2020; @malbrain_2022_deresus] |
+| **ESICM Clinical Practice Guideline on Fluid Therapy (Part 1)** | Yaseen M. Arabi et al. (ESICM, 2024) | Evidence-based choice of balanced crystalloids vs. saline (and TBI exception) & albumin restrictions | *Intensive Care Med* 2024 [@arabi_2024_esicm] |
+| **Surviving Sepsis Campaign (SSC) Guidelines** | Laura Evans et al. (SCCM / ESICM, 2021) | Sepsis fluid resuscitation, balanced crystalloid preference, selective albumin, & HES ban | *Intensive Care Med* 2021 [@evans_2021] |
+| **ICTMG International Albumin Guideline & EASL Cirrhosis Guidelines** | Jeannie Callum et al. (2024); EASL (2018) | Strict evidence-locked indications for IV human albumin (cirrhosis SBP, LVP, HRS-AKI; against routine ICU use) | *Chest* 2024; *J Hepatol* 2018 [@callum_2024_albumin; @easl_2018] |
+| ***Harrison's Principles of Internal Medicine*** *(21st ed.)* | Loscalzo, Fauci, Kasper et al. | Integrative fluid-electrolyte homeostasis, acid-base disorders, shock, & AKI/ARDS management | Fluid, Electrolyte, & Critical Care sections [@harrison_2022] |
+
+::: {.callout-tip title="Dual-Coding & Spaced-Repetition Mastery Plan"}
+* **Dual Coding Anchor:** Mentally pair **@fig-rose-stewardship-curve** (the green ROSE de-resuscitation descent vs. the red +12 L fluid-creep climb) with **@fig-iv-fluid-composition** (the tall red 154 mEq/L chloride spike of 0.9% NaCl vs. balanced RL/*Asering* at 109 mEq/L). Whenever you walk up to an ICU bedside, picture the patient's current dot on the ROSE curve before touching the infusion pump.
+* **Spaced-Repetition Schedule:**
+  * **Day 1 (Bedside Audit):** Perform one live *Hidden Fluid Creep* calculation (Equation 2) on a ventilated ICU patient and identify any unnecessary maintenance IV bag.
+  * **Day 3 (Active Recall):** Reproduce the **T-A-H** (0.9% NaCl), **S-L-H-P** (Albumin), and **ROSE** mnemonics from memory alongside the exact TBI fluid contraindications (LR & Albumin).
+  * **Day 7 (Clinical Synthesis):** Re-solve Cases 1--5 and SBA Questions 1--9 without opening the collapse boxes, focusing on contraction alkalosis correction (KCl + acetazolamide) and Phase E perfusion stop signals.
+  * **Day 30 (Ward Teaching):** Teach a 5-minute morning-rounds pearl on why Lactated Ringer's is safe in hyperkalemia and why 0.9% NaCl is mandatory in TBI.
+:::
